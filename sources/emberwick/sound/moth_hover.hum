@@ -1,0 +1,26 @@
+// Emberwick: moth_hover. The Moth King in the air: slow heavy strokes of felt.
+meant big soft wings beating
+length 2.4
+loop
+gain -7
+voice felt
+  noise 1 color=pink
+  filter bp cut=560 res=0.2 env=0.8 a=0.1 d=0.14
+  amp 0.14 0.3 0 0.2
+  level 18
+voice body
+  noise 1 color=brown hp=50 lp=300
+  amp 0.12 0.3 0 0.2
+  level 16
+at 0.02 felt x 0.34 0.9
+at 0.05 body x 0.34 0.9
+at 0.42 felt x 0.34 0.75
+at 0.45 body x 0.34 0.75
+at 0.82 felt x 0.34 0.95
+at 0.85 body x 0.34 0.95
+at 1.22 felt x 0.34 0.8
+at 1.25 body x 0.34 0.8
+at 1.62 felt x 0.34 0.85
+at 1.65 body x 0.34 0.85
+at 2.02 felt x 0.34 0.7
+at 2.05 body x 0.34 0.7

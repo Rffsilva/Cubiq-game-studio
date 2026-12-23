@@ -14,8 +14,12 @@ function L.set(smooth)      -- everybody in the world changes, whoever asked
     for _, id in game.entities() do
         local e = game.entity(id)
         local base = e and e.rig and string.gsub(e.rig, "_smooth$", "")
-        if base and twins[base] and L.rig(base) ~= e.rig then game.rig(id, L.rig(base)) end
+        if base and twins[base] and L.rig(base) ~= e.rig then
+            game.rig(id, L.rig(base))
+            if e.clip then game.play(id, e.clip) end      -- a new rig forgets what it was doing
+        end
     end
+    if L.changed then L.changed() end
     for _, p in game.players() do game.set_data(p, "smooth", L.smooth or nil) L.show(p) end
 end
 function L.join(p) if game.data(p, "smooth") and not L.smooth then L.set(true) end L.show(p) end

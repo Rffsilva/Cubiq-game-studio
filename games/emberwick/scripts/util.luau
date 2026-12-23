@@ -47,10 +47,73 @@ function U.rest(id) owns[id] = (owns[id] or 0) + 1 if game.entity(id) then game.
 function U.wake(id) pcall(game.walk_to, id, game.entity(id).pos) end
 function U.push(id, m) if game.motion(id) then pcall(game.set_motion, id, m) end end
 function U.slow(id, name, how, t) if game.motion(id) then pcall(game.movement_effect, id, name, how, t) end end
-function U.face(id, at)
+function U.face(id, at)      -- at once: for a blow. U.look turns round gently
     local e = game.entity(id)
+    U.turn(id, nil)
     if e and U.between(e.yaw, U.yaw_to(e.pos, at)) > 4 then game.move(id, e.pos, U.yaw_to(e.pos, at)) end
 end
+-- ------------------------------------------------------------------ things that move bit by bit
+U.SEEN = 0.1       -- figures are drawn this much behind the game: a sound that belongs to a movement waits as long
+local sliding, turning, walkers = {}, {}, {}
+-- carry something to a place in so many seconds; how = {wait, hop (metres it rises on the way), done}
+function U.slide(id, to, seconds, how)
+    local e = game.entity(id)
+    if e then sliding[id] = {from = e.pos, to = U.v(to), t = -(how and how.wait or 0), seconds = seconds, hop = how and how.hop or 0, done = how and how.done} end
+end
+-- turn round to a direction without a jerk; nil: stop turning
+function U.turn(id, yaw, done) turning[id] = yaw and {yaw = yaw, done = done} or nil end
+function U.look(id, at)
+    local e = game.entity(id)
+    if e and U.between(e.yaw, U.yaw_to(e.pos, at)) > 3 then U.turn(id, U.yaw_to(e.pos, at)) end
+end
+-- steps that can be heard: spec = {sound, volume, walk = {len, pace, down}, run = {...}} as in cast
+function U.steps(id, spec) walkers[id] = {c = spec, at = game.entity(id).pos, v = 0} end
+local function footfall(id, w, dt)
+    local e = game.entity(id)
+    if not e then walkers[id] = nil return end
+    local v = U.flat(e.pos, w.at) / dt
+    w.at = e.pos
+    w.v += ((v < 40 and v or 0) - w.v) * math.min(1, dt * 10)
+    local g = w.v > w.c.walk.pace * 2 and w.c.run or w.v > 0.4 and w.c.walk
+    if e.clip or not g then w.phase = nil return end
+    local r = w.v / g.pace         -- as fast as the engine plays the clip
+    r = r > 1.3 and math.min(2.5, 1.3 * (r / 1.3) ^ 0.6) or math.max(0.3, r)
+    local was, on = w.phase or 0, r * dt / g.len
+    w.phase = (was + on) % 1
+    for _, d in g.down do
+        local to = (d - was) % 1
+        if to > 0 and to <= on then game.after(U.SEEN, function() local q = game.entity(id) if q then game.sound(w.c.sound, q.pos, w.c.volume) end end) end
+    end
+end
+game.on("tick", function(dt)
+    for id, s in sliding do
+        s.t += dt
+        if not game.entity(id) then sliding[id] = nil
+        elseif s.t >= s.seconds then
+            sliding[id] = nil
+            game.move(id, s.to)
+            if s.done then s.done() end
+        elseif s.t > 0 then
+            local k = s.t / s.seconds
+            local up = math.sin(k * math.pi) * s.hop
+            k = k * k * (3 - 2 * k)
+            game.move(id, {s.from.x + (s.to.x - s.from.x) * k, s.from.y + (s.to.y - s.from.y) * k + up, s.from.z + (s.to.z - s.from.z) * k})
+        end
+    end
+    for id, t in turning do
+        local e = game.entity(id)
+        if not e or game.walking(id) then turning[id] = nil
+        else
+            local left = (t.yaw - e.yaw + 180) % 360 - 180
+            local step = math.clamp(left * 0.22, -11, 11)
+            if math.abs(left) < 0.8 then step = left turning[id] = nil
+            elseif math.abs(step) < 0.6 then step = left > 0 and 0.6 or -0.6 end
+            game.move(id, e.pos, e.yaw + step)
+            if not turning[id] and t.done then t.done() end
+        end
+    end
+    for id, w in walkers do footfall(id, w, dt) end
+end)
 -- the nearest player who can fight
 function U.nearest(pos, range)
     local best, bd

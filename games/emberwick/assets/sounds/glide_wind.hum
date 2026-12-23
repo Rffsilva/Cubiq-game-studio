@@ -1,0 +1,32 @@
+// Emberwick: glide_wind. Air under an open coat: a steady soft rush, and the cloth moving in it.
+meant soft wind rush ambience
+length 6
+loop
+gain -14
+voice rush
+  noise 1 color=pink hp=220 lp=2200
+  amp 0.8 1 1 0.8
+  level 17
+voice lean
+  noise 1 color=white
+  filter bp cut=640 res=0.3 env=0.6 a=0.9 d=1.1
+  amp 0.8 1.2 0 0.7
+  level 11
+voice cloth
+  noise 1 color=pink hp=300 lp=1500
+  amp 0.05 0.09 0 0.06
+  level 11
+at 0 rush x 6 0.8
+at 0.300 lean x 2 0.8
+at 2.400 lean x 2 1.0
+at 4.200 lean x 1.8 0.7
+at 0.40 cloth x 0.12 0.5
+at 0.62 cloth x 0.12 0.35
+at 1.30 cloth x 0.12 0.6
+at 2.10 cloth x 0.12 0.4
+at 2.28 cloth x 0.12 0.55
+at 3.20 cloth x 0.12 0.45
+at 3.90 cloth x 0.12 0.6
+at 4.10 cloth x 0.12 0.35
+at 5.00 cloth x 0.12 0.5
+at 5.30 cloth x 0.12 0.4

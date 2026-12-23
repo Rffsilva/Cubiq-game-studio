@@ -25,7 +25,20 @@ local function lantern(p, flame)
 end
 local function camera(p, tilt) game.set_camera({view = "third", distance = 4.2, height = 0.5, side = 0.45, fov = 80, tilt = tilt or 0}, p) end
 H.camera = camera
-function H.shake(p, tilt) camera(p, tilt) game.after(0.09, function() if game.entity(p) then camera(p, -tilt * 0.5) end end) game.after(0.18, function() if game.entity(p) then camera(p, 0) end end) end
+-- a hit pushes the camera over like a door on a spring: it swings back by itself, and two hits add up
+function H.shake(p, k)
+    local h = H.list[p]
+    if h then h.sway, h.sway_v = h.sway or 0, math.clamp((h.sway_v or 0) + k * 9, -42, 42) end
+end
+local function sway(p, h, dt)
+    if not h.sway then return end
+    for _ = 1, 2 do
+        h.sway_v += (-420 * h.sway - 15 * h.sway_v) * dt / 2
+        h.sway += h.sway_v * dt / 2
+    end
+    if math.abs(h.sway) < 0.04 and math.abs(h.sway_v) < 1.5 then h.sway, h.sway_v = nil, nil end
+    camera(p, h.sway or 0)
+end
 
 function H.slots(p)
     local h = H.list[p]
@@ -81,6 +94,11 @@ function H.menu(p, what)
 end
 
 -- ------------------------------------------------------------------ getting hurt
+-- pushed by a boss: whoever is gliding glides on once the push is over
+function H.push(p, m)
+    U.push(p, m)
+    if H.list[p] then H.list[p].regain = U.now() + m.seconds end
+end
 function H.hurt(p, amount, by, how)
     local h, e = H.list[p], game.entity(p)
     if not h or not e or e.props.dead or S.busy or S.paused or U.now() < (h.safe or 0) then return false end
@@ -98,6 +116,7 @@ function H.hurt(p, amount, by, how)
         if how.from and how.shove then
             local x, z = U.unit(how.from, e.pos)
             U.push(p, {velocity = {x = x * how.shove, y = 0, z = z * how.shove}, seconds = 0.2}) h.gliding = nil
+            h.shoved = U.now() + 0.2
         end
     end
     return true
@@ -109,6 +128,7 @@ kit.on("death", function(p)
     U.act(p, "dead")
     h.gliding = nil
     game.set_motion(p, nil)
+    game.sound_to(p, "dark_closes", 0.6)
     U.banner("The dark closes in", "...but a lamp is still burning for you", 3)
     H.deaths = (H.deaths or 0) + 1
     if H.on_death then H.on_death(p) end
@@ -117,6 +137,7 @@ kit.on("respawn", function(p)
     local h = H.list[p]
     if not h then return end
     U.rest(p)
+    game.sound_to(p, "checkpoint", 0.45)
     h.fuel, h.busy, h.wet = H.max_fuel(), 0, 0
     h.dry = game.entity(p).pos
     h.safe = U.now() + 2
@@ -347,7 +368,12 @@ local function dodge(p)
 end
 function H.eat(p)
     local e = game.entity(p)
-    if S.buns < 1 or e.props.dead or health.get(p) >= health.max(p) then return end
+    if S.bun_max < 1 or e.props.dead then return end
+    if S.buns < 1 or health.get(p) >= health.max(p) then
+        U.note(p, S.buns < 1 and "No buns left. A lamp fills the bag again." or "You are not hurt. The bun keeps.", 2)
+        game.sound_to(p, "low_health", 0.25)
+        return
+    end
     S.buns -= 1
     health.heal(p, 50)
     S.save()
@@ -374,10 +400,16 @@ game.on("action", function(p, which, dir, eye)
 end)
 
 -- ------------------------------------------------------------------ every tick
-local function in_updraft(pos)
+-- the rising wind at a place: the one that goes highest, where two meet. `on` carries already:
+-- it holds on a little past its edge and its top, so that nobody drops in and out of it
+local function in_updraft(pos, on)
+    local best
     for _, u in H.updrafts do
-        if pos.y < u.top and pos.y > u.pos.y - 2 and (pos.x - u.pos.x) ^ 2 + (pos.z - u.pos.z) ^ 2 < (u.radius + 0.5) ^ 2 then return u end
+        local flat = (pos.x - u.pos.x) ^ 2 + (pos.z - u.pos.z) ^ 2
+        if pos.y < u.top and pos.y > u.pos.y - 2 and flat < (u.radius + 0.5) ^ 2 and (not best or u.top > best.top) then best = u end
     end
+    if not best and on and pos.y < on.top + 0.8 and (pos.x - on.pos.x) ^ 2 + (pos.z - on.pos.z) ^ 2 < (on.radius + 0.9) ^ 2 then best = on end
+    return best
 end
 local n = 0
 game.on("tick", function(dt)
@@ -399,22 +431,38 @@ game.on("tick", function(dt)
     end
     for p, h in H.list do
         local e, m = game.entity(p), game.motion(p)
+        if e then sway(p, h, dt) end
+        if (h.gliding ~= nil) ~= (h.airy == true) then      -- the air under the coat, for as long as it carries
+            h.airy = h.gliding ~= nil
+            game.loop_to(p, "glide", h.airy and "glide_wind" or nil, {volume = 0.5, fade = h.airy and 0.5 or 0.35})
+        end
         if e and m and not e.props.dead then
             local now = U.now()
             -- gliding
             if m.on_ground then h.air = 0 h.hopped = nil else h.air += dt end
             local want = S.flames.gale and h.air > 0.22 and game.held(p, "jump") and not m.in_water and not S.busy
             if want and (m.velocity.y < 0.5 or h.gliding) then
-                local up = in_updraft(e.pos)
+                local up = in_updraft(e.pos, h.gliding == "up" and h.draft)
                 local mode = up and "up" or "glide"
-                if h.gliding ~= mode then
+                local again = h.regain and now >= h.regain
+                if h.gliding ~= mode or up ~= h.draft or again then      -- also from one rising wind into the next, and after a push
+                    h.draft, h.regain = up, nil
+                    if again and h.gliding then U.act(p, "glide") end
                     if not h.gliding then U.act(p, "glide") game.sound("glide", e.pos, 0.7) end
                     h.gliding = mode
-                    if up then game.set_motion(p, {gravity = 0, drag = 0.4, velocity = {x = 0, y = 7.5, z = 0}}) game.sound("gust", e.pos, 0.6)
+                    if up then
+                        h.lift = 7.5
+                        game.set_motion(p, {gravity = 0, drag = 0.4, velocity = {x = 0, y = h.lift, z = 0}})
+                        if now > (h.gust_at or 0) then game.sound("gust", e.pos, 0.6) end
+                        h.gust_at = now + 3
                     else game.set_motion(p, {mode = "glide", sink = 2.0}) end
                 end
-                if up and n % 2 == 0 and e.pos.y > up.top - 3 then     -- slower towards the top, or it throws you a floor too high
-                    game.set_motion(p, {gravity = 0, drag = 0.4, velocity = {x = 0, y = math.max(1.2, (up.top - e.pos.y) * 2.5), z = 0}})
+                if up and n % 2 == 0 and e.pos.y > up.top - 3 then     -- slower towards the top, and there it holds you
+                    local lift = math.clamp((up.top - e.pos.y) * 2.5, -2, 7.5)
+                    if math.abs(lift - h.lift) > 0.12 then
+                        h.lift = lift
+                        game.set_motion(p, {gravity = 0, drag = 0.4, velocity = {x = 0, y = lift, z = 0}})
+                    end
                 end
             elseif h.gliding then
                 h.gliding = nil
@@ -423,7 +471,7 @@ game.on("tick", function(dt)
             end
             if n % 3 == 0 then
                 -- the black water
-                if m.in_water then
+                if m.in_water and not S.paused then
                     h.wet += 0.1
                     if now > (h.wet_at or 0) then
                         h.wet_at = now + 0.5
@@ -439,7 +487,7 @@ game.on("tick", function(dt)
                         game.move(p, U.up(h.dry, 0.1))
                         U.note(p, "Washed back to dry ground.", 3)
                     end
-                else
+                elseif not m.in_water then
                     h.wet = 0
                     if m.on_ground and now - h.dry_t > 0.8 and not Ice.is_ice(e.pos) then
                         h.dry_t = now

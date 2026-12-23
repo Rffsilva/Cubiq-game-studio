@@ -60,22 +60,20 @@ local function socket_flames(from)
             local id = game.spawn{kind = "gate_flame", name = "the " .. q.name .. " flame in the gate", pos = from or {q.pos[1], q.pos[2] - 0.4, q.pos[3] + 0.4}, model = "flame_" .. q.name}
             game.light(id, 7, {color = U.COLOR[q.name], strength = 1.3, flicker = 0.3, height = 0.4})
             if from then
-                for i = 1, 30 do game.after(0.3 + i / 20, function() if game.entity(id) then local k = i / 30 local h = math.sin(k * math.pi) * 1.5
-                    game.move(id, {from.x + (q.pos[1] - from.x) * k, from.y + (q.pos[2] - 0.4 - from.y) * k + h, from.z + (q.pos[3] + 0.4 - from.z) * k}) end end) end
+                U.slide(id, {q.pos[1], q.pos[2] - 0.4, q.pos[3] + 0.4}, 1.5, {wait = 0.3, hop = 1.5})
             end
         end
     end
 end
 local function open_gate()
     game.sound("door_open", {0, 8, -77}, 1)
-    for i = 1, 60 do
-        game.after(i / 20, function() for _, id in gate.ids do if game.entity(id) then if i == 60 then game.remove(id) else game.move(id, {0, 6 + 4.6 * i / 60, -76.95}) end end end end)
-    end
+    for _, id in gate.ids do U.slide(id, {0, 10.6, -76.95}, 3, {done = function() game.remove(id) end}) end
 end
 local function use_gate(p)
     if S.is("q_gate") then return end
     if S.count_flames() < 3 then
         U.note(p, "Three cold sockets. " .. (3 - S.count_flames()) .. " of the flames " .. (S.count_flames() == 2 and "is" or "are") .. " still out there.", 4)
+        game.sound_to(p, "low_health", 0.4)
         return
     end
     S.flag("gate")
@@ -121,17 +119,19 @@ T.on_talk = function(p, who, id)
         if S.is("cat_home") then U.note(p, "Soot allows it. Once.", 3)
         elseif game.data(p, "quest_cat") then
             S.flag("cat_found")
+            game.sound("cat_purr", game.entity(id).pos, 0.5)
             game.remove(id)
             U.note(p, "Soot climbs inside your coat and is asleep at once.", 4)
         else U.note(p, "A black cat. It looks at you as if you were late.", 3) end
         return
     end
-    U.face(id, game.entity(p).pos)
+    U.look(id, game.entity(p).pos)
     T.talking(who, true)
     game.sound_to(p, "ui_ok", 0.5)
     game.talk(p, who, START[who](p))
 end
 game.on("choice", function(p, dialogue, node, index)
+    game.sound_to(p, "ui_move", 0.4)
     if dialogue == "hob" then
         for i, cost in {60, 140} do
             if game.data(p, "buy_pole" .. i) then
@@ -141,7 +141,7 @@ game.on("choice", function(p, dialogue, node, index)
                     S.pole = i
                     S.save()
                     H.refresh_all()
-                    game.sound("hit_gloom", game.entity(p).pos, 1)
+                    game.sound("anvil", game.entity(p).pos, 0.8)
                     U.banner(i == 1 and "The pole is shod in iron" or "The pole is shod in lamp steel", "Your blows land harder.", 4)
                 end
             end
@@ -150,8 +150,6 @@ game.on("choice", function(p, dialogue, node, index)
 end)
 game.on("talk_end", function(p, who)
     T.talking(who, false)
-    local n = T.people[who]
-    if n and game.entity(n.id) and who ~= "maren" then game.after(1.5, function() if game.entity(n.id) then game.move(n.id, n.q.pos, n.yaw) end end) end
     if who == "bram" then S.flag("bram") end
     if who == "etta" and S.bun_max == 0 then
         S.bun_max, S.buns = 3, 3

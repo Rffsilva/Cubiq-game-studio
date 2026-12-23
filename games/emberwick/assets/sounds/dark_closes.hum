@@ -1,0 +1,15 @@
+// Emberwick: dark_closes. The light goes out: one long breath down into the dark.
+meant dark breath falling whoosh
+length 2.4
+gain -9
+voice breath
+  noise 1 color=pink hp=70 lp=1800
+  filter bp cut=900 res=0.25 env=-1.6 d=1.5
+  amp 0.12 1.9 0 0.4
+  level 20
+voice low
+  noise 1 color=brown hp=48 lp=200
+  amp 0.25 1.6 0 0.4
+  level 17
+at 0.000 breath x 1.9 1.00
+at 0.050 low x 1.7 0.90

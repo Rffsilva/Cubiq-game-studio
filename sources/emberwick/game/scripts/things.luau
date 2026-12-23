@@ -105,6 +105,11 @@ game.every(0.1, function()     -- the trails: only those near a player are in th
 end)
 
 -- ------------------------------------------------------------------ lamps
+local loops = {}      -- what can be heard near a place: {slot, at, l = {sound, volume}, r}
+local function crackle(name, pos, volume, r)      -- a small fire
+    for _, s in loops do if s.slot == name then return end end
+    table.insert(loops, {slot = name, at = pos, l = {"fire", volume}, r = r})
+end
 local lamps = {}
 local function glow(pos, y, r) game.fill({pos.x, pos.y + y, pos.z}, r, "lamp_glow") end
 local function stand_lamp(q)
@@ -113,6 +118,7 @@ local function stand_lamp(q)
     local lit = S.lamps[q.name]
     l.id = game.spawn{kind = lit and "lamp_lit" or "lamp", name = q.name, pos = q.pos, yaw = q.yaw or 0, model = lit and "lamp_post_lit" or "lamp_post", script = "thing", size = {0.5, 2.6, 0.5}, props = {what = lit and "a burning lamp: rest here" or "a dark lamp: light it"}}
     if lit then U.shine(q.name, {l.pos.x, l.pos.y + T.LAMP_AT[2] - 0.1, l.pos.z}, 13, {color = "#ffb765", strength = 1.5, flicker = 0.15}) end
+    if lit then crackle("lamp_" .. q.name, U.up(l.pos, 2), 0.14, 7) end
     if lit and not l.glow then l.glow = true local x, z = U.turned(q.yaw or 0, T.LAMP_AT[1], 0) glow({x = l.pos.x + x, y = l.pos.y, z = l.pos.z + z}, T.LAMP_AT[2], 0.16) end
 end
 T.LAMP_AT = {0, 2.12}
@@ -171,6 +177,7 @@ local function stand_brazier(b)
     local lit = S.done["b_" .. b.q.name]
     b.id = game.spawn{kind = lit and "brazier_lit" or "brazier", name = b.q.name, pos = b.q.pos, model = lit and "brazier_lit" or "brazier", props = {what = lit and "burning" or "cold: needs a bolt of fire"}}
     if lit then U.shine(b.q.name, U.up(U.v(b.q.pos), 1.3), 10, {color = "#ff9a4a", strength = 1.4, flicker = 0.4}) end
+    if lit then crackle("brazier_" .. b.q.name, U.up(U.v(b.q.pos), 1), 0.28, 10) end
     if lit and not b.glow then b.glow = true glow(U.v(b.q.pos), 0.95, 0.2) end
     H.targets[b.q.name] = not lit and U.up(U.v(b.q.pos), 0.9) or nil
 end
@@ -180,15 +187,7 @@ local function open_door(d, quick)
     local tall = d.size[2]
     if quick then for _, id in d.ids do if game.entity(id) then game.remove(id) end end return end
     game.sound("door_open", from, 1)
-    for i = 1, 45 do
-        game.after(i / 20, function()
-            for _, id in d.ids do
-                if game.entity(id) then
-                    if i == 45 then game.remove(id) else game.move(id, {from.x, from.y + tall * i / 45, from.z}) end
-                end
-            end
-        end)
-    end
+    for _, id in d.ids do U.slide(id, U.up(from, tall), 2.25, {done = function() game.remove(id) end}) end
 end
 function T.open_group(group, quick)
     S.set("d_" .. group)
@@ -203,6 +202,7 @@ local function light_brazier(b)
     for _, o in braziers do if o.q.group == b.q.group then all += 1 if S.done["b_" .. o.q.name] then lit += 1 end end end
     U.note(nil, lit < all and ("A brazier catches. " .. lit .. " of " .. all .. ".") or "All of them burn. Something heavy moves.", 3)
     if lit == all and b.q.group then
+        S.set("d_" .. b.q.group)      -- at once: the game may be closed before the door moves
         game.after(0.7, function() T.open_group(b.q.group) if T.on_group[b.q.group] then T.on_group[b.q.group]() end end)
     end
 end
@@ -286,19 +286,64 @@ function T.usable(id, fn) uses[id] = fn end
 local HINT = {lamp = "Light the lamp", lamp_lit = "Rest at the lamp", chest = "Open", sign = "Read", npc = "Talk", flame = "Take the flame", gate = "Place the flames", great_lamp = "Light the great lamp", cat = "Pick up Soot"}
 local people = {}
 T.people = people
+function T.idle(n)       -- back to what they do all day
+    n.since = n.c.work and U.now()
+    game.play(n.id, n.c.idle)
+end
+Look.changed = function() for _, n in people do if n.since then T.idle(n) end end end      -- the hammer and its sound start again together
 function T.person(q)
     local c = C.people[q.who]
     local id = game.spawn{kind = q.who == "soot" and "cat" or "npc", name = c.name, pos = q.pos, yaw = q.yaw or 0, rig = Look.rig(c.rig), script = "thing"}
     people[q.who] = {id = id, q = q, c = c, yaw = q.yaw or 0}
-    if c.idle then game.play(id, c.idle) end
+    T.idle(people[q.who])
     uses[id] = function(p) if T.on_talk then T.on_talk(p, q.who, id) end end
     return id
 end
 function T.talking(who, on)
     local n = people[who]
     if not n or not game.entity(n.id) then return end
-    if on then if n.c.idle ~= "sit" then game.play(n.id, "talk") end else game.play(n.id, n.c.idle) end
+    n.talks, n.since = on, nil
+    if on then if n.c.idle ~= "sit" then U.act(n.id, "talk") end return end
+    if n.c.work then game.play(n.id, nil) else T.idle(n) end
+    game.after(n.c.work and 0.4 or 1.5, function()       -- and turned back to where they were
+        if n.talks or not game.entity(n.id) then return end
+        U.turn(n.id, n.yaw, n.c.work and function() if not n.talks then T.idle(n) end end)
+    end)
 end
+-- work that can be heard: Hob's hammer rings when it is seen to land
+game.on("tick", function(dt)
+    for _, n in people do
+        if n.since then
+            local w, t = n.c.work, U.now() - n.since - U.SEEN
+            for _, hit in w.hits do
+                local past = (t - hit[1]) % w.len
+                if t > 0 and past < dt - 1e-4 and U.nearest(U.v(n.q.pos), 30) then
+                    local at = U.front(game.entity(n.id), w.ahead, 0, w.up)
+                    game.sound(w.sound, at, 0.8 * hit[2])
+                    if hit[2] > 0.6 then game.effect(w.spark, at) end
+                end
+            end
+        end
+    end
+end)
+-- Pip waves at whoever comes by; Soot purrs for whoever sits near
+game.every(0.5, function()
+    if S.busy or not S.started then return end
+    local n = people.pip
+    local e = n and not n.talks and game.entity(n.id)
+    local p, far = nil, nil
+    if e then p, far = U.nearest(e.pos, 9) end
+    if p and far > 2.5 and U.now() > (n.wave_at or 0) then
+        U.turn(n.id, U.yaw_to(e.pos, game.entity(p).pos), function() if not n.talks then U.act(n.id, "wave", 1.0) end end)
+        game.after(3.5, function() if not n.talks and game.entity(n.id) then U.turn(n.id, n.yaw) end end)
+    end
+    if p then n.wave_at = U.now() + 40 end
+    local cat = people.soot and game.entity(people.soot.id)
+    if cat and U.nearest(cat.pos, 3.2) and U.now() > (people.soot.purr_at or 0) then
+        people.soot.purr_at = U.now() + U.rand(7, 13)
+        game.sound("cat_purr", cat.pos, 0.35)
+    end
+end)
 
 -- ------------------------------------------------------------------ groups of creatures
 local groups = {}
@@ -354,7 +399,6 @@ function T.reset_groups() for name, g in groups do if g.on and not S.done["e_" .
 
 -- ------------------------------------------------------------------ falling, sounds, hints
 local LOOPS = {water = {"sea", 0.5}, sea = {"sea", 0.6}, wind = {"wind", 0.5}, fire = {"fire", 0.6}, drips = {"drips", 0.7}, creak = {"tower_creak", 0.5}, tower_creak = {"tower_creak", 0.6}}
-local loops = {}
 for i, q in each("sound") do if LOOPS[q.what] then table.insert(loops, {slot = "air" .. i, at = U.v(q.pos), l = LOOPS[q.what], r = (q.radius or 15) + 12}) end end
 game.every(1, function()      -- only the ones somebody can hear
     for _, s in loops do
@@ -380,6 +424,7 @@ game.every(0.2, function()
                     game.set_motion(p, nil)
                     game.move(p, U.up(U.v(q.to), 0.1))
                     game.damage(p, 8)
+                    game.sound("dodge", U.v(q.to), 0.8)
                     U.note(p, "A warm hand catches your collar.", 2.5)
                     break
                 end
@@ -399,6 +444,13 @@ game.every(0.2, function()
 end)
 
 -- ------------------------------------------------------------------ everything in its place
+local function all_lit(group)
+    local any = false
+    for _, b in braziers do
+        if group and b.q.group == group then any = true if not S.done["b_" .. b.q.name] then return false end end
+    end
+    return any
+end
 function T.build()
     for _, q in each("lamp") do lamps[q.name] = {pos = U.v(q.pos), q = q} stand_lamp(q) end
     for _, q in each("chest") do
@@ -419,7 +471,7 @@ function T.build()
             local along_x = (q.yaw or 0) % 180 == 90
             local d = {q = q, size = {w, h}, ids = {}}
             table.insert(doors, d)
-            if S.done["d_" .. (q.group or q.name)] then d.open = true
+            if S.done["d_" .. (q.group or q.name)] or all_lit(q.group) then d.open = true
             else
                 d.ids[1] = game.spawn{kind = "platform", name = q.name, pos = q.pos, size = along_x and {w + 0.3, h + 0.2, 0.4} or {0.4, h + 0.2, w + 0.3}}
                 d.ids[2] = game.spawn{kind = "door", name = q.name .. " (shut)", pos = q.pos, yaw = along_x and 90 or 0, model = "door_oak", scale = math.max(w / 2.0, h / 3.0)}

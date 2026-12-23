@@ -1,8 +1,57 @@
 {
+ "anvil": {
+  "file_s": 1.4,
+  "loudest": -18.1,
+  "loudness": -23.6,
+  "problems": [],
+  "score": 10.0
+ },
+ "anvil_1": {
+  "file_s": 1.4,
+  "loudest": -19.0,
+  "loudness": -23.8,
+  "problems": [],
+  "score": 10.0
+ },
+ "anvil_2": {
+  "file_s": 1.4,
+  "loudest": -16.2,
+  "loudness": -21.7,
+  "problems": [],
+  "score": 10.0
+ },
+ "anvil_3": {
+  "file_s": 1.4,
+  "loudest": -20.1,
+  "loudness": -24.7,
+  "problems": [],
+  "score": 10.0
+ },
  "bell_slam": {
   "file_s": 1.9,
   "loudest": -16.3,
   "loudness": -21.4,
+  "problems": [],
+  "score": 10.0
+ },
+ "bell_step": {
+  "file_s": 0.6,
+  "loudest": -20.1,
+  "loudness": -20.1,
+  "problems": [],
+  "score": 10.0
+ },
+ "bell_step_1": {
+  "file_s": 0.6,
+  "loudest": -20.2,
+  "loudness": -20.2,
+  "problems": [],
+  "score": 10.0
+ },
+ "bell_step_2": {
+  "file_s": 0.6,
+  "loudest": -19.9,
+  "loudness": -19.9,
   "problems": [],
   "score": 10.0
  },
@@ -16,6 +65,20 @@
  "black_water": {
   "file_s": 2.0,
   "loudest": -14.0,
+  "loudness": -19.2,
+  "problems": [],
+  "score": 10.0
+ },
+ "black_water_1": {
+  "file_s": 2.0,
+  "loudest": -14.3,
+  "loudness": -19.6,
+  "problems": [],
+  "score": 10.0
+ },
+ "black_water_2": {
+  "file_s": 2.0,
+  "loudest": -13.9,
   "loudness": -19.2,
   "problems": [],
   "score": 10.0
@@ -62,6 +125,15 @@
   "problems": [],
   "score": 9.9
  },
+ "cat_purr": {
+  "file_s": 3.2,
+  "loudest": -15.8,
+  "loudness": -18.9,
+  "problems": [
+   "warn plain"
+  ],
+  "score": 7.8
+ },
  "checkpoint": {
   "file_s": 2.3,
   "loudest": -16.0,
@@ -97,10 +169,72 @@
   "problems": [],
   "score": 10.0
  },
+ "cinder_step_1": {
+  "file_s": 0.7,
+  "loudest": -18.3,
+  "loudness": -20.9,
+  "problems": [],
+  "score": 10.0
+ },
+ "cinder_step_2": {
+  "file_s": 0.7,
+  "loudest": -18.1,
+  "loudness": -20.7,
+  "problems": [],
+  "score": 10.0
+ },
+ "claw": {
+  "file_s": 0.4,
+  "loudest": -24.6,
+  "loudness": -24.6,
+  "problems": [
+   "warn too_quiet"
+  ],
+  "score": 8.7
+ },
+ "claw_1": {
+  "file_s": 0.4,
+  "loudest": -25.5,
+  "loudness": -25.5,
+  "problems": [
+   "warn too_quiet"
+  ],
+  "score": 8.7
+ },
+ "claw_2": {
+  "file_s": 0.4,
+  "loudest": -23.7,
+  "loudness": -23.7,
+  "problems": [
+   "warn too_quiet"
+  ],
+  "score": 8.7
+ },
+ "dark_closes": {
+  "file_s": 2.4,
+  "loudest": -12.5,
+  "loudness": -16.1,
+  "problems": [],
+  "score": 10.0
+ },
  "dodge": {
   "file_s": 0.46,
   "loudest": -17.1,
   "loudness": -17.9,
+  "problems": [],
+  "score": 10.0
+ },
+ "dodge_1": {
+  "file_s": 0.46,
+  "loudest": -17.5,
+  "loudness": -18.5,
+  "problems": [],
+  "score": 10.0
+ },
+ "dodge_2": {
+  "file_s": 0.46,
+  "loudest": -18.6,
+  "loudness": -19.3,
   "problems": [],
   "score": 10.0
  },
@@ -148,10 +282,38 @@
   "problems": [],
   "score": 10.0
  },
+ "glide_wind": {
+  "file_s": 6.0,
+  "loudest": -17.4,
+  "loudness": -18.5,
+  "problems": [],
+  "score": 10.0
+ },
  "glimmer": {
   "file_s": 0.65,
   "loudest": -17.5,
   "loudness": -20.3,
+  "problems": [],
+  "score": 10.0
+ },
+ "glimmer_1": {
+  "file_s": 0.65,
+  "loudest": -16.9,
+  "loudness": -19.2,
+  "problems": [],
+  "score": 10.0
+ },
+ "glimmer_2": {
+  "file_s": 0.65,
+  "loudest": -18.7,
+  "loudness": -21.9,
+  "problems": [],
+  "score": 10.0
+ },
+ "glimmer_3": {
+  "file_s": 0.65,
+  "loudest": -16.7,
+  "loudness": -19.1,
   "problems": [],
   "score": 10.0
  },
@@ -162,9 +324,41 @@
   "problems": [],
   "score": 10.0
  },
+ "gloomling_die_1": {
+  "file_s": 1.15,
+  "loudest": -16.3,
+  "loudness": -19.0,
+  "problems": [
+   "bad doesnt_fit"
+  ],
+  "score": 5.5
+ },
+ "gloomling_die_2": {
+  "file_s": 1.15,
+  "loudest": -16.0,
+  "loudness": -18.3,
+  "problems": [],
+  "score": 10.0
+ },
  "gloomling_voice": {
   "file_s": 0.62,
   "loudest": -15.5,
+  "loudness": -17.4,
+  "problems": [],
+  "score": 10.0
+ },
+ "gloomling_voice_1": {
+  "file_s": 0.62,
+  "loudest": -16.5,
+  "loudness": -18.4,
+  "problems": [
+   "bad doesnt_fit"
+  ],
+  "score": 5.5
+ },
+ "gloomling_voice_2": {
+  "file_s": 0.62,
+  "loudest": -15.7,
   "loudness": -17.4,
   "problems": [],
   "score": 10.0
@@ -190,6 +384,64 @@
   "problems": [],
   "score": 10.0
  },
+ "hit_gloom_1": {
+  "file_s": 0.5,
+  "loudest": -18.8,
+  "loudness": -21.5,
+  "problems": [],
+  "score": 10.0
+ },
+ "hit_gloom_2": {
+  "file_s": 0.5,
+  "loudest": -18.0,
+  "loudness": -20.7,
+  "problems": [
+   "warn squashed"
+  ],
+  "score": 9.3
+ },
+ "hit_iron": {
+  "file_s": 0.6,
+  "loudest": -19.5,
+  "loudness": -19.5,
+  "problems": [],
+  "score": 10.0
+ },
+ "hit_iron_1": {
+  "file_s": 0.6,
+  "loudest": -19.3,
+  "loudness": -19.3,
+  "problems": [],
+  "score": 10.0
+ },
+ "hit_iron_2": {
+  "file_s": 0.6,
+  "loudest": -19.3,
+  "loudness": -19.3,
+  "problems": [],
+  "score": 10.0
+ },
+ "hit_rock": {
+  "file_s": 0.4,
+  "loudest": -17.3,
+  "loudness": -17.3,
+  "problems": [],
+  "score": 10.0
+ },
+ "hit_rock_1": {
+  "file_s": 0.4,
+  "loudest": -17.3,
+  "loudness": -17.3,
+  "problems": [],
+  "score": 10.0
+ },
+ "hit_rock_2": {
+  "file_s": 0.4,
+  "loudest": -17.3,
+  "loudness": -17.3,
+  "problems": [],
+  "score": 10.0
+ },
  "hurt_wick": {
   "file_s": 0.5,
   "loudest": -16.1,
@@ -197,7 +449,39 @@
   "problems": [],
   "score": 10.0
  },
+ "hurt_wick_1": {
+  "file_s": 0.5,
+  "loudest": -16.1,
+  "loudness": -17.3,
+  "problems": [
+   "warn squashed"
+  ],
+  "score": 9.3
+ },
+ "hurt_wick_2": {
+  "file_s": 0.5,
+  "loudest": -16.0,
+  "loudness": -17.3,
+  "problems": [
+   "warn squashed"
+  ],
+  "score": 9.3
+ },
  "husk_groan": {
+  "file_s": 2.1,
+  "loudest": -15.5,
+  "loudness": -17.7,
+  "problems": [],
+  "score": 10.0
+ },
+ "husk_groan_1": {
+  "file_s": 2.1,
+  "loudest": -15.5,
+  "loudness": -17.7,
+  "problems": [],
+  "score": 10.0
+ },
+ "husk_groan_2": {
   "file_s": 2.1,
   "loudest": -15.5,
   "loudness": -17.7,
@@ -208,6 +492,29 @@
   "file_s": 1.1,
   "loudest": -17.7,
   "loudness": -21.1,
+  "problems": [],
+  "score": 10.0
+ },
+ "husk_step": {
+  "file_s": 0.4,
+  "loudest": -20.8,
+  "loudness": -20.8,
+  "problems": [],
+  "score": 10.0
+ },
+ "husk_step_1": {
+  "file_s": 0.4,
+  "loudest": -21.1,
+  "loudness": -21.1,
+  "problems": [
+   "warn too_quiet"
+  ],
+  "score": 8.7
+ },
+ "husk_step_2": {
+  "file_s": 0.4,
+  "loudest": -20.4,
+  "loudness": -20.4,
   "problems": [],
   "score": 10.0
  },
@@ -452,6 +759,13 @@
   "problems": [],
   "score": 10.0
  },
+ "moth_hover": {
+  "file_s": 2.4,
+  "loudest": -16.3,
+  "loudness": -17.0,
+  "problems": [],
+  "score": 10.0
+ },
  "moth_shriek": {
   "file_s": 2.2,
   "loudest": -12.2,
@@ -466,6 +780,20 @@
   "problems": [],
   "score": 10.0
  },
+ "moth_wing_1": {
+  "file_s": 0.7,
+  "loudest": -18.6,
+  "loudness": -20.0,
+  "problems": [],
+  "score": 10.0
+ },
+ "moth_wing_2": {
+  "file_s": 0.7,
+  "loudest": -18.3,
+  "loudness": -20.2,
+  "problems": [],
+  "score": 10.0
+ },
  "page_found": {
   "file_s": 1.5,
   "loudest": -16.0,
@@ -477,6 +805,20 @@
   "file_s": 3.2,
   "loudest": -15.5,
   "loudness": -18.5,
+  "problems": [],
+  "score": 10.0
+ },
+ "rise": {
+  "file_s": 1.6,
+  "loudest": -13.6,
+  "loudness": -16.3,
+  "problems": [],
+  "score": 10.0
+ },
+ "rise_1": {
+  "file_s": 1.6,
+  "loudest": -13.5,
+  "loudness": -16.2,
   "problems": [],
   "score": 10.0
  },
@@ -552,6 +894,24 @@
   "problems": [],
   "score": 10.0
  },
+ "vane_flap_1": {
+  "file_s": 0.95,
+  "loudest": -15.8,
+  "loudness": -17.2,
+  "problems": [
+   "warn squashed"
+  ],
+  "score": 9.3
+ },
+ "vane_flap_2": {
+  "file_s": 0.95,
+  "loudest": -15.5,
+  "loudness": -16.8,
+  "problems": [
+   "warn squashed"
+  ],
+  "score": 9.3
+ },
  "vane_screech": {
   "file_s": 1.7,
   "loudest": -14.0,
@@ -563,6 +923,20 @@
   "file_s": 1.0,
   "loudest": -19.9,
   "loudness": -22.5,
+  "problems": [],
+  "score": 10.0
+ },
+ "vane_stomp_1": {
+  "file_s": 1.0,
+  "loudest": -20.1,
+  "loudness": -22.8,
+  "problems": [],
+  "score": 10.0
+ },
+ "vane_stomp_2": {
+  "file_s": 1.0,
+  "loudest": -20.2,
+  "loudness": -22.8,
   "problems": [],
   "score": 10.0
  },

@@ -144,7 +144,10 @@ bolt_tide freeze ice_crack bomb_throw boom rock_break gust glide dodge glimmer c
 heart_up page_found ui_ok ui_move door_open gloomling_voice gloomling_die spit husk_groan
 husk_slam bell_toll bell_slam cinder_roar cinder_step cinder_crack vane_screech vane_stomp
 vane_flap moth_wing moth_shriek moth_dust flame_won checkpoint quest_done low_health
-cat_meow black_water. Loops (4 to 12 s): sea wind fire drips tower_creak. Music, seamless
+cat_meow black_water anvil claw rise husk_step bell_step hit_rock hit_iron dark_closes
+cat_purr. Sounds heard often have more takes, `<name>_1`, `<name>_2`...: the engine plays them in
+turn. A sound that belongs to a movement waits `U.SEEN` (0.1 s), as figures are drawn that much
+late. Loops (2 to 12 s): sea wind fire drips tower_creak glide_wind moth_hover. Music, seamless
 loops of 30 s or more where the engine allows, else as long as it does: m_night (title and
 beach: lonely, music-box and low strings), m_village (small, warm, a waltz), m_lowwick (drowned
 bells, slow), m_mine (low pulse, knocks), m_cliffs (open fifths, flute, wind), m_tower (climbing,

@@ -1,0 +1,29 @@
+// Emberwick: hit_rock_1. The pole on a plate of rock: a dry knock, a few crumbs.
+meant pole striking stone
+length 0.4
+envelope hop=2ms   // no tick at the start
+~ -50 -14 -5 -1 0
+gain -8.6
+voice low
+  noise 1 color=brown hp=48 lp=200
+  amp 0.003 0.28 0 0.1
+  level 19
+  drive 0.15
+voice coal
+  noise 1 color=pink hp=300 lp=3500
+  amp 0.003 0.14 0 0.06
+  level 24
+  drive 0.2
+voice bit
+  noise 1 color=pink
+  filter bp cut=1560 res=0.6
+  amp 0.001 0.045 0 0.02
+  level 22
+at 0.000 low x 0.288 0.30
+at 0.000 coal x 0.144 0.90
+at 0.045 bit x 0.038 0.43
+at 0.060 bit x 0.042 0.74
+at 0.111 bit x 0.045 0.47
+at 0.130 bit x 0.041 0.36
+at 0.144 bit x 0.035 0.63
+at 0.140 bit x 0.042 0.54

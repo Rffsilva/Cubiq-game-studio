@@ -1,0 +1,48 @@
+// Emberwick: moth_wing_1. Another take of moth_wing: lower and heavier.
+meant moth wings fluttering soft and low
+length 0.7
+gain -12.6
+voice felt
+  noise 1 color=pink
+  filter bp cut=695 res=0.2 env=0.8 a=0.02 d=0.03
+  amp 0.02 0.035 0 0.02
+  level 18
+voice body
+  noise 1 color=brown hp=48 lp=360
+  amp 0.014 0.04 0 0.02
+  level 17
+  drive 0.15
+voice dust
+  noise 1 color=white hp=2500 lp=7000
+  amp 0.02 0.03 0 0.02
+  level 3
+at 0.000 felt x 0.05 0.48
+at 0.006 body x 0.05 0.55
+at 0.000 dust x 0.05 0.47
+at 0.068 felt x 0.05 0.83
+at 0.072 body x 0.05 0.75
+at 0.067 dust x 0.05 0.71
+at 0.118 felt x 0.05 0.87
+at 0.122 body x 0.05 1.00
+at 0.111 dust x 0.05 0.97
+at 0.187 felt x 0.05 0.84
+at 0.199 body x 0.05 0.94
+at 0.181 dust x 0.05 0.90
+at 0.234 felt x 0.05 1.00
+at 0.233 body x 0.05 0.96
+at 0.241 dust x 0.05 0.99
+at 0.304 felt x 0.05 0.79
+at 0.295 body x 0.05 0.78
+at 0.291 dust x 0.05 0.89
+at 0.364 felt x 0.05 0.66
+at 0.342 body x 0.05 0.62
+at 0.369 dust x 0.05 0.63
+at 0.406 felt x 0.05 0.52
+at 0.400 body x 0.05 0.64
+at 0.408 dust x 0.05 0.59
+at 0.485 felt x 0.05 0.43
+at 0.491 body x 0.05 0.46
+at 0.471 dust x 0.05 0.43
+at 0.557 felt x 0.05 0.30
+at 0.522 body x 0.05 0.32
+at 0.552 dust x 0.05 0.32

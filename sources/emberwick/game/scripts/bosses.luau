@@ -57,9 +57,11 @@ local function open(b, clip, seconds, text)     -- the boss is down and takes ev
     game.label(b.id, "OPEN", {color = "#ffe28a", size = 34, height = b.c.height * 0.75})
     U.note(nil, text, 3)
     game.sound("checkpoint", game.entity(b.id).pos, 0.8)
+    if b.c.hover then game.loop("hover", nil, {fade = 0.4}) end
 end
 local function closed(b)
     b.open = false
+    if b.c.hover then game.loop("hover", b.c.hover, {at = b.id, volume = 0.5, fade = 0.8}) end
     b.state = "chase"
     b.ready = U.now() + 0.8
     game.label(b.id, nil)
@@ -129,7 +131,7 @@ local function coal(b, x, z)
         drop_coal(id)
         local e = B.now == b and game.entity(b.id)
         if not e then return end
-        game.sound("hit_gloom", {x, b.floor + 0.6, z}, 1)
+        game.sound("hit_rock", {x, b.floor + 0.6, z}, 1)
         local from = {x = x, y = b.floor + 1, z = z}
         local to = U.up(e.pos, 2.4)
         local shot = game.shoot{from = from, dir = U.dir(from, to), speed = 20, life = 3, owner = by, radius = 0.5, model = "coal_rock", name = "coal"}
@@ -212,7 +214,7 @@ DEF.vane = {
                 local q = game.entity(p)
                 if q and U.between(e.yaw, U.yaw_to(e.pos, q.pos)) < 45 and U.flat(e.pos, q.pos) > 2 then
                     local x, z = U.unit(e.pos, q.pos)
-                    U.push(p, {velocity = {x = x * 8, y = 0, z = z * 8}, seconds = 0.35})
+                    H.push(p, {velocity = {x = x * 8, y = 0, z = z * 8}, seconds = 0.35})
                     H.hurt(p, 7, b.id, {})
                 end
             end
@@ -343,7 +345,7 @@ DEF.mothking = {
             local x, z = b.q.pos[1] + math.cos(b.around) * 6.5, b.q.pos[3] + math.sin(b.around) * 6.5
             fly_to(b, e, x, b.floor + 3.2 + math.sin(U.now() * 1.3) * 0.6, z, 7)
             local p = U.nearest(e.pos)
-            if p then U.face(b.id, game.entity(p).pos) end
+            if p then U.look(b.id, game.entity(p).pos) end
         end
     end,
     stop = function() for _, m in mirrors do if m.beam then game.unmark(m.beam) m.beam = nil end end end,
@@ -380,6 +382,7 @@ function B.stop(b, keep)
     F.clear("boss")
     U.hittable[b.id] = nil
     H.targets["boss"] = nil
+    if b.c.hover then game.loop("hover", nil, {fade = 0.6}) end
     for _, p in game.players() do game.ui_set(p, "boss", nil) end
     B.now = nil
     L.boss = nil
@@ -411,6 +414,8 @@ function B.start(q, name)
     b.id = game.spawn{kind = "boss", name = c.name, pos = at, yaw = p and U.yaw_to(at, game.entity(p).pos) or 0, rig = Look.rig(c.rig), props = {hp = def.hp, max_hp = def.hp, keep = true}}
     game.set_movement({walk = c.walk, run = c.run, height = math.min(c.height, 3.6), width = c.width, jump = 0, step = 0.6, gravity = 18}, b.id)
     U.wake(b.id)
+    if c.steps then U.steps(b.id, c.steps) end
+    if c.hover then game.loop("hover", c.hover, {at = b.id, volume = 0.5, fade = 0.8}) end
     game.light(b.id, 12, {color = c.glow or "#b4e4da", strength = 0.8, flicker = 0.3, height = c.height * 0.55, ahead = 0.6})
     if def.flies then U.push(b.id, {gravity = 0, velocity = {x = 0, y = -0.8, z = 0}, seconds = 3}) end
     if def.begin then def.begin(b) end
@@ -420,7 +425,7 @@ function B.start(q, name)
         if how == "blast" and b.name == "vane" and not b.open then amount *= 1.6 end
         if how == "tide" and b.name == "cinder" then amount *= 3 end
         local e = game.entity(b.id)
-        if e then game.effect("hit_spark", U.up(e.pos, 1.6)) game.sound("hit_gloom", e.pos, 1) end
+        if e then game.effect("hit_spark", U.up(e.pos, 1.6)) game.sound(c.hit, e.pos, 1) end
         B.wound(b, amount, by)
     end
     local voice = {bellringer = "bell_toll", cinder = "cinder_roar", vane = "vane_screech", mothking = "moth_shriek"}
@@ -503,17 +508,17 @@ game.every(0.1, function()
     end
     b.alone = 0
     if S.paused and b.state == "chase" then if game.walking(b.id) then game.stop(b.id) end return end
+    local now = U.now()
     -- a boss is solid: whoever stands in its body is pushed out of it
     local body = b.c.width * 0.5 + 0.35
     for _, p in game.players() do
         local t = game.entity(p)
         local d = t and not t.props.dead and math.abs(t.pos.y - e.pos.y) < 2 and U.flat(t.pos, e.pos)
-        if d and d < body then
-            local x, z = U.turned(d > 0.1 and U.yaw_to(e.pos, t.pos) or e.yaw, 2 + (body - d) * 5, 0)
-            U.push(p, {velocity = {x = x, y = 0, z = z}, seconds = 0.12})
+        if d and d < body and now > (H.list[p] and H.list[p].shoved or 0) then      -- softly at the edge, harder further in
+            local x, z = U.turned(d > 0.1 and U.yaw_to(e.pos, t.pos) or e.yaw, (body - d) * 9, 0)
+            H.push(p, {velocity = {x = x, y = 0, z = z}, seconds = 0.2})
         end
     end
-    local now = U.now()
     if b.def.think and b.def.think(b, e) then return end
     if b.state == "wake" or b.state == "attack" then if now < b.till then return end
         if b.state == "attack" then b.ready = now + U.rand(b.def.wait[1], b.def.wait[2]) / (b.phase > 1 and 1.35 or 1) end
@@ -540,7 +545,7 @@ game.every(0.1, function()
     if b.def.flies then return end
     if far < b.def.near then
         if game.walking(b.id) then game.stop(b.id) end
-        U.face(b.id, game.entity(target).pos)
+        U.look(b.id, game.entity(target).pos)
     elseif now > (b.step or 0) then b.step = now + 1.1 game.follow(b.id, target, b.def.near * 0.8, {later = true, run = b.phase > 1 or far > 7}) end
 end)
 return B

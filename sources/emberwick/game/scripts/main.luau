@@ -37,7 +37,7 @@ local function begin(p)
     game.ui_set(p, "hud_on", true)
     game.quest_start(p, "main")
     objective(p)
-    if not S.lamps.lamp_beach then U.say(p, "help", "WASD walk    Shift run    Space jump    Left mouse swing    Right mouse fire    Q dodge    E use    I journal", 24) end
+    if not S.lamps.lamp_beach then U.say(p, "help", "WASD walk    Shift run    Space jump    Left mouse swing    Right mouse fire    Q dodge    E use    I journal    Esc menu", 24) end
 end
 game.on("join", function(p, name)
     game.ui(p, "hud")

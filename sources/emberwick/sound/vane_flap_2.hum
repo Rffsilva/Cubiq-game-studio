@@ -1,0 +1,31 @@
+// Emberwick: vane_flap_2. Another take of vane_flap: higher and lighter.
+meant iron sheet wings flapping
+length 0.95
+gain -5.4
+voice sheet
+  noise 1 color=pink
+  filter bp cut=1094 res=0.45 env=-0.8 d=0.1
+  amp 0.004 0.11 0 0.05
+  level 19
+  drive 0.2
+voice air
+  noise 1 color=white
+  filter bp cut=740 res=0.25 env=1 a=0.06 d=0.1
+  amp 0.05 0.12 0 0.05
+  level 16
+voice low
+  noise 1 color=brown hp=48 lp=300
+  amp 0.004 0.14 0 0.06
+  level 18
+  drive 0.15
+at 0.000 sheet x 0.13 0.92
+at 0.000 air x 0.16 0.92
+at 0.016 low x 0.14 1.00
+at 0.277 sheet x 0.13 0.88
+at 0.273 air x 0.16 0.80
+at 0.298 low x 0.14 0.92
+at 0.535 sheet x 0.13 0.98
+at 0.498 air x 0.16 1.00
+at 0.556 low x 0.14 0.98
+ring: 0.010:177:-10:200:90 0.010:313:-10:145:90 0.010:478:-13:113:90 0.010:706:-12:88:90 0.010:1062:-16:70:90 0.280:175:-9:200:90 0.280:313:-12:145:90 0.280:489:-11:113:90 0.280:722:-14:88:90 0.280:1063:-17:70:90
+ring: 0.540:181:-8:200:90 0.540:310:-10:145:90 0.540:484:-10:113:90 0.540:718:-13:88:90 0.540:1042:-16:70:90

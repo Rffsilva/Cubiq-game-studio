@@ -127,7 +127,7 @@ HUD = dict(description='Emberwick: health, lantern, flames, objective, boss, not
  panel('boss_p', 'top', [0, 40], [720, 74], '#0B142090', show_if='boss'), t('boss_n', 'top', [0, 46], [700, 34], '{boss}', 26, '#F4E9D0', show_if='boss'), bar('boss_b', 'top', [0, 84], [680, 18], 'boss_hp', '#3BE0C8', show_if='boss'),
  t('banner', 'center', [0, -210], [1700, 90], '{banner}', 64, '#FFE2A0', show_if='banner'), t('banner_s', 'center', [0, -146], [1700, 44], '{banner_sub}', 30, '#F4E9D0', show_if='banner_sub'),
  t('note', 'bottom', [0, -196], [1500, 44], '{note}', 30, '#F4E9D0', background='#0B1420A0', show_if='note'), t('prompt', 'bottom', [0, -146], [640, 42], '{prompt}', 30, '#FFE2A0', background='#0B1420C8', show_if='prompt'),
- t('help', 'bottom', [0, -250], [1760, 40], '{help}', 24, '#C9BFA8', background='#0B142090', show_if='help'),
+ t('help', 'bottom', [0, -250], [1420, 40], '{help}', 21, '#C9BFA8', background='#0B142090', show_if='help'),
  panel('page_p', 'center', [0, 120], [1080, 240], '#1B1710E6', show_if='page', catch_clicks=False), t('page_t', 'center', [0, 34], [1000, 40], '{page_title}', 26, '#FFB765', show_if='page'), t('page', 'center', [0, 136], [1000, 150], '{page}', 28, '#F4E9D0', show_if='page'),
  panel('j_p', 'center', [0, 0], [1400, 900], '#101824F2', show_if='journal'), t('j_t', 'center', [0, -400], [1300, 60], 'JOURNAL', 44, '#FFB765', show_if='journal'), t('j_o', 'center', [0, -334], [1300, 60], '{objective}', 26, show_if='journal'),
  t('j_l', 'center', [0, -280], [1300, 36], '{j_lamps}', 26, '#FFE2A0', show_if='journal'), t('j_h', 'center', [0, -242], [1300, 36], '{j_hearts}', 26, '#FFE2A0', show_if='journal'), t('j_f', 'center', [0, -150], [1300, 130], '{j_flames}', 24, '#A8E0FF', show_if='journal'),

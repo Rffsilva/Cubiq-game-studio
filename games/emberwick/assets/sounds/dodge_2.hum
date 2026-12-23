@@ -1,0 +1,24 @@
+// Emberwick: dodge_2. Another take of dodge: higher and lighter.
+meant tumble dodge in a big coat
+length 0.46
+gain -6.1
+voice coat
+  noise 1 color=pink hp=500 lp=4500
+  filter bp cut=1210 res=0.2 env=1.2 a=0.07 d=0.14
+  amp 0.05 0.16 0 0.05
+  level 16
+voice flap
+  noise 1 color=pink hp=250 lp=2200
+  amp 0.004 0.05 0 0.03
+  drive 0.2
+  level 16
+voice roll
+  noise 1 color=brown hp=60 lp=700
+  amp 0.03 0.12 0 0.06
+  level 14
+  drive 0.15
+at 0.000 coat x 0.25 0.75
+at 0.093 flap x 0.07 0.66
+at 0.159 flap x 0.07 0.51
+at 0.212 roll x 0.17 0.69
+at 0.251 flap x 0.06 0.42

@@ -24,7 +24,8 @@ function F.make(what, pos, yaw, opts)
     U.wake(id)
     F.list[id] = {id = id, what = what, d = d, group = opts.group, state = "spawn", till = U.now() + d.spawn, home = U.v(pos), ready = U.now() + d.spawn + U.rand(0.2, 1), awake = opts.awake, voice = 0, slot = id % 3}
     if not d.flies then U.act(id, "spawn", d.spawn) end
-    if d.spawn > 1 then game.ring(pos, 0.2, {to_radius = 1.1, seconds = d.spawn * 0.8, color = U.COLOR.gloom}) game.effect("gloom_rise", U.up(U.v(pos), 0.1)) end
+    if d.steps then U.steps(id, d.steps) end
+    if d.spawn > 1 then game.sound("rise", pos, 0.45) game.ring(pos, 0.2, {to_radius = 1.1, seconds = d.spawn * 0.8, color = U.COLOR.gloom}) game.effect("gloom_rise", U.up(U.v(pos), 0.1)) end
     return id
 end
 function F.clear(group)
@@ -35,6 +36,7 @@ end
 local function shove(id, from, how, lift)
     local e = game.entity(id)
     if not e or not from then return end
+    U.turn(id, nil)         -- a turn would hold it on the spot
     local x, z = U.unit(from, e.pos)
     if lift then pcall(game.launch, id, {x = x * how, y = lift, z = z * how})
     else U.push(id, {velocity = {x = x * how, y = 0, z = z * how}, seconds = 0.18}) end
@@ -66,6 +68,7 @@ function F.freeze(id, seconds)
     if f.state == "attack" then attacking = math.max(0, attacking - 1) end
     f.state, f.till = "frozen", U.now() + seconds * (f.d.heavy and 0.7 or 1)
     game.stop(id)
+    U.turn(id, nil)
     U.slow(id, "frozen", {stun = true}, seconds)
     game.follow_effect("frost", id, {every = 0.4, seconds = seconds, height = f.d.height * 0.5})
     game.label(id, "frozen", {color = U.COLOR.tide, size = 20, height = f.d.height + 0.3})
@@ -117,6 +120,7 @@ local function attack(id, f, e, target)
     for _, a in f.d.attacks do table.insert(list, a) end
     local a = U.pick(list)
     game.stop(id)
+    U.turn(id, nil)
     game.move(id, e.pos, U.yaw_to(e.pos, t.pos))
     f.state, f.till = "attack", U.now() + a.len
     f.ready = f.till + U.rand(f.d.wait[1], f.d.wait[2])
@@ -208,14 +212,14 @@ local function think(id, f)
             game.walk_to(id, {e.pos.x + x * 4, e.pos.y, e.pos.z + z * 4}, {run = true, later = true})
         elseif far < d.near + 2 and game.can_see(id, target) then
             if far >= d.far and game.walking(id) then game.stop(id) end
-            U.face(id, t.pos)
+            U.look(id, t.pos)
             if can then attack(id, f, e, target) end
         elseif now > (f.step or 0) then f.step = now + 1.5 game.follow(id, target, d.near, {later = true, run = true}) end
         return
     end
     if far < d.near + 0.25 and math.abs(t.pos.y - e.pos.y) < 1.5 then
         if game.walking(id) then game.stop(id) end
-        U.face(id, t.pos)
+        U.look(id, t.pos)
         if can then attack(id, f, e, target) end
     elseif now > (f.step or 0) or not game.walking(id) and now > (f.step or 0) - 0.7 then
         f.step = now + 1.4

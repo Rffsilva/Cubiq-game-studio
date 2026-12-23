@@ -1,0 +1,20 @@
+// Emberwick: anvil_2. Hob's hammer on hot iron: a short dull clank, then the anvil sings a little.
+meant hammer on anvil len=0.25-1.6
+length 1.4
+gain -2.5
+reverb 0.08
+band 120 7000
+envelope hop=2ms   // no tick at the start
+~ -30 -8 -2 0
+ring: 0.000:758:-9:1265:90 0.000:760:-15:1012:90 0.000:1346:-11:1725:90 0.000:1350:-17:1380:90 0.000:2134:-17:1150:90 0.000:2141:-23:920:90 0.000:3196:-18:644:90 0.000:3207:-24:515:90 0.000:4360:-26:345:90 0.000:4375:-32:276:90 0.000:200:-6:70:90 0.000:338:-9:55:90 0.000:516:-11:60:90
+voice clank
+  noise 1 color=white
+  filter bp cut=1531 res=0.5
+  amp 0.001 0.045 0 0.03
+  level 14
+voice scale
+  noise 1 color=pink hp=1800 lp=5000
+  amp 0.004 0.12 0 0.05
+  level 2
+at 0.000 clank x 0.06 1.00
+at 0.006 scale x 0.12 0.70

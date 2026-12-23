@@ -1,0 +1,31 @@
+// Emberwick: husk_step_1. A foot of bark and wet earth set down.
+meant footstep
+length 0.4
+gain -3
+envelope hop=2ms   // no tick at the start
+~ -50 -14 -5 -1 0
+voice low
+  noise 1 color=brown hp=60 lp=331
+  amp 0.004 0.14 0 0.06
+  level 2
+  drive 0.15
+voice body
+  noise 1 color=pink hp=180 lp=2070
+  amp 0.004 0.09 0 0.04
+  level 17
+voice wet
+  noise 1 color=white
+  filter bp cut=1242 res=0.35 env=-0.3 d=0.12
+  amp 0.012 0.13 0 0.05
+  level 4
+voice bit
+  noise 1 color=pink
+  filter bp cut=2622 res=0.5
+  amp 0.002 0.03 0 0.02
+  level 12
+at 0.000 low x 0.18 1.00
+at 0.000 body x 0.12 1.00
+at 0.025 wet x 0.16 0.90
+at 0.053 bit x 0.04 0.64
+at 0.105 bit x 0.04 0.40
+at 0.140 bit x 0.04 0.48

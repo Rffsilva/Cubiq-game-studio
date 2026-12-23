@@ -222,14 +222,17 @@
  },
  "hob": {
   "hammer": {
-   "len": 1.1,
+   "len": 5.2,
    "hits": [
-    0.71
+    0.75,
+    1.65,
+    2.55,
+    3.13
    ],
    "looping": true,
    "speed": null,
    "events": {
-    "hit": 0.71
+    "hit": 3.13
    }
   },
   "idle": {

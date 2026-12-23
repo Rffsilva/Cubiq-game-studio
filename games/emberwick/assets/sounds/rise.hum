@@ -1,0 +1,23 @@
+// Emberwick: rise. Soot pulls itself together out of the ground.
+meant dark swell of soot and earth whoosh
+length 1.6
+gain -9
+voice swell
+  noise 1 color=pink hp=90 lp=1300
+  filter bp cut=380 res=0.25 env=1.1 a=0.9 d=0.5
+  amp 0.7 0.7 0 0.3
+  level 20
+voice grit
+  noise 1 color=pink
+  filter bp cut=1300 res=0.45
+  amp 0.006 0.05 0 0.03
+  level 11
+at 0.000 swell x 1.2 1.00
+at 0.250 grit x 0.06 0.35
+at 0.401 grit x 0.06 0.80
+at 0.552 grit x 0.06 0.62
+at 0.640 grit x 0.06 0.44
+at 0.791 grit x 0.06 0.89
+at 0.942 grit x 0.06 0.71
+at 1.030 grit x 0.06 0.53
+at 1.181 grit x 0.06 0.35
