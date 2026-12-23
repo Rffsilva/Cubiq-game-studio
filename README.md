@@ -8,6 +8,7 @@ engine. Pick one, download it, play.
 | [Loamhold](#loamhold) | survive, build and break a world of blocks | one or more |
 | [Emberwick](#emberwick) | a lighthouse adventure, 30 to 45 minutes | one |
 | [Moonlit Blade](#moonlit-blade) | sword duels in a temple at night | one |
+| [Kingdom Fighters](#kingdom-fighters) | raise a family of fighters and a Kingdom (from source for now) | one; friends for now only through the editor |
 
 Windows may warn about an unknown publisher: choose More info, then Run anyway.
 
@@ -60,6 +61,22 @@ to the instant, and the Moon Oni at the end of the night.
 
 ![A duel](media/moonlit-blade-duel.jpg)
 
+## Kingdom Fighters
+
+![A fight in the Crypt](media/kingdom-fighters-crypt.jpg)
+
+A Kingdom you build with your friends. Name a family of fighters in ten classes
+and lead them from level 1 to 30: six dungeons and the Deep below them, six open
+lands with field bosses and a god each, a horde to survive, sieges with your own
+army. What you bring home raises the castle everybody shares.
+
+No download yet: it needs Cubiq 0.9.0, and runs from source with
+`tools/cubiq play games/kingdom-fighters`.
+
+[How to play](games/kingdom-fighters/README.md)
+
+![The castle](media/kingdom-fighters-castle.jpg)
+
 ## All downloads
 
 Every version of every game is under [Releases](https://github.com/Rffsilva/Cubiq-game-studio/releases).
@@ -72,6 +89,7 @@ is built from when that is more than the project itself.
 ```sh
 tools/cubiq play games/loamhold              # play it from source
 tools/cubiq play games/emberwick
+tools/cubiq play games/kingdom-fighters
 tools/cubiq edit games/moonlit-blade         # open it in the editor
 tools/cubiq check games/loamhold             # run its tests
 ```

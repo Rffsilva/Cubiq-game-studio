@@ -6,3 +6,6 @@
 - All scripts together have 50 ms a tick. A model shown for the first time costs 8 to 25 ms: spread them.
 - The player's own engine figure is hidden; `f.body` is the figure one sees.
 - Work in a copy: `sources/kingdom-fighters/test/copy.sh NAME`.
+- `main.luau` starts the parts; the ticks come from `drive1` to `drive5` through `parts.luau`, so a slow computer cannot stop the game for good.
+- With `own_menu` every Esc comes as the action "menu", also while a page is open: `UI.action` in `ui.luau` closes it.
+- Bots do not see everything a window does. `sources/kingdom-fighters/film/film.py` films the real one.

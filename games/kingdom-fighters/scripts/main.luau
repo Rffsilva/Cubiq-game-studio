@@ -1,27 +1,9 @@
--- Kingdom Fighters: loads every part, passes on what happens.
+-- Kingdom Fighters: starts every part and passes on what happens; the ticks come from drive1 to drive5 (see parts).
 local Store = require("store")
 local Party = require("party")
 local Go = require("go")
-local NAMES = {"look", "look_hero", "look_goblin", "look_skeleton", "look_orc", "look_troll", "look_demon", "look_dragonkin", "fx", "sound",
-    "fight", "skills_fx", "uniques", "player", "foes", "boss", "sheet", "gear", "loot", "skillbook", "quests", "realm", "trades", "npcs",
-    "camera", "castle", "dungeon", "lands", "survivor", "battle", "duel", "training", "tutorial", "hud", "ui"}
-local SHARED = {"realm"}
-local mods = {}
-for _, name in NAMES do
-    local ok, m = pcall(require, name)
-    if ok and type(m) == "table" then table.insert(mods, {name = name, m = m})
-    elseif not string.find(tostring(m), "there is no script '" .. name .. "'", 1, true) then game.log("part switched off: " .. name .. ": " .. tostring(m)) end
-end
-local function all(fn, ...)
-    for _, x in mods do
-        local f = x.m[fn]
-        if f then
-            local ok, err = pcall(f, ...)
-            if not ok then game.log(x.name .. "." .. fn .. ": " .. tostring(err)) end
-        end
-    end
-end
-
+local Parts = require("parts")
+local SHARED, all = {"realm"}, Parts.all
 game.set_limits{saved_values = 65536, screen_values = 4096}
 game.set_digging(false)
 game.set_fall_limit(0)
@@ -45,13 +27,6 @@ game.on("leave", function(p)
     all("leave", p)
     Store.flush(p)
     Party.gone(p)
-end)
-local warming, tick = true, 0
-game.on("tick", function(dt)
-    all("tick", dt)
-    Store.tick(dt)
-    tick += 1
-    if warming and tick % 5 == 0 then warming = require("db").warm() end
 end)
 game.on("action", function(...) all("action", ...) end)
 game.on("control", function(...) all("control", ...) end)

@@ -25,5 +25,5 @@ save('survivor', 'Take the Survive door and stay a while', ['ana'],
      START + fighter('ana', tile=2) + to('ana', -29.6, 25) + tap('ana', 'use') + click('ana', 'k1') + [w(150)] * 3,
      clicked('ana', 'k1'), shows('ana', 'Kills'))
 save('party', 'Ana asks Ben along by the party menu, Ben says yes, both go down together', ['ana', 'ben'],
-     START + fighter('ana', 'Ana') + fighter('ben', 'Ben', 2) + [w(8, dict(bot='ana', act='menu'))] + click('ana', 'm_party', 'r2x') + click('ben', 'a_b1') + click('ana', 'close', 'close') + to('ana', 24.4, 29.4) + tap('ana', 'use') + click('ana', 'k1', 'k1') + [w(150)],
+     START + fighter('ana', 'Ana') + fighter('ben', 'Ben', 2) + [w(8, dict(bot='ana', act='menu'))] + click('ana', 'm_party', 'r2x') + click('ben', 'a_b1') + [w(8, dict(bot='ana', act='menu'))] * 2 + to('ana', 24.4, 29.4) + tap('ana', 'use') + click('ana', 'k1', 'k1') + [w(150)],
      clicked('ben', 'a_b1'), shows('ana', 'Champions'), shows('ben', 'Champions'))

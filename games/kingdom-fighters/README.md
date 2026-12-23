@@ -32,7 +32,7 @@ Kingdom. The game saves by itself.
 
 New here? Talk to the Helper, west of where you arrive.
 
-It needs engine 0.8.0 or newer.
+It needs engine 0.9.0 or newer. For now friends can only join from the Cubiq editor (Play, then Join).
 
 ## Working on it
 

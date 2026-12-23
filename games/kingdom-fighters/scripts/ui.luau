@@ -473,9 +473,16 @@ function UI.click(p, id, screen, button_name, shift)
 end
 -- Esc with nothing open is the game's own menu; the other keys open their page and close it again.
 local KEY = {character = "character", map = "map", order = "orders"}
+local HOLDS = {title = true, picks = true, summary = true}          -- screens that wait for an answer: no close button, so no Esc either
 function UI.action(p, which)
-    -- With a page open Esc presses its close button by itself; the same press must not open the menu again.
-    if which == "menu" and not top(p) and (closed[p] or -9) < game.tick() - 3 then UI.open(p, "menu") end
+    if which ~= "menu" then return end
+    -- With `own_menu` the engine hands every Esc to the game, also while a page is open: one step back then.
+    local t = top(p)
+    if not t then
+        if (closed[p] or -9) < game.tick() - 3 then UI.open(p, "menu") end
+    elseif not HOLDS[t.mod.screen] and (t.mod.screen ~= "creator" or (shown[p] or {}).can_close) then
+        UI.click(p, "close", t.mod.screen, "left")
+    end
 end
 function UI.control(p, name, down)
     local menu = down and KEY[name]

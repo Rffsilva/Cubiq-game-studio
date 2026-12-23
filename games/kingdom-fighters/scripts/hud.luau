@@ -142,7 +142,7 @@ local function gauges(p, f)
         put(p, "v_g" .. i, g)
         put(p, "v_gc" .. i, g >= 1 and "#E8B84A" or "#8C6A2C")
     end
-    put(p, "v_gt", "Super " .. floor((f.sg or 0) / 100) .. " / 3")
+    put(p, "v_gt", "Super " .. floor((f.sg or 0) / 100) .. " / " .. floor((f.max_sg or 300) / 100))
 end
 local function potions(p, f)
     local have = (sets[p] and sets[p].potions) or f.potions or {}

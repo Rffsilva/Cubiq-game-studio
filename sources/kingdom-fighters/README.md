@@ -13,6 +13,7 @@ sounds come from a clone of that game; the figures, castle, dungeons and lands a
 | `castle/`, `lands/`, `dungeon/`, `world/` | the places |
 | `ui/`, `sound/` | icons, screens, glossary; sounds and music |
 | `fight/`, `skills/` and every `test.py` | tests in a running game |
+| `film/` | `film.py` films the real game window without a screen or a fast computer (needs ffmpeg, xvfb, a C compiler) |
 | `test/` | `copy.sh` makes a copy to work in, `pt.py` drives a bot |
 
 Needs Python 3 with `numpy scipy pillow`, `cubiq` on the PATH (or `CUBIQ=/path/to/cubiq`), and `KF=/path/to/the/original`.

@@ -10,6 +10,13 @@ local Tour = {NAME = "Kingdom", TEXT = "What to do in your Kingdom: the Armory, 
 local TEXT = DATA.tour
 local STOPS, FIRST = DB.get("tutorial/kingdom_tour").stops, {}
 for _, s in STOPS do if s.first_step > 0 then table.insert(FIRST, s) end end
+-- What is different here from the original's Pit.
+for _, s in STOPS do
+    if s.id == "duel_pit" then
+        s.intro = "The Duel Pit is one against one, first to two rounds: against a friend, or against a ready-made fighter of any level. No rewards, no losses, just a duel to settle who is better. It is always open. Press {use} by the Pit Marshal to step in."
+        s.hint = "Duel a friend or a ready-made fighter, no rewards."
+    end
+end
 table.sort(FIRST, function(a, b) return a.first_step < b.first_step end)
 local walks = {}     -- p -> {first = n} or {index = n} or {card = true}
 local shown = {}     -- p -> what the arrow says now
