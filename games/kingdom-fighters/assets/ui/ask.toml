@@ -1,0 +1,232 @@
+description = "one question"
+
+[[elements]]
+id = "shade"
+kind = "panel"
+anchor = "center"
+offset = [0.0, 0.0]
+size = [4000.0, 1080.0]
+background = "#08060AB8"
+
+[[elements]]
+id = "edge"
+kind = "panel"
+anchor = "center"
+offset = [0.0, 30.0]
+size = [866.0, 466.0]
+background = "#8C6A2C"
+
+[[elements]]
+id = "ink"
+kind = "panel"
+anchor = "center"
+offset = [0.0, 30.0]
+size = [860.0, 460.0]
+background = "#1B1620FF"
+
+[[elements]]
+id = "head"
+kind = "panel"
+anchor = "center"
+offset = [0.0, -154.0]
+size = [860.0, 92.0]
+background = "#241E2AFF"
+
+[[elements]]
+id = "line"
+kind = "panel"
+anchor = "center"
+offset = [0.0, -107.0]
+size = [860.0, 2.0]
+background = "#8C6A2C"
+
+[[elements]]
+id = "title"
+kind = "text"
+anchor = "center"
+offset = [-120.0, -143.0]
+size = [560.0, 50.0]
+text = "{title}"
+font = 38.0
+color = "#F6E3A8"
+align = "left"
+
+[[elements]]
+id = "close"
+kind = "button"
+anchor = "center"
+offset = [387.0, -155.0]
+size = [46.0, 46.0]
+text = "X"
+font = 26.0
+color = "#F6E3A8"
+background = "#29232E"
+
+[[elements]]
+id = "foot"
+kind = "panel"
+anchor = "center"
+offset = [0.0, 234.0]
+size = [860.0, 52.0]
+background = "#241E2AFF"
+
+[[elements]]
+id = "hint"
+kind = "text"
+anchor = "center"
+offset = [30.0, 234.0]
+size = [860.0, 40.0]
+text = "{hint}"
+font = 20.0
+color = "#B3A894"
+align = "left"
+
+[[elements]]
+id = "prev"
+kind = "button"
+anchor = "center"
+offset = [145.0, 234.0]
+size = [90.0, 40.0]
+text = "<"
+font = 26.0
+color = "#F6E3A8"
+background = "#29232E"
+show_if = "pages"
+
+[[elements]]
+id = "pages"
+kind = "text"
+anchor = "center"
+offset = [248.0, 234.0]
+size = [104.0, 40.0]
+text = "{pages}"
+font = 22.0
+color = "#ECDFC4"
+show_if = "pages"
+
+[[elements]]
+id = "next"
+kind = "button"
+anchor = "center"
+offset = [351.0, 234.0]
+size = [90.0, 40.0]
+text = ">"
+font = 26.0
+color = "#F6E3A8"
+background = "#29232E"
+show_if = "pages"
+
+[[elements]]
+id = "say"
+kind = "text"
+anchor = "center"
+offset = [0.0, 180.0]
+size = [800.0, 40.0]
+text = "{say}"
+font = 22.0
+color = "{say_c}"
+show_if = "say"
+background = "#0E0B12F0"
+
+[[elements]]
+id = "a_text"
+kind = "text"
+anchor = "center"
+offset = [0.0, -10.0]
+size = [780.0, 160.0]
+text = "{a_text}"
+font = 25.0
+color = "#ECDFC4"
+
+[[elements]]
+id = "a_b1"
+kind = "button"
+anchor = "center"
+offset = [-197.5, 111.0]
+size = [385.0, 54.0]
+text = "{a_b1}"
+font = 24.0
+color = "{a_bc1}"
+background = "{a_bb1}"
+show_if = "a_b1"
+
+[[elements]]
+id = "a_b2"
+kind = "button"
+anchor = "center"
+offset = [197.5, 111.0]
+size = [385.0, 54.0]
+text = "{a_b2}"
+font = 24.0
+color = "{a_bc2}"
+background = "{a_bb2}"
+show_if = "a_b2"
+
+[[elements]]
+id = "a_b3"
+kind = "button"
+anchor = "center"
+offset = [-197.5, 173.0]
+size = [385.0, 54.0]
+text = "{a_b3}"
+font = 24.0
+color = "{a_bc3}"
+background = "{a_bb3}"
+show_if = "a_b3"
+
+[[elements]]
+id = "a_b4"
+kind = "button"
+anchor = "center"
+offset = [197.5, 173.0]
+size = [385.0, 54.0]
+text = "{a_b4}"
+font = 24.0
+color = "{a_bc4}"
+background = "{a_bb4}"
+show_if = "a_b4"
+
+[[elements]]
+id = "toast1"
+kind = "text"
+anchor = "top"
+offset = [0.0, 4.0]
+size = [860.0, 36.0]
+text = "{toast1}"
+font = 20.0
+color = "{toast1c}"
+show_if = "toast1"
+background = "#120F16E8"
+
+[[elements]]
+id = "toast2"
+kind = "text"
+anchor = "top"
+offset = [0.0, 44.0]
+size = [860.0, 36.0]
+text = "{toast2}"
+font = 20.0
+color = "{toast2c}"
+show_if = "toast2"
+background = "#120F16E8"
+
+[[elements]]
+id = "toast3"
+kind = "text"
+anchor = "top"
+offset = [0.0, 84.0]
+size = [860.0, 36.0]
+text = "{toast3}"
+font = 20.0
+color = "{toast3c}"
+show_if = "toast3"
+background = "#120F16E8"
+
+[[elements]]
+id = "fade"
+kind = "panel"
+anchor = "center"
+offset = [0.0, 0.0]
+size = [4000.0, 1080.0]
+background = "#08060AFF"
+show_if = "fade"

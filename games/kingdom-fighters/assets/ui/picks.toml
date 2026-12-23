@@ -1,0 +1,551 @@
+description = "pick a card"
+
+[[elements]]
+id = "shade"
+kind = "panel"
+anchor = "center"
+offset = [0.0, 0.0]
+size = [4000.0, 1080.0]
+background = "#08060A90"
+
+[[elements]]
+id = "title"
+kind = "text"
+anchor = "center"
+offset = [0.0, -292.0]
+size = [1400.0, 56.0]
+text = "{title}"
+font = 44.0
+color = "#F6E3A8"
+
+[[elements]]
+id = "g_title"
+kind = "text"
+anchor = "center"
+offset = [0.0, -246.0]
+size = [1400.0, 32.0]
+text = "{g_title}"
+font = 22.0
+color = "#ECDFC4"
+
+[[elements]]
+id = "k1e"
+kind = "panel"
+anchor = "center"
+offset = [-350.0, 5.0]
+size = [336.0, 436.0]
+background = "{k1e}"
+show_if = "k1on"
+
+[[elements]]
+id = "k1"
+kind = "button"
+anchor = "center"
+offset = [-350.0, 5.0]
+size = [330.0, 430.0]
+text = ""
+font = 22.0
+color = "#ECDFC4"
+background = "#241E2AFF"
+show_if = "k1on"
+
+[[elements]]
+id = "k1i"
+kind = "icon"
+anchor = "center"
+offset = [-350.0, -134.0]
+size = [120.0, 120.0]
+text = "{k1i}"
+show_if = "k1i"
+
+[[elements]]
+id = "k1t"
+kind = "text"
+anchor = "center"
+offset = [-350.0, -36.0]
+size = [310.0, 64.0]
+text = "{k1t}"
+font = 27.0
+color = "#F6E3A8"
+show_if = "k1t"
+
+[[elements]]
+id = "k1s"
+kind = "text"
+anchor = "center"
+offset = [-350.0, 11.0]
+size = [310.0, 30.0]
+text = "{k1s}"
+font = 20.0
+color = "#E8B84A"
+show_if = "k1s"
+
+[[elements]]
+id = "k1x"
+kind = "text"
+anchor = "center"
+offset = [-350.0, 119.0]
+size = [298.0, 178.0]
+text = "{k1x}"
+font = 20.0
+color = "#ECDFC4"
+show_if = "k1x"
+
+[[elements]]
+id = "k2e"
+kind = "panel"
+anchor = "center"
+offset = [0.0, 5.0]
+size = [336.0, 436.0]
+background = "{k2e}"
+show_if = "k2on"
+
+[[elements]]
+id = "k2"
+kind = "button"
+anchor = "center"
+offset = [0.0, 5.0]
+size = [330.0, 430.0]
+text = ""
+font = 22.0
+color = "#ECDFC4"
+background = "#241E2AFF"
+show_if = "k2on"
+
+[[elements]]
+id = "k2i"
+kind = "icon"
+anchor = "center"
+offset = [0.0, -134.0]
+size = [120.0, 120.0]
+text = "{k2i}"
+show_if = "k2i"
+
+[[elements]]
+id = "k2t"
+kind = "text"
+anchor = "center"
+offset = [0.0, -36.0]
+size = [310.0, 64.0]
+text = "{k2t}"
+font = 27.0
+color = "#F6E3A8"
+show_if = "k2t"
+
+[[elements]]
+id = "k2s"
+kind = "text"
+anchor = "center"
+offset = [0.0, 11.0]
+size = [310.0, 30.0]
+text = "{k2s}"
+font = 20.0
+color = "#E8B84A"
+show_if = "k2s"
+
+[[elements]]
+id = "k2x"
+kind = "text"
+anchor = "center"
+offset = [0.0, 119.0]
+size = [298.0, 178.0]
+text = "{k2x}"
+font = 20.0
+color = "#ECDFC4"
+show_if = "k2x"
+
+[[elements]]
+id = "k3e"
+kind = "panel"
+anchor = "center"
+offset = [350.0, 5.0]
+size = [336.0, 436.0]
+background = "{k3e}"
+show_if = "k3on"
+
+[[elements]]
+id = "k3"
+kind = "button"
+anchor = "center"
+offset = [350.0, 5.0]
+size = [330.0, 430.0]
+text = ""
+font = 22.0
+color = "#ECDFC4"
+background = "#241E2AFF"
+show_if = "k3on"
+
+[[elements]]
+id = "k3i"
+kind = "icon"
+anchor = "center"
+offset = [350.0, -134.0]
+size = [120.0, 120.0]
+text = "{k3i}"
+show_if = "k3i"
+
+[[elements]]
+id = "k3t"
+kind = "text"
+anchor = "center"
+offset = [350.0, -36.0]
+size = [310.0, 64.0]
+text = "{k3t}"
+font = 27.0
+color = "#F6E3A8"
+show_if = "k3t"
+
+[[elements]]
+id = "k3s"
+kind = "text"
+anchor = "center"
+offset = [350.0, 11.0]
+size = [310.0, 30.0]
+text = "{k3s}"
+font = 20.0
+color = "#E8B84A"
+show_if = "k3s"
+
+[[elements]]
+id = "k3x"
+kind = "text"
+anchor = "center"
+offset = [350.0, 119.0]
+size = [298.0, 178.0]
+text = "{k3x}"
+font = 20.0
+color = "#ECDFC4"
+show_if = "k3x"
+
+[[elements]]
+id = "q1e"
+kind = "panel"
+anchor = "center"
+offset = [-525.0, 5.0]
+size = [336.0, 436.0]
+background = "{q1e}"
+show_if = "q1on"
+
+[[elements]]
+id = "q1"
+kind = "button"
+anchor = "center"
+offset = [-525.0, 5.0]
+size = [330.0, 430.0]
+text = ""
+font = 22.0
+color = "#ECDFC4"
+background = "#241E2AFF"
+show_if = "q1on"
+
+[[elements]]
+id = "q1i"
+kind = "icon"
+anchor = "center"
+offset = [-525.0, -134.0]
+size = [120.0, 120.0]
+text = "{q1i}"
+show_if = "q1i"
+
+[[elements]]
+id = "q1t"
+kind = "text"
+anchor = "center"
+offset = [-525.0, -36.0]
+size = [310.0, 64.0]
+text = "{q1t}"
+font = 27.0
+color = "#F6E3A8"
+show_if = "q1t"
+
+[[elements]]
+id = "q1s"
+kind = "text"
+anchor = "center"
+offset = [-525.0, 11.0]
+size = [310.0, 30.0]
+text = "{q1s}"
+font = 20.0
+color = "#E8B84A"
+show_if = "q1s"
+
+[[elements]]
+id = "q1x"
+kind = "text"
+anchor = "center"
+offset = [-525.0, 119.0]
+size = [298.0, 178.0]
+text = "{q1x}"
+font = 20.0
+color = "#ECDFC4"
+show_if = "q1x"
+
+[[elements]]
+id = "q2e"
+kind = "panel"
+anchor = "center"
+offset = [-175.0, 5.0]
+size = [336.0, 436.0]
+background = "{q2e}"
+show_if = "q2on"
+
+[[elements]]
+id = "q2"
+kind = "button"
+anchor = "center"
+offset = [-175.0, 5.0]
+size = [330.0, 430.0]
+text = ""
+font = 22.0
+color = "#ECDFC4"
+background = "#241E2AFF"
+show_if = "q2on"
+
+[[elements]]
+id = "q2i"
+kind = "icon"
+anchor = "center"
+offset = [-175.0, -134.0]
+size = [120.0, 120.0]
+text = "{q2i}"
+show_if = "q2i"
+
+[[elements]]
+id = "q2t"
+kind = "text"
+anchor = "center"
+offset = [-175.0, -36.0]
+size = [310.0, 64.0]
+text = "{q2t}"
+font = 27.0
+color = "#F6E3A8"
+show_if = "q2t"
+
+[[elements]]
+id = "q2s"
+kind = "text"
+anchor = "center"
+offset = [-175.0, 11.0]
+size = [310.0, 30.0]
+text = "{q2s}"
+font = 20.0
+color = "#E8B84A"
+show_if = "q2s"
+
+[[elements]]
+id = "q2x"
+kind = "text"
+anchor = "center"
+offset = [-175.0, 119.0]
+size = [298.0, 178.0]
+text = "{q2x}"
+font = 20.0
+color = "#ECDFC4"
+show_if = "q2x"
+
+[[elements]]
+id = "q3e"
+kind = "panel"
+anchor = "center"
+offset = [175.0, 5.0]
+size = [336.0, 436.0]
+background = "{q3e}"
+show_if = "q3on"
+
+[[elements]]
+id = "q3"
+kind = "button"
+anchor = "center"
+offset = [175.0, 5.0]
+size = [330.0, 430.0]
+text = ""
+font = 22.0
+color = "#ECDFC4"
+background = "#241E2AFF"
+show_if = "q3on"
+
+[[elements]]
+id = "q3i"
+kind = "icon"
+anchor = "center"
+offset = [175.0, -134.0]
+size = [120.0, 120.0]
+text = "{q3i}"
+show_if = "q3i"
+
+[[elements]]
+id = "q3t"
+kind = "text"
+anchor = "center"
+offset = [175.0, -36.0]
+size = [310.0, 64.0]
+text = "{q3t}"
+font = 27.0
+color = "#F6E3A8"
+show_if = "q3t"
+
+[[elements]]
+id = "q3s"
+kind = "text"
+anchor = "center"
+offset = [175.0, 11.0]
+size = [310.0, 30.0]
+text = "{q3s}"
+font = 20.0
+color = "#E8B84A"
+show_if = "q3s"
+
+[[elements]]
+id = "q3x"
+kind = "text"
+anchor = "center"
+offset = [175.0, 119.0]
+size = [298.0, 178.0]
+text = "{q3x}"
+font = 20.0
+color = "#ECDFC4"
+show_if = "q3x"
+
+[[elements]]
+id = "q4e"
+kind = "panel"
+anchor = "center"
+offset = [525.0, 5.0]
+size = [336.0, 436.0]
+background = "{q4e}"
+show_if = "q4on"
+
+[[elements]]
+id = "q4"
+kind = "button"
+anchor = "center"
+offset = [525.0, 5.0]
+size = [330.0, 430.0]
+text = ""
+font = 22.0
+color = "#ECDFC4"
+background = "#241E2AFF"
+show_if = "q4on"
+
+[[elements]]
+id = "q4i"
+kind = "icon"
+anchor = "center"
+offset = [525.0, -134.0]
+size = [120.0, 120.0]
+text = "{q4i}"
+show_if = "q4i"
+
+[[elements]]
+id = "q4t"
+kind = "text"
+anchor = "center"
+offset = [525.0, -36.0]
+size = [310.0, 64.0]
+text = "{q4t}"
+font = 27.0
+color = "#F6E3A8"
+show_if = "q4t"
+
+[[elements]]
+id = "q4s"
+kind = "text"
+anchor = "center"
+offset = [525.0, 11.0]
+size = [310.0, 30.0]
+text = "{q4s}"
+font = 20.0
+color = "#E8B84A"
+show_if = "q4s"
+
+[[elements]]
+id = "q4x"
+kind = "text"
+anchor = "center"
+offset = [525.0, 119.0]
+size = [298.0, 178.0]
+text = "{q4x}"
+font = 20.0
+color = "#ECDFC4"
+show_if = "q4x"
+
+[[elements]]
+id = "p_b1"
+kind = "button"
+anchor = "center"
+offset = [-300.0, 275.0]
+size = [280.0, 50.0]
+text = "{p_b1}"
+font = 22.0
+color = "#F6E3A8"
+background = "#38303F"
+show_if = "p_b1"
+
+[[elements]]
+id = "p_b2"
+kind = "button"
+anchor = "center"
+offset = [0.0, 275.0]
+size = [280.0, 50.0]
+text = "{p_b2}"
+font = 22.0
+color = "#F6E3A8"
+background = "#38303F"
+show_if = "p_b2"
+
+[[elements]]
+id = "p_b3"
+kind = "button"
+anchor = "center"
+offset = [300.0, 275.0]
+size = [280.0, 50.0]
+text = "{p_b3}"
+font = 22.0
+color = "#F6E3A8"
+background = "#38303F"
+show_if = "p_b3"
+
+[[elements]]
+id = "toast1"
+kind = "text"
+anchor = "top"
+offset = [0.0, 4.0]
+size = [860.0, 36.0]
+text = "{toast1}"
+font = 20.0
+color = "{toast1c}"
+show_if = "toast1"
+background = "#120F16E8"
+
+[[elements]]
+id = "toast2"
+kind = "text"
+anchor = "top"
+offset = [0.0, 44.0]
+size = [860.0, 36.0]
+text = "{toast2}"
+font = 20.0
+color = "{toast2c}"
+show_if = "toast2"
+background = "#120F16E8"
+
+[[elements]]
+id = "toast3"
+kind = "text"
+anchor = "top"
+offset = [0.0, 84.0]
+size = [860.0, 36.0]
+text = "{toast3}"
+font = 20.0
+color = "{toast3c}"
+show_if = "toast3"
+background = "#120F16E8"
+
+[[elements]]
+id = "fade"
+kind = "panel"
+anchor = "center"
+offset = [0.0, 0.0]
+size = [4000.0, 1080.0]
+background = "#08060AFF"
+show_if = "fade"

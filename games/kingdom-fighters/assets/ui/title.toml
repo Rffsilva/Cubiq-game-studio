@@ -1,0 +1,159 @@
+description = "the front door"
+
+[[elements]]
+id = "shade"
+kind = "panel"
+anchor = "center"
+offset = [0.0, 0.0]
+size = [4000.0, 1080.0]
+background = "#08060A66"
+
+[[elements]]
+id = "big1"
+kind = "text"
+anchor = "left"
+offset = [110.0, -299.0]
+size = [760.0, 130.0]
+text = "KINGDOM"
+font = 104.0
+color = "#F6E3A8"
+align = "left"
+
+[[elements]]
+id = "big2"
+kind = "text"
+anchor = "left"
+offset = [110.0, -193.0]
+size = [760.0, 130.0]
+text = "FIGHTERS"
+font = 104.0
+color = "#E8B84A"
+align = "left"
+
+[[elements]]
+id = "tag"
+kind = "text"
+anchor = "left"
+offset = [114.0, -110.0]
+size = [700.0, 40.0]
+text = "An online kingdom you build with your friends"
+font = 26.0
+color = "#ECDFC4"
+align = "left"
+
+[[elements]]
+id = "m1"
+kind = "button"
+anchor = "left"
+offset = [110.0, -18.0]
+size = [460.0, 64.0]
+text = "{m1}"
+font = 28.0
+color = "{m1f}"
+background = "{m1b}"
+show_if = "m1"
+
+[[elements]]
+id = "m2"
+kind = "button"
+anchor = "left"
+offset = [110.0, 58.0]
+size = [460.0, 64.0]
+text = "{m2}"
+font = 28.0
+color = "{m2f}"
+background = "{m2b}"
+show_if = "m2"
+
+[[elements]]
+id = "m3"
+kind = "button"
+anchor = "left"
+offset = [110.0, 134.0]
+size = [460.0, 64.0]
+text = "{m3}"
+font = 28.0
+color = "{m3f}"
+background = "{m3b}"
+show_if = "m3"
+
+[[elements]]
+id = "m4"
+kind = "button"
+anchor = "left"
+offset = [110.0, 210.0]
+size = [460.0, 64.0]
+text = "{m4}"
+font = 28.0
+color = "{m4f}"
+background = "{m4b}"
+show_if = "m4"
+
+[[elements]]
+id = "m5"
+kind = "button"
+anchor = "left"
+offset = [110.0, 286.0]
+size = [460.0, 64.0]
+text = "{m5}"
+font = 28.0
+color = "{m5f}"
+background = "{m5b}"
+show_if = "m5"
+
+[[elements]]
+id = "m6"
+kind = "button"
+anchor = "left"
+offset = [110.0, 362.0]
+size = [460.0, 64.0]
+text = "{m6}"
+font = 28.0
+color = "{m6f}"
+background = "{m6b}"
+show_if = "m6"
+
+[[elements]]
+id = "toast1"
+kind = "text"
+anchor = "top"
+offset = [0.0, 4.0]
+size = [860.0, 36.0]
+text = "{toast1}"
+font = 20.0
+color = "{toast1c}"
+show_if = "toast1"
+background = "#120F16E8"
+
+[[elements]]
+id = "toast2"
+kind = "text"
+anchor = "top"
+offset = [0.0, 44.0]
+size = [860.0, 36.0]
+text = "{toast2}"
+font = 20.0
+color = "{toast2c}"
+show_if = "toast2"
+background = "#120F16E8"
+
+[[elements]]
+id = "toast3"
+kind = "text"
+anchor = "top"
+offset = [0.0, 84.0]
+size = [860.0, 36.0]
+text = "{toast3}"
+font = 20.0
+color = "{toast3c}"
+show_if = "toast3"
+background = "#120F16E8"
+
+[[elements]]
+id = "fade"
+kind = "panel"
+anchor = "center"
+offset = [0.0, 0.0]
+size = [4000.0, 1080.0]
+background = "#08060AFF"
+show_if = "fade"

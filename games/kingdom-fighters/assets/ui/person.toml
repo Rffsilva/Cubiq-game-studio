@@ -1,0 +1,1022 @@
+description = "a fighter's page"
+
+[[elements]]
+id = "shade"
+kind = "panel"
+anchor = "center"
+offset = [0.0, 0.0]
+size = [4000.0, 1080.0]
+background = "#08060AB8"
+
+[[elements]]
+id = "edge"
+kind = "panel"
+anchor = "center"
+offset = [0.0, 30.0]
+size = [1406.0, 906.0]
+background = "#8C6A2C"
+
+[[elements]]
+id = "ink"
+kind = "panel"
+anchor = "center"
+offset = [0.0, 30.0]
+size = [1400.0, 900.0]
+background = "#1B1620FF"
+
+[[elements]]
+id = "head"
+kind = "panel"
+anchor = "center"
+offset = [0.0, -374.0]
+size = [1400.0, 92.0]
+background = "#241E2AFF"
+
+[[elements]]
+id = "line"
+kind = "panel"
+anchor = "center"
+offset = [0.0, -327.0]
+size = [1400.0, 2.0]
+background = "#8C6A2C"
+
+[[elements]]
+id = "crumb"
+kind = "text"
+anchor = "center"
+offset = [-390.0, -399.0]
+size = [560.0, 26.0]
+text = "{crumb}"
+font = 20.0
+color = "#BC9850"
+align = "left"
+
+[[elements]]
+id = "title"
+kind = "text"
+anchor = "center"
+offset = [-390.0, -363.0]
+size = [560.0, 50.0]
+text = "{title}"
+font = 38.0
+color = "#F6E3A8"
+align = "left"
+
+[[elements]]
+id = "h_name"
+kind = "text"
+anchor = "center"
+offset = [110.0, -390.0]
+size = [380.0, 32.0]
+text = "{h_name}"
+font = 24.0
+color = "#ECDFC4"
+align = "left"
+show_if = "h_name"
+
+[[elements]]
+id = "h_xp"
+kind = "bar"
+anchor = "center"
+offset = [110.0, -357.0]
+size = [380.0, 18.0]
+value = "h_xp"
+max = "1"
+color = "#E8B84A"
+background = "#0D0A10D0"
+font = 20.0
+show_if = "h_name"
+
+[[elements]]
+id = "h_coin"
+kind = "icon"
+anchor = "center"
+offset = [352.0, -374.0]
+size = [44.0, 44.0]
+text = "i_l_gold_coin"
+show_if = "h_name"
+
+[[elements]]
+id = "h_gold"
+kind = "text"
+anchor = "center"
+offset = [492.0, -374.0]
+size = [220.0, 40.0]
+text = "{h_gold}"
+font = 28.0
+color = "#E8B84A"
+align = "left"
+show_if = "h_name"
+
+[[elements]]
+id = "close"
+kind = "button"
+anchor = "center"
+offset = [657.0, -375.0]
+size = [46.0, 46.0]
+text = "X"
+font = 26.0
+color = "#F6E3A8"
+background = "#29232E"
+
+[[elements]]
+id = "tab1"
+kind = "button"
+anchor = "center"
+offset = [-578.5, -292.0]
+size = [183.0, 44.0]
+text = "{tab1}"
+font = 22.0
+color = "{tab1f}"
+background = "{tab1b}"
+show_if = "tab1"
+
+[[elements]]
+id = "tab2"
+kind = "button"
+anchor = "center"
+offset = [-387.5, -292.0]
+size = [183.0, 44.0]
+text = "{tab2}"
+font = 22.0
+color = "{tab2f}"
+background = "{tab2b}"
+show_if = "tab2"
+
+[[elements]]
+id = "tab3"
+kind = "button"
+anchor = "center"
+offset = [-196.5, -292.0]
+size = [183.0, 44.0]
+text = "{tab3}"
+font = 22.0
+color = "{tab3f}"
+background = "{tab3b}"
+show_if = "tab3"
+
+[[elements]]
+id = "tab4"
+kind = "button"
+anchor = "center"
+offset = [-5.5, -292.0]
+size = [183.0, 44.0]
+text = "{tab4}"
+font = 22.0
+color = "{tab4f}"
+background = "{tab4b}"
+show_if = "tab4"
+
+[[elements]]
+id = "tab5"
+kind = "button"
+anchor = "center"
+offset = [185.5, -292.0]
+size = [183.0, 44.0]
+text = "{tab5}"
+font = 22.0
+color = "{tab5f}"
+background = "{tab5b}"
+show_if = "tab5"
+
+[[elements]]
+id = "tab6"
+kind = "button"
+anchor = "center"
+offset = [376.5, -292.0]
+size = [183.0, 44.0]
+text = "{tab6}"
+font = 22.0
+color = "{tab6f}"
+background = "{tab6b}"
+show_if = "tab6"
+
+[[elements]]
+id = "tab7"
+kind = "button"
+anchor = "center"
+offset = [567.5, -292.0]
+size = [183.0, 44.0]
+text = "{tab7}"
+font = 22.0
+color = "{tab7f}"
+background = "{tab7b}"
+show_if = "tab7"
+
+[[elements]]
+id = "foot"
+kind = "panel"
+anchor = "center"
+offset = [0.0, 454.0]
+size = [1400.0, 52.0]
+background = "#241E2AFF"
+
+[[elements]]
+id = "hint"
+kind = "text"
+anchor = "center"
+offset = [-240.0, 454.0]
+size = [860.0, 40.0]
+text = "{hint}"
+font = 20.0
+color = "#B3A894"
+align = "left"
+
+[[elements]]
+id = "prev"
+kind = "button"
+anchor = "center"
+offset = [415.0, 454.0]
+size = [90.0, 40.0]
+text = "<"
+font = 26.0
+color = "#F6E3A8"
+background = "#29232E"
+show_if = "pages"
+
+[[elements]]
+id = "pages"
+kind = "text"
+anchor = "center"
+offset = [518.0, 454.0]
+size = [104.0, 40.0]
+text = "{pages}"
+font = 22.0
+color = "#ECDFC4"
+show_if = "pages"
+
+[[elements]]
+id = "next"
+kind = "button"
+anchor = "center"
+offset = [621.0, 454.0]
+size = [90.0, 40.0]
+text = ">"
+font = 26.0
+color = "#F6E3A8"
+background = "#29232E"
+show_if = "pages"
+
+[[elements]]
+id = "say"
+kind = "text"
+anchor = "center"
+offset = [0.0, 400.0]
+size = [1340.0, 40.0]
+text = "{say}"
+font = 22.0
+color = "{say_c}"
+show_if = "say"
+background = "#0E0B12F0"
+
+[[elements]]
+id = "a1r"
+kind = "panel"
+anchor = "center"
+offset = [-626.0, -212.0]
+size = [82.0, 82.0]
+background = "{a1r}"
+show_if = "a1on"
+
+[[elements]]
+id = "a1"
+kind = "slot"
+anchor = "center"
+offset = [-626.0, -212.0]
+size = [76.0, 76.0]
+value = "a1"
+background = "{a1b}"
+font = 20.0
+click = true
+show_if = "a1on"
+text = "{a1w}"
+color = "#F6E3A8"
+
+[[elements]]
+id = "a1m"
+kind = "text"
+anchor = "center"
+offset = [-598.0, -242.0]
+size = [32.0, 28.0]
+text = "{a1m}"
+font = 20.0
+color = "#10130F"
+show_if = "a1m"
+background = "{a1mc}"
+
+[[elements]]
+id = "a1n"
+kind = "text"
+anchor = "center"
+offset = [-426.0, -228.0]
+size = [300.0, 44.0]
+text = "{a1n}"
+font = 22.0
+color = "{a1c}"
+align = "left"
+show_if = "a1n"
+
+[[elements]]
+id = "a1s"
+kind = "text"
+anchor = "center"
+offset = [-426.0, -191.0]
+size = [300.0, 30.0]
+text = "{a1s}"
+font = 20.0
+color = "#B3A894"
+align = "left"
+show_if = "a1n"
+
+[[elements]]
+id = "a2r"
+kind = "panel"
+anchor = "center"
+offset = [-626.0, -124.0]
+size = [82.0, 82.0]
+background = "{a2r}"
+show_if = "a2on"
+
+[[elements]]
+id = "a2"
+kind = "slot"
+anchor = "center"
+offset = [-626.0, -124.0]
+size = [76.0, 76.0]
+value = "a2"
+background = "{a2b}"
+font = 20.0
+click = true
+show_if = "a2on"
+text = "{a2w}"
+color = "#F6E3A8"
+
+[[elements]]
+id = "a2m"
+kind = "text"
+anchor = "center"
+offset = [-598.0, -154.0]
+size = [32.0, 28.0]
+text = "{a2m}"
+font = 20.0
+color = "#10130F"
+show_if = "a2m"
+background = "{a2mc}"
+
+[[elements]]
+id = "a2n"
+kind = "text"
+anchor = "center"
+offset = [-426.0, -140.0]
+size = [300.0, 44.0]
+text = "{a2n}"
+font = 22.0
+color = "{a2c}"
+align = "left"
+show_if = "a2n"
+
+[[elements]]
+id = "a2s"
+kind = "text"
+anchor = "center"
+offset = [-426.0, -103.0]
+size = [300.0, 30.0]
+text = "{a2s}"
+font = 20.0
+color = "#B3A894"
+align = "left"
+show_if = "a2n"
+
+[[elements]]
+id = "a3r"
+kind = "panel"
+anchor = "center"
+offset = [-626.0, -36.0]
+size = [82.0, 82.0]
+background = "{a3r}"
+show_if = "a3on"
+
+[[elements]]
+id = "a3"
+kind = "slot"
+anchor = "center"
+offset = [-626.0, -36.0]
+size = [76.0, 76.0]
+value = "a3"
+background = "{a3b}"
+font = 20.0
+click = true
+show_if = "a3on"
+text = "{a3w}"
+color = "#F6E3A8"
+
+[[elements]]
+id = "a3m"
+kind = "text"
+anchor = "center"
+offset = [-598.0, -66.0]
+size = [32.0, 28.0]
+text = "{a3m}"
+font = 20.0
+color = "#10130F"
+show_if = "a3m"
+background = "{a3mc}"
+
+[[elements]]
+id = "a3n"
+kind = "text"
+anchor = "center"
+offset = [-426.0, -52.0]
+size = [300.0, 44.0]
+text = "{a3n}"
+font = 22.0
+color = "{a3c}"
+align = "left"
+show_if = "a3n"
+
+[[elements]]
+id = "a3s"
+kind = "text"
+anchor = "center"
+offset = [-426.0, -15.0]
+size = [300.0, 30.0]
+text = "{a3s}"
+font = 20.0
+color = "#B3A894"
+align = "left"
+show_if = "a3n"
+
+[[elements]]
+id = "a4r"
+kind = "panel"
+anchor = "center"
+offset = [-626.0, 52.0]
+size = [82.0, 82.0]
+background = "{a4r}"
+show_if = "a4on"
+
+[[elements]]
+id = "a4"
+kind = "slot"
+anchor = "center"
+offset = [-626.0, 52.0]
+size = [76.0, 76.0]
+value = "a4"
+background = "{a4b}"
+font = 20.0
+click = true
+show_if = "a4on"
+text = "{a4w}"
+color = "#F6E3A8"
+
+[[elements]]
+id = "a4m"
+kind = "text"
+anchor = "center"
+offset = [-598.0, 22.0]
+size = [32.0, 28.0]
+text = "{a4m}"
+font = 20.0
+color = "#10130F"
+show_if = "a4m"
+background = "{a4mc}"
+
+[[elements]]
+id = "a4n"
+kind = "text"
+anchor = "center"
+offset = [-426.0, 36.0]
+size = [300.0, 44.0]
+text = "{a4n}"
+font = 22.0
+color = "{a4c}"
+align = "left"
+show_if = "a4n"
+
+[[elements]]
+id = "a4s"
+kind = "text"
+anchor = "center"
+offset = [-426.0, 73.0]
+size = [300.0, 30.0]
+text = "{a4s}"
+font = 20.0
+color = "#B3A894"
+align = "left"
+show_if = "a4n"
+
+[[elements]]
+id = "a5r"
+kind = "panel"
+anchor = "center"
+offset = [-626.0, 140.0]
+size = [82.0, 82.0]
+background = "{a5r}"
+show_if = "a5on"
+
+[[elements]]
+id = "a5"
+kind = "slot"
+anchor = "center"
+offset = [-626.0, 140.0]
+size = [76.0, 76.0]
+value = "a5"
+background = "{a5b}"
+font = 20.0
+click = true
+show_if = "a5on"
+text = "{a5w}"
+color = "#F6E3A8"
+
+[[elements]]
+id = "a5m"
+kind = "text"
+anchor = "center"
+offset = [-598.0, 110.0]
+size = [32.0, 28.0]
+text = "{a5m}"
+font = 20.0
+color = "#10130F"
+show_if = "a5m"
+background = "{a5mc}"
+
+[[elements]]
+id = "a5n"
+kind = "text"
+anchor = "center"
+offset = [-426.0, 124.0]
+size = [300.0, 44.0]
+text = "{a5n}"
+font = 22.0
+color = "{a5c}"
+align = "left"
+show_if = "a5n"
+
+[[elements]]
+id = "a5s"
+kind = "text"
+anchor = "center"
+offset = [-426.0, 161.0]
+size = [300.0, 30.0]
+text = "{a5s}"
+font = 20.0
+color = "#B3A894"
+align = "left"
+show_if = "a5n"
+
+[[elements]]
+id = "b1r"
+kind = "panel"
+anchor = "center"
+offset = [-622.0, 238.0]
+size = [90.0, 90.0]
+background = "{b1r}"
+show_if = "b1on"
+
+[[elements]]
+id = "b1"
+kind = "slot"
+anchor = "center"
+offset = [-622.0, 238.0]
+size = [84.0, 84.0]
+value = "b1"
+background = "{b1b}"
+font = 20.0
+click = true
+show_if = "b1on"
+text = "{b1w}"
+color = "#F6E3A8"
+
+[[elements]]
+id = "b1t"
+kind = "text"
+anchor = "center"
+offset = [-622.0, 266.0]
+size = [80.0, 24.0]
+text = "{b1t}"
+font = 20.0
+color = "#F6E3A8"
+show_if = "b1t"
+background = "#0E0B12C8"
+
+[[elements]]
+id = "b1m"
+kind = "text"
+anchor = "center"
+offset = [-590.0, 204.0]
+size = [32.0, 28.0]
+text = "{b1m}"
+font = 20.0
+color = "#10130F"
+show_if = "b1m"
+background = "{b1mc}"
+
+[[elements]]
+id = "b1n"
+kind = "text"
+anchor = "center"
+offset = [-622.0, 308.0]
+size = [108.0, 48.0]
+text = "{b1n}"
+font = 20.0
+color = "#B3A894"
+show_if = "b1n"
+
+[[elements]]
+id = "b2r"
+kind = "panel"
+anchor = "center"
+offset = [-524.0, 238.0]
+size = [90.0, 90.0]
+background = "{b2r}"
+show_if = "b2on"
+
+[[elements]]
+id = "b2"
+kind = "slot"
+anchor = "center"
+offset = [-524.0, 238.0]
+size = [84.0, 84.0]
+value = "b2"
+background = "{b2b}"
+font = 20.0
+click = true
+show_if = "b2on"
+text = "{b2w}"
+color = "#F6E3A8"
+
+[[elements]]
+id = "b2t"
+kind = "text"
+anchor = "center"
+offset = [-524.0, 266.0]
+size = [80.0, 24.0]
+text = "{b2t}"
+font = 20.0
+color = "#F6E3A8"
+show_if = "b2t"
+background = "#0E0B12C8"
+
+[[elements]]
+id = "b2m"
+kind = "text"
+anchor = "center"
+offset = [-492.0, 204.0]
+size = [32.0, 28.0]
+text = "{b2m}"
+font = 20.0
+color = "#10130F"
+show_if = "b2m"
+background = "{b2mc}"
+
+[[elements]]
+id = "b2n"
+kind = "text"
+anchor = "center"
+offset = [-524.0, 308.0]
+size = [108.0, 48.0]
+text = "{b2n}"
+font = 20.0
+color = "#B3A894"
+show_if = "b2n"
+
+[[elements]]
+id = "b3r"
+kind = "panel"
+anchor = "center"
+offset = [-426.0, 238.0]
+size = [90.0, 90.0]
+background = "{b3r}"
+show_if = "b3on"
+
+[[elements]]
+id = "b3"
+kind = "slot"
+anchor = "center"
+offset = [-426.0, 238.0]
+size = [84.0, 84.0]
+value = "b3"
+background = "{b3b}"
+font = 20.0
+click = true
+show_if = "b3on"
+text = "{b3w}"
+color = "#F6E3A8"
+
+[[elements]]
+id = "b3t"
+kind = "text"
+anchor = "center"
+offset = [-426.0, 266.0]
+size = [80.0, 24.0]
+text = "{b3t}"
+font = 20.0
+color = "#F6E3A8"
+show_if = "b3t"
+background = "#0E0B12C8"
+
+[[elements]]
+id = "b3m"
+kind = "text"
+anchor = "center"
+offset = [-394.0, 204.0]
+size = [32.0, 28.0]
+text = "{b3m}"
+font = 20.0
+color = "#10130F"
+show_if = "b3m"
+background = "{b3mc}"
+
+[[elements]]
+id = "b3n"
+kind = "text"
+anchor = "center"
+offset = [-426.0, 308.0]
+size = [108.0, 48.0]
+text = "{b3n}"
+font = 20.0
+color = "#B3A894"
+show_if = "b3n"
+
+[[elements]]
+id = "b4r"
+kind = "panel"
+anchor = "center"
+offset = [-328.0, 238.0]
+size = [90.0, 90.0]
+background = "{b4r}"
+show_if = "b4on"
+
+[[elements]]
+id = "b4"
+kind = "slot"
+anchor = "center"
+offset = [-328.0, 238.0]
+size = [84.0, 84.0]
+value = "b4"
+background = "{b4b}"
+font = 20.0
+click = true
+show_if = "b4on"
+text = "{b4w}"
+color = "#F6E3A8"
+
+[[elements]]
+id = "b4t"
+kind = "text"
+anchor = "center"
+offset = [-328.0, 266.0]
+size = [80.0, 24.0]
+text = "{b4t}"
+font = 20.0
+color = "#F6E3A8"
+show_if = "b4t"
+background = "#0E0B12C8"
+
+[[elements]]
+id = "b4m"
+kind = "text"
+anchor = "center"
+offset = [-296.0, 204.0]
+size = [32.0, 28.0]
+text = "{b4m}"
+font = 20.0
+color = "#10130F"
+show_if = "b4m"
+background = "{b4mc}"
+
+[[elements]]
+id = "b4n"
+kind = "text"
+anchor = "center"
+offset = [-328.0, 308.0]
+size = [108.0, 48.0]
+text = "{b4n}"
+font = 20.0
+color = "#B3A894"
+show_if = "b4n"
+
+[[elements]]
+id = "q1p"
+kind = "panel"
+anchor = "center"
+offset = [-22.5, -103.0]
+size = [455.0, 306.0]
+background = "#221D27"
+show_if = "q1"
+
+[[elements]]
+id = "q1"
+kind = "text"
+anchor = "center"
+offset = [-24.0, -232.0]
+size = [420.0, 32.0]
+text = "{q1}"
+font = 24.0
+color = "#F6E3A8"
+align = "left"
+show_if = "q1"
+
+[[elements]]
+id = "q1k"
+kind = "text"
+anchor = "center"
+offset = [-104.0, -86.0]
+size = [260.0, 256.0]
+text = "{q1k}"
+font = 20.0
+color = "#B3A894"
+align = "left"
+show_if = "q1"
+
+[[elements]]
+id = "q1v"
+kind = "text"
+anchor = "center"
+offset = [107.5, -86.0]
+size = [163.0, 256.0]
+text = "{q1v}"
+font = 20.0
+color = "#ECDFC4"
+align = "right"
+show_if = "q1"
+
+[[elements]]
+id = "q2p"
+kind = "panel"
+anchor = "center"
+offset = [442.5, -103.0]
+size = [455.0, 306.0]
+background = "#221D27"
+show_if = "q2"
+
+[[elements]]
+id = "q2"
+kind = "text"
+anchor = "center"
+offset = [441.0, -232.0]
+size = [420.0, 32.0]
+text = "{q2}"
+font = 24.0
+color = "#F6E3A8"
+align = "left"
+show_if = "q2"
+
+[[elements]]
+id = "q2k"
+kind = "text"
+anchor = "center"
+offset = [361.0, -86.0]
+size = [260.0, 256.0]
+text = "{q2k}"
+font = 20.0
+color = "#B3A894"
+align = "left"
+show_if = "q2"
+
+[[elements]]
+id = "q2v"
+kind = "text"
+anchor = "center"
+offset = [572.5, -86.0]
+size = [163.0, 256.0]
+text = "{q2v}"
+font = 20.0
+color = "#ECDFC4"
+align = "right"
+show_if = "q2"
+
+[[elements]]
+id = "q3p"
+kind = "panel"
+anchor = "center"
+offset = [-22.5, 213.0]
+size = [455.0, 306.0]
+background = "#221D27"
+show_if = "q3"
+
+[[elements]]
+id = "q3"
+kind = "text"
+anchor = "center"
+offset = [-24.0, 84.0]
+size = [420.0, 32.0]
+text = "{q3}"
+font = 24.0
+color = "#F6E3A8"
+align = "left"
+show_if = "q3"
+
+[[elements]]
+id = "q3k"
+kind = "text"
+anchor = "center"
+offset = [-104.0, 230.0]
+size = [260.0, 256.0]
+text = "{q3k}"
+font = 20.0
+color = "#B3A894"
+align = "left"
+show_if = "q3"
+
+[[elements]]
+id = "q3v"
+kind = "text"
+anchor = "center"
+offset = [107.5, 230.0]
+size = [163.0, 256.0]
+text = "{q3v}"
+font = 20.0
+color = "#ECDFC4"
+align = "right"
+show_if = "q3"
+
+[[elements]]
+id = "q4p"
+kind = "panel"
+anchor = "center"
+offset = [442.5, 213.0]
+size = [455.0, 306.0]
+background = "#221D27"
+show_if = "q4"
+
+[[elements]]
+id = "q4"
+kind = "text"
+anchor = "center"
+offset = [441.0, 84.0]
+size = [420.0, 32.0]
+text = "{q4}"
+font = 24.0
+color = "#F6E3A8"
+align = "left"
+show_if = "q4"
+
+[[elements]]
+id = "q4k"
+kind = "text"
+anchor = "center"
+offset = [361.0, 230.0]
+size = [260.0, 256.0]
+text = "{q4k}"
+font = 20.0
+color = "#B3A894"
+align = "left"
+show_if = "q4"
+
+[[elements]]
+id = "q4v"
+kind = "text"
+anchor = "center"
+offset = [572.5, 230.0]
+size = [163.0, 256.0]
+text = "{q4v}"
+font = 20.0
+color = "#ECDFC4"
+align = "right"
+show_if = "q4"
+
+[[elements]]
+id = "toast1"
+kind = "text"
+anchor = "top"
+offset = [0.0, 4.0]
+size = [860.0, 36.0]
+text = "{toast1}"
+font = 20.0
+color = "{toast1c}"
+show_if = "toast1"
+background = "#120F16E8"
+
+[[elements]]
+id = "toast2"
+kind = "text"
+anchor = "top"
+offset = [0.0, 44.0]
+size = [860.0, 36.0]
+text = "{toast2}"
+font = 20.0
+color = "{toast2c}"
+show_if = "toast2"
+background = "#120F16E8"
+
+[[elements]]
+id = "toast3"
+kind = "text"
+anchor = "top"
+offset = [0.0, 84.0]
+size = [860.0, 36.0]
+text = "{toast3}"
+font = 20.0
+color = "{toast3c}"
+show_if = "toast3"
+background = "#120F16E8"
+
+[[elements]]
+id = "fade"
+kind = "panel"
+anchor = "center"
+offset = [0.0, 0.0]
+size = [4000.0, 1080.0]
+background = "#08060AFF"
+show_if = "fade"

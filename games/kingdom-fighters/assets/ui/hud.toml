@@ -1,0 +1,2250 @@
+description = "the fight and the walk"
+
+[[elements]]
+id = "pl_p"
+kind = "panel"
+anchor = "top_left"
+offset = [20.0, 20.0]
+size = [430.0, 74.0]
+background = "#120F16D0"
+
+[[elements]]
+id = "pl_n"
+kind = "text"
+anchor = "top_left"
+offset = [32.0, 24.0]
+size = [300.0, 34.0]
+text = "{pl_n}"
+font = 24.0
+color = "#F6E3A8"
+align = "left"
+
+[[elements]]
+id = "pl_g"
+kind = "text"
+anchor = "top_left"
+offset = [320.0, 24.0]
+size = [88.0, 34.0]
+text = "{pl_g}"
+font = 24.0
+color = "#E8B84A"
+align = "right"
+
+[[elements]]
+id = "pl_c"
+kind = "icon"
+anchor = "top_left"
+offset = [412.0, 26.0]
+size = [30.0, 30.0]
+text = "i_l_gold_coin"
+
+[[elements]]
+id = "pl_x"
+kind = "text"
+anchor = "top_left"
+offset = [32.0, 58.0]
+size = [90.0, 28.0]
+text = "{pl_x}"
+font = 20.0
+color = "#ECDFC4"
+align = "left"
+
+[[elements]]
+id = "pl_xp"
+kind = "bar"
+anchor = "top_left"
+offset = [120.0, 66.0]
+size = [318.0, 12.0]
+value = "pl_xp"
+max = "1"
+color = "#E8B84A"
+background = "#0D0A10D0"
+font = 20.0
+
+[[elements]]
+id = "pm1p"
+kind = "panel"
+anchor = "top_left"
+offset = [20.0, 106.0]
+size = [270.0, 54.0]
+background = "#120F16D0"
+show_if = "pm1"
+
+[[elements]]
+id = "pm1"
+kind = "text"
+anchor = "top_left"
+offset = [30.0, 108.0]
+size = [250.0, 26.0]
+text = "{pm1}"
+font = 20.0
+color = "{pm1c}"
+align = "left"
+show_if = "pm1"
+
+[[elements]]
+id = "pm1h"
+kind = "bar"
+anchor = "top_left"
+offset = [30.0, 136.0]
+size = [250.0, 10.0]
+value = "pm1h"
+max = "1"
+color = "#B8323A"
+background = "#0D0A10D0"
+font = 20.0
+show_if = "pm1"
+
+[[elements]]
+id = "pm1m"
+kind = "bar"
+anchor = "top_left"
+offset = [30.0, 149.0]
+size = [250.0, 5.0]
+value = "pm1m"
+max = "1"
+color = "#4A7FD0"
+background = "#0D0A10D0"
+font = 20.0
+show_if = "pm1"
+
+[[elements]]
+id = "pm2p"
+kind = "panel"
+anchor = "top_left"
+offset = [20.0, 168.0]
+size = [270.0, 54.0]
+background = "#120F16D0"
+show_if = "pm2"
+
+[[elements]]
+id = "pm2"
+kind = "text"
+anchor = "top_left"
+offset = [30.0, 170.0]
+size = [250.0, 26.0]
+text = "{pm2}"
+font = 20.0
+color = "{pm2c}"
+align = "left"
+show_if = "pm2"
+
+[[elements]]
+id = "pm2h"
+kind = "bar"
+anchor = "top_left"
+offset = [30.0, 198.0]
+size = [250.0, 10.0]
+value = "pm2h"
+max = "1"
+color = "#B8323A"
+background = "#0D0A10D0"
+font = 20.0
+show_if = "pm2"
+
+[[elements]]
+id = "pm2m"
+kind = "bar"
+anchor = "top_left"
+offset = [30.0, 211.0]
+size = [250.0, 5.0]
+value = "pm2m"
+max = "1"
+color = "#4A7FD0"
+background = "#0D0A10D0"
+font = 20.0
+show_if = "pm2"
+
+[[elements]]
+id = "pm3p"
+kind = "panel"
+anchor = "top_left"
+offset = [20.0, 230.0]
+size = [270.0, 54.0]
+background = "#120F16D0"
+show_if = "pm3"
+
+[[elements]]
+id = "pm3"
+kind = "text"
+anchor = "top_left"
+offset = [30.0, 232.0]
+size = [250.0, 26.0]
+text = "{pm3}"
+font = 20.0
+color = "{pm3c}"
+align = "left"
+show_if = "pm3"
+
+[[elements]]
+id = "pm3h"
+kind = "bar"
+anchor = "top_left"
+offset = [30.0, 260.0]
+size = [250.0, 10.0]
+value = "pm3h"
+max = "1"
+color = "#B8323A"
+background = "#0D0A10D0"
+font = 20.0
+show_if = "pm3"
+
+[[elements]]
+id = "pm3m"
+kind = "bar"
+anchor = "top_left"
+offset = [30.0, 273.0]
+size = [250.0, 5.0]
+value = "pm3m"
+max = "1"
+color = "#4A7FD0"
+background = "#0D0A10D0"
+font = 20.0
+show_if = "pm3"
+
+[[elements]]
+id = "where"
+kind = "text"
+anchor = "top_right"
+offset = [-20.0, 20.0]
+size = [420.0, 40.0]
+text = "{where}"
+font = 24.0
+color = "#F6E3A8"
+show_if = "where"
+background = "#120F16D0"
+
+[[elements]]
+id = "mm1"
+kind = "panel"
+anchor = "top_right"
+offset = [-388.0, 68.0]
+size = [24.0, 24.0]
+background = "{mm1}"
+show_if = "mm"
+
+[[elements]]
+id = "mm2"
+kind = "panel"
+anchor = "top_right"
+offset = [-362.0, 68.0]
+size = [24.0, 24.0]
+background = "{mm2}"
+show_if = "mm"
+
+[[elements]]
+id = "mm3"
+kind = "panel"
+anchor = "top_right"
+offset = [-336.0, 68.0]
+size = [24.0, 24.0]
+background = "{mm3}"
+show_if = "mm"
+
+[[elements]]
+id = "mm4"
+kind = "panel"
+anchor = "top_right"
+offset = [-310.0, 68.0]
+size = [24.0, 24.0]
+background = "{mm4}"
+show_if = "mm"
+
+[[elements]]
+id = "mm5"
+kind = "panel"
+anchor = "top_right"
+offset = [-284.0, 68.0]
+size = [24.0, 24.0]
+background = "{mm5}"
+show_if = "mm"
+
+[[elements]]
+id = "mm6"
+kind = "panel"
+anchor = "top_right"
+offset = [-258.0, 68.0]
+size = [24.0, 24.0]
+background = "{mm6}"
+show_if = "mm"
+
+[[elements]]
+id = "mm7"
+kind = "panel"
+anchor = "top_right"
+offset = [-232.0, 68.0]
+size = [24.0, 24.0]
+background = "{mm7}"
+show_if = "mm"
+
+[[elements]]
+id = "mm8"
+kind = "panel"
+anchor = "top_right"
+offset = [-206.0, 68.0]
+size = [24.0, 24.0]
+background = "{mm8}"
+show_if = "mm"
+
+[[elements]]
+id = "mm9"
+kind = "panel"
+anchor = "top_right"
+offset = [-180.0, 68.0]
+size = [24.0, 24.0]
+background = "{mm9}"
+show_if = "mm"
+
+[[elements]]
+id = "mm10"
+kind = "panel"
+anchor = "top_right"
+offset = [-154.0, 68.0]
+size = [24.0, 24.0]
+background = "{mm10}"
+show_if = "mm"
+
+[[elements]]
+id = "mm11"
+kind = "panel"
+anchor = "top_right"
+offset = [-128.0, 68.0]
+size = [24.0, 24.0]
+background = "{mm11}"
+show_if = "mm"
+
+[[elements]]
+id = "mm12"
+kind = "panel"
+anchor = "top_right"
+offset = [-102.0, 68.0]
+size = [24.0, 24.0]
+background = "{mm12}"
+show_if = "mm"
+
+[[elements]]
+id = "mm13"
+kind = "panel"
+anchor = "top_right"
+offset = [-76.0, 68.0]
+size = [24.0, 24.0]
+background = "{mm13}"
+show_if = "mm"
+
+[[elements]]
+id = "mm14"
+kind = "panel"
+anchor = "top_right"
+offset = [-50.0, 68.0]
+size = [24.0, 24.0]
+background = "{mm14}"
+show_if = "mm"
+
+[[elements]]
+id = "mm15"
+kind = "panel"
+anchor = "top_right"
+offset = [-388.0, 94.0]
+size = [24.0, 24.0]
+background = "{mm15}"
+show_if = "mm"
+
+[[elements]]
+id = "mm16"
+kind = "panel"
+anchor = "top_right"
+offset = [-362.0, 94.0]
+size = [24.0, 24.0]
+background = "{mm16}"
+show_if = "mm"
+
+[[elements]]
+id = "mm17"
+kind = "panel"
+anchor = "top_right"
+offset = [-336.0, 94.0]
+size = [24.0, 24.0]
+background = "{mm17}"
+show_if = "mm"
+
+[[elements]]
+id = "mm18"
+kind = "panel"
+anchor = "top_right"
+offset = [-310.0, 94.0]
+size = [24.0, 24.0]
+background = "{mm18}"
+show_if = "mm"
+
+[[elements]]
+id = "mm19"
+kind = "panel"
+anchor = "top_right"
+offset = [-284.0, 94.0]
+size = [24.0, 24.0]
+background = "{mm19}"
+show_if = "mm"
+
+[[elements]]
+id = "mm20"
+kind = "panel"
+anchor = "top_right"
+offset = [-258.0, 94.0]
+size = [24.0, 24.0]
+background = "{mm20}"
+show_if = "mm"
+
+[[elements]]
+id = "mm21"
+kind = "panel"
+anchor = "top_right"
+offset = [-232.0, 94.0]
+size = [24.0, 24.0]
+background = "{mm21}"
+show_if = "mm"
+
+[[elements]]
+id = "mm22"
+kind = "panel"
+anchor = "top_right"
+offset = [-206.0, 94.0]
+size = [24.0, 24.0]
+background = "{mm22}"
+show_if = "mm"
+
+[[elements]]
+id = "mm23"
+kind = "panel"
+anchor = "top_right"
+offset = [-180.0, 94.0]
+size = [24.0, 24.0]
+background = "{mm23}"
+show_if = "mm"
+
+[[elements]]
+id = "mm24"
+kind = "panel"
+anchor = "top_right"
+offset = [-154.0, 94.0]
+size = [24.0, 24.0]
+background = "{mm24}"
+show_if = "mm"
+
+[[elements]]
+id = "mm25"
+kind = "panel"
+anchor = "top_right"
+offset = [-128.0, 94.0]
+size = [24.0, 24.0]
+background = "{mm25}"
+show_if = "mm"
+
+[[elements]]
+id = "mm26"
+kind = "panel"
+anchor = "top_right"
+offset = [-102.0, 94.0]
+size = [24.0, 24.0]
+background = "{mm26}"
+show_if = "mm"
+
+[[elements]]
+id = "mm27"
+kind = "panel"
+anchor = "top_right"
+offset = [-76.0, 94.0]
+size = [24.0, 24.0]
+background = "{mm27}"
+show_if = "mm"
+
+[[elements]]
+id = "mm28"
+kind = "panel"
+anchor = "top_right"
+offset = [-50.0, 94.0]
+size = [24.0, 24.0]
+background = "{mm28}"
+show_if = "mm"
+
+[[elements]]
+id = "mm29"
+kind = "panel"
+anchor = "top_right"
+offset = [-388.0, 120.0]
+size = [24.0, 24.0]
+background = "{mm29}"
+show_if = "mm"
+
+[[elements]]
+id = "mm30"
+kind = "panel"
+anchor = "top_right"
+offset = [-362.0, 120.0]
+size = [24.0, 24.0]
+background = "{mm30}"
+show_if = "mm"
+
+[[elements]]
+id = "mm31"
+kind = "panel"
+anchor = "top_right"
+offset = [-336.0, 120.0]
+size = [24.0, 24.0]
+background = "{mm31}"
+show_if = "mm"
+
+[[elements]]
+id = "mm32"
+kind = "panel"
+anchor = "top_right"
+offset = [-310.0, 120.0]
+size = [24.0, 24.0]
+background = "{mm32}"
+show_if = "mm"
+
+[[elements]]
+id = "mm33"
+kind = "panel"
+anchor = "top_right"
+offset = [-284.0, 120.0]
+size = [24.0, 24.0]
+background = "{mm33}"
+show_if = "mm"
+
+[[elements]]
+id = "mm34"
+kind = "panel"
+anchor = "top_right"
+offset = [-258.0, 120.0]
+size = [24.0, 24.0]
+background = "{mm34}"
+show_if = "mm"
+
+[[elements]]
+id = "mm35"
+kind = "panel"
+anchor = "top_right"
+offset = [-232.0, 120.0]
+size = [24.0, 24.0]
+background = "{mm35}"
+show_if = "mm"
+
+[[elements]]
+id = "mm36"
+kind = "panel"
+anchor = "top_right"
+offset = [-206.0, 120.0]
+size = [24.0, 24.0]
+background = "{mm36}"
+show_if = "mm"
+
+[[elements]]
+id = "mm37"
+kind = "panel"
+anchor = "top_right"
+offset = [-180.0, 120.0]
+size = [24.0, 24.0]
+background = "{mm37}"
+show_if = "mm"
+
+[[elements]]
+id = "mm38"
+kind = "panel"
+anchor = "top_right"
+offset = [-154.0, 120.0]
+size = [24.0, 24.0]
+background = "{mm38}"
+show_if = "mm"
+
+[[elements]]
+id = "mm39"
+kind = "panel"
+anchor = "top_right"
+offset = [-128.0, 120.0]
+size = [24.0, 24.0]
+background = "{mm39}"
+show_if = "mm"
+
+[[elements]]
+id = "mm40"
+kind = "panel"
+anchor = "top_right"
+offset = [-102.0, 120.0]
+size = [24.0, 24.0]
+background = "{mm40}"
+show_if = "mm"
+
+[[elements]]
+id = "mm41"
+kind = "panel"
+anchor = "top_right"
+offset = [-76.0, 120.0]
+size = [24.0, 24.0]
+background = "{mm41}"
+show_if = "mm"
+
+[[elements]]
+id = "mm42"
+kind = "panel"
+anchor = "top_right"
+offset = [-50.0, 120.0]
+size = [24.0, 24.0]
+background = "{mm42}"
+show_if = "mm"
+
+[[elements]]
+id = "mm43"
+kind = "panel"
+anchor = "top_right"
+offset = [-388.0, 146.0]
+size = [24.0, 24.0]
+background = "{mm43}"
+show_if = "mm"
+
+[[elements]]
+id = "mm44"
+kind = "panel"
+anchor = "top_right"
+offset = [-362.0, 146.0]
+size = [24.0, 24.0]
+background = "{mm44}"
+show_if = "mm"
+
+[[elements]]
+id = "mm45"
+kind = "panel"
+anchor = "top_right"
+offset = [-336.0, 146.0]
+size = [24.0, 24.0]
+background = "{mm45}"
+show_if = "mm"
+
+[[elements]]
+id = "mm46"
+kind = "panel"
+anchor = "top_right"
+offset = [-310.0, 146.0]
+size = [24.0, 24.0]
+background = "{mm46}"
+show_if = "mm"
+
+[[elements]]
+id = "mm47"
+kind = "panel"
+anchor = "top_right"
+offset = [-284.0, 146.0]
+size = [24.0, 24.0]
+background = "{mm47}"
+show_if = "mm"
+
+[[elements]]
+id = "mm48"
+kind = "panel"
+anchor = "top_right"
+offset = [-258.0, 146.0]
+size = [24.0, 24.0]
+background = "{mm48}"
+show_if = "mm"
+
+[[elements]]
+id = "mm49"
+kind = "panel"
+anchor = "top_right"
+offset = [-232.0, 146.0]
+size = [24.0, 24.0]
+background = "{mm49}"
+show_if = "mm"
+
+[[elements]]
+id = "mm50"
+kind = "panel"
+anchor = "top_right"
+offset = [-206.0, 146.0]
+size = [24.0, 24.0]
+background = "{mm50}"
+show_if = "mm"
+
+[[elements]]
+id = "mm51"
+kind = "panel"
+anchor = "top_right"
+offset = [-180.0, 146.0]
+size = [24.0, 24.0]
+background = "{mm51}"
+show_if = "mm"
+
+[[elements]]
+id = "mm52"
+kind = "panel"
+anchor = "top_right"
+offset = [-154.0, 146.0]
+size = [24.0, 24.0]
+background = "{mm52}"
+show_if = "mm"
+
+[[elements]]
+id = "mm53"
+kind = "panel"
+anchor = "top_right"
+offset = [-128.0, 146.0]
+size = [24.0, 24.0]
+background = "{mm53}"
+show_if = "mm"
+
+[[elements]]
+id = "mm54"
+kind = "panel"
+anchor = "top_right"
+offset = [-102.0, 146.0]
+size = [24.0, 24.0]
+background = "{mm54}"
+show_if = "mm"
+
+[[elements]]
+id = "mm55"
+kind = "panel"
+anchor = "top_right"
+offset = [-76.0, 146.0]
+size = [24.0, 24.0]
+background = "{mm55}"
+show_if = "mm"
+
+[[elements]]
+id = "mm56"
+kind = "panel"
+anchor = "top_right"
+offset = [-50.0, 146.0]
+size = [24.0, 24.0]
+background = "{mm56}"
+show_if = "mm"
+
+[[elements]]
+id = "mm57"
+kind = "panel"
+anchor = "top_right"
+offset = [-388.0, 172.0]
+size = [24.0, 24.0]
+background = "{mm57}"
+show_if = "mm"
+
+[[elements]]
+id = "mm58"
+kind = "panel"
+anchor = "top_right"
+offset = [-362.0, 172.0]
+size = [24.0, 24.0]
+background = "{mm58}"
+show_if = "mm"
+
+[[elements]]
+id = "mm59"
+kind = "panel"
+anchor = "top_right"
+offset = [-336.0, 172.0]
+size = [24.0, 24.0]
+background = "{mm59}"
+show_if = "mm"
+
+[[elements]]
+id = "mm60"
+kind = "panel"
+anchor = "top_right"
+offset = [-310.0, 172.0]
+size = [24.0, 24.0]
+background = "{mm60}"
+show_if = "mm"
+
+[[elements]]
+id = "mm61"
+kind = "panel"
+anchor = "top_right"
+offset = [-284.0, 172.0]
+size = [24.0, 24.0]
+background = "{mm61}"
+show_if = "mm"
+
+[[elements]]
+id = "mm62"
+kind = "panel"
+anchor = "top_right"
+offset = [-258.0, 172.0]
+size = [24.0, 24.0]
+background = "{mm62}"
+show_if = "mm"
+
+[[elements]]
+id = "mm63"
+kind = "panel"
+anchor = "top_right"
+offset = [-232.0, 172.0]
+size = [24.0, 24.0]
+background = "{mm63}"
+show_if = "mm"
+
+[[elements]]
+id = "mm64"
+kind = "panel"
+anchor = "top_right"
+offset = [-206.0, 172.0]
+size = [24.0, 24.0]
+background = "{mm64}"
+show_if = "mm"
+
+[[elements]]
+id = "mm65"
+kind = "panel"
+anchor = "top_right"
+offset = [-180.0, 172.0]
+size = [24.0, 24.0]
+background = "{mm65}"
+show_if = "mm"
+
+[[elements]]
+id = "mm66"
+kind = "panel"
+anchor = "top_right"
+offset = [-154.0, 172.0]
+size = [24.0, 24.0]
+background = "{mm66}"
+show_if = "mm"
+
+[[elements]]
+id = "mm67"
+kind = "panel"
+anchor = "top_right"
+offset = [-128.0, 172.0]
+size = [24.0, 24.0]
+background = "{mm67}"
+show_if = "mm"
+
+[[elements]]
+id = "mm68"
+kind = "panel"
+anchor = "top_right"
+offset = [-102.0, 172.0]
+size = [24.0, 24.0]
+background = "{mm68}"
+show_if = "mm"
+
+[[elements]]
+id = "mm69"
+kind = "panel"
+anchor = "top_right"
+offset = [-76.0, 172.0]
+size = [24.0, 24.0]
+background = "{mm69}"
+show_if = "mm"
+
+[[elements]]
+id = "mm70"
+kind = "panel"
+anchor = "top_right"
+offset = [-50.0, 172.0]
+size = [24.0, 24.0]
+background = "{mm70}"
+show_if = "mm"
+
+[[elements]]
+id = "mm71"
+kind = "panel"
+anchor = "top_right"
+offset = [-388.0, 198.0]
+size = [24.0, 24.0]
+background = "{mm71}"
+show_if = "mm"
+
+[[elements]]
+id = "mm72"
+kind = "panel"
+anchor = "top_right"
+offset = [-362.0, 198.0]
+size = [24.0, 24.0]
+background = "{mm72}"
+show_if = "mm"
+
+[[elements]]
+id = "mm73"
+kind = "panel"
+anchor = "top_right"
+offset = [-336.0, 198.0]
+size = [24.0, 24.0]
+background = "{mm73}"
+show_if = "mm"
+
+[[elements]]
+id = "mm74"
+kind = "panel"
+anchor = "top_right"
+offset = [-310.0, 198.0]
+size = [24.0, 24.0]
+background = "{mm74}"
+show_if = "mm"
+
+[[elements]]
+id = "mm75"
+kind = "panel"
+anchor = "top_right"
+offset = [-284.0, 198.0]
+size = [24.0, 24.0]
+background = "{mm75}"
+show_if = "mm"
+
+[[elements]]
+id = "mm76"
+kind = "panel"
+anchor = "top_right"
+offset = [-258.0, 198.0]
+size = [24.0, 24.0]
+background = "{mm76}"
+show_if = "mm"
+
+[[elements]]
+id = "mm77"
+kind = "panel"
+anchor = "top_right"
+offset = [-232.0, 198.0]
+size = [24.0, 24.0]
+background = "{mm77}"
+show_if = "mm"
+
+[[elements]]
+id = "mm78"
+kind = "panel"
+anchor = "top_right"
+offset = [-206.0, 198.0]
+size = [24.0, 24.0]
+background = "{mm78}"
+show_if = "mm"
+
+[[elements]]
+id = "mm79"
+kind = "panel"
+anchor = "top_right"
+offset = [-180.0, 198.0]
+size = [24.0, 24.0]
+background = "{mm79}"
+show_if = "mm"
+
+[[elements]]
+id = "mm80"
+kind = "panel"
+anchor = "top_right"
+offset = [-154.0, 198.0]
+size = [24.0, 24.0]
+background = "{mm80}"
+show_if = "mm"
+
+[[elements]]
+id = "mm81"
+kind = "panel"
+anchor = "top_right"
+offset = [-128.0, 198.0]
+size = [24.0, 24.0]
+background = "{mm81}"
+show_if = "mm"
+
+[[elements]]
+id = "mm82"
+kind = "panel"
+anchor = "top_right"
+offset = [-102.0, 198.0]
+size = [24.0, 24.0]
+background = "{mm82}"
+show_if = "mm"
+
+[[elements]]
+id = "mm83"
+kind = "panel"
+anchor = "top_right"
+offset = [-76.0, 198.0]
+size = [24.0, 24.0]
+background = "{mm83}"
+show_if = "mm"
+
+[[elements]]
+id = "mm84"
+kind = "panel"
+anchor = "top_right"
+offset = [-50.0, 198.0]
+size = [24.0, 24.0]
+background = "{mm84}"
+show_if = "mm"
+
+[[elements]]
+id = "mm85"
+kind = "panel"
+anchor = "top_right"
+offset = [-388.0, 224.0]
+size = [24.0, 24.0]
+background = "{mm85}"
+show_if = "mm"
+
+[[elements]]
+id = "mm86"
+kind = "panel"
+anchor = "top_right"
+offset = [-362.0, 224.0]
+size = [24.0, 24.0]
+background = "{mm86}"
+show_if = "mm"
+
+[[elements]]
+id = "mm87"
+kind = "panel"
+anchor = "top_right"
+offset = [-336.0, 224.0]
+size = [24.0, 24.0]
+background = "{mm87}"
+show_if = "mm"
+
+[[elements]]
+id = "mm88"
+kind = "panel"
+anchor = "top_right"
+offset = [-310.0, 224.0]
+size = [24.0, 24.0]
+background = "{mm88}"
+show_if = "mm"
+
+[[elements]]
+id = "mm89"
+kind = "panel"
+anchor = "top_right"
+offset = [-284.0, 224.0]
+size = [24.0, 24.0]
+background = "{mm89}"
+show_if = "mm"
+
+[[elements]]
+id = "mm90"
+kind = "panel"
+anchor = "top_right"
+offset = [-258.0, 224.0]
+size = [24.0, 24.0]
+background = "{mm90}"
+show_if = "mm"
+
+[[elements]]
+id = "mm91"
+kind = "panel"
+anchor = "top_right"
+offset = [-232.0, 224.0]
+size = [24.0, 24.0]
+background = "{mm91}"
+show_if = "mm"
+
+[[elements]]
+id = "mm92"
+kind = "panel"
+anchor = "top_right"
+offset = [-206.0, 224.0]
+size = [24.0, 24.0]
+background = "{mm92}"
+show_if = "mm"
+
+[[elements]]
+id = "mm93"
+kind = "panel"
+anchor = "top_right"
+offset = [-180.0, 224.0]
+size = [24.0, 24.0]
+background = "{mm93}"
+show_if = "mm"
+
+[[elements]]
+id = "mm94"
+kind = "panel"
+anchor = "top_right"
+offset = [-154.0, 224.0]
+size = [24.0, 24.0]
+background = "{mm94}"
+show_if = "mm"
+
+[[elements]]
+id = "mm95"
+kind = "panel"
+anchor = "top_right"
+offset = [-128.0, 224.0]
+size = [24.0, 24.0]
+background = "{mm95}"
+show_if = "mm"
+
+[[elements]]
+id = "mm96"
+kind = "panel"
+anchor = "top_right"
+offset = [-102.0, 224.0]
+size = [24.0, 24.0]
+background = "{mm96}"
+show_if = "mm"
+
+[[elements]]
+id = "mm97"
+kind = "panel"
+anchor = "top_right"
+offset = [-76.0, 224.0]
+size = [24.0, 24.0]
+background = "{mm97}"
+show_if = "mm"
+
+[[elements]]
+id = "mm98"
+kind = "panel"
+anchor = "top_right"
+offset = [-50.0, 224.0]
+size = [24.0, 24.0]
+background = "{mm98}"
+show_if = "mm"
+
+[[elements]]
+id = "mm99"
+kind = "panel"
+anchor = "top_right"
+offset = [-388.0, 250.0]
+size = [24.0, 24.0]
+background = "{mm99}"
+show_if = "mm"
+
+[[elements]]
+id = "mm100"
+kind = "panel"
+anchor = "top_right"
+offset = [-362.0, 250.0]
+size = [24.0, 24.0]
+background = "{mm100}"
+show_if = "mm"
+
+[[elements]]
+id = "mm101"
+kind = "panel"
+anchor = "top_right"
+offset = [-336.0, 250.0]
+size = [24.0, 24.0]
+background = "{mm101}"
+show_if = "mm"
+
+[[elements]]
+id = "mm102"
+kind = "panel"
+anchor = "top_right"
+offset = [-310.0, 250.0]
+size = [24.0, 24.0]
+background = "{mm102}"
+show_if = "mm"
+
+[[elements]]
+id = "mm103"
+kind = "panel"
+anchor = "top_right"
+offset = [-284.0, 250.0]
+size = [24.0, 24.0]
+background = "{mm103}"
+show_if = "mm"
+
+[[elements]]
+id = "mm104"
+kind = "panel"
+anchor = "top_right"
+offset = [-258.0, 250.0]
+size = [24.0, 24.0]
+background = "{mm104}"
+show_if = "mm"
+
+[[elements]]
+id = "mm105"
+kind = "panel"
+anchor = "top_right"
+offset = [-232.0, 250.0]
+size = [24.0, 24.0]
+background = "{mm105}"
+show_if = "mm"
+
+[[elements]]
+id = "mm106"
+kind = "panel"
+anchor = "top_right"
+offset = [-206.0, 250.0]
+size = [24.0, 24.0]
+background = "{mm106}"
+show_if = "mm"
+
+[[elements]]
+id = "mm107"
+kind = "panel"
+anchor = "top_right"
+offset = [-180.0, 250.0]
+size = [24.0, 24.0]
+background = "{mm107}"
+show_if = "mm"
+
+[[elements]]
+id = "mm108"
+kind = "panel"
+anchor = "top_right"
+offset = [-154.0, 250.0]
+size = [24.0, 24.0]
+background = "{mm108}"
+show_if = "mm"
+
+[[elements]]
+id = "mm109"
+kind = "panel"
+anchor = "top_right"
+offset = [-128.0, 250.0]
+size = [24.0, 24.0]
+background = "{mm109}"
+show_if = "mm"
+
+[[elements]]
+id = "mm110"
+kind = "panel"
+anchor = "top_right"
+offset = [-102.0, 250.0]
+size = [24.0, 24.0]
+background = "{mm110}"
+show_if = "mm"
+
+[[elements]]
+id = "mm111"
+kind = "panel"
+anchor = "top_right"
+offset = [-76.0, 250.0]
+size = [24.0, 24.0]
+background = "{mm111}"
+show_if = "mm"
+
+[[elements]]
+id = "mm112"
+kind = "panel"
+anchor = "top_right"
+offset = [-50.0, 250.0]
+size = [24.0, 24.0]
+background = "{mm112}"
+show_if = "mm"
+
+[[elements]]
+id = "mm113"
+kind = "panel"
+anchor = "top_right"
+offset = [-388.0, 276.0]
+size = [24.0, 24.0]
+background = "{mm113}"
+show_if = "mm"
+
+[[elements]]
+id = "mm114"
+kind = "panel"
+anchor = "top_right"
+offset = [-362.0, 276.0]
+size = [24.0, 24.0]
+background = "{mm114}"
+show_if = "mm"
+
+[[elements]]
+id = "mm115"
+kind = "panel"
+anchor = "top_right"
+offset = [-336.0, 276.0]
+size = [24.0, 24.0]
+background = "{mm115}"
+show_if = "mm"
+
+[[elements]]
+id = "mm116"
+kind = "panel"
+anchor = "top_right"
+offset = [-310.0, 276.0]
+size = [24.0, 24.0]
+background = "{mm116}"
+show_if = "mm"
+
+[[elements]]
+id = "mm117"
+kind = "panel"
+anchor = "top_right"
+offset = [-284.0, 276.0]
+size = [24.0, 24.0]
+background = "{mm117}"
+show_if = "mm"
+
+[[elements]]
+id = "mm118"
+kind = "panel"
+anchor = "top_right"
+offset = [-258.0, 276.0]
+size = [24.0, 24.0]
+background = "{mm118}"
+show_if = "mm"
+
+[[elements]]
+id = "mm119"
+kind = "panel"
+anchor = "top_right"
+offset = [-232.0, 276.0]
+size = [24.0, 24.0]
+background = "{mm119}"
+show_if = "mm"
+
+[[elements]]
+id = "mm120"
+kind = "panel"
+anchor = "top_right"
+offset = [-206.0, 276.0]
+size = [24.0, 24.0]
+background = "{mm120}"
+show_if = "mm"
+
+[[elements]]
+id = "mm121"
+kind = "panel"
+anchor = "top_right"
+offset = [-180.0, 276.0]
+size = [24.0, 24.0]
+background = "{mm121}"
+show_if = "mm"
+
+[[elements]]
+id = "mm122"
+kind = "panel"
+anchor = "top_right"
+offset = [-154.0, 276.0]
+size = [24.0, 24.0]
+background = "{mm122}"
+show_if = "mm"
+
+[[elements]]
+id = "mm123"
+kind = "panel"
+anchor = "top_right"
+offset = [-128.0, 276.0]
+size = [24.0, 24.0]
+background = "{mm123}"
+show_if = "mm"
+
+[[elements]]
+id = "mm124"
+kind = "panel"
+anchor = "top_right"
+offset = [-102.0, 276.0]
+size = [24.0, 24.0]
+background = "{mm124}"
+show_if = "mm"
+
+[[elements]]
+id = "mm125"
+kind = "panel"
+anchor = "top_right"
+offset = [-76.0, 276.0]
+size = [24.0, 24.0]
+background = "{mm125}"
+show_if = "mm"
+
+[[elements]]
+id = "mm126"
+kind = "panel"
+anchor = "top_right"
+offset = [-50.0, 276.0]
+size = [24.0, 24.0]
+background = "{mm126}"
+show_if = "mm"
+
+[[elements]]
+id = "mm_l"
+kind = "text"
+anchor = "top_right"
+offset = [-20.0, 306.0]
+size = [420.0, 28.0]
+text = "{mm_l}"
+font = 20.0
+color = "#B3A894"
+show_if = "mm_l"
+background = "#120F16D0"
+
+[[elements]]
+id = "q_p"
+kind = "panel"
+anchor = "top_right"
+offset = [-20.0, 344.0]
+size = [380.0, 96.0]
+background = "#120F16D0"
+show_if = "q_t"
+
+[[elements]]
+id = "q_t"
+kind = "text"
+anchor = "top_right"
+offset = [-32.0, 348.0]
+size = [356.0, 30.0]
+text = "{q_t}"
+font = 22.0
+color = "#E8B84A"
+align = "left"
+show_if = "q_t"
+
+[[elements]]
+id = "q_s"
+kind = "text"
+anchor = "top_right"
+offset = [-32.0, 378.0]
+size = [356.0, 56.0]
+text = "{q_s}"
+font = 20.0
+color = "#ECDFC4"
+align = "left"
+show_if = "q_t"
+
+[[elements]]
+id = "side1"
+kind = "text"
+anchor = "top_right"
+offset = [-20.0, 450.0]
+size = [300.0, 32.0]
+text = "{side1}"
+font = 20.0
+color = "{side1c}"
+align = "right"
+show_if = "side1"
+background = "#120F16D0"
+
+[[elements]]
+id = "side2"
+kind = "text"
+anchor = "top_right"
+offset = [-20.0, 486.0]
+size = [300.0, 32.0]
+text = "{side2}"
+font = 20.0
+color = "{side2c}"
+align = "right"
+show_if = "side2"
+background = "#120F16D0"
+
+[[elements]]
+id = "side3"
+kind = "text"
+anchor = "top_right"
+offset = [-20.0, 522.0]
+size = [300.0, 32.0]
+text = "{side3}"
+font = 20.0
+color = "{side3c}"
+align = "right"
+show_if = "side3"
+background = "#120F16D0"
+
+[[elements]]
+id = "side4"
+kind = "text"
+anchor = "top_right"
+offset = [-20.0, 558.0]
+size = [300.0, 32.0]
+text = "{side4}"
+font = 20.0
+color = "{side4c}"
+align = "right"
+show_if = "side4"
+background = "#120F16D0"
+
+[[elements]]
+id = "bo_p"
+kind = "panel"
+anchor = "top"
+offset = [0.0, 16.0]
+size = [900.0, 84.0]
+background = "#120F16D0"
+show_if = "bo"
+
+[[elements]]
+id = "bo"
+kind = "text"
+anchor = "top"
+offset = [-120.0, 18.0]
+size = [620.0, 36.0]
+text = "{bo}"
+font = 26.0
+color = "#F6E3A8"
+align = "left"
+show_if = "bo"
+
+[[elements]]
+id = "bo_r"
+kind = "text"
+anchor = "top"
+offset = [310.0, 18.0]
+size = [240.0, 36.0]
+text = "{bo_r}"
+font = 22.0
+color = "{bo_c}"
+align = "right"
+show_if = "bo"
+
+[[elements]]
+id = "bo_h"
+kind = "bar"
+anchor = "top"
+offset = [0.0, 56.0]
+size = [868.0, 22.0]
+value = "bo_h"
+max = "1"
+color = "#B8323A"
+background = "#0D0A10D0"
+font = 20.0
+show_if = "bo"
+
+[[elements]]
+id = "bo_s"
+kind = "bar"
+anchor = "top"
+offset = [0.0, 81.0]
+size = [868.0, 8.0]
+value = "bo_s"
+max = "1"
+color = "#C9D2DC"
+background = "#0D0A10D0"
+font = 20.0
+show_if = "bo"
+
+[[elements]]
+id = "bo_m1"
+kind = "panel"
+anchor = "top"
+offset = [-260.4, 56.0]
+size = [4.0, 22.0]
+background = "#ECDFC4"
+show_if = "bo_m1"
+
+[[elements]]
+id = "bo_m2"
+kind = "panel"
+anchor = "top"
+offset = [-86.8, 56.0]
+size = [4.0, 22.0]
+background = "#ECDFC4"
+show_if = "bo_m2"
+
+[[elements]]
+id = "bo_m3"
+kind = "panel"
+anchor = "top"
+offset = [86.8, 56.0]
+size = [4.0, 22.0]
+background = "#ECDFC4"
+show_if = "bo_m3"
+
+[[elements]]
+id = "bo_m4"
+kind = "panel"
+anchor = "top"
+offset = [260.4, 56.0]
+size = [4.0, 22.0]
+background = "#ECDFC4"
+show_if = "bo_m4"
+
+[[elements]]
+id = "goal"
+kind = "text"
+anchor = "top"
+offset = [0.0, 100.0]
+size = [880.0, 36.0]
+text = "{goal}"
+font = 20.0
+color = "#F6E3A8"
+show_if = "goal"
+background = "#120F16D0"
+
+[[elements]]
+id = "note"
+kind = "text"
+anchor = "center"
+offset = [0.0, -245.0]
+size = [1200.0, 90.0]
+text = "{note}"
+font = 66.0
+color = "{note_c}"
+show_if = "note"
+
+[[elements]]
+id = "note_s"
+kind = "text"
+anchor = "center"
+offset = [0.0, -182.0]
+size = [1000.0, 44.0]
+text = "{note_s}"
+font = 28.0
+color = "#ECDFC4"
+show_if = "note_s"
+
+[[elements]]
+id = "combo"
+kind = "text"
+anchor = "right"
+offset = [-60.0, 110.0]
+size = [260.0, 80.0]
+text = "{combo}"
+font = 64.0
+color = "#E8B84A"
+align = "right"
+show_if = "combo"
+
+[[elements]]
+id = "combo_s"
+kind = "text"
+anchor = "right"
+offset = [-60.0, 166.0]
+size = [260.0, 36.0]
+text = "{combo_s}"
+font = 24.0
+color = "#ECDFC4"
+align = "right"
+show_if = "combo"
+
+[[elements]]
+id = "say"
+kind = "text"
+anchor = "bottom"
+offset = [0.0, -308.0]
+size = [1100.0, 40.0]
+text = "{say}"
+font = 22.0
+color = "#F6E3A8"
+show_if = "say"
+background = "#120F16D0"
+
+[[elements]]
+id = "guide"
+kind = "text"
+anchor = "bottom"
+offset = [0.0, -266.0]
+size = [1100.0, 36.0]
+text = "{guide}"
+font = 20.0
+color = "#E8B84A"
+show_if = "guide"
+background = "#120F16D0"
+
+[[elements]]
+id = "cast"
+kind = "bar"
+anchor = "bottom"
+offset = [0.0, -234.0]
+size = [300.0, 24.0]
+value = "cast"
+max = "1"
+color = "#9B5CFF"
+background = "#0D0A10D0"
+text = "{cast_t}"
+font = 20.0
+show_if = "cast_t"
+
+[[elements]]
+id = "v_p"
+kind = "panel"
+anchor = "bottom"
+offset = [-425.0, -18.0]
+size = [330.0, 154.0]
+background = "#120F16D0"
+show_if = "fight"
+
+[[elements]]
+id = "v_h"
+kind = "bar"
+anchor = "bottom"
+offset = [-425.0, -128.0]
+size = [306.0, 34.0]
+value = "v_h"
+max = "1"
+color = "{v_hc}"
+background = "#0D0A10D0"
+text = "{v_ht}"
+font = 22.0
+show_if = "fight"
+
+[[elements]]
+id = "v_b"
+kind = "bar"
+anchor = "bottom"
+offset = [-425.0, -120.0]
+size = [306.0, 8.0]
+value = "v_b"
+max = "1"
+color = "#B9A6F2"
+background = "#00000000"
+font = 20.0
+show_if = "v_b"
+
+[[elements]]
+id = "v_m"
+kind = "bar"
+anchor = "bottom"
+offset = [-425.0, -86.0]
+size = [306.0, 26.0]
+value = "v_m"
+max = "1"
+color = "#4A7FD0"
+background = "#0D0A10D0"
+text = "{v_mt}"
+font = 20.0
+show_if = "fight"
+
+[[elements]]
+id = "v_s"
+kind = "bar"
+anchor = "bottom"
+offset = [-425.0, -58.0]
+size = [306.0, 22.0]
+value = "v_s"
+max = "1"
+color = "#6F9A4A"
+background = "#0D0A10D0"
+text = "{v_st}"
+font = 20.0
+show_if = "fight"
+
+[[elements]]
+id = "v_g1"
+kind = "bar"
+anchor = "bottom"
+offset = [-528.0, -28.0]
+size = [100.0, 22.0]
+value = "v_g1"
+max = "1"
+color = "{v_gc1}"
+background = "#0D0A10D0"
+font = 20.0
+show_if = "fight"
+
+[[elements]]
+id = "v_g2"
+kind = "bar"
+anchor = "bottom"
+offset = [-425.0, -28.0]
+size = [100.0, 22.0]
+value = "v_g2"
+max = "1"
+color = "{v_gc2}"
+background = "#0D0A10D0"
+font = 20.0
+show_if = "fight"
+
+[[elements]]
+id = "v_g3"
+kind = "bar"
+anchor = "bottom"
+offset = [-322.0, -28.0]
+size = [100.0, 22.0]
+value = "v_g3"
+max = "1"
+color = "{v_gc3}"
+background = "#0D0A10D0"
+font = 20.0
+show_if = "fight"
+
+[[elements]]
+id = "v_gt"
+kind = "text"
+anchor = "bottom"
+offset = [-425.0, -26.0]
+size = [306.0, 26.0]
+text = "{v_gt}"
+font = 20.0
+color = "#FFFFFF"
+show_if = "fight"
+
+[[elements]]
+id = "k_p"
+kind = "panel"
+anchor = "bottom"
+offset = [68.0, -18.0]
+size = [616.0, 124.0]
+background = "#120F16D0"
+show_if = "fight"
+
+[[elements]]
+id = "k1r"
+kind = "panel"
+anchor = "bottom"
+offset = [-184.0, -37.0]
+size = [98.0, 98.0]
+background = "{k1r}"
+show_if = "fight"
+
+[[elements]]
+id = "k1"
+kind = "slot"
+anchor = "bottom"
+offset = [-184.0, -40.0]
+size = [92.0, 92.0]
+value = "k1"
+background = "#221D27"
+font = 20.0
+show_if = "fight"
+color = "#F6E3A8"
+
+[[elements]]
+id = "k1k"
+kind = "text"
+anchor = "bottom"
+offset = [-218.0, -108.0]
+size = [28.0, 28.0]
+text = "J"
+font = 20.0
+color = "#F6E3A8"
+show_if = "fight"
+background = "#120F16E8"
+
+[[elements]]
+id = "k1c"
+kind = "text"
+anchor = "bottom"
+offset = [-182.0, -38.0]
+size = [88.0, 26.0]
+text = "{k1c}"
+font = 20.0
+color = "{k1cc}"
+align = "right"
+show_if = "k1c"
+
+[[elements]]
+id = "k2r"
+kind = "panel"
+anchor = "bottom"
+offset = [-83.0, -37.0]
+size = [98.0, 98.0]
+background = "{k2r}"
+show_if = "fight"
+
+[[elements]]
+id = "k2"
+kind = "slot"
+anchor = "bottom"
+offset = [-83.0, -40.0]
+size = [92.0, 92.0]
+value = "k2"
+background = "#221D27"
+font = 20.0
+show_if = "fight"
+color = "#F6E3A8"
+
+[[elements]]
+id = "k2k"
+kind = "text"
+anchor = "bottom"
+offset = [-117.0, -108.0]
+size = [28.0, 28.0]
+text = "K"
+font = 20.0
+color = "#F6E3A8"
+show_if = "fight"
+background = "#120F16E8"
+
+[[elements]]
+id = "k2c"
+kind = "text"
+anchor = "bottom"
+offset = [-81.0, -38.0]
+size = [88.0, 26.0]
+text = "{k2c}"
+font = 20.0
+color = "{k2cc}"
+align = "right"
+show_if = "k2c"
+
+[[elements]]
+id = "k3r"
+kind = "panel"
+anchor = "bottom"
+offset = [18.0, -37.0]
+size = [98.0, 98.0]
+background = "{k3r}"
+show_if = "fight"
+
+[[elements]]
+id = "k3"
+kind = "slot"
+anchor = "bottom"
+offset = [18.0, -40.0]
+size = [92.0, 92.0]
+value = "k3"
+background = "#221D27"
+font = 20.0
+show_if = "fight"
+color = "#F6E3A8"
+
+[[elements]]
+id = "k3k"
+kind = "text"
+anchor = "bottom"
+offset = [-16.0, -108.0]
+size = [28.0, 28.0]
+text = "Q"
+font = 20.0
+color = "#F6E3A8"
+show_if = "fight"
+background = "#120F16E8"
+
+[[elements]]
+id = "k3c"
+kind = "text"
+anchor = "bottom"
+offset = [20.0, -38.0]
+size = [88.0, 26.0]
+text = "{k3c}"
+font = 20.0
+color = "{k3cc}"
+align = "right"
+show_if = "k3c"
+
+[[elements]]
+id = "k4r"
+kind = "panel"
+anchor = "bottom"
+offset = [119.0, -37.0]
+size = [98.0, 98.0]
+background = "{k4r}"
+show_if = "fight"
+
+[[elements]]
+id = "k4"
+kind = "slot"
+anchor = "bottom"
+offset = [119.0, -40.0]
+size = [92.0, 92.0]
+value = "k4"
+background = "#221D27"
+font = 20.0
+show_if = "fight"
+color = "#F6E3A8"
+
+[[elements]]
+id = "k4k"
+kind = "text"
+anchor = "bottom"
+offset = [85.0, -108.0]
+size = [28.0, 28.0]
+text = "E"
+font = 20.0
+color = "#F6E3A8"
+show_if = "fight"
+background = "#120F16E8"
+
+[[elements]]
+id = "k4c"
+kind = "text"
+anchor = "bottom"
+offset = [121.0, -38.0]
+size = [88.0, 26.0]
+text = "{k4c}"
+font = 20.0
+color = "{k4cc}"
+align = "right"
+show_if = "k4c"
+
+[[elements]]
+id = "k5r"
+kind = "panel"
+anchor = "bottom"
+offset = [220.0, -37.0]
+size = [98.0, 98.0]
+background = "{k5r}"
+show_if = "fight"
+
+[[elements]]
+id = "k5"
+kind = "slot"
+anchor = "bottom"
+offset = [220.0, -40.0]
+size = [92.0, 92.0]
+value = "k5"
+background = "#221D27"
+font = 20.0
+show_if = "fight"
+color = "#F6E3A8"
+
+[[elements]]
+id = "k5k"
+kind = "text"
+anchor = "bottom"
+offset = [186.0, -108.0]
+size = [28.0, 28.0]
+text = "F"
+font = 20.0
+color = "#F6E3A8"
+show_if = "fight"
+background = "#120F16E8"
+
+[[elements]]
+id = "k5c"
+kind = "text"
+anchor = "bottom"
+offset = [222.0, -38.0]
+size = [88.0, 26.0]
+text = "{k5c}"
+font = 20.0
+color = "{k5cc}"
+align = "right"
+show_if = "k5c"
+
+[[elements]]
+id = "k6r"
+kind = "panel"
+anchor = "bottom"
+offset = [321.0, -37.0]
+size = [98.0, 98.0]
+background = "{k6r}"
+show_if = "fight"
+
+[[elements]]
+id = "k6"
+kind = "slot"
+anchor = "bottom"
+offset = [321.0, -40.0]
+size = [92.0, 92.0]
+value = "k6"
+background = "#221D27"
+font = 20.0
+show_if = "fight"
+color = "#F6E3A8"
+
+[[elements]]
+id = "k6k"
+kind = "text"
+anchor = "bottom"
+offset = [287.0, -108.0]
+size = [28.0, 28.0]
+text = "R"
+font = 20.0
+color = "#F6E3A8"
+show_if = "fight"
+background = "#120F16E8"
+
+[[elements]]
+id = "k6c"
+kind = "text"
+anchor = "bottom"
+offset = [323.0, -38.0]
+size = [88.0, 26.0]
+text = "{k6c}"
+font = 20.0
+color = "{k6cc}"
+align = "right"
+show_if = "k6c"
+
+[[elements]]
+id = "p_p"
+kind = "panel"
+anchor = "bottom"
+offset = [493.0, -18.0]
+size = [194.0, 124.0]
+background = "#120F16D0"
+show_if = "fight"
+
+[[elements]]
+id = "po1"
+kind = "slot"
+anchor = "bottom"
+offset = [448.0, -48.0]
+size = [84.0, 84.0]
+value = "po1"
+background = "#221D27"
+font = 20.0
+show_if = "fight"
+color = "#F6E3A8"
+
+[[elements]]
+id = "po1k"
+kind = "text"
+anchor = "bottom"
+offset = [448.0, -22.0]
+size = [84.0, 26.0]
+text = "{po1k}"
+font = 20.0
+color = "#B3A894"
+show_if = "fight"
+
+[[elements]]
+id = "po2"
+kind = "slot"
+anchor = "bottom"
+offset = [540.0, -48.0]
+size = [84.0, 84.0]
+value = "po2"
+background = "#221D27"
+font = 20.0
+show_if = "fight"
+color = "#F6E3A8"
+
+[[elements]]
+id = "po2k"
+kind = "text"
+anchor = "bottom"
+offset = [540.0, -22.0]
+size = [84.0, 26.0]
+text = "{po2k}"
+font = 20.0
+color = "#B3A894"
+show_if = "fight"
+
+[[elements]]
+id = "bu1"
+kind = "slot"
+anchor = "bottom"
+offset = [-213.0, -148.0]
+size = [54.0, 54.0]
+value = "bu1"
+background = "{bu1b}"
+font = 20.0
+show_if = "bu1"
+color = "#F6E3A8"
+
+[[elements]]
+id = "bu2"
+kind = "slot"
+anchor = "bottom"
+offset = [-151.0, -148.0]
+size = [54.0, 54.0]
+value = "bu2"
+background = "{bu2b}"
+font = 20.0
+show_if = "bu2"
+color = "#F6E3A8"
+
+[[elements]]
+id = "bu3"
+kind = "slot"
+anchor = "bottom"
+offset = [-89.0, -148.0]
+size = [54.0, 54.0]
+value = "bu3"
+background = "{bu3b}"
+font = 20.0
+show_if = "bu3"
+color = "#F6E3A8"
+
+[[elements]]
+id = "bu4"
+kind = "slot"
+anchor = "bottom"
+offset = [-27.0, -148.0]
+size = [54.0, 54.0]
+value = "bu4"
+background = "{bu4b}"
+font = 20.0
+show_if = "bu4"
+color = "#F6E3A8"
+
+[[elements]]
+id = "bu5"
+kind = "slot"
+anchor = "bottom"
+offset = [35.0, -148.0]
+size = [54.0, 54.0]
+value = "bu5"
+background = "{bu5b}"
+font = 20.0
+show_if = "bu5"
+color = "#F6E3A8"
+
+[[elements]]
+id = "bu6"
+kind = "slot"
+anchor = "bottom"
+offset = [97.0, -148.0]
+size = [54.0, 54.0]
+value = "bu6"
+background = "{bu6b}"
+font = 20.0
+show_if = "bu6"
+color = "#F6E3A8"
+
+[[elements]]
+id = "bu7"
+kind = "slot"
+anchor = "bottom"
+offset = [159.0, -148.0]
+size = [54.0, 54.0]
+value = "bu7"
+background = "{bu7b}"
+font = 20.0
+show_if = "bu7"
+color = "#F6E3A8"
+
+[[elements]]
+id = "bu8"
+kind = "slot"
+anchor = "bottom"
+offset = [221.0, -148.0]
+size = [54.0, 54.0]
+value = "bu8"
+background = "{bu8b}"
+font = 20.0
+show_if = "bu8"
+color = "#F6E3A8"
+
+[[elements]]
+id = "bu9"
+kind = "slot"
+anchor = "bottom"
+offset = [283.0, -148.0]
+size = [54.0, 54.0]
+value = "bu9"
+background = "{bu9b}"
+font = 20.0
+show_if = "bu9"
+color = "#F6E3A8"
+
+[[elements]]
+id = "bu10"
+kind = "slot"
+anchor = "bottom"
+offset = [345.0, -148.0]
+size = [54.0, 54.0]
+value = "bu10"
+background = "{bu10b}"
+font = 20.0
+show_if = "bu10"
+color = "#F6E3A8"
+
+[[elements]]
+id = "toast1"
+kind = "text"
+anchor = "top"
+offset = [0.0, 142.0]
+size = [860.0, 36.0]
+text = "{toast1}"
+font = 20.0
+color = "{toast1c}"
+show_if = "toast1"
+background = "#120F16E8"
+
+[[elements]]
+id = "toast2"
+kind = "text"
+anchor = "top"
+offset = [0.0, 182.0]
+size = [860.0, 36.0]
+text = "{toast2}"
+font = 20.0
+color = "{toast2c}"
+show_if = "toast2"
+background = "#120F16E8"
+
+[[elements]]
+id = "toast3"
+kind = "text"
+anchor = "top"
+offset = [0.0, 222.0]
+size = [860.0, 36.0]
+text = "{toast3}"
+font = 20.0
+color = "{toast3c}"
+show_if = "toast3"
+background = "#120F16E8"
+
+[[elements]]
+id = "fade"
+kind = "panel"
+anchor = "center"
+offset = [0.0, 0.0]
+size = [4000.0, 1080.0]
+background = "#08060AFF"
+show_if = "fade"
