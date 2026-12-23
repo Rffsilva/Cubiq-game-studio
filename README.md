@@ -39,8 +39,8 @@ tower and light it again.
 
 | Download | |
 |---|---|
-| **Mac** | [Emberwick 0.1.0 for Mac](https://github.com/Rffsilva/Cubiq-game-studio/releases/download/emberwick-v0.1.0/Emberwick-0.1.0-mac.zip): open the zip, then open Emberwick |
-| **Windows** | [Emberwick 0.1.0 for Windows](https://github.com/Rffsilva/Cubiq-game-studio/releases/download/emberwick-v0.1.0/Emberwick-0.1.0-windows.zip): unpack the zip, then run Emberwick |
+| **Mac** | [Emberwick 0.2.0 for Mac](https://github.com/Rffsilva/Cubiq-game-studio/releases/download/emberwick-v0.2.0/Emberwick-0.2.0-mac.zip): open the zip, then open Emberwick |
+| **Windows** | [Emberwick 0.2.0 for Windows](https://github.com/Rffsilva/Cubiq-game-studio/releases/download/emberwick-v0.2.0/Emberwick-0.2.0-windows.zip): unpack the zip, then run Emberwick |
 
 [How to play](games/emberwick/README.md)
 
@@ -53,8 +53,8 @@ to the instant, and the Moon Oni at the end of the night.
 
 | Download | |
 |---|---|
-| **Mac** | [Moonlit Blade 0.1.0 for Mac](https://github.com/Rffsilva/Cubiq-game-studio/releases/download/moonlit-blade-v0.1.0/Moonlit.Blade-0.1.0-mac.zip): open the zip, then open Moonlit Blade |
-| **Windows** | [Moonlit Blade 0.1.0 for Windows](https://github.com/Rffsilva/Cubiq-game-studio/releases/download/moonlit-blade-v0.1.0/Moonlit.Blade-0.1.0-windows.zip): unpack the zip, then run Moonlit Blade |
+| **Mac** | [Moonlit Blade 0.2.0 for Mac](https://github.com/Rffsilva/Cubiq-game-studio/releases/download/moonlit-blade-v0.2.0/Moonlit.Blade-0.2.0-mac.zip): open the zip, then open Moonlit Blade |
+| **Windows** | [Moonlit Blade 0.2.0 for Windows](https://github.com/Rffsilva/Cubiq-game-studio/releases/download/moonlit-blade-v0.2.0/Moonlit.Blade-0.2.0-windows.zip): unpack the zip, then run Moonlit Blade |
 
 [How to play](games/moonlit-blade/README.md)
 
