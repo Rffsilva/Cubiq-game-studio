@@ -53,6 +53,9 @@ python3 -c "import sys; sys.path[:0]=['cast','lib']; import monsters; from mcp i
 
 ## Test
 
+`../../tools/cubiq tool --project ../../games/emberwick play_test_run` runs the saved play test (walk to the first lamp and light it).
+`cubiq check` also sends bots through the whole island, and did not finish in five minutes on a machine without a graphics card.
+
 ```sh
 test/copy.sh /tmp/emberwick-test                         # a copy with test commands in it
 python3 test/full.py /tmp/emberwick-test                 # the whole game, start to end
