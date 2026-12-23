@@ -1,0 +1,58 @@
+{
+  "description": "Start on the beach, walk to the first lamp and light it, without script errors",
+  "world": "isle",
+  "bots": [
+    "wick"
+  ],
+  "steps": [
+    {
+      "ticks": 600,
+      "inputs": [
+        {
+          "bot": "wick"
+        }
+      ]
+    },
+    {
+      "ticks": 150,
+      "inputs": [
+        {
+          "bot": "wick",
+          "toward": [
+            -33.4,
+            0.75,
+            120.2
+          ]
+        }
+      ],
+      "until": {
+        "bot": "wick",
+        "arrived": true
+      }
+    },
+    {
+      "ticks": 90,
+      "inputs": [
+        {
+          "bot": "wick",
+          "act": "interact",
+          "aim_at": [
+            -33.4,
+            1.8,
+            120.2
+          ]
+        }
+      ]
+    }
+  ],
+  "expect": [
+    {
+      "expect": "no_errors"
+    },
+    {
+      "expect": "heard",
+      "sound": "lamp_light",
+      "bot": "wick"
+    }
+  ]
+}

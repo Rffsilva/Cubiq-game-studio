@@ -55,6 +55,9 @@ python3 -c "import sys; sys.path[:0]=['cast','lib']; import monsters; from mcp i
 
 ## Test
 
+`../../tools/cubiq tool --project ../../games/emberwick play_test_run` runs the saved play test (walk to the first lamp and light it).
+`../../tools/cubiq check ../../games/emberwick` runs it too, and sends bots to the two chests named in `tests/checks/isle.json`. Only name goals there that can be reached on foot: most of the 32 chests need a flame power, a lift or gliding, which the check's bots cannot use. `test/full.py` covers the whole game.
+
 ```sh
 test/copy.sh /tmp/emberwick-test                         # a copy with test commands in it
 python3 test/full.py /tmp/emberwick-test                 # the whole game, start to end
