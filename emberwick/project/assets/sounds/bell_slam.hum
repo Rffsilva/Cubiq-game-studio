@@ -1,0 +1,50 @@
+// Emberwick: bell_slam. The bell comes down: iron mouth on stone, a choked ring, the water jumps.
+meant church bell swung into the floor
+length 1.9
+reverb 0.15
+envelope hop=2ms   // no tick at the start
+~ -50 -14 -5 -1 0
+gain -13.3
+ring: 0.000:233:5:1104:90 0.000:236:0:883:90 0.000:277:-4:913:90 0.000:281:-9:730:90 0.000:350:-9:662:90 0.000:355:-14:530:90 0.000:466:0:810:90 0.000:473:-5:648:90 0.000:585:6:589:90 0.000:595:1:471:90
+ring: 0.000:622:5:530:90 0.000:633:0:424:90 0.000:701:9:559:90 0.000:715:4:447:90 0.000:972:7:412:90 0.000:994:2:330:90 0.000:1265:2:294:90 0.000:1299:-3:236:90 0.000:1584:-2:191:90 0.000:1634:-7:153:90
+ring: 0.000:52:3:520:90 0.000:81:0:300:90
+voice clank
+  noise 1 color=white
+  filter bp cut=1700 res=0.5
+  amp 0.001 0.1 0 0.05
+  level 24
+  drive 0.2
+voice stone
+  noise 1 color=pink hp=300 lp=3000
+  amp 0.002 0.18 0 0.08
+  level 16
+  drive 0.2
+voice low
+  noise 1 color=brown hp=48 lp=220
+  amp 0.002 0.4 0 0.2
+  level 8
+  drive 0.15
+voice spl
+  noise 1 color=white hp=900 lp=6000
+  amp 0.08 0.55 0 0.25
+  level 14
+voice chip
+  noise 1 color=pink
+  filter bp cut=900 res=0.6
+  amp 0.001 0.06 0 0.03
+  drive 0.2
+  level 15.0
+at 0.000 clank x 0.15 1.00
+at 0.000 stone x 0.3 1.00
+at 0.000 low x 0.6 1.00
+at 0.060 spl x 0.8 0.90
+at 0.216 chip x 0.064 0.62
+at 0.245 chip x 0.056 0.40
+at 0.306 chip x 0.064 0.75
+at 0.398 chip x 0.065 0.40
+at 0.481 chip x 0.078 0.43
+at 0.546 chip x 0.067 0.52
+at 0.725 chip x 0.06 0.43
+at 0.844 chip x 0.055 0.47
+at 0.850 chip x 0.059 0.30
+at 0.870 chip x 0.08 0.25

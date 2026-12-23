@@ -1,0 +1,24 @@
+// Emberwick: dodge. Oilskin flaps, a roll over the ground.
+meant tumble dodge in a big coat
+length 0.46
+gain -6.1
+voice coat
+  noise 1 color=pink hp=500 lp=4500
+  filter bp cut=1100 res=0.2 env=1.2 a=0.07 d=0.14
+  amp 0.05 0.16 0 0.05
+  level 16
+voice flap
+  noise 1 color=pink hp=250 lp=2200
+  amp 0.004 0.05 0 0.03
+  drive 0.2
+  level 16
+voice roll
+  noise 1 color=brown hp=60 lp=700
+  amp 0.03 0.12 0 0.06
+  level 14
+  drive 0.15
+at 0.000 coat x 0.25 0.90
+at 0.090 flap x 0.07 0.70
+at 0.150 flap x 0.07 0.55
+at 0.200 roll x 0.17 0.80
+at 0.235 flap x 0.06 0.45

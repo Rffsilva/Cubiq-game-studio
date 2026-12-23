@@ -1,0 +1,15 @@
+//! slide=0:0.42
+body human height=1.75
+hold pole hand_r length=1.08 butt=0.62 angle=80
+loop
+lag 0.02
+pose a: hips bend=2 turn=-6; spine bend=3 twist=3; chest twist=2; neck bend=-2 twist=2; hand_r on=0.20,1.03,0.33; pole to=0.05,1,0.06; arm_l swing=2 spread=11; elbow_l bend=24; foot_l on=0.05,0,-0.13; foot_r on=-0.04,0,0.13; foot_r twist=-10; foot_l twist=-12
+at 0 a: hips right=0.035 up=-0.022 lean=3; spine lean=-2; chest lean=-2; neck twist=4
+at 1.3 a: hips right=0.042 up=-0.026 lean=4; spine lean=-3; chest lean=-2; neck twist=24 bend=-4; head bend=-4
+at 2.1 a: hips right=0.02 up=-0.016 lean=1; neck twist=16 bend=-2
+at 3.1 a: hips right=-0.025 up=-0.024 lean=-3; spine lean=2; chest lean=2; neck twist=-16 bend=2; arm_l swing=5 spread=12; elbow_l bend=32
+at 4.1 a: hips right=-0.02 up=-0.02 lean=-2; spine lean=1; chest lean=1; neck twist=-10 bend=1
+length 5
+wave chest bend=2 every=2.5
+wave spine bend=0.8 every=2.5 phase=0.12
+wave arm_l swing=2 every=2.5 phase=0.2

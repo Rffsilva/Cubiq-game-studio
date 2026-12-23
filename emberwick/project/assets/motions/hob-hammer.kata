@@ -1,0 +1,13 @@
+body human height=1.85
+loop
+lag 0.015
+pose low: hips bend=14; spine bend=12; chest bend=8 twist=-8; neck bend=2; hand_r at=0.50,0.98,0.05; hand_l at=0.44,0.94,-0.24; foot_l on=0.18,0,-0.17; foot_r on=-0.16,0,0.18; foot_r twist=-16
+pose high: hips bend=4; spine bend=2 twist=6; chest bend=-2 twist=12; neck bend=10 twist=-14; hand_r at=0.18,1.72,0.34; arm_r spread=20; hand_l at=0.44,0.95,-0.24; foot_l on=0.18,0,-0.17; foot_r on=-0.16,0,0.18; foot_r twist=-16
+at 0 low: hips up=-0.07
+at 0.08 low: hips up=-0.065; hand_r at=0.49,1.06,0.06
+at 0.45 high: hips up=-0.03
+at 0.58 high: hips up=-0.025
+at 0.72 low snap: hips up=-0.075
+at 0.80 low: hips up=-0.07; hand_r at=0.50,1.03,0.05
+length 1.1
+event 0.71 hit

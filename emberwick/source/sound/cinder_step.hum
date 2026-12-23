@@ -1,0 +1,33 @@
+// Emberwick: cinder_step. A cart of coal set down on rock.
+meant heavy stomp of a coal golem
+length 0.7
+envelope hop=2ms   // no tick at the start
+~ -50 -14 -5 -1 0
+gain -8.6
+voice low
+  noise 1 color=brown hp=48 lp=200
+  amp 0.003 0.28 0 0.1
+  level 19
+  drive 0.15
+voice coal
+  noise 1 color=pink hp=300 lp=3500
+  amp 0.003 0.14 0 0.06
+  level 24
+  drive 0.2
+voice bit
+  noise 1 color=pink
+  filter bp cut=1300 res=0.6
+  amp 0.001 0.045 0 0.02
+  level 22
+at 0.000 low x 0.36 1.00
+at 0.000 coal x 0.18 0.90
+at 0.053 bit x 0.048 0.43
+at 0.067 bit x 0.052 0.78
+at 0.116 bit x 0.056 0.48
+at 0.161 bit x 0.051 0.42
+at 0.162 bit x 0.044 0.62
+at 0.175 bit x 0.053 0.54
+at 0.329 bit x 0.054 0.39
+at 0.343 bit x 0.042 0.29
+at 0.439 bit x 0.054 0.24
+ring: 0.000:49:6:300:90

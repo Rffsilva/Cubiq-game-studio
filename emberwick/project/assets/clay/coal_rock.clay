@@ -1,0 +1,8 @@
+model coal_rock "a lump of burning coal, thrown"
+style painted shade=0.5 edges=0.35 light=0.35 grain=0 sat=1 bright=1.12 round=0
+color coal #2b272c to=#4c464f along=up rough=0.5 surface=rock size=0.12 depth=0.012
+color fire #ff6a2a glow=1
+color hot #ffc05a glow=1
+ball at=0,0.29,0 size=0.47,0.45,0.47 color=fire
+paint ball at=0.2,0.35,0.05 size=0.2,0.2,0.25 blend=0.03 color=hot
+hull -0.13,-0.02,-0.1 0.11,-0.02,-0.12 0.13,-0.02,0.09 -0.1,-0.02,0.12 -0.09,0.06,-0.06 0.06,0.085,-0.07 0.07,0.06,0.05 -0.05,0.08,0.07 round=0.008 at=0,0.29,0 copies=17 over=0.47,0.44,0.47 shell vary=0.3 wild=14 seed=4 color=coal

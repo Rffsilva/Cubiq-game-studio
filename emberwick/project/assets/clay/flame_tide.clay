@@ -1,0 +1,11 @@
+model flame_tide "the tide flame: a living blue fire that moves like water"
+style painted shade=0.5 edges=0.35 light=0.35 grain=0 sat=1 bright=1.12 round=0
+color a #2f9be8 glow=1
+color b #58c8ff glow=1
+color c #e2f7ff glow=1
+tube 0,0.14,0 0.06,0.3,0.05 -0.05,0.5,-0.02 0.05,0.68,0.02 0.0,0.8,0.05 r=0.15,0.16,0.1,0.05,0.004 color=b
+ball at=0,0.16,0 size=0.32,0.3,0.32 blend=0.03 color=b
+tube 0,0,0 0.1,0.06,0.05 0.14,0.2,0.02 0.07,0.3,-0.04 0.02,0.26,-0.05 0.05,0.21,-0.03 at=0.1*cos(i*72),0.1+0.02*i,0.1*sin(i*72) turn=0,0,i*72 r=0.055,0.05,0.042,0.03,0.022,0.006 copies=5 color=a
+paint ball at=0.13,0.22,0.02 size=0.2,0.3,0.24 blend=0.02 color=c
+paint ball at=-0.13,0.22,0.02 size=0.16,0.26,0.2 blend=0.02 color=c
+ball size=0.05,0.065,0.05 at=0.2*cos(i*100),0.42+0.09*i,0.17*sin(i*100) copies=4 color=c

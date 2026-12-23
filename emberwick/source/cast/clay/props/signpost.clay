@@ -1,0 +1,14 @@
+model signpost "a wooden board on a post, to read"
+style painted shade=0.5 edges=0.35 light=0.35 grain=0 sat=1 bright=1.12 round=0
+color wood #6d4f38 to=#7c5c42 along=up rough=0.9 surface=rough size=0.08 depth=0.006
+color dark #35281f rough=0.9
+color board #937d62 rough=0.9
+color iron #3b4048 rough=0.5 metal=0.6
+box size=0.12,1.3,0.12 at=0,0.65,0 turn=0,0,2 color=wood
+box size=0.09,0.52,0.86 at=0.06,1.2,0 round=0.01 color=wood
+box size=0.03,0.42,0.76 at=0.11,1.2,0 color=board
+box size=0.02,0.03,0.56 at=0.125,1.32,0 color=dark
+box size=0.02,0.03,0.6 at=0.125,1.24,0 color=dark
+box size=0.02,0.03,0.48 at=0.125,1.16,0 color=dark
+box size=0.02,0.03,0.3 at=0.125,1.08,0 color=dark
+box size=0.24,0.06,0.96 at=0.05,1.49,0 turn=0,0,-8 color=wood

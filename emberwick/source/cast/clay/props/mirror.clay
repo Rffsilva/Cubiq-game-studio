@@ -1,0 +1,12 @@
+model mirror "a round brass mirror on a stand"
+style painted shade=0.5 edges=0.35 light=0.35 grain=0 sat=1 bright=1.12 round=0
+color iron #3b4048 to=#565d66 along=up rough=0.5 metal=0.6
+color brass #b08a45 rough=0.35 metal=0.8
+color glass #2c3b48 rough=0.1
+color rim #4a5a68 rough=0.2
+cyl r=0.34,0.28 height=0.1 at=0,0.05,0 sides=8 color=iron
+lathe 0.1,0.1 0.07,0.2 0.05,0.5 0.07,0.56 0,0.56 smooth color=iron
+ring r=0.56 thick=0.07,0.1 at=0,1.12,0 turn=0,0,90 color=brass
+cyl r=0.52 height=0.05 at=0,1.12,0 turn=0,0,90 color=glass
+cyl r=0.3 height=0.07 at=0.02,1.12,0 turn=0,0,90 color=rim
+ball size=0.1 at=0,0.56,0 color=brass

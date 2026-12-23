@@ -1,0 +1,30 @@
+format = 1
+model = "d21dc0c10ff002c59b31469c7d6f13cf"
+size = [
+    10,
+    11,
+    11,
+]
+solid = 2
+description = "Wick, 16, the lamplighter's apprentice: an oilskin coat too big for them, red scarf, messy hair, a pole with a lantern"
+source = "written in Clay (assets/clay/wick_x2.clay)"
+created = "2026-12-23T09:42:10Z"
+materials = [
+    [
+    324,
+    1,
+],
+    [
+    336,
+    1,
+],
+]
+
+[fine]
+model = "44cb8d5bc85b947e7b3cabf18ce69da7"
+size = [
+    38,
+    43,
+    41,
+]
+detail = 4

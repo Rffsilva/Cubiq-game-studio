@@ -1,0 +1,11 @@
+body human height=1.68
+loop
+lag 0.03
+pose a: hips bend=2 turn=-6; spine bend=7; chest bend=6; neck bend=-6; arm_r swing=4 spread=14; elbow_r bend=28; arm_l swing=10 spread=12; elbow_l bend=24; foot_r on=0.0,0,0.10; foot_l on=0.14,0,-0.16 point=6; foot_l twist=-14; foot_r twist=-10
+at 0 a: hips right=0.05 up=-0.03 lean=5; chest lean=-5
+at 1.4 a: hips right=0.055 up=-0.035 lean=6; chest lean=-6; neck twist=-16 bend=2
+at 2.6 a: hips right=0.05 up=-0.03 lean=5; chest lean=-5; hand_l at=0.18,0.74,-0.17; spine bend=14; neck twist=-8 bend=8
+at 3.4 a: hips right=0.05 up=-0.03 lean=5; chest lean=-5; hand_l at=0.17,0.72,-0.17; spine bend=15; neck twist=-4 bend=6
+at 4.4 a: hips right=0.045 up=-0.03 lean=5; chest lean=-5; neck twist=14 bend=-8
+length 5.6
+wave chest bend=2.4 every=2.8

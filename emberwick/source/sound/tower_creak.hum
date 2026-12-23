@@ -1,0 +1,43 @@
+// Emberwick: tower_creak. Beams taking the weight of the wind, a rope, the lamp room far above.
+meant old tower creaking in the wind ambience
+length 10
+loop
+gain -15.0
+voice hollow
+  noise 1 color=pink hp=150 lp=1300
+  amp 1.5 1 1 1.5
+  level 14
+  tremolo 0.2 0.4
+voice whis
+  noise 1 color=white
+  filter bp cut=640 res=0.7 env=0.4 a=1.5 d=1.8
+  amp 1.4 1.8 0 1
+  level 3
+voice crk1
+  noise 1 color=pink
+  filter bp cut=690 res=0.8 env=0.6 a=0.35 d=0.4
+  amp 0.1 0.5 0.2 0.15
+  level 22
+  tremolo 21 0.9
+voice crk2
+  noise 1 color=pink
+  filter bp cut=1050 res=0.82 env=-0.4 d=0.4
+  amp 0.08 0.4 0.2 0.12
+  level 20
+  tremolo 33 0.9
+voice knk
+  noise 1 color=pink
+  filter bp cut=430 res=0.6
+  amp 0.001 0.09 0 0.04
+  level 17
+at 0 hollow x 10 1
+at 0.800 whis x 3.4 0.90
+at 5.800 whis x 3.4 0.80
+at 1.300 crk1 x 0.6 0.80
+at 3.700 crk2 x 0.45 0.70
+at 4.250 crk2 x 0.3 0.50
+at 6.400 crk1 x 0.75 0.95
+at 8.600 crk2 x 0.5 0.60
+at 2.050 knk x 0.12 0.70
+at 7.300 knk x 0.12 0.80
+at 7.520 knk x 0.12 0.40

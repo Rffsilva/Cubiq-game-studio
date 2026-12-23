@@ -1,0 +1,45 @@
+// Emberwick: page_found. Dry paper turned over, one low and one high note.
+meant page of an old diary picked up
+length 1.5
+gain -12.4
+voice paper
+  noise 1 color=white hp=1500 lp=8000
+  filter bp cut=2600 res=0.25 env=1 a=0.06 d=0.1
+  amp 0.03 0.11 0 0.05
+  level 16
+voice rust
+  noise 1 color=white
+  filter bp cut=3600 res=0.4
+  amp 0.001 0.02 0 0.015
+  level 13
+voice pap2
+  noise 1 color=pink hp=500 lp=2500
+  amp 0.02 0.1 0 0.05
+  level 16
+voice box
+  osc sine
+  osc sine oct=2 level=0.25 decay=0.3
+  osc sine semi=38 level=0.08 decay=0.06
+  amp 0.001 1.3 0 0.6
+  reverb 0.25 0.8
+  level 15
+at 0.000 paper x 0.2 0.90
+at 0.000 pap2 x 0.16 0.80
+at 0.200 paper x 0.2 0.65
+at 0.210 pap2 x 0.12 0.50
+at 0.054 rust x 0.027 0.71
+at 0.062 rust x 0.029 0.52
+at 0.089 rust x 0.026 0.54
+at 0.143 rust x 0.026 0.56
+at 0.175 rust x 0.016 0.55
+at 0.180 rust x 0.026 0.34
+at 0.226 rust x 0.02 0.54
+at 0.234 rust x 0.027 0.58
+at 0.288 rust x 0.017 0.21
+at 0.347 rust x 0.029 0.18
+at 0.374 rust x 0.025 0.25
+at 0.399 rust x 0.021 0.42
+at 0.403 rust x 0.018 0.30
+at 0.419 rust x 0.017 0.35
+at 0.26 box D5 0.5 0.7
+at 0.42 box Bb5 0.9 0.65

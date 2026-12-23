@@ -1,0 +1,31 @@
+// Emberwick: wind. It leans, lets go, and finds a gap in the stones to whistle through.
+meant night wind on a cliff ambience
+length 10
+loop
+gain -14.2
+voice bodyw
+  noise 1 color=pink hp=150 lp=1800
+  amp 1.5 1.5 1 1.5
+  level 16
+voice g1
+  noise 1 color=white
+  filter bp cut=560 res=0.45 env=0.9 a=1.6 d=1.8
+  amp 1.4 2 0 1
+  level 13
+voice g2
+  noise 1 color=white
+  filter bp cut=800 res=0.72 env=0.5 a=1.2 d=1.4
+  amp 1.1 1.6 0 1
+  level 7
+voice lf
+  noise 1 color=white hp=2800 lp=8000
+  amp 1 1.6 0 0.8
+  level -6
+at 0 bodyw x 10 0.6
+at 0.200 g1 x 3.6 0.90
+at 3.300 g1 x 3.4 0.70
+at 6.200 g1 x 3.8 1.00
+at 1.400 g2 x 2.8 0.80
+at 6.900 g2 x 3 1.00
+at 1.000 lf x 2.6 0.80
+at 6.800 lf x 2.6 1.00

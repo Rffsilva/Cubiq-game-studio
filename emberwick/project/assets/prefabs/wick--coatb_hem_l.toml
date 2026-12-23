@@ -1,0 +1,24 @@
+format = 1
+model = "09ef86ef96ada62439f0ba7490051172"
+size = [
+    4,
+    5,
+    5,
+]
+solid = 1
+description = "part of the model wick"
+source = "part of assets/clay/wick.clay"
+created = "2026-12-22T19:59:41Z"
+materials = [[
+    949,
+    1,
+]]
+
+[fine]
+model = "958bd6ce198402c9e32f3daec67f6792"
+size = [
+    14,
+    18,
+    20,
+]
+detail = 4

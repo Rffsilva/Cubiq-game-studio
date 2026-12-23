@@ -1,0 +1,34 @@
+format = 1
+model = "878c8b3598e314c41c4ea6384cbffd19"
+size = [
+    3,
+    2,
+    4,
+]
+solid = 10
+description = "part of the model cinder"
+source = "part of assets/clay/cinder.clay"
+created = "2026-12-23T09:47:51Z"
+materials = [
+    [
+    1509,
+    5,
+],
+    [
+    1505,
+    4,
+],
+    [
+    1506,
+    1,
+],
+]
+
+[fine]
+model = "3a05d25e6c789b3844f8c33e8968a224"
+size = [
+    10,
+    8,
+    13,
+]
+detail = 4

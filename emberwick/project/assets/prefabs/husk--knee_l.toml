@@ -1,0 +1,54 @@
+format = 1
+model = "ba56aa4806a86fae133568f1c334e279"
+size = [
+    6,
+    11,
+    6,
+]
+solid = 134
+description = "part of the model husk"
+source = "part of assets/clay/husk.clay"
+created = "2026-12-23T09:45:48Z"
+materials = [
+    [
+    1011,
+    62,
+],
+    [
+    1008,
+    42,
+],
+    [
+    1007,
+    11,
+],
+    [
+    1012,
+    10,
+],
+    [
+    1017,
+    5,
+],
+    [
+    1009,
+    2,
+],
+    [
+    1006,
+    1,
+],
+    [
+    1016,
+    1,
+],
+]
+
+[fine]
+model = "21aef850729de6e57b1c528b1e74a7db"
+size = [
+    21,
+    42,
+    21,
+]
+detail = 4

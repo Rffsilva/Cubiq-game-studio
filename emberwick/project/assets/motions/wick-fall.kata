@@ -1,0 +1,10 @@
+//! wind=2.5 rise=6
+body human height=1.75
+hold pole hand_r length=1.08 butt=0.62 angle=80
+loop
+length 0.9
+lag 0.03
+pose a: hips bend=6 twist=5; spine bend=4 twist=-4; neck bend=12; arm_l swing=22 spread=88; elbow_l bend=30; hand_r at=0.26,1.46,0.44; pole to=0.30,0.92,0.45; leg_l swing=34; knee_l bend=52; leg_r swing=-4; knee_r bend=28; feet point=26
+pose b: hips bend=6 twist=-5; spine bend=4 twist=4; neck bend=12; arm_l swing=8 spread=100; elbow_l bend=22; hand_r at=0.22,1.50,0.46; pole to=0.24,0.92,0.50; leg_r swing=34; knee_r bend=52; leg_l swing=-4; knee_l bend=28; feet point=26
+at 0 a: hips up=0.02
+at 0.45 b: hips up=0.02

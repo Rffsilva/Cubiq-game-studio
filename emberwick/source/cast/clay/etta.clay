@@ -1,0 +1,87 @@
+model etta "Etta, the round baker: brick red dress, white apron, headscarf, rolled sleeves, floury hands"
+style painted shade=0.5 edges=0.35 light=0.35 grain=0 sat=1 bright=1.12 round=0
+color skin #ca8c6a rough=0.6
+color blush #cb614a
+color lips #a73932
+color lash #2f1f1a
+color iris #6b4a2a
+color eyewhite #f3ebdf
+color hair #a5622f rough=0.6
+color dress #8f4a3c to=#713832 along=down rough=0.85
+color trim #c97a5b
+color sleeve #a85c49
+color apron #efe3c8 to=#d8c9a8 along=down rough=0.9
+color seam #b9a680
+color kerchief #c99f52 rough=0.85
+color kerchief2 #f1d891
+color flour #f3ead8
+color boot #573a2a rough=0.55
+color sole #2b201a
+meant arm=2 leg=2 head=1 skirtb=2 skirts=2 skirtf=2
+//use people
+body human height=1.6 heads=5.8 build=1.12 fat=0.95 female=0.8 muscle=0.1 shoulders=1.0 limbs=1.16 hands=1.2 feet=1.15 face=0 top=dress sleeves=sleeve arms=skin bottom=dress shins=boot shoes=boot skin=skin
+bare head
+bare hand_l
+bare hand_r
+bare hips
+bare spine
+bare chest
+to hips
+  use seat w=0.18 d=0.15 color=dress
+to spine
+  tube 0,-0.06,0 0.01,0.06,0 0.012,0.17,0 r=0.175x0.198,0.168x0.19,0.165x0.185 wide=front flat color=dress
+to hand_l
+  use mitt size=body_unit*0.118
+to hand_r
+  use mitt size=body_unit*0.118
+to head
+  use face size=head_size nose=0.95 cheek=1.18 jaw=1.15 open=0.95
+part kerchief on head at=0,0,0
+  let s = head_size
+  ball at=-s*0.07,s*0.69,0 size=s*0.98,s*0.8,s*0.9 color=kerchief
+  cut hull s*0.9,s*0.86,-s*0.2 s*0.9,s*0.86,s*0.2 s*0.9,-s*0.3,-s*0.5 s*0.9,-s*0.3,s*0.5 s*0.28,s*0.84,-s*0.26 s*0.28,s*0.84,s*0.26 s*0.05,s*0.5,-s*0.5 s*0.05,s*0.5,s*0.5 -s*0.04,-s*0.3,-s*0.5 -s*0.04,-s*0.3,s*0.5 color=hair
+  tube s*0.4,s*0.84,0 s*0.32,s*0.84,s*0.24 s*0.1,s*0.62,s*0.42 -s*0.06,s*0.36,s*0.4 r=s*0.045 pair color=kerchief2
+  // curls escaping
+  ball at=s*0.36,s*0.74,-s*0.1+s*0.16*i size=s*0.2,s*0.17,s*0.18 copies=2 color=hair
+  tube s*0.26,s*0.7,s*0.33 s*0.24,s*0.5,s*0.4 s*0.3,s*0.34,s*0.38 r=s*0.06,s*0.055,s*0.02 pair color=hair
+  // the bun under the cloth and the knot
+  ball at=-s*0.46,s*0.5,0 size=s*0.44,s*0.44,s*0.46 color=kerchief
+  ball at=-s*0.5,s*0.24,0 size=s*0.17,s*0.15,s*0.2 color=kerchief2
+  tube -s*0.52,s*0.24,0 -s*0.66,s*0.1,s*0.1 -s*0.62,-s*0.1,s*0.16 r=s*0.05,s*0.08x0.04*s,s*0.09x0.03*s pair color=kerchief2
+to chest
+  use trunk sh=shoulder w=0.178 d=0.135 color=dress
+  ball at=0.06,0.0,0 size=0.24,0.24,0.32 blend=0.06 color=dress
+  // a white collar
+  tube 0.125,0.165,0.01 0.09,0.2,0.07 0.0,0.235,0.092 -0.07,0.245,0.055 -0.09,0.248,0 r=0.022x0.032 wide=right pair color=apron
+part apronb on chest at=0,0,0
+  // apron bib and its straps
+  hull 0.165,0.1,-0.085 0.165,0.1,0.085 0.198,0.0,0 0.18,0.0,-0.11 0.18,0.0,0.11 0.182,-0.2,-0.13 0.182,-0.2,0.13 0.205,-0.2,0 0.1,0.1,-0.085 0.1,0.1,0.085 0.1,-0.2,-0.14 0.1,-0.2,0.14 round=0.006 color=apron
+  tube 0.178,0.08,0.075 0.155,0.14,0.088 0.09,0.2,0.1 0.0,0.232,0.1 -0.1,0.2,0.08 -0.148,0.08,0.045 -0.15,-0.05,0.02 -0.17,-0.24,-0.02 r=0.024x0.016 wide=right pair color=apron
+to arm_l
+  ball at=0,-0.05,0 size=0.16,0.2,0.15 color=sleeve
+to arm_r
+  ball at=0,-0.05,0 size=0.16,0.2,0.15 color=sleeve
+part roll on arm at=0,0,0
+  lathe 0.05,-0.2 0.068,-0.2 0.07,-0.255 0.05,-0.26 color=trim
+to elbow_l
+  paint ball at=0.02,-0.2,0 size=0.1,0.12,0.12 blend=0.03 color=flour
+to elbow_r
+  paint ball at=0.02,-0.2,0 size=0.1,0.12,0.12 blend=0.03 color=flour
+part waist on hips at=0.01,0.1,0
+  tube 0,-0.03,0 0,0.03,0 r=0.183x0.205 wide=front flat color=apron
+  // the bow behind
+  ball at=-0.19,0,0 size=0.05,0.06,0.055 color=apron
+  tube -0.19,0,0 -0.215,0.05,0.07 -0.215,-0.03,0.11 -0.195,-0.01,0.02 r=0.018x0.022 pair color=apron
+  tube -0.195,-0.01,0.01 -0.225,-0.14,0.045 -0.25,-0.26,0.05 r=0.016x0.028 wide=right pair color=apron
+part skirtb on hips at=0.175*cos(148),0.08,0.195*sin(148) pair is=panel a=148 half=45 x0=0.175 z0=0.195 x1=0.25 z1=0.265 x2=0.3 z2=0.32 up=0.28 low=0.28 cloth=dress rim=trim n=4
+part skirts on hips at=0.18*cos(88),0.08,0.2*sin(88) pair is=panel a=88 half=44 x0=0.18 z0=0.2 x1=0.255 z1=0.27 x2=0.305 z2=0.325 up=0.28 low=0.28 cloth=dress rim=trim
+part skirtf on hips at=0.175*cos(28),0.08,0.195*sin(28) pair is=panel a=28 half=40 x0=0.175 z0=0.195 x1=0.25 z1=0.265 x2=0.3 z2=0.32 up=0.28 low=0.28 cloth=dress rim=trim
+part apronf on hips at=0.185,0.09,0
+  hull 0,0.02,-0.13 0,0.02,0.13 -0.02,0.02,-0.13 -0.02,0.02,0.13 0.1,-0.4,-0.17 0.1,-0.4,0.17 0.08,-0.4,-0.17 0.08,-0.4,0.17 0.016,0.02,0 0.12,-0.4,0 round=0.006 color=apron
+  tube 0.095,-0.375,-0.165 0.12,-0.375,0 0.095,-0.375,0.165 r=0.008 color=seam
+  box at=0.062,-0.17,0 size=0.02,0.1,0.15 round=0.01 turn=-13,0,0 color=seam
+  box at=0.067,-0.174,0 size=0.02,0.082,0.126 round=0.01 turn=-13,0,0 color=apron
+to foot
+  box at=0.03,-0.085,0 size=0.2,0.02,0.1 round=0.008 color=sole
+pose arm spread=18 swing=6
+pose elbow bend=34

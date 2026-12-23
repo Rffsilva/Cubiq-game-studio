@@ -1,0 +1,58 @@
+// Emberwick: m_dawn_a. First light: the call whole and unhurried on a flute, in the major.
+meant music calm dawn
+// next: 17.7778   (seconds from the start of this part to the start of the next; the rest of the file is ringing tail)
+tempo 108
+meter 4/4
+key D major
+gain 0.3
+voice flute
+  osc sine
+  osc tri level=0.3
+  osc sine oct=1 level=0.14
+  noise 0.1 color=pink hp=1200 lp=6000
+  amp 0.07 0.25 0.85 0.22
+  pitch vib=5/0.13 glide=0.04
+  reverb 0.32 0.8
+voice box
+  osc sine
+  osc sine oct=2 level=0.28 decay=0.4
+  osc sine semi=38 level=0.12 decay=0.09
+  noise 0.05 color=white hp=2500 lp=8000 decay=0.012
+  amp 0.001 1.7 0 0.9
+  reverb 0.3 0.8
+voice vio
+  osc saw unison=4 detune=11
+  filter lp cut=2000 res=0.05 key=0.4
+  filter hp cut=180
+  amp 0.25 0.5 0.85 0.6
+  pitch vib=5.3/0.09
+  reverb 0.3 0.8
+voice celli
+  osc saw unison=3 detune=8
+  osc tri level=0.5
+  filter lp cut=850 res=0.05 key=0.4
+  amp 0.22 0.6 0.85 0.55
+  pitch vib=4.8/0.07
+  reverb 0.28 0.8
+voice harp = harp: reverb 0.28 0.75
+part tune voice=flute vol=-10.0
+  | A4 - D5 - - E5 F#5 - | B5! - - - - - A5 - | F#5 - - - D5 - - - | E5 - - - - - . . |
+  | D5 - F#5 - B5 - A5 - | G5 - - F#5 D5 - B4 - | E5 - - G5 - - F#5 - | E5 - - - C#5 - A4 - |
+part box voice=box vol=-2.6
+  | . . . . A5? . . . | . . D6? . . . B5? . | . . . . . . F#5? . | . . A5? . E6? . C#6? . |
+  | . . . . . . . . | . . B5? . . . D6? . | . . . . B5? . . . | . . A5? . E5? . . . |
+part warm voice=vio vol=-17.5
+  | [F#3 A3] | [G3 B3] | [F#3 B3] | [E3 A3] |
+  | [F#3 B3] | [G3 B3] | [G3 B3] | [E3 A3] |
+part low voice=celli vol=-14.3
+  | D3 | G2 | B2 | A2 - - C#3 |
+  | B2 | G2 | E2 - - G2 | A2 |
+part broken voice=harp vol=-11.6
+  | D4 F#4? A4? D5? F#5 D5? A4? F#4? | D4 G4? B4? D5? G5? B5? G5? B4? | D4 F#4? B4? D5? F#5 D5? B4? F#4? | E4 A4? C#5? E5? A5? C#6? A5? C#5? |
+  | D4 F#4? B4? D5? F#5 D5? B4? F#4? | D4 G4? B4? D5? G5? B5? G5? B4? | E4 G4? B4? E5? G5 E5? B4? G4? | E4 A4? C#5? E5? A5? C#6? A5? C#5? |
+envelope hop=100ms   // the last notes ring on past the end, then fade before the 20 s limit
+~ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+~ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+~ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+~ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -0.5 -1 -1.5 -2 -3 -4 -5 -6 -8 -10 -12 -15 -18 -22 -27 -33 -40 -50 -65 -80 -80
+~ -80 -80 -80 -80 -80

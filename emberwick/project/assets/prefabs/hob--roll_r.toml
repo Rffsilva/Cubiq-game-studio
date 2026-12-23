@@ -1,0 +1,38 @@
+format = 1
+model = "fb165bf42dacc9e930dd9ac6b3bd5c7c"
+size = [
+    3,
+    6,
+    4,
+]
+solid = 20
+description = "part of the model hob"
+source = "part of assets/clay/hob.clay"
+created = "2026-12-23T09:42:42Z"
+materials = [
+    [
+    539,
+    10,
+],
+    [
+    545,
+    4,
+],
+    [
+    533,
+    3,
+],
+    [
+    537,
+    3,
+],
+]
+
+[fine]
+model = "3145e9dc51cd6a85ba44392a4d3619d5"
+size = [
+    12,
+    24,
+    13,
+]
+detail = 4

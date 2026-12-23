@@ -1,0 +1,12 @@
+//! wind=7 rise=3 slide=0:0.24 hook=0,1,0 drag=1.8
+body human height=1.75
+hold pole hand_r length=1.08 butt=0.62 angle=80
+grip hand_l pole at=-0.46
+loop
+length 2.4
+lag 0.03
+pose a: hips bend=30; spine bend=2; chest bend=-6; neck bend=-20; head bend=-8; hand_r at=0.52,1.74,0.23; pole to=0.0,0.06,1; leg_l swing=-14; knee_l bend=26; leg_r swing=6; knee_r bend=44; feet point=40
+at 0 a: hips up=0.10 lean=-4
+at 0.6 a: hips up=0.12 lean=0; leg_l swing=-8 spread=3; knee_l bend=34; leg_r swing=0; knee_r bend=36; pole to=0,0.02,1
+at 1.2 a: hips up=0.10 lean=4; leg_l swing=4; knee_l bend=44; leg_r swing=-12; knee_r bend=28; pole to=0,-0.05,1
+at 1.8 a: hips up=0.08 lean=0; leg_l swing=-4; knee_l bend=36; leg_r swing=-4; knee_r bend=36; pole to=0,0.0,1

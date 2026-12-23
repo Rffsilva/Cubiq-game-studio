@@ -1,0 +1,57 @@
+// Emberwick: bomb_throw. An arm goes over, the fuse spits.
+meant clay bomb thrown with a burning fuse
+length 1.05
+gain -7.5
+voice air
+  noise 1 color=white
+  filter bp cut=560 res=0.35 env=1.7 a=0.144 d=0.216
+  amp 0.144 0.173 0 0.04
+  level 16
+voice body
+  noise 1 color=pink hp=200 lp=1400
+  amp 0.158 0.151 0 0.04
+  level 14
+voice edge
+  noise 1 color=white hp=5000 lp=9000
+  amp 0.13 0.09 0 0.03
+  level -5
+at 0.000 air x 0.34 0.95
+at 0.000 body x 0.34 0.95
+at 0.000 edge x 0.29 0.95
+voice fuse
+  noise 1 color=white hp=1800 lp=7000
+  amp 0.05 0.6 0.35 0.15
+  level 3
+voice spit
+  noise 1 color=white
+  filter bp cut=3600 res=0.4
+  amp 0.001 0.02 0 0.012
+  level 9
+voice low
+  noise 1 color=pink hp=300 lp=1600
+  amp 0.08 0.5 0.3 0.15
+  level 4
+at 0.120 fuse x 0.75 0.90
+at 0.120 low x 0.75 0.90
+at 0.168 spit x 0.034 0.57
+at 0.194 spit x 0.035 0.71
+at 0.206 spit x 0.029 0.84
+at 0.266 spit x 0.037 0.40
+at 0.270 spit x 0.027 0.60
+at 0.292 spit x 0.039 0.41
+at 0.298 spit x 0.025 0.47
+at 0.305 spit x 0.025 0.50
+at 0.430 spit x 0.039 0.47
+at 0.469 spit x 0.032 0.50
+at 0.498 spit x 0.035 0.64
+at 0.506 spit x 0.036 0.38
+at 0.507 spit x 0.026 0.63
+at 0.562 spit x 0.027 0.31
+at 0.622 spit x 0.03 0.50
+at 0.656 spit x 0.026 0.34
+at 0.787 spit x 0.027 0.44
+at 0.790 spit x 0.029 0.32
+at 0.839 spit x 0.034 0.40
+at 0.839 spit x 0.032 0.26
+at 0.842 spit x 0.038 0.34
+at 0.879 spit x 0.028 0.36

@@ -1,0 +1,101 @@
+// Emberwick: m_dawn_c. The lamp is lit: for the first time the call goes all the way home, A D E F# and up to the high D.
+meant music calm dawn
+// next: 17.7778   (seconds from the start of this part to the start of the next; the rest of the file is ringing tail)
+tempo 108
+meter 4/4
+key D major
+gain -1.7
+voice high
+  osc saw unison=4 detune=10
+  filter lp cut=2600 res=0.05 key=0.3
+  filter hp cut=250
+  amp 0.09 0.4 0.85 0.4
+  pitch vib=5.5/0.12 glide=0.05
+  reverb 0.3 0.8
+voice horn
+  osc saw
+  osc tri level=0.7
+  filter lp cut=620 res=0.05 env=1.1 a=0.09 d=0.6 key=0.6
+  amp 0.06 0.4 0.8 0.35
+  pitch glide=0.03
+  reverb 0.32 0.8
+voice ahh
+  osc saw unison=5 detune=22
+  noise 0.12 color=pink hp=900 lp=4000
+  filter hp cut=640 res=0.45
+  filter lp cut=1180 res=0.55
+  amp 0.2 0.5 0.9 0.5
+  pitch vib=4.7/0.13
+  reverb 0.4 0.85
+voice celli
+  osc saw unison=3 detune=8
+  osc tri level=0.5
+  filter lp cut=850 res=0.05 key=0.4
+  amp 0.22 0.6 0.85 0.55
+  pitch vib=4.8/0.07
+  reverb 0.28 0.8
+voice bass
+  osc sine
+  osc tri level=0.6
+  osc saw level=0.18
+  filter lp cut=700 key=0.3
+  amp 0.02 0.5 0.75 0.2
+voice harp = harp: reverb 0.28 0.75
+voice bells
+  osc sine
+  osc sine oct=-1 level=0.5
+  osc sine semi=3.1 level=0.2 decay=1.6
+  osc sine semi=7.05 level=0.14 decay=1
+  osc sine oct=1 level=0.5 decay=1.8
+  osc sine semi=17.8 level=0.14 decay=0.7
+  osc sine semi=24.3 level=0.12 decay=0.45
+  noise 0.12 color=pink hp=500 lp=3000 decay=0.03
+  amp 0.003 3.4 0 1.2
+  tremolo 1.3 0.18
+  reverb 0.4 0.9
+voice crash
+  noise 1 color=white hp=2800 lp=11000
+  noise 0.6 color=pink hp=700 lp=3000 decay=0.5
+  amp 0.004 2.2 0 0.8
+  reverb 0.2 0.8
+voice taiko
+  osc sine fixed=66
+  osc sine fixed=108 level=0.5 decay=0.22
+  noise 0.9 color=pink lp=1600 hp=90 decay=0.05
+  pitch from=6 time=0.05
+  amp 0.001 0.6 0 0.12
+  drive 0.15
+  reverb 0.22 0.75
+part tune voice=high vol=-9.5
+  | A4 - D5 - - E5 F#5 - | D6! - - - C#6 - B5 - | B5 - - - A5 - G5 - | A5 - - - E5 - - - |
+  | F5 - Bb5 - D6! - - - | E6! - - - C6 - G5 - | D6! - - - A5 - F#5 - | D5 - - - - - . . |
+part horns voice=horn vol=-7.4
+  | D4? - F#4 A4 | B4! - F#4 D4? | D4 - G4 B4 | C#5 - A4 - |
+  | Bb4 - F4 D4 | G4 - C5 - | A3 D4 - (E4 F#4) | A4 - - - |
+part ahh voice=ahh vol=-16.0
+  | [D4 F#4 A4] | [D4 F#4 B4]@0.65 | [D4 G4 B4]@0.75 | [C#4 E4 A4]@0.6 |
+  | [D4 F4 A#4] | [C4 E4 G4]@0.65 | [D4 F#4 A4]@0.75 | [D4 F#4 A4]@0.6 |
+part low voice=celli vol=-16.7
+  | [D3 A3] | [B2 F#3] | [G2 D3] | [A2 E3] |
+  | [Bb2 F3] | [C3 G3] | [D3 A3] | [D2 A2] |
+part deep voice=bass vol=-13.3
+  | D2 | B1 | G1 | A1 |
+  | Bb1 | C2 | D2 | D2 - - . |
+part broken voice=harp vol=-16.9
+  | (D4? F#4? A4? D5?) (F#5 D5? A4? F#4?) (D4? F#4? A4? D5?) (F#5 A5? F#5? D5?) | (D4? F#4? B4? D5?) (F#5 D5? B4? F#4?) (D4? F#4? B4? D5?) (F#5 B5? F#5? D5?) | (D4? G4? B4? D5?) (G5 D5? B4? G4?) (D4? G4? B4? D5?) (G5 B5? G5? D5?) | (E4? A4? C#5? E5?) (A5 E5? C#5? A4?) (E4? A4? C#5? E5?) (A5 C#6? A5? E5?) |
+  | (D4? F4? A#4? D5?) (F5 D5? A#4? F4?) (D4? F4? A#4? D5?) (F5 A#5? F5? D5?) | (E4? G4? C5? E5?) (G5 E5? C5? G4?) (E4? G4? C5? E5?) (G5 C6? G5? E5?) | (D4? F#4? A4? D5?) (F#5 D5? A4? F#4?) (D4? F#4? A4? D5?) (F#5 A5? F#5? D5?) | (D4? F#4? A4? D5?) (F#5 D5? A4? F#4?) (D4? F#4? A4? D5?) (F#5 A5? F#5? D5?) |
+part bells voice=bells vol=-8.1
+  | D4 - - - | . . . . | . . . . | . . . . |
+  | . . . . | . . . . | D5 - A4? - | D4 - - - |
+part swell voice=crash vol=-9.9
+  | . . . . | x . . . | . . . . | . . . . |
+  | x? . . . | x . . . | x . . . | . . . . |
+part drum voice=taiko vol=-6.7
+  | X . . . | x . . x? | X . . . | x . x? x? |
+  | X . . . | X . x x | X . . . | . . . . |
+envelope hop=100ms   // the last notes ring on past the end, then fade before the 20 s limit
+~ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+~ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+~ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+~ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -0.5 -1 -1.5 -2 -3 -4 -5 -6 -8 -10 -12 -15 -18 -22 -27 -33 -40 -50 -65 -80 -80
+~ -80 -80 -80 -80 -80

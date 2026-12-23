@@ -1,0 +1,9 @@
+model glimmer "a small warm light adrift"
+style painted shade=0.5 edges=0.35 light=0.35 grain=0 sat=1 bright=1.12 round=0
+color w #fff4d6 glow=1
+color a #ffcf86 glow=1
+color o #ffab52 glow=1
+ball at=0,0.125,0 size=0.1,0.11,0.1 color=w
+hull 0,0.075,0 0,-0.075,0 0.028,0,0 -0.028,0,0 0,0,0.028 0,0,-0.028 at=0,0.175,0 color=a
+hull 0.05,0,0 -0.05,0,0 0,0,0.03 0,0,-0.03 0,0.03,0 0,-0.03,0 at=0.055*cos(i*60),0.125+0.02*(1-2*odd(i)),0.055*sin(i*60) turn=0,0,i*60 copies=6 color=a
+ball size=0.024 at=0.1*cos(i*120+30),0.06+0.055*i,0.1*sin(i*120+30) copies=3 color=o

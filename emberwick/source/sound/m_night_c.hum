@@ -1,0 +1,58 @@
+// Emberwick: m_night_c. The whole call at last, box and cello together; it rests on D before it starts over.
+meant music calm
+// next: 17.7778   (seconds from the start of this part to the start of the next; the rest of the file is ringing tail)
+tempo 108
+meter 4/4
+key D minor
+gain -0.1
+voice box
+  osc sine
+  osc sine oct=2 level=0.28 decay=0.4
+  osc sine semi=38 level=0.12 decay=0.09
+  noise 0.05 color=white hp=2500 lp=8000 decay=0.012
+  amp 0.001 1.7 0 0.9
+  reverb 0.3 0.8
+voice solo
+  osc saw unison=2 detune=5
+  osc tri level=0.5
+  filter lp cut=1500 res=0.08 key=0.5
+  amp 0.11 0.5 0.85 0.4
+  pitch vib=5.2/0.14 glide=0.07
+  eq mid=1
+  reverb 0.3 0.8
+voice celli
+  osc saw unison=3 detune=8
+  osc tri level=0.5
+  filter lp cut=850 res=0.05 key=0.4
+  amp 0.22 0.6 0.85 0.55
+  pitch vib=4.8/0.07
+  reverb 0.28 0.8
+voice vio
+  osc saw unison=4 detune=11
+  filter lp cut=2000 res=0.05 key=0.4
+  filter hp cut=180
+  amp 0.25 0.5 0.85 0.6
+  pitch vib=5.3/0.09
+  reverb 0.3 0.8
+voice harp = harp: reverb 0.28 0.75
+part tune voice=box vol=-5.3
+  | A4 - D5 - - E5 F5 - | Bb5! - - - A5 - G5 - | E5 - - - G5 - C6 - | A5 - - - F5? - - - |
+  | D6! - - - Bb5 - F5 - | G5 - - A5 Bb5 - G5 - | A5 - - E5 - - C#5 - | D5 - - - - - - - |
+part counter voice=solo vol=-11.2
+  | F4 - - - | D4 - G4 - | C4 - - E4 | F4 - - C4 |
+  | D4 - - F4 | Bb4 - - G4 | E4 - - - | F4 - - . |
+part low voice=celli vol=-15.1
+  | D3 | G2 | C3 | F2 - - A2 |
+  | Bb2 | G2 - - Bb2 | A2 | D2 - - . |
+part inner voice=vio vol=-24.4
+  | [A3 D4] | [Bb3 D4] | [G3 C4] | [A3 C4] |
+  | [F3 Bb3] | [G3 D4] | [A3 C#4] | [A3 D4] |
+part broken voice=harp vol=-14.2
+  | D4 F4? A4? D5 A4? F4? A4? . | D4 G4? Bb4? D5? G5 D5? Bb4? G4? | E4 G4? C5? E5 C5? G4? C5? . | F4 A4? C5? F5? A5 F5? C5? A4? |
+  | D4 F4? Bb4? D5 Bb4? F4? Bb4? . | D4 G4? Bb4? D5? G5 D5? Bb4? G4? | E4 A4? Db5? E5 Db5? A4? Db5? . | D4 F4? A4? D5? F5 D5? A4? F4? |
+envelope hop=100ms   // the last notes ring on past the end, then fade before the 20 s limit
+~ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+~ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+~ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+~ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -0.5 -1 -1.5 -2 -3 -4 -5 -6 -8 -10 -12 -15 -18 -22 -27 -33 -40 -50 -65 -80 -80
+~ -80 -80 -80 -80 -80

@@ -1,0 +1,45 @@
+// Emberwick: m_tower_a. First floor. The bass climbs a stair, D E F G A Bb C C#, and never arrives; the box holds the call.
+meant music tower
+// next: 17.1429   (seconds from the start of this part to the start of the next; the rest of the file is ringing tail)
+tempo 112
+meter 4/4
+key D minor
+gain 0.4
+voice box
+  osc sine
+  osc sine oct=2 level=0.28 decay=0.4
+  osc sine semi=38 level=0.12 decay=0.09
+  noise 0.05 color=white hp=2500 lp=8000 decay=0.012
+  amp 0.001 1.7 0 0.9
+  reverb 0.3 0.8
+voice celli
+  osc saw unison=3 detune=8
+  osc tri level=0.5
+  filter lp cut=850 res=0.05 key=0.4
+  amp 0.22 0.6 0.85 0.55
+  pitch vib=4.8/0.07
+  reverb 0.28 0.8
+voice harp = harp: reverb 0.28 0.75
+voice deep
+  osc sine fixed=52
+  osc sine fixed=81 level=0.4 decay=0.2
+  noise 0.5 color=pink lp=700 decay=0.06
+  pitch from=7 time=0.06
+  amp 0.002 0.7 0 0.15
+  reverb 0.25 0.85
+part tune voice=box vol=-3.9
+  | D5 - - - A4 - - - | . . . . C5 - E5? - | A4 - D5 - - E5 F5 - | Bb5! - - - A5? - G5 - |
+  | A5 - - - F5 - D5? - | F5 - - - . . . . | G5 - - E5? G5 - - - | E5 - - - C#5? - - - |
+part climb voice=celli vol=-10.0
+  | D3 | E3 | F3 | G3 |
+  | A3 | Bb3 | C4 | C#4 |
+part stair voice=harp vol=-12.6
+  | D4 F4? A4? D5 A4? F4? A4? D5? | E4? G4? C5 E5? G5 E5? C5? G4? | F4 A4? C5? F5 C5? A4? C5? F5? | D4? G4? Bb4 D5? G5 D5? Bb4? G4? |
+  | D4 F4? A4? D5 A4? F4? A4? D5? | D4? F4? Bb4 D5? F5 D5? Bb4? F4? | E4 G4? C5? E5 C5? G4? C5? E5? | E4? A4? Db5 E5? A5 E5? Db5? A4? |
+part heart voice=deep vol=-1.8
+  | x . . . | x? . . . | x . . . | x? . x? . |
+envelope hop=100ms   // the last notes ring on past the end, then fade before the 20 s limit
+~ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+~ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+~ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+~ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -0.5 -1 -1.5 -2 -3 -4 -5 -6 -8 -10 -12 -15 -18 -22 -27 -33 -40 -50 -65 -80 -80 -80 -80 -80 -80 -80

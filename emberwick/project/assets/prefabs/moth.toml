@@ -1,0 +1,46 @@
+format = 1
+model = "cf106449043fa39e098db38c44041e7a"
+size = [
+    7,
+    3,
+    9,
+]
+solid = 14
+description = "a dust moth of the swarm, two hands wide"
+source = "written in Clay (assets/clay/moth.clay)"
+created = "2026-12-23T09:46:02Z"
+materials = [
+    [
+    1280,
+    6,
+],
+    [
+    1288,
+    3,
+],
+    [
+    1275,
+    2,
+],
+    [
+    1282,
+    1,
+],
+    [
+    1289,
+    1,
+],
+    [
+    1292,
+    1,
+],
+]
+
+[fine]
+model = "28eba1ecdde1e9436b3f5076327c8145"
+size = [
+    25,
+    12,
+    34,
+]
+detail = 4

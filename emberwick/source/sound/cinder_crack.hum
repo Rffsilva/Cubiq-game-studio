@@ -1,0 +1,62 @@
+// Emberwick: cinder_crack. The plate splits, falls and rings on the floor; heat hisses out.
+meant stone plate cracking off a coal golem
+length 1.6
+envelope hop=2ms   // no tick at the start
+~ -50 -14 -5 -1 0
+gain -7.6
+voice snap
+  noise 1 color=white hp=900 lp=7000
+  amp 0.001 0.06 0 0.03
+  level 20
+  drive 0.2
+voice split
+  noise 1 color=pink hp=250 lp=2600
+  amp 0.003 0.18 0 0.07
+  level 20
+  drive 0.2
+voice stone
+  noise 1 color=pink
+  filter bp cut=640 res=0.6
+  amp 0.001 0.1 0 0.05
+  level 21
+  drive 0.2
+voice bit
+  noise 1 color=white
+  filter bp cut=1900 res=0.6
+  amp 0.001 0.035 0 0.02
+  level 16
+voice low
+  noise 1 color=brown hp=48 lp=260
+  amp 0.002 0.25 0 0.1
+  level 17
+  drive 0.15
+voice steam
+  noise 1 color=white hp=2200 lp=8000
+  amp 0.12 0.9 0 0.4
+  level 4
+at 0.000 snap x 0.09 1.00
+at 0.045 snap x 0.07 0.60
+at 0.000 split x 0.25 1.00
+at 0.360 stone x 0.14 1.00
+at 0.360 low x 0.3 1.00
+at 0.500 stone x 0.12 0.70
+at 0.600 stone x 0.1 0.45
+at 0.100 steam x 1.2 0.90
+at 0.121 bit x 0.046 0.33
+at 0.235 bit x 0.038 0.70
+at 0.249 bit x 0.046 0.41
+at 0.267 bit x 0.033 0.59
+at 0.285 bit x 0.046 0.28
+at 0.303 bit x 0.031 0.65
+at 0.309 bit x 0.04 0.55
+at 0.378 bit x 0.038 0.52
+at 0.417 bit x 0.031 0.59
+at 0.456 bit x 0.047 0.68
+at 0.483 bit x 0.042 0.46
+at 0.484 bit x 0.045 0.46
+at 0.537 bit x 0.034 0.27
+at 0.586 bit x 0.034 0.59
+at 0.720 bit x 0.035 0.53
+at 0.861 bit x 0.039 0.45
+at 0.889 bit x 0.049 0.24
+at 0.973 bit x 0.033 0.20

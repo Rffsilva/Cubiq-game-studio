@@ -1,0 +1,11 @@
+//! couple=0.26
+body human height=1.8
+loop
+lag 0.03
+pose a: hips bend=1; spine bend=2; chest bend=3; neck bend=2; hand_r at=0.30,1.18,0.10; hand_l at=0.22,1.08,-0.05; arms spread=10; foot_l on=0,0,-0.09; foot_r on=0.02,0,0.09
+at 0 a: hips right=0.01 up=-0.01
+at 1.8 a: hips right=0.016 up=-0.013 lean=1; neck twist=10 bend=8; hand_r at=0.31,1.20,0.10
+at 3.2 a: hips right=0.0 up=-0.01; neck twist=0 bend=10; head lean=4; hand_r at=0.30,1.17,0.09
+at 4.6 a: hips right=-0.015 up=-0.013 lean=-1; neck twist=-12 bend=-2; hand_r at=0.31,1.19,0.11
+length 6
+wave chest bend=2 every=3

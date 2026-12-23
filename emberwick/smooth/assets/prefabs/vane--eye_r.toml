@@ -1,0 +1,24 @@
+format = 1
+model = "7d2822f471c275b223a15c6ffe83bde7"
+size = [
+    2,
+    2,
+    2,
+]
+solid = 1
+description = "part of the model vane"
+source = "part of assets/clay/vane.clay"
+created = "2026-12-22T22:00:18Z"
+materials = [[
+    2654,
+    1,
+]]
+
+[fine]
+model = "a6a2479d0099f160bdf8d63fdbff9b67"
+size = [
+    7,
+    6,
+    6,
+]
+detail = 4

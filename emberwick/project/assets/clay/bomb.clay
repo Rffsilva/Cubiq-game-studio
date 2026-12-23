@@ -1,0 +1,15 @@
+model bomb "a clay fire pot with a burning rag"
+style painted shade=0.5 edges=0.35 light=0.35 grain=0 sat=1 bright=1.12 round=0
+color clay #8a4b34 to=#5e3226 along=down rough=0.8
+color band #c98a5a rough=0.8
+color rope #b8a27a rough=0.9
+color fire #ff6a2a glow=1
+color hot #ffd28a glow=1
+lathe 0.0,0.0 0.075,0.0 0.13,0.05 0.145,0.115 0.125,0.175 0.075,0.21 0.06,0.225 0.075,0.245 0.05,0.25 0,0.235 smooth color=clay
+ring r=0.143 thick=0.012,0.02 at=0,0.115,0 color=band
+tube 0.144*cos(i*40),0.15,0.144*sin(i*40) 0.15*cos(i*40+20),0.08,0.15*sin(i*40+20) r=0.007 copies=9 color=band
+ring r=0.066 thick=0.022 at=0,0.216,0 color=rope
+ball at=0,0.25,0 size=0.08,0.05,0.08 color=fire
+tube 0,0.24,0 0.012,0.29,0.01 -0.008,0.35,0 r=0.036,0.026,0.003 color=fire
+tube 0.02,0.24,-0.015 0.035,0.28,-0.02 0.03,0.315,-0.01 r=0.02,0.014,0.003 color=hot
+paint tube 0.1,0.02,0.08 0.13,0.09,0.05 0.11,0.16,0.06 0.13,0.12,-0.02 r=0.012 straight color=fire

@@ -1,0 +1,24 @@
+format = 1
+model = "cb2d810abeee7d8c3b5b51917714fbab"
+size = [
+    7,
+    8,
+    5,
+]
+solid = 2
+description = "part of the model etta"
+source = "part of assets/clay/etta.clay"
+created = "2026-12-22T21:06:00Z"
+materials = [[
+    836,
+    2,
+]]
+
+[fine]
+model = "750a7a458e54758264bfe99241439ec9"
+size = [
+    25,
+    29,
+    18,
+]
+detail = 4

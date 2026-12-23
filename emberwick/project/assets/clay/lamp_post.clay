@@ -1,0 +1,29 @@
+model lamp_post "a wrought-iron street lamp"
+style painted shade=0.5 edges=0.35 light=0.35 grain=0 sat=1 bright=1.12 round=0
+color iron #3b4048 to=#565d66 along=up rough=0.5 metal=0.6 surface=worn
+color rust #7a4630 rough=0.8
+color brass #b08a45 rough=0.35 metal=0.8
+color stone #6e7377 to=#8b8e8e along=up rough=0.9 surface=rough size=0.08 depth=0.006
+color glass #4a5256 rough=0.25
+color flame #2a2622
+color core #2a2622
+box size=0.46,0.12,0.46 base round=0.03 color=stone
+cyl r=0.18,0.15 height=0.14 at=0,0.18,0 sides=8 round=0.01 color=iron
+lathe 0.13,0.24 0.1,0.3 0.07,0.36 0.055,0.5 0.06,0.54 0.045,0.58 0.036,1.0 0.034,1.75 0.055,1.79 0.04,1.83 0.03,1.86 0,1.86 smooth color=iron
+ring r=0.06 thick=0.025,0.035 at=0,0.56,0 color=brass
+ring r=0.045 thick=0.02,0.03 at=0,1.2,0 color=rust
+// leaves of iron at the foot, two curls under the lantern
+tube 0,0,0 0.04,0.09,0 0.085,0.13,0 0.11,0.1,0 at=0.055,0.34,0 ring=4 r=0.016,0.014,0.012,0.008 color=iron
+tube 0.03,1.62,0 0.16,1.66,0 0.19,1.78,0 0.12,1.82,0 0.1,1.75,0 r=0.016,0.015,0.013,0.011,0.008 color=iron
+tube -0.03,1.62,0 -0.16,1.66,0 -0.19,1.78,0 -0.12,1.82,0 -0.1,1.75,0 r=0.016,0.015,0.013,0.011,0.008 color=iron
+tube 0,1.62,0.03 0,1.66,0.16 0,1.78,0.19 0,1.82,0.12 0,1.75,0.1 r=0.016,0.015,0.013,0.011,0.008 pair color=iron
+// the lantern: six-sided, wider above
+cyl r=0.1,0.13 height=0.05 at=0,1.88,0 sides=6 color=iron
+cyl r=0.13,0.2 height=0.42 at=0,2.115,0 sides=6 color=glass
+cut cyl r=0.1,0.165 height=0.4 at=0,2.115,0 sides=6 color=glass
+tube 0,1.92,0 0.012,2.05,0 -0.01,2.14,0.006 0.0,2.25,0 r=0.045,0.06,0.04,0.004 color=flame
+tube 0,1.93,0 0.008,2.04,0 0,2.12,0 r=0.026,0.034,0.004 color=core
+tube 0.135*cos(i*60),1.9,0.135*sin(i*60) 0.205*cos(i*60),2.33,0.205*sin(i*60) r=0.015 copies=6 color=iron
+tube 0.17*cos(i*60),2.12,0.17*sin(i*60) 0.17*cos(i*60+60),2.12,0.17*sin(i*60+60) r=0.009 copies=6 color=iron
+lathe 0.25,2.32 0.25,2.35 0.16,2.42 0.09,2.47 0.08,2.5 0.1,2.52 0.05,2.55 0.025,2.56 0.03,2.59 0,2.61 0,2.32 color=iron
+hull 0.02,0,0.03 0.02,0,-0.03 -0.01,0,0 0.05,0.075,0 at=0.235*cos(i*60),2.33,0.235*sin(i*60) turn=0,0,i*60 copies=6 color=iron

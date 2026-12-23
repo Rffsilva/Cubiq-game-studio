@@ -1,0 +1,93 @@
+start = "first"
+starts = ["again", "tide", "blast", "gale", "dawn"]
+
+[[nodes]]
+id = "first"
+speaker = "Sister Oda"
+text = "Come in out of it, Wick. I have one candle and a great deal of opinion."
+
+[[nodes.choices]]
+text = "What are these creatures?"
+goto = "dark"
+
+[nodes.choices.set]
+met_oda = true
+
+[[nodes.choices]]
+text = "Can you help?"
+goto = "help"
+
+[nodes.choices.set]
+met_oda = true
+
+[[nodes]]
+id = "dark"
+speaker = "Sister Oda"
+text = "Gloom. What a room is full of when you shut the door on it. They were never evil, only unlit. Burn them kindly."
+
+[[nodes.choices]]
+text = "Can you help?"
+goto = "help"
+
+[[nodes.choices]]
+text = "Kindly. I will try."
+
+[[nodes]]
+id = "help"
+speaker = "Sister Oda"
+text = "I can tell you what I see from this hill. Seven lamps between here and the stones, if you count the ones people forget. Light them and the island will hold its breath for you."
+
+[[nodes.choices]]
+text = "Thank you, Sister."
+
+[[nodes]]
+id = "again"
+speaker = "Sister Oda"
+text = "The dark is not the opposite of the light, you know. It is only its waiting room."
+
+[[nodes.choices]]
+text = "Goodbye, Sister."
+
+[[nodes]]
+id = "tide"
+speaker = "Sister Oda"
+text = "So Joss is quiet at last. I rang for him every winter, so he would have something to answer. I shall have to find another hobby."
+
+[[nodes.choices]]
+text = "Goodbye, Sister."
+
+[[nodes]]
+id = "blast"
+speaker = "Sister Oda"
+text = "There is a cellar under this chapel with a wall I have never trusted. If you were to be careless near it, I would be looking the other way."
+
+[[nodes.choices]]
+text = "I can be careless."
+
+[[nodes]]
+id = "gale"
+speaker = "Sister Oda"
+text = "I can hear all three of them in there, humming. They have missed one another. The tower is waiting, Wick."
+
+[[nodes.choices]]
+text = "Will I be able to do it?"
+goto = "able"
+
+[[nodes.choices]]
+text = "Goodbye, Sister."
+
+[[nodes]]
+id = "able"
+speaker = "Sister Oda"
+text = "Maren asked me the same thing about you once. She did not wait for the answer either."
+
+[[nodes.choices]]
+text = "Goodbye, Sister."
+
+[[nodes]]
+id = "dawn"
+speaker = "Sister Oda"
+text = "I blew out my candle this morning. First time in nine years. Do not tell anyone I cried."
+
+[[nodes.choices]]
+text = "Good morning, Sister."

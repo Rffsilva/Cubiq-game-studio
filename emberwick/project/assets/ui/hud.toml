@@ -1,0 +1,608 @@
+description = "Emberwick: health, lantern, flames, objective, boss, notes, journal"
+
+[[elements]]
+id = "hurt_p"
+kind = "panel"
+anchor = "center"
+offset = [0.0, 0.0]
+size = [4000.0, 1080.0]
+font = 32.0
+color = "#FFFFFF"
+background = "#8C1A1230"
+max = "100"
+show_if = "hurt"
+catch_clicks = false
+
+[[elements]]
+id = "hp"
+kind = "bar"
+anchor = "bottom_left"
+offset = [44.0, -84.0]
+size = [380.0, 26.0]
+text = "{hp_text}"
+font = 20.0
+color = "#D9573F"
+background = "#0B1420B0"
+value = "hp"
+max = "100"
+show_if = "hud_on"
+
+[[elements]]
+id = "fuel"
+kind = "bar"
+anchor = "bottom_left"
+offset = [44.0, -52.0]
+size = [380.0, 18.0]
+font = 20.0
+color = "{flame_color}"
+background = "#0B1420B0"
+value = "fuel"
+max = "100"
+show_if = "hud_on"
+
+[[elements]]
+id = "hp_i"
+kind = "text"
+anchor = "bottom_left"
+offset = [44.0, -114.0]
+size = [600.0, 32.0]
+text = "{flame_name}: {flame_what}"
+font = 22.0
+align = "left"
+color = "{flame_color}"
+max = "100"
+show_if = "hud_on"
+
+[[elements]]
+id = "s1"
+kind = "slot"
+anchor = "bottom"
+offset = [-126.0, -44.0]
+size = [74.0, 74.0]
+font = 32.0
+color = "#FFFFFF"
+background = "#0B1420B0"
+value = "slot1"
+max = "100"
+show_if = "slot1"
+
+[[elements]]
+id = "s2"
+kind = "slot"
+anchor = "bottom"
+offset = [-42.0, -44.0]
+size = [74.0, 74.0]
+font = 32.0
+color = "#FFFFFF"
+background = "#0B1420B0"
+value = "slot2"
+max = "100"
+show_if = "slot2"
+
+[[elements]]
+id = "s3"
+kind = "slot"
+anchor = "bottom"
+offset = [42.0, -44.0]
+size = [74.0, 74.0]
+font = 32.0
+color = "#FFFFFF"
+background = "#0B1420B0"
+value = "slot3"
+max = "100"
+show_if = "slot3"
+
+[[elements]]
+id = "s4"
+kind = "slot"
+anchor = "bottom"
+offset = [126.0, -44.0]
+size = [74.0, 74.0]
+font = 32.0
+color = "#FFFFFF"
+background = "#0B1420B0"
+value = "slot4"
+max = "100"
+show_if = "slot4"
+
+[[elements]]
+id = "k1"
+kind = "text"
+anchor = "bottom"
+offset = [-126.0, -14.0]
+size = [74.0, 26.0]
+text = "1"
+font = 20.0
+color = "#C9BFA8"
+max = "100"
+show_if = "slot1"
+
+[[elements]]
+id = "k2"
+kind = "text"
+anchor = "bottom"
+offset = [-42.0, -14.0]
+size = [74.0, 26.0]
+text = "2"
+font = 20.0
+color = "#C9BFA8"
+max = "100"
+show_if = "slot2"
+
+[[elements]]
+id = "k3"
+kind = "text"
+anchor = "bottom"
+offset = [42.0, -14.0]
+size = [74.0, 26.0]
+text = "3"
+font = 20.0
+color = "#C9BFA8"
+max = "100"
+show_if = "slot3"
+
+[[elements]]
+id = "k4"
+kind = "text"
+anchor = "bottom"
+offset = [126.0, -14.0]
+size = [74.0, 26.0]
+text = "4"
+font = 20.0
+color = "#C9BFA8"
+max = "100"
+show_if = "slot4"
+
+[[elements]]
+id = "glim"
+kind = "text"
+anchor = "top_right"
+offset = [-44.0, 34.0]
+size = [420.0, 40.0]
+text = "{glimmers} glimmers"
+font = 30.0
+align = "right"
+color = "#FFE2A0"
+max = "100"
+show_if = "hud_on"
+
+[[elements]]
+id = "lamps"
+kind = "text"
+anchor = "top_right"
+offset = [-44.0, 74.0]
+size = [420.0, 34.0]
+text = "lamps {lamps}"
+font = 24.0
+align = "right"
+color = "#C9BFA8"
+max = "100"
+show_if = "hud_on"
+
+[[elements]]
+id = "buns"
+kind = "text"
+anchor = "bottom_right"
+offset = [-44.0, -52.0]
+size = [360.0, 36.0]
+text = "5   honey buns: {buns}"
+font = 26.0
+align = "right"
+color = "#FFD9A0"
+max = "100"
+show_if = "buns_show"
+
+[[elements]]
+id = "obj_t"
+kind = "text"
+anchor = "top_left"
+offset = [44.0, 34.0]
+size = [760.0, 30.0]
+text = "THE GREAT LIGHT"
+font = 20.0
+align = "left"
+color = "#FFB765"
+max = "100"
+show_if = "objective"
+
+[[elements]]
+id = "obj"
+kind = "text"
+anchor = "top_left"
+offset = [44.0, 62.0]
+size = [540.0, 96.0]
+text = "{objective}"
+font = 26.0
+align = "left"
+color = "#F4E9D0"
+max = "100"
+show_if = "objective"
+
+[[elements]]
+id = "side"
+kind = "text"
+anchor = "top_left"
+offset = [44.0, 166.0]
+size = [540.0, 60.0]
+text = "{side}"
+font = 22.0
+align = "left"
+color = "#C9BFA8"
+max = "100"
+show_if = "side"
+
+[[elements]]
+id = "boss_p"
+kind = "panel"
+anchor = "top"
+offset = [0.0, 40.0]
+size = [720.0, 74.0]
+font = 32.0
+color = "#FFFFFF"
+background = "#0B142090"
+max = "100"
+show_if = "boss"
+
+[[elements]]
+id = "boss_n"
+kind = "text"
+anchor = "top"
+offset = [0.0, 46.0]
+size = [700.0, 34.0]
+text = "{boss}"
+font = 26.0
+color = "#F4E9D0"
+max = "100"
+show_if = "boss"
+
+[[elements]]
+id = "boss_b"
+kind = "bar"
+anchor = "top"
+offset = [0.0, 84.0]
+size = [680.0, 18.0]
+font = 20.0
+color = "#3BE0C8"
+background = "#0B1420B0"
+value = "boss_hp"
+max = "100"
+show_if = "boss"
+
+[[elements]]
+id = "banner"
+kind = "text"
+anchor = "center"
+offset = [0.0, -210.0]
+size = [1700.0, 90.0]
+text = "{banner}"
+font = 64.0
+color = "#FFE2A0"
+max = "100"
+show_if = "banner"
+
+[[elements]]
+id = "banner_s"
+kind = "text"
+anchor = "center"
+offset = [0.0, -146.0]
+size = [1700.0, 44.0]
+text = "{banner_sub}"
+font = 30.0
+color = "#F4E9D0"
+max = "100"
+show_if = "banner_sub"
+
+[[elements]]
+id = "note"
+kind = "text"
+anchor = "bottom"
+offset = [0.0, -196.0]
+size = [1500.0, 44.0]
+text = "{note}"
+font = 30.0
+color = "#F4E9D0"
+background = "#0B1420A0"
+max = "100"
+show_if = "note"
+
+[[elements]]
+id = "prompt"
+kind = "text"
+anchor = "bottom"
+offset = [0.0, -146.0]
+size = [640.0, 42.0]
+text = "{prompt}"
+font = 30.0
+color = "#FFE2A0"
+background = "#0B1420C8"
+max = "100"
+show_if = "prompt"
+
+[[elements]]
+id = "help"
+kind = "text"
+anchor = "bottom"
+offset = [0.0, -250.0]
+size = [1760.0, 40.0]
+text = "{help}"
+font = 24.0
+color = "#C9BFA8"
+background = "#0B142090"
+max = "100"
+show_if = "help"
+
+[[elements]]
+id = "page_p"
+kind = "panel"
+anchor = "center"
+offset = [0.0, 120.0]
+size = [1080.0, 240.0]
+font = 32.0
+color = "#FFFFFF"
+background = "#1B1710E6"
+max = "100"
+show_if = "page"
+catch_clicks = false
+
+[[elements]]
+id = "page_t"
+kind = "text"
+anchor = "center"
+offset = [0.0, 34.0]
+size = [1000.0, 40.0]
+text = "{page_title}"
+font = 26.0
+color = "#FFB765"
+max = "100"
+show_if = "page"
+
+[[elements]]
+id = "page"
+kind = "text"
+anchor = "center"
+offset = [0.0, 136.0]
+size = [1000.0, 150.0]
+text = "{page}"
+font = 28.0
+color = "#F4E9D0"
+max = "100"
+show_if = "page"
+
+[[elements]]
+id = "j_p"
+kind = "panel"
+anchor = "center"
+offset = [0.0, 0.0]
+size = [1400.0, 900.0]
+font = 32.0
+color = "#FFFFFF"
+background = "#101824F2"
+max = "100"
+show_if = "journal"
+
+[[elements]]
+id = "j_t"
+kind = "text"
+anchor = "center"
+offset = [0.0, -400.0]
+size = [1300.0, 60.0]
+text = "JOURNAL"
+font = 44.0
+color = "#FFB765"
+max = "100"
+show_if = "journal"
+
+[[elements]]
+id = "j_o"
+kind = "text"
+anchor = "center"
+offset = [0.0, -334.0]
+size = [1300.0, 60.0]
+text = "{objective}"
+font = 26.0
+color = "#F4E9D0"
+max = "100"
+show_if = "journal"
+
+[[elements]]
+id = "j_l"
+kind = "text"
+anchor = "center"
+offset = [0.0, -280.0]
+size = [1300.0, 36.0]
+text = "{j_lamps}"
+font = 26.0
+color = "#FFE2A0"
+max = "100"
+show_if = "journal"
+
+[[elements]]
+id = "j_h"
+kind = "text"
+anchor = "center"
+offset = [0.0, -242.0]
+size = [1300.0, 36.0]
+text = "{j_hearts}"
+font = 26.0
+color = "#FFE2A0"
+max = "100"
+show_if = "journal"
+
+[[elements]]
+id = "j_f"
+kind = "text"
+anchor = "center"
+offset = [0.0, -150.0]
+size = [1300.0, 130.0]
+text = "{j_flames}"
+font = 24.0
+color = "#A8E0FF"
+max = "100"
+show_if = "journal"
+
+[[elements]]
+id = "j_pg"
+kind = "text"
+anchor = "center"
+offset = [0.0, 130.0]
+size = [1300.0, 400.0]
+text = "{j_pages}"
+font = 21.0
+color = "#D8CBAA"
+max = "100"
+show_if = "journal"
+
+[[elements]]
+id = "to_lamp"
+kind = "button"
+anchor = "center"
+offset = [-200.0, 390.0]
+size = [380.0, 64.0]
+text = "Back to the last lamp"
+font = 28.0
+color = "#F4E9D0"
+background = "#2C4A5EE6"
+max = "100"
+show_if = "journal"
+
+[[elements]]
+id = "close"
+kind = "button"
+anchor = "center"
+offset = [200.0, 390.0]
+size = [300.0, 64.0]
+text = "Close"
+font = 28.0
+color = "#F4E9D0"
+background = "#7A4630E6"
+max = "100"
+show_if = "journal"
+
+[[elements]]
+id = "e_p"
+kind = "panel"
+anchor = "center"
+offset = [0.0, 0.0]
+size = [1100.0, 640.0]
+font = 32.0
+color = "#FFFFFF"
+background = "#101824E8"
+max = "100"
+show_if = "ended"
+
+[[elements]]
+id = "e_t"
+kind = "text"
+anchor = "center"
+offset = [0.0, -230.0]
+size = [1000.0, 90.0]
+text = "EMBERWICK"
+font = 72.0
+color = "#FFB765"
+max = "100"
+show_if = "ended"
+
+[[elements]]
+id = "e_s"
+kind = "text"
+anchor = "center"
+offset = [0.0, -160.0]
+size = [1000.0, 44.0]
+text = "The light is lit. You win."
+font = 30.0
+color = "#F4E9D0"
+max = "100"
+show_if = "ended"
+
+[[elements]]
+id = "e_1"
+kind = "text"
+anchor = "center"
+offset = [0.0, -80.0]
+size = [1000.0, 40.0]
+text = "{end_lamps}"
+font = 28.0
+color = "#FFE2A0"
+max = "100"
+show_if = "ended"
+
+[[elements]]
+id = "e_2"
+kind = "text"
+anchor = "center"
+offset = [0.0, -36.0]
+size = [1000.0, 40.0]
+text = "{end_pages}"
+font = 28.0
+color = "#FFE2A0"
+max = "100"
+show_if = "ended"
+
+[[elements]]
+id = "e_3"
+kind = "text"
+anchor = "center"
+offset = [0.0, 8.0]
+size = [1000.0, 40.0]
+text = "{end_glim}"
+font = 28.0
+color = "#FFE2A0"
+max = "100"
+show_if = "ended"
+
+[[elements]]
+id = "e_4"
+kind = "text"
+anchor = "center"
+offset = [0.0, 52.0]
+size = [1000.0, 40.0]
+text = "{end_time}"
+font = 28.0
+color = "#FFE2A0"
+max = "100"
+show_if = "ended"
+
+[[elements]]
+id = "end_close"
+kind = "button"
+anchor = "center"
+offset = [0.0, 210.0]
+size = [460.0, 72.0]
+text = "Walk into the morning"
+font = 28.0
+color = "#F4E9D0"
+background = "#7A4630E6"
+max = "100"
+show_if = "ended"
+
+[preview]
+boss = "THE DROWNED BELLRINGER"
+boss_hp = 64
+buns = 3
+buns_show = true
+flame_color = "#58c8ff"
+flame_name = "Tide"
+flame_what = "freezes water and foes"
+fuel = 60
+glimmers = 48
+hp = 72
+hp_text = "72 / 100"
+hud_on = true
+lamps = "7 / 31"
+note = "All of them burn. Something heavy moves."
+objective = "Win back the tide flame: north to the standing stones, then west to Low Wick"
+prompt = "E   Light the lamp"
+side = "Find Soot, a black cat who likes high places and bread"
+
+[preview.slot1]
+icon = "flame_ember"
+
+[preview.slot2]
+icon = "flame_tide"
+on = true
+
+[preview.slot3]
+icon = "flame_blast"
+
+[preview.slot4]
+icon = "flame_gale"

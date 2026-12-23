@@ -1,0 +1,12 @@
+model flame_blast "the blast flame: a raging orange fire"
+style painted shade=0.5 edges=0.35 light=0.35 grain=0 sat=1 bright=1.12 round=0
+color a #e8401c glow=1
+color b #ff6a2a glow=1
+color c #ffe0a0 glow=1
+ball at=0,0.17,0 size=0.36,0.34,0.36 color=b
+tube 0,0,0 0.06,0.14,0 0.03,0.26+0.1*rnd(i),0 0.09,0.4+0.16*rnd(i*3),0 at=0.09*cos(i*51.4),0.12,0.09*sin(i*51.4) turn=0,0,i*51.4 r=0.085,0.075,0.045,0.003 copies=7 color=a
+tube 0,0.2,0 -0.03,0.42,0.02 0.04,0.6,-0.02 0.0,0.82,0 r=0.15,0.11,0.06,0.003 color=b
+tube 0.04,0.16,0.02 0.02,0.36,0.03 0.05,0.54,0.0 r=0.14,0.1,0.004 color=c
+paint ball at=0.13,0.2,0 size=0.22,0.3,0.26 blend=0.03 color=c
+paint ball at=-0.13,0.18,0 size=0.18,0.24,0.22 blend=0.03 color=c
+hull 0.025,0,0 -0.025,0,0 0,0,0.025 0,0,-0.025 0,0.05,0 0,-0.03,0 at=0,0.62,0 copies=9 over=0.42,0.5,0.42 round seed=2 color=b

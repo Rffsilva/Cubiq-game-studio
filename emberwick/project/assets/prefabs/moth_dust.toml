@@ -1,0 +1,24 @@
+format = 1
+model = "5fbe25280a60cf8191ffb83640bc386d"
+size = [
+    7,
+    5,
+    8,
+]
+solid = 1
+description = "a drift of poisonous wing dust"
+source = "written in Clay (assets/clay/moth_dust.clay)"
+created = "2026-12-22T22:02:10Z"
+materials = [[
+    2977,
+    1,
+]]
+
+[fine]
+model = "08f5505961d4f9ed35b7a2cbdfd115a4"
+size = [
+    27,
+    18,
+    29,
+]
+detail = 4

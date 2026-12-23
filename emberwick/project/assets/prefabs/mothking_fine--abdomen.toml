@@ -1,0 +1,24 @@
+format = 1
+model = "987d7ae52835139f351a21c88371bd02"
+size = [
+    3,
+    10,
+    1,
+]
+solid = 1
+description = "part of the model mothking_fine"
+source = "part of assets/clay/mothking_fine.clay"
+created = "2026-12-23T09:48:50Z"
+materials = [[
+    1819,
+    1,
+]]
+
+[fine]
+model = "cad8eaa80470a979e676011e81743dae"
+size = [
+    11,
+    39,
+    4,
+]
+detail = 4

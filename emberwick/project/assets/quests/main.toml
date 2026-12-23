@@ -1,0 +1,74 @@
+title = "The great light"
+description = "The Moth King has put out the great lamp of Emberwick. Bring home its three flames and light it again."
+
+[[steps]]
+id = "lamp"
+text = "Light the lamp on the beach (walk up to it, press E)"
+goal = "flag"
+target = "q_lamp"
+
+[[steps]]
+id = "bram"
+text = "Talk to Bram at the harbour in Wickhaven, up the path"
+goal = "flag"
+target = "q_bram"
+
+[[steps]]
+id = "tide"
+text = "Win back the tide flame: north to the standing stones, then west to Low Wick"
+goal = "flag"
+target = "q_tide"
+
+[[steps]]
+id = "ford"
+text = "Go east from the stones. Freeze the water at the broken bridge, and light the lamp at the mine"
+goal = "flag"
+target = "q_ford"
+
+[[steps]]
+id = "blast"
+text = "Win back the blast flame, deep in Rootdeep mine"
+goal = "flag"
+target = "q_blast"
+
+[[steps]]
+id = "pass"
+text = "Blow open the rockfall on the cliff road, north-east of the stones"
+goal = "flag"
+target = "q_pass"
+
+[[steps]]
+id = "gale"
+text = "Win back the gale flame, on top of Windspire"
+goal = "flag"
+target = "q_gale"
+
+[[steps]]
+id = "gate"
+text = "Bring the three flames to the keepers' gate, north of the stones"
+goal = "flag"
+target = "q_gate"
+
+[[steps]]
+id = "climb"
+text = "Climb the lighthouse"
+goal = "flag"
+target = "q_climb"
+
+[[steps]]
+id = "king"
+text = "Face the Moth King at the top of the tower"
+goal = "flag"
+target = "q_king"
+
+[[steps]]
+id = "maren"
+text = "Talk to Maren, behind the lamp"
+goal = "flag"
+target = "q_maren"
+
+[[steps]]
+id = "dawn"
+text = "Light the great lamp"
+goal = "flag"
+target = "q_dawn"

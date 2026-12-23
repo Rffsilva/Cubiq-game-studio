@@ -1,0 +1,78 @@
+// Emberwick: m_village_c. The box plays the waltz over the squeezebox; one shy B flat minor, then home.
+meant music village
+// next: 18.0000   (seconds from the start of this part to the start of the next; the rest of the file is ringing tail)
+tempo 160
+meter 3/4
+key F major
+gain 0.4
+voice box
+  osc sine
+  osc sine oct=2 level=0.28 decay=0.4
+  osc sine semi=38 level=0.12 decay=0.09
+  noise 0.05 color=white hp=2500 lp=8000 decay=0.012
+  amp 0.001 1.7 0 0.9
+  reverb 0.3 0.8
+voice acc
+  osc pulse pw=0.35 unison=2 detune=13
+  osc tri oct=1 level=0.25
+  filter lp cut=1500 res=0.05 key=0.5
+  amp 0.05 0.3 0.8 0.14
+  tremolo 5.6 0.12
+  reverb 0.2 0.6
+voice pizz
+  osc tri
+  osc sine oct=1 level=0.3 decay=0.12
+  noise 0.12 color=pink lp=1500 decay=0.02
+  filter lp cut=900 env=1.5 d=0.15 key=0.4
+  amp 0.003 0.45 0 0.2
+  reverb 0.15 0.6
+voice guitar
+  osc saw level=0.7
+  osc tri
+  filter lp cut=900 env=2 d=0.18 key=0.4
+  amp 0.004 0.5 0 0.12
+  reverb 0.15 0.6
+voice brush
+  noise 1 color=white hp=2500 lp=7500
+  amp 0.012 0.1 0 0.05
+  reverb 0.12 0.5
+voice celli
+  osc saw unison=3 detune=8
+  osc tri level=0.5
+  filter lp cut=850 res=0.05 key=0.4
+  amp 0.22 0.6 0.85 0.55
+  pitch vib=4.8/0.07
+  reverb 0.28 0.8
+part tune voice=box vol=-6.7
+  | C5 F5 - | G5 - A5 | D6! - C6 | A5 - - |
+  | (Bb5 A5) G5 D5 | E5 - G5 | (A5 G5) F5 C5 | F5 - - |
+  | D6! - F5 | Db6 - F5 | C6 - A5 | F5 - A5 |
+  | G5 Bb5 D6 | C6 - E5 | F5 - C5 | (E5? G5?) C6? - |
+part counter voice=acc vol=-15.5
+  | A4? - - | C5? - - | Bb4 - F4? | F4? - C5 |
+  | D5 - Bb4 | C5 - Bb4 | A4 - - | (A4 G4) F4 - |
+  | D4 - F4 | Db4 - F4 | F4 - - | A4 - F4 |
+  | D4 - G4 | G4 - Bb4 | A4 - - | G4 - . |
+part bass voice=pizz vol=-0.6
+  | F2@0.95 . . | C3@0.75 . . | Bb2@0.85 . . | F2@0.7 . . |
+  | G2@0.95 . . | C2@0.75 . . | F2@0.85 . . | C3@0.7 . . |
+  | Bb2@0.95 . . | Bb2@0.75 . . | F2@0.85 . . | D2@0.7 . . |
+  | G2@0.95 . . | C2@0.75 . . | F2@0.85 . . | C2@0.7 . . |
+part oompah voice=guitar vol=-8.6
+  | . [A3 C4 F4]@0.62 [A3 C4 F4]@0.5 | . [A3 C4 F4]@0.55 [A3 C4 F4]@0.42 | . [Bb3 D4 F4]@0.66 [Bb3 D4 F4]@0.52 | . [A3 C4 F4]@0.5 [A3 C4 F4]@0.58 |
+  | . [Bb3 D4 G4]@0.62 [Bb3 D4 G4]@0.5 | . [Bb3 E4 G4]@0.55 [Bb3 E4 G4]@0.42 | . [C4 F4 A4]@0.66 [C4 F4 A4]@0.52 | . [C4 F4 A4]@0.5 [C4 F4 A4]@0.58 |
+  | . [D4 F4 Bb4]@0.62 [D4 F4 Bb4]@0.5 | . [Db4 F4 Bb4]@0.55 [Db4 F4 Bb4]@0.42 | . [C4 F4 A4]@0.66 [C4 F4 A4]@0.52 | . [D4 F4 A4]@0.5 [D4 F4 A4]@0.58 |
+  | . [D4 G4 Bb4]@0.62 [D4 G4 Bb4]@0.5 | . [C4 G4 Bb4]@0.55 [C4 G4 Bb4]@0.42 | . [C4 F4 A4]@0.66 [C4 F4 A4]@0.52 | . [C4 E4 Bb4]@0.5 [C4 E4 Bb4]@0.58 |
+part taps voice=brush vol=-6.5
+  | . x? x? | . x? (x x?) | . x? x? | x? x? x |
+part warm voice=celli vol=-21.2
+  | F2 - - | - - - | Bb2 - - | F2 - - |
+  | G2 - - | C3 - - | F2 - - | - - - |
+  | Bb2 - - | - - - | F2 - - | D3 - - |
+  | G2 - - | C3 - - | F2 - - | C3 - - |
+envelope hop=100ms   // the last notes ring on past the end, then fade before the 20 s limit
+~ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+~ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+~ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+~ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -0.5 -1 -1.5 -2 -3 -4 -5 -6 -8 -10 -12 -15 -18 -22 -27 -33 -40 -50 -65
+~ -80 -80 -80 -80 -80 -80 -80

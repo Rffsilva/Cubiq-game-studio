@@ -1,0 +1,17 @@
+body human height=1.75
+hold pole hand_r length=1.08 butt=0.62 angle=80
+meant jump
+lag 0.02
+pose a: hips bend=2; spine bend=3; hand_r at=0.28,1.08,0.30; pole to=0.3,1,0.15; arm_l swing=6 spread=12; elbow_l bend=30; legs swing=2; knees bend=4
+pose dip: hips bend=16; spine bend=10; neck bend=-12; hand_r at=0.30,0.98,0.32; pole to=0.4,0.9,0.2; arm_l swing=-20 spread=16; elbow_l bend=80; legs swing=44; knees bend=60; feet point=-28
+pose up: hips bend=-2; spine bend=-8; chest bend=-8; neck bend=-14; hand_r at=0.16,1.98,0.30; pole to=0.10,1,0.12; arm_l swing=160 spread=20; elbow_l bend=46; leg_l swing=-10; knee_l bend=40; leg_r swing=10; knee_r bend=24; feet point=32
+pose land: hips bend=10; spine bend=4; neck bend=-14; hand_r at=0.20,1.78,0.32; pole to=0.15,1,0.18; arm_l swing=140 spread=24; elbow_l bend=80; legs swing=34; knees bend=48; feet point=-22
+at 0 a
+at 0.24 dip
+at 0.40 up: feet point=36; knees bend=6; leg_l swing=-2; leg_r swing=-2
+at 0.56 up: hips up=0.12
+at 0.74 up: knees bend=20; legs swing=8; feet point=14
+at 0.90 land
+at 1.15 land: legs swing=6; knees bend=10; feet point=-3; hips bend=0; spine bend=-6; hand_r at=0.18,1.90,0.32
+at 1.8 a stop
+air 0.40-0.74

@@ -1,0 +1,62 @@
+description = "Pip, a child of eight: boots far too big, a knitted hat with a bobble, a striped jumper to the knees"
+
+[[parts]]
+name = "hips"
+model = "pip_x1--hips"
+pivot = [
+    0.0,
+    0.09089016914367676,
+    0.0,
+]
+offset = [
+    0.0,
+    0.07317233085632324,
+    0.0,
+]
+
+[[parts]]
+name = "hand_r"
+model = "pip_x1--hand_r"
+parent = "hips"
+pivot = [
+    0.006239626556634903,
+    -0.03561300039291382,
+    0.11250490695238113,
+]
+offset = [
+    0.001572873443365097,
+    -0.0005896687507629395,
+    -0.003129906952381134,
+]
+
+[[parts]]
+name = "hand_l"
+model = "pip_x1--hand_l"
+parent = "hips"
+pivot = [
+    0.006239626556634903,
+    -0.03561300039291382,
+    -0.11250490695238113,
+]
+offset = [
+    0.001572873443365097,
+    -0.0005896687507629395,
+    0.003129906952381134,
+]
+
+[[parts]]
+name = "skirtj"
+model = "pip_x1--skirtj"
+parent = "hips"
+pivot = [
+    0.0,
+    0.10000002384185791,
+    0.0,
+]
+offset = [
+    0.0,
+    -0.026827692985534668,
+    0.0,
+]
+
+[clips]

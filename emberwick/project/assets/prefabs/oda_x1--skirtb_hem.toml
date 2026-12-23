@@ -1,0 +1,30 @@
+format = 1
+model = "82a62a34832cd075cd9f42772873ccbb"
+size = [
+    4,
+    8,
+    6,
+]
+solid = 2
+description = "part of the model oda_x1"
+source = "part of assets/clay/oda_x1.clay"
+created = "2026-12-23T09:42:48Z"
+materials = [
+    [
+    612,
+    1,
+],
+    [
+    613,
+    1,
+],
+]
+
+[fine]
+model = "7df759a60b25e5688a0e32de23d5fcec"
+size = [
+    14,
+    30,
+    21,
+]
+detail = 4

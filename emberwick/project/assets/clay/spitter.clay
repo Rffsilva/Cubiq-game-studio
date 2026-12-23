@@ -1,0 +1,90 @@
+model spitter "a stalk-legged moth grub that rears up and spits teal fire"
+style painted shade=0.5 edges=0.35 light=0.35 grain=0 sat=1 bright=1.12 round=0
+color hide #5b5166 to=#8a7c86 along=down rough=0.6 surface=skin
+color belly #c4b5a8 to=#a08e93 along=down rough=0.55 surface=skin
+color fold #2d2836 rough=0.7
+color shell #28232f to=#6b6078 along=tip rough=0.45 surface=horn
+color hair #8b8199 to=#d8cfd6 along=tip rough=0.9
+color leg #4a4256 to=#8e839b along=tip rough=0.4 surface=horn
+color mandible #3b2f2c to=#c9b591 along=tip rough=0.4
+color dark #0f0d14
+color gloom #3be0c8 glow=1
+color hot #c9fff4 glow=1
+meant head=1 leg=6 antenna=2 mandible=2
+// rows of locks lying over a rounded form of half-sizes rx,ry,rz, like fur combed downward and back
+def pelt rx=0.2 ry=0.2 rz=0.2 hi=80 lo=-30 rows=6 n=12 len=0.1 w=0.02 out=0.4 back=0 c=fur
+  for j 0..rows-1
+    let e = hi+(lo-hi)*j/(rows-1)
+    let m = max(5,round(n*max(0.3,cos(e))))
+    let q = 360/m
+    let k = j*0.5
+    tube rx*0.94*cos(e)*cos((i+k)*q),ry*0.94*sin(e),rz*0.94*cos(e)*sin((i+k)*q) \
+      (rx*cos(e)+len*0.5*(sin(e)+1.5*out*cos(e)))*cos((i+k)*q)-back*len*0.4,ry*sin(e)+len*0.5*(1.5*out*sin(e)-cos(e)),(rz*cos(e)+len*0.5*(sin(e)+1.5*out*cos(e)))*sin((i+k)*q) \
+      (rx*cos(e)+len*(0.75+0.5*rnd(i*5+j*11))*(sin(e)+out*cos(e)))*cos((i+k)*q+6)-back*len,ry*sin(e)+len*(0.75+0.5*rnd(i*5+j*11))*(out*sin(e)-cos(e)),(rz*cos(e)+len*(0.75+0.5*rnd(i*5+j*11))*(sin(e)+out*cos(e)))*sin((i+k)*q+6) \
+      r=w*1.25,w,w*0.25 copies=m color=c
+  end
+end
+
+// one ring of the grub: a sagging belly, a horned plate over the back, a fringe, a breathing hole that glows
+def segment r=0.2 b=1 seed=1
+  ball at=0,0,0 size=r*1.75,r*1.95,r*2.05 color=hide
+  ball at=0.02,-r*0.42,0 size=r*1.55,r*1.25*b,r*1.6 blend=r*0.22 color=belly
+  dent tube r*0.1-r*0.4*i,-r*0.2,r*0.9 r*0.12-r*0.4*i,-r*0.8,r*0.55 r*0.14-r*0.4*i,-r*1.05,0 r=r*0.09 by=r*0.07 copies=2 pair
+  hull r*0.72,r*0.55,0 r*0.55,r*0.72,r*0.4 r*0.45,r*0.4,r*0.86 -r*0.35,r*0.98,r*0.36 -r*0.45,r*0.52,r*0.92 -r*0.5,r*1.12,0 -r*1.0,r*1.22,0 -r*0.78,r*0.86,r*0.5 -r*0.7,r*0.36,r*0.98 r*0.55,r*0.72,-r*0.4 r*0.45,r*0.4,-r*0.86 -r*0.35,r*0.98,-r*0.36 -r*0.45,r*0.52,-r*0.92 -r*0.78,r*0.86,-r*0.5 -r*0.7,r*0.36,-r*0.98 round=r*0.06 color=shell
+  tube 0,0,0 -r*0.18,-r*0.32,r*0.16 -r*0.4,-r*0.62-r*0.3*rnd(i+seed),r*0.14 at=r*(0.45-0.24*i),r*0.32,r*0.86 r=r*0.11,r*0.09,r*0.015 copies=5 pair color=hair
+  tube 0,0,0 -r*0.3,r*0.4,r*0.05*(i-1) -r*0.8,r*(0.65+0.3*rnd(i+seed)),r*0.16*(i-1) at=-r*0.4,r*0.95,r*0.32*(i-1) r=r*0.075,r*0.055,r*0.012 copies=3 color=hair
+  ball at=r*0.12,-r*0.12,r*0.97 size=r*0.34,r*0.2,r*0.16 pair color=gloom
+end
+
+part hips at=-0.12,0.62,0
+  use segment r=0.2 seed=1
+part tail on hips at=-0.17,-0.01,0 melt=0.03
+  use segment r=0.195 seed=4 at=-0.12,0.0,0 turn=-8,0,0
+part tail2 on tail at=-0.25,-0.02,0 melt=0.03
+  use segment r=0.165 seed=7 at=-0.09,-0.05,0 turn=-26,0,0
+  // the last ring curls under, a fork at its end
+  ball at=-0.22,-0.17,0 size=0.22,0.24,0.23 blend=0.03 color=hide
+  tube 0,0,0 -0.09,0.02,0.03 -0.17,0.12,0.045 at=-0.27,-0.14,0.045 r=0.03,0.022,0.003 pair color=shell
+// the front rears up out of it
+part chest on hips at=0.12,0.09,0 melt=0.03
+  use segment r=0.195 seed=11 at=0.05,0.09,0 turn=38,0,0
+  ball at=0.13,0.08,0 size=0.26,0.36,0.3 blend=0.05 color=belly
+  dent tube 0.27,0.02+0.09*i,0 0.24,0.04+0.09*i,0.1 0.15,0.07+0.09*i,0.16 r=0.016 by=0.014 copies=3 pair
+part neck on chest at=0.09,0.26,0 melt=0.03
+  ball at=0.03,0.05,0 size=0.31,0.27,0.35 color=hide
+  ball at=0.1,0.03,0 size=0.22,0.26,0.26 blend=0.04 color=belly
+  // the sac of fire under the throat
+  ball at=0.16,0.02,0 size=0.17,0.24,0.22 blend=0.02 color=gloom
+  tube 0.235,0.12,-0.06+0.06*i 0.255,0.02,-0.066+0.066*i 0.215,-0.09,-0.05+0.05*i r=0.011 copies=3 color=belly
+  use pelt at=-0.02,0.06,0 rx=0.15 ry=0.13 rz=0.17 hi=60 lo=0 rows=3 n=13 len=0.12 w=0.02 out=0.6 back=0.5 c=hair
+part head on neck at=0.07,0.19,0 melt=0.02
+  // a horned helmet with a split mouth
+  ball at=0.05,0.05,0 size=0.3,0.23,0.27 color=shell
+  ball at=0.14,0.01,0 size=0.18,0.16,0.2 blend=0.03 color=shell
+  cut ball at=0.24,-0.035,0 size=0.14,0.1,0.12 blend=0.01 color=dark
+  ball at=0.17,-0.035,0 size=0.09,0.07,0.08 color=hot
+  tube 0.02,0.15,0 0.12,0.145,0 0.21,0.08,0 r=0.02,0.024,0.01 blend=0.02 color=leg
+  // three eyes a side, one large
+  ball at=0.17,0.06,0.085 size=0.065,0.075,0.06 pair color=gloom
+  ball at=0.115,0.09,0.108 size=0.04,0.045,0.035 pair color=gloom
+  ball at=0.2,0.015,0.082 size=0.035,0.035,0.035 pair color=gloom
+part mandible on head at=0.17,-0.03,0.075 pair
+  tube 0,0,0 0.07,-0.015,0.05 0.15,-0.05,0.03 0.18,-0.07,-0.03 r=0.026,0.025,0.017,0.003 color=mandible
+part antenna on head at=0.06,0.14,0.07 pair turn=0,18,0
+  tube 0,0,0 0.03,0.12,0 -0.02,0.24,0 -0.13,0.3,0 r=0.014,0.012,0.01,0.003 color=leg
+  tube 0,0,0 -0.01,0.02,0.035 -0.03,0.025,0.06 at=0.028-0.0015*i*i-0.004*i,0.08+0.032*i,0 r=0.011,0.009,0.003 copies=7 color=hair
+  tube 0,0,0 -0.01,0.02,-0.035 -0.03,0.025,-0.06 at=0.028-0.0015*i*i-0.004*i,0.08+0.032*i,0 r=0.011,0.009,0.003 copies=7 color=hair
+
+// six stalks: up and out to a high knee, then a long way down
+def stalk fx=0.2 fz=0.4
+  tube 0,0,0 fx*0.3,0.12,fz*0.35 fx*0.62,0.27,fz*0.62 r=0.04,0.026,0.026 color=leg
+  tube fx*0.1,0.02,fz*0.12 fx*0.3,0.12,fz*0.35 r=0.045,0.03 blend=0.02 color=hide
+  part ~knee at=fx*0.62,0.27,fz*0.62 melt=0.01
+    ball size=0.065 color=leg
+    tube 0,0,0 fx*0.25,-0.33,fz*0.3 fx*0.3,-0.62,fz*0.34 r=0.026,0.022,0.018 color=leg
+    ball at=fx*0.25,-0.33,fz*0.3 size=0.055 color=leg
+    tube fx*0.3,-0.62,fz*0.34 fx*0.34,-0.78,fz*0.38 fx*0.4,-0.92,fz*0.42 r=0.02,0.014,0.004 color=mandible
+end
+part leg1 on chest at=0.08,0.0,0.15 pair is=stalk fx=0.42 fz=0.36
+part leg2 on hips at=0.03,0.05,0.16 pair is=stalk fx=-0.02 fz=0.5
+part leg3 on hips at=-0.1,0.05,0.15 pair is=stalk fx=-0.45 fz=0.42

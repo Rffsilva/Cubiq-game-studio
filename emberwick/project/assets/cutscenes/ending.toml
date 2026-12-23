@@ -1,0 +1,73 @@
+bars = true
+ease = true
+
+[[keys]]
+t = 0.0
+pos = [6.0, 74.0, -114.0]
+look_at = [0.0, 72.0, -122.0]
+fov = 60.0
+
+[[keys]]
+t = 4.5
+pos = [9.0, 76.0, -132.0]
+look_at = [0.0, 72.0, -122.0]
+fov = 60.0
+
+[[keys]]
+t = 4.51
+pos = [30.0, 82.0, -150.0]
+look_at = [0.0, 70.0, -122.0]
+fov = 60.0
+cut = true
+
+[[keys]]
+t = 10.0
+pos = [-40.0, 74.0, -160.0]
+look_at = [0.0, 64.0, -110.0]
+fov = 60.0
+
+[[keys]]
+t = 10.01
+pos = [-30.0, 18.0, 176.0]
+look_at = [0.0, 40.0, -40.0]
+fov = 60.0
+cut = true
+
+[[keys]]
+t = 17.0
+pos = [20.0, 26.0, 168.0]
+look_at = [0.0, 48.0, -80.0]
+fov = 60.0
+
+[[keys]]
+t = 17.01
+pos = [6.0, 7.0, 126.0]
+look_at = [-2.0, 5.0, 90.0]
+fov = 60.0
+cut = true
+
+[[keys]]
+t = 23.0
+pos = [2.0, 6.6, 118.0]
+look_at = [0.0, 40.0, -60.0]
+fov = 60.0
+
+[[captions]]
+t = 0.6
+seconds = 3.6
+text = "For a moment nothing happens."
+
+[[captions]]
+t = 5.0
+seconds = 4.6
+text = "Then all three flames remember one another."
+
+[[captions]]
+t = 10.6
+seconds = 5.6
+text = "They say you can see it from the far side of the sea. They say moths still come, and are let in."
+
+[[captions]]
+t = 17.8
+seconds = 4.8
+text = "Good morning, Emberwick."

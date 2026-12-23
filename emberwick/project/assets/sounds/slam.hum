@@ -1,0 +1,49 @@
+// Emberwick: slam. Wood and iron foot into earth: thump, crack, a breath of flame, pebbles.
+meant pole slam on the ground
+length 1.1
+envelope hop=2ms   // no tick at the start
+~ -50 -14 -5 -1 0
+gain -8.5
+voice wood
+  noise 1 color=pink
+  filter bp cut=780 res=0.6
+  amp 0.001 0.09 0 0.04
+  level 19
+  drive 0.2
+voice earth
+  noise 1 color=brown hp=48 lp=320
+  amp 0.002 0.3 0 0.12
+  level 18
+  drive 0.15
+voice grit
+  noise 1 color=white hp=1200 lp=6000
+  amp 0.002 0.11 0 0.05
+  level 13
+  drive 0.2
+voice flame
+  noise 1 color=pink
+  filter bp cut=700 res=0.2 env=1.3 a=0.1 d=0.4
+  amp 0.09 0.4 0 0.2
+  level 17
+voice stone
+  noise 1 color=white
+  filter bp cut=2400 res=0.65
+  amp 0.001 0.035 0 0.02
+  level 10
+at 0.000 wood x 0.14 1.00
+at 0.000 earth x 0.4 1.00
+at 0.000 grit x 0.16 1.00
+at 0.040 flame x 0.6 0.90
+at 0.212 stone x 0.041 0.51
+at 0.220 stone x 0.042 0.42
+at 0.243 stone x 0.051 0.44
+at 0.250 stone x 0.042 0.49
+at 0.383 stone x 0.042 0.62
+at 0.482 stone x 0.055 0.53
+at 0.512 stone x 0.05 0.30
+at 0.602 stone x 0.044 0.31
+at 0.649 stone x 0.051 0.28
+at 0.660 stone x 0.042 0.36
+at 0.688 stone x 0.056 0.38
+at 0.695 stone x 0.057 0.39
+ring: 0.000:72:6:260:90 0.000:118:0:140:90

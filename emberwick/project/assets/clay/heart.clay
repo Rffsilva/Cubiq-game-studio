@@ -1,0 +1,11 @@
+model heart "a keeper's heart: red glass in a brass cage, a flame inside"
+style painted shade=0.5 edges=0.35 light=0.35 grain=0 sat=1 bright=1.12 round=0
+color red #d8402f glow=0.6
+color hot #ffb08a glow=1
+color brass #b08a45 rough=0.35 metal=0.8
+ball at=0,0.27,0.085 size=0.17,0.2,0.2 pair color=red
+hull 0.06,0.27,0.16 0.06,0.27,-0.16 -0.06,0.27,0.16 -0.06,0.27,-0.16 0.02,0.05,0 -0.02,0.05,0 0.05,0.15,0.09 0.05,0.15,-0.09 -0.05,0.15,0.09 -0.05,0.15,-0.09 round=0.02 blend=0.03 color=red
+paint ball at=0.08,0.3,0.09 size=0.08,0.08,0.07 color=hot
+tube 0,0.34,0 0.1,0.28,0 0.085,0.16,0 0,0.03,0 -0.085,0.16,0 -0.1,0.28,0 closed r=0.012 color=brass
+ring r=0.024 thick=0.014 at=0,0.37,0 aim=1,0,0 color=brass
+ring r=0.045 thick=0.02 at=0,0.045,0 color=brass

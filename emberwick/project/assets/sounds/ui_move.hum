@@ -1,0 +1,19 @@
+// Emberwick: ui_move. A smaller tap, one note.
+meant menu click
+length 0.18
+envelope hop=2ms   // no tick at the start
+~ -50 -14 -5 -1 0
+gain -13.6
+voice key
+  osc sine
+  osc tri level=0.3
+  pitch jump=5@0.04
+  amp 0.003 0.2 0.2 0.05
+  level 16
+voice tap
+  noise 1 color=pink
+  filter bp cut=1400 res=0.5
+  amp 0.001 0.045 0 0.02
+  level 19
+at 0.000 tap x 0.07 0.80
+at 0 key D5 0.15 0.9

@@ -1,0 +1,8 @@
+//! couple=0.26
+//! pace=0.95
+body human height=1.6
+base walk
+at 0: spine bend=0; arm_l spread=26 swing=10; arm_r spread=26 swing=10; elbows bend=50; neck bend=2
+at 0.275: arm_l swing=0; arm_r swing=18
+at 0.825: arm_l swing=18; arm_r swing=0
+wave hips lean=5 every=1.1

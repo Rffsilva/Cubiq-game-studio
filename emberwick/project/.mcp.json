@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "voxel": {
+      "command": "cubiq",
+      "args": [
+        "mcp",
+        "--project",
+        "."
+      ]
+    }
+  }
+}

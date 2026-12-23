@@ -1,0 +1,24 @@
+format = 1
+model = "1e10be516a6935567350beca813ec62e"
+size = [
+    2,
+    1,
+    2,
+]
+solid = 4
+description = "part of the model maren"
+source = "part of assets/clay/maren.clay"
+created = "2026-12-23T09:42:15Z"
+materials = [[
+    352,
+    4,
+]]
+
+[fine]
+model = "e1895ca00deb07d383c75eb88803692b"
+size = [
+    5,
+    4,
+    7,
+]
+detail = 4

@@ -1,0 +1,42 @@
+format = 1
+model = "5735d29cfdb7f350b894221313271671"
+size = [
+    2,
+    16,
+    4,
+]
+solid = 7
+description = "part of the model spitter"
+source = "part of assets/clay/spitter.clay"
+created = "2026-12-23T09:45:27Z"
+materials = [
+    [
+    987,
+    3,
+],
+    [
+    924,
+    1,
+],
+    [
+    986,
+    1,
+],
+    [
+    988,
+    1,
+],
+    [
+    990,
+    1,
+],
+]
+
+[fine]
+model = "15d1379de644c0bfc61ac437a1157ed8"
+size = [
+    5,
+    62,
+    16,
+]
+detail = 4

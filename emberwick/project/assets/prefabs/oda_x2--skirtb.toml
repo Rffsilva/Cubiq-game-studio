@@ -1,0 +1,62 @@
+format = 1
+model = "04ca35df8c487b9d9ff9f1da25bf4f40"
+size = [
+    3,
+    8,
+    4,
+]
+solid = 48
+description = "part of the model oda_x2"
+source = "part of assets/clay/oda_x2.clay"
+created = "2026-12-23T09:42:49Z"
+materials = [
+    [
+    658,
+    12,
+],
+    [
+    652,
+    10,
+],
+    [
+    618,
+    7,
+],
+    [
+    649,
+    5,
+],
+    [
+    651,
+    4,
+],
+    [
+    656,
+    3,
+],
+    [
+    659,
+    3,
+],
+    [
+    655,
+    2,
+],
+    [
+    614,
+    1,
+],
+    [
+    660,
+    1,
+],
+]
+
+[fine]
+model = "013ca85f9915270f2891f976114fb717"
+size = [
+    10,
+    30,
+    15,
+]
+detail = 4

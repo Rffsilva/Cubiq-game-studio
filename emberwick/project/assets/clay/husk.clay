@@ -1,0 +1,187 @@
+model husk "a drowned lamplighter: rotten oilskin, barnacles, a chain and a dead lamp dragging"
+style painted shade=0.5 edges=0.35 light=0.35 grain=0 sat=1 bright=1.12 round=0
+color coat #37453f to=#57675d along=up rough=0.6
+color hem #29332f to=#7c8a78 along=down rough=0.8
+color lining #232a29 rough=0.9
+color skin #7e9690 to=#566c69 along=down rough=0.5 surface=skin
+color flesh #a9b7a4 rough=0.45 surface=skin
+color weed #2f4a34 to=#66794a along=tip rough=0.6
+color barnacle #837c6e to=#c4bba4 along=out rough=0.8
+color hole #20211f
+color hat #2c3435 to=#4b5757 along=up rough=0.7
+color band #7a4630 rough=0.7
+color chain #5a5148 rough=0.6 metal=0.6 surface=worn
+color iron #3f444a rough=0.5 metal=0.7 surface=worn
+color rust #7a4630 rough=0.8
+color dark #0d1211
+color gloom #3be0c8 glow=1
+color dim #2a9c8f glow=0.5
+color hot #c9fff4 glow=1
+color claw #3a352d to=#b5ab90 along=tip
+meant head=1 arm=2 leg=2 lamp=1 eye=2
+// rows of locks lying over a rounded form of half-sizes rx,ry,rz, like fur combed downward and back
+def pelt rx=0.2 ry=0.2 rz=0.2 hi=80 lo=-30 rows=6 n=12 len=0.1 w=0.02 out=0.4 back=0 c=fur
+  for j 0..rows-1
+    let e = hi+(lo-hi)*j/(rows-1)
+    let m = max(5,round(n*max(0.3,cos(e))))
+    let q = 360/m
+    let k = j*0.5
+    tube rx*0.94*cos(e)*cos((i+k)*q),ry*0.94*sin(e),rz*0.94*cos(e)*sin((i+k)*q) \
+      (rx*cos(e)+len*0.5*(sin(e)+1.5*out*cos(e)))*cos((i+k)*q)-back*len*0.4,ry*sin(e)+len*0.5*(1.5*out*sin(e)-cos(e)),(rz*cos(e)+len*0.5*(sin(e)+1.5*out*cos(e)))*sin((i+k)*q) \
+      (rx*cos(e)+len*(0.75+0.5*rnd(i*5+j*11))*(sin(e)+out*cos(e)))*cos((i+k)*q+6)-back*len,ry*sin(e)+len*(0.75+0.5*rnd(i*5+j*11))*(out*sin(e)-cos(e)),(rz*cos(e)+len*(0.75+0.5*rnd(i*5+j*11))*(sin(e)+out*cos(e)))*sin((i+k)*q+6) \
+      r=w*1.25,w,w*0.25 copies=m color=c
+  end
+end
+
+// two links of a chain from the joint to dx,dy,dz; one lies flat, the next stands
+def chainbit dx=0 dy=-0.16 dz=0 w=0.04 r=0.013 c=chain
+  let l = sqrt(dx*dx+dy*dy+dz*dz)
+  let ux = dx/l
+  let uy = dy/l
+  let uz = dz/l
+  let h = sqrt(ux*ux+uy*uy)+0.0001
+  let px = -uy/h
+  let py = ux/h
+  let qx = -uz*py
+  let qy = uz*px
+  let qz = ux*py-uy*px
+  let a = l*0.27
+  let b = l*0.17
+  tube dx*0.25+ux*a,dy*0.25+uy*a,dz*0.25+uz*a dx*0.25+ux*b+qx*w,dy*0.25+uy*b+qy*w,dz*0.25+uz*b+qz*w dx*0.25-ux*b+qx*w,dy*0.25-uy*b+qy*w,dz*0.25-uz*b+qz*w dx*0.25-ux*a,dy*0.25-uy*a,dz*0.25-uz*a dx*0.25-ux*b-qx*w,dy*0.25-uy*b-qy*w,dz*0.25-uz*b-qz*w dx*0.25+ux*b-qx*w,dy*0.25+uy*b-qy*w,dz*0.25+uz*b-qz*w closed r=r color=c
+  tube dx*0.75+ux*a,dy*0.75+uy*a,dz*0.75+uz*a dx*0.75+ux*b+px*w,dy*0.75+uy*b+py*w,dz*0.75+uz*b dx*0.75-ux*b+px*w,dy*0.75-uy*b+py*w,dz*0.75-uz*b dx*0.75-ux*a,dy*0.75-uy*a,dz*0.75-uz*a dx*0.75-ux*b-px*w,dy*0.75-uy*b-py*w,dz*0.75-uz*b dx*0.75+ux*b-px*w,dy*0.75+uy*b-py*w,dz*0.75+uz*b closed r=r color=c
+end
+
+def shells n=20 sx=0.3 sy=0.3 sz=0.3 s=0.05
+  lathe s*0.62,0 s*0.5,s*0.35 s*0.3,s*0.62 s*0.2,s*0.6 s*0.16,s*0.3 0,s*0.28 copies=n over=sx,sy,sz shell vary=0.5 wild=14 seed=n color=barnacle
+end
+
+part hips at=0,0.98,0
+  ball at=0,0.02,0 size=0.5,0.42,0.62 color=coat
+  ring r=0.285 thick=0.035,0.075 at=0.0,0.1,0 color=rust
+  box size=0.05,0.11,0.12 at=0.285,0.1,0 round=0.01 color=iron
+part chest on hips at=-0.02,0.12,0 melt=0.06
+  ball at=0.02,0.27,0 size=0.56,0.72,0.8 color=coat
+  // the heavy bent back
+  ball at=-0.12,0.42,0 size=0.5,0.5,0.86 blend=0.12 color=coat
+  ball at=0.02,0.5,0.3 size=0.36,0.3,0.36 blend=0.08 pair color=coat
+  // the coat hangs open over a drowned chest: ribs and shadow
+  cut hull 0.2,0.5,0.1 0.2,0.5,-0.08 0.24,-0.06,0.06 0.24,-0.06,-0.04 0.45,0.52,0.13 0.45,0.52,-0.11 0.45,-0.1,0.08 0.45,-0.1,-0.06 color=lining
+  ball at=0.13,0.25,0.01 size=0.26,0.52,0.24 color=skin
+  dent tube 0.25,0.06+0.08*i,-0.08 0.265,0.09+0.08*i,0.01 0.25,0.06+0.08*i,0.1 r=0.02 by=0.02 copies=5
+  hull 0.19,0.52,0.1 0.19,0.52,0.25 0.33,0.3,0.1 0.29,0.36,0.24 0.33,-0.02,0.07 0.3,-0.02,0.15 0.35,0.34,0.14 round=0.012 color=hem
+  hull 0.19,0.52,-0.08 0.19,0.52,-0.23 0.33,0.3,-0.08 0.29,0.36,-0.22 0.33,0.05,-0.05 0.3,0.05,-0.13 0.35,0.34,-0.12 round=0.012 color=hem
+  ball size=0.05 at=0.335,0.22-0.13*i,0.13 copies=2 color=rust
+  // cape of the oilskin, ragged
+  use pelt at=-0.05,0.44,0 rx=0.3 ry=0.21 rz=0.46 hi=25 lo=8 rows=2 n=17 len=0.24 w=0.055 out=0.18 c=hem
+  use shells at=-0.22,0.4,0.26 n=35 sx=0.3 sy=0.4 sz=0.4 s=0.046
+  use shells at=-0.05,0.58,-0.34 n=18 sx=0.24 sy=0.16 sz=0.24 s=0.040
+  // weed over the shoulders
+  tube 0,0,0 0.04+0.05*rnd(i),-0.12,0 0.03,-0.3-0.2*rnd(i*3),0.03*(rnd(i)-0.5) at=0.16-0.045*i,0.55,0.32+0.018*i r=0.03x0.012,0.035x0.012,0.004 copies=7 color=weed
+  tube 0,0,0 0.04,-0.12,0 0.03,-0.24-0.2*rnd(i*5),0.03*(rnd(i)-0.5) at=0.14-0.05*i,0.56,-0.3-0.02*i r=0.03x0.012,0.035x0.012,0.004 copies=6 color=weed
+
+part head on chest at=0.23,0.55,0 melt=0.02
+  tube -0.08,-0.06,0 0.04,0.08,0 r=0.11,0.09 color=skin
+  ball at=0.1,0.13,0 size=0.29,0.32,0.27 color=skin
+  ball at=0.16,0.03,0 size=0.19,0.17,0.19 blend=0.05 color=skin
+  // cheek bones, nose, hollow eyes, a mouth fallen open
+  tube 0.225,0.105,0.045 0.19,0.09,0.11 0.1,0.11,0.135 r=0.022,0.026,0.015 blend=0.025 pair color=flesh
+  tube 0.235,0.17,0 0.275,0.095,0 r=0.018,0.028 blend=0.02 color=flesh
+  cut ball at=0.225,0.15,0.062 size=0.1,0.085,0.09 blend=0.015 pair color=dark
+  cut ball at=0.25,0.005,0 size=0.1,0.085,0.09 blend=0.01 color=dark
+  tube 0,0,0 0.004,-0.028,0 at=0.233-0.006*i*i,0.045,0.012+0.022*i r=0.01,0.006 copies=2 pair color=barnacle
+  // a beard of weed
+  tube 0,0,0 0.05,-0.1,0.01*(i-4) 0.045,-0.2-0.1*rnd(i*3)+0.012*abs(i-4),0.012*(i-4) at=0.215-0.006*(i-4)*(i-4),-0.04+0.006*(i-4)*(i-4),0.026*(i-4) r=0.026x0.014,0.03x0.012,0.005 copies=9 color=weed
+  tube 0,0,0 0.03,-0.08,0.015*(i-3) 0.02,-0.18-0.1*rnd(i*7),0.03*(i-3) at=0.19-0.006*(i-3)*(i-3),0.0,0.042*(i-3) r=0.026x0.014,0.028x0.012,0.004 copies=7 color=weed
+  // lank hair behind
+  tube 0,0,0 -0.05,-0.12,0 -0.03,-0.28-0.1*rnd(i),0 at=-0.02,0.12,0.04*(i-3) r=0.028,0.03,0.005 copies=7 color=weed
+part eye on head at=0.205,0.15,0.062 pair
+  ball size=0.055,0.05,0.06 color=gloom
+  paint ball at=0.03,0,0 size=0.04,0.026,0.026 color=hot
+part hat on head at=0.045,0.275,0 turn=-7,-8,0
+  // wide brim, sagging in the wet, one side torn
+  lathe 0.0,0.05 0.17,0.045 0.27,0.0 0.345,-0.075 0.325,-0.085 0.25,-0.03 0.15,0.0 0,0 smooth color=hat
+  cyl r=0.165,0.125 height=0.21 base at=-0.01,0.01,0 round=0.035 color=hat
+  cut ball at=-0.02,0.24,0 size=0.17,0.08,0.13 blend=0.03 color=hat
+  cyl r=0.171,0.163 height=0.045 base at=-0.01,0.045,0 color=band
+  cut ball at=0.05,-0.08,-0.36 size=0.2,0.12,0.12 color=hat
+  cut ball at=-0.24,-0.07,0.26 size=0.1,0.12,0.16 color=hat
+  tube 0,0,0 0.03,-0.04,0 0.02,-0.18,0 at=0.17-0.05*i,0.0,-0.27-0.012*i r=0.022,0.024x0.01,0.004 copies=4 color=weed
+  use shells at=-0.08,0.13,0.11 n=10 sx=0.12 sy=0.12 sz=0.1 s=0.031
+
+// right: the arm the sea has grown on, swollen and crusted
+part arm_r on chest at=0.02,0.47,0.4 melt=0.05
+  tube 0,0.03,0 0.0,-0.18,0.07 0.0,-0.4,0.09 r=0.17,0.155,0.14 color=coat
+  use pelt at=0,-0.22,0.07 rx=0.15 ry=0.1 rz=0.155 hi=-5 lo=-15 rows=2 n=11 len=0.13 w=0.04 out=0.3 c=hem
+  use shells at=0,-0.02,0.06 n=21 sx=0.26 sy=0.3 sz=0.26 s=0.046
+part elbow_r on arm_r at=0.0,-0.4,0.09 melt=0.04
+  tube 0,0.03,0 0.05,-0.16,0.01 0.11,-0.36,0 r=0.13,0.165,0.13 color=skin
+  raise tube 0.1,0,0.1 0.18,-0.18,0.1 0.2,-0.34,0.06 r=0.02 by=0.012
+  use shells at=0.01,-0.16,0.03 n=59 sx=0.24 sy=0.42 sz=0.33 s=0.053
+part hand_r on elbow_r at=0.11,-0.36,0 melt=0.03
+  ball at=0.02,-0.08,0 size=0.22,0.24,0.2 color=skin
+  tube 0,0,0 0.05,-0.11,-0.01 0.03,-0.23,-0.05 at=0.09-0.065*i,-0.13,0.03 r=0.042,0.04,0.028 blend=0.02 copies=4 color=skin
+  tube 0,0,0 -0.005,-0.05,-0.03 -0.03,-0.1,-0.07 at=0.12-0.065*i,-0.35,-0.02 r=0.026,0.02,0.003 copies=4 color=claw
+  tube 0.08,-0.05,-0.05 0.14,-0.14,-0.12 0.13,-0.24,-0.15 r=0.042,0.036,0.022 blend=0.02 color=skin
+  use shells at=0,-0.07,0.05 n=12 sx=0.2 sy=0.2 sz=0.14 s=0.034
+
+// left: thin, the chain wound round the wrist
+part arm_l on chest at=0.02,0.47,-0.4 melt=0.05
+  tube 0,0.03,0 0.0,-0.18,-0.06 0.0,-0.4,-0.08 r=0.14,0.115,0.1 color=coat
+part elbow_l on arm_l at=0.0,-0.4,-0.08 melt=0.03
+  tube 0,0.02,0 0.04,-0.16,0 0.08,-0.28,0 r=0.1,0.105,0.125 color=coat
+  use pelt at=0.07,-0.25,0 rx=0.115 ry=0.06 rz=0.115 hi=0 lo=-10 rows=2 n=9 len=0.09 w=0.03 out=0.3 c=hem
+  tube 0.05,-0.2,0 0.1,-0.38,0 r=0.055,0.045 color=skin
+part hand_l on elbow_l at=0.1,-0.37,0 melt=0.02
+  ball at=0.01,-0.05,0 size=0.12,0.15,0.09 color=skin
+  tube 0,0,0 0.03,-0.07,0.01 0.0,-0.12,0.05 at=0.045-0.033*i,-0.09,0.01 r=0.02,0.018,0.012 copies=4 color=skin
+  ring r=0.068 thick=0.02 at=0.0,0.02-0.028*i,0 turn=10-9*i,8*i,0 copies=3 color=chain
+  ring r=0.05 thick=0.02 at=0.02,-0.13,0 aim=1,0,0 color=chain
+
+part chain1 on hand_l at=0.02,-0.17,0
+  use chainbit dx=-0.05 dy=-0.15 w=0.036 r=0.014
+part chain2 on chain1 at=-0.05,-0.15,0
+  use chainbit dx=-0.08 dy=-0.13 w=0.036 r=0.014
+part chain3 on chain2 at=-0.08,-0.13,0
+  use chainbit dx=-0.12 dy=-0.1 w=0.036 r=0.014
+part chain4 on chain3 at=-0.12,-0.1,0
+  use chainbit dx=-0.15 dy=-0.05 w=0.036 r=0.014
+part lamp on chain4 at=-0.15,-0.05,0 aim=1,0.12,0
+  // his lantern, drowned; what burns in it is not fire
+  ring r=0.05 thick=0.018 at=0,-0.04,0 aim=1,0,0 color=iron
+  lathe 0.0,-0.075 0.05,-0.08 0.115,-0.15 0.135,-0.165 0.13,-0.18 0,-0.175 color=iron
+  cyl r=0.075,0.085 height=0.22 at=0,-0.285,0 sides=6 color=dim
+  ball at=0,-0.29,0 size=0.1,0.16,0.1 color=gloom
+  tube 0.105*cos(i*60),-0.17,0.105*sin(i*60) 0.112*cos(i*60),-0.4,0.112*sin(i*60) r=0.014 copies=6 color=iron
+  ring r=0.108 thick=0.016,0.02 at=0,-0.285,0 color=rust
+  cyl r=0.13,0.115 height=0.045 at=0,-0.415,0 sides=6 color=iron
+  tube 0,0,0 0.02,-0.06,0.02 0.03,-0.18,0.0 at=0.1*cos(i*90),-0.16,0.1*sin(i*90) r=0.02x0.01,0.024x0.01,0.004 copies=4 color=weed
+
+// legs like posts in sea boots
+part leg on hips at=0.0,-0.02,0.17 pair melt=0.05
+  tube 0,0.02,0 0.05,-0.2,0.015 0.05,-0.42,0.02 r=0.16,0.14,0.115 color=lining
+part knee on leg at=0.05,-0.42,0.02 melt=0.03
+  tube 0,0.04,0 -0.02,-0.2,0 -0.04,-0.42,0 r=0.125,0.13,0.115 color=hat
+  cyl r=0.16,0.145 height=0.09 at=0.0,0.0,0 round=0.02 color=hem
+  use shells at=-0.01,-0.24,0.02 n=16 sx=0.23 sy=0.3 sz=0.23 s=0.037
+part foot on knee at=-0.04,-0.42,0 melt=0.03
+  hull -0.12,-0.12,-0.1 -0.12,-0.12,0.1 0.3,-0.12,-0.1 0.3,-0.12,0.12 0.28,-0.02,-0.08 0.28,-0.02,0.09 0.05,0.05,-0.09 0.05,0.05,0.09 -0.1,0.02,-0.08 -0.1,0.02,0.08 round=0.03 color=hat
+  tube 0.31,-0.1,-0.09 0.35,-0.1,0.01 0.3,-0.1,0.11 r=0.025 color=weed
+
+// the skirts of the coat, four hanging panels
+def panel wide=0.3 long=0.5 n=5
+  for k 0..n-1
+    let z = (k-(n-1)/2)*wide/n
+    tube 0,0.04,z 0.035,-long*0.5,z*1.12 0.05,-long*(0.82+0.32*rnd(k*7+wide*31)),z*1.25 r=wide/n*0.72x0.028,wide/n*0.72x0.026,wide/n*0.4x0.018 wide=0,0,1 flat color=coat
+    tube 0.03,-long*0.6,z*1.13 0.055,-long*(0.86+0.32*rnd(k*7+wide*31)),z*1.25 r=wide/n*0.5x0.03,wide/n*0.3x0.018 wide=0,0,1 color=hem
+  end
+end
+part skirt_b on hips at=-0.23,0.06,0 turn=0,0,180
+  use panel wide=0.52 long=0.72 n=6
+part skirt_r on hips at=-0.02,0.06,0.28 turn=0,0,90
+  use panel wide=0.44 long=0.66 n=5
+part skirt_l on hips at=-0.02,0.06,-0.28 turn=0,0,-90
+  use panel wide=0.44 long=0.66 n=5
+part skirt_f on hips at=0.23,0.04,0.17 turn=0,0,22
+  use panel wide=0.2 long=0.55 n=3
+part skirt_g on hips at=0.23,0.04,-0.17 turn=0,0,-22
+  use panel wide=0.2 long=0.6 n=3

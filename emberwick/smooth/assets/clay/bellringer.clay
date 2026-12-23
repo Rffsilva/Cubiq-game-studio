@@ -1,0 +1,229 @@
+model bellringer "a giant drowned sexton bent under a belfry beam, dragging his church bell on a chain"
+output smooth
+style painted shade=0.5 edges=0.35 light=0.35 grain=0 sat=1 bright=1.12 round=0
+color robe #2f444c to=#4a6469 along=up rough=0.65
+color hem #233238 to=#6f8a86 along=down rough=0.8
+color stole #5c3340 to=#8a5a5a along=down rough=0.8
+color skin #86a19c to=#5d7a7a along=down rough=0.45 surface=skin
+color flesh #98ada4 rough=0.45 surface=skin
+color shade #46605f rough=0.6
+color weed #2f4a34 to=#66794a along=tip rough=0.6
+color barnacle #837c6e to=#c4bba4 along=out rough=0.8
+color wood #6b5038 to=#8a6c4c along=up rough=0.85 surface=planks size=0.16 depth=0.012
+color endgrain #b08f66 rough=0.9
+color iron #474c52 rough=0.5 metal=0.7 surface=worn
+color chain #6a5e50 rough=0.55 metal=0.6 surface=worn
+color rope #a58f66 rough=0.9
+color bronze #3f7d6d to=#5f9c86 along=up rough=0.5 patches=#a07c3e every=0.35 amount=0.3
+color brass #b08a45 rough=0.35 metal=0.8
+color inside #16302f
+color dark #0c1112
+color gloom #3be0c8 glow=1
+color hot #c9fff4 glow=1
+color nail #c9c3a4
+meant head=1 arm=2 leg=2 bell=1 eye=2
+// rows of locks lying over a rounded form of half-sizes rx,ry,rz, like fur combed downward and back
+def pelt rx=0.2 ry=0.2 rz=0.2 hi=80 lo=-30 rows=6 n=12 len=0.1 w=0.02 out=0.4 back=0 c=fur
+  for j 0..rows-1
+    let e = hi+(lo-hi)*j/(rows-1)
+    let m = max(5,round(n*max(0.3,cos(e))))
+    let q = 360/m
+    let k = j*0.5
+    tube rx*0.94*cos(e)*cos((i+k)*q),ry*0.94*sin(e),rz*0.94*cos(e)*sin((i+k)*q) \
+      (rx*cos(e)+len*0.5*(sin(e)+1.5*out*cos(e)))*cos((i+k)*q)-back*len*0.4,ry*sin(e)+len*0.5*(1.5*out*sin(e)-cos(e)),(rz*cos(e)+len*0.5*(sin(e)+1.5*out*cos(e)))*sin((i+k)*q) \
+      (rx*cos(e)+len*(0.75+0.5*rnd(i*5+j*11))*(sin(e)+out*cos(e)))*cos((i+k)*q+6)-back*len,ry*sin(e)+len*(0.75+0.5*rnd(i*5+j*11))*(out*sin(e)-cos(e)),(rz*cos(e)+len*(0.75+0.5*rnd(i*5+j*11))*(sin(e)+out*cos(e)))*sin((i+k)*q+6) \
+      r=w*1.25,w,w*0.25 copies=m color=c
+  end
+end
+
+// two links of a chain from the joint to dx,dy,dz; one lies flat, the next stands
+def chainbit dx=0 dy=-0.16 dz=0 w=0.04 r=0.013 c=chain
+  let l = sqrt(dx*dx+dy*dy+dz*dz)
+  let ux = dx/l
+  let uy = dy/l
+  let uz = dz/l
+  let h = sqrt(ux*ux+uy*uy)+0.0001
+  let px = -uy/h
+  let py = ux/h
+  let qx = -uz*py
+  let qy = uz*px
+  let qz = ux*py-uy*px
+  let a = l*0.27
+  let b = l*0.17
+  tube dx*0.25+ux*a,dy*0.25+uy*a,dz*0.25+uz*a dx*0.25+ux*b+qx*w,dy*0.25+uy*b+qy*w,dz*0.25+uz*b+qz*w dx*0.25-ux*b+qx*w,dy*0.25-uy*b+qy*w,dz*0.25-uz*b+qz*w dx*0.25-ux*a,dy*0.25-uy*a,dz*0.25-uz*a dx*0.25-ux*b-qx*w,dy*0.25-uy*b-qy*w,dz*0.25-uz*b-qz*w dx*0.25+ux*b-qx*w,dy*0.25+uy*b-qy*w,dz*0.25+uz*b-qz*w closed r=r color=c
+  tube dx*0.75+ux*a,dy*0.75+uy*a,dz*0.75+uz*a dx*0.75+ux*b+px*w,dy*0.75+uy*b+py*w,dz*0.75+uz*b dx*0.75-ux*b+px*w,dy*0.75-uy*b+py*w,dz*0.75-uz*b dx*0.75-ux*a,dy*0.75-uy*a,dz*0.75-uz*a dx*0.75-ux*b-px*w,dy*0.75-uy*b-py*w,dz*0.75-uz*b dx*0.75+ux*b-px*w,dy*0.75+uy*b-py*w,dz*0.75+uz*b closed r=r color=c
+end
+
+def shells n=20 sx=0.3 sy=0.3 sz=0.3 s=0.09
+  lathe s*0.62,0 s*0.5,s*0.35 s*0.3,s*0.62 s*0.2,s*0.6 s*0.16,s*0.3 0,s*0.28 copies=n over=sx,sy,sz shell vary=0.5 wild=14 seed=n color=barnacle
+end
+def strand len=0.5 w=0.05 seed=1
+  tube 0,0,0 0.05*len,-len*0.45,len*0.06*(rnd(seed)-0.5) 0.02*len,-len,len*0.14*(rnd(seed+3)-0.5) r=w*0.8x0.45*w,w*1.1x0.4*w,w*0.2 wide=0,0,1 color=weed
+end
+
+part hips at=-0.05,1.72,0
+  ball at=0,0.05,0 size=0.72,0.66,0.88 color=robe
+  tube 0.36*cos(i*30),0.16,0.44*sin(i*30) 0.36*cos(i*30+30),0.16+0.02*odd(i),0.44*sin(i*30+30) r=0.045 copies=12 color=rope
+  tube 0.36,0.16,0.1 0.42,-0.1,0.14 0.4,-0.6,0.12 0.42,-0.75,0.15 r=0.04,0.035,0.035,0.05 color=rope
+  tube 0.36,0.16,0.1 0.42,0.0,0.02 0.42,-0.42,-0.02 r=0.04,0.035,0.045 color=rope
+part spine on hips at=0,0.2,0 melt=0.08
+  // starved waist with the ribs above it
+  ball at=0.02,0.25,0 size=0.6,0.85,0.8 color=robe
+  ball at=0.1,0.27,0.0 size=0.52,0.75,0.6 blend=0.04 color=skin
+  cut hull 0.6,0.62,0.2 0.6,0.62,-0.24 0.6,-0.12,0.1 0.6,-0.12,-0.12 0.34,0.62,0.2 0.34,0.62,-0.24 0.34,-0.12,0.1 0.34,-0.12,-0.12 blend=0.02 color=skin
+part chest on spine at=0.0,0.52,0 melt=0.1
+  ball at=0.06,0.28,0 size=0.86,0.96,1.24 color=robe
+  ball at=-0.1,0.5,0 size=0.74,0.66,1.3 blend=0.18 color=robe
+  // open at the front: a hollow chest, ribs, a faint light in it
+  cut hull 0.42,0.6,0.27 0.42,0.6,-0.27 0.36,-0.2,0.2 0.36,-0.2,-0.2 0.7,0.62,0.3 0.7,0.62,-0.3 0.7,-0.25,0.22 0.7,-0.25,-0.22 color=shade
+  ball at=0.2,0.22,0 size=0.5,0.92,0.68 color=shade
+  tube 0.42,0.5-0.13*i,0.0 0.43,0.47-0.135*i,0.13 0.34,0.5-0.13*i,0.27 0.16,0.56-0.12*i,0.36 r=0.034,0.04,0.036,0.025 blend=0.015 copies=6 pair color=skin
+  tube 0.45,0.56,0 0.465,0.3,0 0.42,-0.08,0 r=0.05,0.045,0.03 blend=0.02 color=skin
+  tube 0.42,0.62,0.05 0.42,0.66,0.26 0.22,0.72,0.5 r=0.045,0.04,0.045 blend=0.03 pair color=flesh
+  // the stole of his office, sodden
+  tube 0.05,0.86,0.22 0.42,0.62,0.3 0.5,0.2,0.29 0.46,-0.35,0.3 0.5,-0.75,0.33 r=0.1x0.03 wide=0.2,0,1 flat color=stole
+  tube 0.05,0.86,-0.22 0.42,0.62,-0.3 0.5,0.2,-0.29 0.46,-0.22,-0.3 r=0.1x0.03 wide=0.2,0,1 flat color=stole
+  box size=0.03,0.2,0.05 at=0.525,0.16,0.29 color=brass
+  box size=0.03,0.05,0.14 at=0.525,0.2,0.29 color=brass
+  // torn cape
+  use pelt at=-0.08,0.52,0 rx=0.4 ry=0.3 rz=0.68 hi=20 lo=2 rows=2 n=20 len=0.46 w=0.085 out=0.12 c=hem
+  use shells at=-0.3,0.3,0.3 n=33 sx=0.4 sy=0.6 sz=0.5 s=0.082
+  use strand at=0.3-0.09*i,0.68,0.42+0.04*i len=0.6+0.35*rnd(i*3) w=0.05 seed=i copies=6
+  use strand at=0.3-0.09*i,0.68,-0.42-0.04*i len=0.6+0.35*rnd(i*5) w=0.05 seed=i+9 copies=6
+
+// the headstock of the belfry, lashed across his shoulders
+part beam on chest at=-0.28,0.84,0 turn=0,5,0
+  box size=0.36,0.36,3.0 round=0.02 color=wood
+  // broken ends: long splinters
+  hull -0.17,-0.17,1.48 0.17,-0.17,1.48 -0.17,0.17,1.48 0.17,0.17,1.48 0.02,0.1,1.86 -0.1,0.05,1.75 color=wood
+  hull -0.17,-0.17,1.48 0.17,-0.17,1.48 0.1,0.0,1.48 0.08,-0.1,1.72 color=endgrain
+  hull -0.17,-0.17,-1.48 0.17,-0.17,-1.48 -0.17,0.17,-1.48 0.17,0.17,-1.48 -0.05,-0.08,-1.8 0.08,0.12,-1.64 color=wood
+  hull -0.17,0.17,-1.48 0.17,0.17,-1.48 0,0,-1.48 0.0,0.12,-1.75 color=endgrain
+  box size=0.41,0.41,0.1 at=0,0,1.05 pair color=iron
+  box size=0.41,0.41,0.1 at=0,0,0.52 pair color=iron
+  ball size=0.07 at=0.2,0.1-0.2*i,1.05 copies=2 pair color=brass
+  // lashings
+  ring r=0.29 thick=0.05 at=0.02,0,0.74+0.06*i aim=0,0.06,1 copies=3 pair color=rope
+  // what is left of the wheel that swung the bell
+  tube 0,0.1,-1.25 -0.32,0.62,-1.25 r=0.045 color=wood
+  tube 0,0.1,-1.25 0.12,0.7,-1.25 r=0.045 color=wood
+  tube 0,0.1,-1.25 -0.66,0.24,-1.25 r=0.045 color=wood
+  tube -0.72,0.1,-1.25 -0.68,0.36,-1.25 -0.5,0.58,-1.25 -0.25,0.71,-1.25 0.02,0.74,-1.25 0.24,0.69,-1.25 0.36,0.6,-1.25 r=0.05x0.075 wide=0,0,1 color=wood
+  tube -0.76,0.1,-1.25 -0.72,0.37,-1.25 -0.53,0.62,-1.25 -0.26,0.76,-1.25 0.02,0.79,-1.25 r=0.02x0.05 wide=0,0,1 color=rope
+  use strand at=0.12-0.24*(i%2),-0.15,-1.3+0.27*i len=0.4+0.5*rnd(i*7) w=0.05 seed=i+20 copies=11
+  use shells at=0,0.0,1.2 n=20 sx=0.36 sy=0.36 sz=0.5 s=0.068
+part rope1 on beam at=0.05,-0.18,1.32
+  tube 0,0.02,0 0.02,-0.3,0.0 0,-0.6,0.02 r=0.03 color=rope
+  // a little hand bell still hangs there
+  lathe 0.02,0.0 0.05,-0.03 0.08,-0.12 0.1,-0.22 0.14,-0.28 0.115,-0.28 0.08,-0.2 0.0,-0.08 smooth at=0,-0.6,0.02 color=brass
+  ball at=0,-0.87,0.02 size=0.07 color=iron
+part rope2 on beam at=0.02,-0.18,1.32 is=dummy_l
+def dummy_l
+  tube 0,0.02,0 -0.02,-0.25,0.0 0.02,-0.52,0.02 r=0.03 color=rope
+  tube 0.02,-0.5,0.02 0.05,-0.62,0.05 r=0.05,0.01 color=rope
+end
+
+part neck on chest at=0.24,0.62,0 melt=0.06
+  tube -0.12,-0.12,0 0.08,0.1,0 0.2,0.16,0 r=0.2,0.16,0.16 color=skin
+  tube 0.02,-0.1,0.1 0.2,0.12,0.12 r=0.035,0.04 blend=0.03 pair color=flesh
+part head on neck at=0.2,0.1,0 melt=0.05
+  // a long bowed face
+  ball at=0.1,0.24,0 size=0.6,0.62,0.52 color=skin
+  ball at=0.24,0.04,0 size=0.36,0.42,0.38 blend=0.08 color=skin
+  ball at=0.28,-0.17,0 size=0.24,0.24,0.26 blend=0.06 color=skin
+  // brow raised in the middle, as one who begs
+  tube 0.41,0.32,0.05 0.38,0.27,0.17 0.24,0.22,0.26 r=0.045,0.05,0.03 blend=0.03 pair color=flesh
+  cut ball at=0.4,0.2,0.125 size=0.2,0.17,0.18 turn=0,-16,0 blend=0.03 pair color=dark
+  tube 0.43,0.27,0 0.5,0.1,0 0.5,0.05,0 r=0.035,0.05,0.045 blend=0.03 color=flesh
+  tube 0.4,0.08,0.13 0.3,0.09,0.23 0.14,0.16,0.26 r=0.045,0.05,0.025 blend=0.03 pair color=flesh
+  dent ball at=0.34,-0.03,0.2 size=0.2,0.22,0.16 by=0.03 pair
+  // the mouth hangs open; the light of the deep is in it
+  cut ball at=0.42,-0.13,0 size=0.22,0.24,0.18 blend=0.02 color=dark
+  ball at=0.28,-0.13,0 size=0.12,0.15,0.1 color=gloom
+  tube 0,0,0 0.004,-0.045,0 at=0.405-0.012*i*i,-0.02,0.022+0.036*i r=0.018,0.01 copies=2 pair color=nail
+  dent tube 0.46,0.0,0.06 0.4,-0.08,0.13 0.36,-0.24,0.12 r=0.025 by=0.025 pair
+  dent tube 0.36-0.015*i,0.4+0.05*i,0 0.33-0.015*i,0.43+0.05*i,0.1 0.22,0.41+0.05*i,0.2 r=0.02 by=0.016 copies=3 pair
+  // ears, the drip of hair and a beard
+  tube 0.02,0.1,0.25 -0.02,0.2,0.3 0.0,0.28,0.27 r=0.05x0.025 blend=0.02 pair color=skin
+  use strand at=0.06-0.05*i,0.4-0.05*i,0.2+0.02*i len=0.55+0.25*rnd(i) w=0.045 seed=i copies=5
+  use strand at=0.06-0.05*i,0.4-0.05*i,-0.2-0.02*i len=0.55+0.25*rnd(i+3) w=0.045 seed=i+5 copies=5
+  use strand at=0.36-0.02*(i-2)*(i-2),-0.25+0.02*(i-2)*(i-2),0.05*(i-2) len=0.42+0.15*rnd(i+3) w=0.04 seed=i+15 copies=5
+part eye on head at=0.35,0.195,0.125 pair
+  ball size=0.09,0.085,0.1 color=gloom
+  paint ball at=0.05,0,0 size=0.06,0.045,0.045 color=hot
+
+part arm on chest at=0.04,0.52,0.6 pair melt=0.08
+  ball at=0,0.0,0.03 size=0.44,0.44,0.38 color=robe
+  tube 0,0,0.02 0.02,-0.34,0.12 0.04,-0.78,0.14 r=0.2,0.17,0.16 color=robe
+  use pelt at=0.04,-0.68,0.13 rx=0.17 ry=0.12 rz=0.17 hi=0 lo=-12 rows=2 n=10 len=0.34 w=0.065 out=0.2 c=hem
+part elbow on arm at=0.04,-0.82,0.14 melt=0.05
+  tube 0,0.08,0 0.05,-0.2,0.01 0.14,-0.5,0 0.2,-0.76,0 r=0.12,0.125,0.1,0.075 color=skin
+  tube -0.03,0,0.06 0.05,-0.3,0.07 0.17,-0.68,0.03 r=0.03,0.05,0.02 blend=0.03 color=flesh
+  raise tube 0.08,0,0.08 0.14,-0.25,0.08 0.17,-0.45,0.05 0.21,-0.7,0.03 r=0.03 by=0.016
+  use shells at=0.0,-0.18,0.05 n=11 sx=0.22 sy=0.42 sz=0.24 s=0.061
+part hand on elbow at=0.2,-0.78,0 melt=0.03
+  hull -0.08,0.02,-0.04 0.08,0.02,-0.04 -0.08,0.02,0.05 0.08,0.02,0.05 -0.13,-0.25,-0.06 0.15,-0.27,-0.06 -0.13,-0.25,0.05 0.15,-0.27,0.06 round=0.03 color=skin
+  tube 0,0,0 0.03,-0.13,-0.02 0.02,-0.25,-0.09 -0.01,-0.32,-0.17 at=0.12-0.085*i,-0.24-0.01*odd(i),0.0 r=0.042,0.036,0.036,0.022 blend=0.015 copies=4 color=skin
+  ball at=0.12-0.085*i+0.03,-0.37-0.01*odd(i),-0.02 size=0.085 blend=0.02 copies=4 color=flesh
+  tube 0,0,0 0,-0.03,-0.03 r=0.02,0.008 at=0.11-0.085*i,-0.55-0.01*odd(i),-0.16 copies=4 color=nail
+  tube 0.08,-0.05,-0.04 0.19,-0.16,-0.1 0.2,-0.3,-0.15 r=0.05,0.042,0.025 blend=0.03 color=skin
+
+// chain from the right hand to the crown of the bell
+part chain1 on hand_r at=0.0,-0.3,-0.06
+  ring r=0.14 thick=0.045 at=0,0.02,0 aim=0.4,0.2,1 color=chain
+  use chainbit dx=-0.24 dy=-0.17 dz=0.05 w=0.075 r=0.03
+part chain2 on chain1 at=-0.24,-0.17,0.05
+  use chainbit dx=-0.27 dy=-0.12 dz=0.05 w=0.075 r=0.03
+part chain3 on chain2 at=-0.27,-0.12,0.05
+  use chainbit dx=-0.29 dy=-0.08 dz=0.04 w=0.075 r=0.03
+part chain4 on chain3 at=-0.29,-0.08,0.04
+  use chainbit dx=-0.3 dy=-0.04 dz=0.03 w=0.075 r=0.03
+part chain5 on chain4 at=-0.3,-0.04,0.03
+  use chainbit dx=-0.3 dy=0.01 dz=0.02 w=0.075 r=0.03
+// it lies on its side, the mouth behind
+part bell on chain5 at=-0.3,0.01,0.02 aim=1,-0.05,0
+  ring r=0.12 thick=0.06 at=0,-0.06,0 aim=1,0,0 color=iron
+  box size=0.2,0.14,0.42 at=0,-0.2,0 round=0.03 color=bronze
+  lathe 0.0,-0.2 0.2,-0.22 0.33,-0.29 0.38,-0.45 0.41,-0.75 0.48,-1.05 0.6,-1.25 0.7,-1.38 0.68,-1.44 0.58,-1.41 0.48,-1.2 0.38,-1.0 0.33,-0.75 0.3,-0.45 0,-0.35 smooth color=bronze
+  ring r=0.415 thick=0.035,0.05 at=0,-0.55,0 color=brass
+  ring r=0.43 thick=0.03,0.04 at=0,-0.66,0 color=brass
+  ring r=0.6 thick=0.04,0.05 at=0,-1.2,0 color=brass
+  // a crack up from the lip, lit from within
+  cut hull 0.55,-1.5,0.2 0.75,-1.5,0.2 0.55,-1.5,0.33 0.75,-1.5,0.33 0.3,-0.85,0.12 0.6,-0.85,0.12 0.3,-0.85,0.15 0.6,-0.85,0.15 color=gloom
+  ball at=0,-0.85,0 size=0.5,0.7,0.5 color=gloom
+  cyl 0,-0.4,0 0.05,-1.3,0.04 r=0.05 color=iron
+  ball at=0.05,-1.36,0.04 size=0.26,0.28,0.26 color=iron
+  // letters of his name, worn away
+  box size=0.05,0.09,0.03 at=0.41,-0.86,0 ring=14 color=brass
+  use shells at=-0.05,-1.0,-0.1 n=31 sx=0.95 sy=0.75 sz=0.95 s=0.088
+  use strand at=0.3*cos(i*50+20),-0.35,0.3*sin(i*50+20) len=0.5+0.3*rnd(i) w=0.045 seed=i copies=5
+
+part leg on hips at=0.02,-0.05,0.24 pair melt=0.06
+  tube 0,0.05,0 0.12,-0.36,0.03 0.12,-0.78,0.03 r=0.2,0.16,0.11 color=skin
+part knee on leg at=0.12,-0.78,0.03 melt=0.04
+  ball at=0.04,0,0 size=0.22,0.24,0.22 color=flesh
+  tube 0,0,0 -0.06,-0.3,0.01 -0.1,-0.72,0 r=0.11,0.12,0.07 color=skin
+  tube 0.08,-0.05,0 0.02,-0.4,0 -0.05,-0.7,0 r=0.04,0.035,0.03 blend=0.03 color=flesh
+  use shells at=-0.05,-0.38,0.03 n=10 sx=0.2 sy=0.4 sz=0.2 s=0.061
+part foot on knee at=-0.1,-0.74,0 melt=0.03
+  hull -0.16,-0.13,-0.08 -0.16,-0.13,0.08 0.26,-0.13,-0.14 0.26,-0.13,0.15 -0.1,0.04,-0.06 -0.1,0.04,0.06 0.06,0.05,-0.06 0.06,0.05,0.06 0.24,-0.06,-0.12 0.24,-0.06,0.13 round=0.02 color=skin
+  tube 0,0,0 0.09,0.01,0 0.16,-0.03,0 at=0.24-0.02*i,-0.09,-0.1+0.065*i r=0.042-0.004*i,0.036,0.025 copies=4 blend=0.02 color=flesh
+  ring r=0.12 thick=0.03,0.05 at=0,0.08,0 color=iron
+
+def panel wide=0.3 long=0.5 n=5
+  for k 0..n-1
+    let z = (k-(n-1)/2)*wide/n
+    tube 0,0.05,z 0.05,-long*0.5,z*1.15 0.08,-long*(0.8+0.36*rnd(k*7+wide*31)),z*1.3 r=wide/n*0.72x0.04,wide/n*0.72x0.036,wide/n*0.36x0.025 wide=0,0,1 flat color=robe
+    tube 0.045,-long*0.55,z*1.16 0.09,-long*(0.84+0.36*rnd(k*7+wide*31)),z*1.3 r=wide/n*0.5x0.04,wide/n*0.3x0.025 wide=0,0,1 color=hem
+  end
+end
+part skirt_b on hips at=-0.32,0.1,0 turn=0,0,180
+  use panel wide=0.76 long=1.4 n=7
+part skirt_r on hips at=-0.02,0.1,0.39 turn=0,0,90
+  use panel wide=0.62 long=1.25 n=6
+part skirt_l on hips at=-0.02,0.1,-0.39 turn=0,0,-90
+  use panel wide=0.62 long=1.25 n=6
+part skirt_f on hips at=0.32,0.08,0.2 turn=0,0,24
+  use panel wide=0.34 long=1.0 n=4
+part skirt_g on hips at=0.32,0.08,-0.2 turn=0,0,-24
+  use panel wide=0.34 long=1.15 n=4

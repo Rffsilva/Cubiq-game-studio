@@ -1,0 +1,668 @@
+[
+{
+"kind": "start",
+"name": "beach_start",
+"pos": [
+-37.2,
+0.5,
+122.4
+],
+"yaw": 300
+},
+{
+"kind": "lamp",
+"name": "lamp_beach",
+"pos": [
+-33.4,
+0.75,
+120.2
+],
+"yaw": 120
+},
+{
+"kind": "lamp",
+"name": "lamp_square",
+"pos": [
+4.4,
+4,
+98.6
+],
+"yaw": 200
+},
+{
+"kind": "lamp",
+"name": "lamp_harbour",
+"pos": [
+-3.1,
+2.75,
+146.2
+],
+"yaw": 270
+},
+{
+"kind": "lamp",
+"name": "lamp_chapel",
+"pos": [
+22.6,
+7.6,
+77.6
+],
+"yaw": 200
+},
+{
+"kind": "lamp",
+"name": "lamp_mill",
+"pos": [
+-36.6,
+4.9,
+85.0
+],
+"yaw": 60
+},
+{
+"kind": "lamp",
+"name": "lamp_north",
+"pos": [
+3.6,
+4.3,
+73.6
+],
+"yaw": 180
+},
+{
+"kind": "npc",
+"name": "bram",
+"pos": [
+-0.4,
+2.2,
+124.6
+],
+"yaw": 270,
+"who": "bram"
+},
+{
+"kind": "npc",
+"name": "etta",
+"pos": [
+12.12,
+4,
+89.84
+],
+"yaw": 189,
+"who": "etta"
+},
+{
+"kind": "npc",
+"name": "hob",
+"pos": [
+17.36,
+2.95,
+110.55
+],
+"yaw": 184,
+"who": "hob"
+},
+{
+"kind": "npc",
+"name": "oda",
+"pos": [
+32.8,
+7.7,
+73.34
+],
+"yaw": 196,
+"who": "oda"
+},
+{
+"kind": "npc",
+"name": "pip",
+"pos": [
+3.7,
+4,
+95.2
+],
+"yaw": 60,
+"who": "pip"
+},
+{
+"kind": "npc",
+"name": "soot",
+"pos": [
+22.5,
+6.4,
+90.77
+],
+"yaw": 349,
+"who": "soot"
+},
+{
+"kind": "chest",
+"name": "chest_wreck",
+"pos": [
+-45.2,
+0.6,
+121.9
+],
+"yaw": 20,
+"item": "glimmers"
+},
+{
+"kind": "chest",
+"name": "chest_mill",
+"pos": [
+-49.6,
+5.85,
+87.0
+],
+"yaw": 200,
+"item": "oil"
+},
+{
+"kind": "chest",
+"name": "chest_pier",
+"pos": [
+-4.0,
+0.36,
+146.6
+],
+"yaw": 0,
+"item": "page"
+},
+{
+"kind": "chest",
+"name": "chest_belfry",
+"pos": [
+29.91,
+13.8,
+66.9
+],
+"yaw": 196,
+"item": "heart",
+"needs": "gale"
+},
+{
+"kind": "chest",
+"name": "chest_islet",
+"pos": [
+33.2,
+1.1,
+147.0
+],
+"yaw": 220,
+"item": "heart",
+"needs": "tide"
+},
+{
+"kind": "chest",
+"name": "chest_cellar",
+"pos": [
+27,
+4,
+76.6
+],
+"yaw": 90,
+"item": "page",
+"needs": "blast"
+},
+{
+"kind": "crack",
+"name": "cellar_crack",
+"pos": [
+27,
+5.25,
+82.88
+],
+"yaw": 90,
+"size": [
+2,
+2.5,
+1.25
+]
+},
+{
+"kind": "updraft",
+"name": "chapel_updraft",
+"pos": [
+23.35,
+7.6,
+64.92
+],
+"yaw": 196,
+"radius": 1.3,
+"top": 18,
+"needs": "gale"
+},
+{
+"kind": "sign",
+"name": "sign_beach",
+"pos": [
+-31.6,
+1.3,
+119.6
+],
+"yaw": 130,
+"text": "WICKHAVEN, up the path. Harbour, right. Keep to the lamps."
+},
+{
+"kind": "sign",
+"name": "sign_inn",
+"pos": [
+-14.13,
+5.0,
+91.02
+],
+"yaw": 4,
+"text": "THE SALTED WICK. Beds, broth and a dry floor. Closed until the light is back."
+},
+{
+"kind": "sign",
+"name": "sign_north",
+"pos": [
+-2.6,
+4.0,
+81.6
+],
+"yaw": 90,
+"text": "North: the crossroads, the drowned village (west), Rootdeep mine (east), the keepers' gate."
+},
+{
+"kind": "sign",
+"name": "sign_harbour",
+"pos": [
+4.6,
+2.2,
+118.2
+],
+"yaw": 270,
+"text": "No boat leaves tonight. The water is black. By order, B. Bram, harbour master."
+},
+{
+"kind": "sound",
+"name": "sea_beach",
+"pos": [
+-38,
+0,
+129
+],
+"yaw": 0,
+"what": "water",
+"radius": 26
+},
+{
+"kind": "sound",
+"name": "sea_harbour",
+"pos": [
+6,
+0,
+134
+],
+"yaw": 0,
+"what": "water",
+"radius": 28
+},
+{
+"kind": "sound",
+"name": "forge_fire",
+"pos": [
+19.38,
+3.95,
+108.19
+],
+"yaw": 184,
+"what": "fire",
+"radius": 9
+},
+{
+"kind": "sound",
+"name": "inn_fire",
+"pos": [
+-20.9,
+5.42,
+87.53
+],
+"yaw": 4,
+"what": "fire",
+"radius": 8
+},
+{
+"kind": "sound",
+"name": "oven_fire",
+"pos": [
+20.03,
+5.12,
+87.85
+],
+"yaw": 189,
+"what": "fire",
+"radius": 6
+},
+{
+"kind": "sound",
+"name": "mill_creak",
+"pos": [
+-44,
+10,
+88
+],
+"yaw": 0,
+"what": "creak",
+"radius": 16
+},
+{
+"kind": "sound",
+"name": "mill_wind",
+"pos": [
+-44,
+9,
+86
+],
+"yaw": 0,
+"what": "wind",
+"radius": 22
+},
+{
+"kind": "sound",
+"name": "pier_creak",
+"pos": [
+-2,
+1,
+138
+],
+"yaw": 0,
+"what": "creak",
+"radius": 10
+},
+{
+"kind": "sound",
+"name": "cellar_drips",
+"pos": [
+27,
+5,
+79
+],
+"yaw": 0,
+"what": "drips",
+"radius": 7
+},
+{
+"kind": "glimmers",
+"name": "trail_beach",
+"pos": [
+-29.5,
+1.6,
+120.4
+],
+"yaw": 0,
+"points": [
+[
+-32,
+1.6,
+121.6
+],
+[
+-28.4,
+1.9,
+119.6
+],
+[
+-24.8,
+2.6,
+117.8
+],
+[
+-21,
+3.2,
+115.4
+],
+[
+-17,
+3.4,
+112.6
+]
+]
+},
+{
+"kind": "glimmers",
+"name": "trail_mill",
+"pos": [
+-30,
+4.6,
+84.6
+],
+"yaw": 0,
+"points": [
+[
+-26.4,
+4.7,
+83.2
+],
+[
+-30,
+4.7,
+84.6
+],
+[
+-33.6,
+4.9,
+85.9
+],
+[
+-37,
+5.6,
+86.8
+]
+]
+},
+{
+"kind": "glimmers",
+"name": "trail_pier",
+"pos": [
+-2,
+3.4,
+136
+],
+"yaw": 0,
+"points": [
+[
+-2,
+3.2,
+130
+],
+[
+-2,
+3.3,
+134
+],
+[
+-2,
+3.4,
+138
+],
+[
+-2,
+3.6,
+142
+]
+]
+},
+{
+"kind": "glimmers",
+"name": "trail_cat",
+"pos": [
+24,
+5,
+90
+],
+"yaw": 0,
+"points": [
+[
+26,
+5.3,
+90.9
+],
+[
+25.1,
+6.2,
+89.6
+],
+[
+23.4,
+6.9,
+89.8
+]
+]
+},
+{
+"kind": "glimmers",
+"name": "trail_chapel",
+"pos": [
+15,
+6.6,
+78.2
+],
+"yaw": 0,
+"points": [
+[
+12.2,
+5.6,
+79.3
+],
+[
+14.6,
+6.7,
+78.1
+],
+[
+17,
+7.9,
+76.9
+],
+[
+19.6,
+8.6,
+75.6
+]
+]
+},
+{
+"kind": "glimmers",
+"name": "trail_ice",
+"pos": [
+24,
+1,
+146.6
+],
+"yaw": 0,
+"points": [
+[
+19.4,
+1,
+146
+],
+[
+23,
+1,
+146.4
+],
+[
+26.6,
+1,
+146.8
+],
+[
+30,
+1.4,
+147
+]
+]
+},
+{
+"kind": "enemy",
+"name": "gloom_lane_1",
+"pos": [
+-19.4,
+2.2,
+114.2
+],
+"yaw": 140,
+"what": "gloomling"
+},
+{
+"kind": "enemy",
+"name": "gloom_lane_2",
+"pos": [
+-17.0,
+2.5,
+112.2
+],
+"yaw": 140,
+"what": "gloomling"
+},
+{
+"kind": "enemy",
+"name": "gloom_mill_1",
+"pos": [
+-46.6,
+6.2,
+91.0
+],
+"yaw": 45,
+"what": "gloomling"
+},
+{
+"kind": "enemy",
+"name": "gloom_mill_2",
+"pos": [
+-47.4,
+6.38,
+86.0
+],
+"yaw": 0,
+"what": "gloomling"
+},
+{
+"kind": "view",
+"name": "view_harbour",
+"pos": [
+2,
+6.5,
+152
+],
+"yaw": 0,
+"look": [
+4,
+6,
+112
+]
+},
+{
+"kind": "view",
+"name": "view_square",
+"pos": [
+1.5,
+6.4,
+103.8
+],
+"yaw": 0,
+"look": [
+-10,
+6.4,
+91
+]
+},
+{
+"kind": "view",
+"name": "view_beach",
+"pos": [
+-52,
+4,
+128
+],
+"yaw": 0,
+"look": [
+-34,
+5,
+104
+]
+}
+]

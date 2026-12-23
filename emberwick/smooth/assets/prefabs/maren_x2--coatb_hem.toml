@@ -1,0 +1,70 @@
+format = 1
+model = "16e8905b2b1cfbc0e5c16aab40543f19"
+size = [
+    3,
+    5,
+    5,
+]
+solid = 38
+description = "part of the model maren_x2"
+source = "part of assets/clay/maren_x2.clay"
+created = "2026-12-22T21:07:08Z"
+materials = [
+    [
+    775,
+    6,
+],
+    [
+    1261,
+    6,
+],
+    [
+    1273,
+    5,
+],
+    [
+    1260,
+    4,
+],
+    [
+    1278,
+    4,
+],
+    [
+    1266,
+    3,
+],
+    [
+    1268,
+    3,
+],
+    [
+    1276,
+    3,
+],
+    [
+    1262,
+    1,
+],
+    [
+    1267,
+    1,
+],
+    [
+    1280,
+    1,
+],
+    [
+    1281,
+    1,
+],
+]
+
+[fine]
+model = "4beb4a75399104f97df85487ba912c3d"
+size = [
+    12,
+    20,
+    18,
+]
+detail = 4

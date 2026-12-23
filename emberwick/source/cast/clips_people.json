@@ -1,0 +1,435 @@
+{
+ "wick": {
+  "cast": {
+   "len": 0.4,
+   "hits": [
+    0.19
+   ],
+   "looping": false,
+   "speed": null,
+   "events": {
+    "hit": 0.19
+   }
+  },
+  "cheer": {
+   "len": 1.8,
+   "hits": [],
+   "looping": false,
+   "speed": null,
+   "events": {}
+  },
+  "dead": {
+   "len": 2.0,
+   "hits": [],
+   "looping": false,
+   "speed": null,
+   "events": {
+    "step": 0.85,
+    "land": 1.44
+   }
+  },
+  "dodge": {
+   "len": 0.517,
+   "hits": [],
+   "looping": false,
+   "speed": null,
+   "events": {}
+  },
+  "fall": {
+   "len": 0.9,
+   "hits": [],
+   "looping": true,
+   "speed": null,
+   "events": {}
+  },
+  "glide": {
+   "len": 2.4,
+   "hits": [],
+   "looping": true,
+   "speed": null,
+   "events": {}
+  },
+  "hurt": {
+   "len": 0.417,
+   "hits": [],
+   "looping": false,
+   "speed": null,
+   "events": {
+    "hurt": 0.05
+   }
+  },
+  "idle": {
+   "len": 5.0,
+   "hits": [],
+   "looping": true,
+   "speed": null,
+   "events": {}
+  },
+  "jump": {
+   "len": 0.6,
+   "hits": [],
+   "looping": false,
+   "speed": null,
+   "events": {}
+  },
+  "light": {
+   "len": 1.3,
+   "hits": [
+    0.68
+   ],
+   "looping": false,
+   "speed": null,
+   "events": {
+    "hit": 0.68
+   }
+  },
+  "rest": {
+   "len": 6.0,
+   "hits": [],
+   "looping": true,
+   "speed": null,
+   "events": {}
+  },
+  "run": {
+   "len": 0.667,
+   "hits": [],
+   "looping": true,
+   "speed": 4.69,
+   "events": {
+    "step": 0.36
+   }
+  },
+  "slam": {
+   "len": 0.8,
+   "hits": [
+    0.49
+   ],
+   "looping": false,
+   "speed": null,
+   "events": {
+    "hit": 0.49
+   }
+  },
+  "sprint": {
+   "len": 0.567,
+   "hits": [],
+   "looping": true,
+   "speed": 6.47,
+   "events": {
+    "step": 0.3050847457627119
+   }
+  },
+  "swing_1": {
+   "len": 0.6,
+   "hits": [
+    0.3
+   ],
+   "looping": false,
+   "speed": null,
+   "events": {
+    "hit": 0.3
+   }
+  },
+  "swing_2": {
+   "len": 0.6,
+   "hits": [
+    0.28
+   ],
+   "looping": false,
+   "speed": null,
+   "events": {
+    "hit": 0.28
+   }
+  },
+  "throw": {
+   "len": 0.5,
+   "hits": [
+    0.26
+   ],
+   "looping": false,
+   "speed": null,
+   "events": {
+    "hit": 0.26
+   }
+  },
+  "walk": {
+   "len": 1.1,
+   "hits": [],
+   "looping": true,
+   "speed": 1.3,
+   "events": {}
+  }
+ },
+ "bram": {
+  "idle": {
+   "len": 6.0,
+   "hits": [],
+   "looping": true,
+   "speed": null,
+   "events": {}
+  },
+  "run": {
+   "len": 0.75,
+   "hits": [],
+   "looping": true,
+   "speed": 3.04,
+   "events": {}
+  },
+  "talk": {
+   "len": 4.0,
+   "hits": [],
+   "looping": true,
+   "speed": null,
+   "events": {}
+  },
+  "walk": {
+   "len": 1.375,
+   "hits": [],
+   "looping": true,
+   "speed": 0.976,
+   "events": {}
+  }
+ },
+ "etta": {
+  "idle": {
+   "len": 4.4,
+   "hits": [],
+   "looping": true,
+   "speed": null,
+   "events": {}
+  },
+  "run": {
+   "len": 0.75,
+   "hits": [],
+   "looping": true,
+   "speed": 2.97,
+   "events": {}
+  },
+  "talk": {
+   "len": 3.6,
+   "hits": [],
+   "looping": true,
+   "speed": null,
+   "events": {}
+  },
+  "walk": {
+   "len": 1.158,
+   "hits": [],
+   "looping": true,
+   "speed": 1.0924999999999998,
+   "events": {}
+  }
+ },
+ "hob": {
+  "hammer": {
+   "len": 1.1,
+   "hits": [
+    0.71
+   ],
+   "looping": true,
+   "speed": null,
+   "events": {
+    "hit": 0.71
+   }
+  },
+  "idle": {
+   "len": 5.4,
+   "hits": [],
+   "looping": true,
+   "speed": null,
+   "events": {}
+  },
+  "run": {
+   "len": 0.75,
+   "hits": [],
+   "looping": true,
+   "speed": 3.44,
+   "events": {}
+  },
+  "talk": {
+   "len": 4.2,
+   "hits": [],
+   "looping": true,
+   "speed": null,
+   "events": {}
+  },
+  "walk": {
+   "len": 1.25,
+   "hits": [],
+   "looping": true,
+   "speed": 1.2144,
+   "events": {}
+  }
+ },
+ "maren": {
+  "idle": {
+   "len": 5.4,
+   "hits": [],
+   "looping": true,
+   "speed": null,
+   "events": {}
+  },
+  "run": {
+   "len": 0.75,
+   "hits": [],
+   "looping": true,
+   "speed": 3.16,
+   "events": {}
+  },
+  "sit": {
+   "len": 5.0,
+   "hits": [],
+   "looping": true,
+   "speed": null,
+   "events": {}
+  },
+  "talk": {
+   "len": 4.4,
+   "hits": [],
+   "looping": true,
+   "speed": null,
+   "events": {}
+  },
+  "walk": {
+   "len": 1.528,
+   "hits": [],
+   "looping": true,
+   "speed": 0.8855999999999999,
+   "events": {}
+  }
+ },
+ "oda": {
+  "idle": {
+   "len": 6.0,
+   "hits": [],
+   "looping": true,
+   "speed": null,
+   "events": {}
+  },
+  "run": {
+   "len": 0.75,
+   "hits": [],
+   "looping": true,
+   "speed": 3.38,
+   "events": {}
+  },
+  "talk": {
+   "len": 5.0,
+   "hits": [],
+   "looping": true,
+   "speed": null,
+   "events": {}
+  },
+  "walk": {
+   "len": 1.571,
+   "hits": [],
+   "looping": true,
+   "speed": 0.9239999999999999,
+   "events": {}
+  }
+ },
+ "pip": {
+  "idle": {
+   "len": 3.8,
+   "hits": [],
+   "looping": true,
+   "speed": null,
+   "events": {}
+  },
+  "run": {
+   "len": 0.65,
+   "hits": [],
+   "looping": true,
+   "speed": 2.33,
+   "events": {}
+  },
+  "talk": {
+   "len": 3.0,
+   "hits": [],
+   "looping": true,
+   "speed": null,
+   "events": {}
+  },
+  "walk": {
+   "len": 0.957,
+   "hits": [],
+   "looping": true,
+   "speed": 0.9085,
+   "events": {}
+  },
+  "wave": {
+   "len": 1.0,
+   "hits": [],
+   "looping": true,
+   "speed": null,
+   "events": {}
+  }
+ },
+ "soot": {
+  "idle": {
+   "len": 4.4,
+   "hits": [],
+   "looping": true,
+   "speed": null,
+   "events": {}
+  },
+  "run": {
+   "len": 0.45,
+   "hits": [],
+   "looping": true,
+   "speed": 1.89,
+   "events": {}
+  },
+  "sit": {
+   "len": 4.0,
+   "hits": [],
+   "looping": true,
+   "speed": null,
+   "events": {}
+  },
+  "walk": {
+   "len": 0.767,
+   "hits": [],
+   "looping": true,
+   "speed": 0.37,
+   "events": {}
+  }
+ },
+ "tam": {
+  "idle": {
+   "len": 5.6,
+   "hits": [],
+   "looping": true,
+   "speed": null,
+   "events": {}
+  },
+  "run": {
+   "len": 0.75,
+   "hits": [],
+   "looping": true,
+   "speed": 3.11,
+   "events": {}
+  },
+  "sit": {
+   "len": 5.0,
+   "hits": [],
+   "looping": true,
+   "speed": null,
+   "events": {}
+  },
+  "talk": {
+   "len": 4.2,
+   "hits": [],
+   "looping": true,
+   "speed": null,
+   "events": {}
+  },
+  "walk": {
+   "len": 1.7,
+   "hits": [],
+   "looping": true,
+   "speed": 0.37,
+   "events": {}
+  }
+ }
+}

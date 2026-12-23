@@ -1,0 +1,78 @@
+start = "first"
+starts = ["again", "after", "dawn"]
+
+[[nodes]]
+id = "first"
+speaker = "Tam"
+text = "Do not mind the leg. A mountain fell on it. Different mountain. You are not going in there, are you?"
+
+[[nodes.choices]]
+text = "What is down there?"
+goto = "down"
+
+[nodes.choices.set]
+met_tam = true
+
+[[nodes.choices]]
+text = "I have to."
+goto = "down"
+
+[nodes.choices.set]
+met_tam = true
+
+[[nodes]]
+id = "down"
+speaker = "Tam"
+text = "Old Cinder. Coal and timber and temper. His plates turn a pick like butter turns a spoon. But he throws burning coal, see, and coal does not care whose side it is on."
+
+[[nodes.choices]]
+text = "Throw it back at him?"
+goto = "back"
+
+[[nodes.choices]]
+text = "Which way?"
+goto = "way"
+
+[[nodes]]
+id = "back"
+speaker = "Tam"
+text = "Hit it back at him. I never had the nerve. You look as if nerve is all you had for supper."
+
+[[nodes.choices]]
+text = "Which way?"
+goto = "way"
+
+[[nodes.choices]]
+text = "Thanks, Tam."
+
+[[nodes]]
+id = "way"
+speaker = "Tam"
+text = "Down the first hall, through the flooded gallery, and light three fires in the lamp room or the door will not let you by. Company rule. Company is dead, rule is not."
+
+[[nodes.choices]]
+text = "Thanks, Tam."
+
+[[nodes]]
+id = "again"
+speaker = "Tam"
+text = "Three fires in the lamp room. Then down, and down again, till it gets warm."
+
+[[nodes.choices]]
+text = "Thanks, Tam."
+
+[[nodes]]
+id = "after"
+speaker = "Tam"
+text = "I heard him stop. Forty years he has been grumbling under my feet. I will have to learn to sleep without it. Mind, that blast flame opens any cracked wall. There is one in the first hall I always wondered about."
+
+[[nodes.choices]]
+text = "Rest easy, Tam."
+
+[[nodes]]
+id = "dawn"
+speaker = "Tam"
+text = "Warm, that. On the face. I had forgotten it came from up there as well."
+
+[[nodes.choices]]
+text = "Good morning, Tam."

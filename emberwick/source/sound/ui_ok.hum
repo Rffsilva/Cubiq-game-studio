@@ -1,0 +1,19 @@
+// Emberwick: ui_ok. A fingertip on a warm wooden key.
+meant menu select
+length 0.3
+gain -11.3
+voice key
+  osc sine
+  osc sine oct=1 level=0.3 decay=0.05
+  osc tri level=0.3
+  pitch jump=5@0.055
+  amp 0.003 0.22 0 0.08
+  level 16
+voice tap
+  noise 1 color=pink
+  filter bp cut=1100 res=0.5
+  amp 0.001 0.05 0 0.03
+  level 18
+  drive 0.2
+at 0.000 tap x 0.07 0.80
+at 0 key A5 0.24 0.9

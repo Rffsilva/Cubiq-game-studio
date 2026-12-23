@@ -1,0 +1,24 @@
+format = 1
+model = "be15a5127b1b548418dbae321888ab57"
+size = [
+    1,
+    1,
+    1,
+]
+solid = 1
+description = "part of the model husk"
+source = "part of assets/clay/husk.clay"
+created = "2026-12-22T21:55:13Z"
+materials = [[
+    2340,
+    1,
+]]
+
+[fine]
+model = "ebda0be9bb6a39adc911573591e3a210"
+size = [
+    3,
+    3,
+    4,
+]
+detail = 4

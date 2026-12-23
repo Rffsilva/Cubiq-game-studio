@@ -1,0 +1,62 @@
+description = "Hob, the smith: a broad man, bald, big copper beard, leather apron, rolled sleeves, a hammer"
+
+[[parts]]
+name = "hips"
+model = "hob_x1--hips"
+pivot = [
+    0.0,
+    0.3582201600074768,
+    0.0,
+]
+offset = [
+    0.0078125,
+    -0.030095160007476807,
+    0.0,
+]
+
+[[parts]]
+name = "hand_r"
+model = "hob_x1--hand_r"
+parent = "hips"
+pivot = [
+    0.017978442832827568,
+    -0.06394678354263306,
+    0.3007340431213379,
+]
+offset = [
+    -0.002353442832827568,
+    -0.04427337646484375,
+    -0.0038590431213378906,
+]
+
+[[parts]]
+name = "hand_l"
+model = "hob_x1--hand_l"
+parent = "hips"
+pivot = [
+    0.017978442832827568,
+    -0.06394678354263306,
+    -0.3007340431213379,
+]
+offset = [
+    -0.002353442832827568,
+    0.00260162353515625,
+    0.0038590431213378906,
+]
+
+[[parts]]
+name = "hammer_r"
+model = "hob_x1--hammer_r"
+parent = "hand_r"
+pivot = [
+    0.0,
+    -0.09000003337860107,
+    0.0,
+]
+offset = [
+    0.09920905716717243,
+    -0.07146084308624268,
+    -0.0038590431213378906,
+]
+
+[clips]

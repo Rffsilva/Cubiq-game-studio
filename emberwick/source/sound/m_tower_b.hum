@@ -1,0 +1,62 @@
+// Emberwick: m_tower_b. Second floor: a cello sings the call, the steps start to run.
+meant music tower
+// next: 17.1429   (seconds from the start of this part to the start of the next; the rest of the file is ringing tail)
+tempo 112
+meter 4/4
+key D minor
+gain 0.2
+voice solo
+  osc saw unison=2 detune=5
+  osc tri level=0.5
+  filter lp cut=1500 res=0.08 key=0.5
+  amp 0.11 0.5 0.85 0.4
+  pitch vib=5.2/0.14 glide=0.07
+  eq mid=1
+  reverb 0.3 0.8
+voice box
+  osc sine
+  osc sine oct=2 level=0.28 decay=0.4
+  osc sine semi=38 level=0.12 decay=0.09
+  noise 0.05 color=white hp=2500 lp=8000 decay=0.012
+  amp 0.001 1.7 0 0.9
+  reverb 0.3 0.8
+voice bass
+  osc sine
+  osc tri level=0.6
+  osc saw level=0.18
+  filter lp cut=700 key=0.3
+  amp 0.02 0.5 0.75 0.2
+voice pulse
+  osc sine
+  osc saw level=0.35
+  filter lp cut=260 res=0.15 env=1.8 d=0.14 key=0.3
+  amp 0.004 0.28 0.15 0.08
+voice harp = harp: reverb 0.28 0.75
+voice frame
+  osc sine fixed=88
+  noise 0.7 color=pink lp=1400 hp=120 decay=0.07
+  pitch from=3 time=0.05
+  amp 0.002 0.4 0 0.12
+  reverb 0.25 0.8
+part tune voice=solo vol=-8.3
+  | D4 - - - A4 - - - | . . . . C4 - E4 - | A4 - D4 - - E4 F4 - | Bb4! - - - - - G4 - |
+  | A4 - - - F4 - D4 - | F4 - - - Bb4 - F4 - | G4 - - E4 G4 - C5 - | A4 - - - E4 - C#4 - |
+part box voice=box vol=-1.5
+  | . . D6? . A5? . . . | . . . . . . . . | . . . . . . . . | . . D6? . Bb5? . . . |
+  | . . . . . . A5? . | . . D6? . . . F5? . | . . E6? . C6? . . . | . . A5? . E6? . . . |
+part climb voice=bass vol=-9.4
+  | D2 | E2 | F2 | G2 |
+  | A2 | Bb2 | C3 | C#3 |
+part steps voice=pulse vol=-3.7
+  | D4! F4? A4? F4? D4 F4? A4? F4? | C4! E4? G4? E4? G4 E4? G4? E4? | F3! A3? C4? A3? F3 A3? C4? A3? | G3! Bb3? D4? Bb3? D4 Bb3? D4? Bb3? |
+  | D4! F4? A4? F4? D4 F4? A4? F4? | Bb3! D4? F4? D4? F4 D4? F4? D4? | C4! E4? G4? E4? C4 E4? G4? E4? | A3! Db4? E4? Db4? E4 Db4? E4? Db4? |
+part stair voice=harp vol=-11.7
+  | . A4? . F5 . D5? . F5? | . E5? . G5 . C5? . C6? | . A4? . F5 . C5? . F5? | . D5? . G5 . Bb4? . Bb5? |
+  | . A4? . F5 . D5? . F5? | . D5? . F5 . Bb4? . Bb5? | . C5? . G5 . E5? . G5? | . E5? . A5 . Db5? . Db6? |
+part heart voice=frame vol=-5.4
+  | x . . x? . . x? . | x . . . x? . . x? |
+envelope hop=100ms   // the last notes ring on past the end, then fade before the 20 s limit
+~ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+~ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+~ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+~ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -0.5 -1 -1.5 -2 -3 -4 -5 -6 -8 -10 -12 -15 -18 -22 -27 -33 -40 -50 -65 -80 -80 -80 -80 -80 -80 -80

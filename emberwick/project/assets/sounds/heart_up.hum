@@ -1,0 +1,34 @@
+// Emberwick: heart_up. Two heartbeats, then warmth rising in thirds up to the high D.
+meant heart grows
+length 2.6
+gain -15.5
+voice glow
+  osc sine
+  osc tri level=0.4
+  osc sine oct=1 level=0.2
+  filter lp cut=1500 env=0.8 a=0.2 d=0.6 key=0.4
+  amp 0.08 0.7 0.4 0.6
+  pitch vib=4.6/0.08
+  reverb 0.35 0.85
+  level 16
+voice box
+  osc sine
+  osc sine oct=2 level=0.25 decay=0.3
+  osc sine semi=38 level=0.08 decay=0.06
+  amp 0.001 1.3 0 0.6
+  reverb 0.25 0.8
+  level 13
+voice beat
+  noise 1 color=brown hp=48 lp=400
+  amp 0.003 0.14 0 0.06
+  level 20
+  drive 0.15
+at 0.000 beat x 0.18 0.90
+at 0.200 beat x 0.18 0.65
+at 0.12 glow D4 1.8 0.4
+at 0.3 glow F#5 1.6 0.5
+at 0.5 glow A5 1.5 0.5
+at 0.42 box A5 0.4 0.75
+at 0.56 box D6 0.4 0.8
+at 0.7 box F#6 0.4 0.75
+at 0.84 box A6 1.2 0.8

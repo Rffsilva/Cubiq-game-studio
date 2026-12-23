@@ -1,0 +1,24 @@
+format = 1
+model = "1b5797a53c5eede0357bcd74a28b4f3a"
+size = [
+    2,
+    3,
+    2,
+]
+solid = 2
+description = "the light in the lantern"
+source = "written in Clay (assets/clay/pole_lantern_gale.clay)"
+created = "2026-12-23T09:43:12Z"
+materials = [[
+    1218,
+    2,
+]]
+
+[fine]
+model = "e7cc035c09d7df8f9a12b437ed38a5cc"
+size = [
+    6,
+    9,
+    6,
+]
+detail = 4

@@ -1,0 +1,11 @@
+body dog height=0.24
+loop
+at 0 stand: head twist=0; tail lean=0
+at 1.2 stand: head twist=22; neck bend=-4
+at 2.2 stand: head twist=14 lean=10; neck bend=2
+at 3.2 stand: head twist=-20; neck bend=-4
+length 4.4
+wave chest bend=1.5 every=2.2
+wave tail lean=14 every=2.2
+wave tail2 lean=18 every=2.2 phase=0.18
+wave tail2 bend=10 every=2.2 phase=0.4

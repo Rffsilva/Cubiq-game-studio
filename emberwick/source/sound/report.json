@@ -1,0 +1,576 @@
+{
+ "bell_slam": {
+  "file_s": 1.9,
+  "loudest": -16.3,
+  "loudness": -21.4,
+  "problems": [],
+  "score": 10.0
+ },
+ "bell_toll": {
+  "file_s": 6.5,
+  "loudest": -13.1,
+  "loudness": -19.6,
+  "problems": [],
+  "score": 10.0
+ },
+ "black_water": {
+  "file_s": 2.0,
+  "loudest": -14.0,
+  "loudness": -19.2,
+  "problems": [],
+  "score": 10.0
+ },
+ "bolt_ember": {
+  "file_s": 0.55,
+  "loudest": -16.8,
+  "loudness": -19.1,
+  "problems": [],
+  "score": 10.0
+ },
+ "bolt_tide": {
+  "file_s": 0.55,
+  "loudest": -15.4,
+  "loudness": -17.6,
+  "problems": [],
+  "score": 10.0
+ },
+ "bomb_throw": {
+  "file_s": 1.05,
+  "loudest": -15.7,
+  "loudness": -20.8,
+  "problems": [],
+  "score": 10.0
+ },
+ "boom": {
+  "file_s": 2.8,
+  "loudest": -12.5,
+  "loudness": -18.5,
+  "problems": [],
+  "score": 10.0
+ },
+ "brazier_light": {
+  "file_s": 2.0,
+  "loudest": -13.3,
+  "loudness": -19.0,
+  "problems": [],
+  "score": 10.0
+ },
+ "cat_meow": {
+  "file_s": 0.9,
+  "loudest": -16.0,
+  "loudness": -17.9,
+  "problems": [],
+  "score": 9.9
+ },
+ "checkpoint": {
+  "file_s": 2.3,
+  "loudest": -16.0,
+  "loudness": -20.2,
+  "problems": [],
+  "score": 10.0
+ },
+ "chest_open": {
+  "file_s": 2.1,
+  "loudest": -15.0,
+  "loudness": -18.5,
+  "problems": [],
+  "score": 10.0
+ },
+ "cinder_crack": {
+  "file_s": 1.6,
+  "loudest": -14.8,
+  "loudness": -17.7,
+  "problems": [],
+  "score": 10.0
+ },
+ "cinder_roar": {
+  "file_s": 2.6,
+  "loudest": -12.0,
+  "loudness": -14.5,
+  "problems": [],
+  "score": 10.0
+ },
+ "cinder_step": {
+  "file_s": 0.7,
+  "loudest": -18.2,
+  "loudness": -20.8,
+  "problems": [],
+  "score": 10.0
+ },
+ "dodge": {
+  "file_s": 0.46,
+  "loudest": -17.1,
+  "loudness": -17.9,
+  "problems": [],
+  "score": 10.0
+ },
+ "door_open": {
+  "file_s": 2.4,
+  "loudest": -13.1,
+  "loudness": -14.9,
+  "problems": [],
+  "score": 10.0
+ },
+ "drips": {
+  "file_s": 8.0,
+  "loudest": -20.5,
+  "loudness": -21.7,
+  "problems": [],
+  "score": 10.0
+ },
+ "fire": {
+  "file_s": 6.0,
+  "loudest": -20.5,
+  "loudness": -22.6,
+  "problems": [],
+  "score": 10.0
+ },
+ "flame_won": {
+  "file_s": 5.4,
+  "loudest": -13.5,
+  "loudness": -17.7,
+  "problems": [
+   "warn masking"
+  ],
+  "score": 8.7
+ },
+ "freeze": {
+  "file_s": 1.7,
+  "loudest": -14.4,
+  "loudness": -19.7,
+  "problems": [],
+  "score": 10.0
+ },
+ "glide": {
+  "file_s": 1.6,
+  "loudest": -15.2,
+  "loudness": -19.9,
+  "problems": [],
+  "score": 10.0
+ },
+ "glimmer": {
+  "file_s": 0.65,
+  "loudest": -17.5,
+  "loudness": -20.3,
+  "problems": [],
+  "score": 10.0
+ },
+ "gloomling_die": {
+  "file_s": 1.15,
+  "loudest": -16.1,
+  "loudness": -18.2,
+  "problems": [],
+  "score": 10.0
+ },
+ "gloomling_voice": {
+  "file_s": 0.62,
+  "loudest": -15.5,
+  "loudness": -17.4,
+  "problems": [],
+  "score": 10.0
+ },
+ "gust": {
+  "file_s": 1.2,
+  "loudest": -14.3,
+  "loudness": -17.3,
+  "problems": [],
+  "score": 10.0
+ },
+ "heart_up": {
+  "file_s": 2.6,
+  "loudest": -15.5,
+  "loudness": -19.3,
+  "problems": [],
+  "score": 10.0
+ },
+ "hit_gloom": {
+  "file_s": 0.5,
+  "loudest": -18.3,
+  "loudness": -21.0,
+  "problems": [],
+  "score": 10.0
+ },
+ "hurt_wick": {
+  "file_s": 0.5,
+  "loudest": -16.1,
+  "loudness": -17.3,
+  "problems": [],
+  "score": 10.0
+ },
+ "husk_groan": {
+  "file_s": 2.1,
+  "loudest": -15.5,
+  "loudness": -17.7,
+  "problems": [],
+  "score": 10.0
+ },
+ "husk_slam": {
+  "file_s": 1.1,
+  "loudest": -17.7,
+  "loudness": -21.1,
+  "problems": [],
+  "score": 10.0
+ },
+ "ice_crack": {
+  "file_s": 1.0,
+  "loudest": -17.6,
+  "loudness": -22.9,
+  "problems": [],
+  "score": 10.0
+ },
+ "lamp_light": {
+  "file_s": 1.9,
+  "loudest": -15.2,
+  "loudness": -17.7,
+  "problems": [],
+  "score": 10.0
+ },
+ "low_health": {
+  "file_s": 0.95,
+  "loudest": -20.5,
+  "loudness": -22.3,
+  "problems": [],
+  "score": 10.0
+ },
+ "m_boss_a": {
+  "file_s": 18.177,
+  "loudest": -20.3,
+  "loudness": -23.4,
+  "problems": [],
+  "score": 8.9
+ },
+ "m_boss_b": {
+  "file_s": 18.19,
+  "loudest": -20.2,
+  "loudness": -23.5,
+  "problems": [],
+  "score": 8.8
+ },
+ "m_boss_c": {
+  "file_s": 18.389,
+  "loudest": -18.9,
+  "loudness": -23.5,
+  "problems": [],
+  "score": 8.6
+ },
+ "m_cliffs_a": {
+  "file_s": 18.943,
+  "loudest": -19.8,
+  "loudness": -23.5,
+  "problems": [],
+  "score": 9.0
+ },
+ "m_cliffs_b": {
+  "file_s": 18.963,
+  "loudest": -20.8,
+  "loudness": -23.4,
+  "problems": [],
+  "score": 8.7
+ },
+ "m_cliffs_c": {
+  "file_s": 18.988,
+  "loudest": -21.2,
+  "loudness": -23.5,
+  "problems": [],
+  "score": 9.0
+ },
+ "m_dawn_a": {
+  "file_s": 18.992,
+  "loudest": -20.7,
+  "loudness": -23.6,
+  "problems": [],
+  "score": 9.4
+ },
+ "m_dawn_b": {
+  "file_s": 19.034,
+  "loudest": -20.4,
+  "loudness": -23.5,
+  "problems": [],
+  "score": 9.4
+ },
+ "m_dawn_c": {
+  "file_s": 19.047,
+  "loudest": -20.7,
+  "loudness": -23.5,
+  "problems": [
+   "warn off_key"
+  ],
+  "score": 8.7
+ },
+ "m_lowwick_a": {
+  "file_s": 19.234,
+  "loudest": -14.4,
+  "loudness": -23.4,
+  "problems": [],
+  "score": 8.4
+ },
+ "m_lowwick_b": {
+  "file_s": 19.291,
+  "loudest": -19.4,
+  "loudness": -23.4,
+  "problems": [],
+  "score": 8.4
+ },
+ "m_lowwick_c": {
+  "file_s": 19.316,
+  "loudest": -17.4,
+  "loudness": -23.6,
+  "problems": [],
+  "score": 8.5
+ },
+ "m_mine_a": {
+  "file_s": 19.101,
+  "loudest": -17.9,
+  "loudness": -23.5,
+  "problems": [],
+  "score": 8.8
+ },
+ "m_mine_b": {
+  "file_s": 19.104,
+  "loudest": -19.3,
+  "loudness": -23.5,
+  "problems": [
+   "warn off_key"
+  ],
+  "score": 8.3
+ },
+ "m_mine_c": {
+  "file_s": 19.05,
+  "loudest": -18.7,
+  "loudness": -23.5,
+  "problems": [],
+  "score": 9.0
+ },
+ "m_mothking_a": {
+  "file_s": 19.355,
+  "loudest": -18.2,
+  "loudness": -21.9,
+  "problems": [],
+  "score": 8.8
+ },
+ "m_mothking_b": {
+  "file_s": 19.407,
+  "loudest": -19.2,
+  "loudness": -22.0,
+  "problems": [
+   "warn off_key"
+  ],
+  "score": 8.2
+ },
+ "m_mothking_c": {
+  "file_s": 19.435,
+  "loudest": -19.1,
+  "loudness": -22.0,
+  "problems": [
+   "warn off_key"
+  ],
+  "score": 8.2
+ },
+ "m_mothking_d": {
+  "file_s": 19.368,
+  "loudest": -17.6,
+  "loudness": -21.9,
+  "problems": [
+   "warn off_key"
+  ],
+  "score": 8.2
+ },
+ "m_night_a": {
+  "file_s": 18.9,
+  "loudest": -17.2,
+  "loudness": -23.5,
+  "problems": [],
+  "score": 9.0
+ },
+ "m_night_b": {
+  "file_s": 19.065,
+  "loudest": -20.6,
+  "loudness": -23.4,
+  "problems": [],
+  "score": 8.9
+ },
+ "m_night_c": {
+  "file_s": 18.835,
+  "loudest": -19.5,
+  "loudness": -23.4,
+  "problems": [],
+  "score": 9.0
+ },
+ "m_tower_a": {
+  "file_s": 18.159,
+  "loudest": -18.0,
+  "loudness": -23.5,
+  "problems": [],
+  "score": 9.0
+ },
+ "m_tower_b": {
+  "file_s": 18.351,
+  "loudest": -20.6,
+  "loudness": -23.5,
+  "problems": [],
+  "score": 8.9
+ },
+ "m_tower_c": {
+  "file_s": 18.363,
+  "loudest": -20.0,
+  "loudness": -23.5,
+  "problems": [],
+  "score": 8.9
+ },
+ "m_tower_d": {
+  "file_s": 18.392,
+  "loudest": -20.8,
+  "loudness": -23.5,
+  "problems": [],
+  "score": 8.9
+ },
+ "m_village_a": {
+  "file_s": 19.103,
+  "loudest": -20.3,
+  "loudness": -23.5,
+  "problems": [],
+  "score": 9.4
+ },
+ "m_village_b": {
+  "file_s": 18.783,
+  "loudest": -20.0,
+  "loudness": -23.5,
+  "problems": [],
+  "score": 8.9
+ },
+ "m_village_c": {
+  "file_s": 18.811,
+  "loudest": -19.9,
+  "loudness": -23.4,
+  "problems": [],
+  "score": 9.0
+ },
+ "moth_dust": {
+  "file_s": 2.1,
+  "loudest": -16.0,
+  "loudness": -20.4,
+  "problems": [],
+  "score": 10.0
+ },
+ "moth_shriek": {
+  "file_s": 2.2,
+  "loudest": -12.2,
+  "loudness": -14.2,
+  "problems": [],
+  "score": 9.8
+ },
+ "moth_wing": {
+  "file_s": 0.7,
+  "loudest": -18.4,
+  "loudness": -19.9,
+  "problems": [],
+  "score": 10.0
+ },
+ "page_found": {
+  "file_s": 1.5,
+  "loudest": -16.0,
+  "loudness": -18.5,
+  "problems": [],
+  "score": 10.0
+ },
+ "quest_done": {
+  "file_s": 3.2,
+  "loudest": -15.5,
+  "loudness": -18.5,
+  "problems": [],
+  "score": 10.0
+ },
+ "rock_break": {
+  "file_s": 1.5,
+  "loudest": -14.6,
+  "loudness": -20.1,
+  "problems": [],
+  "score": 10.0
+ },
+ "sea": {
+  "file_s": 12.0,
+  "loudest": -20.0,
+  "loudness": -25.7,
+  "problems": [],
+  "score": 10.0
+ },
+ "slam": {
+  "file_s": 1.1,
+  "loudest": -17.0,
+  "loudness": -20.1,
+  "problems": [],
+  "score": 10.0
+ },
+ "spit": {
+  "file_s": 0.65,
+  "loudest": -14.9,
+  "loudness": -18.2,
+  "problems": [],
+  "score": 10.0
+ },
+ "swing_1": {
+  "file_s": 0.42,
+  "loudest": -16.8,
+  "loudness": -17.2,
+  "problems": [],
+  "score": 10.0
+ },
+ "swing_2": {
+  "file_s": 0.38,
+  "loudest": -16.7,
+  "loudness": -16.7,
+  "problems": [],
+  "score": 10.0
+ },
+ "tower_creak": {
+  "file_s": 10.0,
+  "loudest": -20.5,
+  "loudness": -22.5,
+  "problems": [],
+  "score": 10.0
+ },
+ "ui_move": {
+  "file_s": 0.18,
+  "loudest": -21.5,
+  "loudness": -21.5,
+  "problems": [
+   "warn too_quiet"
+  ],
+  "score": 8.7
+ },
+ "ui_ok": {
+  "file_s": 0.3,
+  "loudest": -20.8,
+  "loudness": -20.8,
+  "problems": [],
+  "score": 10.0
+ },
+ "vane_flap": {
+  "file_s": 0.95,
+  "loudest": -15.6,
+  "loudness": -17.0,
+  "problems": [],
+  "score": 10.0
+ },
+ "vane_screech": {
+  "file_s": 1.7,
+  "loudest": -14.0,
+  "loudness": -15.7,
+  "problems": [],
+  "score": 9.9
+ },
+ "vane_stomp": {
+  "file_s": 1.0,
+  "loudest": -19.9,
+  "loudness": -22.5,
+  "problems": [],
+  "score": 10.0
+ },
+ "wind": {
+  "file_s": 10.0,
+  "loudest": -20.0,
+  "loudness": -22.7,
+  "problems": [],
+  "score": 10.0
+ }
+}

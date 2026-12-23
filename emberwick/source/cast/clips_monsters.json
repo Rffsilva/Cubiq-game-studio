@@ -1,0 +1,393 @@
+{
+ "gloomling": {
+  "idle": {
+   "len": 2.4,
+   "hits": [],
+   "looping": true
+  },
+  "walk": {
+   "len": 0.52,
+   "hits": [],
+   "looping": true,
+   "speed": 0.9
+  },
+  "run": {
+   "len": 0.36,
+   "hits": [],
+   "looping": true,
+   "speed": 2.25
+  },
+  "attack": {
+   "len": 1.12,
+   "hits": [
+    0.55
+   ],
+   "looping": false
+  },
+  "hurt": {
+   "len": 0.42,
+   "hits": [],
+   "looping": false
+  },
+  "dead": {
+   "len": 1.4,
+   "hits": [],
+   "looping": false
+  },
+  "spawn": {
+   "len": 1.5,
+   "hits": [],
+   "looping": false
+  }
+ },
+ "spitter": {
+  "idle": {
+   "len": 2.6,
+   "hits": [],
+   "looping": true
+  },
+  "walk": {
+   "len": 0.8,
+   "hits": [],
+   "looping": true,
+   "speed": 0.88
+  },
+  "run": {
+   "len": 0.46,
+   "hits": [],
+   "looping": true,
+   "speed": 2.01
+  },
+  "attack": {
+   "len": 1.25,
+   "hits": [
+    0.65
+   ],
+   "looping": false
+  },
+  "hurt": {
+   "len": 0.45,
+   "hits": [],
+   "looping": false
+  },
+  "dead": {
+   "len": 1.6,
+   "hits": [],
+   "looping": false
+  },
+  "spawn": {
+   "len": 1.6,
+   "hits": [],
+   "looping": false
+  }
+ },
+ "husk": {
+  "idle": {
+   "len": 3.6,
+   "hits": [],
+   "looping": true
+  },
+  "walk": {
+   "len": 1.4,
+   "hits": [],
+   "looping": true,
+   "speed": 0.61
+  },
+  "run": {
+   "len": 0.92,
+   "hits": [],
+   "looping": true,
+   "speed": 1.4
+  },
+  "attack": {
+   "len": 2.35,
+   "hits": [
+    1.13
+   ],
+   "looping": false
+  },
+  "sweep": {
+   "len": 1.75,
+   "hits": [
+    0.78
+   ],
+   "looping": false
+  },
+  "hurt": {
+   "len": 0.6,
+   "hits": [],
+   "looping": false
+  },
+  "dead": {
+   "len": 2.5,
+   "hits": [],
+   "looping": false
+  },
+  "spawn": {
+   "len": 2.4,
+   "hits": [],
+   "looping": false
+  }
+ },
+ "moth": {
+  "idle": {
+   "len": 0.24,
+   "hits": [],
+   "looping": true
+  },
+  "walk": {
+   "len": 0.2,
+   "hits": [],
+   "looping": true
+  },
+  "run": {
+   "len": 0.16,
+   "hits": [],
+   "looping": true
+  },
+  "dead": {
+   "len": 0.9,
+   "hits": [],
+   "looping": false
+  }
+ },
+ "bellringer": {
+  "idle": {
+   "len": 4.8,
+   "hits": [],
+   "looping": true
+  },
+  "walk": {
+   "len": 2.0,
+   "hits": [],
+   "looping": true,
+   "speed": 0.8
+  },
+  "run": {
+   "len": 1.36,
+   "hits": [],
+   "looping": true,
+   "speed": 1.65
+  },
+  "slam": {
+   "len": 3.5,
+   "hits": [
+    1.4
+   ],
+   "looping": false
+  },
+  "sweep": {
+   "len": 3.5,
+   "hits": [
+    1.12
+   ],
+   "looping": false
+  },
+  "toll": {
+   "len": 3.7,
+   "hits": [
+    1.42,
+    2.12
+   ],
+   "looping": false
+  },
+  "stuck": {
+   "len": 2.0,
+   "hits": [],
+   "looping": true
+  },
+  "hurt": {
+   "len": 0.85,
+   "hits": [],
+   "looping": false
+  },
+  "dead": {
+   "len": 4.5,
+   "hits": [],
+   "looping": false
+  }
+ },
+ "cinder": {
+  "idle": {
+   "len": 4.0,
+   "hits": [],
+   "looping": true
+  },
+  "walk": {
+   "len": 1.7,
+   "hits": [],
+   "looping": true,
+   "speed": 0.75
+  },
+  "run": {
+   "len": 1.1,
+   "hits": [],
+   "looping": true,
+   "speed": 1.62
+  },
+  "punch": {
+   "len": 1.9,
+   "hits": [
+    0.97
+   ],
+   "looping": false
+  },
+  "stomp": {
+   "len": 2.15,
+   "hits": [
+    1.11
+   ],
+   "looping": false
+  },
+  "throw": {
+   "len": 2.2,
+   "hits": [
+    1.27
+   ],
+   "looping": false
+  },
+  "roar": {
+   "len": 2.5,
+   "hits": [
+    0.95
+   ],
+   "looping": false
+  },
+  "open": {
+   "len": 1.2,
+   "hits": [],
+   "looping": false
+  },
+  "open_idle": {
+   "len": 1.6,
+   "hits": [],
+   "looping": true
+  },
+  "close": {
+   "len": 1.2,
+   "hits": [],
+   "looping": false
+  },
+  "hurt": {
+   "len": 0.8,
+   "hits": [],
+   "looping": false
+  },
+  "dead": {
+   "len": 4.4,
+   "hits": [],
+   "looping": false
+  }
+ },
+ "vane": {
+  "idle": {
+   "len": 3.4,
+   "hits": [],
+   "looping": true
+  },
+  "walk": {
+   "len": 1.1,
+   "hits": [],
+   "looping": true,
+   "speed": 0.94
+  },
+  "run": {
+   "len": 0.66,
+   "hits": [],
+   "looping": true,
+   "speed": 2.58
+  },
+  "peck": {
+   "len": 1.6,
+   "hits": [
+    0.79
+   ],
+   "looping": false
+  },
+  "gust": {
+   "len": 2.5,
+   "hits": [
+    0.98,
+    1.38,
+    1.78
+   ],
+   "looping": false
+  },
+  "leap": {
+   "len": 2.3,
+   "hits": [
+    1.47
+   ],
+   "looping": false
+  },
+  "stunned": {
+   "len": 2.0,
+   "hits": [],
+   "looping": true
+  },
+  "hurt": {
+   "len": 0.6,
+   "hits": [],
+   "looping": false
+  },
+  "dead": {
+   "len": 3.8,
+   "hits": [],
+   "looping": false
+  }
+ },
+ "mothking": {
+  "idle": {
+   "len": 4.0,
+   "hits": [],
+   "looping": true
+  },
+  "walk": {
+   "len": 1.1,
+   "hits": [],
+   "looping": true
+  },
+  "run": {
+   "len": 0.72,
+   "hits": [],
+   "looping": true
+  },
+  "dive": {
+   "len": 2.4,
+   "hits": [
+    1.22
+   ],
+   "looping": false
+  },
+  "dust": {
+   "len": 2.5,
+   "hits": [
+    1.0,
+    1.66
+   ],
+   "looping": false
+  },
+  "shriek": {
+   "len": 2.5,
+   "hits": [
+    1.0
+   ],
+   "looping": false
+  },
+  "stunned": {
+   "len": 2.2,
+   "hits": [],
+   "looping": true
+  },
+  "hurt": {
+   "len": 0.8,
+   "hits": [],
+   "looping": false
+  },
+  "dead": {
+   "len": 5.2,
+   "hits": [],
+   "looping": false
+  }
+ }
+}

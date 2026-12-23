@@ -1,0 +1,38 @@
+format = 1
+model = "9e07f248cd3e69f7e8f1256ad1b10f7d"
+size = [
+    3,
+    6,
+    3,
+]
+solid = 15
+description = "part of the model tam"
+source = "part of assets/clay/tam.clay"
+created = "2026-12-23T09:43:01Z"
+materials = [
+    [
+    748,
+    7,
+],
+    [
+    744,
+    5,
+],
+    [
+    756,
+    2,
+],
+    [
+    752,
+    1,
+],
+]
+
+[fine]
+model = "afae6bee637b4772ab046a15cd35e881"
+size = [
+    10,
+    24,
+    10,
+]
+detail = 4

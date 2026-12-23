@@ -1,0 +1,75 @@
+start = "first"
+starts = ["again", "tide", "blast", "gale", "dawn"]
+
+[[nodes]]
+id = "first"
+speaker = "Etta"
+text = "Shut the door, you are letting the dark in! Oh. There is no door on that side. Wick, love, when did you last eat?"
+
+[[nodes.choices]]
+text = "Before the fall."
+goto = "eat"
+
+[[nodes.choices]]
+text = "I have to go, Etta."
+goto = "eat"
+
+[[nodes]]
+id = "eat"
+speaker = "Etta"
+text = "Then you will take these. Honey buns. Eat one when it hurts, and I will see that every lamp you rest at has more waiting. Do not ask how. Bakers have ways."
+
+[[nodes.choices]]
+text = "Thank you, Etta."
+
+[[nodes]]
+id = "again"
+speaker = "Etta"
+text = "Still warm? Good. The oven is the last honest fire in this village."
+
+[[nodes.choices]]
+text = "Goodbye."
+
+[[nodes]]
+id = "tide"
+speaker = "Etta"
+text = "You smell of the lagoon. My mother's house is under there, second roof from the mill. Did it still have the blue shutters?"
+
+[[nodes.choices]]
+text = "It did."
+goto = "shut"
+
+[[nodes.choices]]
+text = "I could not see."
+
+[[nodes]]
+id = "shut"
+speaker = "Etta"
+text = "Well. Well, then. Have another bun."
+
+[[nodes.choices]]
+text = "Goodbye, Etta."
+
+[[nodes]]
+id = "blast"
+speaker = "Etta"
+text = "Every tin in the place jumped off the shelf. Was that you? Do it again on Sunday, when the inspector comes."
+
+[[nodes.choices]]
+text = "Goodbye, Etta."
+
+[[nodes]]
+id = "gale"
+speaker = "Etta"
+text = "Do up your coat. You will catch your death, or the wind will catch you, and I do not know which is worse."
+
+[[nodes.choices]]
+text = "Yes, Etta."
+
+[[nodes]]
+id = "dawn"
+speaker = "Etta"
+text = "Breakfast! For everyone! I have made two hundred buns and I am not a bit sorry."
+
+[[nodes.choices]]
+text = "Good morning, Etta."

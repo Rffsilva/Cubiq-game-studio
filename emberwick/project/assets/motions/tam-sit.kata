@@ -1,0 +1,9 @@
+body human height=1.68
+loop
+lag 0.03
+pose a: hips bend=2; spine bend=16; chest bend=8; neck bend=0; foot_r on=0.40,0,0.12; foot_l on=0.66,0,-0.14 point=-18; hand_r at=0.32,0.62,0.12; hand_l at=0.30,0.60,-0.13
+at 0 a: hips up=-0.41
+at 1.6 a: hips up=-0.41; neck twist=-14 bend=10; spine bend=19
+at 3.0 a: hips up=-0.41; neck twist=8 bend=-6; spine bend=14
+length 5
+wave chest bend=2.4 every=2.5

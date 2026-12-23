@@ -1,0 +1,422 @@
+[
+{
+"kind": "sign",
+"name": "cross_sign",
+"pos": [
+3.4,
+7.19,
+21.8
+],
+"yaw": 200,
+"text": "WEST: Low Wick, under water. EAST: Rootdeep mine and the cliffs beyond. NORTH: the keepers' gate. SOUTH: Wickhaven."
+},
+{
+"kind": "lamp",
+"name": "cross_lamp",
+"pos": [
+-3.6,
+7.09,
+21.4
+],
+"yaw": 300
+},
+{
+"kind": "enemy",
+"name": "road_foes_south",
+"pos": [
+2.0,
+5.37,
+47
+],
+"what": [
+"gloomling",
+"gloomling"
+],
+"spots": [
+[
+3.7,
+5.35,
+47.0
+],
+[
+1.0,
+5.38,
+48.37
+]
+]
+},
+{
+"kind": "enemy",
+"name": "road_foes_west",
+"pos": [
+-31,
+6.35,
+17
+],
+"what": [
+"gloomling",
+"gloomling",
+"gloomling"
+],
+"spots": [
+[
+-29.3,
+6.45,
+17.0
+],
+[
+-32.0,
+6.27,
+18.37
+],
+[
+-31.52,
+6.33,
+15.38
+]
+]
+},
+{
+"kind": "enemy",
+"name": "road_foes_east",
+"pos": [
+28,
+8.01,
+32
+],
+"what": [
+"gloomling",
+"spitter",
+"gloomling"
+],
+"spots": [
+[
+29.7,
+8.02,
+32.0
+],
+[
+27.0,
+8.01,
+33.37
+],
+[
+27.48,
+8.0,
+30.38
+]
+]
+},
+{
+"kind": "enemy",
+"name": "road_foes_north",
+"pos": [
+0,
+6.93,
+-22
+],
+"what": [
+"gloomling",
+"spitter"
+],
+"spots": [
+[
+1.7,
+6.93,
+-22.0
+],
+[
+-1.0,
+6.91,
+-20.63
+]
+]
+},
+{
+"kind": "enemy",
+"name": "road_foes_cliffs",
+"pos": [
+24,
+8.01,
+-37
+],
+"what": [
+"spitter",
+"gloomling",
+"gloomling"
+],
+"spots": [
+[
+25.7,
+8.13,
+-37.0
+],
+[
+23.0,
+7.9,
+-35.63
+],
+[
+23.48,
+8.02,
+-38.62
+]
+]
+},
+{
+"kind": "chest",
+"name": "wood_chest_west",
+"pos": [
+-34,
+5.9,
+44
+],
+"yaw": 180,
+"item": "glimmers"
+},
+{
+"kind": "chest",
+"name": "wood_chest_north",
+"pos": [
+-27,
+5.41,
+-34
+],
+"yaw": 180,
+"item": "page"
+},
+{
+"kind": "chest",
+"name": "wood_chest_east",
+"pos": [
+24,
+8.54,
+2
+],
+"yaw": 180,
+"item": "oil"
+},
+{
+"kind": "chest",
+"name": "shore_chest_far",
+"pos": [
+-40,
+3.07,
+-84
+],
+"yaw": 0,
+"item": "heart"
+},
+{
+"kind": "glimmers",
+"name": "trail_south",
+"pos": [
+3,
+5.7,
+66
+],
+"points": [
+[
+3,
+5.7,
+66
+],
+[
+2.6,
+6.19,
+60
+],
+[
+0.6,
+6.43,
+52
+],
+[
+-1.4,
+6.53,
+42
+],
+[
+-1.6,
+7.35,
+34
+]
+]
+},
+{
+"kind": "glimmers",
+"name": "trail_west",
+"pos": [
+-12,
+7.97,
+15.4
+],
+"points": [
+[
+-12,
+7.97,
+15.4
+],
+[
+-20,
+7.82,
+14
+],
+[
+-28,
+7.54,
+15.6
+],
+[
+-36,
+7.03,
+17
+],
+[
+-46,
+6.91,
+17
+]
+]
+},
+{
+"kind": "glimmers",
+"name": "trail_east",
+"pos": [
+10,
+8.33,
+22
+],
+"points": [
+[
+10,
+8.33,
+22
+],
+[
+18,
+9.16,
+26
+],
+[
+24,
+9.0,
+30
+],
+[
+30,
+9.01,
+34
+]
+]
+},
+{
+"kind": "glimmers",
+"name": "trail_north",
+"pos": [
+1.4,
+6.94,
+4
+],
+"points": [
+[
+1.4,
+6.94,
+4
+],
+[
+3,
+7.38,
+-10
+],
+[
+0,
+7.96,
+-25
+],
+[
+-3,
+6.78,
+-40
+],
+[
+-1.6,
+6.59,
+-52
+]
+]
+},
+{
+"kind": "glimmers",
+"name": "trail_cliffs",
+"pos": [
+9,
+8.190000000000001,
+-30
+],
+"points": [
+[
+9,
+8.190000000000001,
+-30
+],
+[
+18,
+8.6,
+-34
+],
+[
+27,
+9.23,
+-38
+]
+]
+},
+{
+"kind": "sound",
+"name": "wood_wind_west",
+"pos": [
+-30,
+10.23,
+40
+],
+"what": "wind",
+"radius": 40
+},
+{
+"kind": "sound",
+"name": "wood_wind_north",
+"pos": [
+0,
+10.77,
+-30
+],
+"what": "wind",
+"radius": 40
+},
+{
+"kind": "sound",
+"name": "wood_wind_east",
+"pos": [
+25,
+12.51,
+10
+],
+"what": "wind",
+"radius": 30
+},
+{
+"kind": "view",
+"name": "view_cross",
+"pos": [
+5,
+11,
+46
+],
+"look": [
+0,
+22,
+-60
+]
+}
+]

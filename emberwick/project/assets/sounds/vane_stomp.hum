@@ -1,0 +1,35 @@
+// Emberwick: vane_stomp. A broken iron pole driven into the mountain.
+meant iron leg stamped on rock
+length 1.0
+envelope hop=2ms   // no tick at the start
+~ -50 -14 -5 -1 0
+gain -11.8
+voice hit
+  noise 1 color=white
+  filter bp cut=1900 res=0.45
+  amp 0.004 0.08 0 0.04
+  level 22
+  drive 0.2
+voice stone
+  noise 1 color=pink hp=200 lp=2600
+  amp 0.004 0.18 0 0.07
+  level 20
+  drive 0.2
+voice low
+  noise 1 color=brown hp=48 lp=230
+  amp 0.002 0.3 0 0.12
+  level 19
+  drive 0.15
+voice rat
+  noise 1 color=white
+  filter bp cut=3100 res=0.65
+  amp 0.001 0.03 0 0.02
+  level 11
+at 0.000 hit x 0.11 1.00
+at 0.000 stone x 0.24 1.00
+at 0.000 low x 0.4 1.00
+at 0.080 rat x 0.05 0.70
+at 0.130 rat x 0.05 0.60
+at 0.170 rat x 0.05 0.40
+ring: 0.000:237:-2:700:90 0.000:377:-4:532:90 0.000:534:-6:431:90 0.000:639:-9:381:90 0.000:819:-9:335:90 0.000:990:-13:299:90 0.000:1226:-14:260:90 0.000:1501:-13:231:90
+ring: 0.000:61:7:300:90
