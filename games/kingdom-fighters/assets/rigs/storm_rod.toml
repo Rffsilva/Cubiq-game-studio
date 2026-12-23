@@ -16,23 +16,5 @@ offset = [0.046875, 0.01874995231628418, 0.0234375]
 [clips.idle]
 length = 1.4
 looping = true
-
-[[clips.idle.tracks.spark]]
-t = 0.0
-rot = [0.0, 0.0, 0.0]
-ease = "linear"
-
-[[clips.idle.tracks.spark]]
-t = 0.3706
-rot = [0.0, -90.0, 0.0]
-ease = "linear"
-
-[[clips.idle.tracks.spark]]
-t = 0.7412
-rot = [-180.0, 1.1, 180.0]
-ease = "linear"
-
-[[clips.idle.tracks.spark]]
-t = 1.4
-rot = [0.0, 2.0, 0.0]
-ease = "linear"
+[clips.idle.tracks]
+spark=[{t=0,ease="linear"},{t=0.371,rot=[0,-90,0],ease="linear"},{t=0.741,rot=[-180,1.1,180],ease="linear"},{t=1.4,rot=[0,2,0],ease="linear"}]

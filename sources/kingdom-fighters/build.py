@@ -19,3 +19,4 @@ if __name__ == '__main__':
     if len(parts) == 1: main(project, parts)
     else:
         for p in parts: subprocess.run([sys.executable, os.path.abspath(__file__), project, p], check=True)
+    if not sys.argv[2:] or {'heroes', 'beasts1', 'beasts2', 'foes', 'effects', 'modes'} & set(parts): import slim; slim.main(project)

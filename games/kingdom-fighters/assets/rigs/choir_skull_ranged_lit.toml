@@ -1,3 +1,4 @@
+
 [[parts]]
 name = "hips"
 model = "choir_skull_ranged_lit--hips"
@@ -21,175 +22,25 @@ offset = [0.11874999850988388, -0.009062528610229492, 0.0]
 [clips.cast]
 length = 1.0
 looping = true
-
-[[clips.cast.tracks.head]]
-t = 0.0
-rot = [0.0, 0.0, 10.0]
-ease = "linear"
-
-[[clips.cast.tracks.head]]
-t = 0.2667
-rot = [0.0, -6.0, 10.0]
-ease = "linear"
-
-[[clips.cast.tracks.head]]
-t = 0.7
-rot = [0.0, 5.7, 10.0]
-ease = "linear"
-
-[[clips.cast.tracks.head]]
-t = 0.8333
-rot = [0.0, 5.2, 10.0]
-ease = "linear"
-
-[[clips.cast.tracks.jaw]]
-t = 0.0
-rot = [0.0, 0.0, -14.0]
-ease = "linear"
-
-[[clips.cast.tracks.jaw]]
-t = 0.0667
-rot = [0.0, 0.0, -22.9]
-ease = "linear"
-
-[[clips.cast.tracks.jaw]]
-t = 0.1333
-rot = [0.0, 0.0, -25.9]
-ease = "linear"
-
-[[clips.cast.tracks.jaw]]
-t = 0.2
-rot = [0.0, 0.0, -21.1]
-ease = "linear"
-
-[[clips.cast.tracks.jaw]]
-t = 0.3333
-rot = [0.0, 0.0, -3.6]
-ease = "linear"
-
-[[clips.cast.tracks.jaw]]
-t = 0.4
-rot = [0.0, 0.0, -2.6]
-ease = "linear"
-
-[[clips.cast.tracks.jaw]]
-t = 0.4667
-rot = [0.0, 0.0, -9.1]
-ease = "linear"
-
-[[clips.cast.tracks.jaw]]
-t = 0.5667
-rot = [0.0, 0.0, -22.9]
-ease = "linear"
-
-[[clips.cast.tracks.jaw]]
-t = 0.6333
-rot = [0.0, 0.0, -25.9]
-ease = "linear"
-
-[[clips.cast.tracks.jaw]]
-t = 0.7
-rot = [0.0, 0.0, -21.1]
-ease = "linear"
-
-[[clips.cast.tracks.jaw]]
-t = 0.8
-rot = [0.0, 0.0, -6.9]
-ease = "linear"
-
-[[clips.cast.tracks.jaw]]
-t = 0.8667
-rot = [0.0, 0.0, -2.1]
-ease = "linear"
-
-[[clips.cast.tracks.jaw]]
-t = 0.9333
-rot = [0.0, 0.0, -5.1]
-ease = "linear"
+[clips.cast.tracks]
+head=[{t=0,rot=[0,0,10],ease="linear"},{t=0.267,rot=[0,-6,10],ease="linear"},{t=0.7,rot=[0,5.7,10],ease="linear"},{t=0.833,rot=[0,5.2,10],ease="linear"}]
+jaw=[{t=0,rot=[0,0,-14],ease="linear"},{t=0.067,rot=[0,0,-22.9],ease="linear"},{t=0.133,rot=[0,0,-25.9],ease="linear"},{t=0.2,rot=[0,0,-21.1],ease="linear"},{t=0.333,rot=[0,0,-3.6],ease="linear"},{t=0.4,rot=[0,0,-2.6],ease="linear"},{t=0.467,rot=[0,0,-9.1],ease="linear"},{t=0.567,rot=[0,0,-22.9],ease="linear"},{t=0.633,rot=[0,0,-25.9],ease="linear"},{t=0.7,rot=[0,0,-21.1],ease="linear"},{t=0.8,rot=[0,0,-6.9],ease="linear"},{t=0.867,rot=[0,0,-2.1],ease="linear"},{t=0.933,rot=[0,0,-5.1],ease="linear"}]
 
 [clips.hurt]
 length = 0.3
 looping = false
-
-[[clips.hurt.tracks.hips]]
-t = 0.0
-rot = [0.0, 0.0, 0.0]
-ease = "linear"
-
-[[clips.hurt.tracks.hips]]
-t = 0.0333
-rot = [0.0, 0.0, 6.4]
-pos = [0.0, 0.0182, 0.0]
-ease = "linear"
-
-[[clips.hurt.tracks.hips]]
-t = 0.0667
-rot = [0.0, 0.0, 6.8]
-pos = [0.0, 0.0197, 0.0]
-ease = "linear"
-
-[[clips.hurt.tracks.hips]]
-t = 0.1333
-rot = [0.0, 0.0, -3.0]
-pos = [0.0, 0.0018, 0.0]
-ease = "linear"
-
-[[clips.hurt.tracks.hips]]
-t = 0.3
-rot = [0.0, 0.0, 0.0]
-ease = "linear"
+[clips.hurt.tracks]
+hips=[{t=0,ease="linear"},{t=0.033,rot=[0,0,6.4],pos=[0,0.018,0],ease="linear"},{t=0.067,rot=[0,0,6.8],pos=[0,0.02,0],ease="linear"},{t=0.133,rot=[0,0,-3],pos=[0,0.002,0],ease="linear"},{t=0.3,ease="linear"}]
 
 [clips.idle]
 length = 2.0
 looping = true
-
-[[clips.idle.tracks.head]]
-t = 0.0
-rot = [0.0, 0.0, 0.0]
-ease = "linear"
-
-[[clips.idle.tracks.head]]
-t = 0.5
-rot = [0.0, 0.0, -3.0]
-ease = "linear"
-
-[[clips.idle.tracks.head]]
-t = 1.4333
-rot = [0.0, 0.0, 2.9]
-ease = "linear"
-
-[[clips.idle.events]]
-t = 0.0
-name = "b1_30e51f05165b"
+events = [{t = 0.0, name = "b1_30e51f05165b"}]
+[clips.idle.tracks]
+head=[{t=0,ease="linear"},{t=0.5,rot=[0,0,-3],ease="linear"},{t=1.433,rot=[0,0,2.9],ease="linear"}]
 
 [clips.ko]
 length = 0.3
 looping = false
-
-[[clips.ko.tracks.hips]]
-t = 0.0
-rot = [0.0, 0.0, 0.0]
-ease = "linear"
-
-[[clips.ko.tracks.hips]]
-t = 0.0333
-rot = [0.0, 0.0, 6.4]
-pos = [0.0, 0.0182, 0.0]
-ease = "linear"
-
-[[clips.ko.tracks.hips]]
-t = 0.0667
-rot = [0.0, 0.0, 6.8]
-pos = [0.0, 0.0197, 0.0]
-ease = "linear"
-
-[[clips.ko.tracks.hips]]
-t = 0.1333
-rot = [0.0, 0.0, -3.0]
-pos = [0.0, 0.0018, 0.0]
-ease = "linear"
-
-[[clips.ko.tracks.hips]]
-t = 0.3
-rot = [0.0, 0.0, 0.0]
-ease = "linear"
+[clips.ko.tracks]
+hips=[{t=0,ease="linear"},{t=0.033,rot=[0,0,6.4],pos=[0,0.018,0],ease="linear"},{t=0.067,rot=[0,0,6.8],pos=[0,0.02,0],ease="linear"},{t=0.133,rot=[0,0,-3],pos=[0,0.002,0],ease="linear"},{t=0.3,ease="linear"}]

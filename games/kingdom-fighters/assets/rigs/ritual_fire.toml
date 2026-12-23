@@ -1,3 +1,4 @@
+
 [[parts]]
 name = "hips"
 model = "ritual_fire--hips"
@@ -14,374 +15,34 @@ offset = [0.0, 0.250312477350235, 0.0]
 [clips.cast_s]
 length = 0.4167
 looping = false
-
-[[clips.cast_s.tracks.flame]]
-t = 0.0
-rot = [0.0, 0.0, 0.0]
-pos = [0.0, -0.0318, 0.0]
-ease = "linear"
-
-[[clips.cast_s.tracks.flame]]
-t = 0.0167
-rot = [0.0, 0.0, 0.0]
-pos = [0.0, 0.0007, 0.0]
-ease = "linear"
-
-[[clips.cast_s.tracks.flame]]
-t = 0.05
-rot = [0.0, 0.0, 0.0]
-pos = [0.0, 0.1078, 0.0]
-ease = "linear"
-
-[[clips.cast_s.tracks.flame]]
-t = 0.0834
-rot = [0.0, 0.0, 0.0]
-pos = [0.0, 0.1748, 0.0]
-ease = "linear"
-
-[[clips.cast_s.tracks.flame]]
-t = 0.15
-rot = [0.0, 0.0, 0.0]
-pos = [0.0, 0.1508, 0.0]
-ease = "linear"
-
-[[clips.cast_s.tracks.flame]]
-t = 0.35
-rot = [0.0, 0.0, 0.0]
-pos = [0.0, 0.0167, 0.0]
-ease = "linear"
-
-[[clips.cast_s.tracks.flame]]
-t = 0.4167
-rot = [0.0, 0.0, 0.0]
-ease = "linear"
-
-[[clips.cast_s.tracks.hips]]
-t = 0.0
-rot = [0.0, 0.0, 2.8]
-ease = "linear"
-
-[[clips.cast_s.tracks.hips]]
-t = 0.0834
-rot = [0.0, 0.0, -6.0]
-ease = "linear"
-
-[[clips.cast_s.tracks.hips]]
-t = 0.4167
-rot = [0.0, 0.0, 0.0]
-ease = "linear"
-
-[[clips.cast_s.events]]
-t = 0.067
-name = "hit"
+events = [{t = 0.067, name = "hit"}]
+[clips.cast_s.tracks]
+flame=[{t=0,pos=[0,-0.032,0],ease="linear"},{t=0.017,pos=[0,0.001,0],ease="linear"},{t=0.05,pos=[0,0.108,0],ease="linear"},{t=0.083,pos=[0,0.175,0],ease="linear"},{t=0.15,pos=[0,0.151,0],ease="linear"},{t=0.35,pos=[0,0.017,0],ease="linear"},{t=0.417,ease="linear"}]
+hips=[{t=0,rot=[0,0,2.8],ease="linear"},{t=0.083,rot=[0,0,-6],ease="linear"},{t=0.417,ease="linear"}]
 
 [clips.cast_w]
 length = 0.4833
 looping = false
-
-[[clips.cast_w.tracks.flame]]
-t = 0.0
-rot = [0.0, 0.0, 0.0]
-ease = "linear"
-
-[[clips.cast_w.tracks.flame]]
-t = 0.1
-rot = [0.0, 0.0, 0.0]
-pos = [0.0, -0.0555, 0.0]
-ease = "linear"
-
-[[clips.cast_w.tracks.flame]]
-t = 0.2
-rot = [0.0, 0.0, 0.0]
-pos = [0.0, -0.084, 0.0]
-ease = "linear"
-
-[[clips.cast_w.tracks.flame]]
-t = 0.4333
-rot = [0.0, 0.0, 0.0]
-pos = [0.0, -0.0916, 0.0]
-ease = "linear"
-
-[[clips.cast_w.tracks.flame]]
-t = 0.4667
-rot = [0.0, 0.0, 0.0]
-pos = [0.0, -0.0642, 0.0]
-ease = "linear"
-
-[[clips.cast_w.tracks.flame]]
-t = 0.4833
-rot = [0.0, 0.0, 0.0]
-pos = [0.0, -0.0318, 0.0]
-ease = "linear"
-
-[[clips.cast_w.tracks.hips]]
-t = 0.0
-rot = [0.0, 0.0, 0.0]
-ease = "linear"
-
-[[clips.cast_w.tracks.hips]]
-t = 0.1667
-rot = [0.0, 0.0, 4.8]
-ease = "linear"
-
-[[clips.cast_w.tracks.hips]]
-t = 0.4
-rot = [0.0, 0.0, 6.0]
-ease = "linear"
-
-[[clips.cast_w.tracks.hips]]
-t = 0.4667
-rot = [0.0, 0.0, 4.6]
-ease = "linear"
-
-[[clips.cast_w.tracks.hips]]
-t = 0.4833
-rot = [0.0, 0.0, 2.8]
-ease = "linear"
+[clips.cast_w.tracks]
+flame=[{t=0,ease="linear"},{t=0.1,pos=[0,-0.056,0],ease="linear"},{t=0.2,pos=[0,-0.084,0],ease="linear"},{t=0.433,pos=[0,-0.092,0],ease="linear"},{t=0.467,pos=[0,-0.064,0],ease="linear"},{t=0.483,pos=[0,-0.032,0],ease="linear"}]
+hips=[{t=0,ease="linear"},{t=0.167,rot=[0,0,4.8],ease="linear"},{t=0.4,rot=[0,0,6],ease="linear"},{t=0.483,rot=[0,0,2.8],ease="linear"}]
 
 [clips.hurt]
 length = 0.3
 looping = false
-
-[[clips.hurt.tracks.hips]]
-t = 0.0
-rot = [0.0, 0.0, 0.0]
-ease = "linear"
-
-[[clips.hurt.tracks.hips]]
-t = 0.0333
-rot = [0.0, 0.0, 6.4]
-pos = [0.0, 0.0146, 0.0]
-ease = "linear"
-
-[[clips.hurt.tracks.hips]]
-t = 0.0667
-rot = [0.0, 0.0, 6.8]
-pos = [0.0, 0.0157, 0.0]
-ease = "linear"
-
-[[clips.hurt.tracks.hips]]
-t = 0.1333
-rot = [0.0, 0.0, -3.0]
-pos = [0.0, 0.0014, 0.0]
-ease = "linear"
-
-[[clips.hurt.tracks.hips]]
-t = 0.3
-rot = [0.0, 0.0, 0.0]
-ease = "linear"
+[clips.hurt.tracks]
+hips=[{t=0,ease="linear"},{t=0.033,rot=[0,0,6.4],pos=[0,0.015,0],ease="linear"},{t=0.067,rot=[0,0,6.8],pos=[0,0.016,0],ease="linear"},{t=0.133,rot=[0,0,-3],pos=[0,0.001,0],ease="linear"},{t=0.3,ease="linear"}]
 
 [clips.idle]
 length = 0.8
 looping = true
-
-[[clips.idle.tracks.flame]]
-t = 0.0
-rot = [5.7, 0.0, 0.0]
-ease = "linear"
-
-[[clips.idle.tracks.flame]]
-t = 0.0333
-rot = [6.0, -7.8, -3.5]
-pos = [0.0, 0.026, 0.0]
-ease = "linear"
-
-[[clips.idle.tracks.flame]]
-t = 0.0667
-rot = [5.9, -15.0, -6.1]
-pos = [0.0, 0.026, 0.0]
-ease = "linear"
-
-[[clips.idle.tracks.flame]]
-t = 0.1333
-rot = [4.5, -26.0, -6.1]
-pos = [0.0, -0.026, 0.0]
-ease = "linear"
-
-[[clips.idle.tracks.flame]]
-t = 0.1667
-rot = [3.3, -29.0, -3.5]
-pos = [0.0, -0.026, 0.0]
-ease = "linear"
-
-[[clips.idle.tracks.flame]]
-t = 0.2333
-rot = [0.3, -29.0, 3.5]
-pos = [0.0, 0.026, 0.0]
-ease = "linear"
-
-[[clips.idle.tracks.flame]]
-t = 0.2667
-rot = [-1.2, -26.0, 6.1]
-pos = [0.0, 0.026, 0.0]
-ease = "linear"
-
-[[clips.idle.tracks.flame]]
-t = 0.3333
-rot = [-4.0, -15.0, 6.1]
-pos = [0.0, -0.026, 0.0]
-ease = "linear"
-
-[[clips.idle.tracks.flame]]
-t = 0.3667
-rot = [-5.0, -7.8, 3.5]
-pos = [0.0, -0.026, 0.0]
-ease = "linear"
-
-[[clips.idle.tracks.flame]]
-t = 0.4333
-rot = [-6.0, 7.8, -3.5]
-pos = [0.0, 0.026, 0.0]
-ease = "linear"
-
-[[clips.idle.tracks.flame]]
-t = 0.4667
-rot = [-5.9, 15.0, -6.1]
-pos = [0.0, 0.026, 0.0]
-ease = "linear"
-
-[[clips.idle.tracks.flame]]
-t = 0.5
-rot = [-5.3, 21.2, -7.0]
-ease = "linear"
-
-[[clips.idle.tracks.flame]]
-t = 0.5333
-rot = [-4.5, 26.0, -6.1]
-pos = [0.0, -0.026, 0.0]
-ease = "linear"
-
-[[clips.idle.tracks.flame]]
-t = 0.5667
-rot = [-3.3, 29.0, -3.5]
-pos = [0.0, -0.026, 0.0]
-ease = "linear"
-
-[[clips.idle.tracks.flame]]
-t = 0.6
-rot = [-1.9, 30.0, 0.0]
-ease = "linear"
-
-[[clips.idle.tracks.flame]]
-t = 0.6333
-rot = [-0.3, 29.0, 3.5]
-pos = [0.0, 0.026, 0.0]
-ease = "linear"
-
-[[clips.idle.tracks.flame]]
-t = 0.6667
-rot = [1.2, 26.0, 6.1]
-pos = [0.0, 0.026, 0.0]
-ease = "linear"
-
-[[clips.idle.tracks.flame]]
-t = 0.7
-rot = [2.7, 21.2, 7.0]
-ease = "linear"
-
-[[clips.idle.tracks.flame]]
-t = 0.7333
-rot = [4.0, 15.0, 6.1]
-pos = [0.0, -0.026, 0.0]
-ease = "linear"
-
-[[clips.idle.tracks.flame]]
-t = 0.7667
-rot = [5.0, 7.8, 3.5]
-pos = [0.0, -0.026, 0.0]
-ease = "linear"
-
-[[clips.idle.events]]
-t = 0.0
-name = "b1_b8c2d6f7c791"
+events = [{t = 0.0, name = "b1_b8c2d6f7c791"}]
+[clips.idle.tracks]
+flame=[{t=0,rot=[5.7,0,0],ease="linear"},{t=0.033,rot=[6,-7.8,-3.5],pos=[0,0.026,0],ease="linear"},{t=0.067,rot=[5.9,-15,-6.1],pos=[0,0.026,0],ease="linear"},{t=0.133,rot=[4.5,-26,-6.1],pos=[0,-0.026,0],ease="linear"},{t=0.167,rot=[3.3,-29,-3.5],pos=[0,-0.026,0],ease="linear"},{t=0.233,rot=[0.3,-29,3.5],pos=[0,0.026,0],ease="linear"},{t=0.267,rot=[-1.2,-26,6.1],pos=[0,0.026,0],ease="linear"},{t=0.333,rot=[-4,-15,6.1],pos=[0,-0.026,0],ease="linear"},{t=0.367,rot=[-5,-7.8,3.5],pos=[0,-0.026,0],ease="linear"},{t=0.433,rot=[-6,7.8,-3.5],pos=[0,0.026,0],ease="linear"},{t=0.467,rot=[-5.9,15,-6.1],pos=[0,0.026,0],ease="linear"},{t=0.533,rot=[-4.5,26,-6.1],pos=[0,-0.026,0],ease="linear"},{t=0.567,rot=[-3.3,29,-3.5],pos=[0,-0.026,0],ease="linear"},{t=0.633,rot=[-0.3,29,3.5],pos=[0,0.026,0],ease="linear"},{t=0.667,rot=[1.2,26,6.1],pos=[0,0.026,0],ease="linear"},{t=0.733,rot=[4,15,6.1],pos=[0,-0.026,0],ease="linear"},{t=0.767,rot=[5,7.8,3.5],pos=[0,-0.026,0],ease="linear"}]
 
 [clips.ko]
 length = 0.8
 looping = false
-
-[[clips.ko.tracks.flame]]
-t = 0.0
-rot = [0.0, 0.0, 0.0]
-ease = "linear"
-
-[[clips.ko.tracks.flame]]
-t = 0.0333
-rot = [0.0, 0.0, 0.0]
-pos = [0.0, 0.0424, 0.0]
-ease = "linear"
-
-[[clips.ko.tracks.flame]]
-t = 0.0667
-rot = [0.0, 0.0, 0.0]
-pos = [0.0, 0.0663, 0.0]
-ease = "linear"
-
-[[clips.ko.tracks.flame]]
-t = 0.1333
-rot = [0.0, 0.0, 0.0]
-pos = [0.0, 0.0799, 0.0]
-ease = "linear"
-
-[[clips.ko.tracks.flame]]
-t = 0.2
-rot = [0.0, 0.0, 0.0]
-pos = [0.0, 0.0681, 0.0]
-ease = "linear"
-
-[[clips.ko.tracks.flame]]
-t = 0.2667
-rot = [0.0, 0.0, 0.0]
-pos = [0.0, 0.0155, 0.0]
-ease = "linear"
-
-[[clips.ko.tracks.flame]]
-t = 0.3333
-rot = [0.0, 0.0, 0.0]
-pos = [0.0, -0.0793, 0.0]
-ease = "linear"
-
-[[clips.ko.tracks.flame]]
-t = 0.3667
-rot = [0.0, 0.0, 0.0]
-pos = [0.0, -0.1426, 0.0]
-ease = "linear"
-
-[[clips.ko.tracks.flame]]
-t = 0.4333
-rot = [0.0, 0.0, 0.0]
-pos = [0.0, -0.3006, 0.0]
-ease = "linear"
-
-[[clips.ko.tracks.flame]]
-t = 0.5
-rot = [0.0, 0.0, 0.0]
-pos = [0.0, -0.5007, 0.0]
-ease = "linear"
-
-[[clips.ko.tracks.flame]]
-t = 0.5333
-rot = [0.0, 0.0, 0.0]
-pos = [0.0, -0.6166, 0.0]
-ease = "linear"
-
-[[clips.ko.tracks.flame]]
-t = 0.6
-rot = [0.0, 0.0, 0.0]
-pos = [0.0, -0.88, 0.0]
-ease = "linear"
-
-[[clips.ko.tracks.flame]]
-t = 0.8
-rot = [0.0, 0.0, 0.0]
-pos = [0.0, -0.96, 0.0]
-ease = "linear"
-
-[[clips.ko.tracks.hips]]
-t = 0.0
-rot = [0.0, 0.0, 0.0]
-ease = "linear"
-
-[[clips.ko.tracks.hips]]
-t = 0.8
-rot = [6.0, 0.0, 0.0]
-ease = "linear"
+[clips.ko.tracks]
+flame=[{t=0,ease="linear"},{t=0.033,pos=[0,0.042,0],ease="linear"},{t=0.067,pos=[0,0.066,0],ease="linear"},{t=0.133,pos=[0,0.08,0],ease="linear"},{t=0.2,pos=[0,0.068,0],ease="linear"},{t=0.267,pos=[0,0.015,0],ease="linear"},{t=0.333,pos=[0,-0.079,0],ease="linear"},{t=0.367,pos=[0,-0.143,0],ease="linear"},{t=0.433,pos=[0,-0.301,0],ease="linear"},{t=0.5,pos=[0,-0.501,0],ease="linear"},{t=0.533,pos=[0,-0.617,0],ease="linear"},{t=0.6,pos=[0,-0.88,0],ease="linear"},{t=0.8,pos=[0,-0.96,0],ease="linear"}]
+hips=[{t=0,ease="linear"},{t=0.8,rot=[6,0,0],ease="linear"}]

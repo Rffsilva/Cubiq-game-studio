@@ -1,3 +1,4 @@
+
 [[parts]]
 name = "p0"
 model = "fx_dot"
@@ -31,123 +32,9 @@ offset = [0.0, 0.0, 0.0]
 [clips.loop]
 length = 0.6
 looping = true
-
-[[clips.loop.tracks.p0]]
-t = 0.0
-rot = [0.0, 0.0, 0.0]
-pos = [0.0, 0.0, 0.06]
-ease = "linear"
-
-[[clips.loop.tracks.p0]]
-t = 0.2
-rot = [0.0, 240.0, 0.0]
-pos = [0.0521, 0.0, -0.0298]
-ease = "linear"
-
-[[clips.loop.tracks.p0]]
-t = 0.4
-rot = [0.0, 480.0, 0.0]
-pos = [-0.0517, 0.0, -0.0305]
-ease = "linear"
-
-[[clips.loop.tracks.p0]]
-t = 0.6
-rot = [0.0, 720.0, 0.0]
-pos = [-0.0008, 0.0, 0.06]
-ease = "linear"
-
-[[clips.loop.tracks.p1]]
-t = 0.0
-rot = [0.0, 0.0, 0.0]
-pos = [0.0505, 0.0, 0.0324]
-ease = "linear"
-
-[[clips.loop.tracks.p1]]
-t = 0.2
-rot = [0.0, 120.0, 0.0]
-pos = [0.0031, 0.0, -0.0599]
-ease = "linear"
-
-[[clips.loop.tracks.p1]]
-t = 0.4
-rot = [0.0, 240.0, 0.0]
-pos = [-0.0536, 0.0, 0.027]
-ease = "linear"
-
-[[clips.loop.tracks.p1]]
-t = 0.6
-rot = [0.0, 360.0, 0.0]
-pos = [0.0501, 0.0, 0.0331]
-ease = "linear"
-
-[[clips.loop.tracks.p2]]
-t = 0.0
-rot = [0.0, 0.0, 0.0]
-pos = [0.0546, 0.0, -0.025]
-ease = "linear"
-
-[[clips.loop.tracks.p2]]
-t = 0.2
-rot = [0.0, 240.0, 0.0]
-pos = [-0.0487, 0.0, -0.035]
-ease = "linear"
-
-[[clips.loop.tracks.p2]]
-t = 0.4
-rot = [0.0, 480.0, 0.0]
-pos = [-0.0062, 0.0, 0.0597]
-ease = "linear"
-
-[[clips.loop.tracks.p2]]
-t = 0.6
-rot = [0.0, 720.0, 0.0]
-pos = [0.0549, 0.0, -0.0242]
-ease = "linear"
-
-[[clips.loop.tracks.p3]]
-t = 0.0
-rot = [0.0, 0.0, 0.0]
-pos = [0.0085, 0.0, -0.0594]
-ease = "linear"
-
-[[clips.loop.tracks.p3]]
-t = 0.2
-rot = [0.0, 120.0, 0.0]
-pos = [-0.0558, 0.0, 0.0221]
-ease = "linear"
-
-[[clips.loop.tracks.p3]]
-t = 0.4
-rot = [0.0, 240.0, 0.0]
-pos = [0.0469, 0.0, 0.0374]
-ease = "linear"
-
-[[clips.loop.tracks.p3]]
-t = 0.6
-rot = [0.0, 360.0, 0.0]
-pos = [0.0092, 0.0, -0.0593]
-ease = "linear"
-
-[[clips.loop.tracks.p4]]
-t = 0.0
-rot = [0.0, 0.0, 0.0]
-pos = [-0.0454, 0.0, -0.0392]
-ease = "linear"
-
-[[clips.loop.tracks.p4]]
-t = 0.2
-rot = [0.0, 240.0, 0.0]
-pos = [-0.0115, 0.0, 0.0589]
-ease = "linear"
-
-[[clips.loop.tracks.p4]]
-t = 0.4
-rot = [0.0, 480.0, 0.0]
-pos = [0.0568, 0.0, -0.0192]
-ease = "linear"
-
-[[clips.loop.tracks.p4]]
-t = 0.6
-rot = [0.0, 720.0, 0.0]
-pos = [-0.0449, 0.0, -0.0398]
-ease = "linear"
+[clips.loop.tracks]
+p0=[{t=0,pos=[0,0,0.06],ease="linear"},{t=0.2,rot=[0,240,0],pos=[0.052,0,-0.03],ease="linear"},{t=0.4,rot=[0,480,0],pos=[-0.052,0,-0.03],ease="linear"},{t=0.6,rot=[0,720,0],pos=[-0.001,0,0.06],ease="linear"}]
+p1=[{t=0,pos=[0.051,0,0.032],ease="linear"},{t=0.2,rot=[0,120,0],pos=[0.003,0,-0.06],ease="linear"},{t=0.4,rot=[0,240,0],pos=[-0.054,0,0.027],ease="linear"},{t=0.6,rot=[0,360,0],pos=[0.05,0,0.033],ease="linear"}]
+p2=[{t=0,pos=[0.055,0,-0.025],ease="linear"},{t=0.2,rot=[0,240,0],pos=[-0.049,0,-0.035],ease="linear"},{t=0.4,rot=[0,480,0],pos=[-0.006,0,0.06],ease="linear"},{t=0.6,rot=[0,720,0],pos=[0.055,0,-0.024],ease="linear"}]
+p3=[{t=0,pos=[0.009,0,-0.059],ease="linear"},{t=0.2,rot=[0,120,0],pos=[-0.056,0,0.022],ease="linear"},{t=0.4,rot=[0,240,0],pos=[0.047,0,0.037],ease="linear"},{t=0.6,rot=[0,360,0],pos=[0.009,0,-0.059],ease="linear"}]
+p4=[{t=0,pos=[-0.045,0,-0.039],ease="linear"},{t=0.2,rot=[0,240,0],pos=[-0.011,0,0.059],ease="linear"},{t=0.4,rot=[0,480,0],pos=[0.057,0,-0.019],ease="linear"},{t=0.6,rot=[0,720,0],pos=[-0.045,0,-0.04],ease="linear"}]

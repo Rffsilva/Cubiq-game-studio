@@ -1,3 +1,4 @@
+
 [[parts]]
 name = "p"
 model = "fx_dot"
@@ -7,39 +8,11 @@ offset = [0.0, 0.0, 0.0]
 [clips.loop]
 length = 1.0
 looping = true
-
-[[clips.loop.tracks.p]]
-t = 0.0
-rot = [0.0, 0.0, -3.0]
-ease = "smooth"
-
-[[clips.loop.tracks.p]]
-t = 0.5
-rot = [0.0, 0.0, 3.0]
-pos = [0.0, 0.1, 0.0]
-ease = "smooth"
-
-[[clips.loop.tracks.p]]
-t = 1.0
-rot = [0.0, 0.0, -3.0]
-ease = "linear"
+[clips.loop.tracks]
+p=[{t=0,rot=[0,0,-3]},{t=0.5,rot=[0,0,3],pos=[0,0.1,0]},{t=1,rot=[0,0,-3],ease="linear"}]
 
 [clips.run]
 length = 0.36
 looping = true
-
-[[clips.run.tracks.p]]
-t = 0.0
-rot = [0.0, 0.0, -9.0]
-ease = "smooth"
-
-[[clips.run.tracks.p]]
-t = 0.18
-rot = [0.0, 0.0, 9.0]
-pos = [0.0, 0.09, 0.0]
-ease = "smooth"
-
-[[clips.run.tracks.p]]
-t = 0.36
-rot = [0.0, 0.0, -9.0]
-ease = "linear"
+[clips.run.tracks]
+p=[{t=0,rot=[0,0,-9]},{t=0.18,rot=[0,0,9],pos=[0,0.09,0]},{t=0.36,rot=[0,0,-9],ease="linear"}]

@@ -136,13 +136,15 @@ end
 -- The usual view from above; the maker comes near and low.
 UI.far = {}
 function UI.view(p)
-    local far = UI.far[p] or 13
-    game.set_camera({view = "third", distance = far, height = 0.4, pitch = -52, yaw = -90, hide_within = 0}, p)
+    local Cam = require("camera")
+    Cam.back(p)
+    Cam.far(p, UI.far[p] or 13)
 end
 local function near(p, s)
     local e = game.entity(p)
     if not e then return end
     local a = math.rad(s.turn or 90)
+    require("camera").free(p)
     -- The camera looks a little past the fighter so that it stands right of the window.
     local dir = {x = math.cos(a), z = math.sin(a)}
     local at = {x = e.pos.x - dir.x * 4.4 + dir.z * 1.15, y = e.pos.y + 1.5, z = e.pos.z - dir.z * 4.4 - dir.x * 1.15}

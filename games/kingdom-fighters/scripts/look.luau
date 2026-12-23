@@ -19,9 +19,27 @@ local E = {}                        -- entity -> how it stands
 local have = {}                     -- rig -> its clips; false when there is no such rig
 local LEAD = 4                      -- the blow starts this many ticks60 before the hit
 
+-- Reading a rig's file costs the engine 10 to 60 ms the first time, and all scripts together have 50 in a tick. So a
+-- rig that was not read yet is only written down here; rig_reader reads one a tick, on its own account, and Look.read
+-- then dresses whoever waits. look_rigs (made by lib/slim.py) says which rigs there are and their clips.
+local RIGS = require("look_rigs")
+local read, wanted, probe = {}, {}, nil
+local function clips_of(name)
+    if have[name] == nil then
+        local set = {}
+        for c in string.gmatch(RIGS[name] or "", "%S+") do set[c] = true end
+        have[name] = set
+    end
+    return have[name]
+end
 local function rig_on(id, name)
     if have[name] == false then return false end
-    local ok = pcall(game.rig, id, name)
+    if RIGS[name] then
+        if read[name] then return (pcall(game.rig, id, name)) end
+        if not table.find(wanted, name) then table.insert(wanted, name) end
+        return true, true
+    end
+    local ok = pcall(game.rig, id, name)        -- one of the engine's own
     if not ok then have[name] = false return false end
     if not have[name] then
         -- The engine names the clips of a rig only when asked for one it does not have.
@@ -36,14 +54,42 @@ end
 -- The first of the names that is a rig: the one it got.
 function Look.rig(id, ...)
     for _, name in {...} do
-        if rig_on(id, name) then
+        local ok, waits = rig_on(id, name)
+        if ok then
             local e = E[id] or {id = id}
-            e.rig, e.clips, e.now = name, have[name], nil
+            e.rig, e.clips, e.now, e.waits = name, clips_of(name), nil, waits and name or nil
             E[id] = e
             return name
         end
     end
     return nil
+end
+-- Rigs a place will need: read while the way there is still dark.
+function Look.want(...)
+    for _, name in {...} do
+        if RIGS[name] and not read[name] and not table.find(wanted, name) then table.insert(wanted, name) end
+    end
+end
+function Look.wanted() return wanted[1] end
+-- rig_reader's: read the next one, then everybody who waits for it is dressed again.
+function Look.read()
+    local name = table.remove(wanted, 1)
+    if not name then return end
+    read[name] = true
+    if not probe or not game.entity(probe) then probe = game.spawn{kind = "probe", pos = {x = 0, y = -60, z = 0}} end
+    pcall(game.rig, probe, name)
+end
+local function dress_waiting()
+    for id, e in E do
+        if e.waits and read[e.waits] and game.time_left() > 12 then
+            e.waits = nil
+            if not game.entity(id) then E[id] = nil continue end
+            pcall(game.rig, id, e.rig)
+            e.now = "?"
+            if e.again then e.again() elseif H and H.again then H.again(e) end
+            if not e.act then Look.rest(id) end
+        end
+    end
 end
 function Look.of(id) return E[id] end
 function Look.has(id, clip) local e = E[id] return e ~= nil and e.clips ~= nil and e.clips[clip] == true end
@@ -74,24 +120,9 @@ function Look.weapon(id, w)
 end
 
 -- Dressing -------------------------------------------------------------------------------------------------
--- In a world's first second the engine reads a rig's file again at every call. People wait for that to be over; and
--- folk, who come in dozens when a place opens, are dressed a few each tick.
-local waiting, ready, probes = {}, false, 0
-local function warm(id)
-    if ready then return true end
-    probes += 1
-    local a = game.time_left()
-    local ok = pcall(game.rig, id, "hero") and pcall(game.attach, id, "hat", "hr_b_nub")
-    ready = not ok or a - game.time_left() < 3 or probes > 150
-    if ready then pcall(game.detach, id, "hat") end
-    return ready
-end
+-- Folk, who come in dozens when a place opens, are dressed a few each tick.
+local waiting = {}
 function Look.hero(id, char)
-    if not ready and not warm(id) then
-        for _, w in waiting do if w.id == id then w.char = char return end end
-        table.insert(waiting, {id = id, char = char})
-        return
-    end
     local ok = H and H.hero and H.hero(id, char)
     if not ok then Look.rig(id, "human") end
     local e = E[id]
@@ -138,6 +169,12 @@ function Look.foe(id, race, unit, variant, scale)
     if not e then return end
     e.kind, e.race, e.unit, e.mod = "foe", race, unit, mod
     Look.scale(id, type(own) == "number" and own or size)
+    e.again = e.waits and function()
+        local w = e.weapon
+        e.again = nil
+        Look.foe(id, race, unit, variant, scale)
+        if w then e.weapon = nil Look.weapon(id, w) end
+    end or nil
 end
 function Look.forget(id) E[id] = nil end
 
@@ -288,13 +325,12 @@ local beat = 0
 function Look.tick()
     local t = game.time()
     beat += 1
-    for _ = 1, #waiting > 0 and (ready or beat % 4 == 0) and math.min(3, #waiting) or 0 do
-        local w = waiting[1]
+    for _ = 1, math.min(3, #waiting) do
         if game.time_left() < 15 then break end
-        if game.entity(w.id) and not warm(w.id) then break end
-        table.remove(waiting, 1)
-        if game.entity(w.id) then if w.char then Look.hero(w.id, w.char) else npc(w.id, w.name) end end
+        local w = table.remove(waiting, 1)
+        if game.entity(w.id) then npc(w.id, w.name) end
     end
+    dress_waiting()
     for id, e in E do
         if e.scale and e.scale ~= 1 and (beat + id) % 20 == 0 then
             local ok, m = pcall(game.movement, id)

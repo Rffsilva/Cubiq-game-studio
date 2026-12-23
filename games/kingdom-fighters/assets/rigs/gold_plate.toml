@@ -1,3 +1,4 @@
+
 [[parts]]
 name = "hips"
 model = "gold_plate--hips"
@@ -14,80 +15,16 @@ offset = [0.0, 0.4125624969601631, 0.0]
 [clips.hurt]
 length = 0.3
 looping = false
-
-[[clips.hurt.tracks.hips]]
-t = 0.0
-rot = [0.0, 0.0, 0.0]
-ease = "linear"
-
-[[clips.hurt.tracks.hips]]
-t = 0.0333
-rot = [0.0, 0.0, 6.4]
-pos = [0.0, 0.0146, 0.0]
-ease = "linear"
-
-[[clips.hurt.tracks.hips]]
-t = 0.0667
-rot = [0.0, 0.0, 6.8]
-pos = [0.0, 0.0157, 0.0]
-ease = "linear"
-
-[[clips.hurt.tracks.hips]]
-t = 0.1333
-rot = [0.0, 0.0, -3.0]
-pos = [0.0, 0.0014, 0.0]
-ease = "linear"
-
-[[clips.hurt.tracks.hips]]
-t = 0.3
-rot = [0.0, 0.0, 0.0]
-ease = "linear"
+[clips.hurt.tracks]
+hips=[{t=0,ease="linear"},{t=0.033,rot=[0,0,6.4],pos=[0,0.015,0],ease="linear"},{t=0.067,rot=[0,0,6.8],pos=[0,0.016,0],ease="linear"},{t=0.133,rot=[0,0,-3],pos=[0,0.001,0],ease="linear"},{t=0.3,ease="linear"}]
 
 [clips.idle]
 length = 1.0
 looping = true
-
-[clips.idle.tracks]
-
-[[clips.idle.events]]
-t = 0.0
-name = "b1_501fe11255a7"
+events = [{t = 0.0, name = "b1_501fe11255a7"}]
 
 [clips.ko]
 length = 0.7
 looping = false
-
-[[clips.ko.tracks.hips]]
-t = 0.0
-rot = [0.0, 0.0, 0.0]
-ease = "linear"
-
-[[clips.ko.tracks.hips]]
-t = 0.1
-rot = [0.6, 0.0, 0.0]
-pos = [0.0, -0.016, 0.0]
-ease = "linear"
-
-[[clips.ko.tracks.hips]]
-t = 0.2333
-rot = [3.0, 0.0, 0.0]
-pos = [0.0, -0.0871, 0.0]
-ease = "linear"
-
-[[clips.ko.tracks.hips]]
-t = 0.3667
-rot = [7.5, 0.0, 0.0]
-pos = [0.0, -0.2151, 0.0]
-ease = "linear"
-
-[[clips.ko.tracks.hips]]
-t = 0.5
-rot = [14.0, 0.0, 0.0]
-pos = [0.0, -0.4, 0.0]
-ease = "linear"
-
-[[clips.ko.tracks.hips]]
-t = 0.7
-rot = [18.0, 0.0, 0.0]
-pos = [0.0, -0.496, 0.0]
-ease = "linear"
+[clips.ko.tracks]
+hips=[{t=0,ease="linear"},{t=0.1,rot=[0.6,0,0],pos=[0,-0.016,0],ease="linear"},{t=0.233,rot=[3,0,0],pos=[0,-0.087,0],ease="linear"},{t=0.367,rot=[7.5,0,0],pos=[0,-0.215,0],ease="linear"},{t=0.5,rot=[14,0,0],pos=[0,-0.4,0],ease="linear"},{t=0.7,rot=[18,0,0],pos=[0,-0.496,0],ease="linear"}]

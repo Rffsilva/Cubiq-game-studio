@@ -1,3 +1,4 @@
+
 [[parts]]
 name = "f"
 model = "fx_z_clock"
@@ -19,53 +20,6 @@ offset = [0.25, 0.12, 0.0]
 [clips.loop]
 length = 4.0
 looping = true
-
-[[clips.loop.tracks.a]]
-t = 0.0
-rot = [0.0, 0.0, 0.0]
-ease = "linear"
-
-[[clips.loop.tracks.a]]
-t = 1.0
-rot = [0.0, 90.0, 0.0]
-ease = "linear"
-
-[[clips.loop.tracks.a]]
-t = 2.0
-rot = [0.0, 180.0, 0.0]
-ease = "linear"
-
-[[clips.loop.tracks.a]]
-t = 3.0
-rot = [0.0, 270.0, 0.0]
-ease = "linear"
-
-[[clips.loop.tracks.a]]
-t = 4.0
-rot = [0.0, 360.0, 0.0]
-ease = "linear"
-
-[[clips.loop.tracks.b]]
-t = 0.0
-rot = [0.0, 0.0, 0.0]
-ease = "linear"
-
-[[clips.loop.tracks.b]]
-t = 1.0
-rot = [0.0, 22.5, 0.0]
-ease = "linear"
-
-[[clips.loop.tracks.b]]
-t = 2.0
-rot = [0.0, 45.0, 0.0]
-ease = "linear"
-
-[[clips.loop.tracks.b]]
-t = 3.0
-rot = [0.0, 67.5, 0.0]
-ease = "linear"
-
-[[clips.loop.tracks.b]]
-t = 4.0
-rot = [0.0, 90.0, 0.0]
-ease = "linear"
+[clips.loop.tracks]
+a=[{t=0,ease="linear"},{t=2,rot=[0,180,0],ease="linear"},{t=4,rot=[0,360,0],ease="linear"}]
+b=[{t=0,ease="linear"},{t=4,rot=[0,90,0],ease="linear"}]

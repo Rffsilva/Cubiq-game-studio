@@ -1,3 +1,4 @@
+
 [[parts]]
 name = "p0"
 model = "fx_star"
@@ -19,84 +20,7 @@ offset = [-0.17, 0.0, -0.2944]
 [clips.loop]
 length = 1.2
 looping = true
-
-[[clips.loop.tracks.p0]]
-t = 0.0
-rot = [0.0, 0.0, 0.0]
-ease = "linear"
-
-[[clips.loop.tracks.p0]]
-t = 0.3
-rot = [0.0, 90.0, 0.0]
-pos = [0.0, 0.04, 0.0]
-ease = "linear"
-
-[[clips.loop.tracks.p0]]
-t = 0.6
-rot = [0.0, 180.0, 0.0]
-ease = "linear"
-
-[[clips.loop.tracks.p0]]
-t = 0.9
-rot = [0.0, 270.0, 0.0]
-pos = [0.0, 0.04, 0.0]
-ease = "linear"
-
-[[clips.loop.tracks.p0]]
-t = 1.2
-rot = [0.0, 360.0, 0.0]
-ease = "linear"
-
-[[clips.loop.tracks.p1]]
-t = 0.0
-rot = [0.0, 0.0, 0.0]
-ease = "linear"
-
-[[clips.loop.tracks.p1]]
-t = 0.3
-rot = [0.0, 90.0, 0.0]
-pos = [0.0, 0.04, 0.0]
-ease = "linear"
-
-[[clips.loop.tracks.p1]]
-t = 0.6
-rot = [0.0, 180.0, 0.0]
-ease = "linear"
-
-[[clips.loop.tracks.p1]]
-t = 0.9
-rot = [0.0, 270.0, 0.0]
-pos = [0.0, 0.04, 0.0]
-ease = "linear"
-
-[[clips.loop.tracks.p1]]
-t = 1.2
-rot = [0.0, 360.0, 0.0]
-ease = "linear"
-
-[[clips.loop.tracks.p2]]
-t = 0.0
-rot = [0.0, 0.0, 0.0]
-ease = "linear"
-
-[[clips.loop.tracks.p2]]
-t = 0.3
-rot = [0.0, 90.0, 0.0]
-pos = [0.0, 0.04, 0.0]
-ease = "linear"
-
-[[clips.loop.tracks.p2]]
-t = 0.6
-rot = [0.0, 180.0, 0.0]
-ease = "linear"
-
-[[clips.loop.tracks.p2]]
-t = 0.9
-rot = [0.0, 270.0, 0.0]
-pos = [0.0, 0.04, 0.0]
-ease = "linear"
-
-[[clips.loop.tracks.p2]]
-t = 1.2
-rot = [0.0, 360.0, 0.0]
-ease = "linear"
+[clips.loop.tracks]
+p0=[{t=0,ease="linear"},{t=0.3,rot=[0,90,0],pos=[0,0.04,0],ease="linear"},{t=0.6,rot=[0,180,0],ease="linear"},{t=0.9,rot=[0,270,0],pos=[0,0.04,0],ease="linear"},{t=1.2,rot=[0,360,0],ease="linear"}]
+p1=[{t=0,ease="linear"},{t=0.3,rot=[0,90,0],pos=[0,0.04,0],ease="linear"},{t=0.6,rot=[0,180,0],ease="linear"},{t=0.9,rot=[0,270,0],pos=[0,0.04,0],ease="linear"},{t=1.2,rot=[0,360,0],ease="linear"}]
+p2=[{t=0,ease="linear"},{t=0.3,rot=[0,90,0],pos=[0,0.04,0],ease="linear"},{t=0.6,rot=[0,180,0],ease="linear"},{t=0.9,rot=[0,270,0],pos=[0,0.04,0],ease="linear"},{t=1.2,rot=[0,360,0],ease="linear"}]

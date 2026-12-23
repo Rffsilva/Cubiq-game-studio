@@ -106,3 +106,9 @@ An empty list or missing resource in the original is `nil`: write `for _, v in x
   Every fighting rig has the clips: idle, walk, run, swing_1, swing_2, swing_3 (light, medium, heavy), cast, cast_big, shoot, throw, block, dodge, leap, spin, slam, roar, stun, ko. An action's clip is stretched to its frames.
 **fx**: `Fx.action(f, act)`, `Fx.hit(h)`, `Fx.shot(s)`, `Fx.zone(s)`, `Fx.telegraph(t)`, `Fx.at(name, pos, dir)`; reads the original's element of each Skill (art/style/effects.tres). At most 256 marks and 16 lights exist: spend them well.
 **sound**: `Snd.cue(name, pos or p)`, `Snd.music(p, track)`, `Snd.place(p, ambience)`.
+
+## Added when the parts came together
+- `camera.luau` owns the view (`Cam.usual / free / back / far`): it climbs over what stands in the way. Nobody else calls `game.set_camera`, except after `Cam.free(p)`.
+- Rigs are read lazily by `rig_reader.luau`, one a tick; `Look.rig` answers at once and the figure is dressed when its rig is read. `Look.want("rig", ...)` asks for rigs before a place opens. `look_rigs.luau` (made by `lib/slim.py`, the last step of `build.py`) lists rigs and clips: run slim.py after baking a rig.
+- A script that overruns 50 ms three times in ten seconds is stopped, and everything runs from `main`: spread work, check `game.time_left()`.
+- `game.clock()` counts milliseconds, `game.time()` seconds.

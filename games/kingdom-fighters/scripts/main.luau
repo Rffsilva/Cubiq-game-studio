@@ -4,7 +4,7 @@ local Party = require("party")
 local Go = require("go")
 local NAMES = {"look", "look_hero", "look_goblin", "look_skeleton", "look_orc", "look_troll", "look_demon", "look_dragonkin", "fx", "sound",
     "fight", "skills_fx", "uniques", "player", "foes", "boss", "sheet", "gear", "loot", "skillbook", "quests", "realm", "trades", "npcs",
-    "castle", "dungeon", "lands", "survivor", "battle", "duel", "training", "tutorial", "hud", "ui"}
+    "camera", "castle", "dungeon", "lands", "survivor", "battle", "duel", "training", "tutorial", "hud", "ui"}
 local SHARED = {"realm"}
 local mods = {}
 for _, name in NAMES do
@@ -36,7 +36,6 @@ all("start")
 game.on("join", function(p, name)
     game.set_keys(KEYS, p)
     game.set_inventory(p, false)
-    game.set_camera({view = "third", distance = 13, height = 0.4, pitch = -52, yaw = -90, hide_within = 0}, p)
     game.set_pointer({free = true, events = true, world_clicks = true}, p)
     if Store.join(p, SHARED) then all("kingdom_changed") end
     all("join", p, name)
