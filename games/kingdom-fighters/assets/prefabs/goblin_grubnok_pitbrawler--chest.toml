@@ -1,0 +1,38 @@
+format = 1
+model = "a9f58fd77a49a974263668f8e12ad281"
+size = [
+    6,
+    8,
+    9,
+]
+solid = 90
+description = "part of the model goblin_grubnok_pitbrawler"
+source = "part of assets/clay/goblin_grubnok_pitbrawler.clay"
+created = "2026-12-23T18:04:11Z"
+materials = [
+    [
+    492,
+    77,
+],
+    [
+    490,
+    6,
+],
+    [
+    498,
+    6,
+],
+    [
+    522,
+    1,
+],
+]
+
+[fine]
+model = "8759ff1154facd57aef38b8b1f965372"
+size = [
+    23,
+    30,
+    35,
+]
+detail = 4

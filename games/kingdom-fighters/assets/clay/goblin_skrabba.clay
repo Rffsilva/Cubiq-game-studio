@@ -1,0 +1,118 @@
+model goblin_skrabba
+style plain shade=0 light=0 edges=0 grain=0
+output voxels
+color hide3 #3a2214 rough=0.75
+color iron2 #3c4048 rough=0.75
+color steel2 #6c7482 rough=0.75
+color edge #d5dbe2 rough=0.75
+color rust #8a5230 rough=0.75
+color gold #dca832 rough=0.75
+color gold2 #96701c rough=0.75
+color wood #6b452a rough=0.75
+color wood2 #472c1a rough=0.75
+color tusk #f3ead0 rough=0.75
+color dark #17161b rough=0.75
+color red #b0242a rough=0.75
+color pink #e0a096 rough=0.75
+color plum #8a4a78 rough=0.75
+color plum2 #5a2e50 rough=0.75
+color porcelain #f4ead8 rough=0.75
+color mud #5b4430 rough=0.75
+color mud2 #3a2a1c rough=0.75
+color spark #ffd070 glow=1 rough=0.5
+color maw #ff3a26 glow=1 rough=0.5
+part hips at=0,1.4336,0 scale=2.5600
+  cyl 0,.12,0 0,-.22,0 r=.30,.50 sides=9 color=plum2
+  cyl 0,-.20,0 0,-.42,0 r=.52,.70 sides=10 color=mud
+  cyl 0,-.36,0 0,-.56,0 r=.72,.84 sides=11 color=mud2
+  ball at=-0.325,-0.422,0.652 size=0.185,0.130,0.185 sides=7 color=gold
+  box at=-0.512,-0.470,0.577 size=0.222,.05,0.171 turn=-36,-29,111 color=steel2
+  box at=-0.598,-0.375,0.339 size=0.175,0.175,0.175 turn=-33,32,31 color=wood
+  cyl at=0.481,-0.172,-0.166 r=0.107 height=0.178 sides=7 turn=-33,33,149 color=rust
+  ball at=-0.279,0.008,0.212 size=0.100 sides=8 color=gold2
+  box at=0.459,-0.439,0.585 size=.05,0.272,.07 turn=-17,-27,148 color=edge
+  ball at=-0.642,-0.402,-0.307 size=0.130,0.091,0.130 sides=7 color=gold
+  box at=-0.419,-0.242,-0.387 size=0.225,.05,0.173 turn=0,19,149 color=steel2
+  box at=0.560,-0.312,-0.294 size=0.145,0.145,0.145 turn=-17,-9,20 color=wood
+  cyl at=-0.498,-0.227,-0.250 r=0.125 height=0.208 sides=7 turn=17,-4,155 color=rust
+  ball at=0.738,-0.439,-0.095 size=0.129 sides=8 color=gold2
+  box at=-0.315,0.000,0.169 size=.05,0.230,.07 turn=31,33,80 color=edge
+  ball at=-0.341,-0.318,0.538 size=0.170,0.119,0.170 sides=7 color=gold
+  box at=0.545,-0.253,-0.199 size=0.242,.05,0.186 turn=-33,-1,165 color=steel2
+  box at=-0.429,-0.146,-0.228 size=0.165,0.165,0.165 turn=9,4,5 color=wood
+  cyl at=0.591,-0.315,-0.233 r=0.109 height=0.181 sides=7 turn=23,-33,55 color=rust
+  ball at=0.083,-0.433,-0.734 size=0.116 sides=8 color=gold2
+  box at=0.308,-0.291,0.531 size=.05,0.266,.07 turn=-23,15,140 color=edge
+  ball at=-0.107,-0.284,0.598 size=0.156,0.109,0.156 sides=7 color=gold
+  box at=0.632,-0.421,0.363 size=0.242,.05,0.186 turn=-39,22,150 color=steel2
+  box at=0.276,-0.353,0.609 size=0.135,0.135,0.135 turn=28,7,156 color=wood
+  cyl at=-0.331,-0.004,-0.146 r=0.113 height=0.189 sides=7 turn=25,39,167 color=rust
+  ball at=-0.347,-0.472,-0.691 size=0.168 sides=8 color=gold2
+  box at=-0.604,-0.446,0.446 size=.05,0.330,.07 turn=-33,-16,17 color=edge
+  ball at=0.593,-0.271,-0.059 size=0.131,0.092,0.131 sides=7 color=gold
+  box at=0.728,-0.421,0.001 size=0.169,.05,0.130 turn=6,38,6 color=steel2
+  ring r=0.176 thick=0.040,0.07 at=0.300,-0.340,0.620 aim=right color=iron2
+  ring r=0.148 thick=0.032,0.063 at=0.300,-0.340,0.620 aim=right color=wood
+  ball at=0.300,-0.340,0.620 size=0.080,0.080,0.119 sides=7 color=iron2
+  box at=0.300,-0.340,0.620 size=0.026,0.320,0.042 turn=0,0,0 color=wood
+  box at=0.300,-0.340,0.620 size=0.026,0.320,0.042 turn=60,0,0 color=wood
+  box at=0.300,-0.340,0.620 size=0.026,0.320,0.042 turn=120,0,0 color=wood
+  ring r=0.194 thick=0.044,0.07 at=-0.550,-0.300,-0.480 aim=right color=iron2
+  ring r=0.163 thick=0.035,0.063 at=-0.550,-0.300,-0.480 aim=right color=wood
+  ball at=-0.550,-0.300,-0.480 size=0.088,0.088,0.119 sides=7 color=iron2
+  box at=-0.550,-0.300,-0.480 size=0.029,0.352,0.042 turn=0,0,0 color=wood
+  box at=-0.550,-0.300,-0.480 size=0.029,0.352,0.042 turn=60,0,0 color=wood
+  box at=-0.550,-0.300,-0.480 size=0.029,0.352,0.042 turn=120,0,0 color=wood
+  ball at=.56,-.32,-0.3 size=.12,.14,.24 sides=8 color=maw
+  box at=.62,-.27,-0.3 size=.04,.05,.20 color=tusk
+  box at=.62,-.38,-0.3 size=.04,.04,.18 color=tusk
+  ball at=.56,-.32,0.3 size=.12,.14,.24 sides=8 color=maw
+  box at=.62,-.27,0.3 size=.04,.05,.20 color=tusk
+  box at=.62,-.38,0.3 size=.04,.04,.18 color=tusk
+part chest on hips at=0,0.07,0
+  cyl at=.01,.17,0 r=0.150,0.190 height=.36 sides=7 round=.03 color=plum
+  ball at=0.050,0.100,0 size=0.300,0.260,0.320 sides=8 color=plum
+  box at=.0,.02,0 size=0.330,.05,0.360 round=.02 color=hide3
+  cyl 0,.28,0 .05,.50,0 r=.10,.08 sides=6 color=plum2
+  ball at=.0,.22,0 size=.50,.50,.80 sides=9 color=plum
+  ball at=.10,.05,0 size=.50,.30,.56 sides=8 color=plum2
+  tube -.02,.44,-.34 .24,.28,-.22 .32,.16,0 .24,.28,.22 -.02,.44,.34 r=.05 sides=6 color=gold
+  cyl 0.240,0.200,-0.240 0.270,0.070,-0.240 r=.055,.04 sides=6 color=gold
+  cyl 0.270,0.170,-0.120 0.300,0.040,-0.120 r=.055,.04 sides=6 color=steel2
+  cyl 0.300,0.140,0.000 0.330,0.010,0.000 r=.055,.04 sides=6 color=gold
+  cyl 0.270,0.170,0.120 0.300,0.040,0.120 r=.055,.04 sides=6 color=steel2
+  cyl 0.240,0.200,0.240 0.270,0.070,0.240 r=.055,.04 sides=6 color=gold
+part head on chest at=0.06,0.44,0
+  ball at=.0,.24,0 size=.40,.50,.44 sides=10 color=porcelain
+  hull .06,.36,.18 .06,.46,.20 -.02,.40,.20 -.04,.62,.52 pair color=porcelain
+  ball at=.175,.27,.09 size=.05,.05,.11 pair color=dark
+  ball at=.19,.268,.09 size=.045,.035,.05 pair color=spark
+  box at=.18,.33,.10 size=.05,.02,.13 turn=0,-12,0 pair color=gold2
+  hull .19,.27,-.02 .19,.27,.02 .19,.17,-.035 .19,.17,.035 .24,.18,0 color=porcelain
+  tube .165,.13,-.10 .195,.10,0 .165,.13,.10 r=.018 sides=5 color=red
+  ball at=.17,.17,.13 size=.03,.06,.07 pair color=pink
+  tube .13,.46,-.05 .19,.36,-.07 .18,.28,-.15 .17,.18,-.12 .12,.08,-.14 r=.014 sides=4 color=gold
+  cyl at=-0.010,0.460,0.000 r=0.200,0.220 height=0.09 sides=10 color=gold
+  cyl 0.190,0.480,0.000 0.245,0.700,0.000 r=0.045,0.005 sides=5 color=gold
+  cyl 0.131,0.480,0.141 0.159,0.634,0.169 r=0.045,0.005 sides=5 color=gold
+  cyl -0.010,0.480,0.200 -0.010,0.700,0.255 r=0.045,0.005 sides=5 color=gold
+  cyl -0.151,0.480,0.141 -0.179,0.634,0.169 r=0.045,0.005 sides=5 color=gold
+  cyl -0.210,0.480,0.000 -0.265,0.700,0.000 r=0.045,0.005 sides=5 color=gold
+  cyl -0.151,0.480,-0.141 -0.179,0.634,-0.169 r=0.045,0.005 sides=5 color=gold
+  cyl -0.010,0.480,-0.200 -0.010,0.700,-0.255 r=0.045,0.005 sides=5 color=gold
+  cyl 0.131,0.480,-0.141 0.159,0.634,-0.169 r=0.045,0.005 sides=5 color=gold
+  ball at=.0,.72,0 size=.05 sides=5 color=red
+  ball at=-.12,.20,0 size=.34,.50,.52 sides=8 color=plum2
+part arm on chest at=0,0.34,0.46 pair
+  ball at=0,.02,.02 size=.40,.36,.38 sides=8 color=rust
+  ball at=0,.12,.10 size=.36,.24,.34 sides=7 color=steel2
+  tube 0,0,0 0,-.36,0 r=.13,.11 sides=7 color=plum2
+part elbow on arm at=0,-0.36,0
+  ball size=.26 sides=7 color=wood2
+  tube 0,0,0 0,-.36,0 r=.11,.15 sides=7 color=rust
+  ring r=.15 thick=.05 at=0,-.28,0 color=gold
+part hand on elbow at=0,-0.36,0
+  hull -.10,.04,-.16 -.10,.04,.16 .08,.04,-.16 .08,.04,.16 -.12,-.20,-.22 -.12,-.20,.22 .06,-.20,-.20 .06,-.20,.20 color=gold2
+  ball at=.07,-.10,0 size=.10,.12,.16 sides=6 color=red
+  tube -.03,-.17,-.18+.12*i .05,-.36,-.18+.12*i .16,-.50,-.18+.12*i r=.065,.055,.012 sides=6 copies=4 color=gold
+  tube .0,-.04,-.18 .16,-.10,-.26 .26,-.22,-.22 r=.06,.05,.012 sides=6 color=gold

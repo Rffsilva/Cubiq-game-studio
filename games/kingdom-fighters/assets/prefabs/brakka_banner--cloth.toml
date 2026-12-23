@@ -1,0 +1,38 @@
+format = 1
+model = "ba227e7b42dd0ccab52d4be097045140"
+size = [
+    7,
+    26,
+    22,
+]
+solid = 793
+description = "part of the model brakka_banner"
+source = "part of assets/clay/brakka_banner.clay"
+created = "2026-12-23T18:06:34Z"
+materials = [
+    [
+    521,
+    740,
+],
+    [
+    516,
+    45,
+],
+    [
+    513,
+    7,
+],
+    [
+    520,
+    1,
+],
+]
+
+[fine]
+model = "fbefb468abf3592538329392afc526bb"
+size = [
+    25,
+    104,
+    86,
+]
+detail = 4

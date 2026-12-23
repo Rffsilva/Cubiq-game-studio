@@ -1,0 +1,86 @@
+model demon_vex_silkblade "Vex Silkblade, the Pact-Breaker"
+style plain shade=0 light=0 grain=0 edges=0 facets=0
+output voxels
+color coal_d #1e1923 rough=0.75
+color cream #f5ebd7 rough=0.75
+color gold #e1af32 rough=0.4 metal=1
+color green #5af04b rough=0.5 glow=1
+color horn #28232d rough=0.75
+color icefire #78d7ff rough=0.5 glow=1
+color plum #3c2d4b rough=0.75
+color plum_l #695087 rough=0.75
+color red_d #6e191e rough=0.75
+color wine #8c1e28 rough=0.75
+
+def spike x=0 y=0 z=0 dx=0 dy=0.2 dz=0 r=0.04 c=bone n=5
+  tube x,y,z x+dx,y+dy,z+dz r=r,0.004 sides=n color=c
+end
+def shard x=0 y=0 z=0 dx=0 dy=0.3 dz=0 r=0.05 c=ice
+  tube x,y,z x+dx*0.6,y+dy*0.6,z+dz*0.6 x+dx,y+dy,z+dz r=r*0.75,r,0.004 sides=5 straight color=c
+end
+def rocky x=0 y=0 z=0 s=0.3 t=0.25 w=0.3 a=0 c=rock
+  ball at=x,y,z size=s,t,w sides=6 turn=a,a*0.7,a*1.7 color=c
+end
+def cap x=0 y=0 z=0 r=0.1 h=0.08 c=fungus c2=fungus_l
+  cyl r=r*0.35,r*0.3 height=h*1.1 base at=x,y-h*0.6,z color=c2
+  ball at=x,y+h*0.45,z size=r*2,h*1.2,r*2 color=c
+end
+def ringof n=8 r=0.15 h=0.2 y=0 k=0.03 lean=0.05 c=bone odd=0
+  for q 0..n-1
+    let g = h*(1-odd*(q%2))
+    tube r*cos(q*360/n),y,r*sin(q*360/n) (r+lean)*cos(q*360/n),y+g,(r+lean)*sin(q*360/n) r=k,0.004 sides=5 color=c
+  end
+end
+
+part hips at=0,0.86,0 
+  ball at=0,0.02,0 size=0.23220000000000002,0.26,0.2924 color=plum
+  ring r=0.15 thick=0.04,0.07 at=0,0.08,0 color=coal_d
+  hull 0.1,0.07,-0.17 -0.1,0.07,-0.17 0.12,-0.45,-0.2 -0.16,-0.5,-0.2 0,-0.1,-0.22 color=wine
+part chest on hips at=0,0.12,0 
+  tube 0,-0.04,0 0,0.18,0 r=0.1075,0.12040000000000001 color=plum_l
+  hull 0.1,0.12,0.08600000000000001 0.1,0.12,-0.08600000000000001 -0.12,0.12,0.08600000000000001 -0.12,0.12,-0.08600000000000001 0.1376,0.3,0.1408 0.1376,0.3,-0.1408 -0.129,0.32,0.17600000000000002 -0.129,0.32,-0.17600000000000002 0.07,0.45,0.17600000000000002 0.07,0.45,-0.17600000000000002 -0.1,0.47,0.17600000000000002 -0.1,0.47,-0.17600000000000002 round=0.04 color=plum_l
+  ball at=0.1032,0.35,0.0748 size=0.1,0.15,0.1408 pair color=plum_l
+  ball at=0.0989,0.17-0.08*i,0.045 size=0.05,0.06,0.075 copies=2 pair color=plum_l
+  ball at=0.0,0.25,0 size=0.31,0.4,0.36 color=coal_d
+  tube -0.1,0.44,0.12 0.13,0.44,0.0 -0.1,0.44,-0.12 r=0.075 color=wine
+  tube -0.12,0.44,0.06 -0.36,0.3,0.12 -0.62,0.32,0.06 r=0.06x0.025,0.075x0.02,0.05x0.015 wide=0,1,0 color=wine
+  tube -0.12,0.44,-0.04 -0.34,0.2,-0.1 -0.56,0.12,-0.04 r=0.06x0.025,0.07x0.02,0.05x0.015 wide=0,1,0 color=red_d
+part head on chest at=0.03,0.47,0 scale=1.0
+  tube -0.02,-0.05,0 0.02,0.08,0 r=0.075,0.07 color=plum
+  ball at=0.03,0.15,0 size=0.24,0.25,0.21 color=plum_l
+  hull 0.1,0.13,0.07 0.1,0.13,-0.07 0.14,0.08,0.05 0.14,0.08,-0.05 0.15,0.0,0.02 0.15,0.0,-0.02 0.02,0.04,0.07 0.02,0.04,-0.07 color=plum_l
+  tube 0.1,0.17,0.09 0.15,0.185,0 0.1,0.17,-0.09 r=0.03 color=plum
+  hull 0.145,0.12,0.02 0.11,0.12,0.09 0.13,0.165,0.095 0.15,0.14,0.03 0.09,0.14,0.05 pair color=green
+  hull 0.0,0.1,0.09 0.0,0.18,0.09 -0.04,0.14,0.08 0.03,0.14,0.1 -0.08,0.2,0.2 pair color=plum_l
+  tube 0.0,0.17,0.07 -0.04,0.27,0.14 -0.14,0.36,0.16 -0.26,0.38,0.13 r=0.05,0.045,0.032,0.004 sides=6 pair color=cream
+  ball at=-0.03,0.18,0 size=0.27,0.29,0.26 color=coal_d
+  hull 0.1,0.1,0.09 0.1,0.1,-0.09 0.165,0.05,0.03 0.165,0.05,-0.03 0.1,-0.02,0.04 0.1,-0.02,-0.04 0.0,0.06,0.1 0.0,0.06,-0.1 color=wine
+part arm on chest at=-0.01,0.4,0.22 pair 
+  ball at=0,0,0.02 size=0.1462,0.1548,0.1376 color=plum_l
+  tube 0,0,0.02 0.0,-0.28,0.04 r=0.058480000000000004,0.04988 color=plum_l
+part elbow on arm at=0,-0.28,0.04 
+  tube 0,0.01,0 0.01,-0.12,0 0.02,-0.27,0 r=0.0473,0.058480000000000004,0.0387 color=plum
+part hand on elbow at=0.02,-0.27,0 
+  ball at=0.0,-0.05,0 size=0.12,0.13,0.1 color=plum
+  tube 0.04-0.04*i,-0.08,0.01 0.05-0.04*i,-0.14,0 0.03-0.04*i,-0.18,-0.03 r=0.024,0.022,0.004 copies=3 color=cream
+  tube 0.04,-0.03,-0.03 0.08,-0.08,-0.05 r=0.024,0.012 color=plum
+part leg on hips at=0,-0.03,0.0989 pair 
+  tube 0,0.03,0 0.05,-0.16,0.02 0.09,-0.34,0.02 r=0.0989,0.0946,0.0645 color=plum
+part knee on leg at=0.09,-0.34,0.02 
+  tube 0,0.01,0 -0.05,-0.13,0 -0.15,-0.31-0.0,0 r=0.06708,0.061919999999999996,0.04128 color=plum
+part foot on knee at=-0.15,-0.31,0 
+  tube 0,0,0 0.07,-0.12,0 r=0.043000000000000003,0.0473 color=plum
+  hull 0.0,-0.18,0.06 0.0,-0.18,-0.06 0.2,-0.18,0.05 0.2,-0.18,-0.05 0.12,-0.09,0.045 0.12,-0.09,-0.045 0.02,-0.08,0.05 0.02,-0.08,-0.05 color=horn
+part tail on hips at=-0.12,0.02,0 
+  tube 0.04,0,0 -0.14,-0.12,0 -0.24,-0.34,0 r=0.055,0.042,0.034 color=plum
+part tail2 on tail at=-0.24,-0.34,0 
+  tube 0,0,0 -0.12,-0.16,0 -0.32,-0.16,0 -0.46,-0.02,0 r=0.034,0.03,0.026,0.02 color=plum
+  hull -0.44,-0.02,0.0 -0.48,0.02,0.09 -0.48,0.02,-0.09 -0.6,0.14,0 -0.47,-0.03,0 -0.5,0.06,0 color=horn
+part weapon on hand_r at=0,-0.06,0 
+  tube -0.08,0,0 0.07,0,0 r=0.024 color=wine
+  tube 0.07,-0.06,0 0.07,0.06,0 r=0.02 color=gold
+  hull 0.08,0.035,0.012 0.08,-0.035,-0.012 0.26,0.075,0 0.26,0.0,0 0.38,0.0,0 0.38,0.06,0 0.56,0.04,0 0.2,0.02,0.02 0.2,0.02,-0.02 color=icefire
+part weapon2 on hand_l at=0,-0.06,0 
+  tube -0.08,0,0 0.07,0,0 r=0.024 color=wine
+  tube 0.07,-0.06,0 0.07,0.06,0 r=0.02 color=gold
+  hull 0.08,0.035,0.012 0.08,-0.035,-0.012 0.26,0.075,0 0.26,0.0,0 0.38,0.0,0 0.38,0.06,0 0.56,0.04,0 0.2,0.02,0.02 0.2,0.02,-0.02 color=icefire

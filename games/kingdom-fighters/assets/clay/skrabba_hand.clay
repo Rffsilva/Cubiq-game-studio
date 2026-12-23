@@ -1,0 +1,54 @@
+model skrabba_hand
+style plain shade=0 light=0 edges=0 grain=0
+output voxels
+color iron2 #3c4048 rough=0.75
+color steel2 #6c7482 rough=0.75
+color edge #d5dbe2 rough=0.75
+color rust #8a5230 rough=0.75
+color gold #dca832 rough=0.75
+color gold2 #96701c rough=0.75
+color wood #6b452a rough=0.75
+color mud2 #3a2a1c rough=0.75
+part hips at=0,0.2048,0 scale=1.2800
+  cyl 0,-.16,0 0,.02,0 r=.62,.42 sides=9 color=mud2
+  ball at=.3,-.08,.3 size=.24 sides=6 color=gold2
+  box at=-.3,-.06,.34 size=.3,.06,.2 turn=20,10,40 color=steel2
+  box at=.2,-.06,-.4 size=.2 turn=20,10,40 color=wood
+part elbow on hips at=0,0,0
+  tube 0,-.1,0 .0,.5,0 r=.20,.15 sides=7 color=rust
+  ring r=.19 thick=.06 at=0,.30,0 color=gold2
+  ring r=.20 thick=.05 at=0,.12,0 color=iron2
+part hand on elbow at=0,0.52,0
+  hull -.10,-.06,-.16 -.10,-.06,.16 .10,-.06,-.16 .10,-.06,.16 -.10,.34,-.28 -.10,.34,.28 .08,.34,-.28 .08,.34,.28 color=rust
+  ring r=0.009 thick=0.002,0.07 at=0.000,0.160,0.000 aim=right color=iron2
+  ring r=0.007 thick=0.002,0.063 at=0.000,0.160,0.000 aim=right color=wood
+  ball at=0.000,0.160,0.000 size=0.004,0.004,0.119 sides=7 color=iron2
+  box at=0.000,0.160,0.000 size=0.001,0.016,0.042 turn=0,0,0 color=wood
+  box at=0.000,0.160,0.000 size=0.001,0.016,0.042 turn=60,0,0 color=wood
+  box at=0.000,0.160,0.000 size=0.001,0.016,0.042 turn=120,0,0 color=wood
+  ring r=.17 thick=.05 at=.10,.16,0 aim=front color=wood
+  box at=.10,.16,0 size=.05,.30,.05 color=wood
+  box at=.10,.16,0 size=.05,.05,.30 color=wood
+  ball at=.12,.16,0 size=.14 sides=6 color=gold
+part finger1 on hand at=0,0.34,-0.21
+  tube 0,-.04,0 0,.22,0 r=.075,.06 sides=6 color=steel2
+  ball at=0,.22,0 size=.13 sides=6 color=iron2
+part tip1 on finger1 at=0,0.22,0
+  tube 0,0,0 .05,.14,0 .15,.24,0 r=.058,.045,.01 sides=6 color=edge
+part finger2 on hand at=0,0.34,-0.07
+  tube 0,-.04,0 0,.22,0 r=.075,.06 sides=6 color=rust
+  ball at=0,.22,0 size=.13 sides=6 color=iron2
+part tip2 on finger2 at=0,0.22,0
+  tube 0,0,0 .05,.14,0 .15,.24,0 r=.058,.045,.01 sides=6 color=edge
+part finger3 on hand at=0,0.34,0.07
+  tube 0,-.04,0 0,.22,0 r=.075,.06 sides=6 color=gold2
+  ball at=0,.22,0 size=.13 sides=6 color=iron2
+part tip3 on finger3 at=0,0.22,0
+  tube 0,0,0 .05,.14,0 .15,.24,0 r=.058,.045,.01 sides=6 color=edge
+part finger4 on hand at=0,0.34,0.21
+  tube 0,-.04,0 0,.22,0 r=.075,.06 sides=6 color=steel2
+  ball at=0,.22,0 size=.13 sides=6 color=iron2
+part tip4 on finger4 at=0,0.22,0
+  tube 0,0,0 .05,.14,0 .15,.24,0 r=.058,.045,.01 sides=6 color=edge
+part thumb on hand at=0.02,0.04,-0.2
+  tube 0,0,0 .04,.12,-.16 .14,.26,-.20 r=.075,.06,.012 sides=6 color=rust

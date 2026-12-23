@@ -1,0 +1,92 @@
+model orc_bonecaller
+style plain shade=0 light=0 edges=0 grain=0
+output voxels
+color hide2 #56331c rough=0.75
+color hide3 #3a2214 rough=0.75
+color bone #e8dfc4 rough=0.75
+color bone2 #bfb08a rough=0.75
+color tusk #f3ead0 rough=0.75
+color dark #17161b rough=0.75
+color violet #6d3fa8 rough=0.75
+color violet2 #47276f rough=0.75
+color coat #5e4630 rough=0.75
+color coat2 #3e2d1e rough=0.75
+color oskin #7d8f4e rough=0.75
+color oskin2 #5f7038 rough=0.75
+color hex #b26bff glow=1 rough=0.5
+part hips at=0,1.122,0 scale=1.6500
+  ball at=0,0,0 size=0.331,.27,0.423 sides=8 color=coat
+  cyl 0,0.06,0 0,-0.5,0 r=0.23,0.36 sides=9 color=coat
+  cyl 0,-0.430,0 0,-0.505,0 r=0.355,0.367 sides=9 color=violet2
+  ball at=0.230,-0.039,-0.200 size=0.140 sides=7 color=bone
+  box at=0.269,-0.113,-0.200 size=0.070,0.059,0.077 color=bone
+  ball at=0.289,-0.049,-0.231 size=0.042 sides=5 color=dark
+  ball at=0.289,-0.049,-0.169 size=0.042 sides=5 color=dark
+  ball at=0.250,-0.039,0.000 size=0.140 sides=7 color=bone
+  box at=0.289,-0.113,0.000 size=0.070,0.059,0.077 color=bone
+  ball at=0.309,-0.049,-0.031 size=0.042 sides=5 color=dark
+  ball at=0.309,-0.049,0.031 size=0.042 sides=5 color=dark
+  ball at=0.230,-0.039,0.200 size=0.140 sides=7 color=bone
+  box at=0.269,-0.113,0.200 size=0.070,0.059,0.077 color=bone
+  ball at=0.289,-0.049,0.169 size=0.042 sides=5 color=dark
+  ball at=0.289,-0.049,0.231 size=0.042 sides=5 color=dark
+part chest on hips at=0,0.11,0
+  hull -0.120,-0.040,-0.156 -0.120,-0.040,0.156 0.147,-0.040,-0.147 0.147,-0.040,0.147 -0.202,0.340,-0.294 -0.202,0.340,0.294 0.202,0.300,-0.285 0.202,0.300,0.285 -0.147,0.540,-0.184 -0.147,0.540,0.184 0.074,0.500,-0.221 0.074,0.500,0.221 round=.02 color=oskin
+  hull 0.129,0.180,0.020 0.129,0.180,0.258 0.120,0.420,0.020 0.092,0.420,0.258 0.239,0.240,0.050 0.230,0.240,0.202 0.221,0.340,0.040 pair color=oskin2
+  box at=0,-.02,0 size=0.340,.08,0.368 round=.02 color=hide3
+  cyl .02,.42,0 0.130,0.620,0.000 r=.14,.11 sides=7 color=oskin2
+  hull -.20,.40,-.40 -.20,.40,.40 .16,.42,-.38 .16,.42,.38 -.16,.54,-.24 -.16,.54,.24 .10,.52,-.24 .10,.52,.24 color=coat2
+  tube .10,.10+.09*i,-.27 .28,.08+.09*i,0 .10,.10+.09*i,.27 r=.028 sides=5 copies=4 color=bone
+  cyl -0.210,0.460,0.191 -0.342,0.940,0.419 r=0.05,0.006 sides=5 color=bone
+  cyl -0.291,0.460,0.110 -0.576,1.060,0.275 r=0.05,0.006 sides=5 color=bone
+  cyl -0.320,0.460,0.000 -0.584,0.940,0.000 r=0.05,0.006 sides=5 color=bone
+  cyl -0.291,0.460,-0.110 -0.576,1.060,-0.275 r=0.05,0.006 sides=5 color=bone
+  cyl -0.210,0.460,-0.191 -0.342,0.940,-0.419 r=0.05,0.006 sides=5 color=bone
+part head on chest at=0.13,0.5,0
+  ball at=0.000,0.200,0.000 size=0.320,0.340,0.300 sides=8 color=oskin
+  hull -0.020,0.030,-0.130 -0.020,0.030,0.130 0.190,0.000,-0.120 0.190,0.000,0.120 -0.020,0.150,-0.150 -0.020,0.150,0.150 0.210,0.110,-0.120 0.210,0.110,0.120 color=oskin2
+  box at=0.145,0.215,0.075 size=.05,0.035,0.070 pair color=hex
+  box at=0.150,0.265,0.000 size=.09,0.050,0.270 round=.01 color=oskin2
+  box at=0.170,0.165,0.000 size=.06,0.060,0.080 color=oskin
+  box at=0.205,0.105,0.000 size=.03,.025,0.170 color=dark
+  cyl 0.210,0.070,0.090 0.250,0.240,0.110 r=.032,.006 sides=5 pair color=tusk
+  hull -0.020,0.160,0.130 -0.020,0.240,0.130 0.040,0.200,0.140 -0.060,0.270,0.250 pair color=oskin2
+  ball at=.01,.24,0 size=.40,.36,.37 sides=9 color=bone
+  ball at=.17,.22,.075 size=.10,.12,.11 sides=7 pair color=dark
+  ball at=.20,.215,.075 size=.05 sides=6 pair color=hex
+  box at=.19,.10,-.09+.036*i size=.05,.08,.024 copies=6 color=bone
+  cyl -0.084,0.340,0.138 -0.110,0.760,0.283 r=0.045,0.005 sides=5 color=bone
+  cyl -0.167,0.340,0.090 -0.257,0.676,0.166 r=0.045,0.005 sides=5 color=bone
+  cyl -0.200,0.340,0.000 -0.347,0.760,0.000 r=0.045,0.005 sides=5 color=bone
+  cyl -0.167,0.340,-0.090 -0.257,0.676,-0.166 r=0.045,0.005 sides=5 color=bone
+  cyl -0.084,0.340,-0.138 -0.110,0.760,-0.283 r=0.045,0.005 sides=5 color=bone
+  tube -.08,.38,.12 -.22,.60,.26 -.30,.66,.44 r=.05,.045,.008 sides=5 pair color=violet
+part arm on chest at=0,0.47,0.41 pair
+  ball at=0,0,.01 size=0.239,.28,0.221 sides=7 color=oskin
+  tube 0,0,0 0,-0.32,0 r=0.097,.08 sides=7 color=oskin
+  ball at=0,.06,.05 size=.30,.24,.28 sides=7 color=hide2
+  tube 0,.14,.10 -.08,.28,.24 -.16,.30,.40 r=.05,.045,.008 sides=5 color=violet
+  tube .06,.12,.10 .02,.24,.26 -.02,.22,.42 r=.045,.04,.008 sides=5 color=violet2
+part elbow on arm at=0,-0.32,0
+  tube 0,.02,0 0,-.13,0 0,-0.31,0 r=.08,0.092,.075 sides=7 color=oskin2
+  cyl 0,-.04,0 0,-0.285,0 r=0.110,0.137 sides=6 color=bone2
+  cyl 0,-0.242,0 0,-0.285,0 r=0.146 sides=6 color=violet
+part hand on elbow at=0,-0.31,0
+  ball at=.01,-.06,0 size=.19,.18,.16 sides=6 color=oskin
+part leg on hips at=0,-0.02,0.18 pair
+  tube 0,.04,0 0,-0.31,0 r=.13,.095 sides=7 color=coat
+part knee on leg at=0,-0.31,0
+  tube 0,.02,0 0,-0.29,0 r=.09,.10 sides=7 color=coat2
+part foot on knee at=0,-0.29,0
+  hull -.10,-.08,-.08 -.10,-.08,.08 -.09,.06,-.08 -.09,.06,.08 .19,-.08,-.10 .19,-.08,.10 .15,.0,-.08 .15,.0,.08 color=hide3
+part cape on chest at=-0.27,0.49,0
+  hull 0,0,-0.216 0,0,0.216 -.05,0,-0.216 -.05,0,0.216 -.06,-0.720,-0.300 -.06,-0.720,0.300 -.11,-0.720,-0.300 -.11,-0.720,0.300 color=violet2
+  hull -.06,-0.711,-0.300 -.11,-0.711,-0.300 -.06,-0.711,-0.108 -.11,-0.711,-0.108 -.09,-0.900,-0.216 copies=3 step=0,0,0.204 color=violet
+to hand_r
+  cyl -0.660,-0.060,0.000 0.840,-0.060,0.000 r=0.032 sides=6 color=bone2
+  cyl -0.090,-0.060,0.000 0.090,-0.060,0.000 r=0.043 sides=6 color=hide3
+to hand_r
+  hull .82,-.06,-.03 .82,-.06,.03 .94,.06,0 .94,-.18,0 1.38,-.06,0 1.0,-.06,.05 1.0,-.06,-.05 color=bone
+  box at=1.02,-.06,0 size=.30,.025,.10 color=hex
+  tube .78,-.10,.03 .66,-.22,.06 .56,-.24,.08 r=.035,.03,.006 sides=5 color=violet
+  tube .78,-.10,-.03 .62,-.20,-.06 .48,-.18,-.08 r=.035,.03,.006 sides=5 color=violet

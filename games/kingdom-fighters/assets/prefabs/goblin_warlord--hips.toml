@@ -1,0 +1,30 @@
+format = 1
+model = "85de1fd0466473579c87ea644ab7e203"
+size = [
+    7,
+    9,
+    16,
+]
+solid = 390
+description = "part of the model goblin_warlord"
+source = "part of assets/clay/goblin_warlord.clay"
+created = "2026-12-23T18:04:13Z"
+materials = [
+    [
+    502,
+    218,
+],
+    [
+    503,
+    172,
+],
+]
+
+[fine]
+model = "35de3d96df9f6f8a57b1bde979c5e0ea"
+size = [
+    14,
+    18,
+    32,
+]
+detail = 2

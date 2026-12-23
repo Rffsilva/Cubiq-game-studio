@@ -1,0 +1,36 @@
+model open_grave
+style plain shade=0 light=0 edges=0 grain=0
+output voxels
+color iron3 #262930 rough=0.75
+color steel2 #6c7482 rough=0.75
+color gold2 #96701c rough=0.75
+color brass #c08a3a rough=0.75
+color wood #6b452a rough=0.75
+color black #1b1a20 rough=0.75
+color bone #e8dfc4 rough=0.75
+color grey #8c8884 rough=0.75
+color grey2 #5a5652 rough=0.75
+color mud2 #3a2a1c rough=0.75
+color soil #4a3a2a rough=0.75
+part hips at=0,0,0 scale=1.0000
+  box at=0,.02,0 size=1.7,.05,.9 round=.02 color=black
+  hull -.95,0,-.42 .95,0,-.42 -.95,0,-.72 .95,0,-.72 -.7,.22,-.54 .75,.18,-.56 color=soil
+  hull -.95,0,.42 .95,0,.42 -.95,0,.70 .95,0,.70 -.6,.16,.54 .6,.20,.54 color=soil
+  hull .82,0,-.6 .82,0,.6 1.1,0,-.5 1.1,0,.5 .92,.14,0 color=mud2
+  hull -1.10,0,-.34 -1.10,0,.34 -.94,0,-.34 -.94,0,.34 -1.12,.80,-.30 -1.12,.80,.30 -1.0,.80,-.30 -1.0,.80,.30 -1.1,1.0,0 -1.0,1.0,0 color=grey
+  box at=-.96,.62,0 size=.05,.30,.07 color=grey2
+  box at=-.96,.68,0 size=.05,.07,.22 color=grey2
+  cyl .4,0,-.62 .5,.9,-.70 r=.025 sides=5 color=wood
+  hull .46,.80,-.82 .46,.80,-.58 .52,.80,-.82 .52,.80,-.58 .53,1.10,-.70 .49,1.0,-.70 color=steel2
+  cyl -1.05,.95,-.18 -1.05,1.26,-.18 r=.022 sides=5 pair color=iron3
+  cyl -1.05,1.25,-.18 -1.05,1.25,.18 r=.022 sides=5 color=iron3
+part bell on hips at=-1.05,1.22,0
+  cyl 0,-.24,0 0,-.06,0 r=.13,.09 sides=8 color=brass
+  cyl 0,-.27,0 0,-.23,0 r=.15,.135 sides=8 color=gold2
+  ball at=0,-.27,0 size=.07 sides=6 color=iron3
+  cyl 0,-.06,0 0,.02,0 r=.04 sides=6 color=brass
+part climb on hips at=0.1,0.02,0
+  tube 0,0,.12 .02,.26,.14 .16,.36,.14 r=.035,.03,.03 sides=5 color=bone
+  box at=.20,.36,.14 size=.12,.06,.12 round=.01 color=bone
+  tube -.2,0,-.16 -.18,.18,-.16 -.06,.26,-.16 r=.035,.03,.03 sides=5 color=bone
+  box at=-.02,.26,-.16 size=.12,.06,.12 round=.01 color=bone

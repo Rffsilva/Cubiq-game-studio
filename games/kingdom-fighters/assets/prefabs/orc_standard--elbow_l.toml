@@ -1,0 +1,30 @@
+format = 1
+model = "a4185626ac74da0145b91692cd4d5924"
+size = [
+    5,
+    8,
+    6,
+]
+solid = 95
+description = "part of the model orc_standard"
+source = "part of assets/clay/orc_standard.clay"
+created = "2026-12-23T18:06:26Z"
+materials = [
+    [
+    550,
+    58,
+],
+    [
+    505,
+    37,
+],
+]
+
+[fine]
+model = "bd3bcbdbb17c0b38cecdf512b9554bf4"
+size = [
+    20,
+    29,
+    22,
+]
+detail = 4

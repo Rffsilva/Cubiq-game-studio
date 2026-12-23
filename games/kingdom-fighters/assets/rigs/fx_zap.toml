@@ -1,0 +1,69 @@
+[[parts]]
+name = "p"
+model = "fx_dot"
+pivot = [0.0, 0.0, 0.0]
+offset = [0.0, 0.97, 0.0]
+
+[[parts]]
+name = "q"
+model = "fx_dot"
+pivot = [0.0, 0.0, 0.0]
+offset = [0.0, 2.9, 0.0]
+
+[clips.go]
+length = 0.4
+looping = false
+
+[[clips.go.tracks.p]]
+t = 0.0
+rot = [0.0, 0.0, 0.0]
+pos = [0.0, 4.0, 0.0]
+ease = "linear"
+
+[[clips.go.tracks.p]]
+t = 0.04
+rot = [0.0, 0.0, 0.0]
+ease = "step"
+
+[[clips.go.tracks.p]]
+t = 0.12
+rot = [0.0, 100.0, 0.0]
+ease = "step"
+
+[[clips.go.tracks.p]]
+t = 0.2
+rot = [0.0, 200.0, 0.0]
+ease = "step"
+
+[[clips.go.tracks.p]]
+t = 0.3
+rot = [0.0, 200.0, 0.0]
+pos = [0.0, -5.0, 0.0]
+ease = "linear"
+
+[[clips.go.tracks.q]]
+t = 0.0
+rot = [0.0, 0.0, 0.0]
+pos = [0.0, 4.0, 0.0]
+ease = "linear"
+
+[[clips.go.tracks.q]]
+t = 0.04
+rot = [0.0, 180.0, 0.0]
+ease = "step"
+
+[[clips.go.tracks.q]]
+t = 0.12
+rot = [0.0, 280.0, 0.0]
+ease = "step"
+
+[[clips.go.tracks.q]]
+t = 0.2
+rot = [0.0, 20.0, 0.0]
+ease = "step"
+
+[[clips.go.tracks.q]]
+t = 0.3
+rot = [0.0, 20.0, 0.0]
+pos = [0.0, -5.0, 0.0]
+ease = "linear"

@@ -1,0 +1,30 @@
+format = 1
+model = "7bd5a3794317958316754cb07ad9d527"
+size = [
+    6,
+    6,
+    3,
+]
+solid = 34
+description = "part of the model demon_elite"
+source = "part of assets/clay/demon_elite.clay"
+created = "2026-12-23T18:11:18Z"
+materials = [
+    [
+    626,
+    33,
+],
+    [
+    631,
+    1,
+],
+]
+
+[fine]
+model = "8fec70aaab40fa5df6040833168de407"
+size = [
+    21,
+    21,
+    12,
+]
+detail = 4

@@ -1,0 +1,101 @@
+model demon_cinderwick "Cinderwick the Contractor: a thin clerk in a red coat with a quill for a lance"
+style plain shade=0 light=0 grain=0 edges=0 facets=0
+output voxels
+color blood #ff2828 rough=0.5 glow=1
+color coal_d #1e1923 rough=0.75
+color cream #f5ebd7 rough=0.75
+color dskin #c33228 rough=0.75
+color dskin_d #7d1e1e rough=0.75
+color dskin_l #e15a4b rough=0.75
+color ember_l #ffc83c rough=0.5 glow=1
+color gold #e1af32 rough=0.4 metal=1
+color gold_d #96691e rough=0.4 metal=1
+color gold_l #fadc82 rough=0.4 metal=1
+color horn #28232d rough=0.75
+color red #b9232d rough=0.75
+color red_d #6e191e rough=0.75
+color steel #cdd7e1 rough=0.4 metal=1
+
+def spike x=0 y=0 z=0 dx=0 dy=0.2 dz=0 r=0.04 c=bone n=5
+  tube x,y,z x+dx,y+dy,z+dz r=r,0.004 sides=n color=c
+end
+def shard x=0 y=0 z=0 dx=0 dy=0.3 dz=0 r=0.05 c=ice
+  tube x,y,z x+dx*0.6,y+dy*0.6,z+dz*0.6 x+dx,y+dy,z+dz r=r*0.75,r,0.004 sides=5 straight color=c
+end
+def rocky x=0 y=0 z=0 s=0.3 t=0.25 w=0.3 a=0 c=rock
+  ball at=x,y,z size=s,t,w sides=6 turn=a,a*0.7,a*1.7 color=c
+end
+def cap x=0 y=0 z=0 r=0.1 h=0.08 c=fungus c2=fungus_l
+  cyl r=r*0.35,r*0.3 height=h*1.1 base at=x,y-h*0.6,z color=c2
+  ball at=x,y+h*0.45,z size=r*2,h*1.2,r*2 color=c
+end
+def ringof n=8 r=0.15 h=0.2 y=0 k=0.03 lean=0.05 c=bone odd=0
+  for q 0..n-1
+    let g = h*(1-odd*(q%2))
+    tube r*cos(q*360/n),y,r*sin(q*360/n) (r+lean)*cos(q*360/n),y+g,(r+lean)*sin(q*360/n) r=k,0.004 sides=5 color=c
+  end
+end
+
+part hips at=0,1.372,0  scale=1.4
+  ball at=0,0.02,0 size=0.19440000000000002,0.26,0.24480000000000002 color=dskin_d
+  tube 0.02,0.1,0.13 -0.1,-0.25,0.2 -0.24,-0.72,0.17 r=0.09x0.035,0.12x0.03,0.07x0.02 wide=1,0,0 flat pair color=red
+  tube -0.12,0.1,0.05 -0.24,-0.25,0.08 -0.38,-0.74,0.07 r=0.09x0.035,0.11x0.03,0.07x0.02 wide=0,0,1 flat pair color=red_d
+  ring r=0.12 thick=0.03,0.05 at=0,0.1,0 color=gold
+part chest on hips at=0,0.12,0 
+  tube 0,-0.04,0 0,0.18,0 r=0.09,0.1008 color=dskin
+  hull 0.1,0.12,0.072 0.1,0.12,-0.072 -0.12,0.12,0.072 -0.12,0.12,-0.072 0.1152,0.3,0.128 0.1152,0.3,-0.128 -0.108,0.32,0.16000000000000003 -0.108,0.32,-0.16000000000000003 0.07,0.45,0.16000000000000003 0.07,0.45,-0.16000000000000003 -0.1,0.47,0.16000000000000003 -0.1,0.47,-0.16000000000000003 round=0.04 color=dskin
+  ball at=0.08639999999999999,0.35,0.068 size=0.1,0.15,0.128 pair color=dskin_l
+  ball at=0.0828,0.17-0.08*i,0.045 size=0.05,0.06,0.075 copies=2 pair color=dskin_l
+  ball at=0.0,0.25,0 size=0.29,0.44,0.36 color=red
+  hull 0.13,0.42,0.02 0.13,0.42,-0.02 0.155,0.2,0.05 0.155,0.2,-0.05 0.14,0.02,0 0.08,0.2,0 color=coal_d
+  ball at=0.155,0.12+0.09*i,0 size=0.03 copies=3 color=gold
+  hull -0.1,0.4,0.05 0.1,0.42,0.06 -0.12,0.62,0.12 0.06,0.56,0.17 0.02,0.42,0.12 pair color=red
+  box at=0.15,0.42,0 size=0.05,0.12,0.09 color=cream
+  ball at=-0.01,0.42,0.2 size=0.2,0.15,0.2 pair color=red_d
+part head on chest at=0.03,0.47,0 scale=1.0
+  tube -0.02,-0.05,0 0.02,0.08,0 r=0.075,0.07 color=dskin_d
+  ball at=0.03,0.15,0 size=0.24,0.25,0.21 color=dskin
+  hull 0.1,0.13,0.07 0.1,0.13,-0.07 0.14,0.08,0.05 0.14,0.08,-0.05 0.15,0.0,0.02 0.15,0.0,-0.02 0.02,0.04,0.07 0.02,0.04,-0.07 color=dskin
+  tube 0.1,0.17,0.09 0.15,0.185,0 0.1,0.17,-0.09 r=0.03 color=dskin_d
+  hull 0.145,0.12,0.02 0.11,0.12,0.09 0.13,0.165,0.095 0.15,0.14,0.03 0.09,0.14,0.05 pair color=ember_l
+  hull 0.0,0.1,0.09 0.0,0.18,0.09 -0.04,0.14,0.08 0.03,0.14,0.1 -0.08,0.2,0.2 pair color=dskin
+
+  // a tall crooked hat with a quill in the band
+  cyl r=0.22 height=0.035 base at=0.0,0.22,0 color=coal_d
+  tube 0,0.22,0 0.0,0.42,0 -0.05,0.66,0 r=0.13,0.125,0.14 color=coal_d
+  cyl r=0.138 height=0.07 base at=0,0.255,0 color=red
+  tube -0.02,0.28,0.13 -0.16,0.62,0.22 -0.36,0.82,0.2 r=0.02,0.06x0.015,0.006 color=gold_l
+  tube 0.13,0.06,0.025 0.19,0.02,0.09 0.15,0.05,0.14 r=0.016,0.012,0.004 pair color=coal_d
+  hull 0.12,0.02,0.03 0.12,0.02,-0.03 0.17,-0.12,0 0.05,0.0,0 color=coal_d
+  ring r=0.04 thick=0.012 at=0.145,0.145,-0.055 aim=1,0,0 color=gold
+part arm on chest at=-0.01,0.4,0.2 pair 
+  ball at=0,0,0.02 size=0.12240000000000001,0.1296,0.1152 color=dskin
+  tube 0,0,0.02 0.0,-0.28,0.04 r=0.048960000000000004,0.04176 color=dskin
+part elbow on arm at=0,-0.28,0.04 
+  tube 0,0.01,0 0.01,-0.12,0 0.02,-0.27,0 r=0.039599999999999996,0.048960000000000004,0.0324 color=dskin_d
+part hand on elbow at=0.02,-0.27,0 
+  ball at=0.0,-0.05,0 size=0.12,0.13,0.1 color=dskin_d
+  tube 0.04-0.04*i,-0.08,0.01 0.05-0.04*i,-0.14,0 0.03-0.04*i,-0.18,-0.03 r=0.024,0.022,0.004 copies=3 color=horn
+  tube 0.04,-0.03,-0.03 0.08,-0.08,-0.05 r=0.024,0.012 color=dskin_d
+part leg on hips at=0,-0.03,0.0828 pair 
+  tube 0,0.03,0 0.05,-0.16,0.02 0.09,-0.34,0.02 r=0.0828,0.07919999999999999,0.054 color=dskin_d
+part knee on leg at=0.09,-0.34,0.02 
+  tube 0,0.01,0 -0.05,-0.13,0 -0.15,-0.31-0.12,0 r=0.056159999999999995,0.05184,0.03456 color=dskin_d
+part foot on knee at=-0.15,-0.43,0 
+  tube 0,0,0 0.07,-0.12,0 r=0.036,0.039599999999999996 color=dskin_d
+  hull 0.0,-0.18,0.06 0.0,-0.18,-0.06 0.2,-0.18,0.05 0.2,-0.18,-0.05 0.12,-0.09,0.045 0.12,-0.09,-0.045 0.02,-0.08,0.05 0.02,-0.08,-0.05 color=horn
+part tail on hips at=-0.12,0.02,0 
+  tube 0.04,0,0 -0.14,-0.12,0 -0.24,-0.34,0 r=0.055,0.042,0.034 color=dskin_d
+part tail2 on tail at=-0.24,-0.34,0 
+  tube 0,0,0 -0.12,-0.16,0 -0.32,-0.16,0 -0.46,-0.02,0 r=0.034,0.03,0.026,0.02 color=dskin_d
+  hull -0.44,-0.02,0.0 -0.48,0.02,0.09 -0.48,0.02,-0.09 -0.6,0.14,0 -0.47,-0.03,0 -0.5,0.06,0 color=horn
+part ledger on chest at=-0.06,0.06,-0.19 
+  box at=0,0,-0.05 size=0.3,0.36,0.1 round=0.01 color=red_d
+  box at=0.02,0,-0.05 size=0.3,0.32,0.07 color=cream
+  box at=0,0,-0.105 size=0.12,0.12,0.02 color=gold
+part weapon on hand_r at=0,-0.06,0 
+  tube -0.62,0,0 0.8,0,0 r=0.022 color=gold_d
+  hull 0.78,0,0.03 0.78,0,-0.03 0.95,0.012,0.055 0.95,-0.012,-0.055 1.3,0,0 color=steel
+  tube 0.95,0.01,0 1.32,0,0 r=0.012 color=blood
+  hull -0.12,0,0.01 -0.28,0,0.12 -0.28,0,-0.1 -0.6,0,0.17 -0.62,0,-0.12 -0.92,0,0.1 -1.0,0,0 -0.5,0.015,0 -0.5,-0.015,0 color=red
+  tube -0.2,0.012,0 -0.95,0.012,0.02 r=0.018 color=gold_l

@@ -1,0 +1,30 @@
+format = 1
+model = "e20a8e1865d759c47d17bbc1ea955734"
+size = [
+    2,
+    6,
+    2,
+]
+solid = 5
+description = "part of the model skeleton_wen_dusthand"
+source = "part of assets/clay/skeleton_wen_dusthand.clay"
+created = "2026-12-23T18:04:59Z"
+materials = [
+    [
+    517,
+    4,
+],
+    [
+    518,
+    1,
+],
+]
+
+[fine]
+model = "d77551098fa9b259ab56fe446195b8be"
+size = [
+    6,
+    24,
+    6,
+]
+detail = 4

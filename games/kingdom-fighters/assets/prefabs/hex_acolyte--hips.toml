@@ -1,0 +1,30 @@
+format = 1
+model = "e1fb59bc1e4b1ccedfa8a4c79884639e"
+size = [
+    7,
+    5,
+    7,
+]
+solid = 108
+description = "part of the model hex_acolyte"
+source = "part of assets/clay/hex_acolyte.clay"
+created = "2026-12-23T18:04:17Z"
+materials = [
+    [
+    525,
+    93,
+],
+    [
+    526,
+    15,
+],
+]
+
+[fine]
+model = "3fcc098d5bc55c0047fcf0491aaa5b61"
+size = [
+    26,
+    20,
+    26,
+]
+detail = 4

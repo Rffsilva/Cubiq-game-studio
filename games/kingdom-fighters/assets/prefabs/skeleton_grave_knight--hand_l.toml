@@ -1,0 +1,24 @@
+format = 1
+model = "d2b3f02b7139510e2535deed21198981"
+size = [
+    3,
+    3,
+    3,
+]
+solid = 20
+description = "part of the model skeleton_grave_knight"
+source = "part of assets/clay/skeleton_grave_knight.clay"
+created = "2026-12-23T18:05:05Z"
+materials = [[
+    516,
+    20,
+]]
+
+[fine]
+model = "2e7a7ec95a969fc655bb8bdf074a52e8"
+size = [
+    12,
+    11,
+    10,
+]
+detail = 4

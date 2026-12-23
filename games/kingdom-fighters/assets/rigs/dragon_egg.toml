@@ -1,0 +1,58 @@
+description = "a clutch egg in a nest"
+
+[[parts]]
+name = "nest"
+model = "dragon_egg--nest"
+pivot = [0.0, 0.0, 0.0]
+offset = [0.0, 0.1875, 0.0]
+
+[[parts]]
+name = "egg"
+model = "dragon_egg--egg"
+parent = "nest"
+pivot = [0.0, 0.10000000149011612, 0.0]
+offset = [0.0078125, 0.5171874985098839, 0.0]
+
+[clips.idle]
+length = 3.0
+looping = true
+
+[[clips.idle.tracks.egg]]
+t = 0.0
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.idle.tracks.egg]]
+t = 1.5833
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.idle.tracks.egg]]
+t = 1.7083
+rot = [5.8, 0.0, 0.0]
+ease = "linear"
+
+[[clips.idle.tracks.egg]]
+t = 1.7917
+rot = [-5.8, 0.0, 0.0]
+ease = "linear"
+
+[[clips.idle.tracks.egg]]
+t = 1.8333
+rot = [-3.4, 0.0, 0.0]
+ease = "linear"
+
+[[clips.idle.tracks.egg]]
+t = 1.875
+rot = [2.4, 0.0, 0.0]
+ease = "linear"
+
+[[clips.idle.tracks.egg]]
+t = 1.9167
+rot = [3.7, 0.0, 0.0]
+ease = "linear"
+
+[[clips.idle.tracks.egg]]
+t = 2.0
+rot = [0.0, 0.0, 0.0]
+ease = "linear"

@@ -1,0 +1,30 @@
+format = 1
+model = "a514d22d223986ffbb5a01f1d6be783a"
+size = [
+    9,
+    4,
+    6,
+]
+solid = 136
+description = "part of the model orc_brakka"
+source = "part of assets/clay/orc_brakka.clay"
+created = "2026-12-23T18:06:02Z"
+materials = [
+    [
+    498,
+    114,
+],
+    [
+    496,
+    22,
+],
+]
+
+[fine]
+model = "dd9827b542f4f296d0779081943deac3"
+size = [
+    17,
+    8,
+    11,
+]
+detail = 2

@@ -1,0 +1,33 @@
+[[parts]]
+name = "p"
+model = "fx_dot"
+pivot = [0.0, 0.0, 0.0]
+offset = [0.0, 0.0, 0.0]
+
+[clips.go]
+length = 0.32
+looping = false
+
+[[clips.go.tracks.p]]
+t = 0.0
+rot = [0.0, 0.0, 0.0]
+pos = [-0.1, 0.28, 0.0]
+ease = "smooth"
+
+[[clips.go.tracks.p]]
+t = 0.09
+rot = [0.0, 0.0, 0.0]
+pos = [0.45, 0.28, 0.0]
+ease = "linear"
+
+[[clips.go.tracks.p]]
+t = 0.2
+rot = [0.0, 0.0, 0.0]
+pos = [0.45, 0.28, 0.0]
+ease = "linear"
+
+[[clips.go.tracks.p]]
+t = 0.32
+rot = [0.0, 0.0, 0.0]
+pos = [0.2, -0.4, 0.0]
+ease = "linear"

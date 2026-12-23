@@ -1,0 +1,30 @@
+format = 1
+model = "cd40fd221f7d0831fc437138f6ab5595"
+size = [
+    12,
+    8,
+    2,
+]
+solid = 11
+description = "part of the model goblin_grubnok_pitbrawler"
+source = "part of assets/clay/goblin_grubnok_pitbrawler.clay"
+created = "2026-12-23T18:04:11Z"
+materials = [
+    [
+    505,
+    9,
+],
+    [
+    492,
+    2,
+],
+]
+
+[fine]
+model = "7f247fddd9df3192a8a874c1a739ff32"
+size = [
+    46,
+    30,
+    6,
+]
+detail = 4

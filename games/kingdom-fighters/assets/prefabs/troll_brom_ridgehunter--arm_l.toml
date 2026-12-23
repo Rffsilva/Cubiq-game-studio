@@ -1,0 +1,30 @@
+format = 1
+model = "fa60e8ce012d82c664950390735c4375"
+size = [
+    8,
+    15,
+    7,
+]
+solid = 343
+description = "part of the model troll_brom_ridgehunter"
+source = "part of assets/clay/troll_brom_ridgehunter.clay"
+created = "2026-12-23T18:09:31Z"
+materials = [
+    [
+    577,
+    325,
+],
+    [
+    588,
+    18,
+],
+]
+
+[fine]
+model = "aad3eed54f9958d6dca3129950d60b8d"
+size = [
+    29,
+    58,
+    28,
+]
+detail = 4

@@ -1,0 +1,30 @@
+format = 1
+model = "eb5fe11b5eba57ce12a77b59f28215ec"
+size = [
+    3,
+    5,
+    4,
+]
+solid = 26
+description = "part of the model goblin_snaggle"
+source = "part of assets/clay/goblin_snaggle.clay"
+created = "2026-12-23T18:04:26Z"
+materials = [
+    [
+    489,
+    19,
+],
+    [
+    538,
+    7,
+],
+]
+
+[fine]
+model = "63f756927764be7932e0421d6f7b416d"
+size = [
+    12,
+    20,
+    14,
+]
+detail = 4

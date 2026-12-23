@@ -1,0 +1,46 @@
+format = 1
+model = "e131cadc508d36ec9ee205f662a080e8"
+size = [
+    44,
+    3,
+    9,
+]
+solid = 167
+description = "part of the model skeleton_knell"
+source = "part of assets/clay/skeleton_knell.clay"
+created = "2026-12-23T18:05:12Z"
+materials = [
+    [
+    505,
+    100,
+],
+    [
+    512,
+    31,
+],
+    [
+    517,
+    24,
+],
+    [
+    502,
+    7,
+],
+    [
+    513,
+    4,
+],
+    [
+    506,
+    1,
+],
+]
+
+[fine]
+model = "51866c0367a2f4e2ab91081fe9340d74"
+size = [
+    176,
+    12,
+    35,
+]
+detail = 4

@@ -1,0 +1,101 @@
+model troll_ulgrim "Ulgrim, the Mountain: a vast sleepy cave toad under an indigo mushroom cap"
+style plain shade=0 light=0 grain=0 edges=0 facets=0
+output voxels
+color bark #785032 rough=0.75
+color black #0f0f14 rough=0.75
+color bone #e6dcb9 rough=0.75
+color cap #4b418c rough=0.75
+color cyan #41f0dc rough=0.5 glow=1
+color eye #ffd73c rough=0.5 glow=1
+color hide_l #b9915a rough=0.75
+color lime #cdc8b4 rough=0.75
+color rock #8c8c87 rough=0.75
+color rock_d #555555 rough=0.75
+color rock_l #b9b9b4 rough=0.75
+color spot #dcd2eb rough=0.75
+color strap #3c2d1e rough=0.75
+color toad #696937 rough=0.75
+color toad_d #413c23 rough=0.75
+color toad_l #8c8750 rough=0.75
+color toadb #d7c38c rough=0.75
+
+def spike x=0 y=0 z=0 dx=0 dy=0.2 dz=0 r=0.04 c=bone n=5
+  tube x,y,z x+dx,y+dy,z+dz r=r,0.004 sides=n color=c
+end
+def shard x=0 y=0 z=0 dx=0 dy=0.3 dz=0 r=0.05 c=ice
+  tube x,y,z x+dx*0.6,y+dy*0.6,z+dz*0.6 x+dx,y+dy,z+dz r=r*0.75,r,0.004 sides=5 straight color=c
+end
+def rocky x=0 y=0 z=0 s=0.3 t=0.25 w=0.3 a=0 c=rock
+  ball at=x,y,z size=s,t,w sides=6 turn=a,a*0.7,a*1.7 color=c
+end
+def cap x=0 y=0 z=0 r=0.1 h=0.08 c=fungus c2=fungus_l
+  cyl r=r*0.35,r*0.3 height=h*1.1 base at=x,y-h*0.6,z color=c2
+  ball at=x,y+h*0.45,z size=r*2,h*1.2,r*2 color=c
+end
+def ringof n=8 r=0.15 h=0.2 y=0 k=0.03 lean=0.05 c=bone odd=0
+  for q 0..n-1
+    let g = h*(1-odd*(q%2))
+    tube r*cos(q*360/n),y,r*sin(q*360/n) (r+lean)*cos(q*360/n),y+g,(r+lean)*sin(q*360/n) r=k,0.004 sides=5 color=c
+  end
+end
+
+part hips at=-0.182,2.093,0  scale=4.55
+  ball at=-0.06,0.02,0 size=1.02,0.72,1.16 color=toad_d
+  ball at=0.3,-0.06,0 size=0.6,0.56,0.86 color=toadb
+  ball at=-0.3,0.2,0.36 size=0.24,0.2,0.24 pair color=toad_l
+part chest on hips at=0,0.14,0 
+  ball at=-0.04,0.2,0 size=0.94,0.84,1.1 color=toad
+  ball at=0.24,0.02,0 size=0.6,0.6,0.86 color=toadb
+  ball at=-0.24,0.42,0.38 size=0.22,0.18,0.22 pair color=toad_l
+  ball at=-0.02,0.34,0.5 size=0.18,0.16,0.14 pair color=toad_l
+  ball at=-0.42,0.2,0.24 size=0.2,0.24,0.2 pair color=toad_l
+  // the trolls' rope, charms and cairn stones
+  ring r=0.56 thick=0.08 at=0.0,0.18,0 turn=16,0,0 color=hide_l
+  tube 0.58-0.05*abs(i-2),0.08,0.15*(i-2) 0.66-0.06*abs(i-2),-0.08-0.06*(i%2),0.15*(i-2) r=0.03 copies=5 color=strap
+  ball at=0.67-0.06*abs(i-2),-0.12-0.06*(i%2),0.15*(i-2) size=0.09,0.15,0.11 copies=5 color=bone
+  use shard x=-0.3-0.06*i y=0.52-0.2*i z=0 dx=-0.24 dy=0.44-0.06*i dz=0 r=0.13 c=cyan copies=3
+  use shard x=-0.32 y=0.36 z=0.18 dx=-0.24 dy=0.28 dz=0.12 r=0.09 c=cyan pair
+part head on chest at=0.18,0.44,0 
+// the cap
+  cyl r=0.24,0.2 height=0.24 at=-0.18,0.32,0 color=lime
+  ball at=-0.24,0.54,0 size=1.16,0.5,1.36 color=cap
+  cut box at=-0.24,0.24,0 size=2,0.46,2
+  ball at=0.04,0.06,0 size=0.72,0.48,0.88 color=toad
+  ball at=0.14,-0.08,0 size=0.6,0.32,0.8 color=toadb
+  tube 0.28,-0.04,0.34 0.44,-0.0,0.16 0.47,-0.01,0 0.44,-0.0,-0.16 0.28,-0.04,-0.34 r=0.025 color=black
+  ball at=0.2,0.24,0.25 size=0.26,0.25,0.25 pair color=toad_l
+  ball at=0.27,0.22,0.27 size=0.17,0.17,0.17 pair color=eye
+  box at=0.355,0.2,0.27 size=0.03,0.035,0.1 pair color=black
+  ball at=0.24,0.3,0.26 size=0.25,0.16,0.27 turn=14,0,0 pair color=toad_d
+  ball at=0.42,0.08,0.05 size=0.04,0.03,0.03 pair color=black
+  tube -0.24+0.53*cos(i*30),0.47,0.63*sin(i*30) -0.24+0.53*cos(i*30+30),0.47,0.63*sin(i*30+30) r=0.045 copies=12 color=cyan
+  ball at=-0.24,0.59,0 size=1.1,0.44,1.28 color=cap
+  ball at=-0.24+0.34*cos(i*72),0.72,0.4*sin(i*72) size=0.22,0.13,0.22 copies=5 color=spot
+  ball at=-0.22,0.81,0.04 size=0.26,0.09,0.24 color=spot
+  tube -0.24+0.54*cos(i*40+20),0.47,0.64*sin(i*40+20) -0.24+0.55*cos(i*40+20),0.3-0.07*(i%2),0.65*sin(i*40+20) r=0.022,0.008 copies=9 color=cyan
+part arm on chest at=0.06,0.22,0.52 pair 
+  ball at=0,0,0.02 size=0.42,0.42,0.38 color=toad
+  tube 0,0,0.02 0.06,-0.32,0.1 r=0.17,0.14 color=toad
+part elbow on arm at=0.06,-0.32,0.1 
+  tube 0,0.02,0 0.08,-0.28,0.0 r=0.15,0.13 color=toad
+  ring r=0.14 thick=0.05 at=0.04+0.02*i,-0.14-0.07*i,0 copies=2 color=hide_l
+  ball at=-0.04,0.0,0.1 size=0.14,0.14,0.12 color=toad_l
+part hand on elbow at=0.08,-0.28,0 
+  ball at=0.03,-0.08,0 size=0.32,0.22,0.3 color=toad_d
+  tube 0.06,-0.08,0.04*(i-1) 0.24,-0.12,0.15*(i-1) r=0.07,0.055 copies=3 color=toad_d
+  ball at=0.26,-0.12,0.16*(i-1) size=0.13,0.11,0.13 copies=3 color=toad_l
+part leg on hips at=-0.04,-0.04,0.42 pair 
+  ball at=0.04,-0.02,0.08 size=0.7,0.5,0.4 color=toad
+part knee on leg at=0.16,-0.12,0.1 
+  ball at=-0.02,-0.05,0 size=0.4,0.32,0.3 color=toad
+part foot on knee at=-0.02,-0.18,0.02 
+  ball at=0.06,-0.05,0 size=0.44,0.16,0.3 color=toad_d
+  ball at=0.3-0.03*abs(i-1),-0.06,0.13*(i-1) size=0.18,0.12,0.13 copies=3 color=toad_l
+part weapon on hand_r at=0.06,-0.1,0 
+  tube -0.3,0,0 0.9,0,0 r=0.055,0.065 color=bark
+  use rocky x=0.98 y=0 z=0 s=0.3 t=0.5 w=0.56 a=0 c=rock_d
+  use rocky x=1.22 y=0.02 z=0.02 s=0.32 t=0.44 w=0.46 a=30 c=rock
+  use rocky x=1.44 y=0 z=0 s=0.26 t=0.32 w=0.34 a=60 c=rock_l
+  ring r=0.14 thick=0.05 at=0.8,0,0 aim=1,0,0 color=hide_l
+  use shard x=1.0 y=0 z=0.2 dx=0.3 dy=0.02 dz=0.22 r=0.09 c=cyan pair
+  use shard x=1.05 y=0.2 z=0 dx=0.24 dy=0.24 dz=0 r=0.08 c=cyan

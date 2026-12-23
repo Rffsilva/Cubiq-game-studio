@@ -1,6 +1,6 @@
 """Builds every part into a project, one after the other: python3 build.py PROJECT [part ...]
 Each part's build.py has build(m); m is an open engine (lib/mcp.py)."""
-import importlib.util, os, sys, time
+import importlib.util, os, subprocess, sys, time
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE+'/lib')
 from mcp import Mcp
 ORDER = 'world heroes beasts1 beasts2 effects castle lands dungeon foes sheet modes ui sound'.split()
@@ -13,4 +13,9 @@ def main(project, parts):
         try: mod.build(m)
         finally: m.close(); sys.path.pop(0)
         print(f'{p}: done in {time.time()-t:.0f} s', flush=True)
-if __name__ == '__main__': main(os.path.abspath(sys.argv[1]), sys.argv[2:])
+if __name__ == '__main__':
+    # a process for each part: several have modules of the same name
+    project, parts = os.path.abspath(sys.argv[1]), sys.argv[2:] or ORDER
+    if len(parts) == 1: main(project, parts)
+    else:
+        for p in parts: subprocess.run([sys.executable, os.path.abspath(__file__), project, p], check=True)

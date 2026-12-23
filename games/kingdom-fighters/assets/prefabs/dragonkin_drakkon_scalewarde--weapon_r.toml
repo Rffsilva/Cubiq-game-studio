@@ -1,0 +1,38 @@
+format = 1
+model = "b4f8cde57a58167d7ca97b960cf6171a"
+size = [
+    27,
+    7,
+    10,
+]
+solid = 390
+description = "part of the model dragonkin_drakkon_scalewarden"
+source = "part of assets/clay/dragonkin_drakkon_scalewarden.clay"
+created = "2026-12-23T18:13:52Z"
+materials = [
+    [
+    670,
+    333,
+],
+    [
+    597,
+    42,
+],
+    [
+    638,
+    10,
+],
+    [
+    678,
+    5,
+],
+]
+
+[fine]
+model = "b52fd1e0a325f0bca0a51389cb61b32a"
+size = [
+    106,
+    26,
+    40,
+]
+detail = 4

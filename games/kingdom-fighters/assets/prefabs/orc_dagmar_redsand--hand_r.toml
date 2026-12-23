@@ -1,0 +1,38 @@
+format = 1
+model = "3090683c7d833a46ef68de6cfa091cac"
+size = [
+    31,
+    10,
+    3,
+]
+solid = 26
+description = "part of the model orc_dagmar_redsand"
+source = "part of assets/clay/orc_dagmar_redsand.clay"
+created = "2026-12-23T18:05:44Z"
+materials = [
+    [
+    505,
+    12,
+],
+    [
+    552,
+    10,
+],
+    [
+    506,
+    2,
+],
+    [
+    512,
+    2,
+],
+]
+
+[fine]
+model = "88ed73e97188375018a1349a30430281"
+size = [
+    121,
+    39,
+    10,
+]
+detail = 4

@@ -1,0 +1,30 @@
+format = 1
+model = "39b5c961d632fe352af8d911363150d3"
+size = [
+    8,
+    10,
+    6,
+]
+solid = 165
+description = "part of the model troll_champion"
+source = "part of assets/clay/troll_champion.clay"
+created = "2026-12-23T18:08:03Z"
+materials = [
+    [
+    576,
+    98,
+],
+    [
+    577,
+    67,
+],
+]
+
+[fine]
+model = "b29515c267c0d99f720f7874a0812fdd"
+size = [
+    30,
+    37,
+    24,
+]
+detail = 4

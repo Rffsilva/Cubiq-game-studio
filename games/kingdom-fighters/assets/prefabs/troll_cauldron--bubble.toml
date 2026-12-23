@@ -1,0 +1,30 @@
+format = 1
+model = "dc2fbdd6d6baafb6fb473a9c9cb208d4"
+size = [
+    10,
+    5,
+    13,
+]
+solid = 104
+description = "part of the model troll_cauldron"
+source = "part of assets/clay/troll_cauldron.clay"
+created = "2026-12-23T18:10:58Z"
+materials = [
+    [
+    687,
+    100,
+],
+    [
+    670,
+    4,
+],
+]
+
+[fine]
+model = "fbf391baf49d73df0782a5d3df0b0324"
+size = [
+    37,
+    18,
+    50,
+]
+detail = 4

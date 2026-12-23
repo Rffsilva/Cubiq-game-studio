@@ -1,0 +1,85 @@
+model skeleton_cartographer
+style plain shade=0 light=0 edges=0 grain=0
+output voxels
+color hide #7a4a28 rough=0.75
+color hide2 #56331c rough=0.75
+color hide3 #3a2214 rough=0.75
+color gold #dca832 rough=0.75
+color gold2 #96701c rough=0.75
+color brass #c08a3a rough=0.75
+color wood #6b452a rough=0.75
+color bone #e8dfc4 rough=0.75
+color bone2 #bfb08a rough=0.75
+color dark #17161b rough=0.75
+color cream #ddd2ae rough=0.75
+color cream2 #a89c78 rough=0.75
+color navy #2c2c48 rough=0.75
+color navy2 #1c1c30 rough=0.75
+color blue #4a78ac rough=0.75
+color white #f2f0ea rough=0.75
+color ghost #7fe6ff glow=1 rough=0.5
+color hollow #cfeeff glow=1 rough=0.5
+part hips at=0,1.04,0 scale=1.3000
+  hull -.07,.06,-.14 -.07,.06,.14 .07,.05,-.15 .07,.05,.15 0,-.10,-.05 0,-.10,.05 color=bone
+  tube 0,0,0 -.02,.20,0 r=.045 sides=6 color=bone2
+  cyl 0,0.1,0 0,-0.66,0 r=0.18,0.36 sides=9 color=navy
+  cyl 0,-0.590,0 0,-0.665,0 r=0.355,0.367 sides=9 color=navy2
+  ring r=.275 thick=.025,.03 at=0,-.34,0 color=ghost
+  box at=.10,-.02,.24 size=.20,.18,.10 color=hide
+part chest on hips at=0,0.17,0
+  ball at=-.01,.19,0 size=.20,.30,.26 sides=7 color=dark
+  ring at=.0,.09+.075*i,0 r=.128-.006*i thick=.036 turn=10,0,0 copies=4 color=bone
+  box at=.125,.21,0 size=.04,.26,.05 color=bone
+  tube -.10,0,0 -.12,.20,0 -.05,.40,0 r=.035 sides=5 color=bone2
+  tube 0,.34,-.23 .04,.35,0 0,.34,.23 r=.032 sides=5 color=bone
+  cyl -.05,.36,0 0.000,0.550,0.000 r=.035 sides=6 color=bone2
+  cyl 0,-.02,0 0,.34,0 r=0.155,0.210 sides=8 color=navy
+  hull -.12,.28,-.27 -.12,.28,.27 .10,.28,-.27 .10,.28,.27 -.08,.40,-.18 -.08,.40,.18 .06,.39,-.18 .06,.39,.18 color=navy
+  cyl 0,.30,0 0,.41,0 r=.29,.16 sides=8 color=navy2
+  ring r=.29 thick=.03 at=0,.30,0 color=brass
+  hull .14,.32,-.2 .20,.26,-.16 .0,.0,.2 .12,-.04,.18 .2,.12,.02 .18,.06,.06 .08,.34,-.2 color=wood
+  cyl -.24,-.06,-.22 -.30,.56,.02 r=.055 sides=6 color=cream
+  cyl -.28,-.06,-.04 -.34,.62,-.14 r=.06 sides=6 color=cream2
+  cyl -.26,-.04,.14 -.30,.52,.24 r=.055 sides=6 color=cream
+  box at=-.25,.18,.0 size=.12,.10,.44 color=hide2
+part head on chest at=0.03,0.45,0
+  ball at=-0.010,0.220,0.000 size=0.360,0.340,0.330 sides=9 color=bone
+  box at=0.100,0.060,0.000 size=0.170,0.120,0.200 top=1,1.15 round=.015 color=bone
+  ball at=0.145,0.200,0.075 size=0.090,0.120,0.115 sides=7 pair color=dark
+  ball at=0.175,0.195,0.075 size=0.045,0.055,0.055 sides=6 pair color=ghost
+  box at=0.175,0.125,0.000 size=.03,0.050,0.045 color=dark
+  box at=0.185,0.055,-0.075 size=.02,0.070,.012 copies=5 step=0,0,0.0375 color=dark
+  cyl -.02,.28,0 -.02,.46,0 r=.23,.24 sides=9 color=navy
+  cyl -.02,.44,0 -.02,.56,0 r=.36,.37 sides=11 color=navy
+  cyl -.02,.55,0 -.02,.58,0 r=.10 sides=8 color=cream
+  tube -.12,.54,-.18 -.16,.74,-.20 -.26,.92,-.18 r=.035,.05,.006 sides=5 color=white
+  cyl .15,.20,.08 .24,.20,.085 r=.075 sides=8 color=brass
+  cyl .22,.20,.083 .26,.20,.087 r=.055 sides=8 color=hollow
+  hull -.10,.36,-.24 -.10,.36,.24 -.22,.30,-.18 -.22,.30,.18 -.20,-.04,-.22 -.20,-.04,.22 color=navy2
+part arm on chest at=0,0.33,0.245 pair
+  ball size=.11 sides=6 color=bone
+  tube 0,0,0 0,-0.3,0 r=.034,.03 sides=6 color=bone
+  cyl 0,.03,0 0,-0.300,0 r=.085,.065 sides=6 color=navy
+part elbow on arm at=0,-0.3,0
+  ball size=.085 sides=6 color=bone2
+  tube 0,0,0 0,-0.3,0 r=.03,.028 sides=6 color=bone
+  cyl 0,.0,0 0,-0.276,0 r=0.07,0.13 sides=6 color=navy
+part hand on elbow at=0,-0.3,0
+  box at=.01,-.06,0 size=.12,.12,.10 round=.02 color=bone
+part leg on hips at=0,-0.02,0.11 pair
+  ball size=.12 sides=6 color=bone2
+  tube 0,0,0 0,-0.38,0 r=.042,.034 sides=6 color=bone
+part knee on leg at=0,-0.38,0
+  ball size=.10 sides=6 color=bone2
+  tube 0,0,0 0,-0.35,0 r=.036,.03 sides=6 color=bone
+part foot on knee at=0,-0.35,0
+  hull -.06,-.07,-.04 -.06,-.07,.04 -.04,.04,-.035 -.04,.04,.035 .17,-.07,-.065 .17,-.07,.065 .10,-.01,-.04 .10,-.01,.04 color=bone
+to hand_r
+  cyl -0.600,-0.060,0.000 0.680,-0.060,0.000 r=0.03 sides=6 color=gold2
+  cyl -0.090,-0.060,0.000 0.090,-0.060,0.000 r=0.041 sides=6 color=hide3
+to hand_r
+  cyl .92,-.06,-.03 .92,-.06,.03 r=.20 sides=12 color=blue
+  ring r=.21 thick=.05,.09 at=.92,-.06,0 aim=right color=brass
+  hull .76,-.06,-.045 .76,-.06,.045 .92,-.02,0 .92,-.10,0 1.08,-.06,-.045 1.08,-.06,.045 color=hollow
+  ball at=.92,-.06,0 size=.07,.07,.12 sides=6 color=gold
+  cyl 1.13,-.06,0 1.24,-.06,0 r=.035,.005 sides=5 color=brass

@@ -1,0 +1,105 @@
+model dragonkin_syrah_windtalon "Syrah Windtalon, Skyshot"
+style plain shade=0 light=0 grain=0 edges=0 facets=0
+output voxels
+color bark_l #aa7d4b rough=0.75
+color bolt #a0f0ff rough=0.5 glow=1
+color bone #e6dcb9 rough=0.75
+color bone_d #af9b6e rough=0.75
+color cream #f5ebd7 rough=0.75
+color eye #ffd73c rough=0.5 glow=1
+color gold #e1af32 rough=0.4 metal=1
+color hide #8c6941 rough=0.75
+color hide_d #554128 rough=0.75
+color hide_l #b9915a rough=0.75
+color icefire #78d7ff rough=0.5 glow=1
+color quill #e15f1e rough=0.75
+color quill_l #fab43c rough=0.75
+color quilt #2d6e8c rough=0.75
+color red_d #6e191e rough=0.75
+
+def spike x=0 y=0 z=0 dx=0 dy=0.2 dz=0 r=0.04 c=bone n=5
+  tube x,y,z x+dx,y+dy,z+dz r=r,0.004 sides=n color=c
+end
+def shard x=0 y=0 z=0 dx=0 dy=0.3 dz=0 r=0.05 c=ice
+  tube x,y,z x+dx*0.6,y+dy*0.6,z+dz*0.6 x+dx,y+dy,z+dz r=r*0.75,r,0.004 sides=5 straight color=c
+end
+def rocky x=0 y=0 z=0 s=0.3 t=0.25 w=0.3 a=0 c=rock
+  ball at=x,y,z size=s,t,w sides=6 turn=a,a*0.7,a*1.7 color=c
+end
+def cap x=0 y=0 z=0 r=0.1 h=0.08 c=fungus c2=fungus_l
+  cyl r=r*0.35,r*0.3 height=h*1.1 base at=x,y-h*0.6,z color=c2
+  ball at=x,y+h*0.45,z size=r*2,h*1.2,r*2 color=c
+end
+def ringof n=8 r=0.15 h=0.2 y=0 k=0.03 lean=0.05 c=bone odd=0
+  for q 0..n-1
+    let g = h*(1-odd*(q%2))
+    tube r*cos(q*360/n),y,r*sin(q*360/n) (r+lean)*cos(q*360/n),y+g,(r+lean)*sin(q*360/n) r=k,0.004 sides=5 color=c
+  end
+end
+
+part hips at=0,1.025,0  scale=1.25
+  ball at=0,0.0,0 size=0.42,0.36,0.3696 color=quill
+  ring r=0.21 thick=0.05,0.08 at=0,0.05,0 color=hide_d
+  hull 0.2,0.04,-0.11 0.2,0.04,0.11 0.24,-0.34,-0.08 0.24,-0.34,0.08 0.15,0.04,0 color=quilt
+part chest on hips at=0,0.1,0 
+  ball at=0.03,0.16,0 size=0.3772,0.52,0.42 color=quill
+  ball at=0.0,0.37,0 size=0.46,0.36,0.5544 color=quill
+  paint ball at=0.2132,0.12,0 size=0.3,0.8,0.2688 color=cream
+  box at=0.2145-0.006*(i-1.5)*(i-1.5),0.02+0.1*i,0 size=0.03,0.02,0.2184-0.02*abs(i-1.5) copies=4 color=bone_d
+  hull -0.16,0.52-0.17*i,0.02 -0.16,0.52-0.17*i,-0.02 -0.16,0.36-0.17*i,0.02 -0.16,0.36-0.17*i,-0.02 -0.36,0.54-0.17*i,0 copies=3 color=quill_l
+  ball at=0.02,0.2,0 size=0.4,0.46,0.46 color=quilt
+  tube -0.2,0.44,0.18815999999999997 0.2,0.3,0 0.2,0.06,-0.16 r=0.045x0.03 color=hide_l
+  tube -0.24,0.02,-0.14 -0.26,0.5,0.14 r=0.085 color=hide
+  tube -0.25,0.5,0.12+0.03*i -0.27,0.72,0.2+0.04*i r=0.012 copies=3 color=bark_l
+  ball at=-0.27,0.73,0.2+0.04*i size=0.05,0.1,0.03 copies=3 color=cream
+part head on chest at=0.0775,0.53,0 scale=1.0
+  tube -0.05-0.017499999999999998,-0.08-0.05,0 -0.02-0.005000000000000001,-0.020000000000000004,0 0.02,0.08,0 r=0.155,0.1275,0.115 color=quill
+  ball at=0.03,0.13,0 size=0.29,0.25,0.26 color=quill
+  tube 0.08,0.1,0 0.26,0.075,0 0.34,0.07,0 r=0.11,0.085x0.07,0.07x0.05 color=quill
+  tube 0.06,0.03,0 0.28,0.01,0 r=0.085x0.05,0.06x0.035 color=cream
+  tube 0.05,0.2,0.085 0.14,0.2,0.09 0.2,0.15,0.05 r=0.035,0.035,0.012 pair color=red_d
+  ball at=0.135,0.155,0.1 size=0.075,0.055,0.05 pair color=eye
+  ball at=0.36,0.1,0.035 size=0.05,0.04,0.035 pair color=red_d
+  tube 0.3-0.07*i,0.045,0.062+0.01*i 0.3-0.07*i,-0.01,0.066+0.01*i r=0.016,0.003 sides=4 copies=3 pair color=bone
+  tube -0.02,0.2,0.09 -0.14,0.29,0.14 -0.3,0.31,0.15 r=0.045,0.035,0.004 sides=6 pair color=cream
+  hull 0.06,0.24,0 -0.1,0.2,0.015 -0.1,0.2,-0.015 -0.12,0.4,0 -0.2,0.1,0 color=quill_l
+  tube -0.02,0.24,0.04*(i-1) -0.2,0.36,0.08*(i-1) -0.42,0.36+0.05*(i%2),0.1*(i-1) r=0.04,0.05x0.02,0.004 copies=3 color=icefire
+  ring r=0.14 thick=0.03 at=0,0.2,0 color=gold
+part arm on chest at=0,0.4,0.2688 pair 
+  ball at=0,0,0.01 size=0.25,0.26,0.24 color=quill
+  tube 0,0,0.02 0.0,-0.3,0.05 r=0.1,0.082 color=quill
+part elbow on arm at=0,-0.3,0.05 
+  tube 0,0.01,0 0.01,-0.12,0 0.03,-0.28,0 r=0.08,0.1,0.075 color=quill
+  hull -0.06,0.02,0.02 -0.06,0.02,-0.02 -0.06,-0.16,0 -0.2,0.06,0 color=quill_l
+part hand on elbow at=0.03,-0.28,0 
+  ball at=0.0,-0.06,0 size=0.17,0.16,0.14 color=red_d
+  tube 0.06-0.055*i,-0.1,0.01 0.075-0.055*i,-0.17,0 0.06-0.055*i,-0.225,-0.03 r=0.033,0.03,0.004 copies=3 color=bone
+  tube 0.05,-0.03,-0.04 0.11,-0.09,-0.06 r=0.034,0.008 color=bone
+part leg on hips at=0,-0.03,0.1344 pair 
+  tube 0,0.03,0 0.05,-0.14,0.02 0.09,-0.32,0.02 r=0.155,0.145,0.1 color=quill
+part knee on leg at=0.09,-0.32,0.02 
+  tube 0,0.01,0 -0.05,-0.13,0 -0.13,-0.3,0 r=0.1,0.09,0.068 color=red_d
+part foot on knee at=-0.13,-0.3,0 
+  tube 0,0,0 0.08,-0.1,0 r=0.068,0.08 color=red_d
+  tube 0.05,-0.12,0 0.24,-0.13,0.085*(i-1) r=0.065,0.045 copies=3 color=quill
+  tube 0.24,-0.125,0.085*(i-1) 0.34,-0.15,0.1*(i-1) r=0.038,0.004 copies=3 color=bone
+part tail on hips at=-0.14,0,0 
+  tube 0.1,0.02,0 -0.18,-0.1,0 -0.4,-0.3,0 r=0.17,0.13,0.095 color=quill
+  hull -0.06,0.1,0.015 -0.06,0.1,-0.015 -0.24,-0.03,0 -0.27,0.16,0 color=quill_l
+part tail2 on tail at=-0.4,-0.3,0 
+  tube 0.02,0.01,0 -0.2,-0.13,0 -0.45,-0.16,0 -0.72,-0.06,0 r=0.095,0.07,0.045,0.006 color=quill
+  hull -0.02,0.07,0.015 -0.02,0.07,-0.015 -0.16,-0.03,0 -0.22,0.13,0 color=quill_l
+part wing on chest at=-0.14,0.42,0.12 pair turn=0,-28,0
+  plate 0.0,0 0.0992,0.31 -0.26039999999999996,0.3472 -0.186,0.186 -0.26039999999999996,0.0248 plane=top thick=0.035 color=quill_l
+  tube 0,0,0 0.062,0.0186,0.1364 0.0992,0,0.31 r=0.0341,0.027899999999999998,0.0248 color=red_d
+  tube 0.0,0,0.0124 -0.248,0,0.031 r=0.0186,0.0062 color=red_d
+part wingtip on wing at=0.0992,0,0.31 
+  plate 0,0 0.0248,0.31 -0.0868,0.6076 -0.16740000000000002,0.3844 -0.3472,0.372 -0.2852,0.1984 -0.3596,0.0372 plane=top thick=0.03 color=quill_l
+  tube 0,0,0 0.031,0.0124,0.31 -0.0868,0,0.62 r=0.02604,0.01984,0.00496 color=red_d
+  tube 0,0,0 -0.1364,0.0124,0.22319999999999998 -0.3534,0,0.3782 r=0.02108,0.01612,0.00496 color=red_d
+  tube 0,0,0 -0.1736,0.0062,0.0372 -0.36579999999999996,0,0.0372 r=0.02108,0.01488,0.00496 color=red_d
+  tube 0,0,0 0.0992,0.0434,0.0124 r=0.02108,0.004 sides=5 color=bone
+part weapon on hand_l at=0.01,-0.075,0 
+  tube -0.1,0,-0.66 0.14,0,-0.44 0.2,0,-0.14 0.2,0,0.14 0.14,0,0.44 -0.1,0,0.66 r=0.012,0.04,0.04,0.04,0.04,0.012 color=gold
+  tube -0.09,0,-0.65 -0.09,0,0.65 r=0.008 color=bolt
+  hull 0.16,0,0.36 -0.02,0,0.6 -0.12,0,0.44 0.02,0.012,0.46 0.02,-0.012,0.46 pair color=icefire

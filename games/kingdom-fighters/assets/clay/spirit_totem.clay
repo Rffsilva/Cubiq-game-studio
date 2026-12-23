@@ -1,0 +1,35 @@
+model spirit_totem
+style plain shade=0 light=0 edges=0 grain=0
+output voxels
+color wood2 #472c1a rough=0.75
+color rope #b89a66 rough=0.75
+color bone #e8dfc4 rough=0.75
+color soil #4a3a2a rough=0.75
+color hex #b26bff glow=1 rough=0.5
+part hips at=0,0,0 scale=1.1000
+  cyl 0,0,0 0,.14,0 r=.44,.34 sides=8 color=soil
+  cyl 0,.1,0 0,2.0,0 r=.12,.09 sides=7 color=wood2
+  cyl .30,.02,0 .42,.34,0 r=.05,.006 sides=5 ring=6 color=bone
+  ring r=.15 thick=.05 at=0,.62,0 color=rope
+  ring r=.14 thick=.05 at=0,1.12,0 color=rope
+  tube 0,1.5,.08 .02,1.66,.34 -.02,1.96,.50 r=.06,.05,.008 sides=6 pair color=bone
+  ball at=0.120,0.471,0.000 size=0.340 sides=7 color=bone
+  box at=0.215,0.291,0.000 size=0.170,0.143,0.187 color=bone
+  ball at=0.263,0.447,-0.075 size=0.102 sides=5 color=hex
+  ball at=0.263,0.447,0.075 size=0.102 sides=5 color=hex
+  ball at=0.120,0.948,0.000 size=0.320 sides=7 color=bone
+  box at=0.210,0.778,0.000 size=0.160,0.134,0.176 color=bone
+  ball at=0.254,0.926,-0.070 size=0.096 sides=5 color=hex
+  ball at=0.254,0.926,0.070 size=0.096 sides=5 color=hex
+  ball at=0.120,1.408,0.000 size=0.320 sides=7 color=bone
+  box at=0.210,1.238,0.000 size=0.160,0.134,0.176 color=bone
+  ball at=0.254,1.386,-0.070 size=0.096 sides=5 color=hex
+  ball at=0.254,1.386,0.070 size=0.096 sides=5 color=hex
+  ball at=0.020,2.026,0.000 size=0.440 sides=7 color=bone
+  box at=0.143,1.793,0.000 size=0.220,0.185,0.242 color=bone
+  ball at=0.205,1.995,-0.097 size=0.132 sides=5 color=hex
+  ball at=0.205,1.995,0.097 size=0.132 sides=5 color=hex
+part flame on hips at=0,2.1,0
+  cyl 0,.0,0 -.02,.44,0 r=.16,.01 sides=7 color=hex
+  cyl .06,.02,.08 .10,.28,.12 r=.08,.008 sides=5 color=hex
+  cyl -.04,.02,-.08 -.10,.32,-.12 r=.08,.008 sides=5 color=hex

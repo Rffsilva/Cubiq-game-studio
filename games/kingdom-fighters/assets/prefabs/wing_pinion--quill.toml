@@ -1,0 +1,46 @@
+format = 1
+model = "a17e463ff444ae1cf8f37b9abfa53950"
+size = [
+    10,
+    48,
+    14,
+]
+solid = 584
+description = "part of the model wing_pinion"
+source = "part of assets/clay/wing_pinion.clay"
+created = "2026-12-23T18:15:40Z"
+materials = [
+    [
+    611,
+    242,
+],
+    [
+    664,
+    190,
+],
+    [
+    672,
+    137,
+],
+    [
+    595,
+    9,
+],
+    [
+    674,
+    5,
+],
+    [
+    690,
+    1,
+],
+]
+
+[fine]
+model = "fbe414ef892f6e6e65a45415faec0e4b"
+size = [
+    40,
+    191,
+    54,
+]
+detail = 4

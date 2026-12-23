@@ -1,0 +1,30 @@
+format = 1
+model = "23730218c20fa58a93601dc6943bbaf5"
+size = [
+    4,
+    5,
+    4,
+]
+solid = 20
+description = "part of the model goblin_mazka"
+source = "part of assets/clay/goblin_mazka.clay"
+created = "2026-12-23T18:04:24Z"
+materials = [
+    [
+    533,
+    18,
+],
+    [
+    489,
+    2,
+],
+]
+
+[fine]
+model = "1e8209e31530a12bbd85b6daf36286b1"
+size = [
+    14,
+    20,
+    14,
+]
+detail = 4

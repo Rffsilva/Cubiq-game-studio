@@ -1,0 +1,50 @@
+format = 1
+model = "8e20878f3962f5cba9678fa58fed1958"
+size = [
+    23,
+    34,
+    42,
+]
+solid = 8131
+description = "part of the model dragonkin_ember"
+source = "part of assets/clay/dragonkin_ember.clay"
+created = "2026-12-23T18:14:16Z"
+materials = [
+    [
+    646,
+    5238,
+],
+    [
+    647,
+    2506,
+],
+    [
+    648,
+    134,
+],
+    [
+    672,
+    118,
+],
+    [
+    663,
+    68,
+],
+    [
+    680,
+    46,
+],
+    [
+    605,
+    21,
+],
+]
+
+[fine]
+model = "e23c40ecf64ce631efdea57513ac8f00"
+size = [
+    90,
+    136,
+    168,
+]
+detail = 4

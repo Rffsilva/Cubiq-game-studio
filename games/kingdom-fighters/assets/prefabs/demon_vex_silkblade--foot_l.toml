@@ -1,0 +1,30 @@
+format = 1
+model = "a4fc2ddaef268b7c10b0de4ef140a57d"
+size = [
+    4,
+    4,
+    2,
+]
+solid = 10
+description = "part of the model demon_vex_silkblade"
+source = "part of assets/clay/demon_vex_silkblade.clay"
+created = "2026-12-23T18:11:28Z"
+materials = [
+    [
+    631,
+    5,
+],
+    [
+    640,
+    5,
+],
+]
+
+[fine]
+model = "976803ef742e9008ff37c5bb9b8687bb"
+size = [
+    16,
+    14,
+    7,
+]
+detail = 4

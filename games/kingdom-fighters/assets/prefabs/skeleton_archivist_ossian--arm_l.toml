@@ -1,0 +1,30 @@
+format = 1
+model = "03366d072a281978d391d58a0e26f4d3"
+size = [
+    3,
+    6,
+    3,
+]
+solid = 16
+description = "part of the model skeleton_archivist_ossian"
+source = "part of assets/clay/skeleton_archivist_ossian.clay"
+created = "2026-12-23T18:04:57Z"
+materials = [
+    [
+    536,
+    11,
+],
+    [
+    516,
+    5,
+],
+]
+
+[fine]
+model = "229d8df6cadf29e5c85d6a78d9f6f813"
+size = [
+    10,
+    24,
+    10,
+]
+detail = 4

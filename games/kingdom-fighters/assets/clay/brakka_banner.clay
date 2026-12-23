@@ -1,0 +1,26 @@
+model brakka_banner
+style plain shade=0 light=0 edges=0 grain=0
+output voxels
+color steel #9aa2ae rough=0.75
+color wood #6b452a rough=0.75
+color wood2 #472c1a rough=0.75
+color bone #e8dfc4 rough=0.75
+color dark #17161b rough=0.75
+color red #b0242a rough=0.75
+color red2 #6e151b rough=0.75
+color grey #8c8884 rough=0.75
+color grey2 #5a5652 rough=0.75
+part hips at=0,0,0 scale=1.1000
+  cyl 0,0,0 0,.16,0 r=.42,.30 sides=8 color=grey2
+  ball at=.30,.08,0 size=.22,.2,.22 sides=6 ring=6 color=grey
+  cyl 0,.1,0 0,2.9,0 r=.05,.04 sides=6 color=wood2
+  cyl 0,2.85,0 0,3.2,0 r=.07,.006 sides=5 color=steel
+part cloth on hips at=0,2.66,0
+  cyl 0.060,0.000,-0.616 0.060,0.000,0.616 r=.022 sides=5 color=wood
+  hull 0.030,0.000,-0.550 0.090,0.000,-0.550 0.030,0.000,0.550 0.090,0.000,0.550 0.030,-1.200,-0.506 0.090,-1.200,-0.506 0.030,-1.200,0.506 0.090,-1.200,0.506 color=red
+  hull 0.036,-1.125,-0.484 0.084,-1.125,-0.484 0.036,-1.125,-0.022 0.084,-1.125,-0.022 0.060,-1.500,-0.396 color=red2
+  hull 0.036,-1.125,0.484 0.084,-1.125,0.484 0.036,-1.125,0.022 0.084,-1.125,0.022 0.060,-1.500,0.396 color=red2
+  ball at=0.100,-0.396,0.000 size=0.360 sides=7 color=bone
+  box at=0.201,-0.587,0.000 size=0.180,0.151,0.198 color=bone
+  ball at=0.251,-0.421,-0.079 size=0.108 sides=5 color=dark
+  ball at=0.251,-0.421,0.079 size=0.108 sides=5 color=dark

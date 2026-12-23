@@ -1,0 +1,45 @@
+model forge_anvil "an anvil from Azrakul's forge, white-hot"
+style plain shade=0 light=0 grain=0 edges=0 facets=0
+output voxels
+color bark_d #46321e rough=0.75
+color coal #37323c rough=0.75
+color coal_d #1e1923 rough=0.75
+color coal_l #55505f rough=0.75
+color ember #ff7819 rough=0.5 glow=1
+color ember_l #ffc83c rough=0.5 glow=1
+color iron #7d8291 rough=0.4 metal=1
+color lava #ff4b14 rough=0.5 glow=1
+
+def spike x=0 y=0 z=0 dx=0 dy=0.2 dz=0 r=0.04 c=bone n=5
+  tube x,y,z x+dx,y+dy,z+dz r=r,0.004 sides=n color=c
+end
+def shard x=0 y=0 z=0 dx=0 dy=0.3 dz=0 r=0.05 c=ice
+  tube x,y,z x+dx*0.6,y+dy*0.6,z+dz*0.6 x+dx,y+dy,z+dz r=r*0.75,r,0.004 sides=5 straight color=c
+end
+def rocky x=0 y=0 z=0 s=0.3 t=0.25 w=0.3 a=0 c=rock
+  ball at=x,y,z size=s,t,w sides=6 turn=a,a*0.7,a*1.7 color=c
+end
+def cap x=0 y=0 z=0 r=0.1 h=0.08 c=fungus c2=fungus_l
+  cyl r=r*0.35,r*0.3 height=h*1.1 base at=x,y-h*0.6,z color=c2
+  ball at=x,y+h*0.45,z size=r*2,h*1.2,r*2 color=c
+end
+def ringof n=8 r=0.15 h=0.2 y=0 k=0.03 lean=0.05 c=bone odd=0
+  for q 0..n-1
+    let g = h*(1-odd*(q%2))
+    tube r*cos(q*360/n),y,r*sin(q*360/n) (r+lean)*cos(q*360/n),y+g,(r+lean)*sin(q*360/n) r=k,0.004 sides=5 color=c
+  end
+end
+
+part block at=0,0,0 
+  cyl r=0.44,0.38 height=0.5 base at=0,0,0 sides=8 color=bark_d
+  ring r=0.42 thick=0.06,0.08 at=0,0.36,0 color=iron
+part anvil on block at=0,0.5,0 
+  hull 0.26,0,0.3 0.26,0,-0.3 -0.26,0,0.3 -0.26,0,-0.3 0.14,0.2,0.18 0.14,0.2,-0.18 -0.14,0.2,0.18 -0.14,0.2,-0.18 color=coal
+  box at=0,0.24,0 size=0.24,0.2,0.36 color=coal_d
+  box at=0,0.42,-0.02 size=0.42,0.22,0.86 round=0.02 color=coal
+  hull 0.2,0.5,0.4 -0.2,0.5,0.4 0.2,0.34,0.4 -0.2,0.34,0.4 0,0.48,0.92 color=coal_l
+  box at=0,0.54,-0.02 size=0.4,0.05,0.82 round=0.01 color=ember
+  box at=0,0.56,-0.05 size=0.26,0.04,0.5 color=ember_l
+  tube 0.22,0.42,0.2 0.23,0.36,-0.02 0.22,0.44,-0.28 r=0.022 color=lava
+  tube -0.22,0.42,0.2 -0.23,0.36,-0.02 -0.22,0.44,-0.28 r=0.022 color=lava
+  tube 0.09*cos(i*90),0.56,0.2*sin(i*90) 0.05*cos(i*90),0.86+0.1*(i%2),0.12*sin(i*90) r=0.08,0.004 copies=4 color=ember

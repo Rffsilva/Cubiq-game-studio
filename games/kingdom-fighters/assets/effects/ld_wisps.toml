@@ -1,0 +1,14 @@
+description = ""
+burst = 2
+rate = 0.0
+duration = 0.0
+life = [2.5, 4.0]
+speed = [0.15, 0.4]
+direction = [0.0, 0.6, 0.0]
+spread = 60.0
+radius = 3.0
+gravity = 0.0
+drag = 0.3
+size = [0.07, 0.0]
+materials = ["ld_blue", "ld_white"]
+spin = true

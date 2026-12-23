@@ -1,0 +1,30 @@
+format = 1
+model = "86926ecadc98fdac3d8a2463c58f488e"
+size = [
+    13,
+    3,
+    13,
+]
+solid = 80
+description = ""
+source = "built from the array assets/import/fx_tmp.npy"
+created = "2026-12-23T18:15:48Z"
+materials = [
+    [
+    704,
+    60,
+],
+    [
+    705,
+    20,
+],
+]
+
+[fine]
+model = "f14998e65986e484362b1cf460f08ab6"
+size = [
+    52,
+    11,
+    52,
+]
+detail = 4

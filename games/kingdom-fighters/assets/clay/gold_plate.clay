@@ -1,0 +1,13 @@
+model gold_plate
+style plain shade=0 light=0 edges=0 grain=0
+output voxels
+color gold #dca832 rough=0.75
+color gold2 #96701c rough=0.75
+color mud2 #3a2a1c rough=0.75
+color spark #ffd070 glow=1 rough=0.5
+part hips at=0,0,0 scale=0.8000
+  cyl 0,0,0 0,.10,0 r=.40,.34 sides=9 color=mud2
+part chest on hips at=0,0.08,0
+  hull -.08,0,-.34 -.08,0,.34 .02,0,-.36 .02,0,.36 -.10,.80,-.44 -.10,.80,.44 .0,.80,-.46 .0,.80,.46 -.06,1.06,0 .04,1.06,0 color=gold
+  hull .0,.20,-.22 .0,.20,.22 .05,.22,-.2 .05,.22,.2 .0,.72,-.30 .0,.72,.30 .05,.70,-.28 .05,.70,.28 color=gold2
+  ball at=.05,.48,0 size=.10,.24,.24 sides=8 color=spark

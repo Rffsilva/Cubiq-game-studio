@@ -1,0 +1,60 @@
+model goblin_grunt
+style plain shade=0 light=0 edges=0 grain=0
+output voxels
+color gskin #5f9a3a rough=0.75
+color gskin2 #477a2b rough=0.75
+color gear #b06a5a rough=0.75
+color rag #6f6a34 rough=0.75
+color rag2 #4f4b24 rough=0.75
+color hide3 #3a2214 rough=0.75
+color edge #d5dbe2 rough=0.75
+color scrap #7c7a72 rough=0.75
+color wood #6b452a rough=0.75
+color tusk #f3ead0 rough=0.75
+color dark #17161b rough=0.75
+color cream2 #a89c78 rough=0.75
+color eye #ffd83a glow=1 rough=0.5
+part hips at=0,0.3536,0 scale=0.6800
+  ball at=0,0,0 size=0.270,.22,0.340 sides=7 color=rag2
+  box at=0.170,-0.020,0.100 size=.03,0.080,0.080 color=cream2
+  cyl 0.170,0.020,0.068 0.170,0.080,0.055 r=0.012 sides=4 copies=4 step=0,0,0.0220 color=cream2
+part chest on hips at=0,0.07,0
+  cyl at=.01,.17,0 r=0.150,0.190 height=.36 sides=7 round=.03 color=rag
+  ball at=0.050,0.100,0 size=0.300,0.260,0.320 sides=8 color=rag
+  box at=.0,.02,0 size=0.330,.05,0.360 round=.02 color=hide3
+  cyl 0,.28,0 .05,.50,0 r=.10,.08 sides=6 color=gskin2
+  hull .17,.05,-.10 .20,.05,.02 .17,.20,-.12 .21,.19,.0 .16,.12,-.17 color=rag2
+  box at=.0,.36,0 size=.30,.07,.34 round=.02 color=rag2
+part head on chest at=0.06,0.38,0
+  ball at=0.020,0.190,0 size=0.400,0.360,0.460 sides=8 color=gskin
+  ball at=0.080,0.080,0 size=0.320,0.190,0.340 sides=7 color=gskin2
+  hull -0.020,0.130,0.170 -0.020,0.270,0.180 0.060,0.200,0.180 -0.100,0.200,0.170 -0.130,0.330,0.510 pair color=gskin
+  hull 0.035,0.170,0.210 0.000,0.250,0.210 0.060,0.205,0.200 -0.070,0.300,0.400 pair color=gear
+  hull 0.200,0.220,-0.035 0.200,0.220,0.035 0.200,0.100,-0.050 0.200,0.100,0.050 0.330,0.120,0.000 0.290,0.050,0.000 color=gskin2
+  box at=0.195,0.215,0.090 size=.06,0.070,0.100 turn=0,-14,0 round=.02 pair color=eye
+  box at=0.210,0.270,0.090 size=.07,.035,0.150 turn=0,-20,0 pair color=gskin2
+  box at=0.215,0.045,0.000 size=.06,.03,0.220 color=dark
+  cyl 0.230,0.040,0.080 0.260,0.130,0.090 r=.022,.004 sides=5 pair color=tusk
+  cyl at=0.000,0.293,0.000 r=0.230,0.207 height=0.127 sides=8 color=rag
+  cyl at=0.000,0.420,0.000 r=0.207,0.081 height=0.127 sides=8 color=rag
+  ring r=0.230 thick=.05,.06 at=0.000,0.240,0.000 color=rag2
+part arm on chest at=0,0.34,0.26 pair
+  tube 0,.02,0 0,-0.25,0 r=.062,.05 sides=6 color=gskin
+part elbow on arm at=0,-0.25,0
+  tube 0,0,0 0,-0.240,0 r=.052,.062 sides=6 color=gskin2
+part hand on elbow at=0,-0.26,0
+  ball at=.01,-.05,0 size=.14,.13,.12 sides=6 color=gskin
+part leg on hips at=0,-0.02,0.14 pair
+  tube 0,.03,0 0,-0.24,0 r=.085,.065 sides=6 color=rag2
+part knee on leg at=0,-0.24,0
+  tube 0,0,0 0,-0.22,0 r=.06,.045 sides=6 color=gskin2
+part foot on knee at=0,-0.22,0
+  hull -.07,-.06,-.05 -.07,-.06,.05 -.05,.05,-.04 -.05,.05,.04 .17,-.06,-.09 .17,-.06,.09 .14,-.01,-.06 .14,-.01,.06 color=gskin
+  cyl .15,-.03,-.06+.06*i .22,-.05,-.06+.06*i r=.022,.004 sides=4 color=tusk copies=3
+to hand_r
+  cyl -0.100,-0.050,0.000 0.170,-0.050,0.000 r=0.024 sides=6 color=wood
+  cyl -0.090,-0.050,0.000 0.090,-0.050,0.000 r=0.032 sides=6 color=hide3
+to hand_r
+  plate 0.120,-0.005 0.396,0.000 0.420,-0.080 0.399,-0.210 0.180,-0.186 0.120,-0.100 plane=side thick=0.04 color=scrap
+to hand_r
+  plate 0.405,-0.199 0.399,-0.245 0.180,-0.216 0.170,-0.178 plane=side thick=0.022 color=edge

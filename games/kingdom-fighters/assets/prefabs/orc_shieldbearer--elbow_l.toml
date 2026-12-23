@@ -1,0 +1,30 @@
+format = 1
+model = "c3dbc248e40c755ab0ae871a6eb18f44"
+size = [
+    5,
+    7,
+    5,
+]
+solid = 81
+description = "part of the model orc_shieldbearer"
+source = "part of assets/clay/orc_shieldbearer.clay"
+created = "2026-12-23T18:06:22Z"
+materials = [
+    [
+    550,
+    57,
+],
+    [
+    505,
+    24,
+],
+]
+
+[fine]
+model = "71765de3fe9604714d4cc82ab25388c6"
+size = [
+    18,
+    27,
+    20,
+]
+detail = 4

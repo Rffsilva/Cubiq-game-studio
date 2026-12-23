@@ -1,0 +1,30 @@
+format = 1
+model = "3c603507222184b8124116a87381ac78"
+size = [
+    6,
+    4,
+    4,
+]
+solid = 15
+description = "part of the model wyrmling"
+source = "part of assets/clay/wyrmling.clay"
+created = "2026-12-23T18:15:43Z"
+materials = [
+    [
+    642,
+    10,
+],
+    [
+    644,
+    5,
+],
+]
+
+[fine]
+model = "11aac7ecc0d5105c209cee75fd43fa8e"
+size = [
+    22,
+    14,
+    14,
+]
+detail = 4

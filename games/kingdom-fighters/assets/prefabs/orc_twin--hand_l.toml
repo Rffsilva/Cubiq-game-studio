@@ -1,0 +1,38 @@
+format = 1
+model = "06d51155a3c3d92576327e5d9fc2f3f6"
+size = [
+    23,
+    10,
+    4,
+]
+solid = 147
+description = "part of the model orc_twin"
+source = "part of assets/clay/orc_twin.clay"
+created = "2026-12-23T18:06:08Z"
+materials = [
+    [
+    529,
+    75,
+],
+    [
+    512,
+    34,
+],
+    [
+    549,
+    28,
+],
+    [
+    506,
+    10,
+],
+]
+
+[fine]
+model = "3612c98e90cffab458f32a0db5a546cb"
+size = [
+    89,
+    37,
+    13,
+]
+detail = 4

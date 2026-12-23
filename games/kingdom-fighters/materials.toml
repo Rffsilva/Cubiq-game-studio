@@ -1,0 +1,11232 @@
+# Project materials: ids are permanent, names and colours can change.
+format = 2
+
+[[material]]
+id = 256
+name = "hr_skin1_0"
+description = ""
+color = "#9c8580"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 257
+name = "hr_skin1_1"
+description = ""
+color = "#e6c9b2"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 258
+name = "hr_skin1_2"
+description = ""
+color = "#ebd4c1"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 259
+name = "hr_skin2_0"
+description = ""
+color = "#946e59"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 260
+name = "hr_skin2_1"
+description = ""
+color = "#d9a77c"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 261
+name = "hr_skin2_2"
+description = ""
+color = "#e1b996"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 262
+name = "hr_skin3_0"
+description = ""
+color = "#79513b"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 263
+name = "hr_skin3_1"
+description = ""
+color = "#b27a52"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 264
+name = "hr_skin3_2"
+description = ""
+color = "#c19575"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 265
+name = "hr_skin4_0"
+description = ""
+color = "#593727"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 266
+name = "hr_skin4_1"
+description = ""
+color = "#835436"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 267
+name = "hr_skin4_2"
+description = ""
+color = "#9c765e"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 268
+name = "hr_skin5_0"
+description = ""
+color = "#3a2218"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 269
+name = "hr_skin5_1"
+description = ""
+color = "#553322"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 270
+name = "hr_skin5_2"
+description = ""
+color = "#775c4e"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 271
+name = "hr_hair1_0"
+description = ""
+color = "#25212a"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 272
+name = "hr_hair1_1"
+description = ""
+color = "#36323a"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 273
+name = "hr_hair1_2"
+description = ""
+color = "#5e5b61"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 274
+name = "hr_hair2_0"
+description = ""
+color = "#32221b"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 275
+name = "hr_hair2_1"
+description = ""
+color = "#4a3426"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 276
+name = "hr_hair2_2"
+description = ""
+color = "#6e5d51"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 277
+name = "hr_hair3_0"
+description = ""
+color = "#5e3b2a"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 278
+name = "hr_hair3_1"
+description = ""
+color = "#8a5a3a"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 279
+name = "hr_hair3_2"
+description = ""
+color = "#a17b61"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 280
+name = "hr_hair4_0"
+description = ""
+color = "#7b3a20"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 281
+name = "hr_hair4_1"
+description = ""
+color = "#b5582c"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 282
+name = "hr_hair4_2"
+description = ""
+color = "#c47956"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 283
+name = "hr_hair5_0"
+description = ""
+color = "#8d6e41"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 284
+name = "hr_hair5_1"
+description = ""
+color = "#d0a75a"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 285
+name = "hr_hair5_2"
+description = ""
+color = "#d9b97b"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 286
+name = "hr_hair6_0"
+description = ""
+color = "#9c959d"
+roughness = 0.5
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 287
+name = "hr_hair6_1"
+description = ""
+color = "#e6e2da"
+roughness = 0.5
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 288
+name = "hr_hair6_2"
+description = ""
+color = "#ebe8e1"
+roughness = 0.5
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 289
+name = "hr_fam1_0"
+description = ""
+color = "#851a2a"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 290
+name = "hr_fam1_1"
+description = ""
+color = "#c4283a"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 291
+name = "hr_fam1_2"
+description = ""
+color = "#d05361"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 292
+name = "hr_fam2_0"
+description = ""
+color = "#1e519a"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 293
+name = "hr_fam2_1"
+description = ""
+color = "#2c7ad6"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 294
+name = "hr_fam2_2"
+description = ""
+color = "#5695de"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 295
+name = "hr_fam3_0"
+description = ""
+color = "#276635"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 296
+name = "hr_fam3_1"
+description = ""
+color = "#3a9a4a"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 297
+name = "hr_fam3_2"
+description = ""
+color = "#61ae6e"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 298
+name = "hr_fam4_0"
+description = ""
+color = "#9e792a"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 299
+name = "hr_fam4_1"
+description = ""
+color = "#e8b83a"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 300
+name = "hr_fam4_2"
+description = ""
+color = "#edc661"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 301
+name = "hr_fam5_0"
+description = ""
+color = "#5e3196"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 302
+name = "hr_fam5_1"
+description = ""
+color = "#8a4ad0"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 303
+name = "hr_fam5_2"
+description = ""
+color = "#a16ed9"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 304
+name = "hr_fam6_0"
+description = ""
+color = "#a0989a"
+roughness = 0.5
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 305
+name = "hr_fam6_1"
+description = ""
+color = "#ece6d6"
+roughness = 0.5
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 306
+name = "hr_fam6_2"
+description = ""
+color = "#f0ebde"
+roughness = 0.5
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 307
+name = "hr_fam7_0"
+description = ""
+color = "#1d7479"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 308
+name = "hr_fam7_1"
+description = ""
+color = "#2ab0a8"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 309
+name = "hr_fam7_2"
+description = ""
+color = "#55c0b9"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 310
+name = "hr_fam8_0"
+description = ""
+color = "#98456f"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 311
+name = "hr_fam8_1"
+description = ""
+color = "#e0689a"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 312
+name = "hr_fam8_2"
+description = ""
+color = "#e686ae"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 313
+name = "hr_c1_0"
+description = ""
+color = "#94702c"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 314
+name = "hr_c1_1"
+description = ""
+color = "#d9a93d"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 315
+name = "hr_c1_2"
+description = ""
+color = "#e1ba64"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 316
+name = "hr_c2_0"
+description = ""
+color = "#6539b0"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 317
+name = "hr_c2_1"
+description = ""
+color = "#9556f5"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 318
+name = "hr_c2_2"
+description = ""
+color = "#aa78f7"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 319
+name = "hr_c3_0"
+description = ""
+color = "#15121b"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 320
+name = "hr_c3_1"
+description = ""
+color = "#1f1c25"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 321
+name = "hr_c3_2"
+description = ""
+color = "#4c4951"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 322
+name = "hr_c4_0"
+description = ""
+color = "#87889c"
+roughness = 0.5
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 323
+name = "hr_c4_1"
+description = ""
+color = "#c7ced9"
+roughness = 0.5
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 324
+name = "hr_c4_2"
+description = ""
+color = "#d2d8e1"
+roughness = 0.5
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 325
+name = "hr_c5_0"
+description = ""
+color = "#70161f"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 326
+name = "hr_c5_1"
+description = ""
+color = "#a4212b"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 327
+name = "hr_c5_2"
+description = ""
+color = "#b64d55"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 328
+name = "hr_c6_0"
+description = ""
+color = "#509234"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 329
+name = "hr_c6_1"
+description = ""
+color = "#76dd48"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 330
+name = "hr_c6_2"
+description = ""
+color = "#91e46d"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 331
+name = "hr_c7_0"
+description = ""
+color = "#593925"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 332
+name = "hr_c7_1"
+description = ""
+color = "#835734"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 333
+name = "hr_c7_2"
+description = ""
+color = "#9c795d"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 334
+name = "hr_c8_0"
+description = ""
+color = "#3e5926"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 335
+name = "hr_c8_1"
+description = ""
+color = "#5b8735"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 336
+name = "hr_c8_2"
+description = ""
+color = "#7c9f5d"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 337
+name = "hr_c9_0"
+description = ""
+color = "#233974"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 338
+name = "hr_c9_1"
+description = ""
+color = "#3357a1"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 339
+name = "hr_c9_2"
+description = ""
+color = "#5c79b4"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 340
+name = "hr_c10_0"
+description = ""
+color = "#403f4f"
+roughness = 0.5
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 341
+name = "hr_c10_1"
+description = ""
+color = "#5e606e"
+roughness = 0.5
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 342
+name = "hr_c10_2"
+description = ""
+color = "#7e808b"
+roughness = 0.5
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 343
+name = "hr_c11_0"
+description = ""
+color = "#9f9389"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 344
+name = "hr_c11_1"
+description = ""
+color = "#eadebe"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 345
+name = "hr_c11_2"
+description = ""
+color = "#eee5cb"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 346
+name = "hr_c12_0"
+description = ""
+color = "#481828"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 347
+name = "hr_c12_1"
+description = ""
+color = "#6a2438"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 348
+name = "hr_c12_2"
+description = ""
+color = "#885060"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 349
+name = "hr_c13_0"
+description = ""
+color = "#3d77b8"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 350
+name = "hr_c13_1"
+description = ""
+color = "#5ab4ff"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 351
+name = "hr_c13_2"
+description = ""
+color = "#7bc3ff"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 352
+name = "hr_c14_0"
+description = ""
+color = "#8a4359"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 353
+name = "hr_c14_1"
+description = ""
+color = "#cb657b"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 354
+name = "hr_c14_2"
+description = ""
+color = "#d58495"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 355
+name = "hr_c15_0"
+description = ""
+color = "#215652"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 356
+name = "hr_c15_1"
+description = ""
+color = "#308272"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 357
+name = "hr_c15_2"
+description = ""
+color = "#599b8e"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 358
+name = "hr_c16_0"
+description = ""
+color = "#30221c"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 359
+name = "hr_c16_1"
+description = ""
+color = "#463327"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 360
+name = "hr_c16_2"
+description = ""
+color = "#6b5c52"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 361
+name = "hr_c17_0"
+description = ""
+color = "#5c5c6b"
+roughness = 0.5
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 362
+name = "hr_c17_1"
+description = ""
+color = "#888b94"
+roughness = 0.5
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 363
+name = "hr_c17_2"
+description = ""
+color = "#a0a2a9"
+roughness = 0.5
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 364
+name = "hr_c18_0"
+description = ""
+color = "#3d5cb8"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 365
+name = "hr_c18_1"
+description = ""
+color = "#5a8cff"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 366
+name = "hr_c18_2"
+description = ""
+color = "#7ba3ff"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 367
+name = "hr_c19_0"
+description = ""
+color = "#943721"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 368
+name = "hr_c19_1"
+description = ""
+color = "#da532e"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 369
+name = "hr_c19_2"
+description = ""
+color = "#e17558"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 370
+name = "hr_c20_0"
+description = ""
+color = "#6393ac"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 371
+name = "hr_c20_1"
+description = ""
+color = "#92dfef"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 372
+name = "hr_c20_2"
+description = ""
+color = "#a8e5f2"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 373
+name = "hr_c21_0"
+description = ""
+color = "#5e4287"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 374
+name = "hr_c21_1"
+description = ""
+color = "#8a64bc"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 375
+name = "hr_c21_2"
+description = ""
+color = "#a183c9"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 376
+name = "hr_c22_0"
+description = ""
+color = "#56433a"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 377
+name = "hr_c22_1"
+description = ""
+color = "#7e6651"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 378
+name = "hr_c22_2"
+description = ""
+color = "#988574"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 379
+name = "hr_c23_0"
+description = ""
+color = "#243d1e"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 380
+name = "hr_c23_1"
+description = ""
+color = "#355d29"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 381
+name = "hr_c23_2"
+description = ""
+color = "#5d7d54"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 382
+name = "hr_c24_0"
+description = ""
+color = "#181c3d"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 383
+name = "hr_c24_1"
+description = ""
+color = "#232b55"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 384
+name = "hr_c24_2"
+description = ""
+color = "#4f5577"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 385
+name = "hr_c25_0"
+description = ""
+color = "#5b527b"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 386
+name = "hr_c25_1"
+description = ""
+color = "#867cab"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 387
+name = "hr_c25_2"
+description = ""
+color = "#9e96bc"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 388
+name = "hr_c26_0"
+description = ""
+color = "#815d2a"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 389
+name = "hr_c26_1"
+description = ""
+color = "#be8d3b"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 390
+name = "hr_c26_2"
+description = ""
+color = "#cba462"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 391
+name = "hr_c27_0"
+description = ""
+color = "#a36f8d"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 392
+name = "hr_c27_1"
+description = ""
+color = "#f0a8c4"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 393
+name = "hr_c27_2"
+description = ""
+color = "#f3b9d0"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 394
+name = "hr_c28_0"
+description = ""
+color = "#351e58"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 395
+name = "hr_c28_1"
+description = ""
+color = "#4e2d7a"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 396
+name = "hr_c28_2"
+description = ""
+color = "#715795"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 397
+name = "hr_c29_0"
+description = ""
+color = "#3d648a"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 398
+name = "hr_c29_1"
+description = ""
+color = "#5a98c0"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 399
+name = "hr_c29_2"
+description = ""
+color = "#7badcd"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 400
+name = "hr_c30_0"
+description = ""
+color = "#78706b"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 401
+name = "hr_c30_1"
+description = ""
+color = "#b0a995"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 402
+name = "hr_c30_2"
+description = ""
+color = "#c0baaa"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 403
+name = "hr_c31_0"
+description = ""
+color = "#56181a"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 404
+name = "hr_c31_1"
+description = ""
+color = "#7e2424"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 405
+name = "hr_c31_2"
+description = ""
+color = "#985050"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 406
+name = "hr_c32_0"
+description = ""
+color = "#ad6228"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 407
+name = "hr_c32_1"
+description = ""
+color = "#ff9538"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 408
+name = "hr_c32_2"
+description = ""
+color = "#ffaa60"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 409
+name = "hr_c33_0"
+description = ""
+color = "#5f5a43"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 410
+name = "hr_c33_1"
+description = ""
+color = "#8c895d"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 411
+name = "hr_c33_2"
+description = ""
+color = "#a3a17d"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 412
+name = "hr_c34_0"
+description = ""
+color = "#a59c9c"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 413
+name = "hr_c34_1"
+description = ""
+color = "#f3ecd8"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 414
+name = "hr_c34_2"
+description = ""
+color = "#f5f0e0"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 415
+name = "hr_c35_0"
+description = ""
+color = "#2d3c57"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 416
+name = "hr_c35_1"
+description = ""
+color = "#425b79"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 417
+name = "hr_c35_2"
+description = ""
+color = "#687c94"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 418
+name = "hr_c36_0"
+description = ""
+color = "#143135"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 419
+name = "hr_c36_1"
+description = ""
+color = "#1e4a4a"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 420
+name = "hr_c36_2"
+description = ""
+color = "#4b6e6e"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 421
+name = "hr_c37_0"
+description = ""
+color = "#2b2833"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 422
+name = "hr_c37_1"
+description = ""
+color = "#3f3d47"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 423
+name = "hr_c37_2"
+description = ""
+color = "#65646c"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 424
+name = "hr_c38_0"
+description = ""
+color = "#432c1f"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 425
+name = "hr_c38_1"
+description = ""
+color = "#62432b"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 426
+name = "hr_c38_2"
+description = ""
+color = "#816955"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 427
+name = "hr_c39_0"
+description = ""
+color = "#6d523b"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 428
+name = "hr_c39_1"
+description = ""
+color = "#a17d52"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 429
+name = "hr_c39_2"
+description = ""
+color = "#b49775"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 430
+name = "hr_c40_0"
+description = ""
+color = "#453b28"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 431
+name = "hr_c40_1"
+description = ""
+color = "#665a38"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 432
+name = "hr_c40_2"
+description = ""
+color = "#857b60"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 433
+name = "hr_c41_0"
+description = ""
+color = "#204654"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 434
+name = "hr_c41_1"
+description = ""
+color = "#2f6a74"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 435
+name = "hr_c41_2"
+description = ""
+color = "#598890"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 436
+name = "hr_c42_0"
+description = ""
+color = "#697187"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 437
+name = "hr_c42_1"
+description = ""
+color = "#9babbc"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 438
+name = "hr_c42_2"
+description = ""
+color = "#afbcc9"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 439
+name = "hr_c43_0"
+description = ""
+color = "#360d0e"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 440
+name = "hr_c43_1"
+description = ""
+color = "#4f1313"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 441
+name = "hr_c43_2"
+description = ""
+color = "#724242"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 442
+name = "hr_c44_0"
+description = ""
+color = "#63471d"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 443
+name = "hr_c44_1"
+description = ""
+color = "#916c28"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 444
+name = "hr_c44_2"
+description = ""
+color = "#a78953"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 445
+name = "hr_c45_0"
+description = ""
+color = "#8d5220"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 446
+name = "hr_c45_1"
+description = ""
+color = "#cf7c2c"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 447
+name = "hr_c45_2"
+description = ""
+color = "#d99656"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 448
+name = "hr_c46_0"
+description = ""
+color = "#4d792a"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 449
+name = "hr_c46_1"
+description = ""
+color = "#71b83a"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 450
+name = "hr_c46_2"
+description = ""
+color = "#8dc661"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 451
+name = "hr_c47_0"
+description = ""
+color = "#8b7863"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 452
+name = "hr_c47_1"
+description = ""
+color = "#ccb68a"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 453
+name = "hr_c47_2"
+description = ""
+color = "#d6c5a1"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 454
+name = "hr_c48_0"
+description = ""
+color = "#72211b"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 455
+name = "hr_c48_1"
+description = ""
+color = "#a83226"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 456
+name = "hr_c48_2"
+description = ""
+color = "#b95b51"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 457
+name = "hr_c49_0"
+description = ""
+color = "#949db3"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 458
+name = "hr_c49_1"
+description = ""
+color = "#daeef9"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 459
+name = "hr_c49_2"
+description = ""
+color = "#e1f1fa"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 460
+name = "hr_c50_0"
+description = ""
+color = "#4b4948"
+roughness = 0.5
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 461
+name = "hr_c50_1"
+description = ""
+color = "#6e6f64"
+roughness = 0.5
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 462
+name = "hr_c50_2"
+description = ""
+color = "#8b8c83"
+roughness = 0.5
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 463
+name = "hr_c51_0"
+description = ""
+color = "#99918f"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 464
+name = "hr_c51_1"
+description = ""
+color = "#e1dbc6"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 465
+name = "hr_c51_2"
+description = ""
+color = "#e7e2d1"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 466
+name = "hr_c52_0"
+description = ""
+color = "#201a1c"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 467
+name = "hr_c52_1"
+description = ""
+color = "#2f2727"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 468
+name = "hr_c52_2"
+description = ""
+color = "#595252"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 469
+name = "hr_c53_0"
+description = ""
+color = "#a97b34"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 470
+name = "hr_c53_1"
+description = ""
+color = "#f9bb48"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 471
+name = "hr_c53_2"
+description = ""
+color = "#fac96d"
+roughness = 0.85
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 472
+name = "hr_c54_0"
+description = ""
+color = "#393537"
+roughness = 0.5
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 473
+name = "hr_c54_1"
+description = ""
+color = "#54514c"
+roughness = 0.5
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 474
+name = "hr_c54_2"
+description = ""
+color = "#767470"
+roughness = 0.5
+emission = 0.0
+variation = 0.04
+
+[[material]]
+id = 475
+name = "hr_glow1"
+description = ""
+color = "#ff7924"
+roughness = 0.6
+emission = 0.85
+variation = 0.0
+
+[[material]]
+id = 476
+name = "hr_glow2"
+description = ""
+color = "#a85dff"
+roughness = 0.6
+emission = 0.85
+variation = 0.0
+
+[[material]]
+id = 477
+name = "hr_glow3"
+description = ""
+color = "#5de572"
+roughness = 0.6
+emission = 0.85
+variation = 0.0
+
+[[material]]
+id = 478
+name = "hr_glow4"
+description = ""
+color = "#a8d8f1"
+roughness = 0.6
+emission = 0.85
+variation = 0.0
+
+[[material]]
+id = 479
+name = "hr_glow5"
+description = ""
+color = "#fdf2b7"
+roughness = 0.6
+emission = 0.85
+variation = 0.0
+
+[[material]]
+id = 480
+name = "hr_glow6"
+description = ""
+color = "#479be0"
+roughness = 0.6
+emission = 0.85
+variation = 0.0
+
+[[material]]
+id = 481
+name = "hr_glow7"
+description = ""
+color = "#fabd53"
+roughness = 0.6
+emission = 0.85
+variation = 0.0
+
+[[material]]
+id = 482
+name = "hr_glow8"
+description = ""
+color = "#a3d957"
+roughness = 0.6
+emission = 0.85
+variation = 0.0
+
+[[material]]
+id = 483
+name = "hr_glow9"
+description = ""
+color = "#93f4d8"
+roughness = 0.6
+emission = 0.85
+variation = 0.0
+
+[[material]]
+id = 484
+name = "hr_glow10"
+description = ""
+color = "#d8312d"
+roughness = 0.6
+emission = 0.85
+variation = 0.0
+
+[[material]]
+id = 485
+name = "hr_glow11"
+description = ""
+color = "#9c8bff"
+roughness = 0.6
+emission = 0.85
+variation = 0.0
+
+[[material]]
+id = 486
+name = "hr_glow12"
+description = ""
+color = "#e3f5f8"
+roughness = 0.6
+emission = 0.85
+variation = 0.0
+
+[[material]]
+id = 487
+name = "hr_glow13"
+description = ""
+color = "#319b8f"
+roughness = 0.6
+emission = 0.85
+variation = 0.0
+
+[[material]]
+id = 488
+name = "b1_gskin"
+description = ""
+color = "#5f9a3a"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 489
+name = "b1_gskin2"
+description = ""
+color = "#477a2b"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 490
+name = "b1_gskin3"
+description = ""
+color = "#35601f"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 491
+name = "b1_gpale"
+description = ""
+color = "#8fae3f"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 492
+name = "b1_gdeep"
+description = ""
+color = "#3f6a2e"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 493
+name = "b1_gear"
+description = ""
+color = "#b06a5a"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 494
+name = "b1_rag"
+description = ""
+color = "#6f6a34"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 495
+name = "b1_rag2"
+description = ""
+color = "#4f4b24"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 496
+name = "b1_hide"
+description = ""
+color = "#7a4a28"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 497
+name = "b1_hide2"
+description = ""
+color = "#56331c"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 498
+name = "b1_hide3"
+description = ""
+color = "#3a2214"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 499
+name = "b1_copper"
+description = ""
+color = "#c0602a"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 500
+name = "b1_copper2"
+description = ""
+color = "#8a4019"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 501
+name = "b1_iron"
+description = ""
+color = "#5a5f68"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 502
+name = "b1_iron2"
+description = ""
+color = "#3c4048"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 503
+name = "b1_iron3"
+description = ""
+color = "#262930"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 504
+name = "b1_steel"
+description = ""
+color = "#9aa2ae"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 505
+name = "b1_steel2"
+description = ""
+color = "#6c7482"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 506
+name = "b1_edge"
+description = ""
+color = "#d5dbe2"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 507
+name = "b1_rust"
+description = ""
+color = "#8a5230"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 508
+name = "b1_scrap"
+description = ""
+color = "#7c7a72"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 509
+name = "b1_gold"
+description = ""
+color = "#dca832"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 510
+name = "b1_gold2"
+description = ""
+color = "#96701c"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 511
+name = "b1_brass"
+description = ""
+color = "#c08a3a"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 512
+name = "b1_wood"
+description = ""
+color = "#6b452a"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 513
+name = "b1_wood2"
+description = ""
+color = "#472c1a"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 514
+name = "b1_rope"
+description = ""
+color = "#b89a66"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 515
+name = "b1_black"
+description = ""
+color = "#1b1a20"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 516
+name = "b1_bone"
+description = ""
+color = "#e8dfc4"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 517
+name = "b1_bone2"
+description = ""
+color = "#bfb08a"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 518
+name = "b1_bone3"
+description = ""
+color = "#8a7c5c"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 519
+name = "b1_tusk"
+description = ""
+color = "#f3ead0"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 520
+name = "b1_dark"
+description = ""
+color = "#17161b"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 521
+name = "b1_red"
+description = ""
+color = "#b0242a"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 522
+name = "b1_red2"
+description = ""
+color = "#6e151b"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 523
+name = "b1_cream"
+description = ""
+color = "#ddd2ae"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 524
+name = "b1_cream2"
+description = ""
+color = "#a89c78"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 525
+name = "b1_violet"
+description = ""
+color = "#6d3fa8"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 526
+name = "b1_violet2"
+description = ""
+color = "#47276f"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 527
+name = "b1_navy"
+description = ""
+color = "#2c2c48"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 528
+name = "b1_navy2"
+description = ""
+color = "#1c1c30"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 529
+name = "b1_blue"
+description = ""
+color = "#4a78ac"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 530
+name = "b1_blue2"
+description = ""
+color = "#2e4e78"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 531
+name = "b1_white"
+description = ""
+color = "#f2f0ea"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 532
+name = "b1_grey"
+description = ""
+color = "#8c8884"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 533
+name = "b1_grey2"
+description = ""
+color = "#5a5652"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 534
+name = "b1_slate"
+description = ""
+color = "#50666c"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 535
+name = "b1_slate2"
+description = ""
+color = "#34464c"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 536
+name = "b1_coat"
+description = ""
+color = "#5e4630"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 537
+name = "b1_coat2"
+description = ""
+color = "#3e2d1e"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 538
+name = "b1_pink"
+description = ""
+color = "#e0a096"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 539
+name = "b1_pink2"
+description = ""
+color = "#b0746c"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 540
+name = "b1_plum"
+description = ""
+color = "#8a4a78"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 541
+name = "b1_plum2"
+description = ""
+color = "#5a2e50"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 542
+name = "b1_porcelain"
+description = ""
+color = "#f4ead8"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 543
+name = "b1_mud"
+description = ""
+color = "#5b4430"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 544
+name = "b1_mud2"
+description = ""
+color = "#3a2a1c"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 545
+name = "b1_teal"
+description = ""
+color = "#2f8f86"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 546
+name = "b1_soil"
+description = ""
+color = "#4a3a2a"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 547
+name = "b1_grass"
+description = ""
+color = "#6a7a34"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 548
+name = "b1_skinred"
+description = ""
+color = "#c0392b"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 549
+name = "b1_oskin"
+description = ""
+color = "#7d8f4e"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 550
+name = "b1_oskin2"
+description = ""
+color = "#5f7038"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 551
+name = "b1_oskin3"
+description = ""
+color = "#465428"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 552
+name = "b1_odark"
+description = ""
+color = "#8a6a3a"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 553
+name = "b1_fur"
+description = ""
+color = "#6a5238"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 554
+name = "b1_fur2"
+description = ""
+color = "#8e7250"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 555
+name = "b1_olive"
+description = ""
+color = "#6e7462"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 556
+name = "b1_olive2"
+description = ""
+color = "#4c5144"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 557
+name = "b1_drum"
+description = ""
+color = "#d8c49a"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 558
+name = "b1_drum2"
+description = ""
+color = "#a88c5e"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 559
+name = "b1_maroon"
+description = ""
+color = "#743430"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 560
+name = "b1_maroon2"
+description = ""
+color = "#4a1f1e"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 561
+name = "b1_mane"
+description = ""
+color = "#241f28"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 562
+name = "b1_mane2"
+description = ""
+color = "#3a333f"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 563
+name = "b1_warred"
+description = ""
+color = "#c04a34"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 564
+name = "b1_warred2"
+description = ""
+color = "#82281f"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 565
+name = "b1_royal"
+description = ""
+color = "#2f5a9c"
+roughness = 0.75
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 566
+name = "b1_eye"
+description = ""
+color = "#ffd83a"
+roughness = 0.5
+emission = 0.8
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 567
+name = "b1_eyered"
+description = ""
+color = "#ff4a2e"
+roughness = 0.5
+emission = 0.8
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 568
+name = "b1_ghost"
+description = ""
+color = "#7fe6ff"
+roughness = 0.5
+emission = 0.8
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 569
+name = "b1_soul"
+description = ""
+color = "#5dffa0"
+roughness = 0.5
+emission = 0.8
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 570
+name = "b1_hex"
+description = ""
+color = "#b26bff"
+roughness = 0.5
+emission = 0.8
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 571
+name = "b1_fire"
+description = ""
+color = "#ff8a2a"
+roughness = 0.5
+emission = 0.8
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 572
+name = "b1_spark"
+description = ""
+color = "#ffd070"
+roughness = 0.5
+emission = 0.8
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 573
+name = "b1_hollow"
+description = ""
+color = "#cfeeff"
+roughness = 0.5
+emission = 0.8
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 574
+name = "b1_goggle"
+description = ""
+color = "#8ff0e0"
+roughness = 0.5
+emission = 0.8
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 575
+name = "b1_maw"
+description = ""
+color = "#ff3a26"
+roughness = 0.5
+emission = 0.8
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 576
+name = "b2_tskin"
+description = ""
+color = "#698ca5"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 577
+name = "b2_tskin_d"
+description = ""
+color = "#466478"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 578
+name = "b2_tskin_l"
+description = ""
+color = "#91afbe"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 579
+name = "b2_tbelly"
+description = ""
+color = "#b4beaf"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 580
+name = "b2_bog"
+description = ""
+color = "#6e8c3c"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 581
+name = "b2_bog_d"
+description = ""
+color = "#465a28"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 582
+name = "b2_bog_l"
+description = ""
+color = "#a5b95a"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 583
+name = "b2_ice"
+description = ""
+color = "#5aa0d7"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 584
+name = "b2_ice_d"
+description = ""
+color = "#2d69aa"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 585
+name = "b2_ice_l"
+description = ""
+color = "#aadcfa"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 586
+name = "b2_snow"
+description = ""
+color = "#f0f5fa"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 587
+name = "b2_moss"
+description = ""
+color = "#509b37"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 588
+name = "b2_moss_d"
+description = ""
+color = "#2d6428"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 589
+name = "b2_moss_l"
+description = ""
+color = "#8cbe5a"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 590
+name = "b2_mud"
+description = ""
+color = "#5a4632"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 591
+name = "b2_lime"
+description = ""
+color = "#cdc8b4"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 592
+name = "b2_lime_d"
+description = ""
+color = "#8c826e"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 593
+name = "b2_lime_l"
+description = ""
+color = "#f0ebdc"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 594
+name = "b2_rock"
+description = ""
+color = "#8c8c87"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 595
+name = "b2_rock_d"
+description = ""
+color = "#555555"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 596
+name = "b2_rock_l"
+description = ""
+color = "#b9b9b4"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 597
+name = "b2_bark"
+description = ""
+color = "#785032"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 598
+name = "b2_bark_d"
+description = ""
+color = "#46321e"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 599
+name = "b2_bark_l"
+description = ""
+color = "#aa7d4b"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 600
+name = "b2_hide"
+description = ""
+color = "#8c6941"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 601
+name = "b2_hide_d"
+description = ""
+color = "#554128"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 602
+name = "b2_hide_l"
+description = ""
+color = "#b9915a"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 603
+name = "b2_strap"
+description = ""
+color = "#3c2d1e"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 604
+name = "b2_bone"
+description = ""
+color = "#e6dcb9"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 605
+name = "b2_bone_d"
+description = ""
+color = "#af9b6e"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 606
+name = "b2_rag"
+description = ""
+color = "#787341"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 607
+name = "b2_rag_d"
+description = ""
+color = "#4b4b28"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 608
+name = "b2_red"
+description = ""
+color = "#b9232d"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 609
+name = "b2_red_d"
+description = ""
+color = "#6e191e"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 610
+name = "b2_red_l"
+description = ""
+color = "#e1463c"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 611
+name = "b2_cream"
+description = ""
+color = "#f5ebd7"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 612
+name = "b2_tallow"
+description = ""
+color = "#d2b978"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 613
+name = "b2_tallow_d"
+description = ""
+color = "#96783c"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 614
+name = "b2_fungus"
+description = ""
+color = "#e18c32"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 615
+name = "b2_fungus_l"
+description = ""
+color = "#f5cd82"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 616
+name = "b2_cap"
+description = ""
+color = "#4b418c"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 617
+name = "b2_cap_d"
+description = ""
+color = "#282350"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 618
+name = "b2_cap_l"
+description = ""
+color = "#786ebe"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 619
+name = "b2_spot"
+description = ""
+color = "#dcd2eb"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 620
+name = "b2_toad"
+description = ""
+color = "#696937"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 621
+name = "b2_toad_d"
+description = ""
+color = "#413c23"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 622
+name = "b2_toad_l"
+description = ""
+color = "#8c8750"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 623
+name = "b2_toadb"
+description = ""
+color = "#d7c38c"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 624
+name = "b2_pink"
+description = ""
+color = "#eb8cb9"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 625
+name = "b2_dskin"
+description = ""
+color = "#c33228"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 626
+name = "b2_dskin_d"
+description = ""
+color = "#7d1e1e"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 627
+name = "b2_dskin_l"
+description = ""
+color = "#e15a4b"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 628
+name = "b2_coal"
+description = ""
+color = "#37323c"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 629
+name = "b2_coal_d"
+description = ""
+color = "#1e1923"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 630
+name = "b2_coal_l"
+description = ""
+color = "#55505f"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 631
+name = "b2_horn"
+description = ""
+color = "#28232d"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 632
+name = "b2_horn_l"
+description = ""
+color = "#695a5a"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 633
+name = "b2_ash"
+description = ""
+color = "#9b9691"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 634
+name = "b2_ash_d"
+description = ""
+color = "#64645f"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 635
+name = "b2_ash_l"
+description = ""
+color = "#cdcdc3"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 636
+name = "b2_wine"
+description = ""
+color = "#8c1e28"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 637
+name = "b2_slate"
+description = ""
+color = "#5a6982"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 638
+name = "b2_slate_d"
+description = ""
+color = "#374150"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 639
+name = "b2_slate_l"
+description = ""
+color = "#8c9baf"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 640
+name = "b2_plum"
+description = ""
+color = "#3c2d4b"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 641
+name = "b2_plum_l"
+description = ""
+color = "#695087"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 642
+name = "b2_scale"
+description = ""
+color = "#288c73"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 643
+name = "b2_scale_d"
+description = ""
+color = "#195a46"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 644
+name = "b2_scale_l"
+description = ""
+color = "#5ab996"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 645
+name = "b2_dbelly"
+description = ""
+color = "#d7c891"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 646
+name = "b2_drake"
+description = ""
+color = "#aa281e"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 647
+name = "b2_drake_d"
+description = ""
+color = "#691419"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 648
+name = "b2_drake_l"
+description = ""
+color = "#d7503c"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 649
+name = "b2_frost"
+description = ""
+color = "#4b82af"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 650
+name = "b2_frost_d"
+description = ""
+color = "#2d5078"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 651
+name = "b2_frost_l"
+description = ""
+color = "#91c3e6"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 652
+name = "b2_cinder"
+description = ""
+color = "#41373c"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 653
+name = "b2_cinder_d"
+description = ""
+color = "#281e23"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 654
+name = "b2_storm"
+description = ""
+color = "#4b3c9b"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 655
+name = "b2_storm_d"
+description = ""
+color = "#281e5a"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 656
+name = "b2_storm_l"
+description = ""
+color = "#7d6ed2"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 657
+name = "b2_cloud"
+description = ""
+color = "#5a5a73"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 658
+name = "b2_cloud_l"
+description = ""
+color = "#8c91aa"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 659
+name = "b2_venom"
+description = ""
+color = "#28411e"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 660
+name = "b2_venom_d"
+description = ""
+color = "#14280f"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 661
+name = "b2_venom_l"
+description = ""
+color = "#4b6e32"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 662
+name = "b2_quill"
+description = ""
+color = "#e15f1e"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 663
+name = "b2_quill_l"
+description = ""
+color = "#fab43c"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 664
+name = "b2_ivory"
+description = ""
+color = "#f0e6d2"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 665
+name = "b2_ivory_d"
+description = ""
+color = "#c3b996"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 666
+name = "b2_white"
+description = ""
+color = "#ffffff"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 667
+name = "b2_quilt"
+description = ""
+color = "#2d6e8c"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 668
+name = "b2_black"
+description = ""
+color = "#0f0f14"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 669
+name = "b2_iron"
+description = ""
+color = "#7d8291"
+roughness = 0.4
+emission = 0.0
+metal = true
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 670
+name = "b2_iron_d"
+description = ""
+color = "#46505a"
+roughness = 0.4
+emission = 0.0
+metal = true
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 671
+name = "b2_iron_l"
+description = ""
+color = "#b9c3cd"
+roughness = 0.4
+emission = 0.0
+metal = true
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 672
+name = "b2_gold"
+description = ""
+color = "#e1af32"
+roughness = 0.4
+emission = 0.0
+metal = true
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 673
+name = "b2_gold_d"
+description = ""
+color = "#96691e"
+roughness = 0.4
+emission = 0.0
+metal = true
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 674
+name = "b2_gold_l"
+description = ""
+color = "#fadc82"
+roughness = 0.4
+emission = 0.0
+metal = true
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 675
+name = "b2_copper"
+description = ""
+color = "#b9693c"
+roughness = 0.4
+emission = 0.0
+metal = true
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 676
+name = "b2_copper_d"
+description = ""
+color = "#73411e"
+roughness = 0.4
+emission = 0.0
+metal = true
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 677
+name = "b2_copper_l"
+description = ""
+color = "#e19b64"
+roughness = 0.4
+emission = 0.0
+metal = true
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 678
+name = "b2_brass"
+description = ""
+color = "#b9913c"
+roughness = 0.4
+emission = 0.0
+metal = true
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 679
+name = "b2_steel"
+description = ""
+color = "#cdd7e1"
+roughness = 0.4
+emission = 0.0
+metal = true
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 680
+name = "b2_ember"
+description = ""
+color = "#ff7819"
+roughness = 0.5
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 681
+name = "b2_ember_l"
+description = ""
+color = "#ffc83c"
+roughness = 0.5
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 682
+name = "b2_lava"
+description = ""
+color = "#ff4b14"
+roughness = 0.5
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 683
+name = "b2_eye"
+description = ""
+color = "#ffd73c"
+roughness = 0.5
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 684
+name = "b2_cyan"
+description = ""
+color = "#41f0dc"
+roughness = 0.5
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 685
+name = "b2_icefire"
+description = ""
+color = "#78d7ff"
+roughness = 0.5
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 686
+name = "b2_violet"
+description = ""
+color = "#af50ff"
+roughness = 0.5
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 687
+name = "b2_green"
+description = ""
+color = "#5af04b"
+roughness = 0.5
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 688
+name = "b2_jade"
+description = ""
+color = "#50f08c"
+roughness = 0.5
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 689
+name = "b2_bolt"
+description = ""
+color = "#a0f0ff"
+roughness = 0.5
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 690
+name = "b2_sun"
+description = ""
+color = "#fff0a0"
+roughness = 0.5
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 691
+name = "b2_blood"
+description = ""
+color = "#ff2828"
+roughness = 0.5
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 692
+name = "fx_blunt_a"
+description = ""
+color = "#c8873a"
+roughness = 0.8
+emission = 0.32
+variation = 0.0
+
+[[material]]
+id = 693
+name = "fx_blunt_b"
+description = ""
+color = "#f2d29a"
+roughness = 0.8
+emission = 0.6
+variation = 0.0
+
+[[material]]
+id = 694
+name = "fx_slash_a"
+description = ""
+color = "#b9c4d8"
+roughness = 0.8
+emission = 0.32
+variation = 0.0
+
+[[material]]
+id = 695
+name = "fx_slash_b"
+description = ""
+color = "#ffffff"
+roughness = 0.8
+emission = 0.6
+variation = 0.0
+
+[[material]]
+id = 696
+name = "fx_pierce_a"
+description = ""
+color = "#e0c890"
+roughness = 0.8
+emission = 0.32
+variation = 0.0
+
+[[material]]
+id = 697
+name = "fx_pierce_b"
+description = ""
+color = "#ffffff"
+roughness = 0.8
+emission = 0.6
+variation = 0.0
+
+[[material]]
+id = 698
+name = "fx_arcane_a"
+description = ""
+color = "#8a48f5"
+roughness = 0.8
+emission = 0.32
+variation = 0.0
+
+[[material]]
+id = 699
+name = "fx_arcane_b"
+description = ""
+color = "#dcc8ff"
+roughness = 0.8
+emission = 0.6
+variation = 0.0
+
+[[material]]
+id = 700
+name = "fx_holy_a"
+description = ""
+color = "#f2b93a"
+roughness = 0.8
+emission = 0.32
+variation = 0.0
+
+[[material]]
+id = 701
+name = "fx_holy_b"
+description = ""
+color = "#fff0c0"
+roughness = 0.8
+emission = 0.6
+variation = 0.0
+
+[[material]]
+id = 702
+name = "fx_fire_a"
+description = ""
+color = "#ff5a1c"
+roughness = 0.8
+emission = 0.32
+variation = 0.0
+
+[[material]]
+id = 703
+name = "fx_fire_b"
+description = ""
+color = "#ffd06a"
+roughness = 0.8
+emission = 0.6
+variation = 0.0
+
+[[material]]
+id = 704
+name = "fx_nature_a"
+description = ""
+color = "#6fae2e"
+roughness = 0.8
+emission = 0.32
+variation = 0.0
+
+[[material]]
+id = 705
+name = "fx_nature_b"
+description = ""
+color = "#d8f59a"
+roughness = 0.8
+emission = 0.6
+variation = 0.0
+
+[[material]]
+id = 706
+name = "fx_ice_a"
+description = ""
+color = "#58c8e8"
+roughness = 0.8
+emission = 0.32
+variation = 0.0
+
+[[material]]
+id = 707
+name = "fx_ice_b"
+description = ""
+color = "#e8fcff"
+roughness = 0.8
+emission = 0.6
+variation = 0.0
+
+[[material]]
+id = 708
+name = "fx_sacred_a"
+description = ""
+color = "#e8709a"
+roughness = 0.8
+emission = 0.32
+variation = 0.0
+
+[[material]]
+id = 709
+name = "fx_sacred_b"
+description = ""
+color = "#ffe0ea"
+roughness = 0.8
+emission = 0.6
+variation = 0.0
+
+[[material]]
+id = 710
+name = "fx_lightning_a"
+description = ""
+color = "#4a8cff"
+roughness = 0.8
+emission = 0.32
+variation = 0.0
+
+[[material]]
+id = 711
+name = "fx_lightning_b"
+description = ""
+color = "#e8f2ff"
+roughness = 0.8
+emission = 0.6
+variation = 0.0
+
+[[material]]
+id = 712
+name = "fx_ki_a"
+description = ""
+color = "#2ec9a0"
+roughness = 0.8
+emission = 0.32
+variation = 0.0
+
+[[material]]
+id = 713
+name = "fx_ki_b"
+description = ""
+color = "#d8fff4"
+roughness = 0.8
+emission = 0.6
+variation = 0.0
+
+[[material]]
+id = 714
+name = "fx_rage_a"
+description = ""
+color = "#c02430"
+roughness = 0.8
+emission = 0.32
+variation = 0.0
+
+[[material]]
+id = 715
+name = "fx_rage_b"
+description = ""
+color = "#ff9a80"
+roughness = 0.8
+emission = 0.6
+variation = 0.0
+
+[[material]]
+id = 716
+name = "fx_night_a"
+description = ""
+color = "#4456e0"
+roughness = 0.8
+emission = 0.32
+variation = 0.0
+
+[[material]]
+id = 717
+name = "fx_night_b"
+description = ""
+color = "#ccd6ff"
+roughness = 0.8
+emission = 0.6
+variation = 0.0
+
+[[material]]
+id = 718
+name = "fx_saffron_a"
+description = ""
+color = "#f0900e"
+roughness = 0.8
+emission = 0.32
+variation = 0.0
+
+[[material]]
+id = 719
+name = "fx_saffron_b"
+description = ""
+color = "#ffe8a8"
+roughness = 0.8
+emission = 0.6
+variation = 0.0
+
+[[material]]
+id = 720
+name = "fx_rock"
+description = ""
+color = "#6b6259"
+roughness = 0.85
+emission = 0.0
+variation = 0.15
+
+[[material]]
+id = 721
+name = "fx_rock2"
+description = ""
+color = "#4a433e"
+roughness = 0.85
+emission = 0.0
+variation = 0.15
+
+[[material]]
+id = 722
+name = "fx_steel"
+description = ""
+color = "#b4bcc8"
+roughness = 0.35
+emission = 0.0
+metal = true
+variation = 0.15
+
+[[material]]
+id = 723
+name = "fx_wood"
+description = ""
+color = "#6b4a32"
+roughness = 0.85
+emission = 0.0
+variation = 0.15
+
+[[material]]
+id = 724
+name = "fx_bark"
+description = ""
+color = "#4f3a24"
+roughness = 0.85
+emission = 0.0
+variation = 0.15
+
+[[material]]
+id = 725
+name = "fx_leaf"
+description = ""
+color = "#4f8a30"
+roughness = 0.85
+emission = 0.0
+variation = 0.15
+
+[[material]]
+id = 726
+name = "fx_soot"
+description = ""
+color = "#1c1613"
+roughness = 0.85
+emission = 0.0
+variation = 0.15
+
+[[material]]
+id = 727
+name = "fx_void"
+description = ""
+color = "#0a0512"
+roughness = 0.85
+emission = 0.0
+variation = 0.15
+
+[[material]]
+id = 728
+name = "fx_ink"
+description = ""
+color = "#241a2e"
+roughness = 0.85
+emission = 0.0
+variation = 0.15
+
+[[material]]
+id = 729
+name = "fx_bone"
+description = ""
+color = "#d8cdb4"
+roughness = 0.85
+emission = 0.0
+variation = 0.15
+
+[[material]]
+id = 730
+name = "fx_page"
+description = ""
+color = "#d9c391"
+roughness = 0.85
+emission = 0.0
+variation = 0.15
+
+[[material]]
+id = 731
+name = "fx_smoke"
+description = ""
+color = "#6a6672"
+roughness = 0.85
+emission = 0.0
+variation = 0.15
+
+[[material]]
+id = 732
+name = "fx_dust"
+description = ""
+color = "#a8926e"
+roughness = 0.85
+emission = 0.0
+variation = 0.15
+
+[[material]]
+id = 733
+name = "fx_blood"
+description = ""
+color = "#8a1420"
+roughness = 0.85
+emission = 0.1
+variation = 0.0
+
+[[material]]
+id = 734
+name = "fx_poison"
+description = ""
+color = "#8ad030"
+roughness = 0.85
+emission = 0.6
+variation = 0.0
+
+[[material]]
+id = 735
+name = "fx_mire"
+description = ""
+color = "#33451c"
+roughness = 0.85
+emission = 0.0
+variation = 0.15
+
+[[material]]
+id = 736
+name = "fx_frost"
+description = ""
+color = "#a8dcec"
+roughness = 0.85
+emission = 0.15
+variation = 0.0
+
+[[material]]
+id = 737
+name = "fx_warn"
+description = ""
+color = "#c81810"
+roughness = 0.85
+emission = 0.35
+variation = 0.0
+
+[[material]]
+id = 738
+name = "fx_warn2"
+description = ""
+color = "#ff2c18"
+roughness = 0.85
+emission = 0.5
+variation = 0.0
+
+[[material]]
+id = 739
+name = "fx_ally"
+description = ""
+color = "#48c060"
+roughness = 0.85
+emission = 0.5
+variation = 0.0
+
+[[material]]
+id = 740
+name = "fx_white"
+description = ""
+color = "#fff3dc"
+roughness = 0.85
+emission = 1.0
+variation = 0.0
+
+[[material]]
+id = 741
+name = "fx_stone"
+description = ""
+color = "#8d8a92"
+roughness = 0.85
+emission = 0.0
+variation = 0.15
+
+[[material]]
+id = 742
+name = "fx_stone2"
+description = ""
+color = "#6c6a74"
+roughness = 0.85
+emission = 0.0
+variation = 0.15
+
+[[material]]
+id = 743
+name = "fx_stun"
+description = ""
+color = "#ffd84a"
+roughness = 0.85
+emission = 0.9
+variation = 0.0
+
+[[material]]
+id = 744
+name = "cs_grass_a"
+description = ""
+color = "#64813c"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 745
+name = "cs_grass_b"
+description = ""
+color = "#6f8c44"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 746
+name = "cs_grass_c"
+description = ""
+color = "#59753a"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 747
+name = "cs_grass_d"
+description = ""
+color = "#7c984d"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 748
+name = "cs_flower_red"
+description = ""
+color = "#c8452f"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 749
+name = "cs_flower_gold"
+description = ""
+color = "#e8b83c"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 750
+name = "cs_flower_white"
+description = ""
+color = "#efe8d8"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 751
+name = "cs_flower_blue"
+description = ""
+color = "#5f7fce"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 752
+name = "cs_flag_a"
+description = ""
+color = "#a89e8a"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 753
+name = "cs_flag_b"
+description = ""
+color = "#9a907d"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 754
+name = "cs_flag_c"
+description = ""
+color = "#b5ab97"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 755
+name = "cs_flag_gap"
+description = ""
+color = "#746b5c"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 756
+name = "cs_cobble_a"
+description = ""
+color = "#8d8577"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 757
+name = "cs_cobble_b"
+description = ""
+color = "#7f776a"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 758
+name = "cs_cobble_c"
+description = ""
+color = "#9b9384"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 759
+name = "cs_cobble_gap"
+description = ""
+color = "#5f574b"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 760
+name = "cs_earth_a"
+description = ""
+color = "#8f7250"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 761
+name = "cs_earth_b"
+description = ""
+color = "#816547"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 762
+name = "cs_earth_c"
+description = ""
+color = "#9d805b"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 763
+name = "cs_sand_a"
+description = ""
+color = "#cdb582"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 764
+name = "cs_sand_b"
+description = ""
+color = "#c2a976"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 765
+name = "cs_sand_c"
+description = ""
+color = "#d8c291"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 766
+name = "cs_straw"
+description = ""
+color = "#d3b25c"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 767
+name = "cs_wheat"
+description = ""
+color = "#dcb84e"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 768
+name = "cs_wall_a"
+description = ""
+color = "#a99f8f"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 769
+name = "cs_wall_b"
+description = ""
+color = "#9a9081"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 770
+name = "cs_wall_c"
+description = ""
+color = "#b7ad9d"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 771
+name = "cs_wall_d"
+description = ""
+color = "#8c8375"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 772
+name = "cs_wall_gap"
+description = ""
+color = "#61594d"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 773
+name = "cs_trim"
+description = ""
+color = "#cfc4ac"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 774
+name = "cs_marble_a"
+description = ""
+color = "#d9d2c4"
+roughness = 0.6
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 775
+name = "cs_marble_b"
+description = ""
+color = "#6f7480"
+roughness = 0.6
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 776
+name = "cs_wood_a"
+description = ""
+color = "#7d5737"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 777
+name = "cs_wood_b"
+description = ""
+color = "#69482d"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 778
+name = "cs_wood_c"
+description = ""
+color = "#8f6743"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 779
+name = "cs_wood_dark"
+description = ""
+color = "#402c1d"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 780
+name = "cs_plaster_a"
+description = ""
+color = "#e4d6b6"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 781
+name = "cs_plaster_b"
+description = ""
+color = "#d6c6a3"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 782
+name = "cs_tile_red_a"
+description = ""
+color = "#ab4630"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 783
+name = "cs_tile_red_b"
+description = ""
+color = "#983b2b"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 784
+name = "cs_tile_red_c"
+description = ""
+color = "#bc573c"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 785
+name = "cs_slate_a"
+description = ""
+color = "#46627f"
+roughness = 0.6
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 786
+name = "cs_slate_b"
+description = ""
+color = "#3c546f"
+roughness = 0.6
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 787
+name = "cs_slate_c"
+description = ""
+color = "#557391"
+roughness = 0.6
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 788
+name = "cs_thatch_a"
+description = ""
+color = "#c29c54"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 789
+name = "cs_thatch_b"
+description = ""
+color = "#ae8a46"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 790
+name = "cs_plum_a"
+description = ""
+color = "#5f4c7c"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 791
+name = "cs_plum_b"
+description = ""
+color = "#6f5b92"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 792
+name = "cs_plum_c"
+description = ""
+color = "#503f6a"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 793
+name = "cs_dark_a"
+description = ""
+color = "#42454c"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 794
+name = "cs_dark_b"
+description = ""
+color = "#4f535b"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 795
+name = "cs_copper_a"
+description = ""
+color = "#4f8c76"
+roughness = 0.6
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 796
+name = "cs_copper_b"
+description = ""
+color = "#5d9d85"
+roughness = 0.6
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 797
+name = "cs_rock_a"
+description = ""
+color = "#6f6a63"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 798
+name = "cs_rock_b"
+description = ""
+color = "#625d57"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 799
+name = "cs_rock_c"
+description = ""
+color = "#7d7870"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 800
+name = "cs_black"
+description = ""
+color = "#17151c"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 801
+name = "cs_red"
+description = ""
+color = "#b22c2b"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 802
+name = "cs_blue"
+description = ""
+color = "#2f57a3"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 803
+name = "cs_yellow"
+description = ""
+color = "#e3b341"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 804
+name = "cs_cream"
+description = ""
+color = "#ece3cf"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 805
+name = "cs_carpet"
+description = ""
+color = "#8f1f2b"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 806
+name = "cs_carpet_b"
+description = ""
+color = "#a42c35"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 807
+name = "cs_bone"
+description = ""
+color = "#e6ddc6"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 808
+name = "cs_fish"
+description = ""
+color = "#8fb2c2"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 809
+name = "cs_leaf_a"
+description = ""
+color = "#4f7a35"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 810
+name = "cs_leaf_b"
+description = ""
+color = "#5f8d3d"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 811
+name = "cs_leaf_c"
+description = ""
+color = "#41692e"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 812
+name = "cs_leaf_gold"
+description = ""
+color = "#d39a38"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 813
+name = "cs_bark_a"
+description = ""
+color = "#5b4433"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 814
+name = "cs_bark_b"
+description = ""
+color = "#6b5140"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 815
+name = "cs_rope"
+description = ""
+color = "#bda77e"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 816
+name = "cs_bread"
+description = ""
+color = "#c98a48"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 817
+name = "cs_gold"
+description = ""
+color = "#dcab3c"
+roughness = 0.3
+emission = 0.0
+metal = true
+variation = 0.18
+
+[[material]]
+id = 818
+name = "cs_iron"
+description = ""
+color = "#4a4e55"
+roughness = 0.5
+emission = 0.0
+metal = true
+variation = 0.18
+
+[[material]]
+id = 819
+name = "cs_steel"
+description = ""
+color = "#aab4bf"
+roughness = 0.35
+emission = 0.0
+metal = true
+variation = 0.18
+
+[[material]]
+id = 820
+name = "cs_lamp"
+description = ""
+color = "#ffd08a"
+roughness = 0.8
+emission = 0.9
+variation = 0.04
+
+[[material]]
+id = 821
+name = "cs_fire"
+description = ""
+color = "#ff8b33"
+roughness = 0.8
+emission = 0.95
+variation = 0.2
+
+[[material]]
+id = 822
+name = "cs_window"
+description = ""
+color = "#ffc474"
+roughness = 0.8
+emission = 0.5
+variation = 0.06
+
+[[material]]
+id = 823
+name = "cs_rune"
+description = ""
+color = "#72d2ff"
+roughness = 0.5
+emission = 0.7
+variation = 0.08
+
+[[material]]
+id = 824
+name = "cs_violet"
+description = ""
+color = "#a273ff"
+roughness = 0.5
+emission = 0.75
+variation = 0.1
+
+[[material]]
+id = 825
+name = "cs_tree_glow"
+description = ""
+color = "#ffd766"
+roughness = 0.8
+emission = 0.6
+variation = 0.2
+
+[[material]]
+id = 826
+name = "cs_land_1"
+description = ""
+color = "#6f8f3a"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 827
+name = "cs_land_2"
+description = ""
+color = "#b9b39a"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 828
+name = "cs_land_3"
+description = ""
+color = "#a63a32"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 829
+name = "cs_land_4"
+description = ""
+color = "#3f8f86"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 830
+name = "cs_land_5"
+description = ""
+color = "#d0742c"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 831
+name = "cs_land_6"
+description = ""
+color = "#7a54a8"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 832
+name = "ld_wood_a"
+description = ""
+color = "#80593a"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 833
+name = "ld_wood_b"
+description = ""
+color = "#6d4a2d"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 834
+name = "ld_wood_c"
+description = ""
+color = "#543821"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 835
+name = "ld_char_a"
+description = ""
+color = "#2e2624"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 836
+name = "ld_char_b"
+description = ""
+color = "#40332e"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 837
+name = "ld_iron"
+description = ""
+color = "#5c5c66"
+roughness = 0.45
+emission = 0.0
+metal = true
+variation = 0.18
+
+[[material]]
+id = 838
+name = "ld_iron_b"
+description = ""
+color = "#41414b"
+roughness = 0.5
+emission = 0.0
+metal = true
+variation = 0.18
+
+[[material]]
+id = 839
+name = "ld_rust"
+description = ""
+color = "#a85929"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 840
+name = "ld_rust_b"
+description = ""
+color = "#7a4022"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 841
+name = "ld_bone"
+description = ""
+color = "#e6dbbd"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 842
+name = "ld_bone_b"
+description = ""
+color = "#c4b592"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 843
+name = "ld_hide"
+description = ""
+color = "#9e7347"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 844
+name = "ld_hide_b"
+description = ""
+color = "#6b4a2e"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 845
+name = "ld_rope"
+description = ""
+color = "#b59a68"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 846
+name = "ld_gold"
+description = ""
+color = "#f0c040"
+roughness = 0.35
+emission = 0.05
+metal = true
+variation = 0.18
+
+[[material]]
+id = 847
+name = "ld_fire"
+description = ""
+color = "#ffc04a"
+roughness = 0.88
+emission = 0.9
+variation = 0.18
+
+[[material]]
+id = 848
+name = "ld_ember"
+description = ""
+color = "#f2611f"
+roughness = 0.88
+emission = 0.75
+variation = 0.18
+
+[[material]]
+id = 849
+name = "ld_red"
+description = ""
+color = "#b82e26"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 850
+name = "ld_ochre"
+description = ""
+color = "#d99e2e"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 851
+name = "ld_black"
+description = ""
+color = "#1c181c"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 852
+name = "ld_violet"
+description = ""
+color = "#5e4a7c"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 853
+name = "ld_teal"
+description = ""
+color = "#3f8c80"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 854
+name = "ld_stone_a"
+description = ""
+color = "#85857a"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 855
+name = "ld_stone_b"
+description = ""
+color = "#73736a"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 856
+name = "ld_stone_c"
+description = ""
+color = "#5f5f58"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 857
+name = "ld_blue"
+description = ""
+color = "#8fe0f0"
+roughness = 0.88
+emission = 0.7
+variation = 0.18
+
+[[material]]
+id = 858
+name = "ld_green"
+description = ""
+color = "#7ef0b0"
+roughness = 0.88
+emission = 0.6
+variation = 0.18
+
+[[material]]
+id = 859
+name = "ld_white"
+description = ""
+color = "#f0ede4"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 860
+name = "ld_sc_gr0"
+description = ""
+color = "#5c7343"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[material.strands]
+kind = "grass"
+length = 0.16
+density = 1.0
+bend = 0.5
+
+[[material]]
+id = 861
+name = "ld_sc_gr1"
+description = ""
+color = "#6b8248"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[material.strands]
+kind = "grass"
+length = 0.22
+density = 1.0
+bend = 0.5
+
+[[material]]
+id = 862
+name = "ld_sc_gr2"
+description = ""
+color = "#4f6239"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[material.strands]
+kind = "grass"
+length = 0.3
+density = 1.0
+bend = 0.5
+
+[[material]]
+id = 863
+name = "ld_sc_gr3"
+description = ""
+color = "#7a7d42"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[material.strands]
+kind = "grass"
+length = 0.12
+density = 1.0
+bend = 0.5
+
+[[material]]
+id = 864
+name = "ld_sc_mu0"
+description = ""
+color = "#6b5038"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 865
+name = "ld_sc_mu1"
+description = ""
+color = "#7a5d40"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 866
+name = "ld_sc_mu2"
+description = ""
+color = "#5b4431"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 867
+name = "ld_sc_ro0"
+description = ""
+color = "#6f6a58"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 868
+name = "ld_sc_ro1"
+description = ""
+color = "#5e594c"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 869
+name = "ld_sc_ro2"
+description = ""
+color = "#7f7864"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 870
+name = "ld_sc_liq"
+description = ""
+color = "#3d656a"
+roughness = 0.15
+emission = 0.0
+variation = 0.18
+liquid = true
+
+[[material]]
+id = 871
+name = "ld_sc_lf0"
+description = ""
+color = "#6f8a45"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 872
+name = "ld_sc_lf1"
+description = ""
+color = "#5a733a"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 873
+name = "ld_sc_lf2"
+description = ""
+color = "#86984c"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 874
+name = "ld_ba_gr0"
+description = ""
+color = "#4d5a50"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[material.strands]
+kind = "grass"
+length = 0.13
+density = 1.0
+bend = 0.5
+tip_color = "#93a08e"
+
+[[material]]
+id = 875
+name = "ld_ba_gr1"
+description = ""
+color = "#5a655a"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[material.strands]
+kind = "grass"
+length = 0.17
+density = 1.0
+bend = 0.5
+tip_color = "#93a08e"
+
+[[material]]
+id = 876
+name = "ld_ba_gr2"
+description = ""
+color = "#414c45"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[material.strands]
+kind = "grass"
+length = 0.22
+density = 1.0
+bend = 0.5
+tip_color = "#93a08e"
+
+[[material]]
+id = 877
+name = "ld_ba_gr3"
+description = ""
+color = "#6a7066"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 878
+name = "ld_ba_mu0"
+description = ""
+color = "#5d504a"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 879
+name = "ld_ba_mu1"
+description = ""
+color = "#6b5d55"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 880
+name = "ld_ba_mu2"
+description = ""
+color = "#4b413d"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 881
+name = "ld_ba_ro0"
+description = ""
+color = "#6a6a72"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 882
+name = "ld_ba_ro1"
+description = ""
+color = "#585860"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 883
+name = "ld_ba_ro2"
+description = ""
+color = "#7d7d84"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 884
+name = "ld_ba_liq"
+description = ""
+color = "#16222c"
+roughness = 0.15
+emission = 0.0
+variation = 0.18
+liquid = true
+
+[[material]]
+id = 885
+name = "ld_ba_lf0"
+description = ""
+color = "#4a5449"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 886
+name = "ld_ba_lf1"
+description = ""
+color = "#5a6455"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 887
+name = "ld_ba_lf2"
+description = ""
+color = "#3c463f"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 888
+name = "ld_wa_gr0"
+description = ""
+color = "#7a6544"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[material.strands]
+kind = "grass"
+length = 0.12
+density = 1.0
+bend = 0.5
+tip_color = "#c9b070"
+
+[[material]]
+id = 889
+name = "ld_wa_gr1"
+description = ""
+color = "#8a7248"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[material.strands]
+kind = "grass"
+length = 0.2
+density = 1.0
+bend = 0.5
+tip_color = "#c9b070"
+
+[[material]]
+id = 890
+name = "ld_wa_gr2"
+description = ""
+color = "#69543a"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 891
+name = "ld_wa_gr3"
+description = ""
+color = "#94824f"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[material.strands]
+kind = "grass"
+length = 0.26
+density = 1.0
+bend = 0.5
+tip_color = "#c9b070"
+
+[[material]]
+id = 892
+name = "ld_wa_mu0"
+description = ""
+color = "#8c4a32"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 893
+name = "ld_wa_mu1"
+description = ""
+color = "#9c573a"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 894
+name = "ld_wa_mu2"
+description = ""
+color = "#763c2a"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 895
+name = "ld_wa_ro0"
+description = ""
+color = "#8a4c38"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 896
+name = "ld_wa_ro1"
+description = ""
+color = "#74402f"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 897
+name = "ld_wa_ro2"
+description = ""
+color = "#a05c42"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 898
+name = "ld_wa_liq"
+description = ""
+color = "#5e1f22"
+roughness = 0.15
+emission = 0.0
+variation = 0.18
+liquid = true
+
+[[material]]
+id = 899
+name = "ld_wa_lf0"
+description = ""
+color = "#8f7a3e"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 900
+name = "ld_wa_lf1"
+description = ""
+color = "#776431"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 901
+name = "ld_wa_lf2"
+description = ""
+color = "#a58d48"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 902
+name = "ld_de_gr0"
+description = ""
+color = "#356549"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[material.strands]
+kind = "grass"
+length = 0.1
+density = 1.0
+bend = 0.5
+tip_color = "#7fc08a"
+
+[[material]]
+id = 903
+name = "ld_de_gr1"
+description = ""
+color = "#427556"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[material.strands]
+kind = "grass"
+length = 0.16
+density = 1.0
+bend = 0.5
+tip_color = "#7fc08a"
+
+[[material]]
+id = 904
+name = "ld_de_gr2"
+description = ""
+color = "#2a523c"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[material.strands]
+kind = "grass"
+length = 0.1
+density = 1.0
+bend = 0.5
+tip_color = "#7fc08a"
+
+[[material]]
+id = 905
+name = "ld_de_gr3"
+description = ""
+color = "#4f7f4c"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[material.strands]
+kind = "grass"
+length = 0.24
+density = 1.0
+bend = 0.5
+tip_color = "#7fc08a"
+
+[[material]]
+id = 906
+name = "ld_de_mu0"
+description = ""
+color = "#4a4038"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 907
+name = "ld_de_mu1"
+description = ""
+color = "#574b40"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 908
+name = "ld_de_mu2"
+description = ""
+color = "#3b342e"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 909
+name = "ld_de_ro0"
+description = ""
+color = "#565b64"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 910
+name = "ld_de_ro1"
+description = ""
+color = "#474b54"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 911
+name = "ld_de_ro2"
+description = ""
+color = "#676d75"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 912
+name = "ld_de_liq"
+description = ""
+color = "#1c3c4c"
+roughness = 0.15
+emission = 0.0
+variation = 0.18
+liquid = true
+
+[[material]]
+id = 913
+name = "ld_de_lf0"
+description = ""
+color = "#2f6b50"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 914
+name = "ld_de_lf1"
+description = ""
+color = "#3f8060"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 915
+name = "ld_de_lf2"
+description = ""
+color = "#24553f"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 916
+name = "ld_em_gr0"
+description = ""
+color = "#3f3639"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 917
+name = "ld_em_gr1"
+description = ""
+color = "#4a4043"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 918
+name = "ld_em_gr2"
+description = ""
+color = "#342c2f"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 919
+name = "ld_em_gr3"
+description = ""
+color = "#544447"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 920
+name = "ld_em_mu0"
+description = ""
+color = "#5d3427"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 921
+name = "ld_em_mu1"
+description = ""
+color = "#6c3f2d"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 922
+name = "ld_em_mu2"
+description = ""
+color = "#4c2b22"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 923
+name = "ld_em_ro0"
+description = ""
+color = "#4c4852"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 924
+name = "ld_em_ro1"
+description = ""
+color = "#3d3a43"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 925
+name = "ld_em_ro2"
+description = ""
+color = "#5b5661"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 926
+name = "ld_em_liq"
+description = ""
+color = "#e2491a"
+roughness = 0.6
+emission = 0.3
+variation = 0.18
+
+[[material]]
+id = 927
+name = "ld_em_lf0"
+description = ""
+color = "#5a2f26"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 928
+name = "ld_em_lf1"
+description = ""
+color = "#7a3a28"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 929
+name = "ld_em_lf2"
+description = ""
+color = "#40262a"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 930
+name = "ld_ci_gr0"
+description = ""
+color = "#5b5b63"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 931
+name = "ld_ci_gr1"
+description = ""
+color = "#6a6a72"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 932
+name = "ld_ci_gr2"
+description = ""
+color = "#4d4c55"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 933
+name = "ld_ci_gr3"
+description = ""
+color = "#7c7c84"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 934
+name = "ld_ci_mu0"
+description = ""
+color = "#463f45"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 935
+name = "ld_ci_mu1"
+description = ""
+color = "#544c52"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 936
+name = "ld_ci_mu2"
+description = ""
+color = "#393439"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 937
+name = "ld_ci_ro0"
+description = ""
+color = "#6d6970"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 938
+name = "ld_ci_ro1"
+description = ""
+color = "#5a565e"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 939
+name = "ld_ci_ro2"
+description = ""
+color = "#85818a"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 940
+name = "ld_ci_liq"
+description = ""
+color = "#9cd0ea"
+roughness = 0.15
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 941
+name = "ld_ci_lf0"
+description = ""
+color = "#8f4526"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 942
+name = "ld_ci_lf1"
+description = ""
+color = "#a95a2e"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 943
+name = "ld_ci_lf2"
+description = ""
+color = "#6f3520"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 944
+name = "ld_shroom"
+description = ""
+color = "#4a3f8c"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 945
+name = "ld_shroom_b"
+description = ""
+color = "#6353ad"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 946
+name = "ld_stem"
+description = ""
+color = "#cfc8b4"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 947
+name = "ld_snow"
+description = ""
+color = "#dfe6ee"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 948
+name = "ld_snow_b"
+description = ""
+color = "#c3cfdc"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 949
+name = "ld_ice"
+description = ""
+color = "#8fc4e2"
+roughness = 0.2
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 950
+name = "ld_scale"
+description = ""
+color = "#4c9e8c"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 951
+name = "ld_scale_b"
+description = ""
+color = "#2e6b66"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 952
+name = "ld_ink"
+description = ""
+color = "#241c36"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 953
+name = "ld_brass"
+description = ""
+color = "#c08a3a"
+roughness = 0.4
+emission = 0.0
+metal = true
+variation = 0.18
+
+[[material]]
+id = 954
+name = "dg_bone"
+description = ""
+color = "#b9af90"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "bark"
+size = 0.6
+relief = 0.4
+round = 0.6
+
+[[material]]
+id = 955
+name = "dg_bone_dark"
+description = ""
+color = "#877c60"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+relief = 1.0
+round = 0.6
+
+[[material]]
+id = 956
+name = "dg_wood"
+description = ""
+color = "#6b4a2c"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "planks"
+size = 0.7
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 957
+name = "dg_wood_dark"
+description = ""
+color = "#4a3220"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "planks"
+size = 0.7
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 958
+name = "dg_wood_pale"
+description = ""
+color = "#8a6a42"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "planks"
+size = 0.7
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 959
+name = "dg_iron"
+description = ""
+color = "#4a4c55"
+roughness = 0.45
+emission = 0.0
+metal = true
+variation = 0.16
+
+[[material]]
+id = 960
+name = "dg_iron_dark"
+description = ""
+color = "#2a2c33"
+roughness = 0.5
+emission = 0.0
+metal = true
+variation = 0.16
+
+[[material]]
+id = 961
+name = "dg_gold"
+description = ""
+color = "#e0b440"
+roughness = 0.28
+emission = 0.0
+metal = true
+variation = 0.16
+
+[[material]]
+id = 962
+name = "dg_gold_dark"
+description = ""
+color = "#a87c24"
+roughness = 0.35
+emission = 0.0
+metal = true
+variation = 0.16
+
+[[material]]
+id = 963
+name = "dg_fire"
+description = ""
+color = "#ff7418"
+roughness = 0.9
+emission = 0.8
+variation = 0.4
+
+[[material]]
+id = 964
+name = "dg_fire_core"
+description = ""
+color = "#ffb03c"
+roughness = 0.9
+emission = 0.95
+variation = 0.2
+
+[[material]]
+id = 965
+name = "dg_wax"
+description = ""
+color = "#dcd2b0"
+roughness = 0.5
+emission = 0.0
+variation = 0.16
+
+[[material]]
+id = 966
+name = "dg_blood"
+description = ""
+color = "#5a1a20"
+roughness = 0.35
+emission = 0.0
+variation = 0.16
+
+[[material]]
+id = 967
+name = "dg_charcoal"
+description = ""
+color = "#1c1817"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[[material]]
+id = 968
+name = "dg_portal"
+description = ""
+color = "#ffe9b0"
+roughness = 0.9
+emission = 1.0
+variation = 0.05
+
+[[material]]
+id = 969
+name = "dg_gem_red"
+description = ""
+color = "#c8283a"
+roughness = 0.1
+emission = 0.25
+variation = 0.16
+
+[[material]]
+id = 970
+name = "dg_gem_blue"
+description = ""
+color = "#3a78d8"
+roughness = 0.1
+emission = 0.25
+variation = 0.16
+
+[[material]]
+id = 971
+name = "dg_gem_green"
+description = ""
+color = "#38b060"
+roughness = 0.1
+emission = 0.25
+variation = 0.16
+
+[[material]]
+id = 972
+name = "dg_soot"
+description = ""
+color = "#2c2826"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[[material]]
+id = 973
+name = "dg_spring"
+description = ""
+color = "#7fd8f0"
+roughness = 0.1
+emission = 0.45
+variation = 0.1
+
+[[material]]
+id = 974
+name = "dg_clay"
+description = ""
+color = "#a8623c"
+roughness = 0.7
+emission = 0.0
+variation = 0.16
+
+[[material]]
+id = 975
+name = "dg_clay_trim"
+description = ""
+color = "#e0c890"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[[material]]
+id = 976
+name = "dg_blood_dark"
+description = ""
+color = "#3c1016"
+roughness = 0.3
+emission = 0.0
+variation = 0.16
+
+[[material]]
+id = 977
+name = "dg_gate_stone"
+description = ""
+color = "#57535c"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "rock"
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 978
+name = "dg_gate_stone_light"
+description = ""
+color = "#7c7680"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "rock"
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 979
+name = "dg_cry_floor_a"
+description = ""
+color = "#4a4046"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "rock"
+size = 1.2
+relief = 0.6
+round = 0.0
+
+[[material]]
+id = 980
+name = "dg_cry_floor_b"
+description = ""
+color = "#564a4c"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "rock"
+size = 1.2
+relief = 0.6
+round = 0.0
+
+[[material]]
+id = 981
+name = "dg_cry_floor_c"
+description = ""
+color = "#61544f"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "rock"
+size = 1.2
+relief = 0.6
+round = 0.0
+
+[[material]]
+id = 982
+name = "dg_cry_floor_d"
+description = ""
+color = "#6d5f55"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "rock"
+size = 1.2
+relief = 0.6
+round = 0.0
+
+[[material]]
+id = 983
+name = "dg_cry_joint"
+description = ""
+color = "#1d181e"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[[material]]
+id = 984
+name = "dg_cry_wall_a"
+description = ""
+color = "#4b4256"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "rock"
+size = 0.9
+relief = 0.8
+round = 0.0
+
+[[material]]
+id = 985
+name = "dg_cry_wall_b"
+description = ""
+color = "#574c62"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "rock"
+size = 0.9
+relief = 0.8
+round = 0.0
+
+[[material]]
+id = 986
+name = "dg_cry_wall_c"
+description = ""
+color = "#40384a"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "rock"
+size = 0.9
+relief = 0.8
+round = 0.0
+
+[[material]]
+id = 987
+name = "dg_cry_mortar"
+description = ""
+color = "#221c28"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[[material]]
+id = 988
+name = "dg_cry_top_a"
+description = ""
+color = "#6d6178"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "rock"
+size = 0.9
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 989
+name = "dg_cry_top_b"
+description = ""
+color = "#7d7086"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "rock"
+size = 0.9
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 990
+name = "dg_cry_void_a"
+description = ""
+color = "#17131c"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[[material]]
+id = 991
+name = "dg_cry_void_b"
+description = ""
+color = "#1f1925"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[[material]]
+id = 992
+name = "dg_cry_red"
+description = ""
+color = "#7a2a30"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "cloth"
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 993
+name = "dg_cry_green"
+description = ""
+color = "#3f5a34"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "cloth"
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 994
+name = "dg_cry_rug"
+description = ""
+color = "#5a1f2c"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "cloth"
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 995
+name = "dg_cry_rug_b"
+description = ""
+color = "#3d1a30"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "cloth"
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 996
+name = "dg_cry_water"
+description = ""
+color = "#28303e"
+roughness = 0.35
+emission = 0.0
+variation = 0.05
+
+[[material]]
+id = 997
+name = "dg_grv_stone_a"
+description = ""
+color = "#6a7070"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "rock"
+size = 0.8
+relief = 0.7
+round = 0.0
+
+[[material]]
+id = 998
+name = "dg_grv_stone_b"
+description = ""
+color = "#7c8280"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "rock"
+size = 0.8
+relief = 0.7
+round = 0.0
+
+[[material]]
+id = 999
+name = "dg_grv_stone_c"
+description = ""
+color = "#8f9490"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "rock"
+size = 0.8
+relief = 0.7
+round = 0.0
+
+[[material]]
+id = 1000
+name = "dg_grv_soil"
+description = ""
+color = "#2f2a20"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[[material]]
+id = 1001
+name = "dg_grv_grass_a"
+description = ""
+color = "#46603a"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.strands]
+kind = "grass"
+length = 0.09
+density = 0.5
+
+[[material]]
+id = 1002
+name = "dg_grv_grass_b"
+description = ""
+color = "#3b5234"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.strands]
+kind = "grass"
+length = 0.13
+density = 0.6
+
+[[material]]
+id = 1003
+name = "dg_grv_earth"
+description = ""
+color = "#4a4030"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[[material]]
+id = 1004
+name = "dg_grv_wild_a"
+description = ""
+color = "#24382a"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.strands]
+kind = "grass"
+length = 0.3
+density = 0.6
+
+[[material]]
+id = 1005
+name = "dg_grv_wild_b"
+description = ""
+color = "#1c2c24"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.strands]
+kind = "grass"
+length = 0.2
+density = 0.5
+
+[[material]]
+id = 1006
+name = "dg_grv_moss"
+description = ""
+color = "#4a7a38"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.strands]
+kind = "grass"
+length = 0.05
+density = 0.5
+
+[[material]]
+id = 1007
+name = "dg_grv_wall_a"
+description = ""
+color = "#4c5450"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "rock"
+size = 0.9
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 1008
+name = "dg_grv_wall_b"
+description = ""
+color = "#5c645e"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "rock"
+size = 0.9
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 1009
+name = "dg_grv_wall_c"
+description = ""
+color = "#6c746c"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "rock"
+size = 0.9
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 1010
+name = "dg_grv_iron"
+description = ""
+color = "#20262a"
+roughness = 0.5
+emission = 0.0
+metal = true
+variation = 0.16
+
+[[material]]
+id = 1011
+name = "dg_grv_tip"
+description = ""
+color = "#7c8a86"
+roughness = 0.4
+emission = 0.0
+metal = true
+variation = 0.16
+
+[[material]]
+id = 1012
+name = "dg_grv_glow"
+description = ""
+color = "#a8e860"
+roughness = 0.9
+emission = 0.9
+variation = 0.16
+
+[[material]]
+id = 1013
+name = "dg_grv_glow_core"
+description = ""
+color = "#e8ffc0"
+roughness = 0.9
+emission = 1.0
+variation = 0.16
+
+[[material]]
+id = 1014
+name = "dg_grv_violet"
+description = ""
+color = "#a48ae8"
+roughness = 0.9
+emission = 0.12
+variation = 0.16
+
+[[material]]
+id = 1015
+name = "dg_grv_white"
+description = ""
+color = "#e8e4f0"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[[material]]
+id = 1016
+name = "dg_grv_cap"
+description = ""
+color = "#b8323a"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[[material]]
+id = 1017
+name = "dg_grv_bark"
+description = ""
+color = "#3a322c"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "bark"
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 1018
+name = "dg_grv_bark_b"
+description = ""
+color = "#4a4038"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "bark"
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 1019
+name = "dg_grv_cloth"
+description = ""
+color = "#4a4558"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "cloth"
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 1020
+name = "dg_grv_rug_a"
+description = ""
+color = "#3a3450"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "cloth"
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 1021
+name = "dg_grv_water"
+description = ""
+color = "#2c4450"
+roughness = 0.08
+emission = 0.0
+variation = 0.05
+
+[[material]]
+id = 1022
+name = "dg_war_earth_a"
+description = ""
+color = "#5c4530"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "rock"
+size = 2.0
+relief = 0.4
+round = 0.0
+
+[[material]]
+id = 1023
+name = "dg_war_earth_b"
+description = ""
+color = "#6b5138"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "rock"
+size = 2.0
+relief = 0.4
+round = 0.0
+
+[[material]]
+id = 1024
+name = "dg_war_earth_c"
+description = ""
+color = "#775b3e"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "rock"
+size = 2.0
+relief = 0.4
+round = 0.0
+
+[[material]]
+id = 1025
+name = "dg_war_earth_d"
+description = ""
+color = "#846747"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "rock"
+size = 2.0
+relief = 0.4
+round = 0.0
+
+[[material]]
+id = 1026
+name = "dg_war_pebble"
+description = ""
+color = "#8f7d64"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[[material]]
+id = 1027
+name = "dg_war_straw"
+description = ""
+color = "#b89a54"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[[material]]
+id = 1028
+name = "dg_war_log_a"
+description = ""
+color = "#6a4628"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "bark"
+size = 0.8
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 1029
+name = "dg_war_log_b"
+description = ""
+color = "#7a5432"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "bark"
+size = 0.8
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 1030
+name = "dg_war_log_c"
+description = ""
+color = "#5a3a22"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "bark"
+size = 0.8
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 1031
+name = "dg_war_log_cut"
+description = ""
+color = "#c8a068"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[[material]]
+id = 1032
+name = "dg_war_rope"
+description = ""
+color = "#a88c58"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[[material]]
+id = 1033
+name = "dg_war_red"
+description = ""
+color = "#a8251e"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "cloth"
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 1034
+name = "dg_war_red_dark"
+description = ""
+color = "#6e1712"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "cloth"
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 1035
+name = "dg_war_hide"
+description = ""
+color = "#a8855c"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "leather"
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 1036
+name = "dg_war_hide_dark"
+description = ""
+color = "#7c5c3c"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "leather"
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 1037
+name = "dg_war_out_a"
+description = ""
+color = "#3a2c1e"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[[material]]
+id = 1038
+name = "dg_war_out_b"
+description = ""
+color = "#46361f"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[[material]]
+id = 1039
+name = "dg_war_out_c"
+description = ""
+color = "#4e4a28"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.strands]
+kind = "grass"
+length = 0.22
+density = 0.35
+
+[[material]]
+id = 1040
+name = "dg_trl_rock_a"
+description = ""
+color = "#454c55"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "rock"
+size = 1.6
+relief = 1.0
+round = 0.5
+
+[[material]]
+id = 1041
+name = "dg_trl_rock_b"
+description = ""
+color = "#525a61"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "rock"
+size = 1.6
+relief = 1.0
+round = 0.5
+
+[[material]]
+id = 1042
+name = "dg_trl_rock_c"
+description = ""
+color = "#5e676b"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "rock"
+size = 1.6
+relief = 1.0
+round = 0.5
+
+[[material]]
+id = 1043
+name = "dg_trl_rock_d"
+description = ""
+color = "#6c7674"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "rock"
+size = 1.6
+relief = 1.0
+round = 0.5
+
+[[material]]
+id = 1044
+name = "dg_trl_deep_a"
+description = ""
+color = "#1b242b"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "rock"
+relief = 1.0
+round = 0.6
+
+[[material]]
+id = 1045
+name = "dg_trl_deep_b"
+description = ""
+color = "#232e35"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "rock"
+relief = 1.0
+round = 0.6
+
+[[material]]
+id = 1046
+name = "dg_trl_moss_a"
+description = ""
+color = "#4e6444"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.strands]
+kind = "grass"
+length = 0.05
+density = 0.5
+
+[[material]]
+id = 1047
+name = "dg_trl_moss_b"
+description = ""
+color = "#43583c"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[[material]]
+id = 1048
+name = "dg_trl_pool"
+description = ""
+color = "#1d4650"
+roughness = 0.06
+emission = 0.06
+variation = 0.04
+
+[[material]]
+id = 1049
+name = "dg_trl_crystal"
+description = ""
+color = "#58f0b0"
+roughness = 0.15
+emission = 0.8
+variation = 0.15
+
+[[material]]
+id = 1050
+name = "dg_trl_crystal_core"
+description = ""
+color = "#d4ffe8"
+roughness = 0.1
+emission = 1.0
+variation = 0.05
+
+[[material]]
+id = 1051
+name = "dg_trl_cap"
+description = ""
+color = "#3f8f78"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 1052
+name = "dg_trl_cap_glow"
+description = ""
+color = "#7dffa0"
+roughness = 0.9
+emission = 0.75
+variation = 0.16
+
+[[material]]
+id = 1053
+name = "dg_trl_stem"
+description = ""
+color = "#c9d0b0"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 1054
+name = "dg_trl_violet"
+description = ""
+color = "#8a6cf0"
+roughness = 0.15
+emission = 0.7
+variation = 0.1
+
+[[material]]
+id = 1055
+name = "dg_trl_hide"
+description = ""
+color = "#5a5038"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 1056
+name = "dg_trl_hide_b"
+description = ""
+color = "#6e6446"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 1057
+name = "dg_emb_plate_a"
+description = ""
+color = "#4a4044"
+roughness = 0.55
+emission = 0.0
+metal = true
+variation = 0.16
+
+[[material]]
+id = 1058
+name = "dg_emb_plate_b"
+description = ""
+color = "#585054"
+roughness = 0.55
+emission = 0.0
+metal = true
+variation = 0.16
+
+[[material]]
+id = 1059
+name = "dg_emb_plate_c"
+description = ""
+color = "#675c5c"
+roughness = 0.55
+emission = 0.0
+metal = true
+variation = 0.16
+
+[[material]]
+id = 1060
+name = "dg_emb_rivet"
+description = ""
+color = "#9a7c60"
+roughness = 0.35
+emission = 0.0
+metal = true
+variation = 0.16
+
+[[material]]
+id = 1061
+name = "dg_emb_seam"
+description = ""
+color = "#1a1214"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[[material]]
+id = 1062
+name = "dg_emb_hot"
+description = ""
+color = "#ff5a18"
+roughness = 0.9
+emission = 0.85
+variation = 0.35
+
+[[material]]
+id = 1063
+name = "dg_emb_core"
+description = ""
+color = "#ffc850"
+roughness = 0.9
+emission = 1.0
+variation = 0.15
+
+[[material]]
+id = 1064
+name = "dg_emb_basalt_a"
+description = ""
+color = "#2a2226"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "rock"
+size = 1.2
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 1065
+name = "dg_emb_basalt_b"
+description = ""
+color = "#342a2d"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "rock"
+size = 1.2
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 1066
+name = "dg_emb_basalt_c"
+description = ""
+color = "#3f3336"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "rock"
+size = 1.2
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 1067
+name = "dg_emb_copper"
+description = ""
+color = "#b8683a"
+roughness = 0.35
+emission = 0.0
+metal = true
+variation = 0.16
+
+[[material]]
+id = 1068
+name = "dg_emb_wall_a"
+description = ""
+color = "#3c3338"
+roughness = 0.5
+emission = 0.0
+metal = true
+variation = 0.16
+
+[[material]]
+id = 1069
+name = "dg_emb_wall_b"
+description = ""
+color = "#483e42"
+roughness = 0.5
+emission = 0.0
+metal = true
+variation = 0.16
+
+[[material]]
+id = 1070
+name = "dg_emb_wall_c"
+description = ""
+color = "#544649"
+roughness = 0.5
+emission = 0.0
+metal = true
+variation = 0.16
+
+[[material]]
+id = 1071
+name = "dg_emb_crust_a"
+description = ""
+color = "#1e1416"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "rock"
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 1072
+name = "dg_emb_crust_b"
+description = ""
+color = "#2c1a18"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "rock"
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 1073
+name = "dg_emb_lava_a"
+description = ""
+color = "#d83a0c"
+roughness = 0.9
+emission = 0.7
+variation = 0.25
+
+[[material]]
+id = 1074
+name = "dg_emb_lava_b"
+description = ""
+color = "#ff6a18"
+roughness = 0.9
+emission = 0.9
+variation = 0.25
+
+[[material]]
+id = 1075
+name = "dg_emb_lava_c"
+description = ""
+color = "#ffb03a"
+roughness = 0.9
+emission = 1.0
+variation = 0.2
+
+[[material]]
+id = 1076
+name = "dg_emb_red"
+description = ""
+color = "#6a1a10"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "cloth"
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 1077
+name = "dg_emb_ash"
+description = ""
+color = "#3a2420"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "cloth"
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 1078
+name = "dg_dra_stone_a"
+description = ""
+color = "#7d7b6e"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "rock"
+size = 1.4
+relief = 0.5
+round = 0.0
+
+[[material]]
+id = 1079
+name = "dg_dra_stone_b"
+description = ""
+color = "#8d897a"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "rock"
+size = 1.4
+relief = 0.5
+round = 0.0
+
+[[material]]
+id = 1080
+name = "dg_dra_stone_c"
+description = ""
+color = "#9d9886"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "rock"
+size = 1.4
+relief = 0.5
+round = 0.0
+
+[[material]]
+id = 1081
+name = "dg_dra_stone_d"
+description = ""
+color = "#aca692"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "rock"
+size = 1.4
+relief = 0.5
+round = 0.0
+
+[[material]]
+id = 1082
+name = "dg_dra_line"
+description = ""
+color = "#4c4a42"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[[material]]
+id = 1083
+name = "dg_dra_wall_a"
+description = ""
+color = "#7c8e90"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "rock"
+size = 1.2
+relief = 0.6
+round = 0.0
+
+[[material]]
+id = 1084
+name = "dg_dra_wall_b"
+description = ""
+color = "#8c9d9d"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "rock"
+size = 1.2
+relief = 0.6
+round = 0.0
+
+[[material]]
+id = 1085
+name = "dg_dra_wall_c"
+description = ""
+color = "#9caca8"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "rock"
+size = 1.2
+relief = 0.6
+round = 0.0
+
+[[material]]
+id = 1086
+name = "dg_dra_mortar"
+description = ""
+color = "#46565a"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[[material]]
+id = 1087
+name = "dg_dra_top_a"
+description = ""
+color = "#a8b6b0"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "rock"
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 1088
+name = "dg_dra_top_b"
+description = ""
+color = "#bac4ba"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "rock"
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 1089
+name = "dg_dra_teal"
+description = ""
+color = "#2f7a68"
+roughness = 0.4
+emission = 0.0
+variation = 0.16
+
+[[material]]
+id = 1090
+name = "dg_dra_teal_dark"
+description = ""
+color = "#1d4c42"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "cloth"
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 1091
+name = "dg_dra_red"
+description = ""
+color = "#a82a24"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "cloth"
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 1092
+name = "dg_dra_teal_cloth"
+description = ""
+color = "#2f7a68"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "cloth"
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 1093
+name = "dg_dra_fire"
+description = ""
+color = "#ffc060"
+roughness = 0.9
+emission = 0.95
+variation = 0.16
+
+[[material]]
+id = 1094
+name = "dg_dra_fire_core"
+description = ""
+color = "#fff4c8"
+roughness = 0.9
+emission = 1.0
+variation = 0.16
+
+[[material]]
+id = 1095
+name = "dg_dra_mist_a"
+description = ""
+color = "#8fa6b4"
+roughness = 1.0
+emission = 0.1
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 1096
+name = "dg_dra_mist_b"
+description = ""
+color = "#a9bcc6"
+roughness = 1.0
+emission = 0.12
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 1097
+name = "dg_dra_mist_c"
+description = ""
+color = "#c6d4da"
+roughness = 1.0
+emission = 0.15
+variation = 0.05
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 1098
+name = "dg_dra_cliff"
+description = ""
+color = "#5e6a6c"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "rock"
+size = 2.0
+relief = 1.0
+round = 0.6
+
+[[material]]
+id = 1099
+name = "dg_dra_cliff_b"
+description = ""
+color = "#4c585c"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "rock"
+size = 2.0
+relief = 1.0
+round = 0.6
+
+[[material]]
+id = 1100
+name = "dg_dra_egg"
+description = ""
+color = "#2f8a78"
+roughness = 0.3
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 1101
+name = "dg_dra_egg_red"
+description = ""
+color = "#b04030"
+roughness = 0.3
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 1102
+name = "fo_mud"
+description = ""
+color = "#5a4028"
+roughness = 0.5
+emission = 0.0
+variation = 0.16
+
+[[material]]
+id = 1103
+name = "fo_mud_wet"
+description = ""
+color = "#46301e"
+roughness = 0.25
+emission = 0.0
+variation = 0.16
+
+[[material]]
+id = 1104
+name = "fo_mud_dry"
+description = ""
+color = "#6e5236"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[[material]]
+id = 1105
+name = "fo_fire"
+description = ""
+color = "#ff7a1e"
+roughness = 0.9
+emission = 0.9
+variation = 0.3
+
+[[material]]
+id = 1106
+name = "fo_fire_hot"
+description = ""
+color = "#ffd060"
+roughness = 0.9
+emission = 1.0
+variation = 0.16
+
+[[material]]
+id = 1107
+name = "fo_lava"
+description = ""
+color = "#d83a12"
+roughness = 0.9
+emission = 0.7
+variation = 0.3
+
+[[material]]
+id = 1108
+name = "fo_char"
+description = ""
+color = "#2a1c18"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[[material]]
+id = 1109
+name = "fo_ice"
+description = ""
+color = "#b8e4f4"
+roughness = 0.15
+emission = 0.0
+variation = 0.16
+
+[[material]]
+id = 1110
+name = "fo_ice_blue"
+description = ""
+color = "#7cc0e4"
+roughness = 0.15
+emission = 0.0
+variation = 0.16
+
+[[material]]
+id = 1111
+name = "fo_ice_deep"
+description = ""
+color = "#173a58"
+roughness = 0.1
+emission = 0.0
+variation = 0.16
+
+[[material]]
+id = 1112
+name = "fo_stone"
+description = ""
+color = "#8a8478"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[[material]]
+id = 1113
+name = "fo_stone_dark"
+description = ""
+color = "#635e56"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[[material]]
+id = 1114
+name = "fo_stone_light"
+description = ""
+color = "#a8a294"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[[material]]
+id = 1115
+name = "fo_gold"
+description = ""
+color = "#e8b838"
+roughness = 0.3
+emission = 0.0
+metal = true
+variation = 0.16
+
+[[material]]
+id = 1116
+name = "fo_light"
+description = ""
+color = "#ffe48a"
+roughness = 0.9
+emission = 0.8
+variation = 0.16
+
+[[material]]
+id = 1117
+name = "fo_iron"
+description = ""
+color = "#5c6068"
+roughness = 0.4
+emission = 0.0
+metal = true
+variation = 0.16
+
+[[material]]
+id = 1118
+name = "fo_wood"
+description = ""
+color = "#7a5534"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[material.surface]
+texture = "planks"
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 1119
+name = "fo_wood_dark"
+description = ""
+color = "#553822"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[[material]]
+id = 1120
+name = "fo_ink"
+description = ""
+color = "#1c1830"
+roughness = 0.3
+emission = 0.0
+variation = 0.16
+
+[[material]]
+id = 1121
+name = "fo_ink_faint"
+description = ""
+color = "#5a4e8a"
+roughness = 0.9
+emission = 0.25
+variation = 0.16
+
+[[material]]
+id = 1122
+name = "fo_black"
+description = ""
+color = "#15121c"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[[material]]
+id = 1123
+name = "fo_red"
+description = ""
+color = "#b02820"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[[material]]
+id = 1124
+name = "fo_bone"
+description = ""
+color = "#ddd4bc"
+roughness = 0.9
+emission = 0.0
+variation = 0.16
+
+[[material]]
+id = 1125
+name = "fo_gas"
+description = ""
+color = "#9ac840"
+roughness = 0.9
+emission = 0.2
+variation = 0.16
+
+[[material]]
+id = 1126
+name = "fo_gas_dark"
+description = ""
+color = "#6a9430"
+roughness = 0.9
+emission = 0.1
+variation = 0.16
+
+[[material]]
+id = 1127
+name = "fo_warn"
+description = ""
+color = "#ff9040"
+roughness = 0.9
+emission = 0.6
+variation = 0.16
+
+[[material]]
+id = 1128
+name = "fo_violet"
+description = ""
+color = "#a070ff"
+roughness = 0.9
+emission = 0.7
+variation = 0.16
+
+[[material]]
+id = 1129
+name = "kf_coin"
+description = ""
+color = "#e8b838"
+roughness = 0.3
+emission = 0.25
+metal = true
+variation = 0.06
+
+[[material]]
+id = 1130
+name = "kf_coin_mark"
+description = ""
+color = "#ffe48a"
+roughness = 0.3
+emission = 0.5
+metal = true
+variation = 0.06
+
+[[material]]
+id = 1131
+name = "kf_glass"
+description = ""
+color = "#d8e8ec"
+roughness = 0.1
+emission = 0.1
+variation = 0.06
+
+[[material]]
+id = 1132
+name = "kf_cork"
+description = ""
+color = "#8a5c34"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[[material]]
+id = 1133
+name = "kf_health"
+description = ""
+color = "#d8263a"
+roughness = 0.2
+emission = 0.5
+variation = 0.06
+
+[[material]]
+id = 1134
+name = "kf_health_top"
+description = ""
+color = "#ff7a80"
+roughness = 0.2
+emission = 0.7
+variation = 0.06
+
+[[material]]
+id = 1135
+name = "kf_mana"
+description = ""
+color = "#2c66e0"
+roughness = 0.2
+emission = 0.5
+variation = 0.06
+
+[[material]]
+id = 1136
+name = "kf_mana_top"
+description = ""
+color = "#80b4ff"
+roughness = 0.2
+emission = 0.7
+variation = 0.06
+
+[[material]]
+id = 1137
+name = "md_crypt_0"
+description = ""
+color = "#4c5340"
+roughness = 0.95
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1138
+name = "md_crypt_1"
+description = ""
+color = "#565d45"
+roughness = 0.95
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1139
+name = "md_crypt_2"
+description = ""
+color = "#616547"
+roughness = 0.95
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1140
+name = "md_crypt_3"
+description = ""
+color = "#474b3c"
+roughness = 0.95
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1141
+name = "md_crypt_crack"
+description = ""
+color = "#33362c"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1142
+name = "md_crypt_bit"
+description = ""
+color = "#8b8a5e"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1143
+name = "md_graveyard_0"
+description = ""
+color = "#4a4f57"
+roughness = 0.95
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1144
+name = "md_graveyard_1"
+description = ""
+color = "#555a61"
+roughness = 0.95
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1145
+name = "md_graveyard_2"
+description = ""
+color = "#60656a"
+roughness = 0.95
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1146
+name = "md_graveyard_3"
+description = ""
+color = "#434750"
+roughness = 0.95
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1147
+name = "md_graveyard_crack"
+description = ""
+color = "#2f333b"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1148
+name = "md_graveyard_bit"
+description = ""
+color = "#c9c5b2"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1149
+name = "md_warcamp_0"
+description = ""
+color = "#6d4a35"
+roughness = 0.95
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1150
+name = "md_warcamp_1"
+description = ""
+color = "#7a553b"
+roughness = 0.95
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1151
+name = "md_warcamp_2"
+description = ""
+color = "#855f42"
+roughness = 0.95
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1152
+name = "md_warcamp_3"
+description = ""
+color = "#60402f"
+roughness = 0.95
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1153
+name = "md_warcamp_crack"
+description = ""
+color = "#452d22"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1154
+name = "md_warcamp_bit"
+description = ""
+color = "#a33a2a"
+roughness = 0.88
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1155
+name = "md_troll_caverns_0"
+description = ""
+color = "#3c4f48"
+roughness = 0.95
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1156
+name = "md_troll_caverns_1"
+description = ""
+color = "#455a50"
+roughness = 0.95
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1157
+name = "md_troll_caverns_2"
+description = ""
+color = "#4f665a"
+roughness = 0.95
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1158
+name = "md_troll_caverns_3"
+description = ""
+color = "#354640"
+roughness = 0.95
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1159
+name = "md_troll_caverns_crack"
+description = ""
+color = "#26342f"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1160
+name = "md_troll_caverns_bit"
+description = ""
+color = "#5fc7a6"
+roughness = 0.88
+emission = 0.5
+variation = 0.18
+
+[[material]]
+id = 1161
+name = "md_ember_forge_0"
+description = ""
+color = "#3a3032"
+roughness = 0.95
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1162
+name = "md_ember_forge_1"
+description = ""
+color = "#453739"
+roughness = 0.95
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1163
+name = "md_ember_forge_2"
+description = ""
+color = "#503f3f"
+roughness = 0.95
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1164
+name = "md_ember_forge_3"
+description = ""
+color = "#32292c"
+roughness = 0.95
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1165
+name = "md_ember_forge_crack"
+description = ""
+color = "#d8571f"
+roughness = 0.9
+emission = 0.6
+variation = 0.18
+
+[[material]]
+id = 1166
+name = "md_ember_forge_bit"
+description = ""
+color = "#ffb04a"
+roughness = 0.88
+emission = 0.9
+variation = 0.18
+
+[[material]]
+id = 1167
+name = "md_dragons_roost_0"
+description = ""
+color = "#6b6357"
+roughness = 0.95
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1168
+name = "md_dragons_roost_1"
+description = ""
+color = "#786f61"
+roughness = 0.95
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1169
+name = "md_dragons_roost_2"
+description = ""
+color = "#847a69"
+roughness = 0.95
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1170
+name = "md_dragons_roost_3"
+description = ""
+color = "#5e574d"
+roughness = 0.95
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1171
+name = "md_dragons_roost_crack"
+description = ""
+color = "#453f38"
+roughness = 0.9
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1172
+name = "md_dragons_roost_bit"
+description = ""
+color = "#e0b04a"
+roughness = 0.88
+emission = 0.25
+variation = 0.18
+
+[[material]]
+id = 1173
+name = "md_kingdom_wall"
+description = ""
+color = "#77746f"
+roughness = 0.95
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1174
+name = "md_kingdom_light"
+description = ""
+color = "#8b8780"
+roughness = 0.92
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1175
+name = "md_kingdom_dark"
+description = ""
+color = "#4d4a48"
+roughness = 0.95
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1176
+name = "md_kingdom_trim"
+description = ""
+color = "#8a1f2d"
+roughness = 0.7
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1177
+name = "md_kingdom_glow"
+description = ""
+color = "#e2b44c"
+roughness = 0.88
+emission = 0.8
+variation = 0.18
+
+[[material]]
+id = 1178
+name = "md_goblin_wall"
+description = ""
+color = "#6b5236"
+roughness = 0.95
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1179
+name = "md_goblin_light"
+description = ""
+color = "#86683f"
+roughness = 0.92
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1180
+name = "md_goblin_dark"
+description = ""
+color = "#40301f"
+roughness = 0.95
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1181
+name = "md_goblin_trim"
+description = ""
+color = "#7a7f82"
+roughness = 0.7
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1182
+name = "md_goblin_glow"
+description = ""
+color = "#9fbf4a"
+roughness = 0.88
+emission = 0.8
+variation = 0.18
+
+[[material]]
+id = 1183
+name = "md_skeleton_wall"
+description = ""
+color = "#64686b"
+roughness = 0.95
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1184
+name = "md_skeleton_light"
+description = ""
+color = "#7c8081"
+roughness = 0.92
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1185
+name = "md_skeleton_dark"
+description = ""
+color = "#3f4447"
+roughness = 0.95
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1186
+name = "md_skeleton_trim"
+description = ""
+color = "#d9d3bd"
+roughness = 0.7
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1187
+name = "md_skeleton_glow"
+description = ""
+color = "#4fd0c0"
+roughness = 0.88
+emission = 0.8
+variation = 0.18
+
+[[material]]
+id = 1188
+name = "md_orc_wall"
+description = ""
+color = "#5d4029"
+roughness = 0.95
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1189
+name = "md_orc_light"
+description = ""
+color = "#744f31"
+roughness = 0.92
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1190
+name = "md_orc_dark"
+description = ""
+color = "#38261a"
+roughness = 0.95
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1191
+name = "md_orc_trim"
+description = ""
+color = "#8f2c22"
+roughness = 0.7
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1192
+name = "md_orc_glow"
+description = ""
+color = "#e07a34"
+roughness = 0.88
+emission = 0.8
+variation = 0.18
+
+[[material]]
+id = 1193
+name = "md_troll_wall"
+description = ""
+color = "#56625a"
+roughness = 0.95
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1194
+name = "md_troll_light"
+description = ""
+color = "#6c7a6d"
+roughness = 0.92
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1195
+name = "md_troll_dark"
+description = ""
+color = "#39423c"
+roughness = 0.95
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1196
+name = "md_troll_trim"
+description = ""
+color = "#4d7a45"
+roughness = 0.7
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1197
+name = "md_troll_glow"
+description = ""
+color = "#69d6b4"
+roughness = 0.88
+emission = 0.8
+variation = 0.18
+
+[[material]]
+id = 1198
+name = "md_demon_wall"
+description = ""
+color = "#2e272b"
+roughness = 0.95
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1199
+name = "md_demon_light"
+description = ""
+color = "#40353a"
+roughness = 0.92
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1200
+name = "md_demon_dark"
+description = ""
+color = "#1c181b"
+roughness = 0.95
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1201
+name = "md_demon_trim"
+description = ""
+color = "#5a4a50"
+roughness = 0.7
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1202
+name = "md_demon_glow"
+description = ""
+color = "#ff6a24"
+roughness = 0.88
+emission = 0.8
+variation = 0.18
+
+[[material]]
+id = 1203
+name = "md_dragonkin_wall"
+description = ""
+color = "#7d6f58"
+roughness = 0.95
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1204
+name = "md_dragonkin_light"
+description = ""
+color = "#968668"
+roughness = 0.92
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1205
+name = "md_dragonkin_dark"
+description = ""
+color = "#51483b"
+roughness = 0.95
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1206
+name = "md_dragonkin_trim"
+description = ""
+color = "#d8a53c"
+roughness = 0.7
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1207
+name = "md_dragonkin_glow"
+description = ""
+color = "#ffcf66"
+roughness = 0.88
+emission = 0.8
+variation = 0.18
+
+[[material]]
+id = 1208
+name = "md_mud"
+description = ""
+color = "#54422f"
+roughness = 0.93
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1209
+name = "md_mud_dark"
+description = ""
+color = "#43341f"
+roughness = 0.93
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1210
+name = "md_mud_light"
+description = ""
+color = "#665138"
+roughness = 0.93
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1211
+name = "md_turf"
+description = ""
+color = "#5c6740"
+roughness = 0.93
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1212
+name = "md_turf_dark"
+description = ""
+color = "#4c5636"
+roughness = 0.93
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1213
+name = "md_turf_light"
+description = ""
+color = "#6d7748"
+roughness = 0.93
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1214
+name = "md_pave"
+description = ""
+color = "#7a766e"
+roughness = 0.93
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1215
+name = "md_pave_dark"
+description = ""
+color = "#5f5b55"
+roughness = 0.93
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1216
+name = "md_flag"
+description = ""
+color = "#58555a"
+roughness = 0.93
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1217
+name = "md_flag_light"
+description = ""
+color = "#69656a"
+roughness = 0.93
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1218
+name = "md_flag_dark"
+description = ""
+color = "#464349"
+roughness = 0.93
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1219
+name = "md_plat"
+description = ""
+color = "#767079"
+roughness = 0.93
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1220
+name = "md_sand"
+description = ""
+color = "#a88b5f"
+roughness = 0.93
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1221
+name = "md_sand_dark"
+description = ""
+color = "#93784f"
+roughness = 0.93
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1222
+name = "md_sand_light"
+description = ""
+color = "#ba9e72"
+roughness = 0.93
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1223
+name = "md_wood"
+description = ""
+color = "#5f432b"
+roughness = 0.93
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1224
+name = "md_wood_light"
+description = ""
+color = "#7b5938"
+roughness = 0.93
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1225
+name = "md_iron"
+description = ""
+color = "#4a4d52"
+roughness = 0.93
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1226
+name = "md_tent"
+description = ""
+color = "#7a3428"
+roughness = 0.93
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1227
+name = "md_tent_dark"
+description = ""
+color = "#592419"
+roughness = 0.93
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1228
+name = "md_cloth"
+description = ""
+color = "#8f1f2d"
+roughness = 0.93
+emission = 0.0
+variation = 0.18
+
+[[material]]
+id = 1229
+name = "md_gold"
+description = ""
+color = "#d2a344"
+roughness = 0.4
+emission = 0.0
+metal = true
+variation = 0.18
+
+[[material]]
+id = 1230
+name = "md_rune"
+description = ""
+color = "#e6c15e"
+roughness = 0.88
+emission = 0.55
+variation = 0.18
+
+[[material]]
+id = 1231
+name = "md_fire"
+description = ""
+color = "#ff9a3a"
+roughness = 0.88
+emission = 1.0
+variation = 0.18
+
+[[material]]
+id = 1232
+name = "md_fire_core"
+description = ""
+color = "#ffe08a"
+roughness = 0.88
+emission = 1.0
+variation = 0.18
+
+[[material]]
+id = 1233
+name = "md_soul"
+description = ""
+color = "#6fb8ff"
+roughness = 0.4
+emission = 0.9
+variation = 0.0
+
+[[material]]
+id = 1234
+name = "md_soul_core"
+description = ""
+color = "#e4f4ff"
+roughness = 0.4
+emission = 1.0
+variation = 0.0
+
+[[material]]
+id = 1235
+name = "i_0"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#030104"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1236
+name = "i_1"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#030410"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1237
+name = "i_2"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#090a13"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1238
+name = "i_3"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#0b060b"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1239
+name = "i_4"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#0e0f19"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1240
+name = "i_5"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#0f0b10"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1241
+name = "i_6"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#0f182a"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1242
+name = "i_7"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#130e12"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1243
+name = "i_8"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#131015"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1244
+name = "i_9"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#133432"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1245
+name = "i_10"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#161216"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1246
+name = "i_11"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#181419"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1247
+name = "i_12"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#1b1a25"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1248
+name = "i_13"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#1c183e"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1249
+name = "i_14"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#1c1a1c"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1250
+name = "i_15"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#1c4842"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1251
+name = "i_16"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#201716"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1252
+name = "i_17"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#20304f"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1253
+name = "i_18"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#21222d"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1254
+name = "i_19"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#232023"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1255
+name = "i_20"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#233616"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1256
+name = "i_21"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#271d19"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1257
+name = "i_22"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#282a34"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1258
+name = "i_23"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#293d69"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1259
+name = "i_24"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#2a5a55"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1260
+name = "i_25"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#2c262a"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1261
+name = "i_26"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#2e1c51"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1262
+name = "i_27"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#2f313d"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1263
+name = "i_28"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#300d13"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1264
+name = "i_29"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#30231c"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1265
+name = "i_30"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#31481b"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1266
+name = "i_31"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#34836e"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1267
+name = "i_32"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#372e21"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1268
+name = "i_33"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#373c49"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1269
+name = "i_34"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#38312d"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1270
+name = "i_35"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#3a3739"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1271
+name = "i_36"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#3a536f"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1272
+name = "i_37"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#3c2564"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1273
+name = "i_38"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#3f291b"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1274
+name = "i_39"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#415e94"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1275
+name = "i_40"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#431317"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1276
+name = "i_41"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#434652"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1277
+name = "i_42"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#436429"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1278
+name = "i_43"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#454140"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1279
+name = "i_44"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#45c296"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1280
+name = "i_45"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#4a331f"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1281
+name = "i_46"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#4e412e"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1282
+name = "i_47"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#4f337d"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1283
+name = "i_48"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#4f4c49"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1284
+name = "i_49"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#50525c"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1285
+name = "i_50"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#5673ad"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1286
+name = "i_51"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#581919"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1287
+name = "i_52"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#585e6e"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1288
+name = "i_53"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#592936"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1289
+name = "i_54"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#5b4022"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1290
+name = "i_55"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#5c554d"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1291
+name = "i_56"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#5c5938"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1292
+name = "i_57"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#605e5d"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1293
+name = "i_58"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#618936"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1294
+name = "i_59"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#6390d8"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1295
+name = "i_60"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#664097"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1296
+name = "i_61"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#6a3b4c"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1297
+name = "i_62"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#6a6d78"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1298
+name = "i_63"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#6d4c29"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1299
+name = "i_64"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#6e211e"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1300
+name = "i_65"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#6e5c46"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1301
+name = "i_66"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#6e6a61"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1302
+name = "i_67"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#74a2b5"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1303
+name = "i_68"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#7b7f86"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1304
+name = "i_69"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#7c756b"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1305
+name = "i_70"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#81b243"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1306
+name = "i_71"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#83d3cf"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1307
+name = "i_72"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#846949"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1308
+name = "i_73"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#8554b8"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1309
+name = "i_74"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#872727"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1310
+name = "i_75"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#875f2e"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1311
+name = "i_76"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#8a4e64"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1312
+name = "i_77"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#8a8274"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1313
+name = "i_78"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#8e4148"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1314
+name = "i_79"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#8e9099"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1315
+name = "i_80"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#968e80"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1316
+name = "i_81"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#977b57"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1317
+name = "i_82"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#9b62f2"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1318
+name = "i_83"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#a27e37"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1319
+name = "i_84"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#a4a7ac"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1320
+name = "i_85"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#a79c8d"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1321
+name = "i_86"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#a8def1"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1322
+name = "i_87"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#a92e2d"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1323
+name = "i_88"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#a94c57"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1324
+name = "i_89"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#aad46b"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1325
+name = "i_90"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#b36671"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1326
+name = "i_91"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#b49561"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1327
+name = "i_92"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#b6ac97"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1328
+name = "i_93"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#bc93fb"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1329
+name = "i_94"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#bfc2c6"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1330
+name = "i_95"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#c4943d"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1331
+name = "i_96"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#c4bba5"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1332
+name = "i_97"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#c65726"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1333
+name = "i_98"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#d9aa6e"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1334
+name = "i_99"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#daceb2"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1335
+name = "i_100"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#daf0a5"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1336
+name = "i_101"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#dceaec"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1337
+name = "i_102"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#e0d9d0"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1338
+name = "i_103"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#e3d0fe"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1339
+name = "i_104"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#e6f3fb"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1340
+name = "i_105"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#e8a2b3"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1341
+name = "i_106"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#ebb54b"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1342
+name = "i_107"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#f5d890"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1343
+name = "i_108"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#f97b33"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1344
+name = "i_109"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#f9cd74"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1345
+name = "i_110"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#faf1cf"
+roughness = 0.85
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 1346
+name = "i_111"
+description = "colour from /home/user/Cubiq-game-studio/games/kingdom-fighters/imports_ui/icons_0.vox"
+color = "#fbfaf9"
+roughness = 0.85
+emission = 0.0
+variation = 0.2

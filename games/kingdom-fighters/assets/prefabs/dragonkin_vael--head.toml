@@ -1,0 +1,42 @@
+format = 1
+model = "f75c7e82691f459314044ab6dae0e8f2"
+size = [
+    26,
+    45,
+    40,
+]
+solid = 4886
+description = "part of the model dragonkin_vael"
+source = "part of assets/clay/dragonkin_vael.clay"
+created = "2026-12-23T18:15:07Z"
+materials = [
+    [
+    649,
+    2745,
+],
+    [
+    585,
+    1159,
+],
+    [
+    586,
+    908,
+],
+    [
+    650,
+    66,
+],
+    [
+    685,
+    8,
+],
+]
+
+[fine]
+model = "0b85d55340ecbc785a20d48051401b0d"
+size = [
+    52,
+    90,
+    80,
+]
+detail = 2

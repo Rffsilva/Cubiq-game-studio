@@ -1,0 +1,57 @@
+model orc_taz_ironfist
+style plain shade=0 light=0 edges=0 grain=0
+output voxels
+color hide3 #3a2214 rough=0.75
+color iron #5a5f68 rough=0.75
+color iron2 #3c4048 rough=0.75
+color gold #dca832 rough=0.75
+color gold2 #96701c rough=0.75
+color wood2 #472c1a rough=0.75
+color black #1b1a20 rough=0.75
+color tusk #f3ead0 rough=0.75
+color dark #17161b rough=0.75
+color red #b0242a rough=0.75
+color oskin #7d8f4e rough=0.75
+color oskin2 #5f7038 rough=0.75
+color warred2 #82281f rough=0.75
+color spark #ffd070 glow=1 rough=0.5
+part hips at=0,0.748,0 scale=1.1000
+  ball at=0,0,0 size=0.353,.27,0.451 sides=8 color=warred2
+  plate -0.120,.04 0.120,.04 0.101,-0.400 0,-0.460 -0.101,-0.400 plane=front thick=.03 at=0.17,0,0 color=red
+  plate -0.120,.04 0.120,.04 0.101,-0.400 0,-0.460 -0.101,-0.400 plane=front thick=.03 at=-0.17,0,0 color=red
+part chest on hips at=0,0.11,0
+  hull -0.127,-0.040,-0.167 -0.127,-0.040,0.167 0.157,-0.040,-0.157 0.157,-0.040,0.157 -0.216,0.340,-0.314 -0.216,0.340,0.314 0.216,0.300,-0.304 0.216,0.300,0.304 -0.157,0.540,-0.196 -0.157,0.540,0.196 0.078,0.500,-0.235 0.078,0.500,0.235 round=.02 color=oskin
+  hull 0.137,0.180,0.020 0.137,0.180,0.274 0.127,0.420,0.020 0.098,0.420,0.274 0.255,0.240,0.050 0.245,0.240,0.216 0.235,0.340,0.040 pair color=oskin2
+  box at=0,-.02,0 size=0.363,.08,0.392 round=.02 color=hide3
+  cyl .02,.42,0 0.130,0.620,0.000 r=.14,.11 sides=7 color=oskin2
+  hull -.24,.44,-.22 .14,.44,-.26 -.24,.52,-.08 .15,.52,-.10 .22,.0,.10 .22,.04,.22 -.17,.0,.10 -.17,.04,.22 color=red
+  ball at=.17-.0*i,.42,-.18+.09*i size=.08 sides=6 copies=5 color=wood2
+  box at=0,.0,0 size=.40,.10,.46 round=.02 color=gold2
+part head on chest at=0.13,0.5,0
+  ball at=0.000,0.200,0.000 size=0.320,0.340,0.300 sides=8 color=oskin
+  hull -0.020,0.030,-0.130 -0.020,0.030,0.130 0.190,0.000,-0.120 0.190,0.000,0.120 -0.020,0.150,-0.150 -0.020,0.150,0.150 0.210,0.110,-0.120 0.210,0.110,0.120 color=oskin2
+  box at=0.145,0.215,0.075 size=.05,0.035,0.070 pair color=spark
+  box at=0.150,0.265,0.000 size=.09,0.050,0.270 round=.01 color=oskin2
+  box at=0.170,0.165,0.000 size=.06,0.060,0.080 color=oskin
+  box at=0.205,0.105,0.000 size=.03,.025,0.170 color=dark
+  cyl 0.210,0.070,0.090 0.250,0.240,0.110 r=.032,.006 sides=5 pair color=tusk
+  hull -0.020,0.160,0.130 -0.020,0.240,0.130 0.040,0.200,0.140 -0.060,0.270,0.250 pair color=oskin2
+  ball at=-.06,.38,0 size=.17 sides=6 color=black
+  tube -.08,.42,0 -.18,.54,0 -.32,.40,0 r=.05,.04,.008 sides=5 color=black
+  box at=.155,.29,0 size=.045,.05,.05 color=gold
+part arm on chest at=0,0.47,0.41 pair
+  ball at=0,0,.01 size=0.255,.28,0.235 sides=7 color=oskin
+  tube 0,0,0 0,-0.32,0 r=0.103,.08 sides=7 color=oskin
+part elbow on arm at=0,-0.32,0
+  tube 0,.02,0 0,-.13,0 0,-0.31,0 r=.08,0.098,.075 sides=7 color=oskin2
+  cyl 0,-.10,0 0,-.30,0 r=.11,.125 sides=7 color=iron
+part hand on elbow at=0,-0.31,0
+  ball at=.01,-.06,0 size=.19,.18,.16 sides=6 color=oskin
+  box at=.02,-.08,0 size=.28,.26,.26 round=.03 color=iron2
+  box at=.17,-.08,-.075+.075*i size=.07,.10,.055 copies=3 color=gold
+part leg on hips at=0,-0.02,0.18 pair
+  tube 0,.04,0 0,-0.31,0 r=.13,.095 sides=7 color=warred2
+part knee on leg at=0,-0.31,0
+  tube 0,.02,0 0,-0.29,0 r=.09,.10 sides=7 color=red
+part foot on knee at=0,-0.29,0
+  hull -.10,-.08,-.08 -.10,-.08,.08 -.09,.06,-.08 -.09,.06,.08 .19,-.08,-.10 .19,-.08,.10 .15,.0,-.08 .15,.0,.08 color=hide3

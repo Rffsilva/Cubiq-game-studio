@@ -1,0 +1,38 @@
+format = 1
+model = "463af82a0c8395b9a7865e2cd0afaf6a"
+size = [
+    6,
+    11,
+    10,
+]
+solid = 165
+description = "part of the model demon_grunt_bow"
+source = "part of assets/clay/demon_grunt_bow.clay"
+created = "2026-12-23T18:11:08Z"
+materials = [
+    [
+    625,
+    110,
+],
+    [
+    640,
+    38,
+],
+    [
+    626,
+    15,
+],
+    [
+    631,
+    2,
+],
+]
+
+[fine]
+model = "1eeab645aa8433ea6ae1e84748098fad"
+size = [
+    24,
+    41,
+    38,
+]
+detail = 4

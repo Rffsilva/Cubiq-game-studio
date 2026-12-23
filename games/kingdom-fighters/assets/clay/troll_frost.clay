@@ -1,0 +1,90 @@
+model troll_frost "Frostgrim the Ice Troll: blue as a glacier, a maul of ice"
+style plain shade=0 light=0 grain=0 edges=0 facets=0
+output voxels
+color black #0f0f14 rough=0.75
+color bone #e6dcb9 rough=0.75
+color bone_d #af9b6e rough=0.75
+color frost_d #2d5078 rough=0.75
+color ice #5aa0d7 rough=0.75
+color ice_d #2d69aa rough=0.75
+color ice_l #aadcfa rough=0.75
+color icefire #78d7ff rough=0.5 glow=1
+color snow #f0f5fa rough=0.75
+color strap #3c2d1e rough=0.75
+
+def spike x=0 y=0 z=0 dx=0 dy=0.2 dz=0 r=0.04 c=bone n=5
+  tube x,y,z x+dx,y+dy,z+dz r=r,0.004 sides=n color=c
+end
+def shard x=0 y=0 z=0 dx=0 dy=0.3 dz=0 r=0.05 c=ice
+  tube x,y,z x+dx*0.6,y+dy*0.6,z+dz*0.6 x+dx,y+dy,z+dz r=r*0.75,r,0.004 sides=5 straight color=c
+end
+def rocky x=0 y=0 z=0 s=0.3 t=0.25 w=0.3 a=0 c=rock
+  ball at=x,y,z size=s,t,w sides=6 turn=a,a*0.7,a*1.7 color=c
+end
+def cap x=0 y=0 z=0 r=0.1 h=0.08 c=fungus c2=fungus_l
+  cyl r=r*0.35,r*0.3 height=h*1.1 base at=x,y-h*0.6,z color=c2
+  ball at=x,y+h*0.45,z size=r*2,h*1.2,r*2 color=c
+end
+def ringof n=8 r=0.15 h=0.2 y=0 k=0.03 lean=0.05 c=bone odd=0
+  for q 0..n-1
+    let g = h*(1-odd*(q%2))
+    tube r*cos(q*360/n),y,r*sin(q*360/n) (r+lean)*cos(q*360/n),y+g,(r+lean)*sin(q*360/n) r=k,0.004 sides=5 color=c
+  end
+end
+
+part hips at=0,1.813,0  scale=2.59
+  ball at=0,0.02,0 size=0.5,0.38,0.6272000000000001 color=ice_d
+  ring r=0.29 thick=0.08,0.14 at=0,0.04,0 color=snow
+  tube 0.3*cos(i*36),0.0,0.32*sin(i*36) 0.33*cos(i*36),-0.24-0.14*(i%2),0.35*sin(i*36) r=0.06,0.004 sides=5 copies=10 color=ice_l
+part chest on hips at=-0.02,0.12,0 
+  ball at=0.07,0.13,0 size=0.62,0.6,0.784 color=ice
+  ball at=-0.06,0.42,0 size=0.58,0.5,1.01136 color=ice
+  paint ball at=0.36,0.1,0 size=0.36,0.5,0.56 color=snow
+  ball at=0.38,0.05,0 size=0.03,0.05,0.05 color=ice_d
+  ball at=-0.1,0.5,0 size=0.64,0.44,0.9408000000000001 color=snow
+  box at=0.36,0.14,0 size=0.14,0.36,0.44 round=0.02 turn=10,0,0 color=ice_l
+  use rocky x=-0.02 y=0.6 z=0.47040000000000004 s=0.48 t=0.4 w=0.48 a=20 c=ice_l pair
+  use shard x=0.02 y=0.66 z=0.4939200000000001 dx=0.02 dy=0.66 dz=0.16 r=0.13 c=snow pair
+  use shard x=0.16 y=0.62 z=0.5174400000000001 dx=0.14 dy=0.4 dz=0.2 r=0.09 c=ice_l pair
+  use shard x=-0.18 y=0.62 z=0.44688 dx=-0.18 dy=0.46 dz=0.1 r=0.1 c=ice_l pair
+  use shard x=-0.34 y=0.5-0.18*i z=0 dx=-0.3 dy=0.3 dz=0 r=0.1 c=ice_l copies=3
+part head on chest at=0.2,0.5,0 scale=0.95
+  ball at=0.03,0.08,0 size=0.36,0.36,0.34 color=ice
+  ball at=0.09,-0.05,0 size=0.36,0.22,0.38 color=ice_l
+  tube 0.17,0.13,-0.15 0.215,0.15,0 0.17,0.13,0.15 r=0.045,0.055,0.045 color=ice_d
+  ball at=0.2,0.085,0.085 size=0.07,0.06,0.075 pair color=icefire
+  box at=0.27,-0.06,0 size=0.03,0.025,0.26 color=black
+  ball at=0.28,0.04,0 size=0.19,0.17,0.13 color=ice_l
+  tube 0.24,-0.08,0.12 0.29,0.0,0.14 0.28,0.09,0.15 r=0.035,0.028,0.004 sides=5 pair color=bone
+  hull 0.02,0.12,0.14 0.02,0.0,0.14 -0.05,0.06,0.13 0.05,0.06,0.17 -0.1,0.16,0.4 -0.06,0.13,0.38 color=ice pair
+  ring r=0.17 thick=0.07,0.09 at=0,0.2,0 color=ice_d
+  use ringof n=9 r=0.17 h=0.44 y=0.2 k=0.055 lean=0.05 c=snow odd=0.4
+  tube 0.16,-0.12,0.045*(i-2) 0.2,-0.26,0.05*(i-2) 0.18,-0.4+0.05*abs(i-2),0.05*(i-2) r=0.045,0.04,0.004 sides=5 copies=5 color=snow
+part arm on chest at=-0.02,0.42,0.4704 pair 
+  ball at=0,0,0.02 size=0.32,0.32,0.3 color=ice
+  tube 0,0,0.02 0.0,-0.38,0.07 r=0.13,0.11 color=ice
+part elbow on arm at=0,-0.38,0.07 
+  tube 0,0.02,0 0.02,-0.18,0 0.05,-0.36,0 r=0.11,0.145,0.12 color=ice
+  ball at=0.03,-0.24,0 size=0.31,0.24,0.31 color=ice_d
+  ball at=0.03,-0.24,0 size=0.35,0.28,0.35 color=ice_l
+  use shard x=-0.1 y=-0.2 z=0 dx=-0.24 dy=0.16 dz=0 r=0.07 c=snow
+part hand on elbow at=0.05,-0.36,0 
+  ball at=0.01,-0.09,0 size=0.24,0.24,0.2 color=ice_d
+  tube 0.09-0.075*i,-0.14,0.02 0.11-0.075*i,-0.24,0 0.08-0.075*i,-0.29,-0.06 r=0.045,0.045,0.035 copies=3 color=ice
+  tube 0.09,-0.06,-0.05 0.15,-0.12,-0.1 r=0.045,0.035 color=ice
+part leg on hips at=0,-0.04,0.2016 pair 
+  tube 0,0.03,0 0.05,-0.27,0.03 r=0.17,0.135 color=ice_d
+part knee on leg at=0.05,-0.27,0.03 
+  tube 0,0.02,0 -0.04,-0.27,0 r=0.13,0.115 color=ice
+  ball at=0,-0.14,0 size=0.3,0.22,0.3 color=snow
+part foot on knee at=-0.04,-0.27,0 
+  ball at=0.07,-0.06,0.01 size=0.4,0.16,0.28 color=ice
+  ball at=0.24,-0.07,0.09*(i-1)+0.01 size=0.13,0.1,0.09 copies=3 color=ice_d
+  ball at=0.295,-0.075,0.1*(i-1)+0.01 size=0.05,0.05,0.06 copies=3 color=bone_d
+part weapon on hand_r at=0.02,-0.1,0 
+  tube -0.3,0,0 0.9,0,0 r=0.042,0.05 sides=7 color=frost_d
+  ring r=0.055 thick=0.03 at=-0.24+0.1*i,0,0 aim=1,0,0 copies=2 color=strap
+  box at=0.98,0,0 size=0.44,0.44,0.62 round=0.02 turn=0,0,0 color=ice
+  box at=0.98,0,0.0 size=0.48,0.3,0.4 round=0.02 color=ice_l
+  use shard x=1.1-0.16*i y=0 z=0.3 dx=0.05 dy=0 dz=0.3 r=0.08 c=snow copies=3 pair
+  use shard x=1.16 y=0 z=0.14 dx=0.34 dy=0 dz=0.03 r=0.09 c=snow pair

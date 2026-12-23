@@ -1,0 +1,86 @@
+model troll_grunt_mountain "a troll grunt of the mountain"
+style plain shade=0 light=0 grain=0 edges=0 facets=0
+output voxels
+color bark #785032 rough=0.75
+color bark_d #46321e rough=0.75
+color black #0f0f14 rough=0.75
+color bone #e6dcb9 rough=0.75
+color bone_d #af9b6e rough=0.75
+color cream #f5ebd7 rough=0.75
+color eye #ffd73c rough=0.5 glow=1
+color hide_d #554128 rough=0.75
+color iron_l #b9c3cd rough=0.4 metal=1
+color lime #cdc8b4 rough=0.75
+color moss #509b37 rough=0.75
+color rag #787341 rough=0.75
+color rag_d #4b4b28 rough=0.75
+color rock #8c8c87 rough=0.75
+color rock_l #b9b9b4 rough=0.75
+color strap #3c2d1e rough=0.75
+
+def spike x=0 y=0 z=0 dx=0 dy=0.2 dz=0 r=0.04 c=bone n=5
+  tube x,y,z x+dx,y+dy,z+dz r=r,0.004 sides=n color=c
+end
+def shard x=0 y=0 z=0 dx=0 dy=0.3 dz=0 r=0.05 c=ice
+  tube x,y,z x+dx*0.6,y+dy*0.6,z+dz*0.6 x+dx,y+dy,z+dz r=r*0.75,r,0.004 sides=5 straight color=c
+end
+def rocky x=0 y=0 z=0 s=0.3 t=0.25 w=0.3 a=0 c=rock
+  ball at=x,y,z size=s,t,w sides=6 turn=a,a*0.7,a*1.7 color=c
+end
+def cap x=0 y=0 z=0 r=0.1 h=0.08 c=fungus c2=fungus_l
+  cyl r=r*0.35,r*0.3 height=h*1.1 base at=x,y-h*0.6,z color=c2
+  ball at=x,y+h*0.45,z size=r*2,h*1.2,r*2 color=c
+end
+def ringof n=8 r=0.15 h=0.2 y=0 k=0.03 lean=0.05 c=bone odd=0
+  for q 0..n-1
+    let g = h*(1-odd*(q%2))
+    tube r*cos(q*360/n),y,r*sin(q*360/n) (r+lean)*cos(q*360/n),y+g,(r+lean)*sin(q*360/n) r=k,0.004 sides=5 color=c
+  end
+end
+
+part hips at=0,0.833,0  scale=1.19
+  ball at=0,0.02,0 size=0.5,0.38,0.5152000000000001 color=rock
+  ring r=0.27 thick=0.05,0.09 at=0,0.06,0 color=hide_d
+  hull 0.27,0.05,-0.14 0.27,0.05,0.14 0.3,-0.26,-0.11 0.3,-0.2,0.02 0.3,-0.28,0.12 0.23,0.05,0 0.26,-0.2,0 color=rag
+  hull -0.24,0.05,-0.2 -0.24,0.05,0.2 -0.3,-0.24,-0.18 -0.3,-0.16,0 -0.3,-0.26,0.18 -0.22,0.05,0 -0.25,-0.2,0 color=rag_d
+part chest on hips at=-0.02,0.12,0 
+  ball at=0.07,0.13,0 size=0.62,0.6,0.644 color=rock_l
+  ball at=-0.06,0.42,0 size=0.58,0.5,0.83076 color=rock_l
+  paint ball at=0.36,0.1,0 size=0.36,0.5,0.46 color=lime
+  ball at=0.38,0.05,0 size=0.03,0.05,0.05 color=rock
+  tube -0.3,0.55,-0.30912000000000006 0.12,0.42,-0.239568 0.37,0.1,0 0.2,-0.08,0.28 r=0.07x0.03 wide=0,1,0 color=strap
+  ball at=-0.08,0.57,0.278208 size=0.34,0.2,0.34 pair color=moss
+part head on chest at=0.2,0.5,0 scale=1.0
+  ball at=0.03,0.08,0 size=0.36,0.36,0.34 color=rock_l
+  ball at=0.09,-0.05,0 size=0.36,0.22,0.38 color=lime
+  tube 0.17,0.13,-0.15 0.215,0.15,0 0.17,0.13,0.15 r=0.045,0.055,0.045 color=rock
+  ball at=0.2,0.085,0.085 size=0.07,0.06,0.075 pair color=eye
+  box at=0.27,-0.06,0 size=0.03,0.025,0.26 color=black
+  ball at=0.28,0.04,0 size=0.19,0.17,0.13 color=lime
+  tube 0.24,-0.08,0.12 0.29,0.0,0.14 0.28,0.09,0.15 r=0.035,0.028,0.004 sides=5 pair color=bone
+  hull 0.02,0.12,0.14 0.02,0.0,0.14 -0.05,0.06,0.13 0.05,0.06,0.17 -0.1,0.16,0.4 -0.06,0.13,0.38 color=rock_l pair
+  ball at=-0.02,0.19,0 size=0.42,0.25,0.42 color=rag
+  ball at=0.1-0.12*i,0.29,0.09-0.12*(i%2) size=0.1,0.06,0.1 copies=3 color=cream
+part arm on chest at=-0.02,0.42,0.3864 pair 
+  ball at=0,0,0.02 size=0.32,0.32,0.3 color=rock_l
+  tube 0,0,0.02 0.0,-0.38,0.07 r=0.13,0.11 color=rock_l
+part elbow on arm at=0,-0.38,0.07 
+  tube 0,0.02,0 0.02,-0.18,0 0.05,-0.36,0 r=0.11,0.145,0.12 color=rock_l
+  ball at=0.03,-0.24,0 size=0.31,0.24,0.31 color=rock
+part hand on elbow at=0.05,-0.36,0 
+  ball at=0.01,-0.09,0 size=0.24,0.24,0.2 color=rock
+  tube 0.09-0.075*i,-0.14,0.02 0.11-0.075*i,-0.24,0 0.08-0.075*i,-0.29,-0.06 r=0.045,0.045,0.035 copies=3 color=rock_l
+  tube 0.09,-0.06,-0.05 0.15,-0.12,-0.1 r=0.045,0.035 color=rock_l
+part leg on hips at=0,-0.04,0.1656 pair 
+  tube 0,0.03,0 0.05,-0.27,0.03 r=0.17,0.135 color=rock
+part knee on leg at=0.05,-0.27,0.03 
+  tube 0,0.02,0 -0.04,-0.27,0 r=0.13,0.115 color=rock_l
+part foot on knee at=-0.04,-0.27,0 
+  ball at=0.07,-0.06,0.01 size=0.4,0.16,0.28 color=rock_l
+  ball at=0.24,-0.07,0.09*(i-1)+0.01 size=0.13,0.1,0.09 copies=3 color=rock
+  ball at=0.295,-0.075,0.1*(i-1)+0.01 size=0.05,0.05,0.06 copies=3 color=bone_d
+part weapon on hand_r at=0.02,-0.1,0 
+  tube -0.2,0,0 0.3,0,0 0.62,0.01,0 0.92,0,0 r=0.045,0.05,0.12,0.13 color=bark
+  tube -0.22,0,0 -0.12,0,0 r=0.06 color=bark_d
+  ring r=0.062 thick=0.03 at=0.05+0.09*i,0,0 aim=1,0,0 copies=2 color=strap
+  use spike x=0.7+0.12*(i%2) y=0.1*cos(i*72) z=0.1*sin(i*72) dx=0 dy=0.1*cos(i*72) dz=0.1*sin(i*72) r=0.035 c=iron_l copies=5

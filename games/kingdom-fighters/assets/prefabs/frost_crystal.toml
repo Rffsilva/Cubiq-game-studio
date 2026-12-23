@@ -1,0 +1,42 @@
+format = 1
+model = "a803be5e7f72c95d6b17c71cf67fa169"
+size = [
+    20,
+    32,
+    19,
+]
+solid = 2619
+description = "a crystal of Nyssara's cold"
+source = "written in Clay (assets/clay/frost_crystal.clay)"
+created = "2026-12-23T18:15:38Z"
+materials = [
+    [
+    585,
+    1173,
+],
+    [
+    650,
+    486,
+],
+    [
+    583,
+    395,
+],
+    [
+    685,
+    287,
+],
+    [
+    586,
+    278,
+],
+]
+
+[fine]
+model = "82808d6b582fcc69088e6b89b42388ab"
+size = [
+    77,
+    128,
+    75,
+]
+detail = 4

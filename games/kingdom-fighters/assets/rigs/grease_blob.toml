@@ -1,0 +1,77 @@
+description = "a blob of grease with two dull eyes"
+
+[[parts]]
+name = "pot"
+model = "grease_blob--pot"
+pivot = [0.0, 0.046875, 0.0]
+offset = [0.0625, 0.1015625, 0.0]
+
+[[parts]]
+name = "bubble"
+model = "grease_blob--bubble"
+parent = "pot"
+pivot = [0.0, 0.10000000149011612, 0.0]
+offset = [0.0234375, 0.4078124985098839, 0.0]
+
+[clips.idle]
+length = 1.8
+looping = true
+
+[[clips.idle.tracks.bubble]]
+t = 0.0
+rot = [0.0, -4.7, -3.8]
+ease = "linear"
+
+[[clips.idle.tracks.bubble]]
+t = 0.1256
+rot = [2.1, -7.0, -2.9]
+pos = [0.0, 0.0384, 0.0]
+ease = "linear"
+
+[[clips.idle.tracks.bubble]]
+t = 0.2512
+rot = [3.8, -8.0, -1.5]
+pos = [0.0, 0.0492, 0.0]
+ease = "linear"
+
+[[clips.idle.tracks.bubble]]
+t = 0.586
+rot = [4.4, -3.6, 2.8]
+pos = [0.0, -0.0407, 0.0]
+ease = "linear"
+
+[[clips.idle.tracks.bubble]]
+t = 0.7116
+rot = [3.1, -0.2, 3.8]
+pos = [0.0, -0.0484, 0.0]
+ease = "linear"
+
+[[clips.idle.tracks.bubble]]
+t = 1.0047
+rot = [-1.8, 6.7, 3.1]
+pos = [0.0, 0.0334, 0.0]
+ease = "linear"
+
+[[clips.idle.tracks.bubble]]
+t = 1.1302
+rot = [-3.6, 7.9, 1.8]
+pos = [0.0, 0.05, 0.0]
+ease = "linear"
+
+[[clips.idle.tracks.bubble]]
+t = 1.3395
+rot = [-5.0, 6.6, -1.1]
+pos = [0.0, 0.0036, 0.0]
+ease = "linear"
+
+[[clips.idle.tracks.bubble]]
+t = 1.5488
+rot = [-3.8, 2.0, -3.4]
+pos = [0.0, -0.0492, 0.0]
+ease = "linear"
+
+[[clips.idle.tracks.bubble]]
+t = 1.6744
+rot = [-2.1, -1.5, -4.0]
+pos = [0.0, -0.0384, 0.0]
+ease = "linear"

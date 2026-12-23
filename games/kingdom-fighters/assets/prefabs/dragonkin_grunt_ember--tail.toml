@@ -1,0 +1,30 @@
+format = 1
+model = "34d688183b2c84dfba47cc1154a5cba3"
+size = [
+    13,
+    10,
+    6,
+]
+solid = 218
+description = "part of the model dragonkin_grunt_ember"
+source = "part of assets/clay/dragonkin_grunt_ember.clay"
+created = "2026-12-23T18:13:15Z"
+materials = [
+    [
+    646,
+    216,
+],
+    [
+    602,
+    2,
+],
+]
+
+[fine]
+model = "611862dcf2fc8d3adeae65ee5131db30"
+size = [
+    52,
+    40,
+    24,
+]
+detail = 4

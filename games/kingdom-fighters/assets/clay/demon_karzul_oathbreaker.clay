@@ -1,0 +1,99 @@
+model demon_karzul_oathbreaker "Karzul Oathbreaker, the Hellbound Knight"
+style plain shade=0 light=0 grain=0 edges=0 facets=0
+output voxels
+color cream #f5ebd7 rough=0.75
+color dskin #c33228 rough=0.75
+color dskin_d #7d1e1e rough=0.75
+color dskin_l #e15a4b rough=0.75
+color ember #ff7819 rough=0.5 glow=1
+color ember_l #ffc83c rough=0.5 glow=1
+color gold #e1af32 rough=0.4 metal=1
+color gold_d #96691e rough=0.4 metal=1
+color horn #28232d rough=0.75
+color iron_l #b9c3cd rough=0.4 metal=1
+color red #b9232d rough=0.75
+color slate #5a6982 rough=0.75
+color slate_l #8c9baf rough=0.75
+
+def spike x=0 y=0 z=0 dx=0 dy=0.2 dz=0 r=0.04 c=bone n=5
+  tube x,y,z x+dx,y+dy,z+dz r=r,0.004 sides=n color=c
+end
+def shard x=0 y=0 z=0 dx=0 dy=0.3 dz=0 r=0.05 c=ice
+  tube x,y,z x+dx*0.6,y+dy*0.6,z+dz*0.6 x+dx,y+dy,z+dz r=r*0.75,r,0.004 sides=5 straight color=c
+end
+def rocky x=0 y=0 z=0 s=0.3 t=0.25 w=0.3 a=0 c=rock
+  ball at=x,y,z size=s,t,w sides=6 turn=a,a*0.7,a*1.7 color=c
+end
+def cap x=0 y=0 z=0 r=0.1 h=0.08 c=fungus c2=fungus_l
+  cyl r=r*0.35,r*0.3 height=h*1.1 base at=x,y-h*0.6,z color=c2
+  ball at=x,y+h*0.45,z size=r*2,h*1.2,r*2 color=c
+end
+def ringof n=8 r=0.15 h=0.2 y=0 k=0.03 lean=0.05 c=bone odd=0
+  for q 0..n-1
+    let g = h*(1-odd*(q%2))
+    tube r*cos(q*360/n),y,r*sin(q*360/n) (r+lean)*cos(q*360/n),y+g,(r+lean)*sin(q*360/n) r=k,0.004 sides=5 color=c
+  end
+end
+
+part hips at=0,0.86,0 
+  ball at=0,0.02,0 size=0.324,0.26,0.40800000000000003 color=dskin_d
+  ring r=0.21 thick=0.05,0.1 at=0,0.09,0 color=gold
+  hull 0.2,0.07,-0.13 0.2,0.07,0.13 0.24,-0.48,-0.12 0.24,-0.48,0.12 0.15,0.07,0 color=cream
+  hull 0.25,-0.1,0.02 0.25,-0.1,-0.02 0.26,-0.36,0.02 0.26,-0.36,-0.02 0.2,-0.2,0 color=red
+part chest on hips at=0,0.12,0 
+  tube 0,-0.04,0 0,0.18,0 r=0.15,0.168 color=dskin
+  hull 0.1,0.12,0.12 0.1,0.12,-0.12 -0.12,0.12,0.12 -0.12,0.12,-0.12 0.192,0.3,0.192 0.192,0.3,-0.192 -0.18,0.32,0.24 -0.18,0.32,-0.24 0.07,0.45,0.24 0.07,0.45,-0.24 -0.1,0.47,0.24 -0.1,0.47,-0.24 round=0.04 color=dskin
+  ball at=0.144,0.35,0.10200000000000001 size=0.1,0.15,0.192 pair color=dskin_l
+  ball at=0.138,0.17-0.08*i,0.045 size=0.05,0.06,0.075 copies=2 pair color=dskin_l
+  ball at=0.02,0.28,0 size=0.5,0.5,0.62 color=slate
+  box at=0.265,0.3,0 size=0.03,0.24,0.05 color=gold
+  box at=0.265,0.34,0 size=0.03,0.05,0.18 color=gold
+  ball at=-0.02,0.45,0.315 size=0.32,0.25,0.29 pair color=slate_l
+  tube -0.02,0.34,0.366 0.12,0.4,0.33 r=0.02 pair color=gold
+  tube -0.12000000000000001,0.45,0.096*(i-2.0) -0.25,0.0,0.12*(i-2.0) -0.34,-0.55-0.09*(i%2),0.13799999999999998*(i-2.0) r=0.096x0.03,0.102x0.026,0.06x0.02 wide=0,0,1 flat copies=5 color=cream
+  tube -0.31000000000000005,-0.36999999999999994-0.09*(i%2),0.132*(i-2.0) -0.345,-0.5800000000000001-0.09*(i%2),0.13799999999999998*(i-2.0) r=0.0792x0.03,0.05039999999999999x0.024 wide=0,0,1 flat copies=5 color=red
+part head on chest at=0.03,0.47,0 scale=1.0
+  tube -0.02,-0.05,0 0.02,0.08,0 r=0.075,0.07 color=dskin_d
+  ball at=0.03,0.15,0 size=0.24,0.25,0.21 color=dskin
+  hull 0.1,0.13,0.07 0.1,0.13,-0.07 0.14,0.08,0.05 0.14,0.08,-0.05 0.15,0.0,0.02 0.15,0.0,-0.02 0.02,0.04,0.07 0.02,0.04,-0.07 color=dskin
+  tube 0.1,0.17,0.09 0.15,0.185,0 0.1,0.17,-0.09 r=0.03 color=dskin_d
+  hull 0.145,0.12,0.02 0.11,0.12,0.09 0.13,0.165,0.095 0.15,0.14,0.03 0.09,0.14,0.05 pair color=ember_l
+  hull 0.0,0.1,0.09 0.0,0.18,0.09 -0.04,0.14,0.08 0.03,0.14,0.1 -0.08,0.2,0.2 pair color=dskin
+  tube 0,0.18,0.08 -0.08,0.24,0.17 -0.18,0.14,0.22 -0.12,0.0,0.24 0.04,0.0,0.25 0.1,0.08,0.27 r=0.065,0.065,0.055,0.045,0.03,0.004 sides=6 pair color=gold
+  ball at=0.0,0.18,0 size=0.31,0.28,0.29 color=slate
+  hull 0.16,0.27,0.02 0.16,0.27,-0.02 0.17,0.02,0.015 0.17,0.02,-0.015 0.12,0.14,0 color=gold
+  ring r=0.17 thick=0.022 at=-0.02,0.42,0 turn=-8,0,0 arc=250 color=ember
+part arm on chest at=-0.01,0.4,0.3 pair 
+  ball at=0,0,0.02 size=0.20400000000000001,0.216,0.192 color=dskin
+  tube 0,0,0.02 0.0,-0.28,0.04 r=0.0816,0.0696 color=dskin
+part elbow on arm at=0,-0.28,0.04 
+  tube 0,0.01,0 0.01,-0.12,0 0.02,-0.27,0 r=0.066,0.0816,0.054 color=dskin_d
+  ball at=0.01,-0.15,0 size=0.19,0.25,0.18 color=slate_l
+part hand on elbow at=0.02,-0.27,0 
+  ball at=0.0,-0.05,0 size=0.12,0.13,0.1 color=dskin_d
+  tube 0.04-0.04*i,-0.08,0.01 0.05-0.04*i,-0.14,0 0.03-0.04*i,-0.18,-0.03 r=0.024,0.022,0.004 copies=3 color=gold
+  tube 0.04,-0.03,-0.03 0.08,-0.08,-0.05 r=0.024,0.012 color=dskin_d
+part leg on hips at=0,-0.03,0.138 pair 
+  tube 0,0.03,0 0.05,-0.16,0.02 0.09,-0.34,0.02 r=0.138,0.132,0.09 color=dskin_d
+part knee on leg at=0.09,-0.34,0.02 
+  tube 0,0.01,0 -0.05,-0.13,0 -0.15,-0.31-0.0,0 r=0.0936,0.08639999999999999,0.0576 color=dskin_d
+  tube 0,0.02,0 -0.06,-0.18,0 r=0.11,0.09 color=slate
+part foot on knee at=-0.15,-0.31,0 
+  tube 0,0,0 0.07,-0.12,0 r=0.06,0.066 color=dskin_d
+  hull 0.0,-0.18,0.06 0.0,-0.18,-0.06 0.2,-0.18,0.05 0.2,-0.18,-0.05 0.12,-0.09,0.045 0.12,-0.09,-0.045 0.02,-0.08,0.05 0.02,-0.08,-0.05 color=horn
+part tail on hips at=-0.12,0.02,0 
+  tube 0.04,0,0 -0.14,-0.12,0 -0.24,-0.34,0 r=0.055,0.042,0.034 color=dskin_d
+part tail2 on tail at=-0.24,-0.34,0 
+  tube 0,0,0 -0.12,-0.16,0 -0.32,-0.16,0 -0.46,-0.02,0 r=0.034,0.03,0.026,0.02 color=dskin_d
+  hull -0.44,-0.02,0.0 -0.48,0.02,0.09 -0.48,0.02,-0.09 -0.6,0.14,0 -0.47,-0.03,0 -0.5,0.06,0 color=horn
+part weapon on hand_r at=0,-0.06,0 
+  tube -0.14,0,0 0.42,0,0 r=0.028 color=gold_d
+  ring r=0.035 thick=0.014 at=0.46+0.06*i,-0.01*i,0 turn=90*(i%2),0,90 copies=5 color=iron_l
+  ball at=0.86,-0.04,0 size=0.26,0.24,0.24 color=gold
+  ball at=0.86,-0.04,0 size=0.2,0.26,0.26 color=ember
+  use spike x=0.86 y=-0.04 z=0 dx=0.22*cos(i*72) dy=0.22*sin(i*72) dz=0 r=0.05 c=gold copies=5
+part shield on elbow_l at=0.05,-0.16,0.07 
+  plate -0.22,0.3 0.22,0.3 0.24,0.0 0,-0.36 -0.24,0.0 plane=side thick=0.05 bevel=0.012 at=0,0,0.03 color=slate
+  plate -0.15,0.22 0.15,0.22 0.16,0.0 0,-0.24 -0.16,0.0 plane=side thick=0.03 at=0,0,0.06 color=cream
+  box at=0,0.02,0.08 size=0.05,0.3,0.02 color=red
+  box at=0,0.07,0.08 size=0.2,0.05,0.02 color=red

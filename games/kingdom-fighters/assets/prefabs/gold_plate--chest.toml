@@ -1,0 +1,24 @@
+format = 1
+model = "48ee1dd6e123a180ad3f4a02a7635edc"
+size = [
+    3,
+    14,
+    12,
+]
+solid = 222
+description = "part of the model gold_plate"
+source = "part of assets/clay/gold_plate.clay"
+created = "2026-12-23T18:04:45Z"
+materials = [[
+    509,
+    222,
+]]
+
+[fine]
+model = "3f28ded09b23143b568da593cd34f375"
+size = [
+    10,
+    55,
+    46,
+]
+detail = 4

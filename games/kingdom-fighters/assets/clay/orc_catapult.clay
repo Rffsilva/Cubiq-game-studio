@@ -1,0 +1,40 @@
+model orc_catapult
+style plain shade=0 light=0 edges=0 grain=0
+output voxels
+color hide #7a4a28 rough=0.75
+color iron2 #3c4048 rough=0.75
+color steel #9aa2ae rough=0.75
+color wood #6b452a rough=0.75
+color wood2 #472c1a rough=0.75
+color rope #b89a66 rough=0.75
+color red2 #6e151b rough=0.75
+color grey #8c8884 rough=0.75
+part mount at=0,0.561,0 scale=1.6500
+  box at=0,.05,.34 size=1.5,.14,.12 round=.02 pair color=wood
+  box at=.60,.05,0 size=.12,.12,.80 color=wood2
+  box at=-.62,.05,0 size=.12,.12,.80 color=wood2
+  hull .24,.08,.28 .24,.08,.40 .02,.08,.28 .02,.08,.40 .16,.84,.30 .16,.84,.38 .06,.84,.30 .06,.84,.38 pair color=wood
+  cyl .11,.82,-.42 .11,.82,.42 r=.05 sides=6 color=iron2
+  box at=.20,.74,0 size=.10,.14,.62 round=.03 color=hide
+  cyl 0,.14,-.40 0,.14,.40 r=.08 sides=7 color=rope
+  cyl .76,.05,.34 1.0,.05,.34 r=.06,.008 sides=5 pair color=steel
+  hull -.68,.10,-.28 -.68,.10,.28 -.60,.10,-.28 -.60,.10,.28 -.66,.46,-.28 -.66,.46,.28 -.60,.46,-.28 -.60,.46,.28 color=red2
+part throw on mount at=0,0.14,0
+  cyl 0,0,0 -.92,.20,0 r=.055,.045 sides=6 color=wood2
+  ball at=-.98,.20,0 size=.34,.20,.36 sides=8 color=iron2
+  ball at=-.98,.32,0 size=.30 sides=7 color=grey
+  ring r=.06 thick=.03 at=-.30,.065,0 aim=front color=rope
+part wheelf on mount at=0.46,-0.04,0.46 pair
+  ring r=0.264 thick=0.060,0.1 at=0.000,0.000,0.000 aim=right color=iron2
+  ring r=0.222 thick=0.048,0.090 at=0.000,0.000,0.000 aim=right color=wood
+  ball at=0.000,0.000,0.000 size=0.120,0.120,0.170 sides=7 color=iron2
+  box at=0.000,0.000,0.000 size=0.039,0.480,0.060 turn=0,0,0 color=wood
+  box at=0.000,0.000,0.000 size=0.039,0.480,0.060 turn=60,0,0 color=wood
+  box at=0.000,0.000,0.000 size=0.039,0.480,0.060 turn=120,0,0 color=wood
+part wheelb on mount at=-0.46,-0.04,0.46 pair
+  ring r=0.264 thick=0.060,0.1 at=0.000,0.000,0.000 aim=right color=iron2
+  ring r=0.222 thick=0.048,0.090 at=0.000,0.000,0.000 aim=right color=wood
+  ball at=0.000,0.000,0.000 size=0.120,0.120,0.170 sides=7 color=iron2
+  box at=0.000,0.000,0.000 size=0.039,0.480,0.060 turn=0,0,0 color=wood
+  box at=0.000,0.000,0.000 size=0.039,0.480,0.060 turn=60,0,0 color=wood
+  box at=0.000,0.000,0.000 size=0.039,0.480,0.060 turn=120,0,0 color=wood

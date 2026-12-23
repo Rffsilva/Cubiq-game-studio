@@ -1,0 +1,38 @@
+format = 1
+model = "74622b493a2dea3f1ad44b8880bba3dd"
+size = [
+    9,
+    12,
+    9,
+]
+solid = 236
+description = "part of the model dragonkin_elite"
+source = "part of assets/clay/dragonkin_elite.clay"
+created = "2026-12-23T18:13:10Z"
+materials = [
+    [
+    642,
+    180,
+],
+    [
+    643,
+    54,
+],
+    [
+    604,
+    1,
+],
+    [
+    644,
+    1,
+],
+]
+
+[fine]
+model = "b275a05febad9b5da6938ed1bce17c91"
+size = [
+    36,
+    46,
+    34,
+]
+detail = 4

@@ -1,0 +1,38 @@
+format = 1
+model = "e3be2b234ab92bd6c2faaaa28e13b50a"
+size = [
+    12,
+    16,
+    12,
+]
+solid = 615
+description = "part of the model orc_gorrek"
+source = "part of assets/clay/orc_gorrek.clay"
+created = "2026-12-23T18:06:06Z"
+materials = [
+    [
+    529,
+    341,
+],
+    [
+    549,
+    190,
+],
+    [
+    530,
+    82,
+],
+    [
+    504,
+    2,
+],
+]
+
+[fine]
+model = "a6d2e232e13627be7d2e24d4e703640c"
+size = [
+    23,
+    32,
+    24,
+]
+detail = 2

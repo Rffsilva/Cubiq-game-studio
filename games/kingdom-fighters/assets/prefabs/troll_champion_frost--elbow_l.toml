@@ -1,0 +1,34 @@
+format = 1
+model = "51a385591649fa53cecbf734a17f63d6"
+size = [
+    9,
+    16,
+    9,
+]
+solid = 503
+description = "part of the model troll_champion_frost"
+source = "part of assets/clay/troll_champion_frost.clay"
+created = "2026-12-23T18:08:38Z"
+materials = [
+    [
+    583,
+    470,
+],
+    [
+    649,
+    24,
+],
+    [
+    584,
+    9,
+],
+]
+
+[fine]
+model = "d257961caf7c99876096755a81cd68b0"
+size = [
+    35,
+    63,
+    35,
+]
+detail = 4

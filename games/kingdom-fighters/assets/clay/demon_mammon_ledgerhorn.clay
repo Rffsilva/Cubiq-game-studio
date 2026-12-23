@@ -1,0 +1,91 @@
+model demon_mammon_ledgerhorn "Mammon Ledgerhorn, the Collector of Debts"
+style plain shade=0 light=0 grain=0 edges=0 facets=0
+output voxels
+color coal_d #1e1923 rough=0.75
+color coal_l #55505f rough=0.75
+color cream #f5ebd7 rough=0.75
+color dskin #c33228 rough=0.75
+color dskin_d #7d1e1e rough=0.75
+color dskin_l #e15a4b rough=0.75
+color gold #e1af32 rough=0.4 metal=1
+color gold_l #fadc82 rough=0.4 metal=1
+color horn #28232d rough=0.75
+color horn_l #695a5a rough=0.75
+color red_d #6e191e rough=0.75
+color wine #8c1e28 rough=0.75
+
+def spike x=0 y=0 z=0 dx=0 dy=0.2 dz=0 r=0.04 c=bone n=5
+  tube x,y,z x+dx,y+dy,z+dz r=r,0.004 sides=n color=c
+end
+def shard x=0 y=0 z=0 dx=0 dy=0.3 dz=0 r=0.05 c=ice
+  tube x,y,z x+dx*0.6,y+dy*0.6,z+dz*0.6 x+dx,y+dy,z+dz r=r*0.75,r,0.004 sides=5 straight color=c
+end
+def rocky x=0 y=0 z=0 s=0.3 t=0.25 w=0.3 a=0 c=rock
+  ball at=x,y,z size=s,t,w sides=6 turn=a,a*0.7,a*1.7 color=c
+end
+def cap x=0 y=0 z=0 r=0.1 h=0.08 c=fungus c2=fungus_l
+  cyl r=r*0.35,r*0.3 height=h*1.1 base at=x,y-h*0.6,z color=c2
+  ball at=x,y+h*0.45,z size=r*2,h*1.2,r*2 color=c
+end
+def ringof n=8 r=0.15 h=0.2 y=0 k=0.03 lean=0.05 c=bone odd=0
+  for q 0..n-1
+    let g = h*(1-odd*(q%2))
+    tube r*cos(q*360/n),y,r*sin(q*360/n) (r+lean)*cos(q*360/n),y+g,(r+lean)*sin(q*360/n) r=k,0.004 sides=5 color=c
+  end
+end
+
+part hips at=0,0.86,0 
+  ball at=0,0.02,0 size=0.3375,0.26,0.42500000000000004 color=dskin_d
+  ball at=0.05,0.05,0 size=0.42,0.34,0.46 color=wine
+  lathe 0.2,0.06 0.24,-0.14 0.3,-0.4 0.27,-0.41 0.0,-0.3 color=wine
+  lathe 0.29,-0.37 0.315,-0.42 0.27,-0.42 color=gold
+part chest on hips at=0,0.12,0 
+  tube 0,-0.04,0 0,0.18,0 r=0.15625,0.17500000000000002 color=dskin
+  hull 0.1,0.12,0.125 0.1,0.12,-0.125 -0.12,0.12,0.125 -0.12,0.12,-0.125 0.2,0.3,0.16 0.2,0.3,-0.16 -0.1875,0.32,0.2 -0.1875,0.32,-0.2 0.07,0.45,0.2 0.07,0.45,-0.2 -0.1,0.47,0.2 -0.1,0.47,-0.2 round=0.04 color=dskin
+  ball at=0.15,0.35,0.085 size=0.1,0.15,0.16 pair color=dskin_l
+  ball at=0.14375000000000002,0.17-0.08*i,0.045 size=0.05,0.06,0.075 copies=2 pair color=dskin_l
+  ball at=0.05,0.14,0 size=0.44,0.46,0.46 color=wine
+  ball at=-0.0,0.36,0 size=0.34,0.26,0.52 color=wine
+  hull 0.24,0.36,0.04 0.24,0.36,-0.04 0.3,0.0,0.05 0.3,0.0,-0.05 0.14,0.2,0 color=gold
+  ball at=0.285,0.08+0.1*i,0 size=0.04,0.04,0.04 copies=3 color=red_d
+  tube -0.1,0.46,0.16 0.12,0.44,0.14 0.2,0.32,0.0 0.12,0.44,-0.14 -0.1,0.46,-0.16 r=0.06 color=cream
+part head on chest at=0.03,0.47,0 scale=1.0
+  tube -0.02,-0.05,0 0.02,0.08,0 r=0.075,0.07 color=dskin_d
+  ball at=0.03,0.15,0 size=0.24,0.25,0.21 color=dskin
+  hull 0.1,0.13,0.07 0.1,0.13,-0.07 0.14,0.08,0.05 0.14,0.08,-0.05 0.15,0.0,0.02 0.15,0.0,-0.02 0.02,0.04,0.07 0.02,0.04,-0.07 color=dskin
+  tube 0.1,0.17,0.09 0.15,0.185,0 0.1,0.17,-0.09 r=0.03 color=dskin_d
+  hull 0.145,0.12,0.02 0.11,0.12,0.09 0.13,0.165,0.095 0.15,0.14,0.03 0.09,0.14,0.05 pair color=gold_l
+  hull 0.0,0.1,0.09 0.0,0.18,0.09 -0.04,0.14,0.08 0.03,0.14,0.1 -0.08,0.2,0.2 pair color=dskin
+  tube 0,0.18,0.08 -0.08,0.24,0.17 -0.18,0.14,0.22 -0.12,0.0,0.24 0.04,0.0,0.25 0.1,0.08,0.27 r=0.065,0.065,0.055,0.045,0.03,0.004 sides=6 pair color=horn_l
+  lathe 0.21,0.23 0.22,0.23 0.13,0.27 0.13,0.44 0.0,0.45 at=-0.01,0,0 color=coal_d
+  ring r=0.135 thick=0.03 at=-0.01,0.29,0 color=gold
+  ring r=0.045 thick=0.014 at=0.15,0.145,0.06 aim=1,0,0 color=gold
+part arm on chest at=-0.01,0.4,0.25 pair 
+  ball at=0,0,0.02 size=0.21250000000000002,0.22499999999999998,0.2 color=dskin
+  tube 0,0,0.02 0.0,-0.28,0.04 r=0.085,0.07250000000000001 color=dskin
+part elbow on arm at=0,-0.28,0.04 
+  tube 0,0.01,0 0.01,-0.12,0 0.02,-0.27,0 r=0.06875,0.085,0.056249999999999994 color=dskin_d
+part hand on elbow at=0.02,-0.27,0 
+  ball at=0.0,-0.05,0 size=0.12,0.13,0.1 color=dskin_d
+  tube 0.04-0.04*i,-0.08,0.01 0.05-0.04*i,-0.14,0 0.03-0.04*i,-0.18,-0.03 r=0.024,0.022,0.004 copies=3 color=horn_l
+  tube 0.04,-0.03,-0.03 0.08,-0.08,-0.05 r=0.024,0.012 color=dskin_d
+part leg on hips at=0,-0.03,0.1438 pair 
+  tube 0,0.03,0 0.05,-0.16,0.02 0.09,-0.34,0.02 r=0.14375000000000002,0.1375,0.09375 color=dskin_d
+part knee on leg at=0.09,-0.34,0.02 
+  tube 0,0.01,0 -0.05,-0.13,0 -0.15,-0.31-0.0,0 r=0.0975,0.09,0.06 color=dskin_d
+part foot on knee at=-0.15,-0.31,0 
+  tube 0,0,0 0.07,-0.12,0 r=0.0625,0.06875 color=dskin_d
+  hull 0.0,-0.18,0.06 0.0,-0.18,-0.06 0.2,-0.18,0.05 0.2,-0.18,-0.05 0.12,-0.09,0.045 0.12,-0.09,-0.045 0.02,-0.08,0.05 0.02,-0.08,-0.05 color=horn
+part tail on hips at=-0.12,0.02,0 
+  tube 0.04,0,0 -0.14,-0.12,0 -0.24,-0.34,0 r=0.055,0.042,0.034 color=dskin_d
+part tail2 on tail at=-0.24,-0.34,0 
+  tube 0,0,0 -0.12,-0.16,0 -0.32,-0.16,0 -0.46,-0.02,0 r=0.034,0.03,0.026,0.02 color=dskin_d
+  hull -0.44,-0.02,0.0 -0.48,0.02,0.09 -0.48,0.02,-0.09 -0.6,0.14,0 -0.47,-0.03,0 -0.5,0.06,0 color=horn
+part weapon on hand_l at=0.02,-0.08,0 
+  hull 0.02,0.05,0.0 0.02,0.05,0.26 0.36,0.05,0.0 0.36,0.05,0.26 0.02,0.0,0 0.02,0.02,0.27 0.36,0.0,0 0.36,0.02,0.27 color=red_d
+  hull 0.02,0.05,0.0 0.02,0.05,-0.26 0.36,0.05,0.0 0.36,0.05,-0.26 0.02,0.0,0 0.02,0.02,-0.27 0.36,0.0,0 0.36,0.02,-0.27 color=red_d
+  box at=0.19,0.075,0.125 size=0.3,0.05,0.21 pair color=cream
+  box at=0.13+0.07*i,0.105,0.125 size=0.02,0.01,0.15 copies=3 pair color=coal_l
+part quill on hand_r at=0,-0.06,0 
+  hull -0.05,0,0 0.12,0.01,0.05 0.12,-0.01,-0.05 0.4,0,0.05 0.4,0,-0.05 0.54,0,0 0.2,0.012,0 color=gold_l
+  tube -0.14,0,0 0,0,0 r=0.004,0.014 color=coal_d

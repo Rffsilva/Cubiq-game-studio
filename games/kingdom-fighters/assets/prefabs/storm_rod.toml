@@ -1,0 +1,42 @@
+format = 1
+model = "b231f8686004858ea12b0970e84446ea"
+size = [
+    14,
+    39,
+    16,
+]
+solid = 720
+description = "a rod of the Sky-Father's storm"
+source = "written in Clay (assets/clay/storm_rod.clay)"
+created = "2026-12-23T18:15:39Z"
+materials = [
+    [
+    657,
+    486,
+],
+    [
+    673,
+    98,
+],
+    [
+    672,
+    62,
+],
+    [
+    689,
+    50,
+],
+    [
+    674,
+    24,
+],
+]
+
+[fine]
+model = "d263b4129a496d42e51d7d9478f16416"
+size = [
+    54,
+    154,
+    62,
+]
+detail = 4

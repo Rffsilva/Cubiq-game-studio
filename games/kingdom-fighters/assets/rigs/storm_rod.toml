@@ -1,0 +1,38 @@
+description = "a rod of the Sky-Father's storm"
+
+[[parts]]
+name = "foot"
+model = "storm_rod--foot"
+pivot = [0.0, 0.0, 0.0]
+offset = [0.0, 1.203125, 0.0]
+
+[[parts]]
+name = "spark"
+model = "storm_rod--spark"
+parent = "foot"
+pivot = [0.0, 1.9500000476837158, 0.0]
+offset = [0.046875, 0.01874995231628418, 0.0234375]
+
+[clips.idle]
+length = 1.4
+looping = true
+
+[[clips.idle.tracks.spark]]
+t = 0.0
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.idle.tracks.spark]]
+t = 0.3706
+rot = [0.0, -90.0, 0.0]
+ease = "linear"
+
+[[clips.idle.tracks.spark]]
+t = 0.7412
+rot = [-180.0, 1.1, 180.0]
+ease = "linear"
+
+[[clips.idle.tracks.spark]]
+t = 1.4
+rot = [0.0, 2.0, 0.0]
+ease = "linear"

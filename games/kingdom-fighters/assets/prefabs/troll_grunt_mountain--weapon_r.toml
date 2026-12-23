@@ -1,0 +1,38 @@
+format = 1
+model = "52840c6e47957d9889a51163b942d750"
+size = [
+    26,
+    7,
+    7,
+]
+solid = 225
+description = "part of the model troll_grunt_mountain"
+source = "part of assets/clay/troll_grunt_mountain.clay"
+created = "2026-12-23T18:08:52Z"
+materials = [
+    [
+    597,
+    183,
+],
+    [
+    594,
+    35,
+],
+    [
+    598,
+    5,
+],
+    [
+    596,
+    2,
+],
+]
+
+[fine]
+model = "25bb1aee77cbbd09d16e819d939646b9"
+size = [
+    101,
+    28,
+    28,
+]
+detail = 4

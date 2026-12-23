@@ -1,0 +1,14 @@
+description = ""
+burst = 12
+rate = 0.0
+duration = 0.0
+life = [0.5, 1.1]
+speed = [0.4, 1.4]
+direction = [0.0, 1.0, 0.0]
+spread = 25.0
+radius = 1.4
+gravity = 0.8
+drag = 0.7
+size = [0.09, 0.02]
+materials = ["fx_fire_b", "fx_fire_a", "fx_soot"]
+spin = true

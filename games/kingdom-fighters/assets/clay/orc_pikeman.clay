@@ -1,0 +1,62 @@
+model orc_pikeman
+style plain shade=0 light=0 edges=0 grain=0
+output voxels
+color hide2 #56331c rough=0.75
+color hide3 #3a2214 rough=0.75
+color edge #d5dbe2 rough=0.75
+color wood #6b452a rough=0.75
+color tusk #f3ead0 rough=0.75
+color dark #17161b rough=0.75
+color red #b0242a rough=0.75
+color red2 #6e151b rough=0.75
+color oskin #7d8f4e rough=0.75
+color oskin2 #5f7038 rough=0.75
+color olive #6e7462 rough=0.75
+color olive2 #4c5144 rough=0.75
+color eyered #ff4a2e glow=1 rough=0.5
+part hips at=0,0.7854,0 scale=1.1550
+  ball at=0,0,0 size=0.342,.27,0.437 sides=8 color=hide2
+  plate -0.150,.04 0.150,.04 0.126,-0.340 0,-0.400 -0.126,-0.340 plane=front thick=.03 at=0.17,0,0 color=red
+  plate -0.150,.04 0.150,.04 0.126,-0.340 0,-0.400 -0.126,-0.340 plane=front thick=.03 at=-0.17,0,0 color=red
+part chest on hips at=0,0.11,0
+  hull -0.123,-0.040,-0.162 -0.123,-0.040,0.162 0.152,-0.040,-0.152 0.152,-0.040,0.152 -0.209,0.340,-0.304 -0.209,0.340,0.304 0.209,0.300,-0.294 0.209,0.300,0.294 -0.152,0.540,-0.190 -0.152,0.540,0.190 0.076,0.500,-0.228 0.076,0.500,0.228 round=.02 color=oskin
+  hull 0.133,0.180,0.020 0.133,0.180,0.266 0.123,0.420,0.020 0.095,0.420,0.266 0.247,0.240,0.050 0.237,0.240,0.209 0.228,0.340,0.040 pair color=oskin2
+  box at=0,-.02,0 size=0.351,.08,0.380 round=.02 color=hide3
+  cyl .02,.42,0 0.130,0.620,0.000 r=.14,.11 sides=7 color=oskin2
+  hull -.17,-.02,-.21 -.17,-.02,.21 .21,.0,-.20 .21,.0,.20 -.26,.32,-.35 -.26,.32,.35 .29,.27,-.33 .29,.27,.33 -.20,.53,-.22 -.20,.53,.22 .13,.49,-.26 .13,.49,.26 round=.015 color=olive2
+  box at=0.270,0.180,0 size=.05,0.306,.07 color=red2
+  box at=0.122,0.020,0.000 size=0.351,.06,0.473 round=.015 color=red2
+part head on chest at=0.13,0.5,0
+  ball at=0.000,0.200,0.000 size=0.320,0.340,0.300 sides=8 color=oskin
+  hull -0.020,0.030,-0.130 -0.020,0.030,0.130 0.190,0.000,-0.120 0.190,0.000,0.120 -0.020,0.150,-0.150 -0.020,0.150,0.150 0.210,0.110,-0.120 0.210,0.110,0.120 color=oskin2
+  box at=0.145,0.215,0.075 size=.05,0.035,0.070 pair color=eyered
+  box at=0.150,0.265,0.000 size=.09,0.050,0.270 round=.01 color=oskin2
+  box at=0.170,0.165,0.000 size=.06,0.060,0.080 color=oskin
+  box at=0.205,0.105,0.000 size=.03,.025,0.170 color=dark
+  cyl 0.210,0.070,0.090 0.250,0.240,0.110 r=.032,.006 sides=5 pair color=tusk
+  hull -0.020,0.160,0.130 -0.020,0.240,0.130 0.040,0.200,0.140 -0.060,0.270,0.250 pair color=oskin2
+  cyl -.01,.30,0 -.01,.36,0 r=.32,.24 sides=10 color=olive
+  cyl -.01,.35,0 -.01,.44,0 r=.22,.08 sides=8 color=olive2
+  cyl -.01,.42,0 -.01,.64,0 r=.04,.006 sides=5 color=edge
+part arm on chest at=0,0.47,0.41 pair
+  ball at=0,0,.01 size=0.247,.28,0.228 sides=7 color=oskin
+  tube 0,0,0 0,-0.32,0 r=0.100,.08 sides=7 color=oskin
+  ball at=0,0.068,0.038 size=0.397,0.302,0.378 sides=7 color=olive
+part elbow on arm at=0,-0.32,0
+  tube 0,.02,0 0,-.13,0 0,-0.31,0 r=.08,0.095,.075 sides=7 color=oskin2
+  cyl 0,-.04,0 0,-0.285,0 r=0.110,0.137 sides=6 color=hide2
+  cyl 0,-0.242,0 0,-0.285,0 r=0.146 sides=6 color=olive2
+part hand on elbow at=0,-0.31,0
+  ball at=.01,-.06,0 size=.19,.18,.16 sides=6 color=oskin
+part leg on hips at=0,-0.02,0.18 pair
+  tube 0,.04,0 0,-0.31,0 r=.13,.095 sides=7 color=hide2
+part knee on leg at=0,-0.31,0
+  tube 0,.02,0 0,-0.29,0 r=.09,.10 sides=7 color=hide2
+part foot on knee at=0,-0.29,0
+  hull -.10,-.08,-.08 -.10,-.08,.08 -.09,.06,-.08 -.09,.06,.08 .19,-.08,-.10 .19,-.08,.10 .15,.0,-.08 .15,.0,.08 color=hide3
+to hand_r
+  cyl -0.900,-0.060,0.000 1.350,-0.060,0.000 r=0.03 sides=6 color=wood
+  cyl -0.090,-0.060,0.000 0.090,-0.060,0.000 r=0.041 sides=6 color=hide3
+to hand_r
+  hull 1.34,-.06,-.03 1.34,-.06,.03 1.46,.02,0 1.46,-.14,0 1.76,-.06,0 1.5,-.06,.035 1.5,-.06,-.035 color=edge
+  tube 1.30,-.10,0 1.20,-.22,0 1.08,-.24,0 r=.04,.035,.008 sides=5 color=red

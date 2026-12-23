@@ -1,0 +1,30 @@
+format = 1
+model = "dec07efe59f98ebf00b0757ca71e406d"
+size = [
+    5,
+    12,
+    5,
+]
+solid = 135
+description = "part of the model demon_magistrate"
+source = "part of assets/clay/demon_magistrate.clay"
+created = "2026-12-23T18:12:37Z"
+materials = [
+    [
+    633,
+    91,
+],
+    [
+    628,
+    44,
+],
+]
+
+[fine]
+model = "2bd31017613245c36dd12166ce890331"
+size = [
+    20,
+    48,
+    20,
+]
+detail = 4

@@ -1,0 +1,42 @@
+format = 1
+model = "5a32b7f979e4a1be7a064240ab431bd6"
+size = [
+    14,
+    39,
+    16,
+]
+solid = 714
+description = "part of the model storm_rod"
+source = "part of assets/clay/storm_rod.clay"
+created = "2026-12-23T18:15:39Z"
+materials = [
+    [
+    657,
+    486,
+],
+    [
+    673,
+    98,
+],
+    [
+    672,
+    62,
+],
+    [
+    689,
+    45,
+],
+    [
+    674,
+    23,
+],
+]
+
+[fine]
+model = "2200e6aaaf4e89d8cfc395ff82217790"
+size = [
+    54,
+    154,
+    62,
+]
+detail = 4

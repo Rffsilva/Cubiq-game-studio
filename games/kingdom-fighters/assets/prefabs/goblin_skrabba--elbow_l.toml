@@ -1,0 +1,42 @@
+format = 1
+model = "27d5fc37970f266dea9ae263f7d4290c"
+size = [
+    14,
+    20,
+    15,
+]
+solid = 1586
+description = "part of the model goblin_skrabba"
+source = "part of assets/clay/goblin_skrabba.clay"
+created = "2026-12-23T18:04:33Z"
+materials = [
+    [
+    507,
+    686,
+],
+    [
+    541,
+    334,
+],
+    [
+    513,
+    255,
+],
+    [
+    543,
+    199,
+],
+    [
+    509,
+    112,
+],
+]
+
+[fine]
+model = "632ccd078c0ee37095f5bb2832abee6b"
+size = [
+    28,
+    40,
+    29,
+]
+detail = 2

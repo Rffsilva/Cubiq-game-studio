@@ -1,0 +1,30 @@
+format = 1
+model = "c6e1d7f17e81819ebd0cc989403e7fa4"
+size = [
+    7,
+    5,
+    5,
+]
+solid = 36
+description = "part of the model dragonkin_grunt_bow"
+source = "part of assets/clay/dragonkin_grunt_bow.clay"
+created = "2026-12-23T18:12:59Z"
+materials = [
+    [
+    643,
+    20,
+],
+    [
+    642,
+    16,
+],
+]
+
+[fine]
+model = "2c37bc0e523f42892af9aee16afb6ac6"
+size = [
+    28,
+    17,
+    17,
+]
+detail = 4

@@ -1,0 +1,30 @@
+format = 1
+model = "e5cc0ce70165876c399402f59adb1c4d"
+size = [
+    9,
+    4,
+    2,
+]
+solid = 2
+description = "part of the model collector"
+source = "part of assets/clay/collector.clay"
+created = "2026-12-23T18:12:51Z"
+materials = [
+    [
+    625,
+    1,
+],
+    [
+    680,
+    1,
+],
+]
+
+[fine]
+model = "6cbe01860efacf4f9827f45a2306b5c7"
+size = [
+    36,
+    14,
+    6,
+]
+detail = 4

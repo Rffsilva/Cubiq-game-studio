@@ -1,0 +1,35 @@
+model piglet
+style plain shade=0 light=0 edges=0 grain=0
+output voxels
+color gold #dca832 rough=0.75
+color black #1b1a20 rough=0.75
+color tusk #f3ead0 rough=0.75
+color pink #e0a096 rough=0.75
+color pink2 #b0746c rough=0.75
+color mud #5b4430 rough=0.75
+color eyered #ff4a2e glow=1 rough=0.5
+part mount at=0,0.2016,0 scale=0.4800
+  ball at=0.138,.02,0 size=0.437,0.450,0.375 sides=9 color=pink
+  ball at=-0.193,-.01,0 size=0.391,0.375,0.330 sides=9 color=pink
+  hull 0.285,.20,-.02 0.285,.20,.02 0.138,.36,0 -0.138,.24,0 -0.322,.12,0 0.138,.1,-.05 0.138,.1,.05 color=pink2
+  tube -.40,.08,0 -.48,.14,.05 -.52,.08,0 r=.03,.025,.01 sides=5 color=pink2
+  ball at=.05,.12,.12 size=.24,.18,.18 sides=6 color=mud
+part fleg on mount at=0.253,-0.05,0.126 pair
+  tube 0,.05,0 -0.02,-0.210,0 r=0.078,0.048 sides=6 color=pink
+part fknee on fleg at=-0.02,-0.21,0
+  tube 0,.02,0 0,-0.120,0 r=0.045,0.033 sides=6 color=pink2
+  ball at=.02,-0.115,0 size=.13,.09,.11 sides=6 color=black
+part hleg on mount at=-0.2852,-0.05,0.126 pair
+  tube 0,.05,0 0.03,-0.210,0 r=0.078,0.048 sides=6 color=pink
+part hknee on hleg at=0.03,-0.21,0
+  tube 0,.02,0 0,-0.120,0 r=0.045,0.033 sides=6 color=pink2
+  ball at=.02,-0.115,0 size=.13,.09,.11 sides=6 color=black
+part mhead on mount at=0.3588,0.06,0
+  ball at=.08,0,0 size=.42,.36,.34 sides=8 color=pink
+  cyl .18,-.03,0 .42,-.09,0 r=.12,.095 sides=7 color=pink
+  cyl .41,-.087,0 .45,-.097,0 r=.10 sides=7 color=pink
+  cyl .30,-.10,.09 .40,.10,.17 r=.035,.006 sides=6 pair color=tusk
+  ball at=.20,.09,.11 size=.06 sides=6 pair color=eyered
+  hull -.02,.12,.07 .06,.14,.10 .0,.12,.16 -.02,.30,.17 pair color=pink2
+  cyl .43,-.13,-.05 .43,-.13,.05 r=.018 sides=5 color=gold
+  ball at=.20,.09,.11 size=.07 sides=6 pair color=black

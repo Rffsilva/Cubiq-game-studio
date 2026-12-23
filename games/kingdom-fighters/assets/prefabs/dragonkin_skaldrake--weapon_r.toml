@@ -1,0 +1,42 @@
+format = 1
+model = "94496bd7d43262537c70e7fd5d76dc9c"
+size = [
+    99,
+    7,
+    20,
+]
+solid = 1135
+description = "part of the model dragonkin_skaldrake"
+source = "part of assets/clay/dragonkin_skaldrake.clay"
+created = "2026-12-23T18:14:37Z"
+materials = [
+    [
+    656,
+    512,
+],
+    [
+    655,
+    428,
+],
+    [
+    689,
+    171,
+],
+    [
+    658,
+    19,
+],
+    [
+    654,
+    5,
+],
+]
+
+[fine]
+model = "3dab74c06d2785a983f4d8d960c4108d"
+size = [
+    198,
+    14,
+    39,
+]
+detail = 2

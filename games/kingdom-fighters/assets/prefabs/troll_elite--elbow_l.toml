@@ -1,0 +1,38 @@
+format = 1
+model = "2f0afbeedf84abfd4612414da2cb2047"
+size = [
+    14,
+    18,
+    10,
+]
+solid = 786
+description = "part of the model troll_elite"
+source = "part of assets/clay/troll_elite.clay"
+created = "2026-12-23T18:08:08Z"
+materials = [
+    [
+    576,
+    692,
+],
+    [
+    596,
+    60,
+],
+    [
+    577,
+    27,
+],
+    [
+    604,
+    7,
+],
+]
+
+[fine]
+model = "165f10252f0a4e235816694502925924"
+size = [
+    54,
+    71,
+    40,
+]
+detail = 4

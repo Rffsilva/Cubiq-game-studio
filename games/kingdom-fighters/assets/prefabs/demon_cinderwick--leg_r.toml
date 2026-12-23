@@ -1,0 +1,30 @@
+format = 1
+model = "75d5c9983a3f8a751ba207061a10b353"
+size = [
+    5,
+    12,
+    4,
+]
+solid = 96
+description = "part of the model demon_cinderwick"
+source = "part of assets/clay/demon_cinderwick.clay"
+created = "2026-12-23T18:12:24Z"
+materials = [
+    [
+    626,
+    94,
+],
+    [
+    608,
+    2,
+],
+]
+
+[fine]
+model = "1510bb39e2d6177e0d0c0747055ab3c3"
+size = [
+    20,
+    45,
+    16,
+]
+detail = 4

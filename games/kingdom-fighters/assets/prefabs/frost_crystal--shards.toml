@@ -1,0 +1,42 @@
+format = 1
+model = "304bb2b5b0f364bdb39fd3b09526a2c7"
+size = [
+    20,
+    32,
+    19,
+]
+solid = 2435
+description = "part of the model frost_crystal"
+source = "part of assets/clay/frost_crystal.clay"
+created = "2026-12-23T18:15:38Z"
+materials = [
+    [
+    585,
+    1211,
+],
+    [
+    583,
+    401,
+],
+    [
+    685,
+    294,
+],
+    [
+    586,
+    290,
+],
+    [
+    650,
+    239,
+],
+]
+
+[fine]
+model = "4aaecd48c90463928ff2237b80baa09c"
+size = [
+    77,
+    128,
+    75,
+]
+detail = 4

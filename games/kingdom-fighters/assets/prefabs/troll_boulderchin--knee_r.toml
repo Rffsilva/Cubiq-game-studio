@@ -1,0 +1,30 @@
+format = 1
+model = "f102344fb8619a0099a21ef088b8e989"
+size = [
+    12,
+    22,
+    11,
+]
+solid = 1471
+description = "part of the model troll_boulderchin"
+source = "part of assets/clay/troll_boulderchin.clay"
+created = "2026-12-23T18:10:17Z"
+materials = [
+    [
+    576,
+    860,
+],
+    [
+    577,
+    611,
+],
+]
+
+[fine]
+model = "e345573e77cc8f90eb9dd72cdb228fa8"
+size = [
+    23,
+    44,
+    21,
+]
+detail = 2

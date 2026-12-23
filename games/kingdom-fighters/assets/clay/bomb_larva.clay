@@ -1,0 +1,26 @@
+model bomb_larva
+style plain shade=0 light=0 edges=0 grain=0
+output voxels
+color rope #b89a66 rough=0.75
+color black #1b1a20 rough=0.75
+color tusk #f3ead0 rough=0.75
+color dark #17161b rough=0.75
+color pink #e0a096 rough=0.75
+color pink2 #b0746c rough=0.75
+color fire #ff8a2a glow=1 rough=0.5
+color spark #ffd070 glow=1 rough=0.5
+part hips at=0,0.1568,0 scale=0.5600
+  ball size=.52,.50,.50 sides=9 color=pink
+  ring r=.23 thick=.05 at=.05,0,0 aim=front color=pink2
+  ball at=-.02,.12,0 size=.30 sides=7 color=fire
+  cyl .0,.22,0 -.04,.44,0 r=.025 sides=5 color=rope
+  ball at=-.04,.48,0 size=.12 sides=6 color=spark
+  cyl .10,-.20,.16 .12,-.28,.18 r=.05 sides=5 pair color=pink2
+part head on hips at=0.22,0.02,0
+  ball at=.08,0,0 size=.36,.36,.38 sides=8 color=pink
+  ball at=.22,.06,.09 size=.09 sides=6 pair color=black
+  ball at=.24,-.07,0 size=.10,.12,.20 sides=7 color=dark
+  cyl .26,-.02,.05 .28,-.09,.05 r=.022,.004 sides=4 pair color=tusk
+part tail on hips at=-0.22,-0.03,0
+  ball at=-.10,-.03,0 size=.38,.36,.36 sides=8 color=pink2
+  ball at=-.26,-.08,0 size=.24,.22,.22 sides=7 color=pink

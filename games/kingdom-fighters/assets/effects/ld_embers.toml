@@ -1,0 +1,14 @@
+description = ""
+burst = 5
+rate = 0.0
+duration = 0.0
+life = [1.6, 3.0]
+speed = [0.5, 1.2]
+direction = [0.3, 1.0, 0.0]
+spread = 60.0
+radius = 3.0
+gravity = -0.2
+drag = 0.3
+size = [0.06, 0.0]
+materials = ["ld_ember", "ld_fire"]
+spin = true

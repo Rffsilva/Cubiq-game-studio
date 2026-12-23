@@ -1,0 +1,423 @@
+[[parts]]
+name = "p0"
+model = "fx_dot"
+pivot = [0.0, 0.0, 0.0]
+offset = [0.0, 0.05, 0.0]
+
+[[parts]]
+name = "p1"
+model = "fx_dot"
+pivot = [0.0, 0.0, 0.0]
+offset = [0.0, 0.05, 0.0]
+
+[[parts]]
+name = "p2"
+model = "fx_dot"
+pivot = [0.0, 0.0, 0.0]
+offset = [0.0, 0.05, 0.0]
+
+[[parts]]
+name = "p3"
+model = "fx_dot"
+pivot = [0.0, 0.0, 0.0]
+offset = [0.0, 0.05, 0.0]
+
+[[parts]]
+name = "p4"
+model = "fx_dot"
+pivot = [0.0, 0.0, 0.0]
+offset = [0.0, 0.05, 0.0]
+
+[[parts]]
+name = "p5"
+model = "fx_dot"
+pivot = [0.0, 0.0, 0.0]
+offset = [0.0, 0.05, 0.0]
+
+[[parts]]
+name = "p6"
+model = "fx_dot"
+pivot = [0.0, 0.0, 0.0]
+offset = [0.0, 0.05, 0.0]
+
+[[parts]]
+name = "p7"
+model = "fx_dot"
+pivot = [0.0, 0.0, 0.0]
+offset = [0.0, 0.05, 0.0]
+
+[[parts]]
+name = "p8"
+model = "fx_dot"
+pivot = [0.0, 0.0, 0.0]
+offset = [0.0, 0.05, 0.0]
+
+[[parts]]
+name = "p9"
+model = "fx_dot"
+pivot = [0.0, 0.0, 0.0]
+offset = [0.0, 0.05, 0.0]
+
+[[parts]]
+name = "p10"
+model = "fx_dot"
+pivot = [0.0, 0.0, 0.0]
+offset = [0.0, 0.05, 0.0]
+
+[[parts]]
+name = "p11"
+model = "fx_dot"
+pivot = [0.0, 0.0, 0.0]
+offset = [0.0, 0.05, 0.0]
+
+[[parts]]
+name = "p12"
+model = "fx_dot"
+pivot = [0.0, 0.0, 0.0]
+offset = [0.0, 0.05, 0.0]
+
+[[parts]]
+name = "p13"
+model = "fx_dot"
+pivot = [0.0, 0.0, 0.0]
+offset = [0.0, 0.05, 0.0]
+
+[clips.go]
+length = 0.5
+looping = false
+
+[[clips.go.tracks.p0]]
+t = 0.0
+rot = [0.0, 0.0, 0.0]
+pos = [0.12, 0.0, 0.0]
+ease = "smooth"
+
+[[clips.go.tracks.p0]]
+t = 0.28
+rot = [0.0, 0.0, 0.0]
+pos = [0.92, 0.0, 0.0]
+ease = "linear"
+
+[[clips.go.tracks.p0]]
+t = 0.42
+rot = [0.0, 0.0, 0.0]
+pos = [0.94, 0.0, 0.0]
+ease = "linear"
+
+[[clips.go.tracks.p0]]
+t = 0.5
+rot = [0.0, 0.0, 0.0]
+pos = [0.94, -0.2, 0.0]
+ease = "linear"
+
+[[clips.go.tracks.p1]]
+t = 0.0
+rot = [0.0, -25.71, 0.0]
+pos = [0.1081, 0.0, 0.0521]
+ease = "smooth"
+
+[[clips.go.tracks.p1]]
+t = 0.28
+rot = [0.0, -25.71, 0.0]
+pos = [0.8289, 0.0, 0.3992]
+ease = "linear"
+
+[[clips.go.tracks.p1]]
+t = 0.42
+rot = [0.0, -25.71, 0.0]
+pos = [0.8469, 0.0, 0.4079]
+ease = "linear"
+
+[[clips.go.tracks.p1]]
+t = 0.5
+rot = [0.0, -25.71, 0.0]
+pos = [0.8469, -0.2, 0.4079]
+ease = "linear"
+
+[[clips.go.tracks.p10]]
+t = 0.0
+rot = [0.0, -257.14, 0.0]
+pos = [-0.0267, 0.0, -0.117]
+ease = "smooth"
+
+[[clips.go.tracks.p10]]
+t = 0.28
+rot = [0.0, -257.14, 0.0]
+pos = [-0.2047, 0.0, -0.8969]
+ease = "linear"
+
+[[clips.go.tracks.p10]]
+t = 0.42
+rot = [0.0, -257.14, 0.0]
+pos = [-0.2092, 0.0, -0.9164]
+ease = "linear"
+
+[[clips.go.tracks.p10]]
+t = 0.5
+rot = [0.0, -257.14, 0.0]
+pos = [-0.2092, -0.2, -0.9164]
+ease = "linear"
+
+[[clips.go.tracks.p11]]
+t = 0.0
+rot = [0.0, -282.86, 0.0]
+pos = [0.0267, 0.0, -0.117]
+ease = "smooth"
+
+[[clips.go.tracks.p11]]
+t = 0.28
+rot = [0.0, -282.86, 0.0]
+pos = [0.2047, 0.0, -0.8969]
+ease = "linear"
+
+[[clips.go.tracks.p11]]
+t = 0.42
+rot = [0.0, -282.86, 0.0]
+pos = [0.2092, 0.0, -0.9164]
+ease = "linear"
+
+[[clips.go.tracks.p11]]
+t = 0.5
+rot = [0.0, -282.86, 0.0]
+pos = [0.2092, -0.2, -0.9164]
+ease = "linear"
+
+[[clips.go.tracks.p12]]
+t = 0.0
+rot = [0.0, -308.57, 0.0]
+pos = [0.0748, 0.0, -0.0938]
+ease = "smooth"
+
+[[clips.go.tracks.p12]]
+t = 0.28
+rot = [0.0, -308.57, 0.0]
+pos = [0.5736, 0.0, -0.7193]
+ease = "linear"
+
+[[clips.go.tracks.p12]]
+t = 0.42
+rot = [0.0, -308.57, 0.0]
+pos = [0.5861, 0.0, -0.7349]
+ease = "linear"
+
+[[clips.go.tracks.p12]]
+t = 0.5
+rot = [0.0, -308.57, 0.0]
+pos = [0.5861, -0.2, -0.7349]
+ease = "linear"
+
+[[clips.go.tracks.p13]]
+t = 0.0
+rot = [0.0, -334.29, 0.0]
+pos = [0.1081, 0.0, -0.0521]
+ease = "smooth"
+
+[[clips.go.tracks.p13]]
+t = 0.28
+rot = [0.0, -334.29, 0.0]
+pos = [0.8289, 0.0, -0.3992]
+ease = "linear"
+
+[[clips.go.tracks.p13]]
+t = 0.42
+rot = [0.0, -334.29, 0.0]
+pos = [0.8469, 0.0, -0.4079]
+ease = "linear"
+
+[[clips.go.tracks.p13]]
+t = 0.5
+rot = [0.0, -334.29, 0.0]
+pos = [0.8469, -0.2, -0.4079]
+ease = "linear"
+
+[[clips.go.tracks.p2]]
+t = 0.0
+rot = [0.0, -51.43, 0.0]
+pos = [0.0748, 0.0, 0.0938]
+ease = "smooth"
+
+[[clips.go.tracks.p2]]
+t = 0.28
+rot = [0.0, -51.43, 0.0]
+pos = [0.5736, 0.0, 0.7193]
+ease = "linear"
+
+[[clips.go.tracks.p2]]
+t = 0.42
+rot = [0.0, -51.43, 0.0]
+pos = [0.5861, 0.0, 0.7349]
+ease = "linear"
+
+[[clips.go.tracks.p2]]
+t = 0.5
+rot = [0.0, -51.43, 0.0]
+pos = [0.5861, -0.2, 0.7349]
+ease = "linear"
+
+[[clips.go.tracks.p3]]
+t = 0.0
+rot = [0.0, -77.14, 0.0]
+pos = [0.0267, 0.0, 0.117]
+ease = "smooth"
+
+[[clips.go.tracks.p3]]
+t = 0.28
+rot = [0.0, -77.14, 0.0]
+pos = [0.2047, 0.0, 0.8969]
+ease = "linear"
+
+[[clips.go.tracks.p3]]
+t = 0.42
+rot = [0.0, -77.14, 0.0]
+pos = [0.2092, 0.0, 0.9164]
+ease = "linear"
+
+[[clips.go.tracks.p3]]
+t = 0.5
+rot = [0.0, -77.14, 0.0]
+pos = [0.2092, -0.2, 0.9164]
+ease = "linear"
+
+[[clips.go.tracks.p4]]
+t = 0.0
+rot = [0.0, -102.86, 0.0]
+pos = [-0.0267, 0.0, 0.117]
+ease = "smooth"
+
+[[clips.go.tracks.p4]]
+t = 0.28
+rot = [0.0, -102.86, 0.0]
+pos = [-0.2047, 0.0, 0.8969]
+ease = "linear"
+
+[[clips.go.tracks.p4]]
+t = 0.42
+rot = [0.0, -102.86, 0.0]
+pos = [-0.2092, 0.0, 0.9164]
+ease = "linear"
+
+[[clips.go.tracks.p4]]
+t = 0.5
+rot = [0.0, -102.86, 0.0]
+pos = [-0.2092, -0.2, 0.9164]
+ease = "linear"
+
+[[clips.go.tracks.p5]]
+t = 0.0
+rot = [0.0, -128.57, 0.0]
+pos = [-0.0748, 0.0, 0.0938]
+ease = "smooth"
+
+[[clips.go.tracks.p5]]
+t = 0.28
+rot = [0.0, -128.57, 0.0]
+pos = [-0.5736, 0.0, 0.7193]
+ease = "linear"
+
+[[clips.go.tracks.p5]]
+t = 0.42
+rot = [0.0, -128.57, 0.0]
+pos = [-0.5861, 0.0, 0.7349]
+ease = "linear"
+
+[[clips.go.tracks.p5]]
+t = 0.5
+rot = [0.0, -128.57, 0.0]
+pos = [-0.5861, -0.2, 0.7349]
+ease = "linear"
+
+[[clips.go.tracks.p6]]
+t = 0.0
+rot = [0.0, -154.29, 0.0]
+pos = [-0.1081, 0.0, 0.0521]
+ease = "smooth"
+
+[[clips.go.tracks.p6]]
+t = 0.28
+rot = [0.0, -154.29, 0.0]
+pos = [-0.8289, 0.0, 0.3992]
+ease = "linear"
+
+[[clips.go.tracks.p6]]
+t = 0.42
+rot = [0.0, -154.29, 0.0]
+pos = [-0.8469, 0.0, 0.4079]
+ease = "linear"
+
+[[clips.go.tracks.p6]]
+t = 0.5
+rot = [0.0, -154.29, 0.0]
+pos = [-0.8469, -0.2, 0.4079]
+ease = "linear"
+
+[[clips.go.tracks.p7]]
+t = 0.0
+rot = [0.0, -180.0, 0.0]
+pos = [-0.12, 0.0, 0.0]
+ease = "smooth"
+
+[[clips.go.tracks.p7]]
+t = 0.28
+rot = [0.0, -180.0, 0.0]
+pos = [-0.92, 0.0, 0.0]
+ease = "linear"
+
+[[clips.go.tracks.p7]]
+t = 0.42
+rot = [0.0, -180.0, 0.0]
+pos = [-0.94, 0.0, 0.0]
+ease = "linear"
+
+[[clips.go.tracks.p7]]
+t = 0.5
+rot = [0.0, -180.0, 0.0]
+pos = [-0.94, -0.2, 0.0]
+ease = "linear"
+
+[[clips.go.tracks.p8]]
+t = 0.0
+rot = [0.0, -205.71, 0.0]
+pos = [-0.1081, 0.0, -0.0521]
+ease = "smooth"
+
+[[clips.go.tracks.p8]]
+t = 0.28
+rot = [0.0, -205.71, 0.0]
+pos = [-0.8289, 0.0, -0.3992]
+ease = "linear"
+
+[[clips.go.tracks.p8]]
+t = 0.42
+rot = [0.0, -205.71, 0.0]
+pos = [-0.8469, 0.0, -0.4079]
+ease = "linear"
+
+[[clips.go.tracks.p8]]
+t = 0.5
+rot = [0.0, -205.71, 0.0]
+pos = [-0.8469, -0.2, -0.4079]
+ease = "linear"
+
+[[clips.go.tracks.p9]]
+t = 0.0
+rot = [0.0, -231.43, 0.0]
+pos = [-0.0748, 0.0, -0.0938]
+ease = "smooth"
+
+[[clips.go.tracks.p9]]
+t = 0.28
+rot = [0.0, -231.43, 0.0]
+pos = [-0.5736, 0.0, -0.7193]
+ease = "linear"
+
+[[clips.go.tracks.p9]]
+t = 0.42
+rot = [0.0, -231.43, 0.0]
+pos = [-0.5861, 0.0, -0.7349]
+ease = "linear"
+
+[[clips.go.tracks.p9]]
+t = 0.5
+rot = [0.0, -231.43, 0.0]
+pos = [-0.5861, -0.2, -0.7349]
+ease = "linear"

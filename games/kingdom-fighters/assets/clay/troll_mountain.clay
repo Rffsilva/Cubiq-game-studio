@@ -1,0 +1,99 @@
+model troll_mountain "Mogrash the Mountain: stone for armour, a slab of rock for a maul"
+style plain shade=0 light=0 grain=0 edges=0 facets=0
+output voxels
+color bark #785032 rough=0.75
+color bark_d #46321e rough=0.75
+color black #0f0f14 rough=0.75
+color bone #e6dcb9 rough=0.75
+color bone_d #af9b6e rough=0.75
+color eye #ffd73c rough=0.5 glow=1
+color jade #50f08c rough=0.5 glow=1
+color moss #509b37 rough=0.75
+color moss_d #2d6428 rough=0.75
+color rock #8c8c87 rough=0.75
+color rock_d #555555 rough=0.75
+color rock_l #b9b9b4 rough=0.75
+color strap #3c2d1e rough=0.75
+color tbelly #b4beaf rough=0.75
+color tskin #698ca5 rough=0.75
+color tskin_d #466478 rough=0.75
+color tskin_l #91afbe rough=0.75
+
+def spike x=0 y=0 z=0 dx=0 dy=0.2 dz=0 r=0.04 c=bone n=5
+  tube x,y,z x+dx,y+dy,z+dz r=r,0.004 sides=n color=c
+end
+def shard x=0 y=0 z=0 dx=0 dy=0.3 dz=0 r=0.05 c=ice
+  tube x,y,z x+dx*0.6,y+dy*0.6,z+dz*0.6 x+dx,y+dy,z+dz r=r*0.75,r,0.004 sides=5 straight color=c
+end
+def rocky x=0 y=0 z=0 s=0.3 t=0.25 w=0.3 a=0 c=rock
+  ball at=x,y,z size=s,t,w sides=6 turn=a,a*0.7,a*1.7 color=c
+end
+def cap x=0 y=0 z=0 r=0.1 h=0.08 c=fungus c2=fungus_l
+  cyl r=r*0.35,r*0.3 height=h*1.1 base at=x,y-h*0.6,z color=c2
+  ball at=x,y+h*0.45,z size=r*2,h*1.2,r*2 color=c
+end
+def ringof n=8 r=0.15 h=0.2 y=0 k=0.03 lean=0.05 c=bone odd=0
+  for q 0..n-1
+    let g = h*(1-odd*(q%2))
+    tube r*cos(q*360/n),y,r*sin(q*360/n) (r+lean)*cos(q*360/n),y+g,(r+lean)*sin(q*360/n) r=k,0.004 sides=5 color=c
+  end
+end
+
+part hips at=0,1.813,0  scale=2.59
+  ball at=0,0.02,0 size=0.5,0.38,0.6496000000000001 color=tskin_d
+  ring r=0.32 thick=0.09,0.14 at=0,0.05,0 color=bark_d
+  hull 0.3,0.03,-0.18 0.3,0.03,0.18 0.36,-0.38,-0.14 0.36,-0.38,0.14 0.26,0.03,0 color=moss_d
+  use rocky x=0.0 y=-0.06 z=0.32 s=0.4 t=0.3 w=0.18 a=0 c=rock pair
+part chest on hips at=-0.02,0.12,0 
+  ball at=0.07840000000000001,0.13,0 size=0.6944,0.6,0.90944 color=tskin
+  ball at=-0.06,0.42,0 size=0.58,0.5,1.04748 color=tskin
+  paint ball at=0.4032,0.1,0 size=0.36,0.5,0.58 color=tbelly
+  ball at=0.42560000000000003,0.05,0 size=0.03,0.05,0.05 color=tskin_d
+  box at=0.36,0.18,0 size=0.2,0.5,0.62 round=0.03 turn=12,0,0 color=rock
+  box at=0.45,0.2,0 size=0.08,0.32,0.4 round=0.02 turn=12,0,0 color=rock_l
+  use shard x=0.44 y=0.06 z=0.0 dx=0.08 dy=0.26 dz=0 r=0.07 c=jade
+  use rocky x=-0.04 y=0.62 z=0.47745599999999994 s=0.58 t=0.52 w=0.56 a=20 c=rock pair
+  use rocky x=0.06 y=0.5 z=0.574896 s=0.44 t=0.36 w=0.36 a=60 c=rock_d pair
+  tube -0.04,0.7,0.496944 -0.08,1.15,0.5651519999999999 r=0.17,0.01 sides=5 color=rock_d pair
+  use shard x=0.12 y=0.72 z=0.43848 dx=0.08 dy=0.34 dz=0.04 r=0.07 c=jade pair
+  ball at=-0.2,0.66,0 size=0.5,0.24,0.7307999999999999 color=moss
+  use rocky x=-0.3 y=0.42 z=0 s=0.4 t=0.56 w=0.62 a=15 c=rock_d
+part head on chest at=0.2,0.5,0 scale=0.92
+  ball at=0.03,0.08,0 size=0.36,0.36,0.34 color=tskin
+  ball at=0.09,-0.05,0 size=0.36,0.22,0.38 color=tskin_l
+  tube 0.17,0.13,-0.15 0.215,0.15,0 0.17,0.13,0.15 r=0.045,0.055,0.045 color=tskin_d
+  ball at=0.2,0.085,0.085 size=0.07,0.06,0.075 pair color=eye
+  box at=0.27,-0.06,0 size=0.03,0.025,0.26 color=black
+  ball at=0.28,0.04,0 size=0.19,0.17,0.13 color=tskin_l
+  tube 0.24,-0.08,0.12 0.29,0.0,0.14 0.28,0.09,0.15 r=0.035,0.028,0.004 sides=5 pair color=bone
+  hull 0.02,0.12,0.14 0.02,0.0,0.14 -0.05,0.06,0.13 0.05,0.06,0.17 -0.1,0.16,0.4 -0.06,0.13,0.38 color=tskin pair
+  ring r=0.18 thick=0.09,0.1 at=-0.01,0.2,0 color=rock_d
+  tube 0.17*cos(i*45),0.2,0.17*sin(i*45) 0.2*cos(i*45),0.42+0.1*(i%2),0.2*sin(i*45) r=0.07,0.05 sides=5 copies=8 color=rock_l
+  use shard x=0.1 y=0.2 z=0.07 dx=0.03 dy=0.3 dz=0.02 r=0.05 c=jade pair
+part arm on chest at=-0.02,0.42,0.4872 pair 
+  ball at=0,0,0.02 size=0.32,0.32,0.3 color=tskin
+  tube 0,0,0.02 0.0,-0.38,0.07 r=0.13,0.11 color=tskin
+part elbow on arm at=0,-0.38,0.07 
+  tube 0,0.02,0 0.02,-0.18,0 0.05,-0.36,0 r=0.11,0.145,0.12 color=tskin
+  ball at=0.03,-0.24,0 size=0.31,0.24,0.31 color=tskin_d
+  use rocky x=0.03 y=-0.2 z=0 s=0.4 t=0.36 w=0.4 a=20 c=rock
+part hand on elbow at=0.05,-0.36,0 
+  ball at=0.01,-0.09,0 size=0.24,0.24,0.2 color=tskin_d
+  tube 0.09-0.075*i,-0.14,0.02 0.11-0.075*i,-0.24,0 0.08-0.075*i,-0.29,-0.06 r=0.045,0.045,0.035 copies=3 color=tskin
+  tube 0.09,-0.06,-0.05 0.15,-0.12,-0.1 r=0.045,0.035 color=tskin
+part leg on hips at=0,-0.04,0.2088 pair 
+  tube 0,0.03,0 0.05,-0.27,0.03 r=0.17,0.135 color=tskin_d
+part knee on leg at=0.05,-0.27,0.03 
+  tube 0,0.02,0 -0.04,-0.27,0 r=0.13,0.115 color=tskin
+  use rocky x=0.02 y=-0.08 z=0 s=0.34 t=0.32 w=0.34 a=20 c=rock
+part foot on knee at=-0.04,-0.27,0 
+  ball at=0.07,-0.06,0.01 size=0.4,0.16,0.28 color=tskin
+  ball at=0.24,-0.07,0.09*(i-1)+0.01 size=0.13,0.1,0.09 copies=3 color=tskin_d
+  ball at=0.295,-0.075,0.1*(i-1)+0.01 size=0.05,0.05,0.06 copies=3 color=bone_d
+part weapon on hand_r at=0.02,-0.1,0 
+  tube -0.3,0,0 1.0,0,0 r=0.042,0.05 sides=7 color=bark
+  ring r=0.055 thick=0.03 at=-0.24+0.1*i,0,0 aim=1,0,0 copies=2 color=strap
+  box at=1.0,0,0 size=0.52,0.3,0.84 round=0.03 color=rock
+  box at=1.0,0,0 size=0.36,0.36,0.6 round=0.03 color=rock_d
+  box at=1.0,0,0.36 size=0.56,0.34,0.1 round=0.02 pair color=rock_l
+  use shard x=0.78 y=0.05 z=0.16 dx=-0.2 dy=0.06 dz=0.1 r=0.05 c=jade pair

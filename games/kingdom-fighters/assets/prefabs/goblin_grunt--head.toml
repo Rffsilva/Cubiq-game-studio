@@ -1,0 +1,38 @@
+format = 1
+model = "486574ef6a7dae2188ae82d584822617"
+size = [
+    6,
+    6,
+    10,
+]
+solid = 68
+description = "part of the model goblin_grunt"
+source = "part of assets/clay/goblin_grunt.clay"
+created = "2026-12-23T18:03:57Z"
+materials = [
+    [
+    488,
+    38,
+],
+    [
+    494,
+    22,
+],
+    [
+    489,
+    6,
+],
+    [
+    495,
+    2,
+],
+]
+
+[fine]
+model = "25896932f13508cd5c2f42fc959a8e46"
+size = [
+    24,
+    23,
+    40,
+]
+detail = 4

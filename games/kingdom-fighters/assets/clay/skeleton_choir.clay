@@ -1,0 +1,99 @@
+model skeleton_choir
+style plain shade=0 light=0 edges=0 grain=0
+output voxels
+color hide3 #3a2214 rough=0.75
+color gold2 #96701c rough=0.75
+color bone #e8dfc4 rough=0.75
+color bone2 #bfb08a rough=0.75
+color dark #17161b rough=0.75
+color cream #ddd2ae rough=0.75
+color violet #6d3fa8 rough=0.75
+color navy2 #1c1c30 rough=0.75
+color ghost #7fe6ff glow=1 rough=0.5
+color hollow #cfeeff glow=1 rough=0.5
+part hips at=0,1.12,0 scale=1.4000
+  hull -.07,.06,-.14 -.07,.06,.14 .07,.05,-.15 .07,.05,.15 0,-.10,-.05 0,-.10,.05 color=bone
+  tube 0,0,0 -.02,.20,0 r=.045 sides=6 color=bone2
+  cyl 0,0.1,0 0,-0.31999999999999995,0 r=0.19,0.33 sides=9 color=cream
+  cyl 0,-0.250,0 0,-0.325,0 r=0.325,0.337 sides=9 color=violet
+  cyl 0,-0.02,0 0,-0.72,0 r=0.26,0.38 sides=9 color=navy2
+  hull .16,.14,-0.14 .16,.14,-0.039999999999999994 .21,.14,-0.14 .21,.14,-0.039999999999999994 .33,-.34,-0.14 .33,-.34,-0.039999999999999994 .37,-.34,-0.14 .37,-.34,-0.039999999999999994 color=violet
+  hull .16,.14,0.039999999999999994 .16,.14,0.14 .21,.14,0.039999999999999994 .21,.14,0.14 .33,-.34,0.039999999999999994 .33,-.34,0.14 .37,-.34,0.039999999999999994 .37,-.34,0.14 color=violet
+  ball at=0.270,-0.085,0.000 size=0.100 sides=7 color=bone
+  box at=0.298,-0.138,0.000 size=0.050,0.042,0.055 color=bone
+  ball at=0.312,-0.092,-0.022 size=0.030 sides=5 color=dark
+  ball at=0.312,-0.092,0.022 size=0.030 sides=5 color=dark
+part chest on hips at=0,0.17,0
+  ball at=-.01,.19,0 size=.20,.30,.26 sides=7 color=dark
+  ring at=.0,.09+.075*i,0 r=.128-.006*i thick=.036 turn=10,0,0 copies=4 color=bone
+  box at=.125,.21,0 size=.04,.26,.05 color=bone
+  tube -.10,0,0 -.12,.20,0 -.05,.40,0 r=.035 sides=5 color=bone2
+  tube 0,.34,-.23 .04,.35,0 0,.34,.23 r=.032 sides=5 color=bone
+  cyl -.05,.36,0 0.000,0.540,0.000 r=.035 sides=6 color=bone2
+  cyl 0,-.02,0 0,.34,0 r=0.163,0.221 sides=8 color=cream
+  hull -.12,.28,-.27 -.12,.28,.27 .10,.28,-.27 .10,.28,.27 -.08,.40,-.18 -.08,.40,.18 .06,.39,-.18 .06,.39,.18 color=cream
+  cyl 0,.28,0 0,.40,0 r=.31,.17 sides=8 color=cream
+  hull .13,.36,-0.135 .13,.36,-0.045 .24,.28,-0.135 .24,.28,-0.045 .16,.0,-0.14 .16,.0,-0.039999999999999994 .21,.0,-0.14 .21,.0,-0.039999999999999994 color=violet
+  hull .13,.36,0.045 .13,.36,0.135 .24,.28,0.045 .24,.28,0.135 .16,.0,0.039999999999999994 .16,.0,0.14 .21,.0,0.039999999999999994 .21,.0,0.14 color=violet
+  ball at=0.240,0.255,0.000 size=0.100 sides=7 color=bone
+  box at=0.268,0.202,0.000 size=0.050,0.042,0.055 color=bone
+  ball at=0.282,0.248,-0.022 size=0.030 sides=5 color=dark
+  ball at=0.282,0.248,0.022 size=0.030 sides=5 color=dark
+  ball at=0.210,0.095,0.000 size=0.100 sides=7 color=bone
+  box at=0.238,0.042,0.000 size=0.050,0.042,0.055 color=bone
+  ball at=0.252,0.088,-0.022 size=0.030 sides=5 color=dark
+  ball at=0.252,0.088,0.022 size=0.030 sides=5 color=dark
+part head on chest at=0.03,0.44,0
+  ball at=-0.010,0.220,0.000 size=0.360,0.340,0.330 sides=9 color=bone
+  box at=0.100,0.060,0.000 size=0.170,0.120,0.200 top=1,1.15 round=.015 color=bone
+  ball at=0.145,0.200,0.075 size=0.090,0.120,0.115 sides=7 pair color=dark
+  ball at=0.175,0.195,0.075 size=0.045,0.055,0.055 sides=6 pair color=ghost
+  box at=0.175,0.125,0.000 size=.03,0.050,0.045 color=dark
+  box at=0.185,0.055,-0.075 size=.02,0.070,.012 copies=5 step=0,0,0.0375 color=dark
+  cyl -.02,.28,0 -.03,.46,0 r=.25,.22 sides=8 color=cream
+  cyl -.03,.46,0 -.05,.78,0 r=.22,.06 sides=8 color=cream
+  hull -.08,.36,-.25 -.08,.36,.25 -.24,.32,-.20 -.24,.32,.20 -.26,-.06,-.27 -.26,-.06,.27 -.06,-.06,-.27 -.06,-.06,.27 color=cream
+  ring r=.25 thick=.03,.05 at=-.02,.33,0 color=violet
+  ball at=0.142,0.393,-0.180 size=0.085 sides=7 color=bone
+  box at=0.165,0.348,-0.180 size=0.043,0.036,0.047 color=bone
+  ball at=0.177,0.387,-0.199 size=0.026 sides=5 color=dark
+  ball at=0.177,0.387,-0.161 size=0.026 sides=5 color=dark
+  ball at=0.194,0.393,-0.060 size=0.085 sides=7 color=bone
+  box at=0.217,0.348,-0.060 size=0.043,0.036,0.047 color=bone
+  ball at=0.229,0.387,-0.079 size=0.026 sides=5 color=dark
+  ball at=0.229,0.387,-0.041 size=0.026 sides=5 color=dark
+  ball at=0.194,0.393,0.060 size=0.085 sides=7 color=bone
+  box at=0.217,0.348,0.060 size=0.043,0.036,0.047 color=bone
+  ball at=0.229,0.387,0.041 size=0.026 sides=5 color=dark
+  ball at=0.229,0.387,0.079 size=0.026 sides=5 color=dark
+  ball at=0.142,0.393,0.180 size=0.085 sides=7 color=bone
+  box at=0.165,0.348,0.180 size=0.043,0.036,0.047 color=bone
+  ball at=0.177,0.387,0.161 size=0.026 sides=5 color=dark
+  ball at=0.177,0.387,0.199 size=0.026 sides=5 color=dark
+part arm on chest at=0,0.33,0.245 pair
+  ball size=.11 sides=6 color=bone
+  tube 0,0,0 0,-0.3,0 r=.034,.03 sides=6 color=bone
+  cyl 0,.03,0 0,-0.300,0 r=.085,.065 sides=6 color=cream
+part elbow on arm at=0,-0.3,0
+  ball size=.085 sides=6 color=bone2
+  tube 0,0,0 0,-0.3,0 r=.03,.028 sides=6 color=bone
+  cyl 0,.0,0 0,-0.276,0 r=0.08,0.15 sides=6 color=cream
+  cyl 0,-.24,0 0,-.29,0 r=.14,.155 sides=6 color=violet
+part hand on elbow at=0,-0.3,0
+  box at=.01,-.06,0 size=.12,.12,.10 round=.02 color=bone
+part leg on hips at=0,-0.02,0.11 pair
+  ball size=.12 sides=6 color=bone2
+  tube 0,0,0 0,-0.38,0 r=.042,.034 sides=6 color=bone
+part knee on leg at=0,-0.38,0
+  ball size=.10 sides=6 color=bone2
+  tube 0,0,0 0,-0.35,0 r=.036,.03 sides=6 color=bone
+part foot on knee at=0,-0.35,0
+  hull -.06,-.07,-.04 -.06,-.07,.04 -.04,.04,-.035 -.04,.04,.035 .17,-.07,-.065 .17,-.07,.065 .10,-.01,-.04 .10,-.01,.04 color=bone
+to hand_r
+  cyl -0.700,-0.060,0.000 0.720,-0.060,0.000 r=0.03 sides=6 color=navy2
+  cyl -0.090,-0.060,0.000 0.090,-0.060,0.000 r=0.041 sides=6 color=hide3
+to hand_r
+  cyl .66,-.06,0 .78,-.06,0 r=.055 sides=6 color=gold2
+  hull .78,.06,-.03 .78,.06,.03 .78,-.0,-.03 .78,.0,.03 1.22,.10,-.03 1.22,.10,.03 1.22,.03,-.03 1.22,.03,.03 .74,-.02,0 color=bone
+  hull .78,-.18,-.03 .78,-.18,.03 .78,-.12,-.03 .78,-.12,.03 1.22,-.22,-.03 1.22,-.22,.03 1.22,-.15,-.03 1.22,-.15,.03 .74,-.10,0 color=bone
+  cyl .84,-.06,0 1.16,-.06,0 r=.024 sides=5 color=hollow

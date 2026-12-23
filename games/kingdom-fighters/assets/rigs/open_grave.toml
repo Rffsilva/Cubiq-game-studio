@@ -1,0 +1,336 @@
+[[parts]]
+name = "hips"
+model = "open_grave--hips"
+pivot = [0.0, 0.0, 0.0]
+offset = [-0.015625, 0.6328125, -0.0625]
+
+[[parts]]
+name = "bell"
+model = "open_grave--bell"
+parent = "hips"
+pivot = [-1.0499999523162842, 1.2200000286102295, 0.0]
+offset = [-0.00468754768371582, -0.1418750286102295, 0.0]
+
+[[parts]]
+name = "climb"
+model = "open_grave--climb"
+parent = "hips"
+pivot = [0.10000000149011612, 0.019999999552965164, 0.0]
+offset = [0.01718749850988388, 0.18312500044703484, -0.0078125]
+
+[clips.hurt]
+length = 0.3
+looping = false
+
+[[clips.hurt.tracks.hips]]
+t = 0.0
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.hurt.tracks.hips]]
+t = 0.0333
+rot = [0.0, 0.0, 6.4]
+pos = [0.0, 0.0182, 0.0]
+ease = "linear"
+
+[[clips.hurt.tracks.hips]]
+t = 0.0667
+rot = [0.0, 0.0, 6.8]
+pos = [0.0, 0.0197, 0.0]
+ease = "linear"
+
+[[clips.hurt.tracks.hips]]
+t = 0.1333
+rot = [0.0, 0.0, -3.0]
+pos = [0.0, 0.0018, 0.0]
+ease = "linear"
+
+[[clips.hurt.tracks.hips]]
+t = 0.3
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[clips.idle]
+length = 2.0
+looping = true
+
+[[clips.idle.tracks.bell]]
+t = 0.0
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.idle.tracks.bell]]
+t = 0.5
+rot = [0.0, 0.0, -6.0]
+ease = "linear"
+
+[[clips.idle.tracks.bell]]
+t = 1.4333
+rot = [0.0, 0.0, 5.9]
+ease = "linear"
+
+[[clips.idle.tracks.bell]]
+t = 1.7
+rot = [0.0, 0.0, 4.9]
+ease = "linear"
+
+[[clips.idle.tracks.climb]]
+t = 0.0
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.idle.tracks.climb]]
+t = 0.1333
+rot = [0.0, 0.0, -2.4]
+pos = [0.0, 0.0446, 0.0]
+ease = "linear"
+
+[[clips.idle.tracks.climb]]
+t = 0.2667
+rot = [0.0, 0.0, -4.5]
+pos = [0.0, 0.0597, 0.0]
+ease = "linear"
+
+[[clips.idle.tracks.climb]]
+t = 0.4
+rot = [0.0, 0.0, -5.7]
+pos = [0.0, 0.0353, 0.0]
+ease = "linear"
+
+[[clips.idle.tracks.climb]]
+t = 0.6333
+rot = [0.0, 0.0, -5.5]
+pos = [0.0, -0.0446, 0.0]
+ease = "linear"
+
+[[clips.idle.tracks.climb]]
+t = 0.7667
+rot = [0.0, 0.0, -4.0]
+pos = [0.0, -0.0597, 0.0]
+ease = "linear"
+
+[[clips.idle.tracks.climb]]
+t = 0.9
+rot = [0.0, 0.0, -1.9]
+pos = [0.0, -0.0353, 0.0]
+ease = "linear"
+
+[[clips.idle.tracks.climb]]
+t = 1.1333
+rot = [0.0, 0.0, 2.4]
+pos = [0.0, 0.0446, 0.0]
+ease = "linear"
+
+[[clips.idle.tracks.climb]]
+t = 1.2667
+rot = [0.0, 0.0, 4.5]
+pos = [0.0, 0.0597, 0.0]
+ease = "linear"
+
+[[clips.idle.tracks.climb]]
+t = 1.3667
+rot = [0.0, 0.0, 5.5]
+pos = [0.0, 0.0446, 0.0]
+ease = "linear"
+
+[[clips.idle.tracks.climb]]
+t = 1.7
+rot = [0.0, 0.0, 4.9]
+pos = [0.0, -0.0571, 0.0]
+ease = "linear"
+
+[[clips.idle.tracks.climb]]
+t = 1.8333
+rot = [0.0, 0.0, 3.0]
+pos = [0.0, -0.052, 0.0]
+ease = "linear"
+
+[[clips.idle.events]]
+t = 0.0
+name = "b1_2c9fbd81d19b"
+
+[clips.ko]
+length = 0.5
+looping = false
+
+[[clips.ko.tracks.climb]]
+t = 0.0
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.ko.tracks.climb]]
+t = 0.1
+rot = [0.0, 0.0, 0.0]
+pos = [0.0, -0.02, 0.0]
+ease = "linear"
+
+[[clips.ko.tracks.climb]]
+t = 0.2333
+rot = [0.0, 0.0, 0.0]
+pos = [0.0, -0.1089, 0.0]
+ease = "linear"
+
+[[clips.ko.tracks.climb]]
+t = 0.3667
+rot = [0.0, 0.0, 0.0]
+pos = [0.0, -0.2689, 0.0]
+ease = "linear"
+
+[[clips.ko.tracks.climb]]
+t = 0.5
+rot = [0.0, 0.0, 0.0]
+pos = [0.0, -0.5, 0.0]
+ease = "linear"
+
+[[clips.ko.tracks.hips]]
+t = 0.0
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.ko.tracks.hips]]
+t = 0.2333
+rot = [0.0, 0.0, 0.0]
+pos = [0.0, -0.0087, 0.0]
+ease = "linear"
+
+[[clips.ko.tracks.hips]]
+t = 0.5
+rot = [0.0, 0.0, 0.0]
+pos = [0.0, -0.04, 0.0]
+ease = "linear"
+
+[clips.roar]
+length = 0.5
+looping = true
+
+[[clips.roar.tracks.bell]]
+t = 0.0
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.roar.tracks.bell]]
+t = 0.0667
+rot = [0.0, 0.0, -29.7]
+ease = "linear"
+
+[[clips.roar.tracks.bell]]
+t = 0.1
+rot = [0.0, 0.0, -38.0]
+ease = "linear"
+
+[[clips.roar.tracks.bell]]
+t = 0.1333
+rot = [0.0, 0.0, -39.8]
+ease = "linear"
+
+[[clips.roar.tracks.bell]]
+t = 0.1667
+rot = [0.0, 0.0, -34.6]
+ease = "linear"
+
+[[clips.roar.tracks.bell]]
+t = 0.2
+rot = [0.0, 0.0, -23.5]
+ease = "linear"
+
+[[clips.roar.tracks.bell]]
+t = 0.3
+rot = [0.0, 0.0, 23.5]
+ease = "linear"
+
+[[clips.roar.tracks.bell]]
+t = 0.3333
+rot = [0.0, 0.0, 34.6]
+ease = "linear"
+
+[[clips.roar.tracks.bell]]
+t = 0.3667
+rot = [0.0, 0.0, 39.8]
+ease = "linear"
+
+[[clips.roar.tracks.bell]]
+t = 0.4
+rot = [0.0, 0.0, 38.0]
+ease = "linear"
+
+[[clips.roar.tracks.bell]]
+t = 0.4333
+rot = [0.0, 0.0, 29.7]
+ease = "linear"
+
+[[clips.roar.tracks.climb]]
+t = 0.0
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.roar.tracks.climb]]
+t = 0.0333
+rot = [0.0, 0.0, 0.0]
+pos = [0.0, 0.0892, 0.0]
+ease = "linear"
+
+[[clips.roar.tracks.climb]]
+t = 0.0667
+rot = [0.0, 0.0, 0.0]
+pos = [0.0, 0.1193, 0.0]
+ease = "linear"
+
+[[clips.roar.tracks.climb]]
+t = 0.1
+rot = [0.0, 0.0, 0.0]
+pos = [0.0, 0.0705, 0.0]
+ease = "linear"
+
+[[clips.roar.tracks.climb]]
+t = 0.1667
+rot = [0.0, 0.0, 0.0]
+pos = [0.0, -0.1039, 0.0]
+ease = "linear"
+
+[[clips.roar.tracks.climb]]
+t = 0.2
+rot = [0.0, 0.0, 0.0]
+pos = [0.0, -0.1141, 0.0]
+ease = "linear"
+
+[[clips.roar.tracks.climb]]
+t = 0.2333
+rot = [0.0, 0.0, 0.0]
+pos = [0.0, -0.0488, 0.0]
+ease = "linear"
+
+[[clips.roar.tracks.climb]]
+t = 0.2667
+rot = [0.0, 0.0, 0.0]
+pos = [0.0, 0.0488, 0.0]
+ease = "linear"
+
+[[clips.roar.tracks.climb]]
+t = 0.3
+rot = [0.0, 0.0, 0.0]
+pos = [0.0, 0.1141, 0.0]
+ease = "linear"
+
+[[clips.roar.tracks.climb]]
+t = 0.3333
+rot = [0.0, 0.0, 0.0]
+pos = [0.0, 0.1039, 0.0]
+ease = "linear"
+
+[[clips.roar.tracks.climb]]
+t = 0.4
+rot = [0.0, 0.0, 0.0]
+pos = [0.0, -0.0705, 0.0]
+ease = "linear"
+
+[[clips.roar.tracks.climb]]
+t = 0.4333
+rot = [0.0, 0.0, 0.0]
+pos = [0.0, -0.1193, 0.0]
+ease = "linear"
+
+[[clips.roar.tracks.climb]]
+t = 0.4667
+rot = [0.0, 0.0, 0.0]
+pos = [0.0, -0.0892, 0.0]
+ease = "linear"

@@ -1,0 +1,42 @@
+format = 1
+model = "eae24892a5418eeeead602b1299ed84c"
+size = [
+    8,
+    17,
+    13,
+]
+solid = 330
+description = "part of the model orc_bonecaller"
+source = "part of assets/clay/orc_bonecaller.clay"
+created = "2026-12-23T18:05:56Z"
+materials = [
+    [
+    549,
+    201,
+],
+    [
+    497,
+    78,
+],
+    [
+    525,
+    26,
+],
+    [
+    526,
+    22,
+],
+    [
+    537,
+    3,
+],
+]
+
+[fine]
+model = "e925d61f420dc60d4eea1e4692f07180"
+size = [
+    16,
+    34,
+    26,
+]
+detail = 2

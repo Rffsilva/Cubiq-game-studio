@@ -1,0 +1,30 @@
+format = 1
+model = "765e7e7c16a876138cb1a62726dbf6d8"
+size = [
+    7,
+    11,
+    6,
+]
+solid = 139
+description = "part of the model orc_pikeman"
+source = "part of assets/clay/orc_pikeman.clay"
+created = "2026-12-23T18:06:24Z"
+materials = [
+    [
+    549,
+    71,
+],
+    [
+    555,
+    68,
+],
+]
+
+[fine]
+model = "7f9b34df12a8312407268c36cdb7bf79"
+size = [
+    26,
+    41,
+    24,
+]
+detail = 4

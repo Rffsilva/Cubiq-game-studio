@@ -1,0 +1,112 @@
+model demon_pitwarden "Malphas the Pit Warden: crimson plate hung with chains, a headsman"
+style plain shade=0 light=0 grain=0 edges=0 facets=0
+output voxels
+color black #0f0f14 rough=0.75
+color dskin #c33228 rough=0.75
+color dskin_d #7d1e1e rough=0.75
+color dskin_l #e15a4b rough=0.75
+color ember_l #ffc83c rough=0.5 glow=1
+color gold #e1af32 rough=0.4 metal=1
+color horn #28232d rough=0.75
+color iron #7d8291 rough=0.4 metal=1
+color iron_d #46505a rough=0.4 metal=1
+color iron_l #b9c3cd rough=0.4 metal=1
+color red #b9232d rough=0.75
+color red_d #6e191e rough=0.75
+color red_l #e1463c rough=0.75
+color steel #cdd7e1 rough=0.4 metal=1
+
+def spike x=0 y=0 z=0 dx=0 dy=0.2 dz=0 r=0.04 c=bone n=5
+  tube x,y,z x+dx,y+dy,z+dz r=r,0.004 sides=n color=c
+end
+def shard x=0 y=0 z=0 dx=0 dy=0.3 dz=0 r=0.05 c=ice
+  tube x,y,z x+dx*0.6,y+dy*0.6,z+dz*0.6 x+dx,y+dy,z+dz r=r*0.75,r,0.004 sides=5 straight color=c
+end
+def rocky x=0 y=0 z=0 s=0.3 t=0.25 w=0.3 a=0 c=rock
+  ball at=x,y,z size=s,t,w sides=6 turn=a,a*0.7,a*1.7 color=c
+end
+def cap x=0 y=0 z=0 r=0.1 h=0.08 c=fungus c2=fungus_l
+  cyl r=r*0.35,r*0.3 height=h*1.1 base at=x,y-h*0.6,z color=c2
+  ball at=x,y+h*0.45,z size=r*2,h*1.2,r*2 color=c
+end
+def ringof n=8 r=0.15 h=0.2 y=0 k=0.03 lean=0.05 c=bone odd=0
+  for q 0..n-1
+    let g = h*(1-odd*(q%2))
+    tube r*cos(q*360/n),y,r*sin(q*360/n) (r+lean)*cos(q*360/n),y+g,(r+lean)*sin(q*360/n) r=k,0.004 sides=5 color=c
+  end
+end
+
+part hips at=0,1.462,0  scale=1.7
+  ball at=0,0.02,0 size=0.41850000000000004,0.26,0.527 color=dskin_d
+  ring r=0.27 thick=0.07,0.12 at=0,0.08,0 color=iron_l
+  hull 0.25,0.05,-0.15 0.25,0.05,0.15 0.31,-0.56,-0.13 0.31,-0.46,0 0.31,-0.56,0.13 0.18,0.05,0 color=red_d
+  ring r=0.045 thick=0.02 at=0.08,-0.02-0.08*i,0.32+0.01*i turn=0,0,90*(i%2) copies=6 aim=0,0,1 pair color=iron_l
+  ball at=0.08,-0.5,0.38 size=0.14,0.16,0.08 color=gold
+part chest on hips at=0,0.12,0 
+  tube 0,-0.04,0 0,0.18,0 r=0.19375,0.21700000000000003 color=dskin
+  hull 0.1,0.12,0.15500000000000003 0.1,0.12,-0.15500000000000003 -0.12,0.12,0.15500000000000003 -0.12,0.12,-0.15500000000000003 0.24800000000000003,0.3,0.24 0.24800000000000003,0.3,-0.24 -0.23249999999999998,0.32,0.30000000000000004 -0.23249999999999998,0.32,-0.30000000000000004 0.07,0.45,0.30000000000000004 0.07,0.45,-0.30000000000000004 -0.1,0.47,0.30000000000000004 -0.1,0.47,-0.30000000000000004 round=0.04 color=dskin
+  ball at=0.186,0.35,0.1275 size=0.1,0.15,0.24 pair color=dskin_l
+  ball at=0.17825000000000002,0.17-0.08*i,0.045 size=0.05,0.06,0.075 copies=2 pair color=dskin_l
+  ball at=0.02,0.25,0 size=0.58,0.58,0.72 color=red
+  ball at=-0.06,0.44,0 size=0.5,0.36,0.8 color=red_d
+  tube 0.12,0.52,0.3 0.33,0.3,0.0 0.26,0.06,-0.28 r=0.045 color=iron_l
+  tube 0.12,0.52,-0.3 0.33,0.3,0.0 0.26,0.06,0.28 r=0.045 color=iron_l
+  ball at=0.34,0.3,0 size=0.09,0.17,0.17 color=gold
+  ball at=-0.02,0.48,0.3825 size=0.44,0.36,0.42 pair color=red
+  use spike x=-0.02 y=0.6 z=0.39375000000000004 dx=-0.02 dy=0.34 dz=0.12 r=0.08 c=red_l pair
+  ring r=0.05 thick=0.022 at=-0.24-0.012*i,0.34-0.09*i,0.30000000000000004 aim=1,0,0 turn=0,0,90*(i%2) copies=7 pair color=iron
+  ring r=0.05 thick=0.022 at=-0.28-0.012*i,0.3-0.09*i,0.1 aim=1,0,0 turn=0,0,90*(i%2) copies=6 pair color=iron
+part head on chest at=0.03,0.47,0 scale=1.0
+  tube -0.02,-0.05,0 0.02,0.08,0 r=0.075,0.07 color=dskin_d
+  ball at=0.03,0.15,0 size=0.24,0.25,0.21 color=dskin
+  hull 0.1,0.13,0.07 0.1,0.13,-0.07 0.14,0.08,0.05 0.14,0.08,-0.05 0.15,0.0,0.02 0.15,0.0,-0.02 0.02,0.04,0.07 0.02,0.04,-0.07 color=dskin
+  tube 0.1,0.17,0.09 0.15,0.185,0 0.1,0.17,-0.09 r=0.03 color=dskin_d
+  hull 0.145,0.12,0.02 0.11,0.12,0.09 0.13,0.165,0.095 0.15,0.14,0.03 0.09,0.14,0.05 pair color=ember_l
+  hull 0.0,0.1,0.09 0.0,0.18,0.09 -0.04,0.14,0.08 0.03,0.14,0.1 -0.08,0.2,0.2 pair color=dskin
+
+  // the headsman's hood: a bucket of red iron with a slit
+  cyl r=0.185,0.165 height=0.33 base at=0.02,0.0,0 round=0.03 color=red
+  box at=0.185,0.17,0 size=0.05,0.035,0.24 color=black
+  box at=0.19,0.09,0 size=0.05,0.17,0.035 color=black
+  box at=0.2,0.17,0.06 size=0.03,0.03,0.05 pair color=ember_l
+  ring r=0.18 thick=0.03 at=0.02,0.29,0 color=gold
+  use spike x=0.0 y=0.3 z=0.13 dx=-0.03 dy=0.36 dz=0.1 r=0.06 c=red_l pair
+  tube 0.02,0.33,0 -0.04,0.46,0 r=0.05,0.01 color=red_d
+part arm on chest at=-0.01,0.4,0.375 pair 
+  ball at=0,0,0.02 size=0.2635,0.27899999999999997,0.24800000000000003 color=dskin
+  tube 0,0,0.02 0.0,-0.28,0.04 r=0.10540000000000001,0.08990000000000001 color=dskin
+part elbow on arm at=0,-0.28,0.04 
+  tube 0,0.01,0 0.01,-0.12,0 0.02,-0.27,0 r=0.08525,0.10540000000000001,0.06974999999999999 color=dskin_d
+  ball at=0.01,-0.15,0 size=0.27,0.32,0.26 color=red_d
+  ring r=0.12 thick=0.035 at=0.01,-0.08-0.12*i,0 copies=2 color=iron_l
+part hand on elbow at=0.02,-0.27,0 
+  ball at=0.0,-0.05,0 size=0.12,0.13,0.1 color=dskin_d
+  tube 0.04-0.04*i,-0.08,0.01 0.05-0.04*i,-0.14,0 0.03-0.04*i,-0.18,-0.03 r=0.024,0.022,0.004 copies=3 color=horn
+  tube 0.04,-0.03,-0.03 0.08,-0.08,-0.05 r=0.024,0.012 color=dskin_d
+part leg on hips at=0,-0.03,0.1783 pair 
+  tube 0,0.03,0 0.05,-0.16,0.02 0.09,-0.34,0.02 r=0.17825000000000002,0.1705,0.11624999999999999 color=dskin_d
+part knee on leg at=0.09,-0.34,0.02 
+  tube 0,0.01,0 -0.05,-0.13,0 -0.15,-0.31-0.0,0 r=0.12090000000000001,0.11159999999999999,0.07440000000000001 color=dskin_d
+  tube 0,0.02,0 -0.07,-0.2,0 r=0.16,0.12 color=red
+  use spike x=0.1 y=-0.02 dx=0.12 dy=0.06 r=0.05 c=gold
+part foot on knee at=-0.15,-0.31,0 
+  tube 0,0,0 0.07,-0.12,0 r=0.07750000000000001,0.08525 color=dskin_d
+  hull 0.0,-0.18,0.06 0.0,-0.18,-0.06 0.2,-0.18,0.05 0.2,-0.18,-0.05 0.12,-0.09,0.045 0.12,-0.09,-0.045 0.02,-0.08,0.05 0.02,-0.08,-0.05 color=horn
+part tail on hips at=-0.12,0.02,0 
+  tube 0.04,0,0 -0.14,-0.12,0 -0.24,-0.34,0 r=0.055,0.042,0.034 color=dskin_d
+part tail2 on tail at=-0.24,-0.34,0 
+  tube 0,0,0 -0.12,-0.16,0 -0.32,-0.16,0 -0.46,-0.02,0 r=0.034,0.03,0.026,0.02 color=dskin_d
+  hull -0.44,-0.02,0.0 -0.48,0.02,0.09 -0.48,0.02,-0.09 -0.6,0.14,0 -0.47,-0.03,0 -0.5,0.06,0 color=horn
+part weapon on hand_r at=0,-0.06,0 
+  tube -0.55,0,0 1.0,0,0 r=0.038 color=red_d
+  ring r=0.045 thick=0.022 at=-0.45+0.14*i,0,0 aim=1,0,0 copies=8 color=gold
+  plate 0.72,0.03 0.62,0.3 0.72,0.56 0.95,0.66 1.18,0.56 1.28,0.3 1.18,0.03 plane=side thick=0.05 bevel=0.02 color=red
+  plate 0.66,0.34 0.74,0.58 0.95,0.69 1.17,0.59 1.25,0.34 1.14,0.5 0.95,0.58 0.78,0.5 plane=side thick=0.03 color=steel
+  use spike x=1.0 y=0 dx=0.3 dy=0.02 r=0.05 c=gold
+  tube 0.95,-0.03,0 0.98,-0.2,0 0.84,-0.3,0 r=0.04,0.035,0.005 color=iron_l
+part chain on hand_l at=0.02,-0.1,0 
+  ring r=0.055 thick=0.024 at=0.02*i,-0.05-0.085*i,0 aim=1,0,0 turn=0,0,90*(i%2) copies=5 color=iron_l
+part chain2 on chain at=0.1,-0.46,0 
+  ring r=0.055 thick=0.024 at=0.05*i,-0.02-0.07*i,0 aim=1,0,0 turn=0,0,90*(i%2) copies=4 color=iron_l
+  ball at=0.24,-0.28,0 size=0.17 color=iron_d
+  use spike x=0.24 y=-0.28 dx=0.17*cos(i*72) dy=0.17*sin(i*72) r=0.04 c=iron_l copies=5

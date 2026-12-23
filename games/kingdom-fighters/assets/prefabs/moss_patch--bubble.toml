@@ -1,0 +1,38 @@
+format = 1
+model = "21ffb36391a159f440f3b56dde6adb33"
+size = [
+    16,
+    14,
+    17,
+]
+solid = 1011
+description = "part of the model moss_patch"
+source = "part of assets/clay/moss_patch.clay"
+created = "2026-12-23T18:11:02Z"
+materials = [
+    [
+    587,
+    586,
+],
+    [
+    614,
+    265,
+],
+    [
+    588,
+    117,
+],
+    [
+    615,
+    43,
+],
+]
+
+[fine]
+model = "1f8147a1158f738cbbfd71a6267f475e"
+size = [
+    64,
+    55,
+    66,
+]
+detail = 4

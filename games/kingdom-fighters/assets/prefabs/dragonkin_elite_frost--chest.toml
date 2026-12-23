@@ -1,0 +1,58 @@
+format = 1
+model = "8abe0256f7da4405a9ce86b1a74981d1"
+size = [
+    20,
+    25,
+    30,
+]
+solid = 3306
+description = "part of the model dragonkin_elite_frost"
+source = "part of assets/clay/dragonkin_elite_frost.clay"
+created = "2026-12-23T18:13:41Z"
+materials = [
+    [
+    649,
+    2104,
+],
+    [
+    650,
+    874,
+],
+    [
+    672,
+    128,
+],
+    [
+    586,
+    82,
+],
+    [
+    585,
+    81,
+],
+    [
+    604,
+    26,
+],
+    [
+    605,
+    7,
+],
+    [
+    671,
+    2,
+],
+    [
+    690,
+    2,
+],
+]
+
+[fine]
+model = "375978f7f7d6d586edf642fe5a8a809a"
+size = [
+    78,
+    98,
+    120,
+]
+detail = 4

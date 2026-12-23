@@ -1,0 +1,27 @@
+model choir_skull_melee
+style plain shade=0 light=0 edges=0 grain=0
+output voxels
+color steel #9aa2ae rough=0.75
+color steel2 #6c7482 rough=0.75
+color bone #e8dfc4 rough=0.75
+color bone2 #bfb08a rough=0.75
+color dark #17161b rough=0.75
+color red #b0242a rough=0.75
+color white #f2f0ea rough=0.75
+color grey #8c8884 rough=0.75
+color grey2 #5a5652 rough=0.75
+part hips at=0,0,0 scale=1.0000
+  cyl 0,0,0 0,.14,0 r=.40,.34 sides=8 color=grey2
+  cyl 0,.12,0 0,1.0,0 r=.24,.20 sides=8 color=grey
+  cyl 0,.98,0 0,1.12,0 r=.28,.34 sides=8 color=grey2
+  ring r=.235 thick=.05,.08 at=0,.62,0 color=steel2
+part head on hips at=0,1.12,0
+  ball at=0,.34,0 size=.60,.58,.54 sides=9 color=bone
+  ball at=.24,.32,.12 size=.15,.20,.17 sides=7 pair color=dark
+  box at=.29,.18,0 size=.05,.09,.07 color=dark
+  ring r=.27 thick=.05,.08 at=0,.46,0 color=red
+  hull -.03,.60,-.05 .03,.60,-.05 -.03,.60,.05 .03,.60,.05 -.03,1.0,-.04 .03,1.0,.04 0,1.1,0 color=steel
+  box at=0,.66,0 size=.08,.06,.26 color=red
+part jaw on head at=0.1,0.1,0
+  box at=.12,-.03,0 size=.24,.11,.32 round=.02 color=bone2
+  box at=.23,.03,0 size=.03,.05,.26 color=white

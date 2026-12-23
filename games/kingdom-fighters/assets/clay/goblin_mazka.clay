@@ -1,0 +1,93 @@
+model goblin_mazka
+style plain shade=0 light=0 edges=0 grain=0
+output voxels
+color gskin #5f9a3a rough=0.75
+color gskin2 #477a2b rough=0.75
+color gear #b06a5a rough=0.75
+color hide3 #3a2214 rough=0.75
+color iron2 #3c4048 rough=0.75
+color wood2 #472c1a rough=0.75
+color black #1b1a20 rough=0.75
+color tusk #f3ead0 rough=0.75
+color dark #17161b rough=0.75
+color cream #ddd2ae rough=0.75
+color grey2 #5a5652 rough=0.75
+color eye #ffd83a glow=1 rough=0.5
+color fire #ff8a2a glow=1 rough=0.5
+part hips at=0,0.4576,0 scale=0.8800
+  ball at=0,0,0 size=0.270,.22,0.340 sides=7 color=black
+  cyl 0,0.08,0 0,-0.38,0 r=0.2,0.36 sides=9 color=grey2
+  cyl 0,-0.310,0 0,-0.385,0 r=0.355,0.367 sides=9 color=black
+  box at=.30,-.30,0 size=.03,.10,.10 ring=6 color=fire
+part chest on hips at=0,0.07,0
+  cyl at=.01,.17,0 r=0.150,0.190 height=.36 sides=7 round=.03 color=grey2
+  ball at=0.050,0.100,0 size=0.300,0.260,0.320 sides=8 color=grey2
+  box at=.0,.02,0 size=0.330,.05,0.360 round=.02 color=hide3
+  cyl 0,.28,0 .05,.50,0 r=.10,.08 sides=6 color=gskin2
+  box at=0,.35,0 size=.40,.14,.52 round=.04 color=black
+  box at=.195,.18,0 size=.04,.20,.04 turn=0,30,0 color=fire
+  box at=.195,.18,0 size=.04,.20,.04 turn=0,-30,0 color=fire
+  cyl 0.200,0.360,0.000 0.434,0.620,0.000 r=0.06,0.007 sides=5 color=black
+  cyl 0.153,0.360,0.129 0.332,0.620,0.279 r=0.06,0.007 sides=5 color=black
+  cyl 0.035,0.360,0.197 0.075,0.620,0.427 r=0.06,0.007 sides=5 color=black
+  cyl -0.100,0.360,0.173 -0.217,0.620,0.376 r=0.06,0.007 sides=5 color=black
+  cyl -0.188,0.360,0.068 -0.408,0.620,0.148 r=0.06,0.007 sides=5 color=black
+  cyl -0.188,0.360,-0.068 -0.408,0.620,-0.148 r=0.06,0.007 sides=5 color=black
+  cyl -0.100,0.360,-0.173 -0.217,0.620,-0.376 r=0.06,0.007 sides=5 color=black
+  cyl 0.035,0.360,-0.197 0.075,0.620,-0.427 r=0.06,0.007 sides=5 color=black
+  cyl 0.153,0.360,-0.129 0.332,0.620,-0.279 r=0.06,0.007 sides=5 color=black
+part head on chest at=0.06,0.38,0
+  ball at=0.020,0.190,0 size=0.400,0.360,0.460 sides=8 color=gskin
+  ball at=0.080,0.080,0 size=0.320,0.190,0.340 sides=7 color=gskin2
+  hull -0.020,0.130,0.170 -0.020,0.270,0.180 0.060,0.200,0.180 -0.100,0.200,0.170 -0.130,0.330,0.510 pair color=gskin
+  hull 0.035,0.170,0.210 0.000,0.250,0.210 0.060,0.205,0.200 -0.070,0.300,0.400 pair color=gear
+  hull 0.200,0.220,-0.035 0.200,0.220,0.035 0.200,0.100,-0.050 0.200,0.100,0.050 0.330,0.120,0.000 0.290,0.050,0.000 color=gskin2
+  box at=0.195,0.215,0.090 size=.06,0.070,0.100 turn=0,-14,0 round=.02 pair color=eye
+  box at=0.210,0.270,0.090 size=.07,.035,0.150 turn=0,-20,0 pair color=gskin2
+  box at=0.215,0.045,0.000 size=.06,.03,0.220 color=dark
+  cyl 0.230,0.040,0.080 0.260,0.130,0.090 r=.022,.004 sides=5 pair color=tusk
+  cyl at=0.000,0.320,0.000 r=0.250,0.250 height=0.07 sides=10 color=black
+  cyl 0.055,0.320,0.207 0.119,0.660,0.382 r=0.055,0.007 sides=5 color=black
+  cyl -0.049,0.320,0.218 -0.068,0.592,0.366 r=0.055,0.007 sides=5 color=black
+  cyl -0.146,0.320,0.180 -0.253,0.660,0.333 r=0.055,0.007 sides=5 color=black
+  cyl -0.215,0.320,0.102 -0.348,0.592,0.171 r=0.055,0.007 sides=5 color=black
+  cyl -0.240,0.320,0.000 -0.427,0.660,0.000 r=0.055,0.007 sides=5 color=black
+  cyl -0.215,0.320,-0.102 -0.348,0.592,-0.171 r=0.055,0.007 sides=5 color=black
+  cyl -0.146,0.320,-0.180 -0.253,0.660,-0.333 r=0.055,0.007 sides=5 color=black
+  cyl -0.049,0.320,-0.218 -0.068,0.592,-0.366 r=0.055,0.007 sides=5 color=black
+  cyl 0.055,0.320,-0.207 0.119,0.660,-0.382 r=0.055,0.007 sides=5 color=black
+  cyl .06,.34,-0.13 .06,0.52,-0.13 r=.045 sides=6 color=cream
+  ball at=.06,0.60,-0.13 size=.08,.14,.08 sides=6 color=fire
+  cyl .06,.34,0 .06,0.60,0 r=.045 sides=6 color=cream
+  ball at=.06,0.68,0 size=.08,.14,.08 sides=6 color=fire
+  cyl .06,.34,0.13 .06,0.52,0.13 r=.045 sides=6 color=cream
+  ball at=.06,0.60,0.13 size=.08,.14,.08 sides=6 color=fire
+part arm on chest at=0,0.34,0.26 pair
+  tube 0,.02,0 0,-0.25,0 r=.062,.05 sides=6 color=gskin
+part elbow on arm at=0,-0.25,0
+  tube 0,0,0 0,-0.240,0 r=.052,.062 sides=6 color=gskin2
+  cyl 0,-.06,0 0,-.26,0 r=.07,.12 sides=6 color=grey2
+part hand on elbow at=0,-0.26,0
+  ball at=.01,-.05,0 size=.14,.13,.12 sides=6 color=gskin
+  ring r=.075 thick=.025 at=0,.0,0 color=fire
+part leg on hips at=0,-0.02,0.14 pair
+  tube 0,.03,0 0,-0.24,0 r=.085,.065 sides=6 color=black
+part knee on leg at=0,-0.24,0
+  tube 0,0,0 0,-0.22,0 r=.06,.045 sides=6 color=gskin2
+part foot on knee at=0,-0.22,0
+  hull -.07,-.06,-.05 -.07,-.06,.05 -.05,.05,-.04 -.05,.05,.04 .17,-.06,-.09 .17,-.06,.09 .14,-.01,-.06 .14,-.01,.06 color=gskin
+  cyl .15,-.03,-.06+.06*i .22,-.05,-.06+.06*i r=.022,.004 sides=4 color=tusk copies=3
+to hand_r
+  cyl -0.500,-0.050,0.000 0.720,-0.050,0.000 r=0.026 sides=6 color=wood2
+  cyl -0.090,-0.050,0.000 0.090,-0.050,0.000 r=0.035 sides=6 color=hide3
+to hand_r
+  ball at=.86,-.05,0 size=.24,.17,.17 sides=7 color=fire
+  cyl .70,-.05,0 .78,-.05,0 r=.05,.10 sides=6 color=iron2
+to hand_r
+  tube 0.760,-0.001,0.049 0.880,0.035,0.085 1.000,-0.008,0.042 r=.026,.024,.005 sides=5 color=iron2
+to hand_r
+  tube 0.760,-0.099,0.049 0.880,-0.135,0.085 1.000,-0.092,0.042 r=.026,.024,.005 sides=5 color=iron2
+to hand_r
+  tube 0.760,-0.099,-0.049 0.880,-0.135,-0.085 1.000,-0.092,-0.042 r=.026,.024,.005 sides=5 color=iron2
+to hand_r
+  tube 0.760,-0.001,-0.049 0.880,0.035,-0.085 1.000,-0.008,-0.042 r=.026,.024,.005 sides=5 color=iron2

@@ -1,0 +1,38 @@
+format = 1
+model = "653c23bc81d3125404477961f6ed4f09"
+size = [
+    8,
+    12,
+    8,
+]
+solid = 291
+description = "part of the model demon_pitwarden"
+source = "part of assets/clay/demon_pitwarden.clay"
+created = "2026-12-23T18:12:02Z"
+materials = [
+    [
+    626,
+    145,
+],
+    [
+    609,
+    75,
+],
+    [
+    625,
+    67,
+],
+    [
+    671,
+    4,
+],
+]
+
+[fine]
+model = "efcd2fffd448e633cc36cd29769f0e81"
+size = [
+    30,
+    47,
+    30,
+]
+detail = 4

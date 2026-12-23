@@ -1,0 +1,59 @@
+model orc_grunt
+style plain shade=0 light=0 edges=0 grain=0
+output voxels
+color hide #7a4a28 rough=0.75
+color hide2 #56331c rough=0.75
+color hide3 #3a2214 rough=0.75
+color edge #d5dbe2 rough=0.75
+color wood #6b452a rough=0.75
+color tusk #f3ead0 rough=0.75
+color dark #17161b rough=0.75
+color red2 #6e151b rough=0.75
+color oskin #7d8f4e rough=0.75
+color oskin2 #5f7038 rough=0.75
+color olive #6e7462 rough=0.75
+color eyered #ff4a2e glow=1 rough=0.5
+part hips at=0,0.6358,0 scale=0.9350
+  ball at=0,0,0 size=0.360,.27,0.460 sides=8 color=hide2
+  box at=0.230,-0.020,0.000 size=.05,0.104,0.192 round=.02 color=red2
+  cyl 0.260,0.020,-0.064 0.270,-0.060,-0.064 r=0.016,.004 sides=4 copies=4 step=0,0,0.0424 color=tusk
+part chest on hips at=0,0.11,0
+  hull -0.130,-0.040,-0.170 -0.130,-0.040,0.170 0.160,-0.040,-0.160 0.160,-0.040,0.160 -0.220,0.340,-0.320 -0.220,0.340,0.320 0.220,0.300,-0.310 0.220,0.300,0.310 -0.160,0.540,-0.200 -0.160,0.540,0.200 0.080,0.500,-0.240 0.080,0.500,0.240 round=.02 color=oskin
+  hull 0.140,0.180,0.020 0.140,0.180,0.280 0.130,0.420,0.020 0.100,0.420,0.280 0.260,0.240,0.050 0.250,0.240,0.220 0.240,0.340,0.040 pair color=oskin2
+  box at=0,-.02,0 size=0.370,.08,0.400 round=.02 color=hide3
+  cyl .02,.42,0 0.130,0.620,0.000 r=.14,.11 sides=7 color=oskin2
+  hull -.24,.40,-.20 .15,.42,-.26 -.24,.50,-.10 .15,.52,-.14 .22,.0,.10 .22,.06,.18 -.17,.0,.10 -.17,.06,.18 color=hide2
+part head on chest at=0.13,0.5,0
+  ball at=0.000,0.200,0.000 size=0.320,0.340,0.300 sides=8 color=oskin
+  hull -0.020,0.030,-0.130 -0.020,0.030,0.130 0.190,0.000,-0.120 0.190,0.000,0.120 -0.020,0.150,-0.150 -0.020,0.150,0.150 0.210,0.110,-0.120 0.210,0.110,0.120 color=oskin2
+  box at=0.145,0.215,0.075 size=.05,0.035,0.070 pair color=eyered
+  box at=0.150,0.265,0.000 size=.09,0.050,0.270 round=.01 color=oskin2
+  box at=0.170,0.165,0.000 size=.06,0.060,0.080 color=oskin
+  box at=0.205,0.105,0.000 size=.03,.025,0.170 color=dark
+  cyl 0.210,0.070,0.090 0.250,0.240,0.110 r=.032,.006 sides=5 pair color=tusk
+  hull -0.020,0.160,0.130 -0.020,0.240,0.130 0.040,0.200,0.140 -0.060,0.270,0.250 pair color=oskin2
+  cyl at=-0.010,0.290,0.000 r=0.194,0.175 height=0.097 sides=8 color=hide
+  cyl at=-0.010,0.387,0.000 r=0.175,0.068 height=0.097 sides=8 color=hide
+  ring r=0.194 thick=.05,.06 at=-0.010,0.252,0.000 color=hide2
+part arm on chest at=0,0.47,0.41 pair
+  ball at=0,0,.01 size=0.260,.28,0.240 sides=7 color=oskin
+  tube 0,0,0 0,-0.32,0 r=0.105,.08 sides=7 color=oskin
+part elbow on arm at=0,-0.32,0
+  tube 0,.02,0 0,-.13,0 0,-0.31,0 r=.08,0.100,.075 sides=7 color=oskin2
+part hand on elbow at=0,-0.31,0
+  ball at=.01,-.06,0 size=.19,.18,.16 sides=6 color=oskin
+part leg on hips at=0,-0.02,0.18 pair
+  tube 0,.04,0 0,-0.31,0 r=.13,.095 sides=7 color=hide2
+part knee on leg at=0,-0.31,0
+  tube 0,.02,0 0,-0.29,0 r=.09,.10 sides=7 color=hide
+part foot on knee at=0,-0.29,0
+  hull -.10,-.08,-.08 -.10,-.08,.08 -.09,.06,-.08 -.09,.06,.08 .19,-.08,-.10 .19,-.08,.10 .15,.0,-.08 .15,.0,.08 color=hide3
+to arm_l
+  ball at=0,.06,.05 size=.33,.24,.32 sides=7 color=hide
+to hand_r
+  cyl -0.140,-0.060,0.000 0.420,-0.060,0.000 r=0.026 sides=6 color=wood
+  cyl -0.090,-0.060,0.000 0.090,-0.060,0.000 r=0.035 sides=6 color=hide3
+to hand_r
+  plate 0.297,-0.080 0.423,-0.080 0.468,-0.260 0.360,-0.284 0.252,-0.260 plane=side thick=0.045 color=olive
+to hand_r
+  plate 0.464,-0.246 0.473,-0.264 0.360,-0.300 0.247,-0.264 0.256,-0.246 0.360,-0.272 plane=side thick=0.026 color=edge

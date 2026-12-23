@@ -1,0 +1,30 @@
+format = 1
+model = "99e07f62a60358449b0e71839e05234f"
+size = [
+    2,
+    3,
+    2,
+]
+solid = 4
+description = "part of the model lich_thrall"
+source = "part of assets/clay/lich_thrall.clay"
+created = "2026-12-23T18:05:08Z"
+materials = [
+    [
+    516,
+    3,
+],
+    [
+    569,
+    1,
+],
+]
+
+[fine]
+model = "660d3c9f7857dd6c92709b4693949358"
+size = [
+    8,
+    11,
+    5,
+]
+detail = 4

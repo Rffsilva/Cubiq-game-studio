@@ -1,0 +1,50 @@
+format = 1
+model = "b05960b875a6b84618cce84c7f8c5913"
+size = [
+    17,
+    5,
+    2,
+]
+solid = 25
+description = ""
+source = "built from the array assets/import/hr_tmp.npy"
+created = "2026-12-23T18:03:54Z"
+materials = [
+    [
+    340,
+    9,
+],
+    [
+    341,
+    8,
+],
+    [
+    344,
+    2,
+],
+    [
+    424,
+    2,
+],
+    [
+    427,
+    2,
+],
+    [
+    343,
+    1,
+],
+    [
+    400,
+    1,
+],
+]
+
+[fine]
+model = "fd7fc446decacfe232f4a636e22bd19b"
+size = [
+    68,
+    20,
+    6,
+]
+detail = 4

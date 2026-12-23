@@ -1,0 +1,103 @@
+model goblin_warlord
+style plain shade=0 light=0 edges=0 grain=0
+output voxels
+color gskin #5f9a3a rough=0.75
+color gskin2 #477a2b rough=0.75
+color gear #b06a5a rough=0.75
+color hide3 #3a2214 rough=0.75
+color iron #5a5f68 rough=0.75
+color iron2 #3c4048 rough=0.75
+color iron3 #262930 rough=0.75
+color steel #9aa2ae rough=0.75
+color steel2 #6c7482 rough=0.75
+color edge #d5dbe2 rough=0.75
+color wood #6b452a rough=0.75
+color wood2 #472c1a rough=0.75
+color tusk #f3ead0 rough=0.75
+color dark #17161b rough=0.75
+color red #b0242a rough=0.75
+color red2 #6e151b rough=0.75
+color eye #ffd83a glow=1 rough=0.5
+part hips at=0,0.832,0 scale=1.6000
+  ball at=0,0,0 size=0.315,.22,0.385 sides=7 color=iron3
+  hull .10,.04,.10 .10,.04,.26 -.12,.04,.28 .14,-.24,.14 .14,-.24,.30 -.10,-.24,.32 .06,.04,.12 pair color=iron2
+part chest on hips at=0,0.07,0
+  cyl at=.01,.17,0 r=0.177,0.199 height=.36 sides=7 round=.03 color=iron3
+  ball at=0.073,0.091,0 size=0.426,0.314,0.419 sides=8 color=iron3
+  box at=.0,.02,0 size=0.420,.05,0.450 round=.02 color=hide3
+  cyl 0,.28,0 .05,.50,0 r=.10,.08 sides=6 color=gskin2
+  hull -.22,.0,-.24 -.22,.0,.24 .30,.02,-.20 .30,.02,.20 -.26,.32,-.32 -.26,.32,.32 .28,.30,-.28 .28,.30,.28 -.16,.46,-.2 -.16,.46,.2 .14,.42,-.2 .14,.42,.2 color=iron3
+  box at=.295,.17,-.12 size=.05,.26,.035 turn=0,18,0 copies=4 step=0,0,.075 color=red
+  box at=.02,.02,0 size=.6,.08,.52 round=.02 color=iron
+  box at=.30,.02,0 size=.06,.13,.16 color=steel2
+  cyl -.34,.10,0 -.36,1.10,0 r=.025 sides=5 color=wood2
+  cyl -0.360,1.080,-0.235 -0.360,1.080,0.235 r=.022 sides=5 color=wood
+  hull -0.390,1.080,-0.210 -0.330,1.080,-0.210 -0.390,1.080,0.210 -0.330,1.080,0.210 -0.390,0.680,-0.193 -0.330,0.680,-0.193 -0.390,0.680,0.193 -0.330,0.680,0.193 color=red
+  hull -0.384,0.705,-0.185 -0.336,0.705,-0.185 -0.384,0.705,-0.008 -0.336,0.705,-0.008 -0.360,0.580,-0.151 color=red2
+  hull -0.384,0.705,0.185 -0.336,0.705,0.185 -0.384,0.705,0.008 -0.336,0.705,0.008 -0.360,0.580,0.151 color=red2
+part head on chest at=0.06,0.44,0
+  ball at=0.020,0.190,0 size=0.400,0.360,0.460 sides=8 color=gskin
+  ball at=0.080,0.080,0 size=0.320,0.190,0.340 sides=7 color=gskin2
+  hull -0.020,0.130,0.170 -0.020,0.270,0.180 0.060,0.200,0.180 -0.100,0.200,0.170 -0.130,0.330,0.510 pair color=gskin
+  hull 0.035,0.170,0.210 0.000,0.250,0.210 0.060,0.205,0.200 -0.070,0.300,0.400 pair color=gear
+  hull 0.200,0.220,-0.035 0.200,0.220,0.035 0.200,0.100,-0.050 0.200,0.100,0.050 0.330,0.120,0.000 0.290,0.050,0.000 color=gskin2
+  box at=0.195,0.215,0.090 size=.06,0.070,0.100 turn=0,-14,0 round=.02 pair color=eye
+  box at=0.210,0.270,0.090 size=.07,.035,0.150 turn=0,-20,0 pair color=gskin2
+  box at=0.215,0.045,0.000 size=.06,.03,0.220 color=dark
+  cyl 0.230,0.040,0.080 0.260,0.130,0.090 r=.022,.004 sides=5 pair color=tusk
+  cyl at=0.000,0.310,0.000 r=0.270,0.270 height=0.09 sides=10 color=iron2
+  cyl 0.250,0.330,0.000 0.334,0.630,0.000 r=0.036,0.004 sides=5 color=steel2
+  cyl 0.210,0.330,0.135 0.260,0.540,0.167 r=0.036,0.004 sides=5 color=steel2
+  cyl 0.104,0.330,0.227 0.147,0.705,0.323 r=0.036,0.004 sides=5 color=steel2
+  cyl -0.036,0.330,0.247 -0.045,0.570,0.314 r=0.036,0.004 sides=5 color=steel2
+  cyl -0.164,0.330,0.189 -0.219,0.630,0.252 r=0.036,0.004 sides=5 color=steel2
+  cyl -0.240,0.330,0.070 -0.296,0.540,0.087 r=0.036,0.004 sides=5 color=steel2
+  cyl -0.240,0.330,-0.070 -0.341,0.705,-0.100 r=0.036,0.004 sides=5 color=steel2
+  cyl -0.164,0.330,-0.189 -0.208,0.570,-0.240 r=0.036,0.004 sides=5 color=steel2
+  cyl -0.036,0.330,-0.247 -0.048,0.630,-0.331 r=0.036,0.004 sides=5 color=steel2
+  cyl 0.104,0.330,-0.227 0.128,0.540,-0.281 r=0.036,0.004 sides=5 color=steel2
+  cyl 0.210,0.330,-0.135 0.299,0.705,-0.192 r=0.036,0.004 sides=5 color=steel2
+  box at=.24,.30,0 size=.05,.10,.10 color=red
+part arm on chest at=0,0.34,0.38 pair
+  tube 0,.02,0 0,-0.28,0 r=.062,.05 sides=6 color=gskin
+  ball at=0,0.067,0.037 size=0.391,0.298,0.372 sides=7 color=iron2
+  cyl at=0,-0.007,0.037 r=0.208,0.197 height=0.060 sides=7 color=iron3
+  cyl 0.000,0.149,0.074 0.000,0.409,0.191 r=0.04,0.005 sides=5 color=steel
+  cyl -0.093,0.130,0.045 -0.149,0.312,0.115 r=0.04,0.005 sides=5 color=steel
+  cyl 0.093,0.130,0.045 0.149,0.312,0.115 r=0.04,0.005 sides=5 color=steel
+part elbow on arm at=0,-0.28,0
+  tube 0,0,0 0,-0.260,0 r=.052,.062 sides=6 color=gskin2
+  cyl 0,-.04,0 0,-0.258,0 r=0.070,0.087 sides=6 color=iron2
+  cyl 0,-0.218,0 0,-0.258,0 r=0.094 sides=6 color=iron3
+  cyl 0.000,-0.120,0.060 0.000,-0.080,0.220 r=0.035,0.004 sides=5 color=steel
+part hand on elbow at=0,-0.28,0
+  ball at=.01,-.05,0 size=.14,.13,.12 sides=6 color=gskin
+part leg on hips at=0,-0.02,0.17 pair
+  tube 0,.03,0 0,-0.24,0 r=.085,.065 sides=6 color=iron3
+part knee on leg at=0,-0.24,0
+  tube 0,0,0 0,-0.22,0 r=.06,.045 sides=6 color=gskin2
+  cyl 0,.0,0 0,-0.189,0 r=0.075,0.071 sides=6 color=iron2
+  ball at=0.037,.02,0 size=0.142 sides=6 color=iron3
+part foot on knee at=0,-0.22,0
+  hull -.07,-.06,-.05 -.07,-.06,.05 -.05,.05,-.04 -.05,.05,.04 .17,-.06,-.09 .17,-.06,.09 .14,-.01,-.06 .14,-.01,.06 color=gskin
+  cyl .15,-.03,-.06+.06*i .22,-.05,-.06+.06*i r=.022,.004 sides=4 color=tusk copies=3
+part cape on chest at=-0.2,0.36,0
+  hull 0,0,-0.223 0,0,0.223 -.05,0,-0.223 -.05,0,0.223 -.06,-0.640,-0.310 -.06,-0.640,0.310 -.11,-0.640,-0.310 -.11,-0.640,0.310 color=red
+  hull -.06,-0.632,-0.310 -.11,-0.632,-0.310 -.06,-0.632,-0.112 -.11,-0.632,-0.112 -.09,-0.800,-0.223 copies=3 step=0,0,0.211 color=red2
+to hand_r
+  cyl -0.400,-0.050,0.000 0.400,-0.050,0.000 r=0.036 sides=6 color=wood2
+  cyl -0.090,-0.050,0.000 0.090,-0.050,0.000 r=0.049 sides=6 color=red2
+to hand_r
+  plate 0.340,0.020 1.040,0.110 1.320,0.000 1.320,-0.250 1.040,-0.410 0.440,-0.370 0.340,-0.120 plane=side thick=0.07 color=iron2
+to hand_r
+  plate 1.300,-0.230 1.350,-0.270 1.060,-0.470 0.440,-0.430 0.430,-0.350 1.040,-0.390 plane=side thick=0.039 color=edge
+to hand_r
+  box at=.60,-.16,0 size=.05,.34,.09 turn=-20,0,0 copies=3 step=.13,0,0 color=red
+to hand_r
+  cyl 0.440,0.060,0.000 0.420,0.240,0.000 r=0.035,0.004 sides=5 color=steel
+to hand_r
+  cyl 0.590,0.060,0.000 0.570,0.240,0.000 r=0.035,0.004 sides=5 color=steel
+to hand_r
+  cyl 0.740,0.060,0.000 0.720,0.240,0.000 r=0.035,0.004 sides=5 color=steel
+to hand_r
+  cyl 0.890,0.060,0.000 0.870,0.240,0.000 r=0.035,0.004 sides=5 color=steel

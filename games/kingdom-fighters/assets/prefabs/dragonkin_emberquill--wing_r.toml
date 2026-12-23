@@ -1,0 +1,38 @@
+format = 1
+model = "f3ba62552662692ca68e52bedf7488ba"
+size = [
+    32,
+    17,
+    30,
+]
+solid = 726
+description = "part of the model dragonkin_emberquill"
+source = "part of assets/clay/dragonkin_emberquill.clay"
+created = "2026-12-23T18:14:49Z"
+materials = [
+    [
+    653,
+    417,
+],
+    [
+    652,
+    233,
+],
+    [
+    662,
+    73,
+],
+    [
+    663,
+    3,
+],
+]
+
+[fine]
+model = "20dcaa020cae143d0faed03b1ba38142"
+size = [
+    63,
+    33,
+    60,
+]
+detail = 2

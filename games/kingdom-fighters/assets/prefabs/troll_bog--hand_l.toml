@@ -1,0 +1,30 @@
+format = 1
+model = "e9b2fab91d20ce2ef149c83c06620c2a"
+size = [
+    12,
+    15,
+    10,
+]
+solid = 632
+description = "part of the model troll_bog"
+source = "part of assets/clay/troll_bog.clay"
+created = "2026-12-23T18:09:50Z"
+materials = [
+    [
+    580,
+    385,
+],
+    [
+    581,
+    247,
+],
+]
+
+[fine]
+model = "a8e3db73173b2f303a07c585a98cc5a7"
+size = [
+    24,
+    29,
+    19,
+]
+detail = 2

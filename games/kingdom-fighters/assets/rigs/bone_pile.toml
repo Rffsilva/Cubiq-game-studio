@@ -1,0 +1,105 @@
+[[parts]]
+name = "hips"
+model = "bone_pile--hips"
+pivot = [0.0, 0.0, 0.0]
+offset = [-0.015625, 0.1328125, -0.0390625]
+
+[[parts]]
+name = "head"
+model = "bone_pile--head"
+parent = "hips"
+pivot = [0.05999999865889549, 0.1599999964237213, 0.0]
+offset = [0.018125001341104507, 0.12125000357627869, 0.0]
+
+[clips.hurt]
+length = 0.3
+looping = false
+
+[[clips.hurt.tracks.hips]]
+t = 0.0
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.hurt.tracks.hips]]
+t = 0.0333
+rot = [0.0, 0.0, 6.4]
+pos = [0.0, 0.0182, 0.0]
+ease = "linear"
+
+[[clips.hurt.tracks.hips]]
+t = 0.0667
+rot = [0.0, 0.0, 6.8]
+pos = [0.0, 0.0197, 0.0]
+ease = "linear"
+
+[[clips.hurt.tracks.hips]]
+t = 0.1333
+rot = [0.0, 0.0, -3.0]
+pos = [0.0, 0.0018, 0.0]
+ease = "linear"
+
+[[clips.hurt.tracks.hips]]
+t = 0.3
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[clips.idle]
+length = 1.0
+looping = true
+
+[clips.idle.tracks]
+
+[[clips.idle.events]]
+t = 0.0
+name = "b1_47c7d263e70e"
+
+[clips.ko]
+length = 0.7
+looping = false
+
+[[clips.ko.tracks.hips]]
+t = 0.0
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.ko.tracks.hips]]
+t = 0.1
+rot = [0.6, 0.0, 0.0]
+pos = [0.0, -0.02, 0.0]
+ease = "linear"
+
+[[clips.ko.tracks.hips]]
+t = 0.2333
+rot = [3.0, 0.0, 0.0]
+pos = [0.0, -0.1089, 0.0]
+ease = "linear"
+
+[[clips.ko.tracks.hips]]
+t = 0.3667
+rot = [7.5, 0.0, 0.0]
+pos = [0.0, -0.2689, 0.0]
+ease = "linear"
+
+[[clips.ko.tracks.hips]]
+t = 0.5
+rot = [14.0, 0.0, 0.0]
+pos = [0.0, -0.5, 0.0]
+ease = "linear"
+
+[[clips.ko.tracks.hips]]
+t = 0.5333
+rot = [14.3, 0.0, 0.0]
+pos = [0.0, -0.5089, 0.0]
+ease = "linear"
+
+[[clips.ko.tracks.hips]]
+t = 0.6333
+rot = [17.0, 0.0, 0.0]
+pos = [0.0, -0.5889, 0.0]
+ease = "linear"
+
+[[clips.ko.tracks.hips]]
+t = 0.7
+rot = [18.0, 0.0, 0.0]
+pos = [0.0, -0.62, 0.0]
+ease = "linear"

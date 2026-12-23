@@ -1,0 +1,30 @@
+format = 1
+model = "d8653aa89430d5d48db0993831a3c847"
+size = [
+    34,
+    21,
+    12,
+]
+solid = 2406
+description = "part of the model dragonkin_wyrm"
+source = "part of assets/clay/dragonkin_wyrm.clay"
+created = "2026-12-23T18:14:04Z"
+materials = [
+    [
+    642,
+    2296,
+],
+    [
+    672,
+    110,
+],
+]
+
+[fine]
+model = "172a963203d38f8d9260e81cfcf9df47"
+size = [
+    135,
+    81,
+    48,
+]
+detail = 4

@@ -1,0 +1,14 @@
+description = ""
+burst = 12
+rate = 0.0
+duration = 0.0
+life = [0.25, 0.6]
+speed = [0.6, 2.2]
+direction = [0.0, 1.0, 0.0]
+spread = 85.0
+radius = 0.2
+gravity = 0.3
+drag = 4.0
+size = [0.16, 0.03]
+materials = ["fx_dust", "fx_smoke"]
+spin = true

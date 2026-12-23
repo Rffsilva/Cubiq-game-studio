@@ -1,0 +1,30 @@
+format = 1
+model = "db7ae06702b0e8f43dd47b948b532155"
+size = [
+    5,
+    8,
+    6,
+]
+solid = 101
+description = "part of the model orc_escort"
+source = "part of assets/clay/orc_escort.clay"
+created = "2026-12-23T18:06:19Z"
+materials = [
+    [
+    550,
+    58,
+],
+    [
+    505,
+    43,
+],
+]
+
+[fine]
+model = "ca33da3c24ee095343982c47940272fd"
+size = [
+    20,
+    29,
+    23,
+]
+detail = 4

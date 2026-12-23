@@ -1,0 +1,42 @@
+format = 1
+model = "5e68eaf0726c60b20589c4ac6ee88cd7"
+size = [
+    8,
+    8,
+    7,
+]
+solid = 105
+description = "part of the model orc_grunt"
+source = "part of assets/clay/orc_grunt.clay"
+created = "2026-12-23T18:05:32Z"
+materials = [
+    [
+    549,
+    42,
+],
+    [
+    496,
+    29,
+],
+    [
+    550,
+    25,
+],
+    [
+    497,
+    8,
+],
+    [
+    519,
+    1,
+],
+]
+
+[fine]
+model = "2651ffe18c7d4d6469c34d4dc4f990f1"
+size = [
+    29,
+    29,
+    26,
+]
+detail = 4

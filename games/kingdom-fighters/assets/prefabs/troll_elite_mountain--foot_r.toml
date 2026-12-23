@@ -1,0 +1,34 @@
+format = 1
+model = "e771f81f4e57675b65c24d2a8c1461a3"
+size = [
+    13,
+    8,
+    9,
+]
+solid = 337
+description = "part of the model troll_elite_mountain"
+source = "part of assets/clay/troll_elite_mountain.clay"
+created = "2026-12-23T18:09:04Z"
+materials = [
+    [
+    596,
+    318,
+],
+    [
+    594,
+    18,
+],
+    [
+    605,
+    1,
+],
+]
+
+[fine]
+model = "a649836881c9d4e2f216909ea2b8fbf8"
+size = [
+    52,
+    29,
+    33,
+]
+detail = 4

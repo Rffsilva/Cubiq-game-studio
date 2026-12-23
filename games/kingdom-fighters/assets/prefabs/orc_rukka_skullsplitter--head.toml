@@ -1,0 +1,38 @@
+format = 1
+model = "47fcdeeaae161ddd5593530e844857ab"
+size = [
+    8,
+    9,
+    8,
+]
+solid = 110
+description = "part of the model orc_rukka_skullsplitter"
+source = "part of assets/clay/orc_rukka_skullsplitter.clay"
+created = "2026-12-23T18:05:42Z"
+materials = [
+    [
+    549,
+    66,
+],
+    [
+    550,
+    40,
+],
+    [
+    519,
+    2,
+],
+    [
+    548,
+    2,
+],
+]
+
+[fine]
+model = "a5113fd9032f90f269b23b69e7e8e046"
+size = [
+    32,
+    36,
+    32,
+]
+detail = 4

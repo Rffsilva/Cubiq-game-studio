@@ -1,0 +1,141 @@
+[[parts]]
+name = "p"
+model = "fx_dot"
+pivot = [0.0, 0.0, 0.0]
+offset = [0.7344, 0.0, 0.5625]
+
+[clips.back]
+length = 0.3
+looping = false
+
+[[clips.back.tracks.p]]
+t = 0.0
+rot = [180.0, -51.0, 0.0]
+pos = [0.0, 0.45, 0.0]
+ease = "linear"
+
+[[clips.back.tracks.p]]
+t = 0.03
+rot = [180.0, -49.6, 0.0]
+pos = [0.0, 0.45, 0.0]
+ease = "linear"
+
+[[clips.back.tracks.p]]
+t = 0.12
+rot = [180.0, -25.8, 0.0]
+pos = [0.0, 0.45, 0.0]
+ease = "linear"
+
+[[clips.back.tracks.p]]
+t = 0.2
+rot = [180.0, -23.0, 0.0]
+pos = [0.0, 0.42, 0.0]
+ease = "linear"
+
+[[clips.back.tracks.p]]
+t = 0.3
+rot = [180.0, -23.0, 0.0]
+pos = [0.0, -0.5, 0.0]
+ease = "linear"
+
+[clips.go]
+length = 0.3
+looping = false
+
+[[clips.go.tracks.p]]
+t = 0.0
+rot = [0.0, 51.0, 0.0]
+pos = [0.0, 0.45, 0.0]
+ease = "linear"
+
+[[clips.go.tracks.p]]
+t = 0.03
+rot = [0.0, 49.6, 0.0]
+pos = [0.0, 0.45, 0.0]
+ease = "linear"
+
+[[clips.go.tracks.p]]
+t = 0.12
+rot = [0.0, 25.8, 0.0]
+pos = [0.0, 0.45, 0.0]
+ease = "linear"
+
+[[clips.go.tracks.p]]
+t = 0.2
+rot = [0.0, 23.0, 0.0]
+pos = [0.0, 0.42, 0.0]
+ease = "linear"
+
+[[clips.go.tracks.p]]
+t = 0.3
+rot = [0.0, 23.0, 0.0]
+pos = [0.0, -0.5, 0.0]
+ease = "linear"
+
+[clips.wide]
+length = 0.3
+looping = false
+
+[[clips.wide.tracks.p]]
+t = 0.0
+rot = [0.0, 95.0, 0.0]
+pos = [0.0, 0.45, 0.0]
+ease = "linear"
+
+[[clips.wide.tracks.p]]
+t = 0.03
+rot = [0.0, 89.2, 0.0]
+pos = [0.0, 0.45, 0.0]
+ease = "linear"
+
+[[clips.wide.tracks.p]]
+t = 0.12
+rot = [0.0, -9.4, 0.0]
+pos = [0.0, 0.45, 0.0]
+ease = "linear"
+
+[[clips.wide.tracks.p]]
+t = 0.2
+rot = [0.0, -21.0, 0.0]
+pos = [0.0, 0.42, 0.0]
+ease = "linear"
+
+[[clips.wide.tracks.p]]
+t = 0.3
+rot = [0.0, -21.0, 0.0]
+pos = [0.0, -0.5, 0.0]
+ease = "linear"
+
+[clips.wideback]
+length = 0.3
+looping = false
+
+[[clips.wideback.tracks.p]]
+t = 0.0
+rot = [180.0, -95.0, 0.0]
+pos = [0.0, 0.45, 0.0]
+ease = "linear"
+
+[[clips.wideback.tracks.p]]
+t = 0.03
+rot = [180.0, -89.2, 0.0]
+pos = [0.0, 0.45, 0.0]
+ease = "linear"
+
+[[clips.wideback.tracks.p]]
+t = 0.12
+rot = [180.0, 9.4, 0.0]
+pos = [0.0, 0.45, 0.0]
+ease = "linear"
+
+[[clips.wideback.tracks.p]]
+t = 0.2
+rot = [180.0, 21.0, 0.0]
+pos = [0.0, 0.42, 0.0]
+ease = "linear"
+
+[[clips.wideback.tracks.p]]
+t = 0.3
+rot = [180.0, 21.0, 0.0]
+pos = [0.0, -0.5, 0.0]
+ease = "linear"

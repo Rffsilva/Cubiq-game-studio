@@ -1,0 +1,83 @@
+model troll_stalagmaw "Stalagmaw: more cave than troll, teeth like stalagmites"
+style plain shade=0 light=0 grain=0 edges=0 facets=0
+output voxels
+color bark #785032 rough=0.75
+color black #0f0f14 rough=0.75
+color bone_d #af9b6e rough=0.75
+color cream #f5ebd7 rough=0.75
+color icefire #78d7ff rough=0.5 glow=1
+color lime #cdc8b4 rough=0.75
+color lime_d #8c826e rough=0.75
+color lime_l #f0ebdc rough=0.75
+color rock_d #555555 rough=0.75
+
+def spike x=0 y=0 z=0 dx=0 dy=0.2 dz=0 r=0.04 c=bone n=5
+  tube x,y,z x+dx,y+dy,z+dz r=r,0.004 sides=n color=c
+end
+def shard x=0 y=0 z=0 dx=0 dy=0.3 dz=0 r=0.05 c=ice
+  tube x,y,z x+dx*0.6,y+dy*0.6,z+dz*0.6 x+dx,y+dy,z+dz r=r*0.75,r,0.004 sides=5 straight color=c
+end
+def rocky x=0 y=0 z=0 s=0.3 t=0.25 w=0.3 a=0 c=rock
+  ball at=x,y,z size=s,t,w sides=6 turn=a,a*0.7,a*1.7 color=c
+end
+def cap x=0 y=0 z=0 r=0.1 h=0.08 c=fungus c2=fungus_l
+  cyl r=r*0.35,r*0.3 height=h*1.1 base at=x,y-h*0.6,z color=c2
+  ball at=x,y+h*0.45,z size=r*2,h*1.2,r*2 color=c
+end
+def ringof n=8 r=0.15 h=0.2 y=0 k=0.03 lean=0.05 c=bone odd=0
+  for q 0..n-1
+    let g = h*(1-odd*(q%2))
+    tube r*cos(q*360/n),y,r*sin(q*360/n) (r+lean)*cos(q*360/n),y+g,(r+lean)*sin(q*360/n) r=k,0.004 sides=5 color=c
+  end
+end
+
+part hips at=0,1.862,0  scale=2.66
+  ball at=0,0.02,0 size=0.5,0.38,0.6048000000000001 color=lime_d
+  tube 0.24*cos(i*36),0.04,0.28*sin(i*36) 0.27*cos(i*36),-0.24-0.14*(i%2),0.31*sin(i*36) r=0.07,0.004 sides=5 copies=10 color=lime_d
+part chest on hips at=-0.02,0.12,0 
+  ball at=0.06160000000000001,0.13,0 size=0.5456,0.6,0.66528 color=lime
+  ball at=-0.06,0.42,0 size=0.58,0.5,0.97524 color=lime
+  paint ball at=0.31679999999999997,0.1,0 size=0.36,0.5,0.54 color=rock_d
+  ball at=0.3344,0.05,0 size=0.03,0.05,0.05 color=lime_d
+  tube 0.1,0.42-0.13*i,0.33999999999999997 0.36,0.38-0.13*i,0.2 0.41,0.36-0.13*i,0.04 r=0.05,0.05,0.03 copies=4 pair color=lime_l
+  ball at=0.32,0.16,0 size=0.14,0.26,0.16 color=icefire
+  use rocky x=-0.02 y=0.58 z=0.4536 s=0.46 t=0.36 w=0.46 a=20 c=lime_d pair
+  tube 0.1-0.13*i,0.6,0.47628000000000004 0.1-0.17*i,1.15-0.14*abs(i-1),0.54432 r=0.11,0.004 sides=5 copies=3 pair color=lime_l
+  tube 0.08-0.12*i,0.44,0.52164 0.08-0.12*i,0.1+0.08*(i%2),0.54432 r=0.06,0.004 sides=5 copies=3 pair color=lime_l
+  tube -0.26,0.62-0.2*i,0 -0.62,0.96-0.24*i,0 r=0.13,0.004 sides=5 copies=4 color=lime_l
+  use shard x=-0.22 y=0.6 z=0.18 dx=-0.14 dy=0.5 dz=0.08 r=0.09 c=icefire pair
+part head on chest at=0.2,0.5,0 scale=1.18
+  // all mouth: a cave with teeth above and below
+  ball at=-0.02,0.14,0 size=0.42,0.32,0.46 color=lime_d
+  hull 0.3,0.12,0.16 0.3,0.12,-0.16 0.0,0.1,0.22 0.0,0.1,-0.22 0.22,0.28,0.12 0.22,0.28,-0.12 -0.1,0.3,0.1 -0.1,0.3,-0.1 color=lime
+  hull 0.3,-0.2,0.15 0.3,-0.2,-0.15 -0.05,-0.18,0.2 -0.05,-0.18,-0.2 0.28,-0.1,0.18 0.28,-0.1,-0.18 -0.08,0.0,0.18 -0.08,0.0,-0.18 color=lime
+  ball at=0.08,0.0,0 size=0.36,0.26,0.36 color=black
+  tube 0.29-0.03*abs(i-2.5),0.14,0.062*(i-2.5) 0.31-0.03*abs(i-2.5),-0.02-0.03*(i%2),0.064*(i-2.5) r=0.035,0.004 sides=4 copies=6 color=cream
+  tube 0.29-0.03*abs(i-2),-0.12,0.07*(i-2) 0.31-0.03*abs(i-2),0.05+0.03*(i%2),0.072*(i-2) r=0.038,0.004 sides=4 copies=5 color=cream
+  ball at=0.24,0.21,0.1 size=0.09,0.06,0.09 pair color=icefire
+  use shard x=0.02 y=0.26 z=0.11 dx=0 dy=0.4 dz=0.08 r=0.07 c=icefire pair
+  use shard x=-0.04 y=0.28 z=0 dx=-0.05 dy=0.56 dz=0 r=0.08 c=icefire
+part arm on chest at=-0.02,0.42,0.4536 pair 
+  ball at=0,0,0.02 size=0.32,0.32,0.3 color=lime
+  tube 0,0,0.02 0.0,-0.38,0.07 r=0.13,0.11 color=lime
+part elbow on arm at=0,-0.38,0.07 
+  tube 0,0.02,0 0.02,-0.18,0 0.05,-0.36,0 r=0.11,0.145,0.12 color=lime
+  ball at=0.03,-0.24,0 size=0.31,0.24,0.31 color=lime_d
+  use spike x=0 y=-0.1-0.12*i z=0.12 dx=-0.06 dy=0.02 dz=0.18 r=0.06 c=lime_l copies=3
+part hand on elbow at=0.05,-0.36,0 
+  ball at=0.01,-0.09,0 size=0.24,0.24,0.2 color=lime_d
+  tube 0.09-0.075*i,-0.14,0.02 0.11-0.075*i,-0.24,0 0.08-0.075*i,-0.29,-0.06 r=0.045,0.045,0.035 copies=3 color=lime
+  tube 0.09,-0.06,-0.05 0.15,-0.12,-0.1 r=0.045,0.035 color=lime
+part leg on hips at=0,-0.04,0.1944 pair 
+  tube 0,0.03,0 0.05,-0.27,0.03 r=0.17,0.135 color=lime_d
+part knee on leg at=0.05,-0.27,0.03 
+  tube 0,0.02,0 -0.04,-0.27,0 r=0.13,0.115 color=lime
+part foot on knee at=-0.04,-0.27,0 
+  ball at=0.07,-0.06,0.01 size=0.4,0.16,0.28 color=lime
+  ball at=0.24,-0.07,0.09*(i-1)+0.01 size=0.13,0.1,0.09 copies=3 color=lime_d
+  ball at=0.295,-0.075,0.1*(i-1)+0.01 size=0.05,0.05,0.06 copies=3 color=bone_d
+part weapon on hand_r at=0.02,-0.1,0 
+  tube -0.3,0,0 1.0,0,0 r=0.045,0.055 color=bark
+  tube 0.9,0,0 0.96,0.02,0.3 0.78,0,0.66 r=0.11,0.08,0.004 sides=5 pair color=lime_l
+  tube 0.95,0,0 1.4,0,0 r=0.09,0.004 sides=5 color=lime_l
+  use shard x=0.9 y=0.05 z=0 dx=0.02 dy=0.24 dz=0 r=0.07 c=icefire

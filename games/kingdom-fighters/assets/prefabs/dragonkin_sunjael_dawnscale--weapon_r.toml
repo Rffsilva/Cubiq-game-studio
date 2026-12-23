@@ -1,0 +1,38 @@
+format = 1
+model = "81c0c7daf5457aad0b752ebb1f451460"
+size = [
+    32,
+    8,
+    4,
+]
+solid = 39
+description = "part of the model dragonkin_sunjael_dawnscale"
+source = "part of assets/clay/dragonkin_sunjael_dawnscale.clay"
+created = "2026-12-23T18:13:57Z"
+materials = [
+    [
+    673,
+    17,
+],
+    [
+    681,
+    11,
+],
+    [
+    672,
+    8,
+],
+    [
+    680,
+    3,
+],
+]
+
+[fine]
+model = "4116227bb5ac68c1d290943c6c7c13ad"
+size = [
+    126,
+    31,
+    15,
+]
+detail = 4

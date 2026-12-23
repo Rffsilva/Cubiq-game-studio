@@ -1,0 +1,30 @@
+format = 1
+model = "aada58a7638f0db3211b97a4bbf3b0fc"
+size = [
+    6,
+    12,
+    6,
+]
+solid = 170
+description = "part of the model dragonkin_champion_frost"
+source = "part of assets/clay/dragonkin_champion_frost.clay"
+created = "2026-12-23T18:13:36Z"
+materials = [
+    [
+    649,
+    135,
+],
+    [
+    671,
+    35,
+],
+]
+
+[fine]
+model = "7d8202af1f8882b904b52369ce48479f"
+size = [
+    24,
+    47,
+    23,
+]
+detail = 4

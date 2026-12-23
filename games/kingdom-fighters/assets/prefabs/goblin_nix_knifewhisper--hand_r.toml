@@ -1,0 +1,30 @@
+format = 1
+model = "6ffe7b6804a89985ee585f41eb225f3c"
+size = [
+    13,
+    3,
+    2,
+]
+solid = 3
+description = "part of the model goblin_nix_knifewhisper"
+source = "part of assets/clay/goblin_nix_knifewhisper.clay"
+created = "2026-12-23T18:04:05Z"
+materials = [
+    [
+    488,
+    2,
+],
+    [
+    525,
+    1,
+],
+]
+
+[fine]
+model = "b530cede960784ddc0595d90cd08f528"
+size = [
+    50,
+    10,
+    5,
+]
+detail = 4
