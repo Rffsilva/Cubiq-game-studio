@@ -560,7 +560,7 @@ F.on("hit", function(h)
     local b = h.target and h.target.brain
     if h.src and h.src.brain and h.src.act then h.src.brain.contact = h.src.act end
     if b and h.src and F.hostile(h.src, h.target) then
-        AI.threat(h.target, h.src, (h.damage or 0) * (type(h.poise) == "number" and h.poise >= 10 and h.poise or 70) / 100)
+        AI.threat(h.target, h.src, (h.damage or 0) * (h.src.brain and 1 or require("uniques").threat(h.src)) * (type(h.poise) == "number" and h.poise >= 10 and h.poise or 70) / 100)
         AI.provoke(h.target, h.src)
     end
 end)

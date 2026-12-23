@@ -121,6 +121,12 @@ function R.use_fed(p)
     if d then s.fed[R.member(p)] = nil changed() end
     return d
 end
+function R.use_steel(p)
+    if s.tempered < 1 then return false end
+    s.tempered -= 1
+    changed()
+    return true
+end
 function R.eat(p)
     local d = X.eat(s, R.member(p))
     if not d then toast(p, "The long table is empty. A cook at the hearth can fill it.", "bad") return false end

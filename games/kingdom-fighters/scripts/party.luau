@@ -23,6 +23,8 @@ function Party.join(p, other)
 end
 function Party.invite(p, other)
     invites[other] = {from = p, till = game.time() + 60}
+    local ok, quests = pcall(require, "quests")
+    if ok and quests.bump then quests.bump(p, "friend_link", 1) end
 end
 function Party.invited(p)
     local i = invites[p]

@@ -3,7 +3,7 @@
 local Party = require("party")
 local Go = {}
 local places, at = {}, {}
-local FADE = 0.35
+local FADE, SETTLE = 0.35, 0.8
 function Go.register(name, mod) places[name] = mod end
 function Go.place(p) local a = at[p] if a then return a.name, a.opts end return nil end
 function Go.mod(p) local a = at[p] return a and places[a.name] end
@@ -26,7 +26,8 @@ function Go.to(p, name, opts)
             end
         end
         if #here > 0 then mod.enter({leader = here[1], members = here, size = #here}, opts or {}) end
-        for _, m in here do fade(m, false) end
+        -- The place's sounds, figures and floor load behind the dark.
+        game.after(SETTLE, function() for _, m in here do fade(m, false) end end)
     end)
     return true
 end

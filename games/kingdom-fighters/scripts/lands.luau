@@ -450,7 +450,7 @@ function Lands.leave(p, why)
     o.run.men[p] = nil
     if why ~= "gone" then
         game.set_lighting(nil, p)
-        pcall(game.set_time_of_day, nil, nil, p)
+        game.set_time_of_day(15.5, nil, p)
         if UI then UI.interact(p, nil) UI.guide(p, nil) end
         if Hud then Hud.boss(p, nil) Hud.set(p, "map", nil) Hud.set(p, "side", nil) end
         local f = man(p)

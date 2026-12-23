@@ -8,6 +8,9 @@ def lua(v):
     if isinstance(v, list): return '{'+', '.join(map(lua, v))+'}'
     return '{'+', '.join(f'{k if re.fullmatch(r"[a-z_]+[0-9]*", k) else "["+json.dumps(k)+"]"} = {lua(x)}' for k, x in v.items() if x not in ('', None))+'}'
 def obj(s): return json.loads(re.sub(r',\s*}', '}', re.sub(r'([{,]\s*)([a-z_]+):', r'\1"\2":', s)))
+# Here a friend joins the game itself, not a web link.
+OWN = dict(s_herald=dict(text='Friends who join your game share this Kingdom. The Herald shows who is here and gathers a party.'),
+    f_link=dict(title='Ask a friend along', text='Ask a friend who is in your Kingdom into your party. You then go out together.'))
 def main(kf):
     src = open(kf+'/next/src/modes/quest_data.ts').read(); guide = open(kf+'/next/src/modes/guidance.ts').read(); lists = []
     for l in src.split('\n'):
@@ -15,7 +18,7 @@ def main(kf):
         if m := re.search(r'id: ("[a-z]+"), name: ("[^"]+"), blurb: ("[^"]+")', l): lists.append(dict(id=json.loads(m[1]), name=json.loads(m[2]), blurb=json.loads(m[3]), quests=[]))
         elif l.startswith('q("'):
             a = json.loads('['+re.sub(r'\{.*\}', lambda m: json.dumps(obj(m[0])), l[2:l.rindex(')')])+']'); k = 'id title text hint goal key target spot gold'.split()
-            lists[-1]['quests'].append({**dict(zip(k, a)), **(a[9] if len(a) > 9 else {})})
+            lists[-1]['quests'].append({**dict(zip(k, a)), **(a[9] if len(a) > 9 else {}), **OWN.get(a[0], {})})
     names = obj('{'+re.search(r'NAMES: Record<string, string> = \{(.*?)\};', guide, re.S)[1]+'}'); tips = obj('{'+re.search(r'TIPS: Record<string, string> = \{(.*?)\};', guide, re.S)[1]+'}')
     tour = {k.lower(): json.loads('"'+v.replace("\\'", "'").replace('"', '\\"')+'"') for k, v in re.findall(r"static readonly ((?:WELCOME|FINISH|FIRST|SKIPPED)\w*): any = '((?:[^'\\]|\\.)*)';", open(kf+'/next/src/game/kingdom_tour.ts').read())}
     rules = {m[0]: dict(quest=m[1], level=5 if m[2] == 'OPEN_ALL_LEVEL' else int(m[2]), hint=m[3]) for m in re.findall(r'(\w+): \{ quest: "(\w*)", level: (\w+), hint: "([^"]+)"', open(kf+'/next/src/modes/stop_reveal.ts').read())}; assert len(tour) == 10 and len(rules) == 7, (len(tour), len(rules))

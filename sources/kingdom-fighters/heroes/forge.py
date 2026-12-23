@@ -4,7 +4,7 @@ x forward, y up, z right, metres."""
 import math, os, sys, zlib
 import numpy as np
 from scipy import ndimage as nd
-KF = os.environ.get('KF', '/home/user/kingdomfighters'); sys.dont_write_bytecode = True
+KF = os.environ.get('KF', ''); sys.dont_write_bytecode = True
 sys.path[:0] = [KF+'/tools/lowpoly', KF+'/tools']
 import armor as A, weapons as W, looks as LK, human as H, family_sash as FS   # noqa: E402  the original's
 from mesh import Mesh, tube, sphere, box, cone                                # noqa: E402

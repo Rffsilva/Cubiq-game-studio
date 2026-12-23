@@ -1,6 +1,6 @@
 """The original's looks (art/style/effects.tres, docs/content/skill-stages.md) as scripts/fx_looks.luau: python3 looks.py [KF]"""
 import os, re, sys
-KF = sys.argv[1] if len(sys.argv) > 1 else os.environ.get('KF', '/home/user/kingdomfighters')
+KF = sys.argv[1] if len(sys.argv) > 1 else os.environ.get('KF', '')
 HERE = os.path.dirname(os.path.abspath(__file__)); OUT = HERE+'/../../../games/kingdom-fighters/scripts/fx_looks.luau'
 t = open(KF+'/art/style/effects.tres').read(); D = {}
 for m in re.finditer(r'^([a-z_]+) = \{(.*?)^\}', t, re.S | re.M): D[m[1]] = dict(re.findall(r'&"([a-z0-9_]+)": &"([a-z0-9_]+)"', m[2]))

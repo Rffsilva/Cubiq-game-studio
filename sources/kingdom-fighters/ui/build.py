@@ -2,7 +2,7 @@
 import os, shutil, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import icons
-def build(m, kf=os.environ.get('KF', '/home/user/kingdomfighters')):
+def build(m, kf=os.environ.get('KF', '')):
     root = m.call('project_info')['root']
     tmp = os.path.join(root, 'imports_ui'); files, names = icons.make(kf, tmp)
     try:

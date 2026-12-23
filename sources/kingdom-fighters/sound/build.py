@@ -11,7 +11,7 @@ import numpy as np
 from scipy import signal
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import audio as A
-KF = os.environ.get('KF', '/home/user/kingdomfighters'); GAME = os.path.abspath(HERE+'/../../../games/kingdom-fighters'); LOW = 22050
+KF = os.environ.get('KF', ''); GAME = os.path.abspath(HERE+'/../../../games/kingdom-fighters'); LOW = 22050
 AREAS = 'title courtyard hall siege battle training arena boss crypt graveyard warcamp troll_caverns ember_forge dragons_roost scrapmoor'.split()
 RACES = 'goblin skeleton orc troll demon dragonkin'.split()
 AREA_S, BOSS_S, BED_S = 34, 19, 16

@@ -210,6 +210,7 @@ function F.renew(f)
     f.dead, f.tomb, f.stun, f.stun_immune, f.root_immune, f.mark, f.hex, f.queued, f.push_on, f.safe = false, nil, nil, nil, nil, nil, nil, nil, nil, nil
     f.stagger, f.poise = 0, 0
     table.clear(f.cd)
+    if f.sk then f.sk.risen = nil end
     F.recount(f)
     f.hp, f.mana, f.stamina, f.barrier = f.max_hp, f.max_mana, f.max_stamina, f.max_barrier
 end

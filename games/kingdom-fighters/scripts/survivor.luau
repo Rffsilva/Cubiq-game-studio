@@ -318,7 +318,7 @@ local function pay(s, how)
         K.call("realm", "cart", p, run.top, depth, "survivor")
         K.call("realm", "use_fed", p)
     end
-    xp = math.floor(xp * (100 + (K.call("realm", "xp_percent", p, s.level < 30) or 0)) / 100)
+    xp = math.floor(xp)
     local gold = math.floor(s.gold * (100 + (perks.coins or 0)) / 100)
     local before = K.level(p)
     if xp > 0 then K.call("sheet", "xp", p, xp) end

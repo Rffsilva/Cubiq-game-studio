@@ -1,6 +1,6 @@
 """The original's Glossary (next/src/ui/data/glossary.json) as paragraphs for the reading screen -> scripts/menu_glossary.luau."""
 import json, os, re, sys
-HERE = os.path.dirname(os.path.abspath(__file__)); KF = os.environ.get('KF', '/home/user/kingdomfighters')
+HERE = os.path.dirname(os.path.abspath(__file__)); KF = os.environ.get('KF', '')
 g = json.load(open(KF+'/next/src/ui/data/glossary.json')); plain = lambda t: re.sub(r'  +', ' ', re.sub(r'\[/?[a-z_]+([ =][^\]]*)?\]', '', re.sub(r'\[img[^\]]*\].*?\[/img\]', ' ', t or ''))).strip()
 def icon(s):
     if not s: return ''

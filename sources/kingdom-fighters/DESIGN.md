@@ -1,6 +1,6 @@
 # Kingdom Fighters in Cubiq: the contract every builder follows
 
-The original is Ricardo's own game (Godot, 2D isometric; read-only copy at `$KF`, usually `/home/user/kingdomfighters`).
+The original is Ricardo's own game (Godot, 2D isometric; the folder of a clone is given in the environment variable `KF`).
 We rebuild the **whole** game in Cubiq: same rules, numbers, names, places, people; now in 3D voxels seen from above.
 Where this file is silent, the original decides: its `docs/design/*.md` (the newest dated note wins; never build from
 `docs/design/archive/`), then `scripts/sim/*.gd` and `scripts/game/*.gd`, then `next/src/` (the newer web client; wins for

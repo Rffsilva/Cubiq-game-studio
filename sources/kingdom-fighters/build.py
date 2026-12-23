@@ -3,12 +3,12 @@ Each part's build.py has build(m); m is an open engine (lib/mcp.py)."""
 import importlib.util, os, sys, time
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE+'/lib')
 from mcp import Mcp
-ORDER = 'world heroes beasts1 beasts2 effects castle lands dungeon modes ui sound'.split()
+ORDER = 'world heroes beasts1 beasts2 effects castle lands dungeon foes sheet modes ui sound'.split()
 def main(project, parts):
     for p in parts or ORDER:
         f = f'{HERE}/{p}/build.py'
         if not os.path.exists(f): print(p, 'has nothing to build'); continue
-        t = time.time(); sys.path.insert(0, os.path.dirname(f)); spec = importlib.util.spec_from_file_location('build_'+p, f); mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
+        t = time.time(); sys.path.insert(0, os.path.dirname(f)); spec = importlib.util.spec_from_file_location('build_'+p, f); mod = importlib.util.module_from_spec(spec); sys.modules['build_'+p] = mod; spec.loader.exec_module(mod)
         m = Mcp(project)
         try: mod.build(m)
         finally: m.close(); sys.path.pop(0)

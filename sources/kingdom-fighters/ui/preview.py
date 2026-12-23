@@ -6,7 +6,7 @@ import icons
 from kit import ANCHOR
 HERE = os.path.dirname(os.path.abspath(__file__)); UI = HERE+'/../../../games/kingdom-fighters/assets/ui/'
 FONTS = os.environ.get('EGUI_FONTS') or glob.glob(os.path.expanduser('~/.cargo/registry/src/*/epaint_default_fonts*/fonts'))[0]
-KF = os.environ.get('KF', '/home/user/kingdomfighters')
+KF = os.environ.get('KF', '')
 def col(c):
     if not c or c[0] != '#': return None
     return tuple(int(c[i:i+2], 16) for i in range(1, len(c), 2))+((255,) if len(c) == 7 else ())

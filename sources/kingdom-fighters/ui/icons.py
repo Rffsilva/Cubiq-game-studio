@@ -121,5 +121,5 @@ def table(kf, script):
     out += ['},', 'have = {}}', 'for n in string.gmatch([['+' '.join(have)+']], "%S+") do I.have[n] = true end', 'return I']
     open(script, 'w').write('\n'.join(out)+'\n')
 if __name__ == '__main__':
-    kf = os.environ.get('KF', '/home/user/kingdomfighters'); f, n = make(kf, '/tmp/kf-icons'); print(len(f), 'files', len(n), 'icons', sum(os.path.getsize(x) for x in f)>>20, 'MB')
+    kf = os.environ.get('KF', ''); f, n = make(kf, '/tmp/kf-icons'); print(len(f), 'files', len(n), 'icons', sum(os.path.getsize(x) for x in f)>>20, 'MB')
     table(kf, HERE+'/../../../games/kingdom-fighters/scripts/menu_icons.luau')

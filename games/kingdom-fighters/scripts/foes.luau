@@ -305,7 +305,7 @@ local function rise(f)
     local x = f.foes
     x.bones, f.no_harm, f.still = nil, nil, nil
     f.hp, f.stamina, f.poise = math.max(1, floor(f.max_hp * x.race.revive_health_percent / 100)), f.max_stamina, 0
-    if Look and Look.anim then Look.anim(f, "idle") end
+    if Look and Look.anim then Look.anim(f, "revive") end
     local a = DB.ref(x.unit.rise_action)
     if a then F.start(f, a, {dir = U.dir(f.yaw), free = true}) end
 end

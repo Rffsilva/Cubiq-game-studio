@@ -341,6 +341,10 @@ local function sacrifice(run, a)
     run.sacrificed = {a, 100 + eaten * a.sacrifice_raised_percent}
 end
 
+-- The ring of flames that closes in stands where it hurts; no radius puts it out.
+local function fire_ring(run, r)
+    if Fx and Fx.ring_fire then Fx.ring_fire(run, run.ring_at, r) end
+end
 local function rules(run)
     local f, u = run.boss, run.unit
     if f.foes.bones then return end
@@ -461,6 +465,7 @@ local function rules(run)
             local total = u.ring_seconds * 60
             local r = u.ring_start_px - (u.ring_start_px - u.ring_end_px) * math.min(run.ring_t, total) / total
             run.ring_px = r
+            if r ~= run.ring_drawn then run.ring_drawn = r fire_ring(run, U.m(r)) end
             game.ring(run.ring_at, U.m(r), {color = "#ff5010", size = 12, seconds = 1.1, to_radius = U.m(u.ring_start_px - (u.ring_start_px - u.ring_end_px) * math.min(run.ring_t + 60, total) / total)})
             for _, p in run:people() do
                 if U.dist(p.pos, run.ring_at) > U.m(r) then
@@ -656,6 +661,7 @@ function Boss.made(f, unit, o)
     return run
 end
 local function over(run, won)
+    if run.ring_drawn then fire_ring(run) end
     Boss.runs[run.boss.id] = nil
     clear_helpers(run)
     for _, id in run.things do unshow(id) end

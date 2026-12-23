@@ -235,6 +235,8 @@ function Look.anim(f, act, ticks60)
     e.act, e.act_clip, e.stun, e.back, e.strike, e.later = act, clip, nil, nil, nil, nil
     -- Casting on the walk keeps the legs walking.
     e.over = (a.walk_percent > 0 or a.startup >= 24) and a.move_distance == 0 and a.kind == 0
+    -- A big beast that stands still for its blow throws its whole body into it.
+    if e.mod and e.mod.whole and a.walk_percent == 0 then e.over = false end
     local how = e.over and {over = "torso", fade = 0.08} or {fade = 0.06}
     if e.clips[clip .. "_s"] then
         local lead = math.max(0, a.startup - LEAD) / 60
