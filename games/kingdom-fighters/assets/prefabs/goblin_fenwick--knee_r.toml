@@ -1,0 +1,24 @@
+format = 1
+model = "5e171ccebc09efcfc675beda73f4590f"
+size = [
+    2,
+    4,
+    2,
+]
+solid = 2
+description = "part of the model goblin_fenwick"
+source = "part of assets/clay/goblin_fenwick.clay"
+created = "2026-12-23T18:04:22Z"
+materials = [[
+    489,
+    2,
+]]
+
+[fine]
+model = "bc9984160b4a33638a5a1d0becba2d77"
+size = [
+    8,
+    15,
+    7,
+]
+detail = 4

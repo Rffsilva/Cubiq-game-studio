@@ -1,0 +1,46 @@
+format = 1
+model = "fe8a46192585f45f814f17ca6f2b1baa"
+size = [
+    6,
+    7,
+    6,
+]
+solid = 60
+description = "part of the model goblin_grunt_bow"
+source = "part of assets/clay/goblin_grunt_bow.clay"
+created = "2026-12-23T18:03:59Z"
+materials = [
+    [
+    494,
+    35,
+],
+    [
+    495,
+    10,
+],
+    [
+    496,
+    6,
+],
+    [
+    489,
+    4,
+],
+    [
+    498,
+    4,
+],
+    [
+    524,
+    1,
+],
+]
+
+[fine]
+model = "8b05fb3339476358e13452c5f982833e"
+size = [
+    22,
+    26,
+    24,
+]
+detail = 4

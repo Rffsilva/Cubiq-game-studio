@@ -1,0 +1,30 @@
+format = 1
+model = "5cf210d979f4a38bf87f1719a3b162c7"
+size = [
+    2,
+    7,
+    2,
+]
+solid = 6
+description = "part of the model skeleton_grunt"
+source = "part of assets/clay/skeleton_grunt.clay"
+created = "2026-12-23T18:04:46Z"
+materials = [
+    [
+    516,
+    4,
+],
+    [
+    517,
+    2,
+],
+]
+
+[fine]
+model = "b0bee48f53a641e51796c1709fa349c0"
+size = [
+    6,
+    25,
+    6,
+]
+detail = 4

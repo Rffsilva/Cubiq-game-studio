@@ -1,0 +1,42 @@
+format = 1
+model = "ceab2fa4fc21f57b5dd8f1a04fbc9d37"
+size = [
+    16,
+    3,
+    3,
+]
+solid = 33
+description = "part of the model dragonkin_ilvane_frostbrand"
+source = "part of assets/clay/dragonkin_ilvane_frostbrand.clay"
+created = "2026-12-23T18:14:00Z"
+materials = [
+    [
+    685,
+    16,
+],
+    [
+    650,
+    10,
+],
+    [
+    649,
+    4,
+],
+    [
+    586,
+    2,
+],
+    [
+    651,
+    1,
+],
+]
+
+[fine]
+model = "9d32b3809824f2da9cd678f32ac76a9a"
+size = [
+    63,
+    12,
+    12,
+]
+detail = 4

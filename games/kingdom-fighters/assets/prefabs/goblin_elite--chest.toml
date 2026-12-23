@@ -1,0 +1,50 @@
+format = 1
+model = "3f663634dd2c302973dfacf651217741"
+size = [
+    7,
+    9,
+    12,
+]
+solid = 248
+description = "part of the model goblin_elite"
+source = "part of assets/clay/goblin_elite.clay"
+created = "2026-12-23T18:04:03Z"
+materials = [
+    [
+    494,
+    164,
+],
+    [
+    496,
+    53,
+],
+    [
+    489,
+    15,
+],
+    [
+    498,
+    7,
+],
+    [
+    495,
+    5,
+],
+    [
+    488,
+    2,
+],
+    [
+    503,
+    2,
+],
+]
+
+[fine]
+model = "8ff3ea7275d7faaff91159db4f4c2a08"
+size = [
+    27,
+    36,
+    46,
+]
+detail = 4

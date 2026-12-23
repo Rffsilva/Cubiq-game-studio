@@ -1,0 +1,30 @@
+format = 1
+model = "5a20c0a79145afb4ccd3db5b37e0b2fd"
+size = [
+    3,
+    6,
+    3,
+]
+solid = 16
+description = "part of the model skeleton_sister_mourn"
+source = "part of assets/clay/skeleton_sister_mourn.clay"
+created = "2026-12-23T18:04:56Z"
+materials = [
+    [
+    532,
+    11,
+],
+    [
+    523,
+    5,
+],
+]
+
+[fine]
+model = "e1d3d67e798c4ee28ab3b673cfaec31d"
+size = [
+    10,
+    24,
+    10,
+]
+detail = 4

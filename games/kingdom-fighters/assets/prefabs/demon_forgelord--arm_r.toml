@@ -1,0 +1,38 @@
+format = 1
+model = "3f9774ec0fe6783474d603b21b31cb91"
+size = [
+    8,
+    15,
+    8,
+]
+solid = 437
+description = "part of the model demon_forgelord"
+source = "part of assets/clay/demon_forgelord.clay"
+created = "2026-12-23T18:11:45Z"
+materials = [
+    [
+    625,
+    224,
+],
+    [
+    630,
+    133,
+],
+    [
+    629,
+    46,
+],
+    [
+    628,
+    34,
+],
+]
+
+[fine]
+model = "f8b24c68cf6c5284c27cf4265025a288"
+size = [
+    32,
+    58,
+    30,
+]
+detail = 4

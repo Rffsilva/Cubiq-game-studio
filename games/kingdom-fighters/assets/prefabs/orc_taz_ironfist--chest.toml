@@ -1,0 +1,50 @@
+format = 1
+model = "685e070dfb095e0050e1dd325084005a"
+size = [
+    9,
+    13,
+    18,
+]
+solid = 677
+description = "part of the model orc_taz_ironfist"
+source = "part of assets/clay/orc_taz_ironfist.clay"
+created = "2026-12-23T18:05:48Z"
+materials = [
+    [
+    549,
+    562,
+],
+    [
+    498,
+    47,
+],
+    [
+    550,
+    35,
+],
+    [
+    510,
+    20,
+],
+    [
+    521,
+    8,
+],
+    [
+    513,
+    4,
+],
+    [
+    564,
+    1,
+],
+]
+
+[fine]
+model = "b721a0b29b84a02575356bc8aa948fde"
+size = [
+    35,
+    52,
+    70,
+]
+detail = 4

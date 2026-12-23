@@ -1,0 +1,38 @@
+format = 1
+model = "822f25adbc707ca62fc8bdda4dd32fee"
+size = [
+    6,
+    7,
+    7,
+]
+solid = 64
+description = "part of the model demon_grunt"
+source = "part of assets/clay/demon_grunt.clay"
+created = "2026-12-23T18:11:04Z"
+materials = [
+    [
+    626,
+    45,
+],
+    [
+    625,
+    10,
+],
+    [
+    600,
+    7,
+],
+    [
+    640,
+    2,
+],
+]
+
+[fine]
+model = "a49e8e93779bf15ad95993f0c0d2468f"
+size = [
+    21,
+    27,
+    26,
+]
+detail = 4

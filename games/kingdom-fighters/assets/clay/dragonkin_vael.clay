@@ -1,0 +1,96 @@
+model dragonkin_vael "Glacial Vael: a white drake frozen into the mountain"
+style plain shade=0 light=0 grain=0 edges=0 facets=0
+output voxels
+color bone #e6dcb9 rough=0.75
+color bone_d #af9b6e rough=0.75
+color frost #4b82af rough=0.75
+color frost_d #2d5078 rough=0.75
+color frost_l #91c3e6 rough=0.75
+color ice_l #aadcfa rough=0.75
+color icefire #78d7ff rough=0.5 glow=1
+color snow #f0f5fa rough=0.75
+
+def spike x=0 y=0 z=0 dx=0 dy=0.2 dz=0 r=0.04 c=bone n=5
+  tube x,y,z x+dx,y+dy,z+dz r=r,0.004 sides=n color=c
+end
+def shard x=0 y=0 z=0 dx=0 dy=0.3 dz=0 r=0.05 c=ice
+  tube x,y,z x+dx*0.6,y+dy*0.6,z+dz*0.6 x+dx,y+dy,z+dz r=r*0.75,r,0.004 sides=5 straight color=c
+end
+def rocky x=0 y=0 z=0 s=0.3 t=0.25 w=0.3 a=0 c=rock
+  ball at=x,y,z size=s,t,w sides=6 turn=a,a*0.7,a*1.7 color=c
+end
+def cap x=0 y=0 z=0 r=0.1 h=0.08 c=fungus c2=fungus_l
+  cyl r=r*0.35,r*0.3 height=h*1.1 base at=x,y-h*0.6,z color=c2
+  ball at=x,y+h*0.45,z size=r*2,h*1.2,r*2 color=c
+end
+def ringof n=8 r=0.15 h=0.2 y=0 k=0.03 lean=0.05 c=bone odd=0
+  for q 0..n-1
+    let g = h*(1-odd*(q%2))
+    tube r*cos(q*360/n),y,r*sin(q*360/n) (r+lean)*cos(q*360/n),y+g,(r+lean)*sin(q*360/n) r=k,0.004 sides=5 color=c
+  end
+end
+
+part hips at=0,2.204,0  scale=2.688
+  ball at=0,0.0,0 size=0.42,0.36,0.6248 color=frost
+  ball at=0,0,0 size=0.6,0.42,0.7 color=frost_d
+  tube 0.28*cos(i*36),0.05,0.32*sin(i*36) 0.33*cos(i*36),-0.22-0.14*(i%2),0.38*sin(i*36) r=0.07,0.004 sides=5 copies=10 color=ice_l
+part chest on hips at=0,0.1,0 
+  ball at=0.03,0.16,0 size=0.5612,0.52,0.71 color=frost
+  ball at=0.0,0.37,0 size=0.46,0.36,0.9372 color=frost
+  paint ball at=0.3172,0.12,0 size=0.3,0.8,0.45439999999999997 color=snow
+  box at=0.3045-0.006*(i-1.5)*(i-1.5),0.02+0.1*i,0 size=0.03,0.02,0.3692-0.02*abs(i-1.5) copies=4 color=bone_d
+  ball at=0.03,0.22,0 size=0.64,0.64,0.8 sides=6 color=frost_l
+  hull 0.36,0.36,0.16 0.36,0.36,-0.16 0.42,0.16,0.1 0.42,0.16,-0.1 0.34,-0.02,0 0.2,0.2,0 color=snow
+  use rocky x=-0.02 y=0.5 z=0.47712 s=0.6 t=0.5 w=0.56 a=20 c=ice_l pair
+  use rocky x=0.1 y=0.4 z=0.568 s=0.4 t=0.34 w=0.36 a=60 c=snow pair
+  use shard x=0.1-0.16*i y=0.62 z=0.490752 dx=0.08-0.12*i dy=0.56-0.1*abs(i-1) dz=0.2 r=0.11 c=snow copies=3 pair
+  use shard x=-0.24 y=0.46-0.2*i z=0.0 dx=-0.34 dy=0.4 dz=0 r=0.12 c=ice_l copies=3
+  use shard x=-0.24 y=0.4-0.2*i z=0.2 dx=-0.24 dy=0.3 dz=0.14 r=0.09 c=snow copies=2 pair
+  tube -0.2,0.3,0.12*(i-2) -0.3,-0.35-0.12*(i%2),0.15*(i-2) r=0.08,0.004 sides=5 copies=5 color=ice_l
+part head on chest at=0.06,0.48,0 scale=1.05
+  tube -0.05-0.0,-0.08-0,0 -0.02-0.0,-0.0,0 0.02,0.08,0 r=0.15,0.125,0.115 color=frost
+  ball at=0.03,0.13,0 size=0.29,0.25,0.26 color=frost
+  tube 0.08,0.1,0 0.247,0.075,0 0.323,0.07,0 r=0.11,0.085x0.07,0.07x0.05 color=frost
+  tube 0.06,0.03,0 0.266,0.01,0 r=0.085x0.05,0.06x0.035 color=snow
+  tube 0.05,0.2,0.085 0.14,0.2,0.09 0.2,0.15,0.05 r=0.035,0.035,0.012 pair color=frost_d
+  ball at=0.135,0.155,0.1 size=0.075,0.055,0.05 pair color=icefire
+  ball at=0.34199999999999997,0.1,0.035 size=0.05,0.04,0.035 pair color=frost_d
+  tube 0.285-0.07*i,0.045,0.062+0.01*i 0.285-0.07*i,-0.01,0.066+0.01*i r=0.016,0.003 sides=4 copies=3 pair color=bone
+  ball at=-0.0,0.17,0 size=0.35,0.26,0.33 sides=6 color=snow
+  use shard x=0.12-0.07*abs(i-2)*0.8 y=0.24 z=0.085*(i-2) dx=0.0-0.03*abs(i-2) dy=0.52-0.1*abs(i-2) dz=0.09*(i-2) r=0.055 c=ice_l copies=5
+  tube -0.05,0.12,0.13 -0.02,0.04,0.3 0.12,0.12,0.4 0.24,0.26,0.38 r=0.07,0.065,0.05,0.004 sides=5 pair color=snow
+  tube 0.16,-0.0,0.045*(i-1.5) 0.18,-0.2-0.06*(i%2),0.05*(i-1.5) r=0.035,0.004 sides=5 copies=4 color=ice_l
+part arm on chest at=0,0.4,0.4544 pair 
+  ball at=0,0,0.01 size=0.25,0.26,0.24 color=frost
+  tube 0,0,0.02 0.0,-0.3,0.05 r=0.1,0.082 color=frost
+part elbow on arm at=0,-0.3,0.05 
+  tube 0,0.01,0 0.01,-0.12,0 0.03,-0.28,0 r=0.08,0.1,0.075 color=frost
+  hull -0.06,0.02,0.02 -0.06,0.02,-0.02 -0.06,-0.16,0 -0.2,0.06,0 color=ice_l
+  ball at=0.015,-0.16,0 size=0.32,0.34,0.32 sides=6 color=ice_l
+  use shard x=-0.06 y=-0.1 z=0.02 dx=-0.24 dy=0.16 dz=0.04 r=0.06 c=snow
+part hand on elbow at=0.03,-0.28,0 
+  ball at=0.0,-0.06,0 size=0.17,0.16,0.14 color=frost_d
+  tube 0.06-0.055*i,-0.1,0.01 0.075-0.055*i,-0.17,0 0.06-0.055*i,-0.225,-0.03 r=0.033,0.03,0.004 copies=3 color=bone
+  tube 0.05,-0.03,-0.04 0.11,-0.09,-0.06 r=0.034,0.008 color=bone
+part leg on hips at=0,-0.03,0.2272 pair 
+  tube 0,0.03,0 0.05,-0.14,0.02 0.09,-0.32,0.02 r=0.155,0.145,0.1 color=frost
+part knee on leg at=0.09,-0.32,0.02 
+  tube 0,0.01,0 -0.05,-0.13,0 -0.13,-0.3,0 r=0.1,0.09,0.068 color=frost_d
+  ball at=0.0,-0.08,0 size=0.3,0.34,0.3 sides=6 color=frost_l
+part foot on knee at=-0.13,-0.3,0 
+  tube 0,0,0 0.08,-0.1,0 r=0.068,0.08 color=frost_d
+  tube 0.05,-0.12,0 0.24,-0.13,0.085*(i-1) r=0.065,0.045 copies=3 color=frost
+  tube 0.24,-0.125,0.085*(i-1) 0.34,-0.15,0.1*(i-1) r=0.038,0.004 copies=3 color=bone
+part tail on hips at=-0.14,0,0 
+  tube 0.1,0.02,0 -0.18,-0.1,0 -0.4,-0.3,0 r=0.17,0.13,0.095 color=frost
+part tail2 on tail at=-0.4,-0.3,0 
+  tube 0.02,0.01,0 -0.2,-0.13,0 -0.45,-0.16,0 -0.72,-0.06,0 r=0.095,0.07,0.045,0.006 color=frost
+  use shard x=-0.62 y=-0.06 z=0 dx=-0.24*cos((i-1)*50) dy=0.24 dz=0.24*sin((i-1)*50) r=0.07 c=snow copies=3
+part weapon on hand_r at=0.01,-0.075,0 
+  tube -0.55,0,0 0.85,0,0 r=0.034 color=frost_d
+  ring r=0.04 thick=0.022 at=-0.4+0.32*i,0,0 aim=1,0,0 copies=4 color=snow
+  use shard x=0.85 y=0.0 z=0 dx=0.9 dy=0.0 dz=0 r=0.12 c=snow
+  use shard x=0.85 y=0.02 z=0 dx=0.66 dy=0.3 dz=0.06 r=0.1 c=ice_l
+  use shard x=0.85 y=-0.02 z=0 dx=0.62 dy=-0.28 dz=-0.06 r=0.1 c=ice_l
+  use shard x=0.85 y=0 z=0 dx=0.44 dy=0.04 dz=0.32 r=0.08 c=icefire pair
+  use rocky x=0.86 y=0 z=0 s=0.26 t=0.26 w=0.26 a=20 c=frost_l

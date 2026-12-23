@@ -1,0 +1,30 @@
+format = 1
+model = "68dcec5f999f273084350e9585ffa775"
+size = [
+    6,
+    12,
+    6,
+]
+solid = 196
+description = "part of the model troll_grunt_bog"
+source = "part of assets/clay/troll_grunt_bog.clay"
+created = "2026-12-23T18:08:14Z"
+materials = [
+    [
+    580,
+    190,
+],
+    [
+    581,
+    6,
+],
+]
+
+[fine]
+model = "eafdac40284b818070cce84b650e7aab"
+size = [
+    24,
+    46,
+    24,
+]
+detail = 4

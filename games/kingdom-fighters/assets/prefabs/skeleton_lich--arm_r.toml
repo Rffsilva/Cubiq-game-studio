@@ -1,0 +1,38 @@
+format = 1
+model = "e295a40650a56b723a3348dead484aa8"
+size = [
+    5,
+    14,
+    6,
+]
+solid = 56
+description = "part of the model skeleton_lich"
+source = "part of assets/clay/skeleton_lich.clay"
+created = "2026-12-23T18:05:03Z"
+materials = [
+    [
+    525,
+    24,
+],
+    [
+    526,
+    19,
+],
+    [
+    516,
+    11,
+],
+    [
+    517,
+    2,
+],
+]
+
+[fine]
+model = "8907efd4528ffd806d0172d4514d8742"
+size = [
+    20,
+    55,
+    22,
+]
+detail = 4

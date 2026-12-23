@@ -1,0 +1,81 @@
+
+[[parts]]
+name = "mount"
+model = "offering_cart--mount"
+pivot = [0.0, 0.335999995470047, 0.0]
+offset = [0.1796875, 0.281187504529953, 0.0]
+
+[[parts]]
+name = "wheelf_r"
+model = "offering_cart--wheelf_r"
+parent = "mount"
+pivot = [0.2880000174045563, -0.09600000083446503, 0.36800000071525574]
+offset = [-0.006750017404556274, -0.00562499463558197, -0.0008125007152557373]
+
+[[parts]]
+name = "wheelf_l"
+model = "offering_cart--wheelf_l"
+parent = "mount"
+pivot = [0.2880000174045563, -0.09600000083446503, -0.36800000071525574]
+offset = [-0.006750017404556274, -0.00562499463558197, 0.0008125007152557373]
+
+[[parts]]
+name = "wheelb_r"
+model = "offering_cart--wheelb_r"
+parent = "mount"
+pivot = [-0.2880000174045563, -0.09600000083446503, 0.36800000071525574]
+offset = [0.006750017404556274, -0.00562499463558197, -0.0008125007152557373]
+
+[[parts]]
+name = "wheelb_l"
+model = "offering_cart--wheelb_l"
+parent = "mount"
+pivot = [-0.2880000174045563, -0.09600000083446503, -0.36800000071525574]
+offset = [0.006750017404556274, -0.00562499463558197, 0.0008125007152557373]
+
+[clips.hurt]
+length = 0.3
+looping = false
+[clips.hurt.tracks]
+mount=[{t=0,ease="linear"},{t=0.033,rot=[-5.1,0,0],pos=[0,0.021,0],ease="linear"},{t=0.067,rot=[-6,0,0],pos=[0,0.024,0],ease="linear"},{t=0.167,rot=[3,0,0],ease="linear"},{t=0.3,ease="linear"}]
+
+[clips.idle]
+length = 1.0
+looping = true
+events = [{t = 0.0, name = "b1_fc523b018d78"}]
+
+[clips.ko]
+length = 0.6
+looping = false
+[clips.ko.tracks]
+mount=[{t=0,ease="linear"},{t=0.067,rot=[-5,0,0],pos=[0,0.053,0],ease="linear"},{t=0.133,rot=[-6,0,0],pos=[0,0.064,0],ease="linear"},{t=0.2,rot=[-5.1,0,0],pos=[0,0.054,0],ease="linear"},{t=0.3,rot=[1.9,0,0],pos=[0,-0.022,0],ease="linear"},{t=0.4,rot=[16,0,0],pos=[0,-0.176,0],ease="linear"},{t=0.467,rot=[16,0,0],pos=[0,-0.154,0],ease="linear"},{t=0.6,rot=[16,0,0],pos=[0,-0.176,0],ease="linear"}]
+wheelb_l=[{t=0,ease="linear"},{t=0.2,rot=[-0.5,0,0],ease="linear"},{t=0.3,rot=[-6.1,0,0],ease="linear"},{t=0.4,rot=[-18.1,0,0],ease="linear"},{t=0.433,rot=[-20,0,0],ease="linear"},{t=0.6,rot=[-20,0,0],ease="linear"}]
+wheelb_r=[{t=0,ease="linear"},{t=0.2,rot=[0.5,0,0],ease="linear"},{t=0.3,rot=[6.1,0,0],ease="linear"},{t=0.4,rot=[18.1,0,0],ease="linear"},{t=0.433,rot=[20,0,0],ease="linear"},{t=0.6,rot=[20,0,0],ease="linear"}]
+wheelf_l=[{t=0,ease="linear"},{t=0.2,rot=[0.9,0,0],ease="linear"},{t=0.3,rot=[12.2,0,0],ease="linear"},{t=0.4,rot=[36.3,0,0],ease="linear"},{t=0.433,rot=[40,0,0],ease="linear"},{t=0.6,rot=[40,0,0],ease="linear"}]
+wheelf_r=[{t=0,ease="linear"},{t=0.2,rot=[-0.9,0,0],ease="linear"},{t=0.3,rot=[-12.2,0,0],ease="linear"},{t=0.4,rot=[-36.3,0,0],ease="linear"},{t=0.433,rot=[-40,0,0],ease="linear"},{t=0.6,rot=[-40,0,0],ease="linear"}]
+
+[clips.run]
+length = 1.0
+looping = true
+speed = 1.51
+[clips.run.tracks]
+mount=[{t=0}]
+wheelb_l=[{t=0,ease="linear"},{t=0.5,rot=[0,0,-180],ease="linear"}]
+wheelb_r=[{t=0,ease="linear"},{t=0.5,rot=[0,0,-180],ease="linear"}]
+wheelf_l=[{t=0,ease="linear"},{t=0.5,rot=[0,0,-180],ease="linear"}]
+wheelf_r=[{t=0,ease="linear"},{t=0.5,rot=[0,0,-180],ease="linear"}]
+
+[clips.stun]
+length = 1.0
+looping = true
+
+[clips.walk]
+length = 1.0
+looping = true
+speed = 1.51
+[clips.walk.tracks]
+mount=[{t=0}]
+wheelb_l=[{t=0,ease="linear"},{t=0.5,rot=[0,0,-180],ease="linear"}]
+wheelb_r=[{t=0,ease="linear"},{t=0.5,rot=[0,0,-180],ease="linear"}]
+wheelf_l=[{t=0,ease="linear"},{t=0.5,rot=[0,0,-180],ease="linear"}]
+wheelf_r=[{t=0,ease="linear"},{t=0.5,rot=[0,0,-180],ease="linear"}]

@@ -1,0 +1,46 @@
+format = 1
+model = "b2d3ba7266d7c344bc7387a9650fbdef"
+size = [
+    25,
+    52,
+    26,
+]
+solid = 7326
+description = "part of the model skeleton_morwen"
+source = "part of assets/clay/skeleton_morwen.clay"
+created = "2026-12-23T18:05:18Z"
+materials = [
+    [
+    528,
+    4127,
+],
+    [
+    531,
+    2420,
+],
+    [
+    527,
+    489,
+],
+    [
+    573,
+    204,
+],
+    [
+    520,
+    72,
+],
+    [
+    568,
+    14,
+],
+]
+
+[fine]
+model = "d8d6a024285674906bad6b9d6e3ebaf9"
+size = [
+    50,
+    103,
+    51,
+]
+detail = 2

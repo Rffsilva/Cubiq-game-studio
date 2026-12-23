@@ -1,0 +1,60 @@
+model skeleton_grunt_bow
+style plain shade=0 light=0 edges=0 grain=0
+output voxels
+color bone #e8dfc4 rough=0.75
+color bone2 #bfb08a rough=0.75
+color dark #17161b rough=0.75
+color cream #ddd2ae rough=0.75
+color cream2 #a89c78 rough=0.75
+color grey2 #5a5652 rough=0.75
+color slate #50666c rough=0.75
+color slate2 #34464c rough=0.75
+color ghost #7fe6ff glow=1 rough=0.5
+part hips at=0,0.68,0 scale=0.8500
+  hull -.07,.06,-.14 -.07,.06,.14 .07,.05,-.15 .07,.05,.15 0,-.10,-.05 0,-.10,.05 color=bone
+  tube 0,0,0 -.02,.20,0 r=.045 sides=6 color=bone2
+  plate -0.100,.04 0.100,.04 0.084,-0.220 0,-0.280 -0.084,-0.220 plane=front thick=.03 at=0.11,0,0 color=grey2
+  plate -0.100,.04 0.100,.04 0.084,-0.220 0,-0.280 -0.084,-0.220 plane=front thick=.03 at=-0.11,0,0 color=grey2
+part chest on hips at=0,0.17,0
+  ball at=-.01,.19,0 size=.20,.30,.26 sides=7 color=dark
+  ring at=.0,.09+.075*i,0 r=.128-.006*i thick=.036 turn=10,0,0 copies=4 color=bone
+  box at=.125,.21,0 size=.04,.26,.05 color=bone
+  tube -.10,0,0 -.12,.20,0 -.05,.40,0 r=.035 sides=5 color=bone2
+  tube 0,.34,-.23 .04,.35,0 0,.34,.23 r=.032 sides=5 color=bone
+  cyl -.05,.36,0 0.000,0.520,0.000 r=.035 sides=6 color=bone2
+  hull -.12,.36,-.16 .13,.30,-.17 -.12,.42,-.08 .13,.36,-.08 .13,.02,.10 .13,.06,.15 -.12,.02,.10 -.12,.06,.15 color=slate2
+  cyl -0.200,0.050,-0.120 -0.220,0.420,0.140 r=.06,.07 sides=6 color=slate2
+  cyl -0.220,0.400,0.120 -0.230,0.540,0.220 r=.05 sides=5 color=cream2
+part head on chest at=0.03,0.42,0
+  ball at=-0.010,0.220,0.000 size=0.360,0.340,0.330 sides=9 color=bone
+  box at=0.100,0.060,0.000 size=0.170,0.120,0.200 top=1,1.15 round=.015 color=bone
+  ball at=0.145,0.200,0.075 size=0.090,0.120,0.115 sides=7 pair color=dark
+  ball at=0.175,0.195,0.075 size=0.045,0.055,0.055 sides=6 pair color=ghost
+  box at=0.175,0.125,0.000 size=.03,0.050,0.045 color=dark
+  box at=0.185,0.055,-0.075 size=.02,0.070,.012 copies=5 step=0,0,0.0375 color=dark
+  cyl at=-0.015,0.323,0.000 r=0.205,0.184 height=0.086 sides=8 color=slate
+  cyl at=-0.015,0.409,0.000 r=0.184,0.072 height=0.086 sides=8 color=slate
+part arm on chest at=0,0.33,0.245 pair
+  ball size=.11 sides=6 color=bone
+  tube 0,0,0 0,-0.3,0 r=.034,.03 sides=6 color=bone
+part elbow on arm at=0,-0.3,0
+  ball size=.085 sides=6 color=bone2
+  tube 0,0,0 0,-0.3,0 r=.03,.028 sides=6 color=bone
+part hand on elbow at=0,-0.3,0
+  box at=.01,-.06,0 size=.12,.12,.10 round=.02 color=bone
+part leg on hips at=0,-0.02,0.11 pair
+  ball size=.12 sides=6 color=bone2
+  tube 0,0,0 0,-0.38,0 r=.042,.034 sides=6 color=bone
+part knee on leg at=0,-0.38,0
+  ball size=.10 sides=6 color=bone2
+  tube 0,0,0 0,-0.35,0 r=.036,.03 sides=6 color=bone
+part foot on knee at=0,-0.35,0
+  hull -.06,-.07,-.04 -.06,-.07,.04 -.04,.04,-.035 -.04,.04,.035 .17,-.07,-.065 .17,-.07,.065 .10,-.01,-.04 .10,-.01,.04 color=bone
+to hand_l
+  tube -0.460,0.060,0.000 -0.253,-0.110,0.000 0.000,-0.080,0.000 0.253,-0.110,0.000 0.460,0.060,0.000 r=0.017,0.028,0.031,0.028,0.017 sides=6 color=bone
+  cyl -0.460,0.060,0.000 0.460,0.060,0.000 r=.009 sides=4 color=cream
+  cyl -0.070,-0.070,0.000 0.070,-0.070,0.000 r=0.042 sides=6 color=slate2
+to hand_l
+  cyl 0.460,0.040,0.000 0.540,0.140,0.000 r=0.03,0.004 sides=5 color=bone
+to hand_l
+  cyl -0.460,0.040,0.000 -0.540,0.140,0.000 r=0.03,0.004 sides=5 color=bone

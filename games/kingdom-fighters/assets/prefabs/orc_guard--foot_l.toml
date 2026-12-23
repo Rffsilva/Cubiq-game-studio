@@ -1,0 +1,30 @@
+format = 1
+model = "4c2fd17201521a45cb248b13bcc1b261"
+size = [
+    5,
+    3,
+    4,
+]
+solid = 28
+description = "part of the model orc_guard"
+source = "part of assets/clay/orc_guard.clay"
+created = "2026-12-23T18:06:16Z"
+materials = [
+    [
+    498,
+    27,
+],
+    [
+    497,
+    1,
+],
+]
+
+[fine]
+model = "a68058f06e2f85d30a272b349631d2b3"
+size = [
+    20,
+    9,
+    14,
+]
+detail = 4

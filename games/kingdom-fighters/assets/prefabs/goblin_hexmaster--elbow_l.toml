@@ -1,0 +1,30 @@
+format = 1
+model = "70c23032abc5885cf823ce38c7686c69"
+size = [
+    3,
+    4,
+    4,
+]
+solid = 13
+description = "part of the model goblin_hexmaster"
+source = "part of assets/clay/goblin_hexmaster.clay"
+created = "2026-12-23T18:04:15Z"
+materials = [
+    [
+    525,
+    10,
+],
+    [
+    489,
+    3,
+],
+]
+
+[fine]
+model = "c8526551f5490ff041a122cb8d79506f"
+size = [
+    12,
+    13,
+    13,
+]
+detail = 4

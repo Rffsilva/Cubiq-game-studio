@@ -1,0 +1,368 @@
+{
+ "description": "Ana asks Ben along by the party menu, Ben says yes, both go down together",
+ "world": "kingdom",
+ "bots": [
+  "ana",
+  "ben"
+ ],
+ "steps": [
+  {
+   "ticks": 60
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "m1"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "t1"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "go"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "go"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "go"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "go"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "go"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "key_clear"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "key_A"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "key_N"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "key_A"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "go"
+    }
+   ]
+  },
+  {
+   "ticks": 30
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ben",
+     "click": "m1"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ben",
+     "click": "t2"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ben",
+     "click": "go"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ben",
+     "click": "go"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ben",
+     "click": "go"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ben",
+     "click": "go"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ben",
+     "click": "go"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ben",
+     "click": "key_clear"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ben",
+     "click": "key_B"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ben",
+     "click": "key_E"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ben",
+     "click": "key_N"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ben",
+     "click": "go"
+    }
+   ]
+  },
+  {
+   "ticks": 30
+  },
+  {
+   "ticks": 8,
+   "inputs": [
+    {
+     "bot": "ana",
+     "act": "menu"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "m_party"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "r2x"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ben",
+     "click": "a_b1"
+    }
+   ]
+  },
+  {
+   "ticks": 8,
+   "inputs": [
+    {
+     "bot": "ana",
+     "act": "menu"
+    }
+   ]
+  },
+  {
+   "ticks": 8,
+   "inputs": [
+    {
+     "bot": "ana",
+     "act": "menu"
+    }
+   ]
+  },
+  {
+   "ticks": 10,
+   "inputs": [
+    {
+     "bot": "ana",
+     "cheat": {
+      "teleport": [
+       24.4,
+       0.1,
+       29.4
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 3,
+   "inputs": [
+    {
+     "bot": "ana",
+     "controls": {
+      "use": true
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 8,
+   "inputs": [
+    {
+     "bot": "ana",
+     "controls": {
+      "use": false
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "k1"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "k1"
+    }
+   ]
+  },
+  {
+   "ticks": 150
+  }
+ ],
+ "expect": [
+  {
+   "expect": "no_errors"
+  },
+  {
+   "expect": "event",
+   "event": "ui_click",
+   "trigger": "a_b1",
+   "bot": "ben"
+  },
+  {
+   "expect": "hud",
+   "bot": "ana",
+   "contains": "Champions"
+  },
+  {
+   "expect": "hud",
+   "bot": "ben",
+   "contains": "Champions"
+  }
+ ]
+}

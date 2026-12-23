@@ -1,0 +1,36 @@
+
+[[parts]]
+name = "h"
+model = "fx_dot"
+pivot = [0.0, -9.0, 0.0]
+offset = [0.0, 0.0, 0.0]
+
+[[parts]]
+name = "p0"
+model = "fx_dot"
+parent = "h"
+pivot = [0.0, 9.0, 0.0]
+offset = [0.5234, 0.0, 0.5156]
+
+[[parts]]
+name = "p1"
+model = "fx_dot"
+parent = "h"
+pivot = [0.0, 9.0, 0.0]
+offset = [0.5234, 0.0, 0.5156]
+
+[[parts]]
+name = "p2"
+model = "fx_dot"
+parent = "h"
+pivot = [0.0, 9.0, 0.0]
+offset = [0.5234, 0.0, 0.5156]
+
+[clips.loop]
+length = 0.36
+looping = true
+[clips.loop.tracks]
+h=[{t=0,ease="linear"},{t=0.12,rot=[0,120,0],ease="linear"},{t=0.24,rot=[0,240,0],ease="linear"},{t=0.36,rot=[0,360,0],ease="linear"}]
+p0=[{t=0,pos=[0,0.32,0]}]
+p1=[{t=0,rot=[0,120,0],pos=[0,0.42,0]}]
+p2=[{t=0,rot=[0,240,0],pos=[0,0.52,0]}]

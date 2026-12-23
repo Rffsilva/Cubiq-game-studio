@@ -1,0 +1,66 @@
+model skeleton_sister_mourn
+style plain shade=0 light=0 edges=0 grain=0
+output voxels
+color hide3 #3a2214 rough=0.75
+color gold #dca832 rough=0.75
+color brass #c08a3a rough=0.75
+color bone2 #bfb08a rough=0.75
+color dark #17161b rough=0.75
+color cream #ddd2ae rough=0.75
+color white #f2f0ea rough=0.75
+color grey #8c8884 rough=0.75
+color grey2 #5a5652 rough=0.75
+color hex #b26bff glow=1 rough=0.5
+part hips at=0,0.8,0 scale=1.0000
+  hull -.07,.06,-.14 -.07,.06,.14 .07,.05,-.15 .07,.05,.15 0,-.10,-.05 0,-.10,.05 color=cream
+  tube 0,0,0 -.02,.20,0 r=.045 sides=6 color=bone2
+  cyl 0,0.1,0 0,-0.62,0 r=0.18,0.38 sides=9 color=grey
+  cyl 0,-0.550,0 0,-0.625,0 r=0.374,0.388 sides=9 color=white
+  cyl 0.22,-0.12,-0.12 0.24,-0.04,-0.12 r=.055,.02 sides=7 color=brass
+  cyl 0.24,-0.25,0.00 0.26,-0.17,0.00 r=.055,.02 sides=7 color=brass
+  cyl 0.26,-0.38,0.12 0.28,-0.30,0.12 r=.055,.02 sides=7 color=brass
+part chest on hips at=0,0.17,0
+  ball at=-.01,.19,0 size=.20,.30,.26 sides=7 color=dark
+  ring at=.0,.09+.075*i,0 r=.128-.006*i thick=.036 turn=10,0,0 copies=4 color=cream
+  box at=.125,.21,0 size=.04,.26,.05 color=cream
+  tube -.10,0,0 -.12,.20,0 -.05,.40,0 r=.035 sides=5 color=bone2
+  tube 0,.34,-.23 .04,.35,0 0,.34,.23 r=.032 sides=5 color=cream
+  cyl -.05,.36,0 0.000,0.520,0.000 r=.035 sides=6 color=bone2
+  cyl 0,-.02,0 0,.34,0 r=0.155,0.210 sides=8 color=grey
+  hull -.12,.28,-.27 -.12,.28,.27 .10,.28,-.27 .10,.28,.27 -.08,.40,-.18 -.08,.40,.18 .06,.39,-.18 .06,.39,.18 color=grey
+  cyl 0,.33,0 0,.40,0 r=.25,.14 sides=8 color=white
+part head on chest at=0.03,0.42,0
+  ball at=-0.010,0.220,0.000 size=0.360,0.340,0.330 sides=9 color=cream
+  box at=0.100,0.060,0.000 size=0.170,0.120,0.200 top=1,1.15 round=.015 color=cream
+  ball at=0.145,0.200,0.075 size=0.090,0.120,0.115 sides=7 pair color=dark
+  ball at=0.175,0.195,0.075 size=0.045,0.055,0.055 sides=6 pair color=hex
+  box at=0.175,0.125,0.000 size=.03,0.050,0.045 color=dark
+  box at=0.185,0.055,-0.075 size=.02,0.070,.012 copies=5 step=0,0,0.0375 color=dark
+  cyl -.02,.36,0 -.03,.46,0 r=.23,.12 sides=8 color=white
+  hull -.12,.42,-.18 -.12,.42,.18 -.22,.36,-.17 -.22,.36,.17 -.24,-.10,-.24 -.24,-.10,.24 -.16,-.10,-.22 -.16,-.10,.22 color=grey
+  ring r=.20 thick=.035,.05 at=-.02,.38,0 color=grey2
+part arm on chest at=0,0.33,0.245 pair
+  ball size=.11 sides=6 color=cream
+  tube 0,0,0 0,-0.3,0 r=.034,.03 sides=6 color=cream
+  cyl 0,.03,0 0,-0.300,0 r=.085,.065 sides=6 color=grey
+part elbow on arm at=0,-0.3,0
+  ball size=.085 sides=6 color=bone2
+  tube 0,0,0 0,-0.3,0 r=.03,.028 sides=6 color=cream
+  cyl 0,.0,0 0,-0.276,0 r=0.06,0.11 sides=6 color=grey
+part hand on elbow at=0,-0.3,0
+  box at=.01,-.06,0 size=.12,.12,.10 round=.02 color=cream
+part leg on hips at=0,-0.02,0.11 pair
+  ball size=.12 sides=6 color=bone2
+  tube 0,0,0 0,-0.38,0 r=.042,.034 sides=6 color=cream
+part knee on leg at=0,-0.38,0
+  ball size=.10 sides=6 color=bone2
+  tube 0,0,0 0,-0.35,0 r=.036,.03 sides=6 color=cream
+part foot on knee at=0,-0.35,0
+  hull -.06,-.07,-.04 -.06,-.07,.04 -.04,.04,-.035 -.04,.04,.035 .17,-.07,-.065 .17,-.07,.065 .10,-.01,-.04 .10,-.01,.04 color=cream
+to hand_r
+  cyl -0.500,-0.060,0.000 0.660,-0.060,0.000 r=0.026 sides=6 color=grey2
+  cyl -0.090,-0.060,0.000 0.090,-0.060,0.000 r=0.035 sides=6 color=hide3
+to hand_r
+  ring r=.13 thick=.03 at=.80,-.06,0 aim=right color=brass
+  cyl .74,-.06,0 .90,-.06,0 r=.07,.02 sides=7 color=gold
+  ball at=.72,-.06,0 size=.05 sides=5 color=hex

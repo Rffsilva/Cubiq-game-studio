@@ -1,0 +1,30 @@
+format = 1
+model = "3943743dc05b433402cb1d9343ba29c4"
+size = [
+    5,
+    9,
+    6,
+]
+solid = 90
+description = "part of the model orc_urzha"
+source = "part of assets/clay/orc_urzha.clay"
+created = "2026-12-23T18:06:04Z"
+materials = [
+    [
+    550,
+    86,
+],
+    [
+    545,
+    4,
+],
+]
+
+[fine]
+model = "90b585d0b800103d5d0b418231958622"
+size = [
+    18,
+    33,
+    24,
+]
+detail = 4

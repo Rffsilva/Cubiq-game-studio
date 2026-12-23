@@ -1,0 +1,50 @@
+format = 1
+model = "8faff12c80e6715866579a06b22c15a4"
+size = [
+    15,
+    14,
+    17,
+]
+solid = 980
+description = "part of the model goblin_gutrot"
+source = "part of assets/clay/goblin_gutrot.clay"
+created = "2026-12-23T18:04:29Z"
+materials = [
+    [
+    488,
+    501,
+],
+    [
+    498,
+    315,
+],
+    [
+    512,
+    66,
+],
+    [
+    521,
+    50,
+],
+    [
+    489,
+    27,
+],
+    [
+    509,
+    19,
+],
+    [
+    505,
+    2,
+],
+]
+
+[fine]
+model = "9fcaae2339ff947bb7976d182271cfa8"
+size = [
+    60,
+    55,
+    68,
+]
+detail = 4

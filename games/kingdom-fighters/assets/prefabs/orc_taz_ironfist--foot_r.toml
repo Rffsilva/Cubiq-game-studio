@@ -1,0 +1,30 @@
+format = 1
+model = "d06363d9c26968c420cf37dc22146bb3"
+size = [
+    5,
+    3,
+    4,
+]
+solid = 26
+description = "part of the model orc_taz_ironfist"
+source = "part of assets/clay/orc_taz_ironfist.clay"
+created = "2026-12-23T18:05:48Z"
+materials = [
+    [
+    498,
+    25,
+],
+    [
+    521,
+    1,
+],
+]
+
+[fine]
+model = "0e976dedf092c0f114461db4c2be5d29"
+size = [
+    20,
+    9,
+    14,
+]
+detail = 4

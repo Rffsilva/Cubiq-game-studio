@@ -1,0 +1,30 @@
+format = 1
+model = "455b002820e824f20362279437d7c1e5"
+size = [
+    18,
+    4,
+    2,
+]
+solid = 4
+description = "part of the model goblin_brindle_longshot"
+source = "part of assets/clay/goblin_brindle_longshot.clay"
+created = "2026-12-23T18:04:07Z"
+materials = [
+    [
+    512,
+    3,
+],
+    [
+    491,
+    1,
+],
+]
+
+[fine]
+model = "dc7d8a36c662432f870505e0e8008ce2"
+size = [
+    72,
+    14,
+    5,
+]
+detail = 4

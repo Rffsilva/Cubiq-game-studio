@@ -1,0 +1,34 @@
+format = 1
+model = "63b8d48328a2a0e2abcff0c0b7f00af4"
+size = [
+    75,
+    54,
+    76,
+]
+solid = 71200
+description = "part of the model demon_zulvahar"
+source = "part of assets/clay/demon_zulvahar.clay"
+created = "2026-12-23T18:12:42Z"
+materials = [
+    [
+    629,
+    61010,
+],
+    [
+    628,
+    9860,
+],
+    [
+    680,
+    330,
+],
+]
+
+[fine]
+model = "71e046915445ac5d020044c5ac48fce1"
+size = [
+    150,
+    108,
+    152,
+]
+detail = 2

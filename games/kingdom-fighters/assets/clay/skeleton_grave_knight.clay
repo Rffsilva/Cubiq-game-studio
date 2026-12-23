@@ -1,0 +1,91 @@
+model skeleton_grave_knight
+style plain shade=0 light=0 edges=0 grain=0
+output voxels
+color hide3 #3a2214 rough=0.75
+color iron #5a5f68 rough=0.75
+color iron2 #3c4048 rough=0.75
+color iron3 #262930 rough=0.75
+color edge #d5dbe2 rough=0.75
+color rust #8a5230 rough=0.75
+color black #1b1a20 rough=0.75
+color bone #e8dfc4 rough=0.75
+color bone2 #bfb08a rough=0.75
+color dark #17161b rough=0.75
+color hex #b26bff glow=1 rough=0.5
+part hips at=0,1.2,0 scale=1.5000
+  hull -.07,.06,-.14 -.07,.06,.14 .07,.05,-.15 .07,.05,.15 0,-.10,-.05 0,-.10,.05 color=bone
+  tube 0,0,0 -.02,.20,0 r=.045 sides=6 color=bone2
+  cyl 0,.10,0 0,-.16,0 r=.21,.27 sides=8 color=iron3
+  ring r=.215 thick=.05 at=0,.06,0 color=rust
+  plate -0.120,.04 0.120,.04 0.101,-0.460 0,-0.520 -0.101,-0.460 plane=front thick=.03 at=0.22,0,0 color=black
+  plate -0.120,.04 0.120,.04 0.101,-0.460 0,-0.520 -0.101,-0.460 plane=front thick=.03 at=-0.22,0,0 color=black
+part chest on hips at=0,0.17,0
+  ball at=-.01,.19,0 size=.20,.30,.26 sides=7 color=dark
+  ring at=.0,.09+.075*i,0 r=.128-.006*i thick=.036 turn=10,0,0 copies=4 color=bone
+  box at=.125,.21,0 size=.04,.26,.05 color=bone
+  tube -.10,0,0 -.12,.20,0 -.05,.40,0 r=.035 sides=5 color=bone2
+  tube 0,.34,-.23 .04,.35,0 0,.34,.23 r=.032 sides=5 color=bone
+  cyl -.05,.36,0 0.000,0.530,0.000 r=.035 sides=6 color=bone2
+  hull -.13,.0,-.12 -.13,.0,.12 .14,.0,-.12 .14,.0,.12 -.17,.24,-.20 -.17,.24,.20 .19,.22,-.18 .19,.22,.18 -.10,.38,-.15 -.10,.38,.15 .08,.36,-.15 .08,.36,.15 round=.015 color=iron3
+  box at=0.170,0.140,0 size=.05,0.238,.07 color=rust
+  box at=0.077,0.020,0.000 size=0.221,.06,0.301 round=.015 color=rust
+  hull -.22,.24,-.26 -.22,.24,.26 .22,.22,-.24 .22,.22,.24 -.14,.40,-.2 -.14,.40,.2 .12,.38,-.2 .12,.38,.2 color=iron2
+  box at=.215,.26,0 size=.03,.12,.12 turn=0,45,0 color=hex
+part head on chest at=0.03,0.43,0
+  cyl 0,.0,0 0,.34,0 r=.20,.23 sides=8 color=iron3
+  cyl 0,.34,0 -.01,.48,0 r=.23,.10 sides=8 color=iron3
+  ring r=.235 thick=.035,.05 at=0,.33,0 color=iron
+  box at=.21,.24,0 size=.05,.05,.26 color=hex
+  box at=.22,.18,0 size=.05,.30,.05 color=hex
+  box at=.215,.29,0 size=.05,.025,.34 color=iron
+  tube -.02,.44,0 -.04,.72,0 -.24,.80,0 -.42,.62,0 -.44,.34,0 r=.05,.075,.085,.07,.015 sides=6 color=black
+part arm on chest at=0,0.33,0.31 pair
+  ball size=.11 sides=6 color=bone
+  tube 0,0,0 0,-0.3,0 r=.034,.03 sides=6 color=bone
+  ball at=0,0.074,0.041 size=0.433,0.330,0.412 sides=7 color=iron3
+  cyl at=0,-0.008,0.041 r=0.231,0.219 height=0.066 sides=7 color=iron
+  cyl 0.000,0.165,0.083 0.000,0.325,0.155 r=0.04,0.005 sides=5 color=rust
+  cyl -0.103,0.144,0.049 -0.165,0.256,0.089 r=0.04,0.005 sides=5 color=rust
+  cyl 0.103,0.144,0.049 0.165,0.256,0.089 r=0.04,0.005 sides=5 color=rust
+part elbow on arm at=0,-0.3,0
+  ball size=.085 sides=6 color=bone2
+  tube 0,0,0 0,-0.3,0 r=.03,.028 sides=6 color=bone
+  cyl 0,-.04,0 0,-0.276,0 r=0.059,0.074 sides=6 color=iron2
+  cyl 0,-0.234,0 0,-0.276,0 r=0.079 sides=6 color=rust
+part hand on elbow at=0,-0.3,0
+  box at=.01,-.06,0 size=.12,.12,.10 round=.02 color=bone
+part leg on hips at=0,-0.02,0.14 pair
+  ball size=.12 sides=6 color=bone2
+  tube 0,0,0 0,-0.38,0 r=.042,.034 sides=6 color=bone
+  cyl 0,.02,0 0,-.36,0 r=.12,.085 sides=6 color=iron2
+part knee on leg at=0,-0.38,0
+  ball size=.10 sides=6 color=bone2
+  tube 0,0,0 0,-0.35,0 r=.036,.03 sides=6 color=bone
+  cyl 0,.0,0 0,-0.301,0 r=0.068,0.065 sides=6 color=iron3
+  ball at=0.034,.02,0 size=0.129 sides=6 color=iron
+part foot on knee at=0,-0.35,0
+  hull -.06,-.07,-.04 -.06,-.07,.04 -.04,.04,-.035 -.04,.04,.035 .17,-.07,-.065 .17,-.07,.065 .10,-.01,-.04 .10,-.01,.04 color=bone
+part shield on elbow_l at=0,-0.16,0.12
+  hull -.30,.46,0 .30,.46,0 -.34,-.50,0 .34,-.50,0 0,-.66,0 0,.54,0 -.28,.40,.07 .28,.40,.07 -.30,-.46,.07 .30,-.46,.07 0,-.1,.12 color=iron3
+  hull -.05,.46,.06 .05,.46,.06 -.05,-.56,.06 .05,-.56,.06 0,-.1,.145 color=iron
+  box at=0,.12,.10 size=.52,.10,.06 color=iron
+  hull -.09,.22,.10 .09,.22,.10 .0,.04,.10 .0,.22,.17 color=bone
+  ball at=-.04,.17,.14 size=.05 sides=5 color=hex
+  ball at=.04,.17,.14 size=.05 sides=5 color=hex
+  ball at=-.27,.38,.06 size=.07 sides=5 color=rust
+  ball at=.27,.38,.06 size=.07 sides=5 color=rust
+  ball at=-.27,-.42,.06 size=.07 sides=5 color=rust
+  ball at=.27,-.42,.06 size=.07 sides=5 color=rust
+to hand_r
+  cyl -0.240,-0.060,0.000 0.140,-0.060,0.000 r=0.032 sides=6 color=black
+  cyl -0.090,-0.060,0.000 0.090,-0.060,0.000 r=0.043 sides=6 color=hide3
+to hand_r
+  hull .14,.0,-.05 .14,.0,.05 .22,.0,-.05 .22,.0,.05 .10,.26,0 .18,.24,0 color=rust
+  hull .14,-.12,-.05 .14,-.12,.05 .22,-.12,-.05 .22,-.12,.05 .10,-.38,0 .18,-.36,0 color=rust
+  ball at=-.26,-.06,0 size=.10 sides=6 color=rust
+to hand_r
+  plate 0.200,0.040 0.550,0.025 0.620,0.050 1.000,0.025 1.300,-0.060 1.060,-0.145 0.820,-0.160 0.750,-0.140 0.200,-0.160 plane=side thick=0.055 color=iron2
+to hand_r
+  plate 0.200,-0.150 0.750,-0.130 0.820,-0.150 1.060,-0.135 1.300,-0.060 1.060,-0.185 0.800,-0.200 0.200,-0.190 plane=side thick=0.030 color=edge
+to hand_r
+  box at=.62,-.06,0 size=.70,.03,.075 color=hex

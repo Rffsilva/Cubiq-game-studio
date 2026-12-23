@@ -1,0 +1,24 @@
+format = 1
+model = "b862dd569d8ab43f1441b26c03e2d985"
+size = [
+    6,
+    3,
+    4,
+]
+solid = 49
+description = "part of the model orc_champion"
+source = "part of assets/clay/orc_champion.clay"
+created = "2026-12-23T18:05:37Z"
+materials = [[
+    498,
+    49,
+]]
+
+[fine]
+model = "179e6ad680cd480d6527d7a3cabf46b5"
+size = [
+    23,
+    12,
+    16,
+]
+detail = 4

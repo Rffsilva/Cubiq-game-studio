@@ -1,0 +1,32 @@
+
+[[parts]]
+name = "hips"
+model = "brakka_banner--hips"
+pivot = [0.0, 0.015625, 0.0]
+offset = [0.0, 1.734375, 0.0]
+
+[[parts]]
+name = "cloth"
+model = "brakka_banner--cloth"
+parent = "hips"
+pivot = [0.0, 2.9260001182556152, 0.0]
+offset = [0.1328125, -0.7697501182556152, 0.0]
+
+[clips.hurt]
+length = 0.3
+looping = false
+[clips.hurt.tracks]
+hips=[{t=0,ease="linear"},{t=0.033,rot=[0,0,6.4],pos=[0,0.02,0],ease="linear"},{t=0.067,rot=[0,0,6.8],pos=[0,0.022,0],ease="linear"},{t=0.133,rot=[0,0,-3],pos=[0,0.002,0],ease="linear"},{t=0.3,ease="linear"}]
+
+[clips.idle]
+length = 1.8
+looping = true
+events = [{t = 0.0, name = "b1_6f2a756ce5ee"}]
+[clips.idle.tracks]
+cloth=[{t=0,rot=[0,0,4],ease="linear"},{t=0.133,rot=[0,-4,1.8],ease="linear"},{t=0.267,rot=[0,-4.8,0],ease="linear"},{t=0.667,rot=[0,5,0.4],ease="linear"},{t=1.033,rot=[0,-4,6.2],ease="linear"},{t=1.167,rot=[0,-4.8,8],ease="linear"},{t=1.533,rot=[0,4.8,8],ease="linear"},{t=1.667,rot=[0,4,6.2],ease="linear"}]
+
+[clips.ko]
+length = 0.9
+looping = false
+[clips.ko.tracks]
+hips=[{t=0,ease="linear"},{t=0.167,rot=[0,0,-4.8],ease="linear"},{t=0.333,rot=[0,0,-19],ease="linear"},{t=0.5,rot=[0,0,-42.9],ease="linear"},{t=0.6,rot=[0,0,-61.7],ease="linear"},{t=0.7,rot=[0,0,-84],ease="linear"},{t=0.8,rot=[0,0,-80],ease="linear"},{t=0.9,rot=[0,0,-84],ease="linear"}]

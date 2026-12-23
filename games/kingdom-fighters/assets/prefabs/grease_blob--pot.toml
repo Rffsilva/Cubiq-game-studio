@@ -1,0 +1,24 @@
+format = 1
+model = "2c79542e161b595e7cc016e33b04904d"
+size = [
+    24,
+    5,
+    23,
+]
+solid = 1125
+description = "part of the model grease_blob"
+source = "part of assets/clay/grease_blob.clay"
+created = "2026-12-23T18:11:00Z"
+materials = [[
+    687,
+    1125,
+]]
+
+[fine]
+model = "92e010bc7335d0b08d385c3ef8d1e093"
+size = [
+    94,
+    19,
+    92,
+]
+detail = 4

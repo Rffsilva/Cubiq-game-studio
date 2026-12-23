@@ -1,0 +1,30 @@
+format = 1
+model = "ff97658d782834a2c9d91065fadc0087"
+size = [
+    5,
+    8,
+    4,
+]
+solid = 50
+description = "part of the model dragonkin_grunt"
+source = "part of assets/clay/dragonkin_grunt.clay"
+created = "2026-12-23T18:12:54Z"
+materials = [
+    [
+    643,
+    30,
+],
+    [
+    642,
+    20,
+],
+]
+
+[fine]
+model = "52c89ca81b3465f963826f078242689e"
+size = [
+    20,
+    32,
+    13,
+]
+detail = 4

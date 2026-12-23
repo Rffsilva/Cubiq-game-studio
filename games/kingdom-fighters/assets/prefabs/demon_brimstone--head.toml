@@ -1,0 +1,42 @@
+format = 1
+model = "29a87def8b993a421df443888e04966b"
+size = [
+    10,
+    15,
+    9,
+]
+solid = 234
+description = "part of the model demon_brimstone"
+source = "part of assets/clay/demon_brimstone.clay"
+created = "2026-12-23T18:12:22Z"
+materials = [
+    [
+    629,
+    125,
+],
+    [
+    625,
+    58,
+],
+    [
+    626,
+    41,
+],
+    [
+    628,
+    5,
+],
+    [
+    680,
+    5,
+],
+]
+
+[fine]
+model = "73b326c7b9bdf628ee38d96ddd452c42"
+size = [
+    38,
+    60,
+    34,
+]
+detail = 4

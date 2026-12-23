@@ -1,0 +1,96 @@
+model goblin_snaggle
+style plain shade=0 light=0 edges=0 grain=0
+output voxels
+color gskin #5f9a3a rough=0.75
+color gskin2 #477a2b rough=0.75
+color gear #b06a5a rough=0.75
+color hide #7a4a28 rough=0.75
+color hide2 #56331c rough=0.75
+color hide3 #3a2214 rough=0.75
+color scrap #7c7a72 rough=0.75
+color gold #dca832 rough=0.75
+color gold2 #96701c rough=0.75
+color wood #6b452a rough=0.75
+color black #1b1a20 rough=0.75
+color tusk #f3ead0 rough=0.75
+color dark #17161b rough=0.75
+color red2 #6e151b rough=0.75
+color pink #e0a096 rough=0.75
+color mud #5b4430 rough=0.75
+color mud2 #3a2a1c rough=0.75
+color olive2 #4c5144 rough=0.75
+color eye #ffd83a glow=1 rough=0.5
+color eyered #ff4a2e glow=1 rough=0.5
+part mount at=0,0.672,0 scale=1.2000
+  ball at=0.168,.02,0 size=0.532,0.540,0.450 sides=9 color=mud
+  ball at=-0.235,-.01,0 size=0.476,0.450,0.396 sides=9 color=mud
+  hull 0.347,.20,-.02 0.347,.20,.02 0.168,.36,0 -0.168,.24,0 -0.392,.12,0 0.168,.1,-.05 0.168,.1,.05 color=mud2
+  box at=-.02,.26,0 size=.44,.06,.42 round=.03 color=red2
+  box at=-.02,.06,0 size=.10,.44,.50 round=.03 color=hide3
+  ball at=.1,.10,.22 size=.2,.16,.04 sides=6 pair color=mud2
+part fleg on mount at=0.308,-0.05,0.1512 pair
+  tube 0,.05,0 -0.02,-0.280,0 r=0.094,0.058 sides=6 color=mud
+part hleg on mount at=-0.3472,-0.05,0.1512 pair
+  tube 0,.05,0 0.03,-0.280,0 r=0.094,0.058 sides=6 color=mud
+part mhead on mount at=0.4368,0.06,0
+  ball at=.08,0,0 size=.42,.36,.34 sides=8 color=mud
+  cyl .18,-.03,0 .42,-.09,0 r=.12,.095 sides=7 color=mud
+  cyl .41,-.087,0 .45,-.097,0 r=.10 sides=7 color=pink
+  cyl .30,-.10,.09 .40,.10,.17 r=.035,.006 sides=6 pair color=tusk
+  ball at=.20,.09,.11 size=.06 sides=6 pair color=eyered
+  hull -.02,.12,.07 .06,.14,.10 .0,.12,.16 -.02,.30,.17 pair color=mud2
+  cyl .43,-.13,-.05 .43,-.13,.05 r=.018 sides=5 color=gold
+part fknee on fleg at=-0.02,-0.28,0
+  tube 0,.02,0 0,-0.190,0 r=0.054,0.040 sides=6 color=mud2
+  ball at=.02,-0.185,0 size=.13,.09,.11 sides=6 color=black
+part hknee on hleg at=0.03,-0.28,0
+  tube 0,.02,0 0,-0.190,0 r=0.054,0.040 sides=6 color=mud2
+  ball at=.02,-0.185,0 size=.13,.09,.11 sides=6 color=black
+part hips on mount at=0,0.34,0
+  ball at=0,0,0 size=0.295,.22,0.365 sides=7 color=hide2
+  tube 0,0,.10 .16,-.06,.26 .12,-.26,.30 r=.09,.075,.055 sides=6 pair color=gskin2
+  hull .06,-.24,.26 .06,-.24,.34 .06,-.32,.26 .06,-.32,.34 .26,-.27,.26 .26,-.27,.34 .24,-.32,.30 pair color=gskin
+part chest on hips at=0,0.07,0
+  cyl at=.01,.17,0 r=0.165,0.195 height=.36 sides=7 round=.03 color=hide
+  ball at=0.062,0.095,0 size=0.370,0.290,0.375 sides=8 color=hide
+  box at=.0,.02,0 size=0.380,.05,0.410 round=.02 color=hide3
+  cyl 0,.28,0 .05,.50,0 r=.10,.08 sides=6 color=gskin2
+  ball at=-.05,.32,0 size=.50,.26,.62 sides=8 color=hide2
+  box at=.02,.02,0 size=.44,.06,.44 round=.02 color=gold2
+  cyl 0.180,0.270,-0.160 0.210,0.160,-0.160 r=.028,.005 sides=4 color=tusk
+  cyl 0.200,0.240,-0.080 0.230,0.130,-0.080 r=.028,.005 sides=4 color=tusk
+  cyl 0.220,0.210,0.000 0.250,0.100,0.000 r=.028,.005 sides=4 color=tusk
+  cyl 0.200,0.240,0.080 0.230,0.130,0.080 r=.028,.005 sides=4 color=tusk
+  cyl 0.180,0.270,0.160 0.210,0.160,0.160 r=.028,.005 sides=4 color=tusk
+part head on chest at=0.06,0.38,0
+  ball at=0.020,0.190,0 size=0.400,0.360,0.460 sides=8 color=gskin
+  ball at=0.080,0.080,0 size=0.320,0.190,0.340 sides=7 color=gskin2
+  hull -0.020,0.130,0.170 -0.020,0.270,0.180 0.060,0.200,0.180 -0.100,0.200,0.170 -0.130,0.330,0.510 pair color=gskin
+  hull 0.035,0.170,0.210 0.000,0.250,0.210 0.060,0.205,0.200 -0.070,0.300,0.400 pair color=gear
+  hull 0.200,0.220,-0.035 0.200,0.220,0.035 0.200,0.100,-0.050 0.200,0.100,0.050 0.330,0.120,0.000 0.290,0.050,0.000 color=gskin2
+  box at=0.195,0.215,0.090 size=.06,0.070,0.100 turn=0,-14,0 round=.02 pair color=eye
+  box at=0.210,0.270,0.090 size=.07,.035,0.150 turn=0,-20,0 pair color=gskin2
+  box at=0.215,0.045,0.000 size=.06,.03,0.220 color=dark
+  cyl 0.230,0.040,0.080 0.260,0.130,0.090 r=.022,.004 sides=5 pair color=tusk
+  cyl at=0.000,0.330,0.000 r=0.250,0.250 height=0.08 sides=10 color=scrap
+  tube 0.000,0.340,0.230 0.020,0.387,0.394 0.073,0.496,0.464 0.128,0.600,0.406 r=0.05,0.045,0.028,.006 sides=6 pair color=tusk
+  ring r=.035 thick=.02 at=.30,.06,0 aim=right color=gold
+  cyl 0.220,0.360,0.000 0.240,0.500,0.000 r=0.04,0.005 sides=5 color=gold
+part arm on chest at=0,0.34,0.29 pair
+  tube 0,.02,0 0,-0.25,0 r=.062,.05 sides=6 color=gskin
+part elbow on arm at=0,-0.25,0
+  tube 0,0,0 0,-0.240,0 r=.052,.062 sides=6 color=gskin2
+  cyl 0,-.04,0 0,-0.239,0 r=0.070,0.087 sides=6 color=pink
+  cyl 0,-0.203,0 0,-0.239,0 r=0.094 sides=6 color=gold
+part hand on elbow at=0,-0.26,0
+  ball at=.01,-.05,0 size=.14,.13,.12 sides=6 color=gskin
+to hand_r
+  cyl -0.340,-0.050,0.000 0.860,-0.050,0.000 r=0.032 sides=6 color=wood
+  cyl -0.090,-0.050,0.000 0.090,-0.050,0.000 r=0.043 sides=6 color=hide3
+to hand_r
+  ball at=.98,-.05,0 size=.30,.26,.40 sides=8 color=scrap
+  ball at=.98,.02,0 size=.24,.16,.34 sides=8 color=olive2
+to hand_r
+  cyl 0.720,-0.050,0.020 0.600,-0.050,0.200 r=0.035,0.004 sides=5 color=tusk
+to hand_r
+  cyl 0.720,-0.050,-0.020 0.600,-0.050,-0.200 r=0.035,0.004 sides=5 color=tusk

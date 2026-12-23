@@ -1,0 +1,46 @@
+
+[[parts]]
+name = "hips"
+model = "choir_skull_melee--hips"
+pivot = [0.0, 0.0, 0.0]
+offset = [0.0, 0.5625, 0.0]
+
+[[parts]]
+name = "head"
+model = "choir_skull_melee--head"
+parent = "hips"
+pivot = [0.0, 1.1200000047683716, 0.0]
+offset = [0.0078125, 0.5596874952316284, 0.0]
+
+[[parts]]
+name = "jaw"
+model = "choir_skull_melee--jaw"
+parent = "head"
+pivot = [0.10000000149011612, 0.10000002384185791, 0.0]
+offset = [0.11874999850988388, -0.009062528610229492, 0.0]
+
+[clips.cast]
+length = 1.0
+looping = true
+[clips.cast.tracks]
+head=[{t=0,rot=[0,0,10],ease="linear"},{t=0.267,rot=[0,-6,10],ease="linear"},{t=0.7,rot=[0,5.7,10],ease="linear"},{t=0.833,rot=[0,5.2,10],ease="linear"}]
+jaw=[{t=0,rot=[0,0,-14],ease="linear"},{t=0.067,rot=[0,0,-22.9],ease="linear"},{t=0.133,rot=[0,0,-25.9],ease="linear"},{t=0.2,rot=[0,0,-21.1],ease="linear"},{t=0.333,rot=[0,0,-3.6],ease="linear"},{t=0.4,rot=[0,0,-2.6],ease="linear"},{t=0.467,rot=[0,0,-9.1],ease="linear"},{t=0.567,rot=[0,0,-22.9],ease="linear"},{t=0.633,rot=[0,0,-25.9],ease="linear"},{t=0.7,rot=[0,0,-21.1],ease="linear"},{t=0.8,rot=[0,0,-6.9],ease="linear"},{t=0.867,rot=[0,0,-2.1],ease="linear"},{t=0.933,rot=[0,0,-5.1],ease="linear"}]
+
+[clips.hurt]
+length = 0.3
+looping = false
+[clips.hurt.tracks]
+hips=[{t=0,ease="linear"},{t=0.033,rot=[0,0,6.4],pos=[0,0.018,0],ease="linear"},{t=0.067,rot=[0,0,6.8],pos=[0,0.02,0],ease="linear"},{t=0.133,rot=[0,0,-3],pos=[0,0.002,0],ease="linear"},{t=0.3,ease="linear"}]
+
+[clips.idle]
+length = 2.0
+looping = true
+events = [{t = 0.0, name = "b1_5e53b78a3b69"}]
+[clips.idle.tracks]
+head=[{t=0,ease="linear"},{t=0.5,rot=[0,0,-3],ease="linear"},{t=1.433,rot=[0,0,2.9],ease="linear"}]
+
+[clips.ko]
+length = 0.3
+looping = false
+[clips.ko.tracks]
+hips=[{t=0,ease="linear"},{t=0.033,rot=[0,0,6.4],pos=[0,0.018,0],ease="linear"},{t=0.067,rot=[0,0,6.8],pos=[0,0.02,0],ease="linear"},{t=0.133,rot=[0,0,-3],pos=[0,0.002,0],ease="linear"},{t=0.3,ease="linear"}]

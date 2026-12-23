@@ -1,0 +1,30 @@
+format = 1
+model = "6b0253915bdaf71f834ce4060b52261b"
+size = [
+    2,
+    9,
+    2,
+]
+solid = 4
+description = "part of the model skeleton_champion"
+source = "part of assets/clay/skeleton_champion.clay"
+created = "2026-12-23T18:04:49Z"
+materials = [
+    [
+    516,
+    2,
+],
+    [
+    517,
+    2,
+],
+]
+
+[fine]
+model = "2226e3e319d2a27b0a1e12de35f25a95"
+size = [
+    8,
+    34,
+    8,
+]
+detail = 4

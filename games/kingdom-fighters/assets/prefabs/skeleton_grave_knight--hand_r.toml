@@ -1,0 +1,42 @@
+format = 1
+model = "e62e8494fc4b366eff42f04ead0c1237"
+size = [
+    39,
+    15,
+    3,
+]
+solid = 244
+description = "part of the model skeleton_grave_knight"
+source = "part of assets/clay/skeleton_grave_knight.clay"
+created = "2026-12-23T18:05:05Z"
+materials = [
+    [
+    502,
+    175,
+],
+    [
+    507,
+    32,
+],
+    [
+    516,
+    19,
+],
+    [
+    506,
+    11,
+],
+    [
+    515,
+    7,
+],
+]
+
+[fine]
+model = "a3bb2513bfc65306a777d1be188b037e"
+size = [
+    154,
+    58,
+    10,
+]
+detail = 4

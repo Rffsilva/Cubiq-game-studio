@@ -1,0 +1,42 @@
+format = 1
+model = "037c01d356a8f0eef8aa2b9688fc4eff"
+size = [
+    8,
+    12,
+    14,
+]
+solid = 357
+description = "part of the model skeleton_elite"
+source = "part of assets/clay/skeleton_elite.clay"
+created = "2026-12-23T18:04:51Z"
+materials = [
+    [
+    535,
+    185,
+],
+    [
+    520,
+    83,
+],
+    [
+    516,
+    64,
+],
+    [
+    517,
+    17,
+],
+    [
+    534,
+    8,
+],
+]
+
+[fine]
+model = "61fbabe411bd9ea178460d2907eaaa0d"
+size = [
+    32,
+    48,
+    53,
+]
+detail = 4

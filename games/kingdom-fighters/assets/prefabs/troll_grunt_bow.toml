@@ -1,0 +1,74 @@
+format = 1
+model = "c16d014adee04355474f0957f149c11d"
+size = [
+    18,
+    32,
+    33,
+]
+solid = 3467
+description = "a troll grunt"
+source = "written in Clay (assets/clay/troll_grunt_bow.clay)"
+created = "2026-12-23T18:07:57Z"
+materials = [
+    [
+    576,
+    2360,
+],
+    [
+    577,
+    780,
+],
+    [
+    606,
+    79,
+],
+    [
+    587,
+    74,
+],
+    [
+    597,
+    42,
+],
+    [
+    601,
+    42,
+],
+    [
+    578,
+    32,
+],
+    [
+    579,
+    28,
+],
+    [
+    603,
+    13,
+],
+    [
+    607,
+    12,
+],
+    [
+    604,
+    2,
+],
+    [
+    611,
+    2,
+],
+    [
+    668,
+    1,
+],
+]
+
+[fine]
+model = "20ecbc0eb35ba7d447bece09d16834e2"
+size = [
+    70,
+    127,
+    130,
+]
+detail = 4

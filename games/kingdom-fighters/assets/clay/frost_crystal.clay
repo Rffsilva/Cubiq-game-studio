@@ -1,0 +1,37 @@
+model frost_crystal "a crystal of Nyssara's cold"
+style plain shade=0 light=0 grain=0 edges=0 facets=0
+output voxels
+color frost_d #2d5078 rough=0.75
+color ice #5aa0d7 rough=0.75
+color ice_l #aadcfa rough=0.75
+color icefire #78d7ff rough=0.5 glow=1
+color snow #f0f5fa rough=0.75
+
+def spike x=0 y=0 z=0 dx=0 dy=0.2 dz=0 r=0.04 c=bone n=5
+  tube x,y,z x+dx,y+dy,z+dz r=r,0.004 sides=n color=c
+end
+def shard x=0 y=0 z=0 dx=0 dy=0.3 dz=0 r=0.05 c=ice
+  tube x,y,z x+dx*0.6,y+dy*0.6,z+dz*0.6 x+dx,y+dy,z+dz r=r*0.75,r,0.004 sides=5 straight color=c
+end
+def rocky x=0 y=0 z=0 s=0.3 t=0.25 w=0.3 a=0 c=rock
+  ball at=x,y,z size=s,t,w sides=6 turn=a,a*0.7,a*1.7 color=c
+end
+def cap x=0 y=0 z=0 r=0.1 h=0.08 c=fungus c2=fungus_l
+  cyl r=r*0.35,r*0.3 height=h*1.1 base at=x,y-h*0.6,z color=c2
+  ball at=x,y+h*0.45,z size=r*2,h*1.2,r*2 color=c
+end
+def ringof n=8 r=0.15 h=0.2 y=0 k=0.03 lean=0.05 c=bone odd=0
+  for q 0..n-1
+    let g = h*(1-odd*(q%2))
+    tube r*cos(q*360/n),y,r*sin(q*360/n) (r+lean)*cos(q*360/n),y+g,(r+lean)*sin(q*360/n) r=k,0.004 sides=5 color=c
+  end
+end
+
+part stone at=0,0,0 
+  use rocky x=0 y=0.1 z=0 s=1.1 t=0.3 w=1.0 a=10 c=frost_d
+part shards on stone at=0,0,0 
+  use shard x=0 y=0 z=0 dx=0.06 dy=1.95 dz=0 r=0.34 c=ice_l
+  use shard x=0.15 y=0 z=0.2 dx=0.36 dy=1.2 dz=0.3 r=0.22 c=icefire
+  use shard x=-0.15 y=0 z=-0.2 dx=-0.3 dy=1.35 dz=-0.28 r=0.24 c=ice
+  use shard x=0.1 y=0 z=-0.25 dx=0.34 dy=0.8 dz=-0.34 r=0.18 c=snow
+  use shard x=-0.2 y=0 z=0.22 dx=-0.44 dy=0.75 dz=0.3 r=0.18 c=snow

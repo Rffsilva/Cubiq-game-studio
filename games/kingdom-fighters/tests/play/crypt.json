@@ -1,0 +1,451 @@
+{
+ "description": "Go down into Crypt 1 by the gate and fight the first room with the real buttons",
+ "world": "kingdom",
+ "bots": [
+  "ana"
+ ],
+ "steps": [
+  {
+   "ticks": 60
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "m1"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "t1"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "go"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "go"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "go"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "go"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "go"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "key_clear"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "key_A"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "key_L"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "go"
+    }
+   ]
+  },
+  {
+   "ticks": 30
+  },
+  {
+   "ticks": 10,
+   "inputs": [
+    {
+     "bot": "ana",
+     "cheat": {
+      "teleport": [
+       24.4,
+       0.1,
+       29.4
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 3,
+   "inputs": [
+    {
+     "bot": "ana",
+     "controls": {
+      "use": true
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 8,
+   "inputs": [
+    {
+     "bot": "ana",
+     "controls": {
+      "use": false
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "k1"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "k1"
+    }
+   ]
+  },
+  {
+   "ticks": 150
+  },
+  {
+   "ticks": 3,
+   "inputs": [
+    {
+     "bot": "ana",
+     "controls": {
+      "combo": true
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 12,
+   "inputs": [
+    {
+     "bot": "ana",
+     "controls": {
+      "combo": false
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 3,
+   "inputs": [
+    {
+     "bot": "ana",
+     "controls": {
+      "combo": true
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 12,
+   "inputs": [
+    {
+     "bot": "ana",
+     "controls": {
+      "combo": false
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 3,
+   "inputs": [
+    {
+     "bot": "ana",
+     "controls": {
+      "combo": true
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 12,
+   "inputs": [
+    {
+     "bot": "ana",
+     "controls": {
+      "combo": false
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 3,
+   "inputs": [
+    {
+     "bot": "ana",
+     "controls": {
+      "combo": true
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 12,
+   "inputs": [
+    {
+     "bot": "ana",
+     "controls": {
+      "combo": false
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 3,
+   "inputs": [
+    {
+     "bot": "ana",
+     "controls": {
+      "combo": true
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 12,
+   "inputs": [
+    {
+     "bot": "ana",
+     "controls": {
+      "combo": false
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 3,
+   "inputs": [
+    {
+     "bot": "ana",
+     "controls": {
+      "combo": true
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 12,
+   "inputs": [
+    {
+     "bot": "ana",
+     "controls": {
+      "combo": false
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 3,
+   "inputs": [
+    {
+     "bot": "ana",
+     "controls": {
+      "combo": true
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 12,
+   "inputs": [
+    {
+     "bot": "ana",
+     "controls": {
+      "combo": false
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 3,
+   "inputs": [
+    {
+     "bot": "ana",
+     "controls": {
+      "combo": true
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 12,
+   "inputs": [
+    {
+     "bot": "ana",
+     "controls": {
+      "combo": false
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 3,
+   "inputs": [
+    {
+     "bot": "ana",
+     "controls": {
+      "combo": true
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 12,
+   "inputs": [
+    {
+     "bot": "ana",
+     "controls": {
+      "combo": false
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 3,
+   "inputs": [
+    {
+     "bot": "ana",
+     "controls": {
+      "combo": true
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 12,
+   "inputs": [
+    {
+     "bot": "ana",
+     "controls": {
+      "combo": false
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 3,
+   "inputs": [
+    {
+     "bot": "ana",
+     "controls": {
+      "combo": true
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 12,
+   "inputs": [
+    {
+     "bot": "ana",
+     "controls": {
+      "combo": false
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 3,
+   "inputs": [
+    {
+     "bot": "ana",
+     "controls": {
+      "combo": true
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 12,
+   "inputs": [
+    {
+     "bot": "ana",
+     "controls": {
+      "combo": false
+     }
+    }
+   ]
+  }
+ ],
+ "expect": [
+  {
+   "expect": "no_errors"
+  },
+  {
+   "expect": "hud",
+   "bot": "ana",
+   "contains": "Champions"
+  },
+  {
+   "expect": "hud",
+   "bot": "ana",
+   "contains": "Reach the exit gate"
+  }
+ ]
+}

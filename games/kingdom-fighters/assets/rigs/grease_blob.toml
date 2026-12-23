@@ -1,0 +1,20 @@
+description = "a blob of grease with two dull eyes"
+
+[[parts]]
+name = "pot"
+model = "grease_blob--pot"
+pivot = [0.0, 0.046875, 0.0]
+offset = [0.0625, 0.1015625, 0.0]
+
+[[parts]]
+name = "bubble"
+model = "grease_blob--bubble"
+parent = "pot"
+pivot = [0.0, 0.10000000149011612, 0.0]
+offset = [0.0234375, 0.4078124985098839, 0.0]
+
+[clips.idle]
+length = 1.8
+looping = true
+[clips.idle.tracks]
+bubble=[{t=0,rot=[0,-4.7,-3.8],ease="linear"},{t=0.126,rot=[2.1,-7,-2.9],pos=[0,0.038,0],ease="linear"},{t=0.251,rot=[3.8,-8,-1.5],pos=[0,0.049,0],ease="linear"},{t=0.586,rot=[4.4,-3.6,2.8],pos=[0,-0.041,0],ease="linear"},{t=0.712,rot=[3.1,-0.2,3.8],pos=[0,-0.048,0],ease="linear"},{t=1.005,rot=[-1.8,6.7,3.1],pos=[0,0.033,0],ease="linear"},{t=1.13,rot=[-3.6,7.9,1.8],pos=[0,0.05,0],ease="linear"},{t=1.339,rot=[-5,6.6,-1.1],pos=[0,0.004,0],ease="linear"},{t=1.549,rot=[-3.8,2,-3.4],pos=[0,-0.049,0],ease="linear"},{t=1.674,rot=[-2.1,-1.5,-4],pos=[0,-0.038,0],ease="linear"}]

@@ -1,0 +1,179 @@
+{
+ "description": "A new player makes a fighter by the title's buttons and stands in the courtyard with the first quest",
+ "world": "kingdom",
+ "bots": [
+  "ana"
+ ],
+ "steps": [
+  {
+   "ticks": 60
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "m1"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "t1"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "go"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "go"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "go"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "go"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "go"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "key_clear"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "key_A"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "key_L"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "key_D"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "key_A"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "go"
+    }
+   ]
+  },
+  {
+   "ticks": 30
+  },
+  {
+   "ticks": 60
+  },
+  {
+   "ticks": 3,
+   "inputs": [
+    {
+     "bot": "ana",
+     "controls": {
+      "character": true
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 8,
+   "inputs": [
+    {
+     "bot": "ana",
+     "controls": {
+      "character": false
+     }
+    }
+   ]
+  }
+ ],
+ "expect": [
+  {
+   "expect": "no_errors"
+  },
+  {
+   "expect": "event",
+   "event": "ui_click",
+   "trigger": "go",
+   "bot": "ana"
+  },
+  {
+   "expect": "event",
+   "event": "ui_click",
+   "trigger": "key_A",
+   "bot": "ana"
+  },
+  {
+   "expect": "hud",
+   "bot": "ana",
+   "contains": "Alda"
+  }
+ ]
+}

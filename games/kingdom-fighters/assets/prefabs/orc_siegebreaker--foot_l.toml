@@ -1,0 +1,30 @@
+format = 1
+model = "4bdf0dd8dee1d773f6f5576d40965ab9"
+size = [
+    9,
+    4,
+    6,
+]
+solid = 162
+description = "part of the model orc_siegebreaker"
+source = "part of assets/clay/orc_siegebreaker.clay"
+created = "2026-12-23T18:05:59Z"
+materials = [
+    [
+    498,
+    158,
+],
+    [
+    505,
+    4,
+],
+]
+
+[fine]
+model = "f4873851805b98424360f5dee3360c54"
+size = [
+    17,
+    8,
+    12,
+]
+detail = 2

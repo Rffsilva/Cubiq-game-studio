@@ -1,0 +1,14 @@
+description = ""
+burst = 14
+rate = 0.0
+duration = 0.0
+life = [0.6, 1.1]
+speed = [0.8, 1.8]
+direction = [0.0, 1.0, 0.0]
+spread = 12.0
+radius = 0.5
+gravity = 0.6
+drag = 0.6
+size = [0.09, 0.02]
+materials = ["fx_white", "fx_ally"]
+spin = true

@@ -1,0 +1,38 @@
+format = 1
+model = "dea57ad5e005f94bde322809206f824d"
+size = [
+    9,
+    13,
+    9,
+]
+solid = 414
+description = "part of the model demon_axel"
+source = "part of assets/clay/demon_axel.clay"
+created = "2026-12-23T18:12:13Z"
+materials = [
+    [
+    626,
+    199,
+],
+    [
+    639,
+    118,
+],
+    [
+    625,
+    95,
+],
+    [
+    689,
+    2,
+],
+]
+
+[fine]
+model = "5e8cf5ecd154f04581c34b99eca33d80"
+size = [
+    36,
+    51,
+    36,
+]
+detail = 4

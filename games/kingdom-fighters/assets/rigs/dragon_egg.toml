@@ -1,0 +1,20 @@
+description = "a clutch egg in a nest"
+
+[[parts]]
+name = "nest"
+model = "dragon_egg--nest"
+pivot = [0.0, 0.0, 0.0]
+offset = [0.0, 0.1875, 0.0]
+
+[[parts]]
+name = "egg"
+model = "dragon_egg--egg"
+parent = "nest"
+pivot = [0.0, 0.10000000149011612, 0.0]
+offset = [0.0078125, 0.5171874985098839, 0.0]
+
+[clips.idle]
+length = 3.0
+looping = true
+[clips.idle.tracks]
+egg=[{t=0,ease="linear"},{t=1.583,ease="linear"},{t=1.708,rot=[5.8,0,0],ease="linear"},{t=1.792,rot=[-5.8,0,0],ease="linear"},{t=1.833,rot=[-3.4,0,0],ease="linear"},{t=1.875,rot=[2.4,0,0],ease="linear"},{t=1.917,rot=[3.7,0,0],ease="linear"},{t=2,ease="linear"}]

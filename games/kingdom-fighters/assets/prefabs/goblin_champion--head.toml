@@ -1,0 +1,42 @@
+format = 1
+model = "05dd5fad8b842e4644988c9f46607bc3"
+size = [
+    8,
+    10,
+    14,
+]
+solid = 164
+description = "part of the model goblin_champion"
+source = "part of assets/clay/goblin_champion.clay"
+created = "2026-12-23T18:04:01Z"
+materials = [
+    [
+    488,
+    90,
+],
+    [
+    499,
+    58,
+],
+    [
+    489,
+    12,
+],
+    [
+    502,
+    2,
+],
+    [
+    566,
+    2,
+],
+]
+
+[fine]
+model = "1f71607d0b8e65761a5abf135df55a5c"
+size = [
+    32,
+    40,
+    56,
+]
+detail = 4

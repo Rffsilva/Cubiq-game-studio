@@ -1,0 +1,38 @@
+format = 1
+model = "79733c751ee7eb65084a8c2fb9dd35dc"
+size = [
+    24,
+    19,
+    4,
+]
+solid = 247
+description = "part of the model orc_hakka"
+source = "part of assets/clay/orc_hakka.clay"
+created = "2026-12-23T18:06:11Z"
+materials = [
+    [
+    502,
+    160,
+],
+    [
+    549,
+    49,
+],
+    [
+    506,
+    19,
+],
+    [
+    513,
+    19,
+],
+]
+
+[fine]
+model = "26132293c184948558a5067a35816100"
+size = [
+    95,
+    76,
+    15,
+]
+detail = 4

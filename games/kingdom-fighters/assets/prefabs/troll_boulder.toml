@@ -1,0 +1,38 @@
+format = 1
+model = "93efd507dd1884dbf8bcefe554e26a38"
+size = [
+    27,
+    23,
+    23,
+]
+solid = 4989
+description = "a thrown boulder at rest"
+source = "written in Clay (assets/clay/troll_boulder.clay)"
+created = "2026-12-23T18:10:54Z"
+materials = [
+    [
+    594,
+    4278,
+],
+    [
+    595,
+    409,
+],
+    [
+    587,
+    181,
+],
+    [
+    596,
+    121,
+],
+]
+
+[fine]
+model = "8bf68d40e519a13e845d862c8e846693"
+size = [
+    105,
+    90,
+    92,
+]
+detail = 4

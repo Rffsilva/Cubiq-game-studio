@@ -1,0 +1,50 @@
+format = 1
+model = "edd3101b3ec7848cf533a792087504f3"
+size = [
+    22,
+    14,
+    13,
+]
+solid = 645
+description = "part of the model offering_cart"
+source = "part of assets/clay/offering_cart.clay"
+created = "2026-12-23T18:04:43Z"
+materials = [
+    [
+    510,
+    250,
+],
+    [
+    512,
+    241,
+],
+    [
+    513,
+    117,
+],
+    [
+    509,
+    20,
+],
+    [
+    521,
+    11,
+],
+    [
+    502,
+    4,
+],
+    [
+    568,
+    2,
+],
+]
+
+[fine]
+model = "3a7786dae7c6696a933e67b40915f259"
+size = [
+    85,
+    53,
+    52,
+]
+detail = 4

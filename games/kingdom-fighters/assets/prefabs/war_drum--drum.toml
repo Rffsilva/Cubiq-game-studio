@@ -1,0 +1,38 @@
+format = 1
+model = "729b1c916da356bc674937e8fac6a294"
+size = [
+    15,
+    18,
+    16,
+]
+solid = 1862
+description = "part of the model war_drum"
+source = "part of assets/clay/war_drum.clay"
+created = "2026-12-23T18:06:33Z"
+materials = [
+    [
+    512,
+    1626,
+],
+    [
+    557,
+    134,
+],
+    [
+    522,
+    66,
+],
+    [
+    502,
+    36,
+],
+]
+
+[fine]
+model = "0807641788fcae595374f040c28ea0b6"
+size = [
+    60,
+    70,
+    64,
+]
+detail = 4

@@ -1,0 +1,38 @@
+format = 1
+model = "c5eef0d866e60dfc9869e6eb08db3362"
+size = [
+    16,
+    15,
+    16,
+]
+solid = 714
+description = "part of the model dragonkin_ossuun"
+source = "part of assets/clay/dragonkin_ossuun.clay"
+created = "2026-12-23T18:15:02Z"
+materials = [
+    [
+    642,
+    349,
+],
+    [
+    659,
+    348,
+],
+    [
+    661,
+    15,
+],
+    [
+    644,
+    2,
+],
+]
+
+[fine]
+model = "37a2e966e4c985e2111c976ceb17fdf6"
+size = [
+    62,
+    57,
+    61,
+]
+detail = 4

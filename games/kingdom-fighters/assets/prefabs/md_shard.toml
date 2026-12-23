@@ -1,0 +1,30 @@
+format = 1
+model = "21a0f01e901b61f1717a43b0c9a26b96"
+size = [
+    3,
+    5,
+    3,
+]
+solid = 9
+description = ""
+source = "built from the array assets/import/md.npy"
+created = "2026-12-23T18:28:32Z"
+materials = [
+    [
+    1233,
+    8,
+],
+    [
+    1234,
+    1,
+],
+]
+
+[fine]
+model = "95a413ceca5c34fa04c294e624006712"
+size = [
+    12,
+    20,
+    12,
+]
+detail = 4

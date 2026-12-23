@@ -1,0 +1,14 @@
+description = ""
+burst = 4
+rate = 0.0
+duration = 0.0
+life = [2.0, 3.5]
+speed = [0.6, 1.2]
+direction = [1.0, 0.1, 0.2]
+spread = 60.0
+radius = 3.0
+gravity = 0.15
+drag = 0.3
+size = [0.06, 0.03]
+materials = ["ld_bone_b", "ld_wa_mu1"]
+spin = true

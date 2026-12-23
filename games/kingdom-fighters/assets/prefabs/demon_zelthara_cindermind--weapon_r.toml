@@ -1,0 +1,38 @@
+format = 1
+model = "f3cb9d727bb7a9350ab1536ba86d4f09"
+size = [
+    30,
+    3,
+    6,
+]
+solid = 33
+description = "part of the model demon_zelthara_cindermind"
+source = "part of assets/clay/demon_zelthara_cindermind.clay"
+created = "2026-12-23T18:11:25Z"
+materials = [
+    [
+    628,
+    20,
+],
+    [
+    680,
+    10,
+],
+    [
+    626,
+    2,
+],
+    [
+    681,
+    1,
+],
+]
+
+[fine]
+model = "90692de29149a6cc00f0998bd91cbbef"
+size = [
+    117,
+    11,
+    21,
+]
+detail = 4

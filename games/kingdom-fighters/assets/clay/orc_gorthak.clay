@@ -1,0 +1,118 @@
+model orc_gorthak
+style plain shade=0 light=0 edges=0 grain=0
+output voxels
+color hide3 #3a2214 rough=0.75
+color edge #d5dbe2 rough=0.75
+color wood #6b452a rough=0.75
+color wood2 #472c1a rough=0.75
+color black #1b1a20 rough=0.75
+color bone #e8dfc4 rough=0.75
+color tusk #f3ead0 rough=0.75
+color dark #17161b rough=0.75
+color red #b0242a rough=0.75
+color red2 #6e151b rough=0.75
+color mane #241f28 rough=0.75
+color mane2 #3a333f rough=0.75
+color warred #c04a34 rough=0.75
+color warred2 #82281f rough=0.75
+color maw #ff3a26 glow=1 rough=0.5
+part hips at=0,2.992,0 scale=3.7400
+  ball at=-.03,.02,0 size=.50,.38,.62 sides=9 color=mane
+  box at=.02,.10,0 size=.56,.12,.62 round=.03 color=warred2
+  hull .28,.08,-.16 .28,.08,.16 .32,.08,-.16 .32,.08,.16 .36,-.34,-.13 .36,-.34,.13 .37,-.44,0 color=red
+  box at=.36,-.12,0 size=.04,.14,.14 turn=0,45,0 color=bone
+part chest on hips at=0,0.12,0
+  hull -.22,.0,-.24 -.22,.0,.24 .20,.0,-.22 .20,.0,.22 -.34,.38,-.44 -.34,.38,.44 .30,.34,-.40 .30,.34,.40 -.26,.66,-.24 -.26,.66,.24 .14,.60,-.28 .14,.60,.28 round=.03 color=mane
+  ball at=.24,.28,0 size=.26,.62,.34 sides=10 color=red2
+  ball at=.31,.28,0 size=.18,.50,.20 sides=9 color=maw
+  cyl 0.320,0.060,0.102 0.420,0.060,0.020 r=.042,.006 sides=5 pair color=tusk
+  cyl 0.320,0.170,0.138 0.420,0.170,0.020 r=.042,.006 sides=5 pair color=tusk
+  cyl 0.320,0.280,0.150 0.420,0.280,0.020 r=.042,.006 sides=5 pair color=tusk
+  cyl 0.320,0.390,0.138 0.420,0.390,0.020 r=.042,.006 sides=5 pair color=tusk
+  cyl 0.320,0.500,0.102 0.420,0.500,0.020 r=.042,.006 sides=5 pair color=tusk
+  hull -.02,.02,.24 .24,.04,.17 .28,.06,.26 -.04,.46,.46 .28,.46,.18 .32,.40,.32 .10,.60,.26 -.1,.6,.32 pair color=warred
+  hull .24,.04,.17 .26,.04,.20 .30,.46,.17 .33,.44,.21 .36,.26,.17 .32,.26,.24 pair color=warred2
+  ball at=.32,.10+.12*i,.27 size=.06 sides=5 pair copies=3 color=bone
+  cyl -0.085,0.560,0.197 -0.023,0.920,0.551 r=0.11,0.013 sides=5 color=mane2
+  cyl -0.155,0.560,0.197 -0.202,0.830,0.463 r=0.11,0.013 sides=5 color=mane2
+  cyl -0.220,0.560,0.173 -0.427,0.974,0.532 r=0.11,0.013 sides=5 color=mane2
+  cyl -0.273,0.560,0.129 -0.549,0.920,0.360 r=0.11,0.013 sides=5 color=mane2
+  cyl -0.308,0.560,0.068 -0.562,0.830,0.161 r=0.11,0.013 sides=5 color=mane2
+  cyl -0.320,0.560,0.000 -0.734,0.974,0.000 r=0.11,0.013 sides=5 color=mane2
+  cyl -0.308,0.560,-0.068 -0.646,0.920,-0.192 r=0.11,0.013 sides=5 color=mane2
+  cyl -0.273,0.560,-0.129 -0.480,0.830,-0.302 r=0.11,0.013 sides=5 color=mane2
+  cyl -0.220,0.560,-0.173 -0.427,0.974,-0.532 r=0.11,0.013 sides=5 color=mane2
+  cyl -0.155,0.560,-0.197 -0.217,0.920,-0.551 r=0.11,0.013 sides=5 color=mane2
+  cyl -0.085,0.560,-0.197 -0.038,0.830,-0.463 r=0.11,0.013 sides=5 color=mane2
+  cyl -0.198,0.440,0.217 -0.269,0.780,0.618 r=0.13,0.016 sides=5 color=mane
+  cyl -0.291,0.440,0.176 -0.486,0.712,0.438 r=0.13,0.016 sides=5 color=mane
+  cyl -0.357,0.440,0.099 -0.721,0.780,0.282 r=0.13,0.016 sides=5 color=mane
+  cyl -0.380,0.440,0.000 -0.706,0.712,0.000 r=0.13,0.016 sides=5 color=mane
+  cyl -0.357,0.440,-0.099 -0.721,0.780,-0.282 r=0.13,0.016 sides=5 color=mane
+  cyl -0.291,0.440,-0.176 -0.486,0.712,-0.438 r=0.13,0.016 sides=5 color=mane
+  cyl -0.198,0.440,-0.217 -0.269,0.780,-0.618 r=0.13,0.016 sides=5 color=mane
+  cyl -.34,.20,0 -.40,1.30,0 r=.035 sides=6 color=wood2
+  cyl -0.400,1.260,-0.392 -0.400,1.260,0.392 r=.022 sides=5 color=wood
+  hull -0.430,1.260,-0.350 -0.370,1.260,-0.350 -0.430,1.260,0.350 -0.370,1.260,0.350 -0.430,0.668,-0.322 -0.370,0.668,-0.322 -0.430,0.668,0.322 -0.370,0.668,0.322 color=red
+  hull -0.424,0.705,-0.308 -0.376,0.705,-0.308 -0.424,0.705,-0.014 -0.376,0.705,-0.014 -0.400,0.520,-0.252 color=red2
+  hull -0.424,0.705,0.308 -0.376,0.705,0.308 -0.424,0.705,0.014 -0.376,0.705,0.014 -0.400,0.520,0.252 color=red2
+part head on chest at=0.26,0.5,0
+  ball at=-.10,.16,0 size=.42,.44,.48 sides=9 color=mane
+  hull -.02,.36,-.18 -.02,.36,.18 .10,.34,-.16 .10,.34,.16 -.04,.10,-.17 -.04,.10,.17 .14,.14,-.14 .14,.14,.14 .34,-.12,-.085 .34,-.12,.085 .32,-.20,-.07 .32,-.20,.07 .10,-.04,-.10 .10,-.04,.10 color=bone
+  ball at=.13,.18,.11 size=.12,.11,.10 sides=7 pair color=dark
+  ball at=.16,.175,.12 size=.06 sides=6 pair color=maw
+  ball at=.35,-.13,.045 size=.05,.07,.04 sides=6 pair color=dark
+  cyl .16+.05*i,-.12-.025*i,.09 .17+.05*i,-.22-.025*i,.085 r=.022,.005 sides=4 pair copies=4 color=tusk
+  box at=.09,.32,0 size=.12,.12,.12 turn=0,45,0 color=red2
+  tube -.02,.30,.16 -.04,.34,.42 .06,.46,.68 .22,.78,.78 r=.10,.095,.07,.008 sides=8 pair color=bone
+  cyl -.03,.31,.24 -.03,.335,.34 r=.125 sides=8 pair color=warred
+  cyl .02,.42,.56 .04,.46,.63 r=.092 sides=8 pair color=warred2
+part arm on chest at=0,0.52,0.5 pair
+  ball at=0,.0,.02 size=.40,.44,.38 sides=8 color=mane2
+  tube 0,0,0 0,-.38,0 r=.17,.12 sides=8 color=mane
+  hull -.22,.08,-.04 .22,.08,-.04 -.24,.02,.28 .24,.02,.28 -.16,.30,.06 .16,.30,.06 -.14,.26,.20 .14,.26,.20 color=warred
+  box at=0,.03,.29 size=.46,.07,.05 color=warred2
+  tube -.08+.16*i,.24,.14 -.09+.18*i,.46,.28 -.05+.12*i,.64,.26 r=.065,.05,.008 sides=6 copies=2 color=bone
+  cyl -.14+.14*i,.03,.30 -.16+.16*i,-.12,.34 r=.04,.006 sides=5 copies=3 color=tusk
+part elbow on arm at=0,-0.38,0
+  tube 0,.03,0 0,-.16,0 0,-.38,0 r=.12,.16,.115 sides=8 color=mane2
+  cyl 0,-.12,0 0,-.35,0 r=.17,.16 sides=8 color=warred
+  cyl 0,-.31,0 0,-.36,0 r=.18 sides=8 color=warred2
+  cyl 0,-.18,.14 -.04,-.10,.36 r=.05,.006 sides=5 color=bone
+part hand on elbow at=0,-0.38,0
+  ball at=.01,-.08,0 size=.25,.24,.22 sides=7 color=mane
+  cyl .10,-.12,-.07+.07*i .19,-.20,-.07+.07*i r=.035,.005 sides=5 copies=3 color=bone
+part leg on hips at=0,-0.02,0.25 pair
+  tube 0,.06,0 .05,-.16,0 0,-.36,0 r=.20,.19,.12 sides=8 color=mane
+  hull .06,.06,.0 .06,.06,.2 .20,.04,.0 .20,.04,.2 .22,-.22,.03 .22,-.22,.15 .08,.0,.24 .10,-.2,.20 color=warred
+part knee on leg at=0,-0.36,0
+  tube 0,.02,0 -.05,-.16,0 0,-.36,0 r=.12,.095,.10 sides=8 color=mane2
+  ball at=.08,.0,0 size=.16,.20,.18 sides=7 color=warred2
+  hull -.13,-.20,-.10 -.13,-.20,.10 -.09,-.32,-.13 -.09,-.32,.13 .06,-.32,-.13 .06,-.32,.13 0,-.18,0 color=mane
+part foot on knee at=0,-0.36,0
+  hull -.12,-.08,-.12 -.12,-.08,.12 .22,-.08,-.10 .22,-.08,.10 -.08,.08,-.09 -.08,.08,.09 .10,.07,-.08 .10,.07,.08 color=black
+  box at=.14,-.0,0 size=.20,.18,.03 color=red2
+  ring r=.12 thick=.045 at=-.0,.06,0 color=warred
+to hand_r
+  cyl -0.580,-0.060,0.000 0.760,-0.060,0.000 r=0.05 sides=6 color=warred2
+  cyl -0.090,-0.060,0.000 0.090,-0.060,0.000 r=0.068 sides=6 color=hide3
+to hand_r
+  box at=.92,-.10,0 size=.34,.62,.40 round=.03 color=warred
+  box at=.92,.18,0 size=.40,.10,.46 color=warred2
+  box at=.92,-.38,0 size=.40,.10,.46 color=warred2
+  box at=.92,-.10,0 size=.37,.22,.42 color=black
+  ball at=1.08,-.10,0 size=.08,.16,.30 sides=8 color=maw
+  cyl 1.10,.02,-.12+.08*i 1.12,-.08,-.12+.08*i r=.03,.005 sides=4 copies=4 color=tusk
+  cyl 1.10,-.22,-.12+.08*i 1.12,-.12,-.12+.08*i r=.03,.005 sides=4 copies=4 color=tusk
+to hand_r
+  cyl 0.920,-0.420,0.000 0.920,-0.660,0.000 r=0.06,0.007 sides=5 color=edge
+to hand_r
+  cyl 0.800,-0.420,0.120 0.760,-0.620,0.160 r=0.06,0.007 sides=5 color=edge
+to hand_r
+  cyl 0.800,-0.420,-0.120 0.760,-0.620,-0.160 r=0.06,0.007 sides=5 color=edge
+to hand_r
+  cyl 0.920,0.220,0.000 0.920,0.440,0.000 r=0.06,0.007 sides=5 color=edge
+to hand_r
+  cyl 0.920,-0.240,0.200 0.920,-0.280,0.400 r=0.06,0.007 sides=5 color=edge
+to hand_r
+  cyl 0.920,-0.240,-0.200 0.920,-0.280,-0.400 r=0.06,0.007 sides=5 color=edge

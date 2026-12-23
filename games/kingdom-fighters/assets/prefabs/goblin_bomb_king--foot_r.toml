@@ -1,0 +1,30 @@
+format = 1
+model = "36a338afcc92b389ddc276ac06840542"
+size = [
+    7,
+    3,
+    4,
+]
+solid = 21
+description = "part of the model goblin_bomb_king"
+source = "part of assets/clay/goblin_bomb_king.clay"
+created = "2026-12-23T18:04:20Z"
+materials = [
+    [
+    488,
+    20,
+],
+    [
+    489,
+    1,
+],
+]
+
+[fine]
+model = "03c115db1fac8ef6e0da511500192be5"
+size = [
+    25,
+    10,
+    15,
+]
+detail = 4

@@ -1,0 +1,14 @@
+description = ""
+burst = 42
+rate = 0.0
+duration = 0.0
+life = [0.4, 0.8]
+speed = [3.15, 9.0]
+direction = [0.0, 1.0, 0.0]
+spread = 180.0
+radius = 0.0
+gravity = -1.0
+drag = 3.0
+size = [0.22, 0.02]
+materials = ["fx_arcane_b", "fx_arcane_a"]
+spin = true

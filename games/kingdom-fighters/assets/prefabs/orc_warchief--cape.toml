@@ -1,0 +1,30 @@
+format = 1
+model = "36e2a5cd6a00b1f40ec247f3cbff8dff"
+size = [
+    4,
+    30,
+    23,
+]
+solid = 1029
+description = "part of the model orc_warchief"
+source = "part of assets/clay/orc_warchief.clay"
+created = "2026-12-23T18:05:51Z"
+materials = [
+    [
+    521,
+    941,
+],
+    [
+    522,
+    88,
+],
+]
+
+[fine]
+model = "65914a3c5e32cf2ad6528722afd29a28"
+size = [
+    7,
+    60,
+    46,
+]
+detail = 2

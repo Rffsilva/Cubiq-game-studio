@@ -1,0 +1,68 @@
+
+[[parts]]
+name = "p0"
+model = "fx_dot"
+pivot = [0.0, 0.0, 0.0]
+offset = [0.0, 0.95, 0.0]
+
+[[parts]]
+name = "p1"
+model = "fx_dot"
+pivot = [0.0, 0.0, 0.0]
+offset = [0.0, 0.95, 0.0]
+
+[[parts]]
+name = "p2"
+model = "fx_dot"
+pivot = [0.0, 0.0, 0.0]
+offset = [0.0, 0.95, 0.0]
+
+[[parts]]
+name = "p3"
+model = "fx_dot"
+pivot = [0.0, 0.0, 0.0]
+offset = [0.0, 0.95, 0.0]
+
+[[parts]]
+name = "p4"
+model = "fx_dot"
+pivot = [0.0, 0.0, 0.0]
+offset = [0.0, 0.95, 0.0]
+
+[[parts]]
+name = "p5"
+model = "fx_dot"
+pivot = [0.0, 0.0, 0.0]
+offset = [0.0, 0.95, 0.0]
+
+[[parts]]
+name = "p6"
+model = "fx_dot"
+pivot = [0.0, 0.0, 0.0]
+offset = [0.0, 0.95, 0.0]
+
+[[parts]]
+name = "p7"
+model = "fx_dot"
+pivot = [0.0, 0.0, 0.0]
+offset = [0.0, 0.95, 0.0]
+
+[[parts]]
+name = "p8"
+model = "fx_dot"
+pivot = [0.0, 0.0, 0.0]
+offset = [0.0, 0.95, 0.0]
+
+[clips.go]
+length = 0.8
+looping = false
+[clips.go.tracks]
+p0=[{t=0,pos=[0.9,6,0],ease="linear"},{t=0.1,pos=[0.9,0,0],ease="linear"},{t=0.45,rot=[0,-25,0],pos=[0.779,0,0.363],ease="linear"},{t=0.8,rot=[0,-60,0],pos=[0.25,-2.1,0.433],ease="linear"}]
+p1=[{t=0,rot=[0,-40,0],pos=[0.689,6,0.579],ease="linear"},{t=0.112,rot=[0,-40,0],pos=[0.689,0,0.579],ease="linear"},{t=0.45,rot=[0,-65,0],pos=[0.363,0,0.779],ease="linear"},{t=0.8,rot=[0,-100,0],pos=[-0.087,-2.1,0.492],ease="linear"}]
+p2=[{t=0,rot=[0,-80,0],pos=[0.156,6,0.886],ease="linear"},{t=0.124,rot=[0,-80,0],pos=[0.156,0,0.886],ease="linear"},{t=0.45,rot=[0,-105,0],pos=[-0.223,0,0.831],ease="linear"},{t=0.8,rot=[0,-140,0],pos=[-0.383,-2.1,0.321],ease="linear"}]
+p3=[{t=0,rot=[0,-120,0],pos=[-0.45,6,0.779],ease="linear"},{t=0.136,rot=[0,-120,0],pos=[-0.45,0,0.779],ease="linear"},{t=0.45,rot=[0,-145,0],pos=[-0.705,0,0.493],ease="linear"},{t=0.8,rot=[0,-180,0],pos=[-0.5,-2.1,0],ease="linear"}]
+p4=[{t=0,rot=[0,-160,0],pos=[-0.846,6,0.308],ease="linear"},{t=0.148,rot=[0,-160,0],pos=[-0.846,0,0.308],ease="linear"},{t=0.45,rot=[0,-185,0],pos=[-0.857,0,-0.075],ease="linear"},{t=0.8,rot=[0,-220,0],pos=[-0.383,-2.1,-0.321],ease="linear"}]
+p5=[{t=0,rot=[0,-200,0],pos=[-0.846,6,-0.308],ease="linear"},{t=0.16,rot=[0,-200,0],pos=[-0.846,0,-0.308],ease="linear"},{t=0.45,rot=[0,-225,0],pos=[-0.608,0,-0.608],ease="linear"},{t=0.8,rot=[0,-260,0],pos=[-0.087,-2.1,-0.492],ease="linear"}]
+p6=[{t=0,rot=[0,-240,0],pos=[-0.45,6,-0.779],ease="linear"},{t=0.172,rot=[0,-240,0],pos=[-0.45,0,-0.779],ease="linear"},{t=0.45,rot=[0,-265,0],pos=[-0.075,0,-0.857],ease="linear"},{t=0.8,rot=[0,-300,0],pos=[0.25,-2.1,-0.433],ease="linear"}]
+p7=[{t=0,rot=[0,-280,0],pos=[0.156,6,-0.886],ease="linear"},{t=0.184,rot=[0,-280,0],pos=[0.156,0,-0.886],ease="linear"},{t=0.45,rot=[0,-305,0],pos=[0.493,0,-0.705],ease="linear"},{t=0.8,rot=[0,-340,0],pos=[0.47,-2.1,-0.171],ease="linear"}]
+p8=[{t=0,rot=[0,-320,0],pos=[0.689,6,-0.579],ease="linear"},{t=0.196,rot=[0,-320,0],pos=[0.689,0,-0.579],ease="linear"},{t=0.45,rot=[0,-345,0],pos=[0.831,0,-0.223],ease="linear"},{t=0.8,rot=[0,-380,0],pos=[0.47,-2.1,0.171],ease="linear"}]

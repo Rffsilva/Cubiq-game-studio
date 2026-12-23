@@ -1,0 +1,14 @@
+description = "a thrown boulder at rest"
+
+[[parts]]
+name = "rock"
+model = "troll_boulder--rock"
+pivot = [0.0, 0.03125, 0.0]
+offset = [0.0, 0.6875, -0.0390625]
+
+[[parts]]
+name = "chip"
+model = "troll_boulder--chip"
+parent = "rock"
+pivot = [0.0, 0.0, 0.0]
+offset = [0.75, 0.125, 0.546875]

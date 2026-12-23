@@ -1,0 +1,24 @@
+format = 1
+model = "c5272ca0fd6481edf5c9309a2ffebe95"
+size = [
+    5,
+    5,
+    5,
+]
+solid = 51
+description = "part of the model troll_boulder"
+source = "part of assets/clay/troll_boulder.clay"
+created = "2026-12-23T18:10:54Z"
+materials = [[
+    594,
+    51,
+]]
+
+[fine]
+model = "46a2e638da9e42a2f7dc4e8a1d1c167d"
+size = [
+    20,
+    20,
+    20,
+]
+detail = 4

@@ -1,0 +1,38 @@
+format = 1
+model = "2252aed153a5a927733b39c4585e96ab"
+size = [
+    8,
+    4,
+    25,
+]
+solid = 70
+description = "part of the model troll_grunt_bow"
+source = "part of assets/clay/troll_grunt_bow.clay"
+created = "2026-12-23T18:07:57Z"
+materials = [
+    [
+    597,
+    50,
+],
+    [
+    577,
+    16,
+],
+    [
+    576,
+    2,
+],
+    [
+    587,
+    2,
+],
+]
+
+[fine]
+model = "dafdeb4d46ee34cbbf1fa3785f81f968"
+size = [
+    32,
+    13,
+    97,
+]
+detail = 4

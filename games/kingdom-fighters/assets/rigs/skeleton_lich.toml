@@ -1,0 +1,493 @@
+
+[[parts]]
+name = "hips"
+model = "skeleton_lich--hips"
+pivot = [0.0, 1.0137500762939453, 0.0]
+offset = [0.0078125, -0.38875001668930054, 0.0]
+
+[[parts]]
+name = "chest"
+model = "skeleton_lich--chest"
+parent = "hips"
+pivot = [0.0, 0.1954999566078186, 0.0]
+offset = [0.0, 0.29075002670288086, 0.0]
+
+[[parts]]
+name = "head"
+model = "skeleton_lich--head"
+parent = "chest"
+pivot = [0.03449999913573265, 0.4830000400543213, 0.0]
+offset = [-0.01106249913573265, 0.47181248664855957, 0.0]
+
+[[parts]]
+name = "arm_r"
+model = "skeleton_lich--arm_r"
+parent = "chest"
+pivot = [0.0, 0.37950003147125244, 0.28174999356269836]
+offset = [-0.03125, 0.04406249523162842, 0.07762500643730164]
+
+[[parts]]
+name = "arm_l"
+model = "skeleton_lich--arm_l"
+parent = "chest"
+pivot = [0.0, 0.37950003147125244, -0.28174999356269836]
+offset = [-0.03125, 0.04406249523162842, -0.07762500643730164]
+
+[[parts]]
+name = "elbow_r"
+model = "skeleton_lich--elbow_r"
+parent = "arm_r"
+pivot = [0.0, -0.3450000286102295, 0.0]
+offset = [0.0, -0.1499999761581421, -0.0004999935626983643]
+
+[[parts]]
+name = "elbow_l"
+model = "skeleton_lich--elbow_l"
+parent = "arm_l"
+pivot = [0.0, -0.3450000286102295, 0.0]
+offset = [0.0, -0.1499999761581421, 0.0004999935626983643]
+
+[[parts]]
+name = "hand_r"
+model = "skeleton_lich--hand_r"
+parent = "elbow_r"
+pivot = [0.0, -0.3450000286102295, 0.0]
+offset = [0.375, -0.0471874475479126, -0.0004999935626983643]
+
+[[parts]]
+name = "hand_l"
+model = "skeleton_lich--hand_l"
+parent = "elbow_l"
+pivot = [0.0, -0.3450000286102295, 0.0]
+offset = [0.0078125, -0.0628124475479126, 0.0004999935626983643]
+
+[clips.block]
+length = 0.5
+looping = false
+events = [{t = 0.125, name = "hit"}]
+[clips.block.tracks]
+arm_l=[{t=0,rot=[14,0,16],ease="linear"},{t=0.033,rot=[14,0,16],ease="linear"},{t=0.067,rot=[13.8,0,19.3],ease="linear"},{t=0.1,rot=[12.5,0,36.9],ease="linear"},{t=0.133,rot=[10,0,70],ease="linear"},{t=0.5,rot=[10,0,70],ease="linear"}]
+arm_r=[{t=0,rot=[-20,0,34],ease="linear"},{t=0.067,rot=[-19.4,0,35.7],ease="linear"},{t=0.1,rot=[-16.1,0,44.8],ease="linear"},{t=0.133,rot=[-10,0,62],ease="linear"},{t=0.5,rot=[-10,0,62],ease="linear"}]
+chest=[{t=0,rot=[0,0,-2],ease="linear"},{t=0.067,rot=[0,0,-3.7],ease="linear"},{t=0.133,rot=[0,0,-11.6],ease="linear"},{t=0.5,rot=[0,0,-8],ease="linear"}]
+elbow_l=[{t=0,rot=[0,0,48],ease="linear"},{t=0.067,rot=[0,0,48.3],ease="linear"},{t=0.1,rot=[0,0,52.2],ease="linear"},{t=0.133,rot=[0,0,63.4],ease="linear"},{t=0.167,rot=[0,0,70],ease="linear"},{t=0.5,rot=[0,0,70],ease="linear"}]
+elbow_r=[{t=0,rot=[0,0,56],ease="linear"},{t=0.1,rot=[0,0,57.9],ease="linear"},{t=0.167,rot=[0,0,66],ease="linear"},{t=0.5,rot=[0,0,66],ease="linear"}]
+hand_r=[{t=0,ease="linear"},{t=0.1,rot=[0,0,1.5],ease="linear"},{t=0.133,rot=[0,0,8.4],ease="linear"},{t=0.167,rot=[0,0,20],ease="linear"},{t=0.5,rot=[0,0,20],ease="linear"}]
+head=[{t=0,rot=[0,0,2],ease="linear"},{t=0.067,rot=[0,0,2.4],ease="linear"},{t=0.133,rot=[0,0,8],ease="linear"},{t=0.5,rot=[0,0,8],ease="linear"}]
+hips=[{t=0,pos=[0,0.368,0],ease="linear"},{t=0.033,rot=[0,0,-0.1],pos=[-0.002,0.363,0],ease="linear"},{t=0.067,rot=[0,0,-0.5],pos=[-0.012,0.335,0],ease="linear"},{t=0.1,rot=[0,0,-1.5],pos=[-0.035,0.275,0],ease="linear"},{t=0.5,rot=[0,0,-1.5],pos=[-0.035,0.275,0],ease="linear"}]
+
+[clips.cast_big_s]
+length = 0.68
+looping = false
+events = [{t = 0.067, name = "hit"}]
+[clips.cast_big_s.tracks]
+arm_l=[{t=0,rot=[34.7,0,143.8],ease="linear"},{t=0.047,rot=[38.4,0,144],ease="linear"},{t=0.114,rot=[52,0,144],ease="linear"},{t=0.413,rot=[47.9,0,143.7],ease="linear"},{t=0.447,rot=[46.3,0,137.4],ease="linear"},{t=0.48,rot=[42.8,0,124.6],ease="linear"},{t=0.513,rot=[38.2,0,107.1],ease="linear"},{t=0.58,rot=[27.3,0,66.3],ease="linear"},{t=0.613,rot=[22.2,0,46.8],ease="linear"},{t=0.647,rot=[17.9,0,30.6],ease="linear"},{t=0.68,rot=[15,0,19.7],ease="linear"}]
+arm_r=[{t=0,rot=[-26.9,0,150],ease="linear"},{t=0.014,rot=[-27.1,0,150],ease="linear"},{t=0.047,rot=[-32.4,0,150],ease="linear"},{t=0.114,rot=[-52,0,150],ease="linear"},{t=0.413,rot=[-47.9,0,149.7],ease="linear"},{t=0.447,rot=[-46.6,0,144],ease="linear"},{t=0.48,rot=[-43.7,0,132.4],ease="linear"},{t=0.513,rot=[-39.9,0,116.6],ease="linear"},{t=0.613,rot=[-26.7,0,61.9],ease="linear"},{t=0.647,rot=[-23.2,0,47.3],ease="linear"},{t=0.68,rot=[-20.8,0,37.4],ease="linear"}]
+chest=[{t=0,rot=[0,0,24],ease="linear"},{t=0.114,rot=[0,0,28.4],ease="linear"},{t=0.447,rot=[0,0,17],ease="linear"},{t=0.613,rot=[0,0,1.7],ease="linear"},{t=0.68,rot=[0,0,-1.8],ease="linear"}]
+elbow_l=[{t=0,rot=[0,0,20.5],ease="linear"},{t=0.447,rot=[0,0,20.6],ease="linear"},{t=0.513,rot=[0,0,26.2],ease="linear"},{t=0.68,rot=[0,0,46.2],ease="linear"}]
+elbow_r=[{t=0,rot=[0,0,10],ease="linear"},{t=0.447,rot=[0,0,11],ease="linear"},{t=0.513,rot=[0,0,20.2],ease="linear"},{t=0.613,rot=[0,0,41.8],ease="linear"},{t=0.68,rot=[0,0,53.1],ease="linear"}]
+hand_l=[{t=0,rot=[0,-12.2,0],ease="linear"},{t=0.014,rot=[0,-12.3,0],ease="linear"},{t=0.08,rot=[0,12,0],ease="linear"},{t=0.114,rot=[0,12.3,0],ease="linear"},{t=0.18,rot=[0,-12,0],ease="linear"},{t=0.214,rot=[0,-12.3,0],ease="linear"},{t=0.28,rot=[0,11.9,0],ease="linear"},{t=0.314,rot=[0,12.3,0],ease="linear"},{t=0.38,rot=[0,-11.9,0],ease="linear"},{t=0.413,rot=[0,-12.3,0],ease="linear"},{t=0.48,rot=[0,11.9,0],ease="linear"},{t=0.513,rot=[0,12.3,0],ease="linear"},{t=0.58,rot=[0,-11.9,0],ease="linear"},{t=0.613,rot=[0,-12.3,0],ease="linear"},{t=0.68,rot=[0,11.9,0],ease="linear"}]
+hand_r=[{t=0,rot=[0,0,-59.9],ease="linear"},{t=0.447,rot=[0,0,-59.8],ease="linear"},{t=0.513,rot=[0,0,-50.4],ease="linear"},{t=0.68,rot=[0,0,-6.5],ease="linear"}]
+head=[{t=0,rot=[0,0,10],ease="linear"},{t=0.114,rot=[0,0,14],ease="linear"},{t=0.447,rot=[0,0,13.4],ease="linear"},{t=0.68,rot=[0,0,2.3],ease="linear"}]
+hips=[{t=0,rot=[0,0,3.1],pos=[0,0.543,0],ease="linear"},{t=0.014,rot=[0,0,3.1],pos=[0,0.532,0],ease="linear"},{t=0.08,rot=[0,0,3.6],pos=[0,0.425,0],ease="linear"},{t=0.413,rot=[0,0,3.4],pos=[0,0.423,0],ease="linear"},{t=0.68,pos=[0,0.368,0],ease="linear"}]
+
+[clips.cast_big_w]
+length = 0.8523
+looping = false
+[clips.cast_big_w.tracks]
+arm_l=[{t=0,rot=[14,0,16],ease="linear"},{t=0.033,rot=[14.2,0,16.4],ease="linear"},{t=0.133,rot=[21.9,0,31.9],ease="linear"},{t=0.233,rot=[25.2,0,38.5],ease="linear"},{t=0.566,rot=[26,0,40],ease="linear"},{t=0.6,rot=[27.5,0,59.9],ease="linear"},{t=0.633,rot=[30,0,91.6],ease="linear"},{t=0.666,rot=[31.7,0,114.1],ease="linear"},{t=0.7,rot=[32.8,0,129],ease="linear"},{t=0.733,rot=[33.5,0,137.9],ease="linear"},{t=0.766,rot=[33.9,0,142.3],ease="linear"},{t=0.852,rot=[34.7,0,143.8],ease="linear"}]
+arm_r=[{t=0,rot=[-20,0,34],ease="linear"},{t=0.233,rot=[-25.6,0,43.4],ease="linear"},{t=0.566,rot=[-26,0,44],ease="linear"},{t=0.6,rot=[-26,0,64.3],ease="linear"},{t=0.633,rot=[-26,0,96.6],ease="linear"},{t=0.666,rot=[-26,0,119.5],ease="linear"},{t=0.7,rot=[-26,0,134.7],ease="linear"},{t=0.733,rot=[-26,0,143.8],ease="linear"},{t=0.799,rot=[-26,0,149.8],ease="linear"},{t=0.852,rot=[-26.9,0,150],ease="linear"}]
+chest=[{t=0,rot=[0,0,-2],ease="linear"},{t=0.1,rot=[0,0,-16],ease="linear"},{t=0.2,rot=[0,0,-23.9],ease="linear"},{t=0.366,rot=[0,0,-26.2],ease="linear"},{t=0.566,rot=[0,0,-23],ease="linear"},{t=0.6,rot=[0,0,-6.9],ease="linear"},{t=0.633,rot=[0,0,5.3],ease="linear"},{t=0.7,rot=[0,0,19],ease="linear"},{t=0.766,rot=[0,0,23.2],ease="linear"},{t=0.852,rot=[0,0,24],ease="linear"}]
+elbow_l=[{t=0,rot=[0,0,48],ease="linear"},{t=0.033,rot=[0,0,48],ease="linear"},{t=0.133,rot=[0,0,78.6],ease="linear"},{t=0.167,rot=[0,0,86.1],ease="linear"},{t=0.233,rot=[0,0,95.4],ease="linear"},{t=0.333,rot=[0,0,99.8],ease="linear"},{t=0.566,rot=[0,0,100],ease="linear"},{t=0.6,rot=[0,0,98.9],ease="linear"},{t=0.633,rot=[0,0,70.8],ease="linear"},{t=0.666,rot=[0,0,50.3],ease="linear"},{t=0.7,rot=[0,0,36.2],ease="linear"},{t=0.733,rot=[0,0,27.4],ease="linear"},{t=0.799,rot=[0,0,20.5],ease="linear"},{t=0.852,rot=[0,0,20.5],ease="linear"}]
+elbow_r=[{t=0,rot=[0,0,56],ease="linear"},{t=0.033,rot=[0,0,56],ease="linear"},{t=0.133,rot=[0,0,72.5],ease="linear"},{t=0.233,rot=[0,0,81.5],ease="linear"},{t=0.333,rot=[0,0,83.9],ease="linear"},{t=0.6,rot=[0,0,82.9],ease="linear"},{t=0.633,rot=[0,0,57],ease="linear"},{t=0.666,rot=[0,0,38],ease="linear"},{t=0.7,rot=[0,0,25],ease="linear"},{t=0.733,rot=[0,0,16.8],ease="linear"},{t=0.766,rot=[0,0,12.3],ease="linear"},{t=0.852,rot=[0,0,10],ease="linear"}]
+hand_l=[{t=0,ease="linear"},{t=0.033,rot=[0,-12.1,0],ease="linear"},{t=0.067,rot=[0,-12.1,0],ease="linear"},{t=0.133,rot=[0,12.1,0],ease="linear"},{t=0.167,rot=[0,12.2,0],ease="linear"},{t=0.233,rot=[0,-12.1,0],ease="linear"},{t=0.267,rot=[0,-12.2,0],ease="linear"},{t=0.333,rot=[0,12.1,0],ease="linear"},{t=0.366,rot=[0,12.2,0],ease="linear"},{t=0.433,rot=[0,-12.1,0],ease="linear"},{t=0.466,rot=[0,-12.2,0],ease="linear"},{t=0.533,rot=[0,12,0],ease="linear"},{t=0.566,rot=[0,12.2,0],ease="linear"},{t=0.633,rot=[0,-12,0],ease="linear"},{t=0.666,rot=[0,-12.2,0],ease="linear"},{t=0.733,rot=[0,12,0],ease="linear"},{t=0.766,rot=[0,12.2,0],ease="linear"},{t=0.833,rot=[0,-12,0],ease="linear"},{t=0.852,rot=[0,-12.2,0],ease="linear"}]
+hand_r=[{t=0,ease="linear"},{t=0.067,rot=[0,0,-0.7],ease="linear"},{t=0.167,rot=[0,0,-13.4],ease="linear"},{t=0.267,rot=[0,0,-18.8],ease="linear"},{t=0.6,rot=[0,0,-20],ease="linear"},{t=0.7,rot=[0,0,-49],ease="linear"},{t=0.766,rot=[0,0,-57.8],ease="linear"},{t=0.852,rot=[0,0,-59.9],ease="linear"}]
+head=[{t=0,rot=[0,0,2],ease="linear"},{t=0.233,rot=[0,0,5.7],ease="linear"},{t=0.566,rot=[0,0,6],ease="linear"},{t=0.852,rot=[0,0,10],ease="linear"}]
+hips=[{t=0,pos=[0,0.368,0],ease="linear"},{t=0.067,rot=[0,0,-1.9],pos=[0,0.315,0],ease="linear"},{t=0.167,rot=[0,0,-3.4],pos=[0,0.273,0],ease="linear"},{t=0.533,rot=[0,0,-3.9],pos=[0,0.242,0],ease="linear"},{t=0.566,rot=[0,0,-2.7],pos=[0,0.296,0],ease="linear"},{t=0.6,rot=[0,0,-0.6],pos=[0,0.396,0],ease="linear"},{t=0.633,rot=[0,0,0.9],pos=[0,0.467,0],ease="linear"},{t=0.666,rot=[0,0,2],pos=[0,0.515,0],ease="linear"},{t=0.733,rot=[0,0,2.9],pos=[0,0.558,0],ease="linear"},{t=0.799,rot=[0,0,3],pos=[0,0.564,0],ease="linear"},{t=0.833,rot=[0,0,3],pos=[0,0.558,0],ease="linear"},{t=0.852,rot=[0,0,3.1],pos=[0,0.543,0],ease="linear"}]
+
+[clips.cast_s]
+length = 0.5294
+looping = false
+events = [{t = 0.067, name = "hit"}]
+[clips.cast_s.tracks]
+arm_l=[{t=0,rot=[20.1,0,49.8],ease="linear"},{t=0.03,rot=[20.8,0,47.6],ease="linear"},{t=0.064,rot=[26.6,0,30.1],ease="linear"},{t=0.097,rot=[39.7,0,-9.1],ease="linear"},{t=0.297,rot=[40,0,-10],ease="linear"},{t=0.33,rot=[38.5,0,-8.5],ease="linear"},{t=0.463,rot=[21.7,0,8.3],ease="linear"},{t=0.529,rot=[15,0,15],ease="linear"}]
+arm_r=[{t=0,rot=[-25.2,0,119.2],ease="linear"},{t=0.03,rot=[-25,0,119],ease="linear"},{t=0.064,rot=[-17.4,0,111.4],ease="linear"},{t=0.097,rot=[-0.4,0,94.4],ease="linear"},{t=0.297,rot=[0,0,93.9],ease="linear"},{t=0.33,rot=[-1.1,0,90.6],ease="linear"},{t=0.363,rot=[-3.6,0,83.3],ease="linear"},{t=0.463,rot=[-14,0,51.9],ease="linear"},{t=0.529,rot=[-19.3,0,36.2],ease="linear"}]
+chest=[{t=0,rot=[0,-24.4,7.8],ease="linear"},{t=0.03,rot=[0,-19.3,5.2],ease="linear"},{t=0.064,rot=[0,0.5,-5],ease="linear"},{t=0.097,rot=[0,18,-14],ease="linear"},{t=0.297,rot=[0,17.7,-13.8],ease="linear"},{t=0.529,rot=[0,0.2,-2.1],ease="linear"}]
+elbow_l=[{t=0,rot=[0,0,69.9],ease="linear"},{t=0.064,rot=[0,0,67],ease="linear"},{t=0.13,rot=[0,0,50],ease="linear"},{t=0.529,rot=[0,0,48.2],ease="linear"}]
+elbow_r=[{t=0,rot=[0,0,49.9],ease="linear"},{t=0.03,rot=[0,0,49.8],ease="linear"},{t=0.064,rot=[0,0,43.6],ease="linear"},{t=0.097,rot=[0,0,23.4],ease="linear"},{t=0.13,rot=[0,0,8],ease="linear"},{t=0.33,rot=[0,0,9],ease="linear"},{t=0.396,rot=[0,0,20.5],ease="linear"},{t=0.529,rot=[0,0,52.2],ease="linear"}]
+hand_r=[{t=0,rot=[0,0,-3.7],ease="linear"},{t=0.064,rot=[0,0,-6.2],ease="linear"},{t=0.097,rot=[0,0,-20.6],ease="linear"},{t=0.13,rot=[0,0,-50],ease="linear"},{t=0.33,rot=[0,0,-49.9],ease="linear"},{t=0.363,rot=[0,0,-46.8],ease="linear"},{t=0.396,rot=[0,0,-40.7],ease="linear"},{t=0.529,rot=[0,0,-6.8],ease="linear"}]
+head=[{t=0,rot=[0,33.8,-3.9],ease="linear"},{t=0.03,rot=[0,31.8,-3.4],ease="linear"},{t=0.064,rot=[0,15.5,1.3],ease="linear"},{t=0.097,rot=[0,-21.2,11.8],ease="linear"},{t=0.33,rot=[0,-20.7,11.4],ease="linear"},{t=0.529,rot=[0,-0.8,2.4],ease="linear"}]
+hips=[{t=0,rot=[0,-18.3,1],pos=[0.006,0.341,0],ease="linear"},{t=0.03,rot=[0,-10.9,0],pos=[0.035,0.336,0],ease="linear"},{t=0.064,rot=[0,8,-2.4],pos=[0.107,0.325,0],ease="linear"},{t=0.097,rot=[0,10,-2.7],pos=[0.116,0.324,0],ease="linear"},{t=0.263,rot=[0,10,-2.7],pos=[0.126,0.324,0],ease="linear"},{t=0.33,rot=[0,8.3,-2.2],pos=[0.105,0.332,0],ease="linear"},{t=0.463,rot=[0,1.5,-0.4],pos=[0.019,0.361,0],ease="linear"},{t=0.529,pos=[0,0.368,0],ease="linear"}]
+
+[clips.cast_w]
+length = 0.4353
+looping = false
+[clips.cast_w.tracks]
+arm_l=[{t=0,rot=[14,0,16],ease="linear"},{t=0.033,rot=[14.1,0,16.6],ease="linear"},{t=0.1,rot=[17,0,33.2],ease="linear"},{t=0.2,rot=[19.3,0,46.1],ease="linear"},{t=0.299,rot=[20,0,49.8],ease="linear"},{t=0.435,rot=[20.1,0,49.8],ease="linear"}]
+arm_r=[{t=0,rot=[-20,0,34],ease="linear"},{t=0.033,rot=[-20.1,0,35.6],ease="linear"},{t=0.067,rot=[-21.7,0,58.9],ease="linear"},{t=0.1,rot=[-23,0,77.5],ease="linear"},{t=0.133,rot=[-24,0,91.8],ease="linear"},{t=0.166,rot=[-24.8,0,102.5],ease="linear"},{t=0.233,rot=[-25.7,0,115.1],ease="linear"},{t=0.333,rot=[-26,0,120],ease="linear"},{t=0.435,rot=[-25.2,0,119.2],ease="linear"}]
+chest=[{t=0,rot=[0,0,-2],ease="linear"},{t=0.1,rot=[0,-13,4],ease="linear"},{t=0.166,rot=[0,-18.5,6.6],ease="linear"},{t=0.435,rot=[0,-24.4,7.8],ease="linear"}]
+elbow_l=[{t=0,rot=[0,0,48],ease="linear"},{t=0.033,rot=[0,0,48],ease="linear"},{t=0.133,rot=[0,0,61.2],ease="linear"},{t=0.2,rot=[0,0,66.6],ease="linear"},{t=0.435,rot=[0,0,69.9],ease="linear"}]
+elbow_r=[{t=0,rot=[0,0,56],ease="linear"},{t=0.2,rot=[0,0,50.9],ease="linear"},{t=0.435,rot=[0,0,49.9],ease="linear"}]
+hand_r=[{t=0,ease="linear"},{t=0.435,rot=[0,0,-3.7],ease="linear"}]
+head=[{t=0,rot=[0,0,2],ease="linear"},{t=0.033,rot=[0,0.6,1.9],ease="linear"},{t=0.1,rot=[0,17.2,-1],ease="linear"},{t=0.2,rot=[0,30.1,-3.3],ease="linear"},{t=0.299,rot=[0,33.8,-4],ease="linear"},{t=0.435,rot=[0,33.8,-3.9],ease="linear"}]
+hips=[{t=0,pos=[0,0.368,0],ease="linear"},{t=0.067,rot=[0,-9.9,0.6],pos=[0,0.355,0],ease="linear"},{t=0.166,rot=[0,-17.6,1.1],pos=[0,0.345,0],ease="linear"},{t=0.399,rot=[0,-20,1.2],pos=[0,0.342,0],ease="linear"},{t=0.435,rot=[0,-18.3,1],pos=[0.006,0.341,0],ease="linear"}]
+
+[clips.charge_s]
+length = 0.7477
+looping = false
+events = [{t = 0.067, name = "hit"}]
+[clips.charge_s.tracks]
+arm_l=[{t=0,rot=[8.8,0,56],ease="linear"},{t=0.013,rot=[9.3,0,53.6],ease="linear"},{t=0.047,rot=[13.4,0,34.4],ease="linear"},{t=0.08,rot=[20.7,0,-0.9],ease="linear"},{t=0.113,rot=[26,0,-26],ease="linear"},{t=0.514,rot=[26,0,-25.9],ease="linear"},{t=0.581,rot=[23.8,0,-18.3],ease="linear"},{t=0.681,rot=[17.5,0,3.6],ease="linear"},{t=0.748,rot=[14.4,0,14.5],ease="linear"}]
+arm_r=[{t=0,rot=[-21,0,-20.9],ease="linear"},{t=0.013,rot=[-20.4,0,-17.8],ease="linear"},{t=0.047,rot=[-15.5,0,6.7],ease="linear"},{t=0.08,rot=[-6.4,0,51.9],ease="linear"},{t=0.113,rot=[0,0,84],ease="linear"},{t=0.514,rot=[0,0,83.9],ease="linear"},{t=0.547,rot=[-1.2,0,81],ease="linear"},{t=0.581,rot=[-3.7,0,74.9],ease="linear"},{t=0.681,rot=[-14.1,0,48.7],ease="linear"},{t=0.748,rot=[-19.3,0,35.8],ease="linear"}]
+chest=[{t=0,rot=[0,-12.9,-21.4],ease="linear"},{t=0.013,rot=[0,-11.3,-22.5],ease="linear"},{t=0.047,rot=[0,-2,-28.9],ease="linear"},{t=0.08,rot=[0,12.8,-39.3],ease="linear"},{t=0.514,rot=[0,13.7,-39.3],ease="linear"},{t=0.581,rot=[0,10.4,-30.4],ease="linear"},{t=0.681,rot=[0,3.1,-10.3],ease="linear"},{t=0.748,rot=[0,0.1,-2.4],ease="linear"}]
+elbow_l=[{t=0,rot=[0,0,26.7],ease="linear"},{t=0.047,rot=[0,0,28.4],ease="linear"},{t=0.113,rot=[0,0,40],ease="linear"},{t=0.547,rot=[0,0,40.2],ease="linear"},{t=0.748,rot=[0,0,47.4],ease="linear"}]
+elbow_r=[{t=0,rot=[0,0,110.3],ease="linear"},{t=0.013,rot=[0,0,109.1],ease="linear"},{t=0.047,rot=[0,0,93.2],ease="linear"},{t=0.08,rot=[0,0,57.8],ease="linear"},{t=0.113,rot=[0,0,2.1],ease="linear"},{t=0.547,rot=[0,0,3.3],ease="linear"},{t=0.614,rot=[0,0,16.3],ease="linear"},{t=0.714,rot=[0,0,44.7],ease="linear"},{t=0.748,rot=[0,0,51.8],ease="linear"}]
+hand_r=[{t=0,rot=[0,0,-87.5],ease="linear"},{t=0.047,rot=[0,0,-87.3],ease="linear"},{t=0.147,rot=[0,0,-80],ease="linear"},{t=0.547,rot=[0,0,-79.7],ease="linear"},{t=0.581,rot=[0,0,-74.6],ease="linear"},{t=0.614,rot=[0,0,-64.6],ease="linear"},{t=0.748,rot=[0,0,-10.7],ease="linear"}]
+head=[{t=0,rot=[0,12.8,17.2],ease="linear"},{t=0.013,rot=[0,12.1,17.9],ease="linear"},{t=0.047,rot=[0,6.3,23.7],ease="linear"},{t=0.08,rot=[0,-4.4,34.4],ease="linear"},{t=0.113,rot=[0,-12,42],ease="linear"},{t=0.514,rot=[0,-12,41.9],ease="linear"},{t=0.581,rot=[0,-9.8,34.7],ease="linear"},{t=0.681,rot=[0,-3.5,13.8],ease="linear"},{t=0.748,rot=[0,-0.4,3.5],ease="linear"}]
+hips=[{t=0,rot=[0,0,-5.4],pos=[-0.085,0.211,0],ease="linear"},{t=0.013,rot=[0,0,-5.8],pos=[-0.052,0.213,0],ease="linear"},{t=0.047,rot=[0,0,-7.7],pos=[0.103,0.223,0],ease="linear"},{t=0.08,rot=[0,0,-9.3],pos=[0.23,0.23,0],ease="linear"},{t=0.28,rot=[0,0,-9.3],pos=[0.23,0.207,0],ease="linear"},{t=0.481,rot=[0,0,-9.3],pos=[0.23,0.242,0],ease="linear"},{t=0.514,rot=[0,0,-8.8],pos=[0.217,0.248,0],ease="linear"},{t=0.547,rot=[0,0,-7.7],pos=[0.19,0.263,0],ease="linear"},{t=0.681,rot=[0,0,-1.4],pos=[0.035,0.349,0],ease="linear"},{t=0.748,pos=[0,0.368,0],ease="linear"}]
+
+[clips.charge_w]
+length = 0.3873
+looping = false
+[clips.charge_w.tracks]
+arm_l=[{t=0,rot=[14,0,16],ease="linear"},{t=0.033,rot=[13.9,0,16.9],ease="linear"},{t=0.1,rot=[10.9,0,38.9],ease="linear"},{t=0.167,rot=[9.1,0,51.7],ease="linear"},{t=0.234,rot=[8.3,0,57.9],ease="linear"},{t=0.334,rot=[8,0,60],ease="linear"},{t=0.367,rot=[8.1,0,59.7],ease="linear"},{t=0.387,rot=[8.8,0,56],ease="linear"}]
+arm_r=[{t=0,rot=[-20,0,34],ease="linear"},{t=0.033,rot=[-20,0,32.8],ease="linear"},{t=0.067,rot=[-20.6,0,16],ease="linear"},{t=0.1,rot=[-21,0,2.8],ease="linear"},{t=0.167,rot=[-21.6,0,-14.7],ease="linear"},{t=0.234,rot=[-21.9,0,-23.1],ease="linear"},{t=0.334,rot=[-22,0,-26],ease="linear"},{t=0.367,rot=[-21.9,0,-25.6],ease="linear"},{t=0.387,rot=[-21,0,-20.9],ease="linear"}]
+chest=[{t=0,rot=[0,0,-2],ease="linear"},{t=0.1,rot=[0,-9.7,-12.4],ease="linear"},{t=0.167,rot=[0,-13.7,-16.7],ease="linear"},{t=0.367,rot=[0,-15.3,-19.7],ease="linear"},{t=0.387,rot=[0,-12.9,-21.4],ease="linear"}]
+elbow_l=[{t=0,rot=[0,0,48],ease="linear"},{t=0.033,rot=[0,0,48],ease="linear"},{t=0.134,rot=[0,0,34.5],ease="linear"},{t=0.2,rot=[0,0,29],ease="linear"},{t=0.387,rot=[0,0,26.7],ease="linear"}]
+elbow_r=[{t=0,rot=[0,0,56],ease="linear"},{t=0.033,rot=[0,0,56],ease="linear"},{t=0.134,rot=[0,0,90.5],ease="linear"},{t=0.2,rot=[0,0,104.3],ease="linear"},{t=0.267,rot=[0,0,110.4],ease="linear"},{t=0.367,rot=[0,0,112],ease="linear"},{t=0.387,rot=[0,0,110.3],ease="linear"}]
+hand_r=[{t=0,ease="linear"},{t=0.033,ease="linear"},{t=0.067,rot=[0,0,-3.6],ease="linear"},{t=0.1,rot=[0,0,-27.8],ease="linear"},{t=0.134,rot=[0,0,-46.8],ease="linear"},{t=0.167,rot=[0,0,-61.4],ease="linear"},{t=0.2,rot=[0,0,-72],ease="linear"},{t=0.267,rot=[0,0,-84],ease="linear"},{t=0.334,rot=[0,0,-87.7],ease="linear"},{t=0.387,rot=[0,0,-87.5],ease="linear"}]
+head=[{t=0,rot=[0,0,2],ease="linear"},{t=0.033,rot=[0,0.3,2.3],ease="linear"},{t=0.1,rot=[0,7.3,9.3],ease="linear"},{t=0.167,rot=[0,11.4,13.4],ease="linear"},{t=0.367,rot=[0,13.9,16.1],ease="linear"},{t=0.387,rot=[0,12.8,17.2],ease="linear"}]
+hips=[{t=0,pos=[0,0.368,0],ease="linear"},{t=0.067,rot=[0,0,-2.3],pos=[-0.082,0.286,0],ease="linear"},{t=0.134,rot=[0,0,-3.6],pos=[-0.13,0.238,0],ease="linear"},{t=0.234,rot=[0,0,-4.4],pos=[-0.158,0.21,0],ease="linear"},{t=0.334,rot=[0,0,-4.5],pos=[-0.16,0.207,0],ease="linear"},{t=0.367,rot=[0,0,-4.8],pos=[-0.135,0.208,0],ease="linear"},{t=0.387,rot=[0,0,-5.4],pos=[-0.085,0.211,0],ease="linear"}]
+
+[clips.dodge]
+length = 0.5375
+looping = false
+[clips.dodge.tracks]
+arm_l=[{t=0,rot=[14,0,16],ease="linear"},{t=0.034,rot=[14.4,0,14.1],ease="linear"},{t=0.067,rot=[18.5,0,-3.6],ease="linear"},{t=0.101,rot=[19.9,0,-9.4],ease="linear"},{t=0.134,rot=[20.1,0,-10.2],ease="linear"},{t=0.168,rot=[23,0,-17.4],ease="linear"},{t=0.235,rot=[33.3,0,-43.2],ease="linear"},{t=0.269,rot=[36,0,-49.9],ease="linear"},{t=0.302,rot=[33.1,0,-15.6],ease="linear"},{t=0.336,rot=[31.1,0,7.3],ease="linear"},{t=0.369,rot=[30.2,0,17.4],ease="linear"},{t=0.437,rot=[29.3,0,19.8],ease="linear"},{t=0.537,rot=[15.8,0,16.4],ease="linear"}]
+arm_r=[{t=0,rot=[-20,0,34],ease="linear"},{t=0.034,rot=[-20,0,30.8],ease="linear"},{t=0.067,rot=[-20,0,0.9],ease="linear"},{t=0.101,rot=[-20,0,-9],ease="linear"},{t=0.134,rot=[-20.1,0,-10.2],ease="linear"},{t=0.168,rot=[-23,0,-17.4],ease="linear"},{t=0.235,rot=[-33.3,0,-43.2],ease="linear"},{t=0.269,rot=[-36,0,-49.9],ease="linear"},{t=0.302,rot=[-33.1,0,-15.6],ease="linear"},{t=0.336,rot=[-31.1,0,7.3],ease="linear"},{t=0.369,rot=[-30.2,0,17.4],ease="linear"},{t=0.437,rot=[-29.6,0,20.6],ease="linear"},{t=0.537,rot=[-21.1,0,32.4],ease="linear"}]
+chest=[{t=0,rot=[0,0,-2],ease="linear"},{t=0.067,rot=[0,0,-25.9],ease="linear"},{t=0.134,rot=[0,0,-29.3],ease="linear"},{t=0.235,rot=[0,0,-39.5],ease="linear"},{t=0.336,rot=[0,0,-31.7],ease="linear"},{t=0.403,rot=[0,0,-30.8],ease="linear"},{t=0.437,rot=[0,0,-27],ease="linear"},{t=0.504,rot=[0,0,-9.2],ease="linear"},{t=0.537,rot=[0,0,-2.9],ease="linear"}]
+elbow_l=[{t=0,rot=[0,0,48],ease="linear"},{t=0.034,rot=[0,0,48],ease="linear"},{t=0.101,rot=[0,0,59],ease="linear"},{t=0.134,rot=[0,0,60],ease="linear"},{t=0.168,rot=[0,0,57.7],ease="linear"},{t=0.269,rot=[0,0,31.5],ease="linear"},{t=0.302,rot=[0,0,35.1],ease="linear"},{t=0.336,rot=[0,0,43.9],ease="linear"},{t=0.369,rot=[0,0,48.3],ease="linear"},{t=0.437,rot=[0,0,50],ease="linear"},{t=0.537,rot=[0,0,48.5],ease="linear"}]
+elbow_r=[{t=0,rot=[0,0,56],ease="linear"},{t=0.101,rot=[0,0,59.7],ease="linear"},{t=0.168,rot=[0,0,57.7],ease="linear"},{t=0.269,rot=[0,0,31.5],ease="linear"},{t=0.302,rot=[0,0,35.1],ease="linear"},{t=0.336,rot=[0,0,43.9],ease="linear"},{t=0.369,rot=[0,0,48.3],ease="linear"},{t=0.537,rot=[0,0,54.6],ease="linear"}]
+head=[{t=0,rot=[0,0,2],ease="linear"},{t=0.034,rot=[0,0,3.7],ease="linear"},{t=0.067,rot=[0,0,20.1],ease="linear"},{t=0.101,rot=[0,0,25.5],ease="linear"},{t=0.168,rot=[0,0,29],ease="linear"},{t=0.235,rot=[0,0,39.3],ease="linear"},{t=0.269,rot=[0,0,42],ease="linear"},{t=0.336,rot=[0,0,30.5],ease="linear"},{t=0.437,rot=[0,0,26.9],ease="linear"},{t=0.537,rot=[0,0,4.9],ease="linear"}]
+hips=[{t=0,pos=[0,0.368,0],ease="linear"},{t=0.034,rot=[0,0,-4.5],pos=[-0.033,0.235,0],ease="linear"},{t=0.067,rot=[0,0,-6.1],pos=[-0.045,0.189,0],ease="linear"},{t=0.101,rot=[0,0,-6.3],pos=[-0.046,0.184,0],ease="linear"},{t=0.134,rot=[0,0,-7],pos=[-0.019,0.218,0],ease="linear"},{t=0.202,rot=[0,0,-9.7],pos=[0.085,0.352,0],ease="linear"},{t=0.235,rot=[0,0,-10.5],pos=[0.114,0.39,0],ease="linear"},{t=0.269,rot=[0,0,-9.1],pos=[0.089,0.285,0],ease="linear"},{t=0.302,rot=[0,0,-8.1],pos=[0.069,0.207,0],ease="linear"},{t=0.336,rot=[0,0,-7.6],pos=[0.06,0.171,0],ease="linear"},{t=0.369,rot=[0,0,-7.5],pos=[0.058,0.161,0],ease="linear"},{t=0.403,rot=[0,0,-7.3],pos=[0.056,0.168,0],ease="linear"},{t=0.437,rot=[0,0,-5.6],pos=[0.043,0.214,0],ease="linear"},{t=0.504,rot=[0,0,-1],pos=[0.007,0.342,0],ease="linear"},{t=0.537,pos=[0,0.368,0],ease="linear"}]
+
+[clips.hurt]
+length = 0.4578
+looping = false
+[clips.hurt.tracks]
+arm_l=[{t=0,rot=[14,0,16],ease="linear"},{t=0.033,rot=[15.1,0,16.6],ease="linear"},{t=0.065,rot=[32.5,0,26],ease="linear"},{t=0.098,rot=[39,0,29.5],ease="linear"},{t=0.131,rot=[40,0,30],ease="linear"},{t=0.164,rot=[36,0,27.9],ease="linear"},{t=0.229,rot=[17.9,0,18.1],ease="linear"},{t=0.262,rot=[14,0,16],ease="linear"},{t=0.458,rot=[14,0,16],ease="linear"}]
+arm_r=[{t=0,rot=[-20,0,34],ease="linear"},{t=0.033,rot=[-20.9,0,33.8],ease="linear"},{t=0.065,rot=[-34.2,0,31.2],ease="linear"},{t=0.098,rot=[-39.2,0,30.2],ease="linear"},{t=0.131,rot=[-40,0,30],ease="linear"},{t=0.164,rot=[-37,0,30.6],ease="linear"},{t=0.229,rot=[-23,0,33.4],ease="linear"},{t=0.262,rot=[-20,0,34],ease="linear"},{t=0.458,rot=[-20,0,34],ease="linear"}]
+chest=[{t=0,rot=[0,0,-2],ease="linear"},{t=0.065,rot=[0,13.9,18.5],ease="linear"},{t=0.098,rot=[0,15.9,21.4],ease="linear"},{t=0.131,rot=[0,15.4,20.1],ease="linear"},{t=0.164,rot=[0,11.1,9.4],ease="linear"},{t=0.196,rot=[0,5.1,-5.3],ease="linear"},{t=0.229,rot=[0,0.7,-16.2],ease="linear"},{t=0.294,rot=[0,0,-15.9],ease="linear"},{t=0.458,rot=[0,0,-2.2],ease="linear"}]
+elbow_l=[{t=0,rot=[0,0,48],ease="linear"},{t=0.033,rot=[0,0,48],ease="linear"},{t=0.098,rot=[0,0,40.9],ease="linear"},{t=0.131,rot=[0,0,40],ease="linear"},{t=0.164,rot=[0,0,40.3],ease="linear"},{t=0.262,rot=[0,0,47.7],ease="linear"},{t=0.458,rot=[0,0,48],ease="linear"}]
+elbow_r=[{t=0,rot=[0,0,56],ease="linear"},{t=0.033,rot=[0,0,56],ease="linear"},{t=0.098,rot=[0,0,41.9],ease="linear"},{t=0.131,rot=[0,0,40.1],ease="linear"},{t=0.164,rot=[0,0,40.7],ease="linear"},{t=0.262,rot=[0,0,55.5],ease="linear"},{t=0.458,rot=[0,0,56],ease="linear"}]
+head=[{t=0,rot=[0,0,2],ease="linear"},{t=0.033,rot=[-0.6,0,2.5],ease="linear"},{t=0.065,rot=[-10,0,10.5],ease="linear"},{t=0.098,rot=[-13.5,0,13.5],ease="linear"},{t=0.131,rot=[-14,0,14],ease="linear"},{t=0.164,rot=[-11.9,0,11],ease="linear"},{t=0.229,rot=[-2.1,0,-3],ease="linear"},{t=0.262,rot=[0,0,-6],ease="linear"},{t=0.458,rot=[0,0,1.6],ease="linear"}]
+hips=[{t=0,pos=[0,0.368,0],ease="linear"},{t=0.033,rot=[0,9.7,2.1],pos=[-0.08,0.344,0],ease="linear"},{t=0.065,rot=[0,13.4,2.9],pos=[-0.11,0.335,0],ease="linear"},{t=0.098,rot=[0,14,3],pos=[-0.115,0.334,0],ease="linear"},{t=0.131,rot=[0,12,2.4],pos=[-0.115,0.326,0],ease="linear"},{t=0.196,rot=[0,2.3,-0.8],pos=[-0.115,0.285,0],ease="linear"},{t=0.229,rot=[0,0,-1.5],pos=[-0.115,0.276,0],ease="linear"},{t=0.294,rot=[0,0,-1.2],pos=[-0.092,0.294,0],ease="linear"},{t=0.392,rot=[0,0,-0.3],pos=[-0.023,0.35,0],ease="linear"},{t=0.458,pos=[0,0.368,0],ease="linear"}]
+
+[clips.idle]
+length = 2.497
+looping = true
+events = [{t = 0.0, name = "b1_24cba18c80f7"}]
+[clips.idle.tracks]
+arm_l=[{t=0,rot=[15.8,0,16],ease="linear"},{t=0.533,rot=[16.8,0,16],ease="linear"},{t=1.631,rot=[11,0,16],ease="linear"}]
+arm_r=[{t=0,rot=[-21.8,0,34],ease="linear"},{t=0.533,rot=[-22.8,0,34],ease="linear"},{t=1.631,rot=[-17,0,34],ease="linear"}]
+chest=[{t=0,rot=[0,0,-2],ease="linear"},{t=0.633,rot=[0,0,-4.6],ease="linear"},{t=1.798,rot=[0,0,0.6],ease="linear"}]
+elbow_l=[{t=0,rot=[0,0,53.7],ease="linear"},{t=0.1,rot=[0,0,50],ease="linear"},{t=0.2,rot=[0,0,53.9],ease="linear"},{t=0.333,rot=[0,0,49.6],ease="linear"},{t=0.433,rot=[0,0,52.8],ease="linear"},{t=0.533,rot=[0,0,48.1],ease="linear"},{t=0.666,rot=[0,0,50.6],ease="linear"},{t=0.766,rot=[0,0,45.9],ease="linear"},{t=0.866,rot=[0,0,48.8],ease="linear"},{t=0.966,rot=[0,0,44.1],ease="linear"},{t=1.099,rot=[0,0,46.9],ease="linear"},{t=1.199,rot=[0,0,42.4],ease="linear"},{t=1.298,rot=[0,0,46],ease="linear"},{t=1.432,rot=[0,0,42.2],ease="linear"},{t=1.532,rot=[0,0,46.3],ease="linear"},{t=1.631,rot=[0,0,42.8],ease="linear"},{t=1.764,rot=[0,0,47.6],ease="linear"},{t=1.864,rot=[0,0,44.7],ease="linear"},{t=1.964,rot=[0,0,49.6],ease="linear"},{t=2.064,rot=[0,0,46.8],ease="linear"},{t=2.197,rot=[0,0,51.8],ease="linear"},{t=2.297,rot=[0,0,48.7],ease="linear"},{t=2.397,rot=[0,0,53.2],ease="linear"}]
+elbow_r=[{t=0,rot=[0,0,59.8],ease="linear"},{t=1.365,rot=[0,0,52],ease="linear"}]
+head=[{t=0,rot=[0,-4.8,2],ease="linear"},{t=0.067,rot=[0,-7.3,2],ease="linear"},{t=0.167,rot=[0,-0.7,2],ease="linear"},{t=0.266,rot=[0,-5.7,2],ease="linear"},{t=0.4,rot=[0,1.5,2],ease="linear"},{t=0.499,rot=[0,-3,2],ease="linear"},{t=0.599,rot=[0,4.2,2],ease="linear"},{t=0.733,rot=[0,0.1,2],ease="linear"},{t=0.832,rot=[0,6.6,2],ease="linear"},{t=0.932,rot=[0,1.4,2],ease="linear"},{t=1.032,rot=[0,7.7,2],ease="linear"},{t=1.065,rot=[0,7.4,2],ease="linear"},{t=1.165,rot=[0,2.1,2],ease="linear"},{t=1.265,rot=[0,7.7,2],ease="linear"},{t=1.365,rot=[0,1.2,2],ease="linear"},{t=1.498,rot=[0,5.7,2],ease="linear"},{t=1.598,rot=[0,-1.1,2],ease="linear"},{t=1.698,rot=[0,3.6,2],ease="linear"},{t=1.831,rot=[0,-3.7,2],ease="linear"},{t=1.931,rot=[0,0.8,2],ease="linear"},{t=2.031,rot=[0,-6.2,2],ease="linear"},{t=2.131,rot=[0,-1.3,2],ease="linear"},{t=2.264,rot=[0,-7.7,2],ease="linear"},{t=2.364,rot=[0,-2,2],ease="linear"},{t=2.464,rot=[0,-7.7,2],ease="linear"}]
+hips=[{t=0,pos=[0,0.395,0],ease="linear"},{t=0.266,pos=[0,0.412,0],ease="linear"},{t=0.533,pos=[0,0.41,0],ease="linear"},{t=1.332,pos=[0,0.334,0],ease="linear"},{t=1.631,pos=[0,0.322,0],ease="linear"},{t=1.964,pos=[0,0.338,0],ease="linear"}]
+
+[clips.ko]
+length = 1.3625
+looping = false
+[clips.ko.tracks]
+arm_l=[{t=0,rot=[14,0,16],ease="linear"},{t=0.033,rot=[15.4,0,18.3],ease="linear"},{t=0.067,rot=[34.8,0,51],ease="linear"},{t=0.1,rot=[49,0,74.8],ease="linear"},{t=0.133,rot=[58.8,0,91.2],ease="linear"},{t=0.166,rot=[64.9,0,101.5],ease="linear"},{t=0.199,rot=[68.3,0,107.1],ease="linear"},{t=0.233,rot=[69.7,0,109.5],ease="linear"},{t=0.365,rot=[69.1,0,108.1],ease="linear"},{t=0.498,rot=[64.2,0,98.4],ease="linear"},{t=0.631,rot=[55.1,0,80.3],ease="linear"},{t=0.764,rot=[41.9,0,53.8],ease="linear"},{t=0.798,rot=[40,0,50],ease="linear"},{t=1.363,rot=[40,0,50],ease="linear"}]
+arm_r=[{t=0,rot=[-20,0,34],ease="linear"},{t=0.033,rot=[-21.2,0,35.9],ease="linear"},{t=0.067,rot=[-38.6,0,62.3],ease="linear"},{t=0.1,rot=[-51.3,0,81.5],ease="linear"},{t=0.133,rot=[-60,0,94.8],ease="linear"},{t=0.166,rot=[-65.5,0,103.1],ease="linear"},{t=0.233,rot=[-69.7,0,109.6],ease="linear"},{t=0.365,rot=[-69.1,0,108.1],ease="linear"},{t=0.498,rot=[-64.2,0,98.4],ease="linear"},{t=0.631,rot=[-55.1,0,80.3],ease="linear"},{t=0.764,rot=[-41.9,0,53.8],ease="linear"},{t=0.798,rot=[-40,0,50],ease="linear"},{t=1.363,rot=[-40,0,50],ease="linear"}]
+chest=[{t=0,rot=[0,0,-2],ease="linear"},{t=0.033,rot=[0,0,4.6],ease="linear"},{t=0.067,rot=[0,0,14.6],ease="linear"},{t=0.133,rot=[0,0,26.3],ease="linear"},{t=0.233,rot=[0,0,30.9],ease="linear"},{t=0.332,rot=[0,0,29.1],ease="linear"},{t=0.432,rot=[0,0,20.3],ease="linear"},{t=0.532,rot=[0,0,4.2],ease="linear"},{t=0.631,rot=[0,0,-19.2],ease="linear"},{t=0.698,rot=[0,0,-38.9],ease="linear"},{t=0.764,rot=[0,0,-61.8],ease="linear"},{t=0.798,rot=[0,0,-55],ease="linear"},{t=0.831,rot=[0,0,-41.9],ease="linear"},{t=0.864,rot=[0,0,-36],ease="linear"},{t=0.897,rot=[0,0,-36.7],ease="linear"},{t=0.997,rot=[0,0,-44.1],ease="linear"},{t=1.263,rot=[0,0,-77],ease="linear"},{t=1.363,rot=[0,0,-82.9],ease="linear"}]
+elbow_l=[{t=0,rot=[0,0,48],ease="linear"},{t=0.033,rot=[0,0,48],ease="linear"},{t=0.1,rot=[0,0,33.5],ease="linear"},{t=0.166,rot=[0,0,23.8],ease="linear"},{t=0.299,rot=[0,0,20],ease="linear"},{t=0.532,rot=[0,0,26.3],ease="linear"},{t=0.665,rot=[0,0,35.3],ease="linear"},{t=0.798,rot=[0,0,48],ease="linear"},{t=1.363,rot=[0,0,48],ease="linear"}]
+elbow_r=[{t=0,rot=[0,0,56],ease="linear"},{t=0.033,rot=[0,0,56],ease="linear"},{t=0.1,rot=[0,0,37.4],ease="linear"},{t=0.166,rot=[0,0,24.9],ease="linear"},{t=0.233,rot=[0,0,20.5],ease="linear"},{t=0.299,rot=[0,0,20],ease="linear"},{t=0.399,rot=[0,0,21.6],ease="linear"},{t=0.532,rot=[0,0,28.1],ease="linear"},{t=0.665,rot=[0,0,39.7],ease="linear"},{t=0.798,rot=[0,0,56],ease="linear"},{t=1.363,rot=[0,0,56],ease="linear"}]
+hand_r=[{t=0,ease="linear"},{t=0.332,rot=[0,0,-0.1],ease="linear"},{t=0.465,rot=[0,0,-5.9],ease="linear"},{t=0.631,rot=[0,0,-24.7],ease="linear"},{t=0.798,rot=[0,0,-56.7],ease="linear"},{t=0.831,rot=[0,0,-60],ease="linear"},{t=1.363,rot=[0,0,-60],ease="linear"}]
+head=[{t=0,rot=[0,0,2],ease="linear"},{t=0.033,rot=[0,0,2.6],ease="linear"},{t=0.1,rot=[0,0,17],ease="linear"},{t=0.166,rot=[0,0,23.8],ease="linear"},{t=0.266,rot=[0,0,26],ease="linear"},{t=0.365,rot=[0,0,24.3],ease="linear"},{t=0.465,rot=[0,0,18.1],ease="linear"},{t=0.565,rot=[0,0,7.7],ease="linear"},{t=0.665,rot=[0,0,-7.2],ease="linear"},{t=0.764,rot=[0,0,-26.4],ease="linear"},{t=0.798,rot=[0,0,-30],ease="linear"},{t=0.964,rot=[1.5,0,-30.8],ease="linear"},{t=1.263,rot=[16.8,0,-38.4],ease="linear"},{t=1.363,rot=[19.8,0,-39.9],ease="linear"}]
+hips=[{t=0,pos=[0,0.368,0],ease="linear"},{t=0.067,rot=[0,0,3.7],pos=[0,0.467,0],ease="linear"},{t=0.133,rot=[0,0,5.4],pos=[0,0.513,0],ease="linear"},{t=0.233,rot=[0,0,6],pos=[0,0.529,0],ease="linear"},{t=0.332,rot=[0,0,5.5],pos=[0,0.513,0],ease="linear"},{t=0.432,rot=[0,0,3.5],pos=[0,0.456,0],ease="linear"},{t=0.532,rot=[0,0,0.2],pos=[0,0.358,0],ease="linear"},{t=0.631,rot=[0,0,-4.6],pos=[0,0.219,0],ease="linear"},{t=0.731,rot=[0,0,-10.7],pos=[0,0.038,0],ease="linear"},{t=0.764,rot=[0,0,-12],ease="linear"},{t=0.93,rot=[1.2,0,-12.4],pos=[0,-0.005,0],ease="linear"},{t=1.23,rot=[13.4,0,-17],pos=[0,-0.058,0],ease="linear"},{t=1.363,rot=[16,0,-18],pos=[0,-0.069,0],ease="linear"}]
+
+[clips.leap_s]
+length = 0.7945
+looping = false
+events = [{t = 0.256, name = "hit"}]
+[clips.leap_s.tracks]
+arm_l=[{t=0,rot=[8,0,60],ease="linear"},{t=0.036,rot=[10,0,58.6],ease="linear"},{t=0.069,rot=[20.6,0,51.6],ease="linear"},{t=0.102,rot=[25,0,48.7],ease="linear"},{t=0.201,rot=[26,0,48],ease="linear"},{t=0.234,rot=[26.6,0,38],ease="linear"},{t=0.3,rot=[30,0,-22],ease="linear"},{t=0.432,rot=[30.3,0,-22.8],ease="linear"},{t=0.531,rot=[32,0,-27.9],ease="linear"},{t=0.597,rot=[30.3,0,-23.7],ease="linear"},{t=0.729,rot=[18.9,0,4.1],ease="linear"},{t=0.794,rot=[14.6,0,14.5],ease="linear"}]
+arm_r=[{t=0,rot=[-22,0,-26],ease="linear"},{t=0.036,rot=[-21.5,0,-5.3],ease="linear"},{t=0.069,rot=[-19.2,0,102.6],ease="linear"},{t=0.102,rot=[-18.2,0,147.9],ease="linear"},{t=0.135,rot=[-18,0,157.9],ease="linear"},{t=0.201,rot=[-18,0,158],ease="linear"},{t=0.234,rot=[-14.9,0,146],ease="linear"},{t=0.267,rot=[-5.1,0,108.8],ease="linear"},{t=0.3,rot=[4,0,74],ease="linear"},{t=0.399,rot=[4,0,74],ease="linear"},{t=0.432,rot=[4.5,0,71.7],ease="linear"},{t=0.531,rot=[7.9,0,53.3],ease="linear"},{t=0.564,rot=[7.5,0,51.7],ease="linear"},{t=0.63,rot=[1.6,0,47.9],ease="linear"},{t=0.729,rot=[-12.4,0,38.9],ease="linear"},{t=0.794,rot=[-19.1,0,34.6],ease="linear"}]
+chest=[{t=0,rot=[0,0,-34.8],ease="linear"},{t=0.069,rot=[0,0,9.4],ease="linear"},{t=0.102,rot=[0,0,16.6],ease="linear"},{t=0.168,rot=[0,0,19.3],ease="linear"},{t=0.201,rot=[0,0,18.1],ease="linear"},{t=0.234,rot=[0,0,-0.2],ease="linear"},{t=0.267,rot=[0,0,-37.7],ease="linear"},{t=0.3,rot=[0,0,-44.1],ease="linear"},{t=0.531,rot=[0,0,-44.1],ease="linear"},{t=0.564,rot=[0,0,-42.1],ease="linear"},{t=0.63,rot=[0,0,-31.4],ease="linear"},{t=0.729,rot=[0,0,-10.4],ease="linear"},{t=0.794,rot=[0,0,-2.4],ease="linear"}]
+elbow_l=[{t=0,rot=[0,0,26],ease="linear"},{t=0.036,rot=[0,0,26],ease="linear"},{t=0.102,rot=[0,0,38.1],ease="linear"},{t=0.234,rot=[0,0,40.2],ease="linear"},{t=0.3,rot=[0,0,43.8],ease="linear"},{t=0.432,rot=[0,0,43.9],ease="linear"},{t=0.564,rot=[0,0,40],ease="linear"},{t=0.794,rot=[0,0,47.4],ease="linear"}]
+elbow_r=[{t=0,rot=[0,0,112],ease="linear"},{t=0.036,rot=[0,0,112],ease="linear"},{t=0.069,rot=[0,0,80.8],ease="linear"},{t=0.102,rot=[0,0,55.1],ease="linear"},{t=0.135,rot=[0,0,46.8],ease="linear"},{t=0.234,rot=[0,0,44.6],ease="linear"},{t=0.267,rot=[0,0,33.1],ease="linear"},{t=0.3,rot=[0,0,10.3],ease="linear"},{t=0.333,rot=[0,0,8],ease="linear"},{t=0.531,rot=[0,0,6.2],ease="linear"},{t=0.597,rot=[0,0,8.6],ease="linear"},{t=0.63,rot=[0,0,14],ease="linear"},{t=0.762,rot=[0,0,46.4],ease="linear"},{t=0.794,rot=[0,0,52.4],ease="linear"}]
+hand_r=[{t=0,rot=[0,0,-88],ease="linear"},{t=0.036,rot=[0,0,-88],ease="linear"},{t=0.069,rot=[0,0,-71.2],ease="linear"},{t=0.102,rot=[0,0,-10.3],ease="linear"},{t=0.135,rot=[0,0,14.8],ease="linear"},{t=0.168,rot=[0,0,20],ease="linear"},{t=0.234,rot=[0,0,20],ease="linear"},{t=0.267,rot=[0,0,7.6],ease="linear"},{t=0.3,rot=[0,0,-28.2],ease="linear"},{t=0.333,rot=[0,0,-58],ease="linear"},{t=0.597,rot=[0,0,-58.8],ease="linear"},{t=0.663,rot=[0,0,-45.9],ease="linear"},{t=0.794,rot=[0,0,-7.4],ease="linear"}]
+head=[{t=0,rot=[0,0,30],ease="linear"},{t=0.036,rot=[0,0,26.2],ease="linear"},{t=0.069,rot=[0,0,6.2],ease="linear"},{t=0.102,rot=[0,0,-2.1],ease="linear"},{t=0.201,rot=[0,0,-4],ease="linear"},{t=0.234,rot=[0,0,3.1],ease="linear"},{t=0.3,rot=[0,0,46],ease="linear"},{t=0.564,rot=[0,0,45.3],ease="linear"},{t=0.63,rot=[0,0,36],ease="linear"},{t=0.729,rot=[0,0,13.9],ease="linear"},{t=0.794,rot=[0,0,3.5],ease="linear"}]
+hips=[{t=0,rot=[0,0,-6.9],pos=[0,0.136,0],ease="linear"},{t=0.036,rot=[0,0,-1.2],pos=[0,0.906,0],ease="linear"},{t=0.069,rot=[0,0,1.2],pos=[0,1.234,0],ease="linear"},{t=0.102,rot=[0,0,1.8],pos=[0,1.31,0],ease="linear"},{t=0.135,rot=[0,0,1.8],pos=[0,1.288,0],ease="linear"},{t=0.168,rot=[0,0,1.8],pos=[0,1.184,0],ease="linear"},{t=0.201,rot=[0,0,0.4],pos=[0.023,1.044,0],ease="linear"},{t=0.234,rot=[0,0,-4.3],pos=[0.102,0.611,0],ease="linear"},{t=0.267,rot=[0,0,-9.3],pos=[0.196,0.162,0],ease="linear"},{t=0.3,rot=[0,0,-9.3],pos=[0.178,0.144,0],ease="linear"},{t=0.366,rot=[0,0,-9.3],pos=[0.19,0.124,0],ease="linear"},{t=0.399,rot=[0,0,-9.3],pos=[0.178,0.134,0],ease="linear"},{t=0.432,rot=[0,0,-9.3],pos=[0.186,0.144,0],ease="linear"},{t=0.531,rot=[0,0,-9.2],pos=[0.182,0.195,0],ease="linear"},{t=0.597,rot=[0,0,-7.3],pos=[0.144,0.231,0],ease="linear"},{t=0.729,rot=[0,0,-1.3],pos=[0.025,0.344,0],ease="linear"},{t=0.794,pos=[0,0.368,0],ease="linear"}]
+
+[clips.leap_w]
+length = 0.6242
+looping = false
+[clips.leap_w.tracks]
+arm_l=[{t=0,rot=[14,0,16],ease="linear"},{t=0.033,rot=[13.9,0,16.8],ease="linear"},{t=0.066,rot=[12.2,0,29.1],ease="linear"},{t=0.132,rot=[9.9,0,46.3],ease="linear"},{t=0.231,rot=[8.3,0,57.9],ease="linear"},{t=0.624,rot=[8,0,60],ease="linear"}]
+arm_r=[{t=0,rot=[-20,0,34],ease="linear"},{t=0.033,rot=[-20,0,33],ease="linear"},{t=0.066,rot=[-20.6,0,16.1],ease="linear"},{t=0.132,rot=[-21.4,0,-7.4],ease="linear"},{t=0.165,rot=[-21.6,0,-14.8],ease="linear"},{t=0.231,rot=[-21.9,0,-23.2],ease="linear"},{t=0.297,rot=[-22,0,-25.8],ease="linear"},{t=0.624,rot=[-22,0,-26],ease="linear"}]
+chest=[{t=0,rot=[0,0,-2],ease="linear"},{t=0.099,rot=[0,0,-21.9],ease="linear"},{t=0.198,rot=[0,0,-32.4],ease="linear"},{t=0.297,rot=[0,0,-34.8],ease="linear"},{t=0.624,rot=[0,0,-34.8],ease="linear"}]
+elbow_l=[{t=0,rot=[0,0,48],ease="linear"},{t=0.033,rot=[0,0,48],ease="linear"},{t=0.132,rot=[0,0,34.5],ease="linear"},{t=0.198,rot=[0,0,29],ease="linear"},{t=0.363,rot=[0,0,26],ease="linear"},{t=0.624,rot=[0,0,26],ease="linear"}]
+elbow_r=[{t=0,rot=[0,0,56],ease="linear"},{t=0.033,rot=[0,0,56],ease="linear"},{t=0.066,rot=[0,0,65.7],ease="linear"},{t=0.132,rot=[0,0,90.5],ease="linear"},{t=0.165,rot=[0,0,98.6],ease="linear"},{t=0.231,rot=[0,0,108.1],ease="linear"},{t=0.33,rot=[0,0,112],ease="linear"},{t=0.624,rot=[0,0,112],ease="linear"}]
+hand_r=[{t=0,ease="linear"},{t=0.066,rot=[0,0,-3],ease="linear"},{t=0.099,rot=[0,0,-27.5],ease="linear"},{t=0.132,rot=[0,0,-46.7],ease="linear"},{t=0.165,rot=[0,0,-61.4],ease="linear"},{t=0.198,rot=[0,0,-72.1],ease="linear"},{t=0.264,rot=[0,0,-84.1],ease="linear"},{t=0.363,rot=[0,0,-88],ease="linear"},{t=0.624,rot=[0,0,-88],ease="linear"}]
+head=[{t=0,rot=[0,0,2],ease="linear"},{t=0.033,rot=[0,0,2.5],ease="linear"},{t=0.066,rot=[0,0,10.4],ease="linear"},{t=0.132,rot=[0,0,21.3],ease="linear"},{t=0.231,rot=[0,0,28.7],ease="linear"},{t=0.624,rot=[0,0,30],ease="linear"}]
+hips=[{t=0,pos=[0,0.368,0],ease="linear"},{t=0.066,rot=[0,0,-3.8],pos=[0,0.227,0],ease="linear"},{t=0.099,rot=[0,0,-5.1],pos=[0,0.18,0],ease="linear"},{t=0.165,rot=[0,0,-6.7],pos=[0,0.121,0],ease="linear"},{t=0.231,rot=[0,0,-7.4],pos=[0,0.097,0],ease="linear"},{t=0.594,rot=[0,0,-7.5],pos=[0,0.058,0],ease="linear"},{t=0.624,rot=[0,0,-6.9],pos=[0,0.136,0],ease="linear"}]
+
+[clips.rise]
+length = 1.3625
+looping = false
+[clips.rise.tracks]
+arm_l=[{t=0,rot=[40,0,50],ease="linear"},{t=0.565,rot=[40,0,50],ease="linear"},{t=0.598,rot=[41.9,0,53.8],ease="linear"},{t=0.731,rot=[55.1,0,80.3],ease="linear"},{t=0.864,rot=[64.2,0,98.4],ease="linear"},{t=0.997,rot=[69.1,0,108.1],ease="linear"},{t=1.13,rot=[69.7,0,109.5],ease="linear"},{t=1.163,rot=[68.3,0,107.1],ease="linear"},{t=1.196,rot=[64.9,0,101.5],ease="linear"},{t=1.23,rot=[58.8,0,91.2],ease="linear"},{t=1.263,rot=[49,0,74.8],ease="linear"},{t=1.296,rot=[34.8,0,51],ease="linear"},{t=1.329,rot=[15.4,0,18.3],ease="linear"},{t=1.363,rot=[14,0,16],ease="linear"}]
+arm_r=[{t=0,rot=[-40,0,50],ease="linear"},{t=0.565,rot=[-40,0,50],ease="linear"},{t=0.598,rot=[-41.9,0,53.8],ease="linear"},{t=0.731,rot=[-55.1,0,80.3],ease="linear"},{t=0.864,rot=[-64.2,0,98.4],ease="linear"},{t=0.997,rot=[-69.1,0,108.1],ease="linear"},{t=1.13,rot=[-69.7,0,109.6],ease="linear"},{t=1.196,rot=[-65.5,0,103.1],ease="linear"},{t=1.23,rot=[-60,0,94.8],ease="linear"},{t=1.263,rot=[-51.3,0,81.5],ease="linear"},{t=1.296,rot=[-38.6,0,62.3],ease="linear"},{t=1.329,rot=[-21.2,0,35.9],ease="linear"},{t=1.363,rot=[-20,0,34],ease="linear"}]
+chest=[{t=0,rot=[0,0,-82.9],ease="linear"},{t=0.1,rot=[0,0,-77],ease="linear"},{t=0.365,rot=[0,0,-44.1],ease="linear"},{t=0.465,rot=[0,0,-36.7],ease="linear"},{t=0.498,rot=[0,0,-36],ease="linear"},{t=0.532,rot=[0,0,-41.9],ease="linear"},{t=0.565,rot=[0,0,-55],ease="linear"},{t=0.598,rot=[0,0,-61.8],ease="linear"},{t=0.665,rot=[0,0,-38.9],ease="linear"},{t=0.731,rot=[0,0,-19.2],ease="linear"},{t=0.831,rot=[0,0,4.2],ease="linear"},{t=0.93,rot=[0,0,20.3],ease="linear"},{t=1.03,rot=[0,0,29.1],ease="linear"},{t=1.13,rot=[0,0,30.9],ease="linear"},{t=1.23,rot=[0,0,26.3],ease="linear"},{t=1.296,rot=[0,0,14.6],ease="linear"},{t=1.329,rot=[0,0,4.6],ease="linear"},{t=1.363,rot=[0,0,-2],ease="linear"}]
+elbow_l=[{t=0,rot=[0,0,48],ease="linear"},{t=0.565,rot=[0,0,48],ease="linear"},{t=0.698,rot=[0,0,35.3],ease="linear"},{t=0.831,rot=[0,0,26.3],ease="linear"},{t=1.063,rot=[0,0,20],ease="linear"},{t=1.196,rot=[0,0,23.8],ease="linear"},{t=1.263,rot=[0,0,33.5],ease="linear"},{t=1.329,rot=[0,0,48],ease="linear"},{t=1.363,rot=[0,0,48],ease="linear"}]
+elbow_r=[{t=0,rot=[0,0,56],ease="linear"},{t=0.565,rot=[0,0,56],ease="linear"},{t=0.698,rot=[0,0,39.7],ease="linear"},{t=0.831,rot=[0,0,28.1],ease="linear"},{t=0.964,rot=[0,0,21.6],ease="linear"},{t=1.063,rot=[0,0,20],ease="linear"},{t=1.13,rot=[0,0,20.5],ease="linear"},{t=1.196,rot=[0,0,24.9],ease="linear"},{t=1.263,rot=[0,0,37.4],ease="linear"},{t=1.329,rot=[0,0,56],ease="linear"},{t=1.363,rot=[0,0,56],ease="linear"}]
+hand_r=[{t=0,rot=[0,0,-60],ease="linear"},{t=0.532,rot=[0,0,-60],ease="linear"},{t=0.565,rot=[0,0,-56.7],ease="linear"},{t=0.731,rot=[0,0,-24.7],ease="linear"},{t=0.897,rot=[0,0,-5.9],ease="linear"},{t=1.03,rot=[0,0,-0.1],ease="linear"},{t=1.363,ease="linear"}]
+head=[{t=0,rot=[19.8,0,-39.9],ease="linear"},{t=0.1,rot=[16.8,0,-38.4],ease="linear"},{t=0.399,rot=[1.5,0,-30.8],ease="linear"},{t=0.565,rot=[0,0,-30],ease="linear"},{t=0.598,rot=[0,0,-26.4],ease="linear"},{t=0.698,rot=[0,0,-7.2],ease="linear"},{t=0.798,rot=[0,0,7.7],ease="linear"},{t=0.897,rot=[0,0,18.1],ease="linear"},{t=0.997,rot=[0,0,24.3],ease="linear"},{t=1.097,rot=[0,0,26],ease="linear"},{t=1.196,rot=[0,0,23.8],ease="linear"},{t=1.263,rot=[0,0,17],ease="linear"},{t=1.329,rot=[0,0,2.6],ease="linear"},{t=1.363,rot=[0,0,2],ease="linear"}]
+hips=[{t=0,rot=[16,0,-18],pos=[0,-0.069,0],ease="linear"},{t=0.133,rot=[13.4,0,-17],pos=[0,-0.058,0],ease="linear"},{t=0.432,rot=[1.2,0,-12.4],pos=[0,-0.005,0],ease="linear"},{t=0.598,rot=[0,0,-12],ease="linear"},{t=0.631,rot=[0,0,-10.7],pos=[0,0.038,0],ease="linear"},{t=0.731,rot=[0,0,-4.6],pos=[0,0.219,0],ease="linear"},{t=0.831,rot=[0,0,0.2],pos=[0,0.358,0],ease="linear"},{t=0.93,rot=[0,0,3.5],pos=[0,0.456,0],ease="linear"},{t=1.03,rot=[0,0,5.5],pos=[0,0.513,0],ease="linear"},{t=1.13,rot=[0,0,6],pos=[0,0.529,0],ease="linear"},{t=1.23,rot=[0,0,5.4],pos=[0,0.513,0],ease="linear"},{t=1.296,rot=[0,0,3.7],pos=[0,0.467,0],ease="linear"},{t=1.363,pos=[0,0.368,0],ease="linear"}]
+
+[clips.roar]
+length = 1.7025
+looping = false
+events = [{t = 0.766, name = "hit"}]
+[clips.roar.tracks]
+arm_l=[{t=0,rot=[14,0,16],ease="linear"},{t=0.033,rot=[13.6,0,16.6],ease="linear"},{t=0.1,rot=[3.8,0,31.3],ease="linear"},{t=0.167,rot=[-2.9,0,41.3],ease="linear"},{t=0.267,rot=[-8.2,0,49.3],ease="linear"},{t=0.401,rot=[-10,0,52],ease="linear"},{t=0.601,rot=[-9.8,0,52],ease="linear"},{t=0.634,rot=[-7.4,0,51.7],ease="linear"},{t=0.668,rot=[-0.6,0,50.8],ease="linear"},{t=0.701,rot=[12.3,0,49.3],ease="linear"},{t=0.734,rot=[32.1,0,46.8],ease="linear"},{t=0.801,rot=[88,0,40],ease="linear"},{t=1.135,rot=[85.4,0,40],ease="linear"},{t=1.369,rot=[79.8,0,39.2],ease="linear"},{t=1.402,rot=[75.7,0,37.8],ease="linear"},{t=1.469,rot=[62.7,0,33.2],ease="linear"},{t=1.602,rot=[30.6,0,21.8],ease="linear"},{t=1.669,rot=[18.6,0,17.6],ease="linear"},{t=1.702,rot=[15.1,0,16.4],ease="linear"}]
+arm_r=[{t=0,rot=[-20,0,34],ease="linear"},{t=0.033,rot=[-19.6,0,34.3],ease="linear"},{t=0.1,rot=[-8.9,0,41.7],ease="linear"},{t=0.167,rot=[-1.7,0,46.6],ease="linear"},{t=0.267,rot=[4,0,50.6],ease="linear"},{t=0.568,rot=[6,0,52],ease="linear"},{t=0.634,rot=[3.5,0,51.7],ease="linear"},{t=0.668,rot=[-3,0,50.8],ease="linear"},{t=0.701,rot=[-15.4,0,49.3],ease="linear"},{t=0.734,rot=[-34.3,0,46.8],ease="linear"},{t=0.801,rot=[-88,0,40],ease="linear"},{t=1.135,rot=[-85.4,0,40],ease="linear"},{t=1.369,rot=[-80,0,39.8],ease="linear"},{t=1.435,rot=[-70.9,0,38.9],ease="linear"},{t=1.636,rot=[-29,0,34.9],ease="linear"},{t=1.702,rot=[-21,0,34.1],ease="linear"}]
+chest=[{t=0,rot=[0,0,-2],ease="linear"},{t=0.134,rot=[0,0,-20],ease="linear"},{t=0.234,rot=[0,0,-27.3],ease="linear"},{t=0.367,rot=[0,0,-30.1],ease="linear"},{t=0.501,rot=[0,0,-28.4],ease="linear"},{t=0.601,rot=[0,0,-24.5],ease="linear"},{t=0.668,rot=[0,0,-17],ease="linear"},{t=0.701,rot=[0,0,-8.3],ease="linear"},{t=0.734,rot=[0,0,4.3],ease="linear"},{t=0.768,rot=[0,0,20.6],ease="linear"},{t=0.801,rot=[0,0,28.4],ease="linear"},{t=1.369,rot=[0,0,19.7],ease="linear"},{t=1.602,rot=[0,0,2.5],ease="linear"},{t=1.702,rot=[0,0,-1.9],ease="linear"}]
+elbow_l=[{t=0,rot=[0,0,48],ease="linear"},{t=0.033,rot=[0,0,48],ease="linear"},{t=0.067,rot=[0,0,56.9],ease="linear"},{t=0.134,rot=[0,0,80.7],ease="linear"},{t=0.167,rot=[0,0,89.5],ease="linear"},{t=0.267,rot=[0,0,105.7],ease="linear"},{t=0.367,rot=[0,0,111.4],ease="linear"},{t=0.601,rot=[0,0,112],ease="linear"},{t=0.634,rot=[0,0,111],ease="linear"},{t=0.668,rot=[0,0,106.6],ease="linear"},{t=0.701,rot=[0,0,96.9],ease="linear"},{t=0.734,rot=[0,0,80.7],ease="linear"},{t=0.768,rot=[0,0,57.6],ease="linear"},{t=0.801,rot=[0,0,27.9],ease="linear"},{t=0.835,rot=[0,0,16],ease="linear"},{t=1.369,rot=[0,0,16.4],ease="linear"},{t=1.435,rot=[0,0,20.4],ease="linear"},{t=1.636,rot=[0,0,42],ease="linear"},{t=1.702,rot=[0,0,46.8],ease="linear"}]
+elbow_r=[{t=0,rot=[0,0,56],ease="linear"},{t=0.033,rot=[0,0,56],ease="linear"},{t=0.167,rot=[0,0,91],ease="linear"},{t=0.267,rot=[0,0,104.7],ease="linear"},{t=0.367,rot=[0,0,109.5],ease="linear"},{t=0.601,rot=[0,0,110],ease="linear"},{t=0.634,rot=[0,0,109],ease="linear"},{t=0.668,rot=[0,0,104.7],ease="linear"},{t=0.701,rot=[0,0,95.2],ease="linear"},{t=0.734,rot=[0,0,79.4],ease="linear"},{t=0.768,rot=[0,0,56.8],ease="linear"},{t=0.801,rot=[0,0,27.6],ease="linear"},{t=0.835,rot=[0,0,16],ease="linear"},{t=1.369,rot=[0,0,16.5],ease="linear"},{t=1.435,rot=[0,0,21.5],ease="linear"},{t=1.636,rot=[0,0,48.4],ease="linear"},{t=1.702,rot=[0,0,54.5],ease="linear"}]
+hand_r=[{t=0,ease="linear"},{t=0.067,rot=[0,0,-0.6],ease="linear"},{t=0.167,rot=[0,0,-11.8],ease="linear"},{t=0.267,rot=[0,0,-17.5],ease="linear"},{t=0.701,rot=[0,0,-21],ease="linear"},{t=0.835,rot=[0,0,-30],ease="linear"},{t=1.402,rot=[0,0,-29],ease="linear"},{t=1.702,rot=[0,0,-1.9],ease="linear"}]
+head=[{t=0,rot=[0,0,2],ease="linear"},{t=0.033,rot=[0,-3.9,1.8],ease="linear"},{t=0.067,rot=[0,1.4,-0.9],ease="linear"},{t=0.1,rot=[0,3.4,-3.1],ease="linear"},{t=0.134,rot=[0,-2.6,-4.9],ease="linear"},{t=0.167,rot=[0,-2.5,-6.4],ease="linear"},{t=0.2,rot=[0,3.5,-7.6],ease="linear"},{t=0.267,rot=[0,-4,-9.1],ease="linear"},{t=0.334,rot=[0,3.9,-9.8],ease="linear"},{t=0.367,rot=[0,-1.5,-9.9],ease="linear"},{t=0.401,rot=[0,-3.4,-10],ease="linear"},{t=0.434,rot=[0,2.7,-10],ease="linear"},{t=0.467,rot=[0,2.5,-10],ease="linear"},{t=0.501,rot=[0,-3.5,-10],ease="linear"},{t=0.568,rot=[0,4,-10],ease="linear"},{t=0.634,rot=[0,-3.9,-9.1],ease="linear"},{t=0.668,rot=[0,1.6,-6.5],ease="linear"},{t=0.701,rot=[0,3.4,-1.8],ease="linear"},{t=0.734,rot=[0,-2.7,5.5],ease="linear"},{t=0.768,rot=[0,-2.4,15.3],ease="linear"},{t=0.801,rot=[0,3.6,26],ease="linear"},{t=0.868,rot=[0,-4,26],ease="linear"},{t=0.935,rot=[0,3.9,26],ease="linear"},{t=0.968,rot=[0,-1.6,26],ease="linear"},{t=1.002,rot=[0,-3.3,26],ease="linear"},{t=1.035,rot=[0,2.8,26],ease="linear"},{t=1.068,rot=[0,2.3,26],ease="linear"},{t=1.102,rot=[0,-3.6,26],ease="linear"},{t=1.168,rot=[0,4,26],ease="linear"},{t=1.235,rot=[0,-3.9,26],ease="linear"},{t=1.268,rot=[0,1.7,26],ease="linear"},{t=1.302,rot=[0,3.2,26],ease="linear"},{t=1.335,rot=[0,-2.9,26],ease="linear"},{t=1.369,rot=[0,-2.2,25.2],ease="linear"},{t=1.402,rot=[0,3.7,23.8],ease="linear"},{t=1.469,rot=[0,-4,19.2],ease="linear"},{t=1.536,rot=[0,3.8,13.5],ease="linear"},{t=1.569,rot=[0,-1.8,10.6],ease="linear"},{t=1.602,rot=[0,-3.2,7.8],ease="linear"},{t=1.636,rot=[0,2.9,5.5],ease="linear"},{t=1.669,rot=[0,2.2,3.6],ease="linear"},{t=1.702,rot=[0,-3.7,2.4],ease="linear"}]
+hips=[{t=0,pos=[0,0.368,0],ease="linear"},{t=0.167,rot=[0,0,-3.1],pos=[0,0.308,0],ease="linear"},{t=0.434,rot=[0,0,-3.9],pos=[0,0.292,0],ease="linear"},{t=0.634,rot=[0,0,-3.3],pos=[0.004,0.298,0],ease="linear"},{t=0.801,rot=[0,0,2.4],pos=[0.051,0.364,0],ease="linear"},{t=0.835,rot=[0,0,2.4],pos=[0.043,0.352,0],ease="linear"},{t=0.868,rot=[0,0,2.4],pos=[0.045,0.363,0],ease="linear"},{t=0.901,rot=[0,0,2.4],pos=[0.05,0.352,0],ease="linear"},{t=0.935,rot=[0,0,2.4],pos=[0.042,0.363,0],ease="linear"},{t=0.968,rot=[0,0,2.4],pos=[0.048,0.353,0],ease="linear"},{t=1.002,rot=[0,0,2.4],pos=[0.046,0.362,0],ease="linear"},{t=1.035,rot=[0,0,2.4],pos=[0.043,0.353,0],ease="linear"},{t=1.068,rot=[0,0,2.4],pos=[0.049,0.362,0],ease="linear"},{t=1.335,rot=[0,0,2.3],pos=[0.045,0.358,0],ease="linear"},{t=1.702,pos=[0,0.368,0],ease="linear"}]
+
+[clips.run]
+length = 1.0215
+looping = true
+speed = 3.4
+[clips.run.tracks]
+arm_l=[{t=0,rot=[14,0,16],ease="linear"},{t=0.165,rot=[14,0,29.8],ease="linear"},{t=0.297,rot=[14,0,31.8],ease="linear"},{t=0.395,rot=[14,0,26.6],ease="linear"},{t=0.626,rot=[14,0,5.4],ease="linear"},{t=0.758,rot=[14,0,-0.3],ease="linear"},{t=0.89,rot=[14,0,4.2],ease="linear"}]
+arm_r=[{t=0,rot=[-20,0,34],ease="linear"},{t=0.132,rot=[-20,0,27.5],ease="linear"},{t=0.264,rot=[-20,0,25],ease="linear"},{t=0.395,rot=[-20,0,28.1],ease="linear"},{t=0.725,rot=[-20,0,42.7],ease="linear"},{t=0.857,rot=[-20,0,41.6],ease="linear"}]
+chest=[{t=0,rot=[-2.1,13.6,-23.3],ease="linear"},{t=0.132,rot=[-3.6,9.4,-23.3],ease="linear"},{t=0.395,rot=[-0.3,-10.3,-23.3],ease="linear"},{t=0.527,rot=[2.4,-13.5,-23.3],ease="linear"},{t=0.659,rot=[3.6,-8.3,-23.3],ease="linear"},{t=0.89,rot=[0.7,9.4,-23.3],ease="linear"}]
+elbow_l=[{t=0,rot=[0,0,52.8],ease="linear"},{t=0.132,rot=[0,0,56.1],ease="linear"},{t=0.231,rot=[0,0,55.3],ease="linear"},{t=0.527,rot=[0,0,42.5],ease="linear"},{t=0.659,rot=[0,0,39.8],ease="linear"},{t=0.791,rot=[0,0,42.2],ease="linear"}]
+elbow_r=[{t=0,rot=[0,0,53.1],ease="linear"},{t=0.231,rot=[0,0,51.6],ease="linear"},{t=0.659,rot=[0,0,60.9],ease="linear"}]
+head=[{t=0,rot=[0,0,20.1],ease="linear"},{t=0.231,rot=[0,0,24],ease="linear"},{t=0.461,rot=[0,0,20.1],ease="linear"},{t=0.725,rot=[0,0,24],ease="linear"}]
+hips=[{t=0,rot=[0.7,-10.2,-7.8],pos=[0,0.391,0],ease="linear"},{t=0.099,rot=[1.6,-8.4,-7.8],pos=[0,0.406,0],ease="linear"},{t=0.33,rot=[1.3,4.5,-7.8],pos=[0,0.329,0],ease="linear"},{t=0.395,rot=[0.6,7.7,-7.8],pos=[0,0.34,0],ease="linear"},{t=0.527,rot=[-0.9,10.1,-7.8],pos=[0,0.397,0],ease="linear"},{t=0.626,rot=[-1.7,7.7,-7.8],pos=[0,0.403,0],ease="linear"},{t=0.791,rot=[-1.6,-1.5,-7.8],pos=[0,0.337,0],ease="linear"},{t=0.857,rot=[-1.1,-5.4,-7.8],pos=[0,0.33,0],ease="linear"}]
+
+[clips.shoot_s]
+length = 0.4979
+looping = false
+events = [{t = 0.067, name = "hit"}]
+[clips.shoot_s.tracks]
+arm_l=[{t=0,rot=[8,0,59.9],ease="linear"},{t=0.026,rot=[8.1,0,59.4],ease="linear"},{t=0.06,rot=[12,0,40.9],ease="linear"},{t=0.094,rot=[23.9,0,-16.1],ease="linear"},{t=0.127,rot=[26,0,-26],ease="linear"},{t=0.262,rot=[25.9,0,-25.7],ease="linear"},{t=0.296,rot=[25.1,0,-22.9],ease="linear"},{t=0.431,rot=[17.4,0,4.1],ease="linear"},{t=0.498,rot=[14.4,0,14.6],ease="linear"}]
+arm_r=[{t=0,rot=[-22,0,-25.8],ease="linear"},{t=0.026,rot=[-21.8,0,-25.2],ease="linear"},{t=0.06,rot=[-17.1,0,-1.6],ease="linear"},{t=0.094,rot=[-2.5,0,71.3],ease="linear"},{t=0.127,rot=[0,0,84],ease="linear"},{t=0.262,rot=[-0.1,0,83.7],ease="linear"},{t=0.296,rot=[-1.5,0,80.3],ease="linear"},{t=0.33,rot=[-4,0,74],ease="linear"},{t=0.431,rot=[-14.3,0,48.2],ease="linear"},{t=0.498,rot=[-19.3,0,35.7],ease="linear"}]
+chest=[{t=0,rot=[0,-19.5,-2.1],ease="linear"},{t=0.026,rot=[0,-17.8,-2.6],ease="linear"},{t=0.06,rot=[0,-3.1,-6.9],ease="linear"},{t=0.094,rot=[0,16,-12.4],ease="linear"},{t=0.262,rot=[0,15.5,-12.1],ease="linear"},{t=0.498,rot=[0,0.1,-2.1],ease="linear"}]
+elbow_l=[{t=0,rot=[0,0,26],ease="linear"},{t=0.06,rot=[0,0,27],ease="linear"},{t=0.127,rot=[0,0,40],ease="linear"},{t=0.296,rot=[0,0,40.3],ease="linear"},{t=0.498,rot=[0,0,47.4],ease="linear"}]
+elbow_r=[{t=0,rot=[0,0,112],ease="linear"},{t=0.026,rot=[0,0,112],ease="linear"},{t=0.06,rot=[0,0,103.8],ease="linear"},{t=0.094,rot=[0,0,54.9],ease="linear"},{t=0.127,rot=[0,0,2],ease="linear"},{t=0.296,rot=[0,0,3.9],ease="linear"},{t=0.363,rot=[0,0,17.4],ease="linear"},{t=0.464,rot=[0,0,45.2],ease="linear"},{t=0.498,rot=[0,0,52],ease="linear"}]
+hand_r=[{t=0,rot=[0,0,-87.9],ease="linear"},{t=0.094,rot=[0,0,-86],ease="linear"},{t=0.127,rot=[0,0,-80.4],ease="linear"},{t=0.296,rot=[0,0,-79.3],ease="linear"},{t=0.33,rot=[0,0,-73.4],ease="linear"},{t=0.363,rot=[0,0,-63.1],ease="linear"},{t=0.464,rot=[0,0,-21.8],ease="linear"},{t=0.498,rot=[0,0,-10.1],ease="linear"}]
+head=[{t=0,rot=[0,25.9,2],ease="linear"},{t=0.026,rot=[0,25.6,2],ease="linear"},{t=0.06,rot=[0,14.9,2],ease="linear"},{t=0.094,rot=[0,-18.2,2],ease="linear"},{t=0.127,rot=[0,-24,2],ease="linear"},{t=0.296,rot=[0,-22.2,2],ease="linear"},{t=0.498,rot=[0,-0.8,2],ease="linear"}]
+hips=[{t=0,rot=[0,-18.6,-0.1],pos=[0.005,0.333,0],ease="linear"},{t=0.026,rot=[0,-14.2,-0.5],pos=[0.022,0.331,0],ease="linear"},{t=0.06,rot=[0,4.6,-2],pos=[0.094,0.324,0],ease="linear"},{t=0.094,rot=[0,10,-2.4],pos=[0.116,0.322,0],ease="linear"},{t=0.228,rot=[0,10,-2.4],pos=[0.126,0.322,0],ease="linear"},{t=0.296,rot=[0,8.1,-1.9],pos=[0.102,0.331,0],ease="linear"},{t=0.431,rot=[0,1.5,-0.3],pos=[0.018,0.361,0],ease="linear"},{t=0.498,pos=[0,0.368,0],ease="linear"}]
+
+[clips.shoot_w]
+length = 0.5803
+looping = false
+[clips.shoot_w.tracks]
+arm_l=[{t=0,rot=[14,0,16],ease="linear"},{t=0.034,rot=[13.9,0,17],ease="linear"},{t=0.101,rot=[10.9,0,38.8],ease="linear"},{t=0.135,rot=[9.9,0,46.2],ease="linear"},{t=0.202,rot=[8.6,0,55.4],ease="linear"},{t=0.303,rot=[8,0,59.8],ease="linear"},{t=0.58,rot=[8,0,59.9],ease="linear"}]
+arm_r=[{t=0,rot=[-20,0,34],ease="linear"},{t=0.034,rot=[-20,0,32.6],ease="linear"},{t=0.067,rot=[-20.6,0,16],ease="linear"},{t=0.101,rot=[-21,0,2.9],ease="linear"},{t=0.135,rot=[-21.4,0,-7.2],ease="linear"},{t=0.202,rot=[-21.8,0,-19.7],ease="linear"},{t=0.303,rot=[-22,0,-25.8],ease="linear"},{t=0.58,rot=[-22,0,-25.8],ease="linear"}]
+chest=[{t=0,rot=[0,0,-2],ease="linear"},{t=0.169,rot=[0,-11.9,-2],ease="linear"},{t=0.58,rot=[0,-19.5,-2.1],ease="linear"}]
+elbow_l=[{t=0,rot=[0,0,48],ease="linear"},{t=0.034,rot=[0,0,48],ease="linear"},{t=0.135,rot=[0,0,34.5],ease="linear"},{t=0.202,rot=[0,0,29.1],ease="linear"},{t=0.371,rot=[0,0,26],ease="linear"},{t=0.58,rot=[0,0,26],ease="linear"}]
+elbow_r=[{t=0,rot=[0,0,56],ease="linear"},{t=0.034,rot=[0,0,56],ease="linear"},{t=0.135,rot=[0,0,90.4],ease="linear"},{t=0.169,rot=[0,0,98.4],ease="linear"},{t=0.236,rot=[0,0,108],ease="linear"},{t=0.337,rot=[0,0,111.9],ease="linear"},{t=0.58,rot=[0,0,112],ease="linear"}]
+hand_r=[{t=0,ease="linear"},{t=0.034,ease="linear"},{t=0.067,rot=[0,0,-4],ease="linear"},{t=0.101,rot=[0,0,-27.9],ease="linear"},{t=0.135,rot=[0,0,-46.8],ease="linear"},{t=0.169,rot=[0,0,-61.3],ease="linear"},{t=0.202,rot=[0,0,-71.9],ease="linear"},{t=0.27,rot=[0,0,-83.9],ease="linear"},{t=0.337,rot=[0,0,-87.7],ease="linear"},{t=0.58,rot=[0,0,-87.9],ease="linear"}]
+head=[{t=0,rot=[0,0,2],ease="linear"},{t=0.034,rot=[0,0.6,2],ease="linear"},{t=0.101,rot=[0,13.5,2],ease="linear"},{t=0.202,rot=[0,23.3,2],ease="linear"},{t=0.303,rot=[0,25.9,2],ease="linear"},{t=0.58,rot=[0,25.9,2],ease="linear"}]
+hips=[{t=0,pos=[0,0.368,0],ease="linear"},{t=0.067,rot=[0,-8.1,0],pos=[0,0.351,0],ease="linear"},{t=0.169,rot=[0,-14.2,0],pos=[0,0.337,0],ease="linear"},{t=0.573,rot=[0,-19.9,0],pos=[0.001,0.334,0],ease="linear"},{t=0.58,rot=[0,-18.6,-0.1],pos=[0.005,0.333,0],ease="linear"}]
+
+[clips.slam_s]
+length = 0.7657
+looping = false
+events = [{t = 0.067, name = "hit"}]
+[clips.slam_s.tracks]
+arm_l=[{t=0,rot=[33.8,0,143.6],ease="linear"},{t=0.037,rot=[30.2,0,135.1],ease="linear"},{t=0.07,rot=[19.2,0,109.4],ease="linear"},{t=0.104,rot=[4,0,74],ease="linear"},{t=0.501,rot=[4.1,0,73.2],ease="linear"},{t=0.567,rot=[5.9,0,63.1],ease="linear"},{t=0.7,rot=[11.8,0,29],ease="linear"},{t=0.766,rot=[13.7,0,17.6],ease="linear"}]
+arm_r=[{t=0,rot=[-25.9,0,149.5],ease="linear"},{t=0.037,rot=[-23.2,0,140.3],ease="linear"},{t=0.07,rot=[-15.1,0,112.5],ease="linear"},{t=0.104,rot=[-4,0,74],ease="linear"},{t=0.501,rot=[-4.2,0,73.5],ease="linear"},{t=0.567,rot=[-7,0,66.5],ease="linear"},{t=0.7,rot=[-16.4,0,43],ease="linear"},{t=0.766,rot=[-19.6,0,35.1],ease="linear"}]
+chest=[{t=0,rot=[0,0,24.4],ease="linear"},{t=0.004,rot=[0,0,24],ease="linear"},{t=0.037,rot=[0,0,6.5],ease="linear"},{t=0.07,rot=[0,0,-31.8],ease="linear"},{t=0.104,rot=[0,0,-49],ease="linear"},{t=0.203,rot=[0,0,-36.5],ease="linear"},{t=0.501,rot=[0,0,-26],ease="linear"},{t=0.7,rot=[0,0,-6.1],ease="linear"},{t=0.766,rot=[0,0,-2.2],ease="linear"}]
+elbow_l=[{t=0,rot=[0,0,19.7],ease="linear"},{t=0.037,rot=[0,0,19.5],ease="linear"},{t=0.137,rot=[0,0,10],ease="linear"},{t=0.534,rot=[0,0,11.6],ease="linear"},{t=0.766,rot=[0,0,45.8],ease="linear"}]
+elbow_r=[{t=0,rot=[0,0,10],ease="linear"},{t=0.501,rot=[0,0,10.1],ease="linear"},{t=0.567,rot=[0,0,16.1],ease="linear"},{t=0.7,rot=[0,0,42.7],ease="linear"},{t=0.766,rot=[0,0,53.3],ease="linear"}]
+hand_r=[{t=0,rot=[0,0,-59.8],ease="linear"},{t=0.07,rot=[0,0,-57.2],ease="linear"},{t=0.137,rot=[0,0,-40],ease="linear"},{t=0.534,rot=[0,0,-39.4],ease="linear"},{t=0.6,rot=[0,0,-32.2],ease="linear"},{t=0.766,rot=[0,0,-4],ease="linear"}]
+head=[{t=0,rot=[0,0,-13.6],ease="linear"},{t=0.037,rot=[0,0,-6.4],ease="linear"},{t=0.07,rot=[0,0,15.6],ease="linear"},{t=0.104,rot=[0,0,46],ease="linear"},{t=0.501,rot=[0,0,45.4],ease="linear"},{t=0.567,rot=[0,0,37.8],ease="linear"},{t=0.7,rot=[0,0,11.9],ease="linear"},{t=0.766,rot=[0,0,3.2],ease="linear"}]
+hips=[{t=0,rot=[0,0,2.3],pos=[-0.064,0.437,0],ease="linear"},{t=0.004,rot=[0,0,2.1],pos=[-0.06,0.432,0],ease="linear"},{t=0.037,rot=[0,0,-2.4],pos=[0.036,0.311,0],ease="linear"},{t=0.07,rot=[0,0,-9.3],pos=[0.199,0.124,0],ease="linear"},{t=0.104,rot=[0,0,-9.3],pos=[0.174,0.12,0],ease="linear"},{t=0.17,rot=[0,0,-9.3],pos=[0.191,0.095,0],ease="linear"},{t=0.203,rot=[0,0,-9.3],pos=[0.175,0.092,0],ease="linear"},{t=0.236,rot=[0,0,-9.3],pos=[0.19,0.099,0],ease="linear"},{t=0.335,rot=[0,0,-9.3],pos=[0.187,0.12,0],ease="linear"},{t=0.501,rot=[0,0,-8.6],pos=[0.17,0.174,0],ease="linear"},{t=0.7,rot=[0,0,-1],pos=[0.021,0.344,0],ease="linear"},{t=0.766,pos=[0,0.368,0],ease="linear"}]
+
+[clips.slam_w]
+length = 0.8233
+looping = false
+[clips.slam_w.tracks]
+arm_l=[{t=0,rot=[14,0,16],ease="linear"},{t=0.066,rot=[14.2,0,14.8],ease="linear"},{t=0.265,rot=[20.2,0,-9.5],ease="linear"},{t=0.331,rot=[22.1,0,-11.3],ease="linear"},{t=0.364,rot=[22.6,0,-4.3],ease="linear"},{t=0.397,rot=[23.6,0,8.8],ease="linear"},{t=0.464,rot=[26.5,0,47.1],ease="linear"},{t=0.563,rot=[31.4,0,110.8],ease="linear"},{t=0.596,rot=[32.7,0,127.3],ease="linear"},{t=0.629,rot=[33.6,0,138.9],ease="linear"},{t=0.662,rot=[34,0,143.9],ease="linear"},{t=0.823,rot=[33.8,0,143.6],ease="linear"}]
+arm_r=[{t=0,rot=[-20,0,34],ease="linear"},{t=0.066,rot=[-19.8,0,32.2],ease="linear"},{t=0.132,rot=[-18.9,0,21.4],ease="linear"},{t=0.265,rot=[-16.4,0,-6.1],ease="linear"},{t=0.298,rot=[-16.1,0,-9.4],ease="linear"},{t=0.331,rot=[-16,0,-9.3],ease="linear"},{t=0.364,rot=[-16.5,0,-2.1],ease="linear"},{t=0.397,rot=[-17.3,0,11.3],ease="linear"},{t=0.43,rot=[-18.5,0,29.4],ease="linear"},{t=0.53,rot=[-22.6,0,95.5],ease="linear"},{t=0.563,rot=[-23.9,0,115.9],ease="linear"},{t=0.596,rot=[-24.9,0,132.9],ease="linear"},{t=0.629,rot=[-25.7,0,144.8],ease="linear"},{t=0.662,rot=[-26,0,149.9],ease="linear"},{t=0.823,rot=[-25.9,0,149.5],ease="linear"}]
+chest=[{t=0,rot=[0,0,-2],ease="linear"},{t=0.066,rot=[0,0,-3.5],ease="linear"},{t=0.265,rot=[0,0,-19.4],ease="linear"},{t=0.331,rot=[0,0,-19.2],ease="linear"},{t=0.397,rot=[0,0,-10.9],ease="linear"},{t=0.53,rot=[0,0,16.4],ease="linear"},{t=0.596,rot=[0,0,27.2],ease="linear"},{t=0.662,rot=[0,0,30.6],ease="linear"},{t=0.794,rot=[0,0,27],ease="linear"},{t=0.823,rot=[0,0,24.4],ease="linear"}]
+elbow_l=[{t=0,rot=[0,0,48],ease="linear"},{t=0.099,rot=[0,0,46.7],ease="linear"},{t=0.331,rot=[0,0,30.1],ease="linear"},{t=0.629,rot=[0,0,20.6],ease="linear"},{t=0.823,rot=[0,0,19.7],ease="linear"}]
+elbow_r=[{t=0,rot=[0,0,56],ease="linear"},{t=0.099,rot=[0,0,54.2],ease="linear"},{t=0.331,rot=[0,0,30.1],ease="linear"},{t=0.43,rot=[0,0,26.2],ease="linear"},{t=0.596,rot=[0,0,13.1],ease="linear"},{t=0.695,rot=[0,0,10],ease="linear"},{t=0.823,rot=[0,0,10],ease="linear"}]
+hand_r=[{t=0,ease="linear"},{t=0.166,rot=[0,0,-1.6],ease="linear"},{t=0.397,rot=[0,0,-12.7],ease="linear"},{t=0.464,rot=[0,0,-22.7],ease="linear"},{t=0.596,rot=[0,0,-49.7],ease="linear"},{t=0.662,rot=[0,0,-58.5],ease="linear"},{t=0.823,rot=[0,0,-59.8],ease="linear"}]
+head=[{t=0,rot=[0,0,2],ease="linear"},{t=0.066,rot=[0,0,2.6],ease="linear"},{t=0.265,rot=[0,0,14.8],ease="linear"},{t=0.331,rot=[0,0,15.9],ease="linear"},{t=0.397,rot=[0,0,12],ease="linear"},{t=0.563,rot=[0,0,-7.6],ease="linear"},{t=0.629,rot=[0,0,-13],ease="linear"},{t=0.823,rot=[0,0,-13.6],ease="linear"}]
+hips=[{t=0,pos=[0,0.368,0],ease="linear"},{t=0.066,rot=[0,0,-0.5],pos=[0,0.353,0],ease="linear"},{t=0.232,rot=[0,0,-3.5],pos=[0,0.269,0],ease="linear"},{t=0.298,rot=[0,0,-3.9],pos=[0,0.259,0],ease="linear"},{t=0.364,rot=[0,0,-2.9],pos=[-0.012,0.283,0],ease="linear"},{t=0.53,rot=[0,0,2],pos=[-0.072,0.407,0],ease="linear"},{t=0.596,rot=[0,0,3.3],pos=[-0.089,0.442,0],ease="linear"},{t=0.794,rot=[0,0,3.5],pos=[-0.091,0.47,0],ease="linear"},{t=0.823,rot=[0,0,2.3],pos=[-0.064,0.437,0],ease="linear"}]
+
+[clips.spin_s]
+length = 0.7532
+looping = false
+events = [{t = 0.067, name = "hit"}]
+[clips.spin_s.tracks]
+arm_l=[{t=0,rot=[66,0,-10],ease="linear"},{t=0.483,rot=[66,0,-10],ease="linear"},{t=0.517,rot=[64.3,0,-9.2],ease="linear"},{t=0.585,rot=[52.6,0,-3.3],ease="linear"},{t=0.686,rot=[27.2,0,9.4],ease="linear"},{t=0.753,rot=[15.6,0,15.2],ease="linear"}]
+arm_r=[{t=0,rot=[-66,0,84],ease="linear"},{t=0.483,rot=[-66,0,84],ease="linear"},{t=0.517,rot=[-64.5,0,82.4],ease="linear"},{t=0.585,rot=[-54.1,0,71.1],ease="linear"},{t=0.652,rot=[-39,0,54.7],ease="linear"},{t=0.72,rot=[-25.5,0,40],ease="linear"},{t=0.753,rot=[-21.4,0,35.5],ease="linear"}]
+chest=[{t=0,rot=[0,10,-11.3],ease="linear"},{t=0.483,rot=[0,9.9,-11.2],ease="linear"},{t=0.753,rot=[0,0.1,-2.1],ease="linear"}]
+elbow_l=[{t=0,rot=[0,0,44],ease="linear"},{t=0.517,rot=[0,0,44],ease="linear"},{t=0.753,rot=[0,0,47.7],ease="linear"}]
+elbow_r=[{t=0,rot=[0,0,6],ease="linear"},{t=0.517,rot=[0,0,6.4],ease="linear"},{t=0.585,rot=[0,0,15.6],ease="linear"},{t=0.686,rot=[0,0,39.7],ease="linear"},{t=0.753,rot=[0,0,52.7],ease="linear"}]
+hand_r=[{t=0,rot=[0,0,-72],ease="linear"},{t=0.517,rot=[0,0,-72],ease="linear"},{t=0.551,rot=[0,0,-69.3],ease="linear"},{t=0.618,rot=[0,0,-52.6],ease="linear"},{t=0.72,rot=[0,0,-17.5],ease="linear"},{t=0.753,rot=[0,0,-8.1],ease="linear"}]
+head=[{t=0,rot=[0,14,2],ease="linear"},{t=0.517,rot=[0,13.5,2],ease="linear"},{t=0.753,rot=[0,0.4,2],ease="linear"}]
+hips=[{t=0,rot=[180,19.6,178.2],pos=[0,0.292,0],ease="linear"},{t=0.112,rot=[0,-61.1,-1.8],pos=[0,0.292,0],ease="linear"},{t=0.213,rot=[0,63.4,-1.8],pos=[0,0.292,0],ease="linear"},{t=0.281,rot=[-180,32.8,178.2],pos=[0,0.292,0],ease="linear"},{t=0.382,rot=[0,-88,-1.8],pos=[0,0.292,0],ease="linear"},{t=0.45,rot=[0,-5,-1.8],pos=[0,0.292,0],ease="linear"},{t=0.483,rot=[0,0,-1.8],pos=[0,0.294,0],ease="linear"},{t=0.753,pos=[0,0.368,0],ease="linear"}]
+
+[clips.spin_w]
+length = 0.4953
+looping = false
+[clips.spin_w.tracks]
+arm_l=[{t=0,rot=[14,0,16],ease="linear"},{t=0.034,rot=[13.5,0,16.8],ease="linear"},{t=0.068,rot=[7.2,0,26.5],ease="linear"},{t=0.101,rot=[2.7,0,33.6],ease="linear"},{t=0.169,rot=[-2.4,0,41.5],ease="linear"},{t=0.236,rot=[-3.9,0,43.8],ease="linear"},{t=0.337,rot=[-4,0,44],ease="linear"},{t=0.371,rot=[9.8,0,33.4],ease="linear"},{t=0.405,rot=[40.1,0,10],ease="linear"},{t=0.439,rot=[66,0,-10],ease="linear"},{t=0.495,rot=[66,0,-10],ease="linear"}]
+arm_r=[{t=0,rot=[-20,0,34],ease="linear"},{t=0.034,rot=[-21.6,0,35.1],ease="linear"},{t=0.068,rot=[-40.3,0,47.5],ease="linear"},{t=0.101,rot=[-53.9,0,56.6],ease="linear"},{t=0.135,rot=[-63.2,0,62.8],ease="linear"},{t=0.169,rot=[-69.1,0,66.7],ease="linear"},{t=0.236,rot=[-73.7,0,69.8],ease="linear"},{t=0.337,rot=[-74,0,70],ease="linear"},{t=0.371,rot=[-72.4,0,72.8],ease="linear"},{t=0.439,rot=[-66,0,84],ease="linear"},{t=0.495,rot=[-66,0,84],ease="linear"}]
+chest=[{t=0,rot=[0,0,-2],ease="linear"},{t=0.068,rot=[0,-15.1,-2],ease="linear"},{t=0.135,rot=[0,-25.7,-2],ease="linear"},{t=0.203,rot=[0,-29.5,-2],ease="linear"},{t=0.337,rot=[0,-30,-2],ease="linear"},{t=0.405,rot=[0,3.2,-9.7],ease="linear"},{t=0.439,rot=[0,10,-11.3],ease="linear"},{t=0.495,rot=[0,10,-11.3],ease="linear"}]
+elbow_l=[{t=0,rot=[0,0,48],ease="linear"},{t=0.034,rot=[0,0,48],ease="linear"},{t=0.169,rot=[0,0,58.4],ease="linear"},{t=0.371,rot=[0,0,60],ease="linear"},{t=0.439,rot=[0,0,46.2],ease="linear"},{t=0.495,rot=[0,0,44],ease="linear"}]
+elbow_r=[{t=0,rot=[0,0,56],ease="linear"},{t=0.034,rot=[0,0,56],ease="linear"},{t=0.169,rot=[0,0,42.1],ease="linear"},{t=0.371,rot=[0,0,40],ease="linear"},{t=0.439,rot=[0,0,10.7],ease="linear"},{t=0.472,rot=[0,0,6],ease="linear"},{t=0.495,rot=[0,0,6],ease="linear"}]
+hand_r=[{t=0,ease="linear"},{t=0.068,rot=[0,0,-1.2],ease="linear"},{t=0.135,rot=[0,0,-12.9],ease="linear"},{t=0.203,rot=[0,0,-18.3],ease="linear"},{t=0.371,rot=[0,0,-20],ease="linear"},{t=0.405,rot=[0,0,-31.9],ease="linear"},{t=0.439,rot=[0,0,-54.4],ease="linear"},{t=0.472,rot=[0,0,-72],ease="linear"},{t=0.495,rot=[0,0,-72],ease="linear"}]
+head=[{t=0,rot=[0,0,2],ease="linear"},{t=0.034,rot=[0,1.2,2],ease="linear"},{t=0.068,rot=[0,15,2],ease="linear"},{t=0.135,rot=[0,32,2],ease="linear"},{t=0.203,rot=[0,38.8,2],ease="linear"},{t=0.337,rot=[0,40,2],ease="linear"},{t=0.371,rot=[0,34.9,2],ease="linear"},{t=0.439,rot=[0,14,2],ease="linear"},{t=0.495,rot=[0,14,2],ease="linear"}]
+hips=[{t=0,pos=[0,0.368,0],ease="linear"},{t=0.034,rot=[0,-16.2,0],pos=[0,0.335,0],ease="linear"},{t=0.068,rot=[0,-28.1,0],pos=[0,0.311,0],ease="linear"},{t=0.101,rot=[0,-36.3,0],pos=[0,0.294,0],ease="linear"},{t=0.169,rot=[0,-44.4,0],pos=[0,0.278,0],ease="linear"},{t=0.304,rot=[0,-49.2,0],pos=[0,0.275,0],ease="linear"},{t=0.337,rot=[0,-34.2,-0.3],pos=[0,0.278,0],ease="linear"},{t=0.405,rot=[0,48.8,-1.8],pos=[0,0.292,0],ease="linear"},{t=0.495,rot=[180,19.6,178.2],pos=[0,0.292,0],ease="linear"}]
+
+[clips.stun]
+length = 1.6
+looping = true
+[clips.stun.tracks]
+arm_l=[{t=0,rot=[12,0,8],ease="linear"},{t=0.133,rot=[12,0,13.2],ease="linear"},{t=0.233,rot=[12,0,13.8],ease="linear"},{t=0.6,rot=[12,0,2],ease="linear"},{t=1,rot=[12,0,14],ease="linear"},{t=1.4,rot=[12,0,2],ease="linear"}]
+arm_r=[{t=0,rot=[-12,0,8],ease="linear"},{t=0.133,rot=[-12,0,13.2],ease="linear"},{t=0.233,rot=[-12,0,13.8],ease="linear"},{t=0.6,rot=[-12,0,2],ease="linear"},{t=1,rot=[-12,0,14],ease="linear"},{t=1.4,rot=[-12,0,2],ease="linear"}]
+chest=[{t=0,rot=[4.7,0,-20.9],ease="linear"},{t=0.333,rot=[7.5,0,-20.9],ease="linear"},{t=0.833,rot=[-5.5,0,-20.9],ease="linear"},{t=1.033,rot=[-8,0,-20.9],ease="linear"},{t=1.233,rot=[-5.8,0,-20.9],ease="linear"}]
+elbow_l=[{t=0,rot=[0,0,16]}]
+elbow_r=[{t=0,rot=[0,0,16]}]
+hand_r=[{t=0,rot=[0,0,-50]}]
+head=[{t=0,rot=[0,0,-22],ease="linear"},{t=0.2,rot=[9.9,0,-19.1],ease="linear"},{t=0.4,rot=[14,0,-12],ease="linear"},{t=0.6,rot=[9.9,0,-4.9],ease="linear"},{t=0.8,rot=[0,0,-2],ease="linear"},{t=1,rot=[-9.9,0,-4.9],ease="linear"},{t=1.2,rot=[-14,0,-12],ease="linear"},{t=1.4,rot=[-9.9,0,-19.1],ease="linear"}]
+hips=[{t=0,rot=[0,0,-2.1],pos=[0,0.253,0],ease="linear"},{t=0.267,rot=[0,0,-2.1],pos=[0,0.253,0.05],ease="linear"},{t=0.467,rot=[0,0,-2.1],pos=[0,0.253,0.056],ease="linear"},{t=0.633,rot=[0,0,-2.1],pos=[0,0.253,0.035],ease="linear"},{t=1,rot=[0,0,-2.1],pos=[0,0.253,-0.041],ease="linear"},{t=1.2,rot=[0,0,-2.1],pos=[0,0.253,-0.058],ease="linear"},{t=1.367,rot=[0,0,-2.1],pos=[0,0.253,-0.046],ease="linear"}]
+
+[clips.swing_1_s]
+length = 0.5079
+looping = false
+events = [{t = 0.067, name = "hit"}]
+[clips.swing_1_s.tracks]
+arm_l=[{t=0,rot=[26,0,47],ease="linear"},{t=0.05,rot=[26.1,0,46],ease="linear"},{t=0.116,rot=[30,0,-22],ease="linear"},{t=0.214,rot=[30,0,-22],ease="linear"},{t=0.279,rot=[28.3,0,-17.9],ease="linear"},{t=0.443,rot=[17.4,0,8],ease="linear"},{t=0.508,rot=[14.4,0,15],ease="linear"}]
+arm_r=[{t=0,rot=[-18,0,158],ease="linear"},{t=0.05,rot=[-17.4,0,155.6],ease="linear"},{t=0.083,rot=[-6.5,0,114],ease="linear"},{t=0.116,rot=[4,0,74],ease="linear"},{t=0.214,rot=[4,0,74],ease="linear"},{t=0.279,rot=[1.4,0,69.7],ease="linear"},{t=0.443,rot=[-15,0,42.4],ease="linear"},{t=0.508,rot=[-19.4,0,35],ease="linear"}]
+chest=[{t=0,rot=[0,-22.5,5.6],ease="linear"},{t=0.018,rot=[0,-23,5.7],ease="linear"},{t=0.05,rot=[0,-15.6,1.9],ease="linear"},{t=0.083,rot=[0,20,-16],ease="linear"},{t=0.214,rot=[0,25.8,-15.9],ease="linear"},{t=0.279,rot=[0,21.9,-13.8],ease="linear"},{t=0.443,rot=[0,4,-4.2],ease="linear"},{t=0.508,rot=[0,0.2,-2.1],ease="linear"}]
+elbow_l=[{t=0,rot=[0,0,40.1],ease="linear"},{t=0.083,rot=[0,0,40.8],ease="linear"},{t=0.116,rot=[0,0,44],ease="linear"},{t=0.508,rot=[0,0,47.8],ease="linear"}]
+elbow_r=[{t=0,rot=[0,0,46.4],ease="linear"},{t=0.05,rot=[0,0,46],ease="linear"},{t=0.083,rot=[0,0,38.6],ease="linear"},{t=0.116,rot=[0,0,8],ease="linear"},{t=0.246,rot=[0,0,8.4],ease="linear"},{t=0.279,rot=[0,0,11.2],ease="linear"},{t=0.344,rot=[0,0,22],ease="linear"},{t=0.443,rot=[0,0,42.9],ease="linear"},{t=0.508,rot=[0,0,53.3],ease="linear"}]
+hand_r=[{t=0,rot=[0,0,19.4],ease="linear"},{t=0.05,rot=[0,0,20],ease="linear"},{t=0.083,rot=[0,0,17.1],ease="linear"},{t=0.116,rot=[0,0,-24.1],ease="linear"},{t=0.148,rot=[0,0,-58],ease="linear"},{t=0.246,rot=[0,0,-58],ease="linear"},{t=0.312,rot=[0,0,-51.5],ease="linear"},{t=0.508,rot=[0,0,-5.5],ease="linear"}]
+head=[{t=0,rot=[0,34,-4],ease="linear"},{t=0.05,rot=[0,32.3,-3.5],ease="linear"},{t=0.083,rot=[0,2.5,4.4],ease="linear"},{t=0.116,rot=[0,-26,12],ease="linear"},{t=0.214,rot=[0,-26,12],ease="linear"},{t=0.279,rot=[0,-23.2,10.9],ease="linear"},{t=0.443,rot=[0,-5.5,4.1],ease="linear"},{t=0.508,rot=[0,-0.7,2.3],ease="linear"}]
+hips=[{t=0,rot=[0,-23.7,0.8],pos=[-0.052,0.349,0],ease="linear"},{t=0.018,rot=[0,-24.1,0.8],pos=[-0.052,0.349,0],ease="linear"},{t=0.083,rot=[0,14,-2.7],pos=[0.185,0.316,0],ease="linear"},{t=0.181,rot=[0,14,-2.7],pos=[0.207,0.308,0],ease="linear"},{t=0.246,rot=[0,12.5,-2.4],pos=[0.185,0.314,0],ease="linear"},{t=0.41,rot=[0,3,-0.6],pos=[0.045,0.355,0],ease="linear"},{t=0.475,rot=[0,0.4,-0.1],pos=[0.006,0.366,0],ease="linear"},{t=0.508,pos=[0,0.368,0],ease="linear"}]
+
+[clips.swing_1_w]
+length = 0.3093
+looping = false
+[clips.swing_1_w.tracks]
+arm_l=[{t=0,rot=[14,0,16],ease="linear"},{t=0.033,rot=[14.2,0,16.6],ease="linear"},{t=0.098,rot=[21.4,0,35.7],ease="linear"},{t=0.163,rot=[24.8,0,44.9],ease="linear"},{t=0.262,rot=[26,0,48],ease="linear"},{t=0.309,rot=[26,0,47],ease="linear"}]
+arm_r=[{t=0,rot=[-20,0,34],ease="linear"},{t=0.033,rot=[-20,0,36.2],ease="linear"},{t=0.065,rot=[-19.3,0,79],ease="linear"},{t=0.098,rot=[-18.8,0,110.3],ease="linear"},{t=0.131,rot=[-18.4,0,132],ease="linear"},{t=0.163,rot=[-18.2,0,145.9],ease="linear"},{t=0.196,rot=[-18.1,0,153.7],ease="linear"},{t=0.262,rot=[-18,0,158],ease="linear"},{t=0.309,rot=[-18,0,158],ease="linear"}]
+chest=[{t=0,rot=[0,0,-2],ease="linear"},{t=0.131,rot=[0,-17,4.6],ease="linear"},{t=0.309,rot=[0,-22.5,5.6],ease="linear"}]
+elbow_l=[{t=0,rot=[0,0,48],ease="linear"},{t=0.163,rot=[0,0,41.2],ease="linear"},{t=0.309,rot=[0,0,40.1],ease="linear"}]
+elbow_r=[{t=0,rot=[0,0,56],ease="linear"},{t=0.033,rot=[0,0,56],ease="linear"},{t=0.163,rot=[0,0,47.4],ease="linear"},{t=0.309,rot=[0,0,46.4],ease="linear"}]
+hand_r=[{t=0,ease="linear"},{t=0.065,rot=[0,0,0.7],ease="linear"},{t=0.131,rot=[0,0,12.5],ease="linear"},{t=0.196,rot=[0,0,18.1],ease="linear"},{t=0.309,rot=[0,0,19.4],ease="linear"}]
+head=[{t=0,rot=[0,0,2],ease="linear"},{t=0.033,rot=[0,0.6,1.9],ease="linear"},{t=0.098,rot=[0,20.9,-1.7],ease="linear"},{t=0.163,rot=[0,30.7,-3.4],ease="linear"},{t=0.229,rot=[0,33.8,-4],ease="linear"},{t=0.309,rot=[0,34,-4],ease="linear"}]
+hips=[{t=0,pos=[0,0.368,0],ease="linear"},{t=0.065,rot=[0,-13.3,0.5],pos=[-0.035,0.357,0],ease="linear"},{t=0.131,rot=[0,-19.8,0.8],pos=[-0.052,0.351,0],ease="linear"},{t=0.309,rot=[0,-23.7,0.8],pos=[-0.052,0.349,0],ease="linear"}]
+
+[clips.swing_2_s]
+length = 0.6059
+looping = false
+events = [{t = 0.067, name = "hit"}]
+[clips.swing_2_s.tracks]
+arm_l=[{t=0,rot=[-4,0,43.9],ease="linear"},{t=0.033,rot=[-1.8,0,41.2],ease="linear"},{t=0.067,rot=[12.4,0,23.9],ease="linear"},{t=0.101,rot=[40.4,0,-11.1],ease="linear"},{t=0.134,rot=[44.2,0,-21.3],ease="linear"},{t=0.168,rot=[45.7,0,-25.3],ease="linear"},{t=0.37,rot=[44.8,0,-24.5],ease="linear"},{t=0.438,rot=[37.5,0,-14.8],ease="linear"},{t=0.539,rot=[22,0,5.5],ease="linear"},{t=0.606,rot=[15,0,14.7],ease="linear"}]
+arm_r=[{t=0,rot=[-73.9,0,70],ease="linear"},{t=0.033,rot=[-70.6,0,70.7],ease="linear"},{t=0.067,rot=[-49.4,0,75.2],ease="linear"},{t=0.101,rot=[-4.3,0,83.5],ease="linear"},{t=0.134,rot=[30.2,0,78.3],ease="linear"},{t=0.168,rot=[43.6,0,76.3],ease="linear"},{t=0.202,rot=[46,0,76],ease="linear"},{t=0.336,rot=[46,0,76],ease="linear"},{t=0.37,rot=[43.6,0,74.5],ease="linear"},{t=0.404,rot=[37.3,0,70.5],ease="linear"},{t=0.438,rot=[28.4,0,64.8],ease="linear"},{t=0.505,rot=[6.9,0,51.1],ease="linear"},{t=0.572,rot=[-12.2,0,39],ease="linear"},{t=0.606,rot=[-18,0,35.3],ease="linear"}]
+chest=[{t=0,rot=[0,-48.5,-6],ease="linear"},{t=0.033,rot=[0,-40.5,-7.2],ease="linear"},{t=0.067,rot=[0,-13.4,-11.2],ease="linear"},{t=0.101,rot=[0,22.9,-12.7],ease="linear"},{t=0.134,rot=[0,40.4,-11.3],ease="linear"},{t=0.168,rot=[0,45.6,-10.9],ease="linear"},{t=0.303,rot=[0,48.9,-10.9],ease="linear"},{t=0.37,rot=[0,45.4,-10.2],ease="linear"},{t=0.438,rot=[0,32.4,-7.9],ease="linear"},{t=0.539,rot=[0,9.1,-3.6],ease="linear"},{t=0.606,rot=[0,0.4,-2.1],ease="linear"}]
+elbow_l=[{t=0,rot=[0,0,60],ease="linear"},{t=0.067,rot=[0,0,57.1],ease="linear"},{t=0.134,rot=[0,0,42.1],ease="linear"},{t=0.168,rot=[0,0,40.5],ease="linear"},{t=0.37,rot=[0,0,40.1],ease="linear"},{t=0.606,rot=[0,0,47.5],ease="linear"}]
+elbow_r=[{t=0,rot=[0,0,39.9],ease="linear"},{t=0.033,rot=[0,0,39.7],ease="linear"},{t=0.067,rot=[0,0,33.9],ease="linear"},{t=0.101,rot=[0,0,16.2],ease="linear"},{t=0.134,rot=[0,0,13.5],ease="linear"},{t=0.168,rot=[0,0,20],ease="linear"},{t=0.202,rot=[0,0,21.9],ease="linear"},{t=0.37,rot=[0,0,22.4],ease="linear"},{t=0.404,rot=[0,0,24.8],ease="linear"},{t=0.606,rot=[0,0,53.8],ease="linear"}]
+hand_r=[{t=0,rot=[0,0,-19.7],ease="linear"},{t=0.033,rot=[0,0,-20],ease="linear"},{t=0.067,rot=[0,0,-23.3],ease="linear"},{t=0.101,rot=[0,0,-41.4],ease="linear"},{t=0.134,rot=[0,0,-71.7],ease="linear"},{t=0.37,rot=[0,0,-70],ease="linear"},{t=0.404,rot=[0,0,-67.1],ease="linear"},{t=0.471,rot=[0,0,-50.6],ease="linear"},{t=0.572,rot=[0,0,-16.8],ease="linear"},{t=0.606,rot=[0,0,-7.7],ease="linear"}]
+head=[{t=0,rot=[0,65.9,2],ease="linear"},{t=0.033,rot=[0,62.4,2.3],ease="linear"},{t=0.067,rot=[0,39.9,4.2],ease="linear"},{t=0.101,rot=[0,-7.4,7.6],ease="linear"},{t=0.134,rot=[0,-39.3,3.8],ease="linear"},{t=0.168,rot=[0,-51.8,2.3],ease="linear"},{t=0.202,rot=[0,-54,2],ease="linear"},{t=0.37,rot=[0,-52,2],ease="linear"},{t=0.438,rot=[0,-39.6,2],ease="linear"},{t=0.539,rot=[0,-13.5,2],ease="linear"},{t=0.606,rot=[0,-1.6,2],ease="linear"}]
+hips=[{t=0,rot=[0,-38,-0.1],pos=[0.006,0.307,0.055],ease="linear"},{t=0.033,rot=[0,-25.2,-0.9],pos=[0.046,0.3,0.038],ease="linear"},{t=0.067,rot=[0,4,-2.7],pos=[0.138,0.283,0],ease="linear"},{t=0.101,rot=[0,24.3,-2.3],pos=[0.153,0.289,0],ease="linear"},{t=0.134,rot=[0,32.4,-2.1],pos=[0.16,0.292,0],ease="linear"},{t=0.269,rot=[0,36.5,-2.1],pos=[0.161,0.292,0],ease="linear"},{t=0.336,rot=[0,35.8,-2],pos=[0.156,0.294,0],ease="linear"},{t=0.404,rot=[0,27.6,-1.6],pos=[0.12,0.311,0],ease="linear"},{t=0.539,rot=[0,4.7,-0.3],pos=[0.021,0.358,0],ease="linear"},{t=0.606,pos=[0,0.368,0],ease="linear"}]
+
+[clips.swing_2_w]
+length = 0.4723
+looping = false
+[clips.swing_2_w.tracks]
+arm_l=[{t=0,rot=[14,0,16],ease="linear"},{t=0.034,rot=[13.6,0,16.6],ease="linear"},{t=0.101,rot=[5.1,0,29.8],ease="linear"},{t=0.202,rot=[-1.7,0,40.4],ease="linear"},{t=0.303,rot=[-3.8,0,43.7],ease="linear"},{t=0.472,rot=[-4,0,43.9],ease="linear"}]
+arm_r=[{t=0,rot=[-20,0,34],ease="linear"},{t=0.034,rot=[-21.2,0,34.8],ease="linear"},{t=0.067,rot=[-35.3,0,44.2],ease="linear"},{t=0.101,rot=[-46.6,0,51.7],ease="linear"},{t=0.135,rot=[-55.5,0,57.7],ease="linear"},{t=0.202,rot=[-67.1,0,65.4],ease="linear"},{t=0.303,rot=[-73.5,0,69.7],ease="linear"},{t=0.472,rot=[-73.9,0,70],ease="linear"}]
+chest=[{t=0,rot=[0,0,-2],ease="linear"},{t=0.034,rot=[0,-6.6,-2.6],ease="linear"},{t=0.101,rot=[0,-25.3,-4.3],ease="linear"},{t=0.169,rot=[0,-36.4,-5.3],ease="linear"},{t=0.236,rot=[0,-41.9,-5.8],ease="linear"},{t=0.371,rot=[0,-44.1,-6],ease="linear"},{t=0.472,rot=[0,-48.5,-6],ease="linear"}]
+elbow_l=[{t=0,rot=[0,0,48],ease="linear"},{t=0.236,rot=[0,0,58.9],ease="linear"},{t=0.472,rot=[0,0,60],ease="linear"}]
+elbow_r=[{t=0,rot=[0,0,56],ease="linear"},{t=0.034,rot=[0,0,56],ease="linear"},{t=0.135,rot=[0,0,46.6],ease="linear"},{t=0.236,rot=[0,0,41.5],ease="linear"},{t=0.472,rot=[0,0,39.9],ease="linear"}]
+hand_r=[{t=0,ease="linear"},{t=0.067,rot=[0,0,-0.9],ease="linear"},{t=0.135,rot=[0,0,-10.1],ease="linear"},{t=0.236,rot=[0,0,-17.5],ease="linear"},{t=0.472,rot=[0,0,-19.7],ease="linear"}]
+head=[{t=0,rot=[0,0,2],ease="linear"},{t=0.034,rot=[0,1.4,2],ease="linear"},{t=0.067,rot=[0,18.7,2],ease="linear"},{t=0.101,rot=[0,32.5,2],ease="linear"},{t=0.135,rot=[0,43.4,2],ease="linear"},{t=0.202,rot=[0,57.5,2],ease="linear"},{t=0.303,rot=[0,65.4,2],ease="linear"},{t=0.472,rot=[0,65.9,2],ease="linear"}]
+hips=[{t=0,pos=[0,0.368,0],ease="linear"},{t=0.067,rot=[0,-17.2,0],pos=[0,0.339,0.028],ease="linear"},{t=0.169,rot=[0,-31.2,0],pos=[0,0.316,0.05],ease="linear"},{t=0.438,rot=[0,-40,0],pos=[0,0.308,0.058],ease="linear"},{t=0.472,rot=[0,-38,-0.1],pos=[0.006,0.307,0.055],ease="linear"}]
+
+[clips.swing_3_s]
+length = 0.7162
+looping = false
+events = [{t = 0.067, name = "hit"}]
+[clips.swing_3_s.tracks]
+arm_l=[{t=0,rot=[26.1,0,46.7],ease="linear"},{t=0.012,rot=[26.1,0,46],ease="linear"},{t=0.045,rot=[26.9,0,32.9],ease="linear"},{t=0.079,rot=[28.6,0,2.8],ease="linear"},{t=0.113,rot=[30,0,-22],ease="linear"},{t=0.213,rot=[30.1,0,-22.2],ease="linear"},{t=0.414,rot=[32,0,-28],ease="linear"},{t=0.481,rot=[30.4,0,-24.2],ease="linear"},{t=0.548,rot=[26,0,-13.3],ease="linear"},{t=0.649,rot=[18,0,6.3],ease="linear"},{t=0.716,rot=[14.5,0,14.9],ease="linear"}]
+arm_r=[{t=0,rot=[-17.6,0,156.5],ease="linear"},{t=0.012,rot=[-17.4,0,155.6],ease="linear"},{t=0.045,rot=[-13.3,0,139.9],ease="linear"},{t=0.079,rot=[-3.8,0,103.8],ease="linear"},{t=0.113,rot=[4,0,74],ease="linear"},{t=0.247,rot=[4.6,0,71.2],ease="linear"},{t=0.381,rot=[7.7,0,55.8],ease="linear"},{t=0.448,rot=[7.5,0,51.7],ease="linear"},{t=0.515,rot=[2.5,0,48.5],ease="linear"},{t=0.649,rot=[-13.9,0,38],ease="linear"},{t=0.716,rot=[-19.3,0,34.5],ease="linear"}]
+chest=[{t=0,rot=[0,-7.6,24.8],ease="linear"},{t=0.012,rot=[0,-7.3,22.8],ease="linear"},{t=0.045,rot=[0,-4.9,3.2],ease="linear"},{t=0.079,rot=[0,-0.6,-33],ease="linear"},{t=0.113,rot=[0,0,-35.4],ease="linear"},{t=0.18,rot=[0,0,-29],ease="linear"},{t=0.448,rot=[0,0,-28.3],ease="linear"},{t=0.649,rot=[0,0,-6.4],ease="linear"},{t=0.716,rot=[0,0,-2.2],ease="linear"}]
+elbow_l=[{t=0,rot=[0,0,40.3],ease="linear"},{t=0.146,rot=[0,0,44],ease="linear"},{t=0.448,rot=[0,0,40],ease="linear"},{t=0.716,rot=[0,0,47.5],ease="linear"}]
+elbow_r=[{t=0,rot=[0,0,45.8],ease="linear"},{t=0.045,rot=[0,0,42.2],ease="linear"},{t=0.079,rot=[0,0,30.3],ease="linear"},{t=0.113,rot=[0,0,8.9],ease="linear"},{t=0.414,rot=[0,0,6.1],ease="linear"},{t=0.481,rot=[0,0,8.4],ease="linear"},{t=0.515,rot=[0,0,13],ease="linear"},{t=0.649,rot=[0,0,41.9],ease="linear"},{t=0.716,rot=[0,0,53.2],ease="linear"}]
+hand_r=[{t=0,rot=[0,0,19.9],ease="linear"},{t=0.045,rot=[0,0,17.3],ease="linear"},{t=0.079,rot=[0,0,1.5],ease="linear"},{t=0.113,rot=[0,0,-33.4],ease="linear"},{t=0.146,rot=[0,0,-58],ease="linear"},{t=0.481,rot=[0,0,-58.8],ease="linear"},{t=0.548,rot=[0,0,-47.7],ease="linear"},{t=0.716,rot=[0,0,-5.8],ease="linear"}]
+head=[{t=0,rot=[0,0,-15],ease="linear"},{t=0.012,rot=[0,0,-14.5],ease="linear"},{t=0.045,rot=[0,0,-4.8],ease="linear"},{t=0.079,rot=[0,0,17.6],ease="linear"},{t=0.113,rot=[0,0,36],ease="linear"},{t=0.247,rot=[0,0,35.3],ease="linear"},{t=0.481,rot=[0,0,25.8],ease="linear"},{t=0.716,rot=[0,0,2.7],ease="linear"}]
+hips=[{t=0,rot=[0,-6.9,2.7],pos=[-0.063,0.425,0],ease="linear"},{t=0.012,rot=[0,-6.4,2],pos=[-0.039,0.411,0],ease="linear"},{t=0.079,rot=[0,0,-6.9],pos=[0.27,0.212,0],ease="linear"},{t=0.113,rot=[0,0,-6.9],pos=[0.277,0.218,0],ease="linear"},{t=0.146,rot=[0,0,-6.9],pos=[0.279,0.185,0],ease="linear"},{t=0.347,rot=[0,0,-6],pos=[0.26,0.229,0],ease="linear"},{t=0.448,rot=[0,0,-5.2],pos=[0.233,0.252,0],ease="linear"},{t=0.649,rot=[0,0,-0.6],pos=[0.028,0.354,0],ease="linear"},{t=0.716,pos=[0,0.368,0],ease="linear"}]
+
+[clips.swing_3_w]
+length = 0.7593
+looping = false
+[clips.swing_3_w.tracks]
+arm_l=[{t=0,rot=[14,0,16],ease="linear"},{t=0.067,rot=[12.9,0,17.6],ease="linear"},{t=0.201,rot=[-0.6,0,37.9],ease="linear"},{t=0.268,rot=[-4,0,44],ease="linear"},{t=0.369,rot=[2,0,44.8],ease="linear"},{t=0.57,rot=[24.3,0,47.8],ease="linear"},{t=0.759,rot=[26.1,0,46.7],ease="linear"}]
+arm_r=[{t=0,rot=[-20,0,34],ease="linear"},{t=0.034,rot=[-20,0,34],ease="linear"},{t=0.067,rot=[-23.4,0,35.4],ease="linear"},{t=0.101,rot=[-31.3,0,38.8],ease="linear"},{t=0.201,rot=[-63.7,0,56.6],ease="linear"},{t=0.235,rot=[-71.2,0,63.6],ease="linear"},{t=0.268,rot=[-74,0,70],ease="linear"},{t=0.302,rot=[-72.5,0,72.3],ease="linear"},{t=0.335,rot=[-68.6,0,78.5],ease="linear"},{t=0.369,rot=[-62.8,0,87.6],ease="linear"},{t=0.402,rot=[-55.8,0,98.7],ease="linear"},{t=0.469,rot=[-40.1,0,123.3],ease="linear"},{t=0.536,rot=[-26.1,0,145.3],ease="linear"},{t=0.57,rot=[-21.2,0,153],ease="linear"},{t=0.604,rot=[-18.4,0,157.4],ease="linear"},{t=0.738,rot=[-18,0,158],ease="linear"},{t=0.759,rot=[-17.6,0,156.5],ease="linear"}]
+chest=[{t=0,rot=[0,0,-2],ease="linear"},{t=0.067,rot=[0,0,-3.5],ease="linear"},{t=0.201,rot=[0,0,-12.6],ease="linear"},{t=0.268,rot=[0,-0.1,-13.8],ease="linear"},{t=0.335,rot=[0,-1.1,-8.6],ease="linear"},{t=0.536,rot=[0,-7.2,20.7],ease="linear"},{t=0.738,rot=[0,-8,28.5],ease="linear"},{t=0.759,rot=[0,-7.6,24.8],ease="linear"}]
+elbow_l=[{t=0,rot=[0,0,48],ease="linear"},{t=0.101,rot=[0,0,49.6],ease="linear"},{t=0.268,rot=[0,0,59.9],ease="linear"},{t=0.369,rot=[0,0,57],ease="linear"},{t=0.536,rot=[0,0,43.9],ease="linear"},{t=0.637,rot=[0,0,40],ease="linear"},{t=0.759,rot=[0,0,40.3],ease="linear"}]
+elbow_r=[{t=0,rot=[0,0,56],ease="linear"},{t=0.101,rot=[0,0,53.9],ease="linear"},{t=0.268,rot=[0,0,40.2],ease="linear"},{t=0.604,rot=[0,0,45.9],ease="linear"},{t=0.759,rot=[0,0,45.8],ease="linear"}]
+hand_r=[{t=0,ease="linear"},{t=0.101,rot=[0,0,-1.4],ease="linear"},{t=0.235,rot=[0,0,-16.4],ease="linear"},{t=0.302,rot=[0,0,-20],ease="linear"},{t=0.402,rot=[0,0,-11.7],ease="linear"},{t=0.536,rot=[0,0,9.9],ease="linear"},{t=0.604,rot=[0,0,17.9],ease="linear"},{t=0.759,rot=[0,0,19.9],ease="linear"}]
+head=[{t=0,rot=[0,0,2],ease="linear"},{t=0.067,rot=[0,0,2.7],ease="linear"},{t=0.235,rot=[0,0,13.4],ease="linear"},{t=0.302,rot=[0,0,13.2],ease="linear"},{t=0.369,rot=[0,0,8],ease="linear"},{t=0.57,rot=[0,0,-14.3],ease="linear"},{t=0.759,rot=[0,0,-15],ease="linear"}]
+hips=[{t=0,pos=[0,0.368,0],ease="linear"},{t=0.067,rot=[0,-2,-0.5],pos=[0,0.351,0],ease="linear"},{t=0.201,rot=[0,-9.4,-2.5],pos=[0,0.288,0],ease="linear"},{t=0.268,rot=[0,-10,-2.6],pos=[-0.003,0.286,0],ease="linear"},{t=0.335,rot=[0,-9.6,-1.5],pos=[-0.022,0.312,0],ease="linear"},{t=0.536,rot=[0,-8.1,3.2],pos=[-0.108,0.423,0],ease="linear"},{t=0.704,rot=[0,-8,4.2],pos=[-0.115,0.455,0],ease="linear"},{t=0.738,rot=[0,-7.8,3.9],pos=[-0.106,0.45,0],ease="linear"},{t=0.759,rot=[0,-6.9,2.7],pos=[-0.063,0.425,0],ease="linear"}]
+
+[clips.throw_s]
+length = 0.6385
+looping = false
+events = [{t = 0.067, name = "hit"}]
+[clips.throw_s.tracks]
+arm_l=[{t=0,rot=[29.4,0,168.5],ease="linear"},{t=0.009,rot=[29.1,0,167.9],ease="linear"},{t=0.043,rot=[23.2,0,153.7],ease="linear"},{t=0.076,rot=[9.5,0,120.5],ease="linear"},{t=0.109,rot=[-7,0,79],ease="linear"},{t=0.142,rot=[-13.7,0,59],ease="linear"},{t=0.175,rot=[-17.5,0,47.4],ease="linear"},{t=0.208,rot=[-19.4,0,41.9],ease="linear"},{t=0.241,rot=[-20,0,40.1],ease="linear"},{t=0.341,rot=[-16.9,0,37.8],ease="linear"},{t=0.539,rot=[5.7,0,21.9],ease="linear"},{t=0.638,rot=[13.4,0,16.4],ease="linear"}]
+arm_r=[{t=0,rot=[-20,0,34]}]
+chest=[{t=0,rot=[0,32.5,14.5],ease="linear"},{t=0.009,rot=[0,31.1,13.6],ease="linear"},{t=0.043,rot=[0,14.5,2.2],ease="linear"},{t=0.076,rot=[0,-16.6,-19.1],ease="linear"},{t=0.109,rot=[0,-26.4,-24.2],ease="linear"},{t=0.208,rot=[0,-29.9,-24.2],ease="linear"},{t=0.307,rot=[0,-28.3,-22.9],ease="linear"},{t=0.374,rot=[0,-23.2,-19.2],ease="linear"},{t=0.539,rot=[0,-5.9,-6.3],ease="linear"},{t=0.638,rot=[0,-0.1,-2.1],ease="linear"}]
+elbow_l=[{t=0,rot=[0,0,75.8],ease="linear"},{t=0.043,rot=[0,0,69.6],ease="linear"},{t=0.076,rot=[0,0,49.2],ease="linear"},{t=0.109,rot=[0,0,12.1],ease="linear"},{t=0.142,rot=[0,0,6],ease="linear"},{t=0.274,rot=[0,0,6],ease="linear"},{t=0.341,rot=[0,0,8.5],ease="linear"},{t=0.407,rot=[0,0,15.7],ease="linear"},{t=0.572,rot=[0,0,40],ease="linear"},{t=0.638,rot=[0,0,46.4],ease="linear"}]
+elbow_r=[{t=0,rot=[0,0,66],ease="linear"},{t=0.307,rot=[0,0,65.9],ease="linear"},{t=0.638,rot=[0,0,56.4],ease="linear"}]
+hand_l=[{t=0,rot=[0,0,-19.9],ease="linear"},{t=0.043,rot=[0,0,-18.5],ease="linear"},{t=0.076,rot=[0,0,-9.2],ease="linear"},{t=0.142,rot=[0,0,30],ease="linear"},{t=0.341,rot=[0,0,29],ease="linear"},{t=0.638,rot=[0,0,1.9],ease="linear"}]
+hand_r=[{t=0,rot=[0,0,-33.7],ease="linear"},{t=0.341,rot=[0,0,-32.8],ease="linear"},{t=0.407,rot=[0,0,-27.7],ease="linear"},{t=0.638,rot=[0,0,-2.2],ease="linear"}]
+head=[{t=0,rot=[0,-48.6,-5.5],ease="linear"},{t=0.009,rot=[0,-48,-5.3],ease="linear"},{t=0.043,rot=[0,-34.1,-0.4],ease="linear"},{t=0.076,rot=[0,-1.7,10.9],ease="linear"},{t=0.109,rot=[0,30,22],ease="linear"},{t=0.274,rot=[0,29.9,22],ease="linear"},{t=0.341,rot=[0,27.2,20.2],ease="linear"},{t=0.539,rot=[0,7.3,6.9],ease="linear"},{t=0.638,rot=[0,0.5,2.3],ease="linear"}]
+hips=[{t=0,rot=[0,24,1.5],pos=[-0.074,0.321,0],ease="linear"},{t=0.009,rot=[0,21.9,1.2],pos=[-0.06,0.32,0],ease="linear"},{t=0.076,rot=[0,-14,-3.9],pos=[0.184,0.3,0],ease="linear"},{t=0.274,rot=[0,-13.6,-3.8],pos=[0.179,0.302,0],ease="linear"},{t=0.341,rot=[0,-11.6,-3.2],pos=[0.152,0.312,0],ease="linear"},{t=0.539,rot=[0,-2.1,-0.6],pos=[0.028,0.358,0],ease="linear"},{t=0.638,pos=[0,0.368,0],ease="linear"}]
+
+[clips.throw_w]
+length = 0.5533
+looping = false
+[clips.throw_w.tracks]
+arm_l=[{t=0,rot=[14,0,16],ease="linear"},{t=0.033,rot=[14.2,0,18.2],ease="linear"},{t=0.066,rot=[17.8,0,52.6],ease="linear"},{t=0.099,rot=[20.8,0,81.3],ease="linear"},{t=0.132,rot=[23.2,0,105],ease="linear"},{t=0.166,rot=[25.2,0,124],ease="linear"},{t=0.199,rot=[26.8,0,138.9],ease="linear"},{t=0.232,rot=[27.9,0,150.2],ease="linear"},{t=0.298,rot=[29.4,0,163.9],ease="linear"},{t=0.364,rot=[29.9,0,169.1],ease="linear"},{t=0.53,rot=[30,0,170],ease="linear"},{t=0.553,rot=[29.4,0,168.5],ease="linear"}]
+arm_r=[{t=0,rot=[-20,0,34]}]
+chest=[{t=0,rot=[0,0,-2],ease="linear"},{t=0.033,rot=[0,4,0.5],ease="linear"},{t=0.099,rot=[0,16,8.2],ease="linear"},{t=0.199,rot=[0,26.7,15],ease="linear"},{t=0.298,rot=[0,31.1,17.8],ease="linear"},{t=0.43,rot=[0,32.1,18.4],ease="linear"},{t=0.497,rot=[0,35.6,17.5],ease="linear"},{t=0.53,rot=[0,35.9,16.9],ease="linear"},{t=0.553,rot=[0,32.5,14.5],ease="linear"}]
+elbow_l=[{t=0,rot=[0,0,48],ease="linear"},{t=0.033,rot=[0,0,48],ease="linear"},{t=0.166,rot=[0,0,66.1],ease="linear"},{t=0.265,rot=[0,0,73.2],ease="linear"},{t=0.364,rot=[0,0,75.7],ease="linear"},{t=0.553,rot=[0,0,75.8],ease="linear"}]
+elbow_r=[{t=0,rot=[0,0,56],ease="linear"},{t=0.232,rot=[0,0,64.4],ease="linear"},{t=0.553,rot=[0,0,66],ease="linear"}]
+hand_l=[{t=0,ease="linear"},{t=0.066,rot=[0,0,-0.6],ease="linear"},{t=0.166,rot=[0,0,-11.7],ease="linear"},{t=0.265,rot=[0,0,-17.5],ease="linear"},{t=0.553,rot=[0,0,-19.9],ease="linear"}]
+hand_r=[{t=0,ease="linear"},{t=0.066,rot=[0,0,-0.9],ease="linear"},{t=0.132,rot=[0,0,-14.8],ease="linear"},{t=0.232,rot=[0,0,-27.3],ease="linear"},{t=0.331,rot=[0,0,-32.7],ease="linear"},{t=0.553,rot=[0,0,-33.7],ease="linear"}]
+head=[{t=0,rot=[0,0,2],ease="linear"},{t=0.033,rot=[0,-0.7,1.9],ease="linear"},{t=0.066,rot=[0,-11.9,0.1],ease="linear"},{t=0.132,rot=[0,-28.9,-2.6],ease="linear"},{t=0.232,rot=[0,-43.6,-5],ease="linear"},{t=0.331,rot=[0,-49.1,-5.9],ease="linear"},{t=0.53,rot=[0,-50,-6],ease="linear"},{t=0.553,rot=[0,-48.6,-5.5],ease="linear"}]
+hips=[{t=0,pos=[0,0.368,0],ease="linear"},{t=0.099,rot=[0,17.1,1.4],pos=[-0.066,0.343,0],ease="linear"},{t=0.199,rot=[0,26,2.1],pos=[-0.1,0.33,0],ease="linear"},{t=0.331,rot=[0,29.8,2.4],pos=[-0.114,0.325,0],ease="linear"},{t=0.53,rot=[0,29.1,2.3],pos=[-0.109,0.324,0],ease="linear"},{t=0.553,rot=[0,24,1.5],pos=[-0.074,0.321,0],ease="linear"}]
+
+[clips.walk]
+length = 1.589
+looping = true
+speed = 1.6
+[clips.walk.tracks]
+arm_l=[{t=0,rot=[14,0,16],ease="linear"},{t=0.232,rot=[14,0,23.6],ease="linear"},{t=0.397,rot=[14,0,25.6],ease="linear"},{t=0.596,rot=[14,0,22.8],ease="linear"},{t=1.125,rot=[14,0,6.7],ease="linear"},{t=1.324,rot=[14,0,7.7],ease="linear"}]
+arm_r=[{t=0,rot=[-20,0,34],ease="linear"},{t=0.397,rot=[-20,0,28.7],ease="linear"},{t=1.125,rot=[-20,0,39.1],ease="linear"},{t=1.324,rot=[-20,0,38.6],ease="linear"}]
+chest=[{t=0,rot=[-2.1,8,-11.6],ease="linear"},{t=0.298,rot=[-3.5,3.1,-11.6],ease="linear"},{t=0.596,rot=[-0.6,-5.7,-11.6],ease="linear"},{t=0.828,rot=[2.5,-7.9,-11.6],ease="linear"},{t=1.125,rot=[3.4,-2.1,-11.6],ease="linear"},{t=1.39,rot=[0.6,5.7,-11.6],ease="linear"}]
+elbow_l=[{t=0,rot=[0,0,50.8],ease="linear"},{t=0.331,rot=[0,0,52.5],ease="linear"},{t=1.026,rot=[0,0,43.2],ease="linear"}]
+elbow_r=[{t=0,rot=[0,0,54.3],ease="linear"},{t=0.331,rot=[0,0,53.3],ease="linear"},{t=1.026,rot=[0,0,58.9],ease="linear"}]
+head=[{t=0,rot=[0,0,10.1],ease="linear"},{t=0.331,rot=[0,0,14],ease="linear"},{t=0.761,rot=[0,0,10],ease="linear"},{t=1.159,rot=[0,0,14],ease="linear"}]
+hips=[{t=0,rot=[0.7,-6,-3.6],pos=[0,0.382,0],ease="linear"},{t=0.166,rot=[1.6,-4.8,-3.6],pos=[0,0.39,0],ease="linear"},{t=0.53,rot=[1.2,3,-3.6],pos=[0,0.345,0],ease="linear"},{t=0.794,rot=[-0.7,6,-3.6],pos=[0,0.382,0],ease="linear"},{t=0.96,rot=[-1.6,4.8,-3.6],pos=[0,0.39,0],ease="linear"},{t=1.324,rot=[-1.2,-3,-3.6],pos=[0,0.345,0],ease="linear"}]

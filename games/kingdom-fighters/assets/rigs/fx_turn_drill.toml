@@ -1,0 +1,12 @@
+
+[[parts]]
+name = "p"
+model = "fx_dot"
+pivot = [0.0, 0.0, 0.0]
+offset = [0.0, 0.0, 0.0]
+
+[clips.loop]
+length = 0.4
+looping = true
+[clips.loop.tracks]
+p=[{t=0,ease="linear"},{t=0.133,rot=[120,0,0],ease="linear"},{t=0.267,rot=[240,0,0],ease="linear"},{t=0.4,rot=[360,0,0],ease="linear"}]

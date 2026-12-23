@@ -1,0 +1,40 @@
+
+[[parts]]
+name = "p0"
+model = "fx_dot"
+pivot = [0.0, 0.1, 0.0]
+offset = [0.0, 0.0, 0.0]
+
+[[parts]]
+name = "p1"
+model = "fx_dot"
+pivot = [0.0, 0.31, 0.0]
+offset = [0.0, 0.0, 0.0]
+
+[[parts]]
+name = "p2"
+model = "fx_dot"
+pivot = [0.0, 0.52, 0.0]
+offset = [0.0, 0.0, 0.0]
+
+[[parts]]
+name = "p3"
+model = "fx_dot"
+pivot = [0.0, 0.73, 0.0]
+offset = [0.0, 0.0, 0.0]
+
+[[parts]]
+name = "p4"
+model = "fx_dot"
+pivot = [0.0, 0.94, 0.0]
+offset = [0.0, 0.0, 0.0]
+
+[clips.loop]
+length = 0.6
+looping = true
+[clips.loop.tracks]
+p0=[{t=0,pos=[0,0,0.06],ease="linear"},{t=0.2,rot=[0,240,0],pos=[0.052,0,-0.03],ease="linear"},{t=0.4,rot=[0,480,0],pos=[-0.052,0,-0.03],ease="linear"},{t=0.6,rot=[0,720,0],pos=[-0.001,0,0.06],ease="linear"}]
+p1=[{t=0,pos=[0.051,0,0.032],ease="linear"},{t=0.2,rot=[0,120,0],pos=[0.003,0,-0.06],ease="linear"},{t=0.4,rot=[0,240,0],pos=[-0.054,0,0.027],ease="linear"},{t=0.6,rot=[0,360,0],pos=[0.05,0,0.033],ease="linear"}]
+p2=[{t=0,pos=[0.055,0,-0.025],ease="linear"},{t=0.2,rot=[0,240,0],pos=[-0.049,0,-0.035],ease="linear"},{t=0.4,rot=[0,480,0],pos=[-0.006,0,0.06],ease="linear"},{t=0.6,rot=[0,720,0],pos=[0.055,0,-0.024],ease="linear"}]
+p3=[{t=0,pos=[0.009,0,-0.059],ease="linear"},{t=0.2,rot=[0,120,0],pos=[-0.056,0,0.022],ease="linear"},{t=0.4,rot=[0,240,0],pos=[0.047,0,0.037],ease="linear"},{t=0.6,rot=[0,360,0],pos=[0.009,0,-0.059],ease="linear"}]
+p4=[{t=0,pos=[-0.045,0,-0.039],ease="linear"},{t=0.2,rot=[0,240,0],pos=[-0.011,0,0.059],ease="linear"},{t=0.4,rot=[0,480,0],pos=[0.057,0,-0.019],ease="linear"},{t=0.6,rot=[0,720,0],pos=[-0.045,0,-0.04],ease="linear"}]

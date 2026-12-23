@@ -1,0 +1,38 @@
+model offering_cart
+style plain shade=0 light=0 edges=0 grain=0
+output voxels
+color iron2 #3c4048 rough=0.75
+color edge #d5dbe2 rough=0.75
+color gold #dca832 rough=0.75
+color gold2 #96701c rough=0.75
+color wood #6b452a rough=0.75
+color wood2 #472c1a rough=0.75
+color red #b0242a rough=0.75
+color ghost #7fe6ff glow=1 rough=0.5
+part mount at=0,0.336,0 scale=0.8000
+  box at=0,.06,0 size=1.2,.10,.80 round=.02 color=wood
+  box at=0,.20,.38 size=1.2,.24,.06 pair color=wood2
+  box at=-.58,.20,0 size=.06,.24,.76 color=wood2
+  box at=.58,.16,0 size=.06,.16,.76 color=wood2
+  ball at=0,.22,0 size=1.0,.50,.64 sides=9 color=gold2
+  ball at=.18,.40,.10 size=.30,.24,.30 sides=7 color=gold
+  ball at=-.2,.42,-.08 size=.32,.24,.32 sides=7 color=gold
+  cyl -.05,.40,.2 .0,.70,.24 r=.07,.09 sides=7 color=gold
+  box at=.30,.42,-.18 size=.2,.16,.24 turn=10,10,30 color=red
+  cyl .02,.44,-.2 .20,.86,-.26 r=.03,.02 sides=5 color=edge
+  ball at=.38,.34,.2 size=.14 sides=6 color=ghost
+  cyl .60,.02,.24 1.05,-.02,.20 r=.035 sides=5 pair color=wood
+part wheelf on mount at=0.36,-0.12,0.46 pair
+  ring r=0.264 thick=0.060,0.07 at=0.000,0.000,0.000 aim=right color=iron2
+  ring r=0.222 thick=0.048,0.063 at=0.000,0.000,0.000 aim=right color=wood
+  ball at=0.000,0.000,0.000 size=0.120,0.120,0.119 sides=7 color=iron2
+  box at=0.000,0.000,0.000 size=0.039,0.480,0.042 turn=0,0,0 color=wood
+  box at=0.000,0.000,0.000 size=0.039,0.480,0.042 turn=60,0,0 color=wood
+  box at=0.000,0.000,0.000 size=0.039,0.480,0.042 turn=120,0,0 color=wood
+part wheelb on mount at=-0.36,-0.12,0.46 pair
+  ring r=0.264 thick=0.060,0.07 at=0.000,0.000,0.000 aim=right color=iron2
+  ring r=0.222 thick=0.048,0.063 at=0.000,0.000,0.000 aim=right color=wood
+  ball at=0.000,0.000,0.000 size=0.120,0.120,0.119 sides=7 color=iron2
+  box at=0.000,0.000,0.000 size=0.039,0.480,0.042 turn=0,0,0 color=wood
+  box at=0.000,0.000,0.000 size=0.039,0.480,0.042 turn=60,0,0 color=wood
+  box at=0.000,0.000,0.000 size=0.039,0.480,0.042 turn=120,0,0 color=wood

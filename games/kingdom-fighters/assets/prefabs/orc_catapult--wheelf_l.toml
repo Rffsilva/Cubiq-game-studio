@@ -1,0 +1,30 @@
+format = 1
+model = "ad70d4f58580a9668aa6ee33615e436b"
+size = [
+    16,
+    16,
+    4,
+]
+solid = 275
+description = "part of the model orc_catapult"
+source = "part of assets/clay/orc_catapult.clay"
+created = "2026-12-23T18:06:30Z"
+materials = [
+    [
+    502,
+    167,
+],
+    [
+    512,
+    108,
+],
+]
+
+[fine]
+model = "296e3130368623afe3ecb6f1fd5a5db7"
+size = [
+    31,
+    31,
+    7,
+]
+detail = 2

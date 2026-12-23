@@ -1,0 +1,77 @@
+model orc_dagmar_redsand
+style plain shade=0 light=0 edges=0 grain=0
+output voxels
+color hide #7a4a28 rough=0.75
+color hide2 #56331c rough=0.75
+color hide3 #3a2214 rough=0.75
+color steel2 #6c7482 rough=0.75
+color edge #d5dbe2 rough=0.75
+color brass #c08a3a rough=0.75
+color wood #6b452a rough=0.75
+color tusk #f3ead0 rough=0.75
+color dark #17161b rough=0.75
+color red #b0242a rough=0.75
+color red2 #6e151b rough=0.75
+color coat #5e4630 rough=0.75
+color odark #8a6a3a rough=0.75
+color eyered #ff4a2e glow=1 rough=0.5
+part hips at=0,0.748,0 scale=1.1000
+  ball at=0,0,0 size=0.317,.27,0.405 sides=8 color=hide2
+  plate -0.150,.04 0.150,.04 0.126,-0.340 0,-0.400 -0.126,-0.340 plane=front thick=.03 at=0.17,0,0 color=red
+  plate -0.150,.04 0.150,.04 0.126,-0.340 0,-0.400 -0.126,-0.340 plane=front thick=.03 at=-0.17,0,0 color=red
+part chest on hips at=0,0.11,0
+  hull -0.114,-0.040,-0.150 -0.114,-0.040,0.150 0.141,-0.040,-0.141 0.141,-0.040,0.141 -0.194,0.340,-0.282 -0.194,0.340,0.282 0.194,0.300,-0.273 0.194,0.300,0.273 -0.141,0.540,-0.176 -0.141,0.540,0.176 0.070,0.500,-0.211 0.070,0.500,0.211 round=.02 color=odark
+  hull 0.123,0.180,0.020 0.123,0.180,0.246 0.114,0.420,0.020 0.088,0.420,0.246 0.229,0.240,0.050 0.220,0.240,0.194 0.211,0.340,0.040 pair color=coat
+  box at=0,-.02,0 size=0.326,.08,0.352 round=.02 color=hide3
+  cyl .02,.42,0 0.130,0.620,0.000 r=.14,.11 sides=7 color=coat
+  box at=.02,.28,0 size=.50,.14,.58 round=.03 color=hide2
+  ball at=.27,.28,0 size=.08,.12,.12 sides=6 color=brass
+part head on chest at=0.13,0.5,0
+  ball at=0.000,0.200,0.000 size=0.320,0.340,0.300 sides=8 color=odark
+  hull -0.020,0.030,-0.130 -0.020,0.030,0.130 0.190,0.000,-0.120 0.190,0.000,0.120 -0.020,0.150,-0.150 -0.020,0.150,0.150 0.210,0.110,-0.120 0.210,0.110,0.120 color=coat
+  box at=0.145,0.215,0.075 size=.05,0.035,0.070 pair color=eyered
+  box at=0.150,0.265,0.000 size=.09,0.050,0.270 round=.01 color=coat
+  box at=0.170,0.165,0.000 size=.06,0.060,0.080 color=odark
+  box at=0.205,0.105,0.000 size=.03,.025,0.170 color=dark
+  cyl 0.210,0.070,0.090 0.250,0.168,0.110 r=.032,.006 sides=5 pair color=tusk
+  hull -0.020,0.160,0.130 -0.020,0.240,0.130 0.040,0.200,0.140 -0.060,0.270,0.250 pair color=coat
+  cyl at=-0.010,0.304,0.000 r=0.204,0.183 height=0.102 sides=8 color=brass
+  cyl at=-0.010,0.406,0.000 r=0.183,0.071 height=0.102 sides=8 color=brass
+  ring r=0.204 thick=.05,.06 at=-0.010,0.263,0.000 color=hide2
+  hull .14,.40,-.02 .14,.40,.02 .10,.62,0 -.22,.62,0 -.30,.36,-.02 -.30,.36,.02 color=red
+part arm on chest at=0,0.47,0.41 pair
+  ball at=0,0,.01 size=0.229,.28,0.211 sides=7 color=odark
+  tube 0,0,0 0,-0.32,0 r=0.092,.08 sides=7 color=odark
+part elbow on arm at=0,-0.32,0
+  tube 0,.02,0 0,-.13,0 0,-0.31,0 r=.08,0.088,.075 sides=7 color=coat
+  cyl 0,-.04,0 0,-0.285,0 r=0.110,0.137 sides=6 color=brass
+  cyl 0,-0.242,0 0,-0.285,0 r=0.146 sides=6 color=hide2
+part hand on elbow at=0,-0.31,0
+  ball at=.01,-.06,0 size=.19,.18,.16 sides=6 color=odark
+part leg on hips at=0,-0.02,0.18 pair
+  tube 0,.04,0 0,-0.31,0 r=.13,.095 sides=7 color=hide2
+part knee on leg at=0,-0.31,0
+  tube 0,.02,0 0,-0.29,0 r=.09,.10 sides=7 color=hide
+  cyl 0,.0,0 0,-0.249,0 r=0.125,0.119 sides=6 color=brass
+  ball at=0.062,.02,0 size=0.237 sides=6 color=hide2
+part foot on knee at=0,-0.29,0
+  hull -.10,-.08,-.08 -.10,-.08,.08 -.09,.06,-.08 -.09,.06,.08 .19,-.08,-.10 .19,-.08,.10 .15,.0,-.08 .15,.0,.08 color=hide3
+to arm_l
+  ball at=0,0.075,0.041 size=0.435,0.331,0.414 sides=7 color=brass
+to arm_l
+  cyl at=0,-0.008,0.041 r=0.232,0.219 height=0.066 sides=7 color=hide2
+to hand_r
+  cyl -0.600,-0.060,0.000 0.880,-0.060,0.000 r=0.03 sides=6 color=wood
+  cyl -0.090,-0.060,0.000 0.090,-0.060,0.000 r=0.041 sides=6 color=hide3
+to hand_r
+  plate 0.720,-0.090 0.680,-0.300 0.860,-0.360 0.960,-0.110 plane=side thick=0.045 color=steel2
+to hand_r
+  plate 0.680,-0.290 0.860,-0.350 0.880,-0.400 0.650,-0.340 plane=side thick=0.025 color=edge
+to hand_r
+  cyl 0.880,-0.060,0.000 1.160,-0.060,0.000 r=0.04,0.005 sides=5 color=edge
+to hand_r
+  cyl 0.800,-0.030,0.000 0.800,0.160,0.000 r=0.04,0.005 sides=5 color=edge
+to elbow_l
+  cyl 0,-0.186,0.140 0,-0.186,0.190 r=0.22 sides=10 color=brass
+  cyl 0,-0.186,0.170 0,-0.186,0.215 r=0.185 sides=10 color=red2
+  ball at=0,-0.186,0.220 size=0.132,0.132,.1 sides=8 color=brass

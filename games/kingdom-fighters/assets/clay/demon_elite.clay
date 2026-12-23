@@ -1,0 +1,98 @@
+model demon_elite "a demon elite"
+style plain shade=0 light=0 grain=0 edges=0 facets=0
+output voxels
+color coal #37323c rough=0.75
+color coal_d #1e1923 rough=0.75
+color coal_l #55505f rough=0.75
+color dskin #c33228 rough=0.75
+color dskin_d #7d1e1e rough=0.75
+color dskin_l #e15a4b rough=0.75
+color ember #ff7819 rough=0.5 glow=1
+color ember_l #ffc83c rough=0.5 glow=1
+color horn #28232d rough=0.75
+color red_d #6e191e rough=0.75
+
+def spike x=0 y=0 z=0 dx=0 dy=0.2 dz=0 r=0.04 c=bone n=5
+  tube x,y,z x+dx,y+dy,z+dz r=r,0.004 sides=n color=c
+end
+def shard x=0 y=0 z=0 dx=0 dy=0.3 dz=0 r=0.05 c=ice
+  tube x,y,z x+dx*0.6,y+dy*0.6,z+dz*0.6 x+dx,y+dy,z+dz r=r*0.75,r,0.004 sides=5 straight color=c
+end
+def rocky x=0 y=0 z=0 s=0.3 t=0.25 w=0.3 a=0 c=rock
+  ball at=x,y,z size=s,t,w sides=6 turn=a,a*0.7,a*1.7 color=c
+end
+def cap x=0 y=0 z=0 r=0.1 h=0.08 c=fungus c2=fungus_l
+  cyl r=r*0.35,r*0.3 height=h*1.1 base at=x,y-h*0.6,z color=c2
+  ball at=x,y+h*0.45,z size=r*2,h*1.2,r*2 color=c
+end
+def ringof n=8 r=0.15 h=0.2 y=0 k=0.03 lean=0.05 c=bone odd=0
+  for q 0..n-1
+    let g = h*(1-odd*(q%2))
+    tube r*cos(q*360/n),y,r*sin(q*360/n) (r+lean)*cos(q*360/n),y+g,(r+lean)*sin(q*360/n) r=k,0.004 sides=5 color=c
+  end
+end
+
+part hips at=0,1.118,0  scale=1.3
+  ball at=0,0.02,0 size=0.35100000000000003,0.26,0.44200000000000006 color=dskin_d
+  ring r=0.23 thick=0.06,0.1 at=0,0.09,0 color=coal_d
+  ball at=0.23,0.09,0 size=0.05,0.1,0.12 color=ember
+  hull 0.21,0.07,-0.12 0.21,0.07,0.12 0.26,-0.42,-0.1 0.26,-0.34,0 0.26,-0.42,0.1 0.15,0.07,0 color=red_d
+  hull 0.08,0.07,0.21 -0.12,0.07,0.22 0.1,-0.28,0.28 -0.12,-0.28,0.29 0,0,0.29 pair color=coal_l
+part chest on hips at=0,0.12,0 
+  tube 0,-0.04,0 0,0.18,0 r=0.1625,0.18200000000000002 color=dskin
+  hull 0.1,0.12,0.13 0.1,0.12,-0.13 -0.12,0.12,0.13 -0.12,0.12,-0.13 0.20800000000000002,0.3,0.20800000000000002 0.20800000000000002,0.3,-0.20800000000000002 -0.195,0.32,0.26 -0.195,0.32,-0.26 0.07,0.45,0.26 0.07,0.45,-0.26 -0.1,0.47,0.26 -0.1,0.47,-0.26 round=0.04 color=dskin
+  ball at=0.156,0.35,0.11050000000000001 size=0.1,0.15,0.20800000000000002 pair color=dskin_l
+  ball at=0.14950000000000002,0.17-0.08*i,0.045 size=0.05,0.06,0.075 copies=2 pair color=dskin_l
+  ball at=0.02,0.28,0 size=0.54,0.54,0.7 color=coal
+  hull 0.295,0.43,0 0.295,0.16999999999999998,0 0.295,0.3,0.07500000000000001 0.295,0.3,-0.07500000000000001 0.265,0.3,0 color=ember
+  ball at=0.3,0.3,0 size=0.03,0.13,0.08000000000000002 color=coal_d
+  ball at=0.31,0.3,0 size=0.03,0.09000000000000001,0.03 color=ember_l
+  ball at=-0.02,0.46,0.34125000000000005 size=0.36,0.28,0.32 pair color=coal_l
+  use spike x=0.1-0.12*i y=0.54 z=0.35100000000000003 dx=0.02-0.03*i dy=0.24 dz=0.12 r=0.05 c=horn copies=3 pair
+  tube -0.05,0.38,0.41600000000000004 0.08,0.36,0.39 r=0.018 pair color=ember
+  tube -0.12000000000000001,0.45,0.09920000000000001*(i-2.0) -0.25,0.02250000000000002,0.124*(i-2.0) -0.34,-0.49999999999999994-0.09*(i%2),0.14259999999999998*(i-2.0) r=0.09920000000000001x0.03,0.1054x0.026,0.062x0.02 wide=0,0,1 flat copies=5 color=red_d
+  tube -0.31000000000000005,-0.3289999999999999-0.09*(i%2),0.13640000000000002*(i-2.0) -0.345,-0.5299999999999999-0.09*(i%2),0.14259999999999998*(i-2.0) r=0.08184000000000001x0.03,0.052079999999999994x0.024 wide=0,0,1 flat copies=5 color=ember
+part head on chest at=0.03,0.47,0 scale=1.0
+  tube -0.02,-0.05,0 0.02,0.08,0 r=0.075,0.07 color=dskin_d
+  ball at=0.03,0.15,0 size=0.24,0.25,0.21 color=dskin
+  hull 0.1,0.13,0.07 0.1,0.13,-0.07 0.14,0.08,0.05 0.14,0.08,-0.05 0.15,0.0,0.02 0.15,0.0,-0.02 0.02,0.04,0.07 0.02,0.04,-0.07 color=dskin
+  tube 0.1,0.17,0.09 0.15,0.185,0 0.1,0.17,-0.09 r=0.03 color=dskin_d
+  hull 0.145,0.12,0.02 0.11,0.12,0.09 0.13,0.165,0.095 0.15,0.14,0.03 0.09,0.14,0.05 pair color=ember_l
+  hull 0.0,0.1,0.09 0.0,0.18,0.09 -0.04,0.14,0.08 0.03,0.14,0.1 -0.08,0.2,0.2 pair color=dskin
+  tube 0.02,0.16,0.08 0.02,0.2,0.24 0.05,0.3,0.36 0.07,0.45,0.36 r=0.06,0.058,0.042,0.004 sides=6 pair color=coal_l
+  ball at=0.0,0.18,0 size=0.33,0.29,0.31 color=coal
+  hull 0.17,0.2,0.02 0.17,0.2,-0.02 0.17,0.04,0.012 0.17,0.04,-0.012 0.12,0.14,0 color=coal_l
+  hull 0.08,0.12,0.12 -0.06,0.12,0.15 0.1,-0.05,0.08 -0.04,-0.05,0.12 0,0.05,0.16 pair color=coal_l
+  tube 0.1-0.07*i,0.3,0 0.08-0.09*i,0.46-0.03*i,0 r=0.032,0.004 sides=5 copies=4 color=ember
+  ball at=0.05,0.42,0.36 size=0.05 pair color=ember
+part arm on chest at=-0.01,0.4,0.325 pair 
+  ball at=0,0,0.02 size=0.22100000000000003,0.23399999999999999,0.20800000000000002 color=dskin
+  tube 0,0,0.02 0.0,-0.28,0.04 r=0.0884,0.07540000000000001 color=dskin
+part elbow on arm at=0,-0.28,0.04 
+  tube 0,0.01,0 0.01,-0.12,0 0.02,-0.27,0 r=0.07150000000000001,0.0884,0.058499999999999996 color=dskin_d
+  ball at=0.01,-0.15,0 size=0.21,0.26,0.2 color=coal_l
+  use spike x=-0.06 y=-0.1 z=0.02 dx=-0.14 dy=0.08 dz=0.02 r=0.035 c=horn
+part hand on elbow at=0.02,-0.27,0 
+  ball at=0.0,-0.05,0 size=0.12,0.13,0.1 color=dskin_d
+  tube 0.04-0.04*i,-0.08,0.01 0.05-0.04*i,-0.14,0 0.03-0.04*i,-0.18,-0.03 r=0.024,0.022,0.004 copies=3 color=coal_l
+  tube 0.04,-0.03,-0.03 0.08,-0.08,-0.05 r=0.024,0.012 color=dskin_d
+part leg on hips at=0,-0.03,0.1495 pair 
+  tube 0,0.03,0 0.05,-0.16,0.02 0.09,-0.34,0.02 r=0.14950000000000002,0.14300000000000002,0.0975 color=dskin_d
+part knee on leg at=0.09,-0.34,0.02 
+  tube 0,0.01,0 -0.05,-0.13,0 -0.15,-0.31-0.0,0 r=0.1014,0.0936,0.062400000000000004 color=dskin_d
+  tube 0,0.02,0 -0.06,-0.18,0 r=0.12,0.1 color=coal_l
+  use spike x=0.08 y=-0.02 z=0 dx=0.1 dy=0.08 dz=0 r=0.04 c=ember
+part foot on knee at=-0.15,-0.31,0 
+  tube 0,0,0 0.07,-0.12,0 r=0.065,0.07150000000000001 color=dskin_d
+  hull 0.0,-0.18,0.06 0.0,-0.18,-0.06 0.2,-0.18,0.05 0.2,-0.18,-0.05 0.12,-0.09,0.045 0.12,-0.09,-0.045 0.02,-0.08,0.05 0.02,-0.08,-0.05 color=horn
+part tail on hips at=-0.12,0.02,0 
+  tube 0.04,0,0 -0.14,-0.12,0 -0.24,-0.34,0 r=0.055,0.042,0.034 color=dskin_d
+part tail2 on tail at=-0.24,-0.34,0 
+  tube 0,0,0 -0.12,-0.16,0 -0.32,-0.16,0 -0.46,-0.02,0 r=0.034,0.03,0.026,0.02 color=dskin_d
+  hull -0.44,-0.02,0.0 -0.48,0.02,0.09 -0.48,0.02,-0.09 -0.6,0.14,0 -0.47,-0.03,0 -0.5,0.06,0 color=horn
+part weapon on hand_r at=0,-0.06,0 
+  tube -0.62,0,0 0.8,0,0 r=0.032 color=coal_l
+  use spike x=-0.6 y=0 dx=-0.16 dy=0 r=0.045 c=ember
+  ball at=0.8,0,0 size=0.13 color=ember
+  hull 0.84,0.03,0.02 0.84,-0.03,-0.02 0.98,0.17,0 0.98,-0.13,0 1.3,0.12,0.012 1.3,-0.04,-0.012 1.5,0,0 1.0,0.03,0.035 1.0,0.03,-0.035 color=coal_d
+  hull 0.92,0.02,0.045 0.92,0.02,-0.045 1.3,0.05,0.025 1.3,0.05,-0.025 1.38,0.0,0 1.1,-0.05,0 color=ember

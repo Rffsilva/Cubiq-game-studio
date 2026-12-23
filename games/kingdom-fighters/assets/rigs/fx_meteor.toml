@@ -1,0 +1,12 @@
+
+[[parts]]
+name = "p"
+model = "fx_dot"
+pivot = [0.0, 0.0, 0.0]
+offset = [0.0, 0.0, 0.0]
+
+[clips.go]
+length = 0.75
+looping = false
+[clips.go.tracks]
+p=[{t=0,rot=[0,0,60],pos=[-2.4,6.5,0],ease="linear"},{t=0.3,pos=[0,0.25,0],ease="linear"},{t=0.55,pos=[0,0.15,0],ease="linear"},{t=0.75,pos=[0,-1.4,0],ease="linear"}]

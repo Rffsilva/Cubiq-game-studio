@@ -1,0 +1,38 @@
+format = 1
+model = "f13e7a3bb68f9ea77698423022a83406"
+size = [
+    41,
+    17,
+    3,
+]
+solid = 58
+description = "part of the model ash_double"
+source = "part of assets/clay/ash_double.clay"
+created = "2026-12-23T18:12:46Z"
+materials = [
+    [
+    633,
+    33,
+],
+    [
+    634,
+    18,
+],
+    [
+    635,
+    4,
+],
+    [
+    680,
+    3,
+],
+]
+
+[fine]
+model = "1935ba06a49106606db7d05eb3431ffd"
+size = [
+    164,
+    66,
+    10,
+]
+detail = 4

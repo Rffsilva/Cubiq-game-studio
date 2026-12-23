@@ -1,0 +1,30 @@
+format = 1
+model = "34cd3e27807322e93d970f9135167e06"
+size = [
+    3,
+    6,
+    3,
+]
+solid = 25
+description = "part of the model orc_grunt_bow"
+source = "part of assets/clay/orc_grunt_bow.clay"
+created = "2026-12-23T18:05:34Z"
+materials = [
+    [
+    496,
+    24,
+],
+    [
+    498,
+    1,
+],
+]
+
+[fine]
+model = "3d2107679f2df648b2431e077c8eaa31"
+size = [
+    12,
+    21,
+    11,
+]
+detail = 4

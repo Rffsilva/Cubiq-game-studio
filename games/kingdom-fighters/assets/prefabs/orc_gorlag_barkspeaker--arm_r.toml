@@ -1,0 +1,34 @@
+format = 1
+model = "de1721d6890dfb3557dd7cac09b63595"
+size = [
+    7,
+    10,
+    7,
+]
+solid = 124
+description = "part of the model orc_gorlag_barkspeaker"
+source = "part of assets/clay/orc_gorlag_barkspeaker.clay"
+created = "2026-12-23T18:05:46Z"
+materials = [
+    [
+    549,
+    57,
+],
+    [
+    547,
+    51,
+],
+    [
+    512,
+    16,
+],
+]
+
+[fine]
+model = "0fdd3fe606598f38410d988af6cefb37"
+size = [
+    27,
+    38,
+    27,
+]
+detail = 4

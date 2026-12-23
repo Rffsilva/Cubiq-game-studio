@@ -1,0 +1,38 @@
+format = 1
+model = "c5ff49f4664c55cabfddfb3033b652e0"
+size = [
+    10,
+    17,
+    10,
+]
+solid = 359
+description = "part of the model choir_skull_melee_lit"
+source = "part of assets/clay/choir_skull_melee_lit.clay"
+created = "2026-12-23T18:05:23Z"
+materials = [
+    [
+    516,
+    323,
+],
+    [
+    521,
+    27,
+],
+    [
+    504,
+    6,
+],
+    [
+    567,
+    3,
+],
+]
+
+[fine]
+model = "f0a474a6e5f33b9c878e0fb90dd0fdff"
+size = [
+    39,
+    65,
+    38,
+]
+detail = 4

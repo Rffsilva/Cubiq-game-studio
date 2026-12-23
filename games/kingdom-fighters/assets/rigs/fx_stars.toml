@@ -1,0 +1,26 @@
+
+[[parts]]
+name = "p0"
+model = "fx_star"
+pivot = [0.0, 0.0, 0.0]
+offset = [0.34, 0.0, 0.0]
+
+[[parts]]
+name = "p1"
+model = "fx_star"
+pivot = [0.0, 0.0, 0.0]
+offset = [-0.17, 0.0, 0.2944]
+
+[[parts]]
+name = "p2"
+model = "fx_star"
+pivot = [0.0, 0.0, 0.0]
+offset = [-0.17, 0.0, -0.2944]
+
+[clips.loop]
+length = 1.2
+looping = true
+[clips.loop.tracks]
+p0=[{t=0,ease="linear"},{t=0.3,rot=[0,90,0],pos=[0,0.04,0],ease="linear"},{t=0.6,rot=[0,180,0],ease="linear"},{t=0.9,rot=[0,270,0],pos=[0,0.04,0],ease="linear"},{t=1.2,rot=[0,360,0],ease="linear"}]
+p1=[{t=0,ease="linear"},{t=0.3,rot=[0,90,0],pos=[0,0.04,0],ease="linear"},{t=0.6,rot=[0,180,0],ease="linear"},{t=0.9,rot=[0,270,0],pos=[0,0.04,0],ease="linear"},{t=1.2,rot=[0,360,0],ease="linear"}]
+p2=[{t=0,ease="linear"},{t=0.3,rot=[0,90,0],pos=[0,0.04,0],ease="linear"},{t=0.6,rot=[0,180,0],ease="linear"},{t=0.9,rot=[0,270,0],pos=[0,0.04,0],ease="linear"},{t=1.2,rot=[0,360,0],ease="linear"}]

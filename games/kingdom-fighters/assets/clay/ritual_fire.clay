@@ -1,0 +1,21 @@
+model ritual_fire
+style plain shade=0 light=0 edges=0 grain=0
+output voxels
+color iron #5a5f68 rough=0.75
+color iron3 #262930 rough=0.75
+color black #1b1a20 rough=0.75
+color grey #8c8884 rough=0.75
+color grey2 #5a5652 rough=0.75
+color fire #ff8a2a glow=1 rough=0.5
+color spark #ffd070 glow=1 rough=0.5
+part hips at=0,0,0 scale=0.8000
+  cyl 0,0,0 0,.16,0 r=.44,.36 sides=9 color=grey2
+  ball at=.38,.08,0 size=.22,.18,.22 sides=6 ring=7 color=grey
+  cyl 0,.12,0 0,.40,0 r=.14,.32 sides=8 color=iron3
+  ring r=.31 thick=.05 at=0,.40,0 color=iron
+  cyl .26,.38,0 .36,.60,0 r=.04,.008 sides=5 ring=5 color=black
+part flame on hips at=0,0.4,0
+  ball at=0,.12,0 size=.46,.36,.46 sides=8 color=fire
+  cyl .05,.15,.05 -.02,.68,0 r=.18,.01 sides=7 color=fire
+  cyl -.10,.10,-.08 -.18,.50,-.12 r=.12,.01 sides=6 color=fire
+  cyl .04,.22,-.02 .02,.52,-.02 r=.13,.02 sides=6 color=spark

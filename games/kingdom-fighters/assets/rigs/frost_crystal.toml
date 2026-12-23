@@ -1,0 +1,14 @@
+description = "a crystal of Nyssara's cold"
+
+[[parts]]
+name = "stone"
+model = "frost_crystal--stone"
+pivot = [0.0, 0.0625, 0.0]
+offset = [0.0078125, 0.1015625, -0.0078125]
+
+[[parts]]
+name = "shards"
+model = "frost_crystal--shards"
+parent = "stone"
+pivot = [0.0, 0.0, 0.0]
+offset = [-0.0390625, 0.9375, -0.0390625]

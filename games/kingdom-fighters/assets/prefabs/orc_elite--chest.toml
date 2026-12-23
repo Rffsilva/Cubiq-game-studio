@@ -1,0 +1,46 @@
+format = 1
+model = "6dea10317a7afa6c98378f463c74f05e"
+size = [
+    13,
+    18,
+    20,
+]
+solid = 1820
+description = "part of the model orc_elite"
+source = "part of assets/clay/orc_elite.clay"
+created = "2026-12-23T18:05:39Z"
+materials = [
+    [
+    549,
+    1286,
+],
+    [
+    559,
+    292,
+],
+    [
+    550,
+    102,
+],
+    [
+    497,
+    56,
+],
+    [
+    498,
+    42,
+],
+    [
+    503,
+    42,
+],
+]
+
+[fine]
+model = "a55718c3577bd68bc0b02ca897f6656f"
+size = [
+    51,
+    69,
+    80,
+]
+detail = 4

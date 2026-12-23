@@ -1,0 +1,38 @@
+format = 1
+model = "bc6a5530df999db7bed2b75db021af85"
+size = [
+    3,
+    10,
+    4,
+]
+solid = 42
+description = "part of the model skeleton_marrow"
+source = "part of assets/clay/skeleton_marrow.clay"
+created = "2026-12-23T18:05:14Z"
+materials = [
+    [
+    527,
+    27,
+],
+    [
+    516,
+    7,
+],
+    [
+    529,
+    7,
+],
+    [
+    517,
+    1,
+],
+]
+
+[fine]
+model = "f3ce24d346c56a58e609f2ec98e39274"
+size = [
+    12,
+    37,
+    13,
+]
+detail = 4

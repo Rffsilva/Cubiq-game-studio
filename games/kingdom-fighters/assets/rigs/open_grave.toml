@@ -1,0 +1,48 @@
+
+[[parts]]
+name = "hips"
+model = "open_grave--hips"
+pivot = [0.0, 0.0, 0.0]
+offset = [-0.015625, 0.6328125, -0.0625]
+
+[[parts]]
+name = "bell"
+model = "open_grave--bell"
+parent = "hips"
+pivot = [-1.0499999523162842, 1.2200000286102295, 0.0]
+offset = [-0.00468754768371582, -0.1418750286102295, 0.0]
+
+[[parts]]
+name = "climb"
+model = "open_grave--climb"
+parent = "hips"
+pivot = [0.10000000149011612, 0.019999999552965164, 0.0]
+offset = [0.01718749850988388, 0.18312500044703484, -0.0078125]
+
+[clips.hurt]
+length = 0.3
+looping = false
+[clips.hurt.tracks]
+hips=[{t=0,ease="linear"},{t=0.033,rot=[0,0,6.4],pos=[0,0.018,0],ease="linear"},{t=0.067,rot=[0,0,6.8],pos=[0,0.02,0],ease="linear"},{t=0.133,rot=[0,0,-3],pos=[0,0.002,0],ease="linear"},{t=0.3,ease="linear"}]
+
+[clips.idle]
+length = 2.0
+looping = true
+events = [{t = 0.0, name = "b1_2c9fbd81d19b"}]
+[clips.idle.tracks]
+bell=[{t=0,ease="linear"},{t=0.5,rot=[0,0,-6],ease="linear"},{t=1.433,rot=[0,0,5.9],ease="linear"},{t=1.7,rot=[0,0,4.9],ease="linear"}]
+climb=[{t=0,ease="linear"},{t=0.133,rot=[0,0,-2.4],pos=[0,0.045,0],ease="linear"},{t=0.267,rot=[0,0,-4.5],pos=[0,0.06,0],ease="linear"},{t=0.4,rot=[0,0,-5.7],pos=[0,0.035,0],ease="linear"},{t=0.633,rot=[0,0,-5.5],pos=[0,-0.045,0],ease="linear"},{t=0.767,rot=[0,0,-4],pos=[0,-0.06,0],ease="linear"},{t=0.9,rot=[0,0,-1.9],pos=[0,-0.035,0],ease="linear"},{t=1.133,rot=[0,0,2.4],pos=[0,0.045,0],ease="linear"},{t=1.267,rot=[0,0,4.5],pos=[0,0.06,0],ease="linear"},{t=1.367,rot=[0,0,5.5],pos=[0,0.045,0],ease="linear"},{t=1.7,rot=[0,0,4.9],pos=[0,-0.057,0],ease="linear"},{t=1.833,rot=[0,0,3],pos=[0,-0.052,0],ease="linear"}]
+
+[clips.ko]
+length = 0.5
+looping = false
+[clips.ko.tracks]
+climb=[{t=0,ease="linear"},{t=0.1,pos=[0,-0.02,0],ease="linear"},{t=0.233,pos=[0,-0.109,0],ease="linear"},{t=0.367,pos=[0,-0.269,0],ease="linear"},{t=0.5,pos=[0,-0.5,0],ease="linear"}]
+hips=[{t=0,ease="linear"},{t=0.233,pos=[0,-0.009,0],ease="linear"},{t=0.5,pos=[0,-0.04,0],ease="linear"}]
+
+[clips.roar]
+length = 0.5
+looping = true
+[clips.roar.tracks]
+bell=[{t=0,ease="linear"},{t=0.067,rot=[0,0,-29.7],ease="linear"},{t=0.1,rot=[0,0,-38],ease="linear"},{t=0.133,rot=[0,0,-39.8],ease="linear"},{t=0.167,rot=[0,0,-34.6],ease="linear"},{t=0.2,rot=[0,0,-23.5],ease="linear"},{t=0.3,rot=[0,0,23.5],ease="linear"},{t=0.333,rot=[0,0,34.6],ease="linear"},{t=0.367,rot=[0,0,39.8],ease="linear"},{t=0.4,rot=[0,0,38],ease="linear"},{t=0.433,rot=[0,0,29.7],ease="linear"}]
+climb=[{t=0,ease="linear"},{t=0.033,pos=[0,0.089,0],ease="linear"},{t=0.067,pos=[0,0.119,0],ease="linear"},{t=0.1,pos=[0,0.07,0],ease="linear"},{t=0.167,pos=[0,-0.104,0],ease="linear"},{t=0.2,pos=[0,-0.114,0],ease="linear"},{t=0.233,pos=[0,-0.049,0],ease="linear"},{t=0.267,pos=[0,0.049,0],ease="linear"},{t=0.3,pos=[0,0.114,0],ease="linear"},{t=0.333,pos=[0,0.104,0],ease="linear"},{t=0.4,pos=[0,-0.07,0],ease="linear"},{t=0.433,pos=[0,-0.119,0],ease="linear"},{t=0.467,pos=[0,-0.089,0],ease="linear"}]

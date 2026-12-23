@@ -1,0 +1,30 @@
+format = 1
+model = "acf91e881cde272dd9b4ab60c4b513c8"
+size = [
+    3,
+    8,
+    2,
+]
+solid = 21
+description = "part of the model orc_wolfrider"
+source = "part of assets/clay/orc_wolfrider.clay"
+created = "2026-12-23T18:06:28Z"
+materials = [
+    [
+    502,
+    19,
+],
+    [
+    515,
+    2,
+],
+]
+
+[fine]
+model = "c00b07c4b85df3da9f3505f3fecff452"
+size = [
+    11,
+    31,
+    8,
+]
+detail = 4

@@ -1,0 +1,38 @@
+format = 1
+model = "a5558da9791407380290f7cb0f649c5f"
+size = [
+    8,
+    10,
+    12,
+]
+solid = 93
+description = "part of the model goblin_mizzle_sparkfinger"
+source = "part of assets/clay/goblin_mizzle_sparkfinger.clay"
+created = "2026-12-23T18:04:09Z"
+materials = [
+    [
+    491,
+    60,
+],
+    [
+    499,
+    21,
+],
+    [
+    488,
+    8,
+],
+    [
+    511,
+    4,
+],
+]
+
+[fine]
+model = "c5c830f2e0d44a07f600fa41d0f8f497"
+size = [
+    30,
+    39,
+    48,
+]
+detail = 4

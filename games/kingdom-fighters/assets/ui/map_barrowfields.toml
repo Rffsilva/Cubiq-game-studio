@@ -1,0 +1,3286 @@
+description = "the map of a land"
+
+[[elements]]
+id = "shade"
+kind = "panel"
+anchor = "center"
+offset = [0.0, 0.0]
+size = [4000.0, 1080.0]
+background = "#08060AB8"
+
+[[elements]]
+id = "edge"
+kind = "panel"
+anchor = "center"
+offset = [0.0, 30.0]
+size = [1406.0, 906.0]
+background = "#8C6A2C"
+
+[[elements]]
+id = "ink"
+kind = "panel"
+anchor = "center"
+offset = [0.0, 30.0]
+size = [1400.0, 900.0]
+background = "#1B1620FF"
+
+[[elements]]
+id = "head"
+kind = "panel"
+anchor = "center"
+offset = [0.0, -374.0]
+size = [1400.0, 92.0]
+background = "#241E2AFF"
+
+[[elements]]
+id = "line"
+kind = "panel"
+anchor = "center"
+offset = [0.0, -327.0]
+size = [1400.0, 2.0]
+background = "#8C6A2C"
+
+[[elements]]
+id = "crumb"
+kind = "text"
+anchor = "center"
+offset = [-390.0, -399.0]
+size = [560.0, 26.0]
+text = "{crumb}"
+font = 20.0
+color = "#BC9850"
+align = "left"
+
+[[elements]]
+id = "title"
+kind = "text"
+anchor = "center"
+offset = [-390.0, -363.0]
+size = [560.0, 50.0]
+text = "{title}"
+font = 38.0
+color = "#F6E3A8"
+align = "left"
+
+[[elements]]
+id = "h_name"
+kind = "text"
+anchor = "center"
+offset = [110.0, -390.0]
+size = [380.0, 32.0]
+text = "{h_name}"
+font = 24.0
+color = "#ECDFC4"
+align = "left"
+show_if = "h_name"
+
+[[elements]]
+id = "h_xp"
+kind = "bar"
+anchor = "center"
+offset = [110.0, -357.0]
+size = [380.0, 18.0]
+value = "h_xp"
+max = "1"
+color = "#E8B84A"
+background = "#0D0A10D0"
+font = 20.0
+show_if = "h_name"
+
+[[elements]]
+id = "h_coin"
+kind = "icon"
+anchor = "center"
+offset = [352.0, -374.0]
+size = [44.0, 44.0]
+text = "i_l_gold_coin"
+show_if = "h_name"
+
+[[elements]]
+id = "h_gold"
+kind = "text"
+anchor = "center"
+offset = [492.0, -374.0]
+size = [220.0, 40.0]
+text = "{h_gold}"
+font = 28.0
+color = "#E8B84A"
+align = "left"
+show_if = "h_name"
+
+[[elements]]
+id = "close"
+kind = "button"
+anchor = "center"
+offset = [657.0, -375.0]
+size = [46.0, 46.0]
+text = "X"
+font = 26.0
+color = "#F6E3A8"
+background = "#29232E"
+
+[[elements]]
+id = "foot"
+kind = "panel"
+anchor = "center"
+offset = [0.0, 454.0]
+size = [1400.0, 52.0]
+background = "#241E2AFF"
+
+[[elements]]
+id = "hint"
+kind = "text"
+anchor = "center"
+offset = [-240.0, 454.0]
+size = [860.0, 40.0]
+text = "{hint}"
+font = 20.0
+color = "#B3A894"
+align = "left"
+
+[[elements]]
+id = "prev"
+kind = "button"
+anchor = "center"
+offset = [415.0, 454.0]
+size = [90.0, 40.0]
+text = "<"
+font = 26.0
+color = "#F6E3A8"
+background = "#29232E"
+show_if = "pages"
+
+[[elements]]
+id = "pages"
+kind = "text"
+anchor = "center"
+offset = [518.0, 454.0]
+size = [104.0, 40.0]
+text = "{pages}"
+font = 22.0
+color = "#ECDFC4"
+show_if = "pages"
+
+[[elements]]
+id = "next"
+kind = "button"
+anchor = "center"
+offset = [621.0, 454.0]
+size = [90.0, 40.0]
+text = ">"
+font = 26.0
+color = "#F6E3A8"
+background = "#29232E"
+show_if = "pages"
+
+[[elements]]
+id = "say"
+kind = "text"
+anchor = "center"
+offset = [0.0, 400.0]
+size = [1340.0, 40.0]
+text = "{say}"
+font = 22.0
+color = "{say_c}"
+show_if = "say"
+background = "#0E0B12F0"
+
+[[elements]]
+id = "mp_e"
+kind = "panel"
+anchor = "center"
+offset = [-300.0, 52.0]
+size = [746.0, 746.0]
+background = "#8C6A2C"
+
+[[elements]]
+id = "mp_b"
+kind = "panel"
+anchor = "center"
+offset = [-300.0, 52.0]
+size = [740.0, 740.0]
+background = "#1A1418"
+
+[[elements]]
+id = "mp1"
+kind = "icon"
+anchor = "center"
+offset = [-546.7, -194.7]
+size = [268.4, 268.4]
+text = "ld_map_barrowfields_1"
+
+[[elements]]
+id = "mp2"
+kind = "icon"
+anchor = "center"
+offset = [-300.0, -194.7]
+size = [268.4, 268.4]
+text = "ld_map_barrowfields_2"
+
+[[elements]]
+id = "mp3"
+kind = "icon"
+anchor = "center"
+offset = [-53.3, -194.7]
+size = [268.4, 268.4]
+text = "ld_map_barrowfields_3"
+
+[[elements]]
+id = "mp4"
+kind = "icon"
+anchor = "center"
+offset = [-546.7, 52.0]
+size = [268.4, 268.4]
+text = "ld_map_barrowfields_4"
+
+[[elements]]
+id = "mp5"
+kind = "icon"
+anchor = "center"
+offset = [-300.0, 52.0]
+size = [268.4, 268.4]
+text = "ld_map_barrowfields_5"
+
+[[elements]]
+id = "mp6"
+kind = "icon"
+anchor = "center"
+offset = [-53.3, 52.0]
+size = [268.4, 268.4]
+text = "ld_map_barrowfields_6"
+
+[[elements]]
+id = "mp7"
+kind = "icon"
+anchor = "center"
+offset = [-546.7, 298.7]
+size = [268.4, 268.4]
+text = "ld_map_barrowfields_7"
+
+[[elements]]
+id = "mp8"
+kind = "icon"
+anchor = "center"
+offset = [-300.0, 298.7]
+size = [268.4, 268.4]
+text = "ld_map_barrowfields_8"
+
+[[elements]]
+id = "mp9"
+kind = "icon"
+anchor = "center"
+offset = [-53.3, 298.7]
+size = [268.4, 268.4]
+text = "ld_map_barrowfields_9"
+
+[[elements]]
+id = "f1"
+kind = "panel"
+anchor = "center"
+offset = [-643.2, -291.2]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f1"
+
+[[elements]]
+id = "f2"
+kind = "panel"
+anchor = "center"
+offset = [-590.4, -291.2]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f2"
+
+[[elements]]
+id = "f3"
+kind = "panel"
+anchor = "center"
+offset = [-537.5, -291.2]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f3"
+
+[[elements]]
+id = "f4"
+kind = "panel"
+anchor = "center"
+offset = [-484.6, -291.2]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f4"
+
+[[elements]]
+id = "f5"
+kind = "panel"
+anchor = "center"
+offset = [-431.9, -291.2]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f5"
+
+[[elements]]
+id = "f6"
+kind = "panel"
+anchor = "center"
+offset = [-378.9, -291.2]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f6"
+
+[[elements]]
+id = "f7"
+kind = "panel"
+anchor = "center"
+offset = [-326.1, -291.2]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f7"
+
+[[elements]]
+id = "f8"
+kind = "panel"
+anchor = "center"
+offset = [-273.2, -291.2]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f8"
+
+[[elements]]
+id = "f9"
+kind = "panel"
+anchor = "center"
+offset = [-220.4, -291.2]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f9"
+
+[[elements]]
+id = "f10"
+kind = "panel"
+anchor = "center"
+offset = [-167.5, -291.2]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f10"
+
+[[elements]]
+id = "f11"
+kind = "panel"
+anchor = "center"
+offset = [-114.6, -291.2]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f11"
+
+[[elements]]
+id = "f12"
+kind = "panel"
+anchor = "center"
+offset = [-61.9, -291.2]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f12"
+
+[[elements]]
+id = "f13"
+kind = "panel"
+anchor = "center"
+offset = [-9.0, -291.2]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f13"
+
+[[elements]]
+id = "f14"
+kind = "panel"
+anchor = "center"
+offset = [43.9, -291.2]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f14"
+
+[[elements]]
+id = "f15"
+kind = "panel"
+anchor = "center"
+offset = [-643.2, -238.3]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f15"
+
+[[elements]]
+id = "f16"
+kind = "panel"
+anchor = "center"
+offset = [-590.4, -238.3]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f16"
+
+[[elements]]
+id = "f17"
+kind = "panel"
+anchor = "center"
+offset = [-537.5, -238.3]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f17"
+
+[[elements]]
+id = "f18"
+kind = "panel"
+anchor = "center"
+offset = [-484.6, -238.3]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f18"
+
+[[elements]]
+id = "f19"
+kind = "panel"
+anchor = "center"
+offset = [-431.9, -238.3]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f19"
+
+[[elements]]
+id = "f20"
+kind = "panel"
+anchor = "center"
+offset = [-378.9, -238.3]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f20"
+
+[[elements]]
+id = "f21"
+kind = "panel"
+anchor = "center"
+offset = [-326.1, -238.3]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f21"
+
+[[elements]]
+id = "f22"
+kind = "panel"
+anchor = "center"
+offset = [-273.2, -238.3]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f22"
+
+[[elements]]
+id = "f23"
+kind = "panel"
+anchor = "center"
+offset = [-220.4, -238.3]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f23"
+
+[[elements]]
+id = "f24"
+kind = "panel"
+anchor = "center"
+offset = [-167.5, -238.3]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f24"
+
+[[elements]]
+id = "f25"
+kind = "panel"
+anchor = "center"
+offset = [-114.6, -238.3]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f25"
+
+[[elements]]
+id = "f26"
+kind = "panel"
+anchor = "center"
+offset = [-61.9, -238.3]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f26"
+
+[[elements]]
+id = "f27"
+kind = "panel"
+anchor = "center"
+offset = [-9.0, -238.3]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f27"
+
+[[elements]]
+id = "f28"
+kind = "panel"
+anchor = "center"
+offset = [43.9, -238.3]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f28"
+
+[[elements]]
+id = "f29"
+kind = "panel"
+anchor = "center"
+offset = [-643.2, -185.6]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f29"
+
+[[elements]]
+id = "f30"
+kind = "panel"
+anchor = "center"
+offset = [-590.4, -185.6]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f30"
+
+[[elements]]
+id = "f31"
+kind = "panel"
+anchor = "center"
+offset = [-537.5, -185.6]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f31"
+
+[[elements]]
+id = "f32"
+kind = "panel"
+anchor = "center"
+offset = [-484.6, -185.6]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f32"
+
+[[elements]]
+id = "f33"
+kind = "panel"
+anchor = "center"
+offset = [-431.9, -185.6]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f33"
+
+[[elements]]
+id = "f34"
+kind = "panel"
+anchor = "center"
+offset = [-378.9, -185.6]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f34"
+
+[[elements]]
+id = "f35"
+kind = "panel"
+anchor = "center"
+offset = [-326.1, -185.6]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f35"
+
+[[elements]]
+id = "f36"
+kind = "panel"
+anchor = "center"
+offset = [-273.2, -185.6]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f36"
+
+[[elements]]
+id = "f37"
+kind = "panel"
+anchor = "center"
+offset = [-220.4, -185.6]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f37"
+
+[[elements]]
+id = "f38"
+kind = "panel"
+anchor = "center"
+offset = [-167.5, -185.6]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f38"
+
+[[elements]]
+id = "f39"
+kind = "panel"
+anchor = "center"
+offset = [-114.6, -185.6]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f39"
+
+[[elements]]
+id = "f40"
+kind = "panel"
+anchor = "center"
+offset = [-61.9, -185.6]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f40"
+
+[[elements]]
+id = "f41"
+kind = "panel"
+anchor = "center"
+offset = [-9.0, -185.6]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f41"
+
+[[elements]]
+id = "f42"
+kind = "panel"
+anchor = "center"
+offset = [43.9, -185.6]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f42"
+
+[[elements]]
+id = "f43"
+kind = "panel"
+anchor = "center"
+offset = [-643.2, -132.6]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f43"
+
+[[elements]]
+id = "f44"
+kind = "panel"
+anchor = "center"
+offset = [-590.4, -132.6]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f44"
+
+[[elements]]
+id = "f45"
+kind = "panel"
+anchor = "center"
+offset = [-537.5, -132.6]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f45"
+
+[[elements]]
+id = "f46"
+kind = "panel"
+anchor = "center"
+offset = [-484.6, -132.6]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f46"
+
+[[elements]]
+id = "f47"
+kind = "panel"
+anchor = "center"
+offset = [-431.9, -132.6]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f47"
+
+[[elements]]
+id = "f48"
+kind = "panel"
+anchor = "center"
+offset = [-378.9, -132.6]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f48"
+
+[[elements]]
+id = "f49"
+kind = "panel"
+anchor = "center"
+offset = [-326.1, -132.6]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f49"
+
+[[elements]]
+id = "f50"
+kind = "panel"
+anchor = "center"
+offset = [-273.2, -132.6]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f50"
+
+[[elements]]
+id = "f51"
+kind = "panel"
+anchor = "center"
+offset = [-220.4, -132.6]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f51"
+
+[[elements]]
+id = "f52"
+kind = "panel"
+anchor = "center"
+offset = [-167.5, -132.6]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f52"
+
+[[elements]]
+id = "f53"
+kind = "panel"
+anchor = "center"
+offset = [-114.6, -132.6]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f53"
+
+[[elements]]
+id = "f54"
+kind = "panel"
+anchor = "center"
+offset = [-61.9, -132.6]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f54"
+
+[[elements]]
+id = "f55"
+kind = "panel"
+anchor = "center"
+offset = [-9.0, -132.6]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f55"
+
+[[elements]]
+id = "f56"
+kind = "panel"
+anchor = "center"
+offset = [43.9, -132.6]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f56"
+
+[[elements]]
+id = "f57"
+kind = "panel"
+anchor = "center"
+offset = [-643.2, -79.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f57"
+
+[[elements]]
+id = "f58"
+kind = "panel"
+anchor = "center"
+offset = [-590.4, -79.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f58"
+
+[[elements]]
+id = "f59"
+kind = "panel"
+anchor = "center"
+offset = [-537.5, -79.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f59"
+
+[[elements]]
+id = "f60"
+kind = "panel"
+anchor = "center"
+offset = [-484.6, -79.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f60"
+
+[[elements]]
+id = "f61"
+kind = "panel"
+anchor = "center"
+offset = [-431.9, -79.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f61"
+
+[[elements]]
+id = "f62"
+kind = "panel"
+anchor = "center"
+offset = [-378.9, -79.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f62"
+
+[[elements]]
+id = "f63"
+kind = "panel"
+anchor = "center"
+offset = [-326.1, -79.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f63"
+
+[[elements]]
+id = "f64"
+kind = "panel"
+anchor = "center"
+offset = [-273.2, -79.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f64"
+
+[[elements]]
+id = "f65"
+kind = "panel"
+anchor = "center"
+offset = [-220.4, -79.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f65"
+
+[[elements]]
+id = "f66"
+kind = "panel"
+anchor = "center"
+offset = [-167.5, -79.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f66"
+
+[[elements]]
+id = "f67"
+kind = "panel"
+anchor = "center"
+offset = [-114.6, -79.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f67"
+
+[[elements]]
+id = "f68"
+kind = "panel"
+anchor = "center"
+offset = [-61.9, -79.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f68"
+
+[[elements]]
+id = "f69"
+kind = "panel"
+anchor = "center"
+offset = [-9.0, -79.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f69"
+
+[[elements]]
+id = "f70"
+kind = "panel"
+anchor = "center"
+offset = [43.9, -79.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f70"
+
+[[elements]]
+id = "f71"
+kind = "panel"
+anchor = "center"
+offset = [-643.2, -26.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f71"
+
+[[elements]]
+id = "f72"
+kind = "panel"
+anchor = "center"
+offset = [-590.4, -26.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f72"
+
+[[elements]]
+id = "f73"
+kind = "panel"
+anchor = "center"
+offset = [-537.5, -26.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f73"
+
+[[elements]]
+id = "f74"
+kind = "panel"
+anchor = "center"
+offset = [-484.6, -26.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f74"
+
+[[elements]]
+id = "f75"
+kind = "panel"
+anchor = "center"
+offset = [-431.9, -26.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f75"
+
+[[elements]]
+id = "f76"
+kind = "panel"
+anchor = "center"
+offset = [-378.9, -26.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f76"
+
+[[elements]]
+id = "f77"
+kind = "panel"
+anchor = "center"
+offset = [-326.1, -26.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f77"
+
+[[elements]]
+id = "f78"
+kind = "panel"
+anchor = "center"
+offset = [-273.2, -26.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f78"
+
+[[elements]]
+id = "f79"
+kind = "panel"
+anchor = "center"
+offset = [-220.4, -26.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f79"
+
+[[elements]]
+id = "f80"
+kind = "panel"
+anchor = "center"
+offset = [-167.5, -26.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f80"
+
+[[elements]]
+id = "f81"
+kind = "panel"
+anchor = "center"
+offset = [-114.6, -26.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f81"
+
+[[elements]]
+id = "f82"
+kind = "panel"
+anchor = "center"
+offset = [-61.9, -26.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f82"
+
+[[elements]]
+id = "f83"
+kind = "panel"
+anchor = "center"
+offset = [-9.0, -26.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f83"
+
+[[elements]]
+id = "f84"
+kind = "panel"
+anchor = "center"
+offset = [43.9, -26.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f84"
+
+[[elements]]
+id = "f85"
+kind = "panel"
+anchor = "center"
+offset = [-643.2, 25.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f85"
+
+[[elements]]
+id = "f86"
+kind = "panel"
+anchor = "center"
+offset = [-590.4, 25.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f86"
+
+[[elements]]
+id = "f87"
+kind = "panel"
+anchor = "center"
+offset = [-537.5, 25.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f87"
+
+[[elements]]
+id = "f88"
+kind = "panel"
+anchor = "center"
+offset = [-484.6, 25.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f88"
+
+[[elements]]
+id = "f89"
+kind = "panel"
+anchor = "center"
+offset = [-431.9, 25.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f89"
+
+[[elements]]
+id = "f90"
+kind = "panel"
+anchor = "center"
+offset = [-378.9, 25.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f90"
+
+[[elements]]
+id = "f91"
+kind = "panel"
+anchor = "center"
+offset = [-326.1, 25.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f91"
+
+[[elements]]
+id = "f92"
+kind = "panel"
+anchor = "center"
+offset = [-273.2, 25.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f92"
+
+[[elements]]
+id = "f93"
+kind = "panel"
+anchor = "center"
+offset = [-220.4, 25.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f93"
+
+[[elements]]
+id = "f94"
+kind = "panel"
+anchor = "center"
+offset = [-167.5, 25.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f94"
+
+[[elements]]
+id = "f95"
+kind = "panel"
+anchor = "center"
+offset = [-114.6, 25.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f95"
+
+[[elements]]
+id = "f96"
+kind = "panel"
+anchor = "center"
+offset = [-61.9, 25.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f96"
+
+[[elements]]
+id = "f97"
+kind = "panel"
+anchor = "center"
+offset = [-9.0, 25.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f97"
+
+[[elements]]
+id = "f98"
+kind = "panel"
+anchor = "center"
+offset = [43.9, 25.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f98"
+
+[[elements]]
+id = "f99"
+kind = "panel"
+anchor = "center"
+offset = [-643.2, 78.8]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f99"
+
+[[elements]]
+id = "f100"
+kind = "panel"
+anchor = "center"
+offset = [-590.4, 78.8]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f100"
+
+[[elements]]
+id = "f101"
+kind = "panel"
+anchor = "center"
+offset = [-537.5, 78.8]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f101"
+
+[[elements]]
+id = "f102"
+kind = "panel"
+anchor = "center"
+offset = [-484.6, 78.8]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f102"
+
+[[elements]]
+id = "f103"
+kind = "panel"
+anchor = "center"
+offset = [-431.9, 78.8]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f103"
+
+[[elements]]
+id = "f104"
+kind = "panel"
+anchor = "center"
+offset = [-378.9, 78.8]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f104"
+
+[[elements]]
+id = "f105"
+kind = "panel"
+anchor = "center"
+offset = [-326.1, 78.8]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f105"
+
+[[elements]]
+id = "f106"
+kind = "panel"
+anchor = "center"
+offset = [-273.2, 78.8]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f106"
+
+[[elements]]
+id = "f107"
+kind = "panel"
+anchor = "center"
+offset = [-220.4, 78.8]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f107"
+
+[[elements]]
+id = "f108"
+kind = "panel"
+anchor = "center"
+offset = [-167.5, 78.8]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f108"
+
+[[elements]]
+id = "f109"
+kind = "panel"
+anchor = "center"
+offset = [-114.6, 78.8]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f109"
+
+[[elements]]
+id = "f110"
+kind = "panel"
+anchor = "center"
+offset = [-61.9, 78.8]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f110"
+
+[[elements]]
+id = "f111"
+kind = "panel"
+anchor = "center"
+offset = [-9.0, 78.8]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f111"
+
+[[elements]]
+id = "f112"
+kind = "panel"
+anchor = "center"
+offset = [43.9, 78.8]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f112"
+
+[[elements]]
+id = "f113"
+kind = "panel"
+anchor = "center"
+offset = [-643.2, 131.6]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f113"
+
+[[elements]]
+id = "f114"
+kind = "panel"
+anchor = "center"
+offset = [-590.4, 131.6]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f114"
+
+[[elements]]
+id = "f115"
+kind = "panel"
+anchor = "center"
+offset = [-537.5, 131.6]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f115"
+
+[[elements]]
+id = "f116"
+kind = "panel"
+anchor = "center"
+offset = [-484.6, 131.6]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f116"
+
+[[elements]]
+id = "f117"
+kind = "panel"
+anchor = "center"
+offset = [-431.9, 131.6]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f117"
+
+[[elements]]
+id = "f118"
+kind = "panel"
+anchor = "center"
+offset = [-378.9, 131.6]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f118"
+
+[[elements]]
+id = "f119"
+kind = "panel"
+anchor = "center"
+offset = [-326.1, 131.6]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f119"
+
+[[elements]]
+id = "f120"
+kind = "panel"
+anchor = "center"
+offset = [-273.2, 131.6]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f120"
+
+[[elements]]
+id = "f121"
+kind = "panel"
+anchor = "center"
+offset = [-220.4, 131.6]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f121"
+
+[[elements]]
+id = "f122"
+kind = "panel"
+anchor = "center"
+offset = [-167.5, 131.6]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f122"
+
+[[elements]]
+id = "f123"
+kind = "panel"
+anchor = "center"
+offset = [-114.6, 131.6]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f123"
+
+[[elements]]
+id = "f124"
+kind = "panel"
+anchor = "center"
+offset = [-61.9, 131.6]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f124"
+
+[[elements]]
+id = "f125"
+kind = "panel"
+anchor = "center"
+offset = [-9.0, 131.6]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f125"
+
+[[elements]]
+id = "f126"
+kind = "panel"
+anchor = "center"
+offset = [43.9, 131.6]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f126"
+
+[[elements]]
+id = "f127"
+kind = "panel"
+anchor = "center"
+offset = [-643.2, 184.5]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f127"
+
+[[elements]]
+id = "f128"
+kind = "panel"
+anchor = "center"
+offset = [-590.4, 184.5]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f128"
+
+[[elements]]
+id = "f129"
+kind = "panel"
+anchor = "center"
+offset = [-537.5, 184.5]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f129"
+
+[[elements]]
+id = "f130"
+kind = "panel"
+anchor = "center"
+offset = [-484.6, 184.5]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f130"
+
+[[elements]]
+id = "f131"
+kind = "panel"
+anchor = "center"
+offset = [-431.9, 184.5]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f131"
+
+[[elements]]
+id = "f132"
+kind = "panel"
+anchor = "center"
+offset = [-378.9, 184.5]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f132"
+
+[[elements]]
+id = "f133"
+kind = "panel"
+anchor = "center"
+offset = [-326.1, 184.5]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f133"
+
+[[elements]]
+id = "f134"
+kind = "panel"
+anchor = "center"
+offset = [-273.2, 184.5]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f134"
+
+[[elements]]
+id = "f135"
+kind = "panel"
+anchor = "center"
+offset = [-220.4, 184.5]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f135"
+
+[[elements]]
+id = "f136"
+kind = "panel"
+anchor = "center"
+offset = [-167.5, 184.5]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f136"
+
+[[elements]]
+id = "f137"
+kind = "panel"
+anchor = "center"
+offset = [-114.6, 184.5]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f137"
+
+[[elements]]
+id = "f138"
+kind = "panel"
+anchor = "center"
+offset = [-61.9, 184.5]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f138"
+
+[[elements]]
+id = "f139"
+kind = "panel"
+anchor = "center"
+offset = [-9.0, 184.5]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f139"
+
+[[elements]]
+id = "f140"
+kind = "panel"
+anchor = "center"
+offset = [43.9, 184.5]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f140"
+
+[[elements]]
+id = "f141"
+kind = "panel"
+anchor = "center"
+offset = [-643.2, 237.4]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f141"
+
+[[elements]]
+id = "f142"
+kind = "panel"
+anchor = "center"
+offset = [-590.4, 237.4]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f142"
+
+[[elements]]
+id = "f143"
+kind = "panel"
+anchor = "center"
+offset = [-537.5, 237.4]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f143"
+
+[[elements]]
+id = "f144"
+kind = "panel"
+anchor = "center"
+offset = [-484.6, 237.4]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f144"
+
+[[elements]]
+id = "f145"
+kind = "panel"
+anchor = "center"
+offset = [-431.9, 237.4]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f145"
+
+[[elements]]
+id = "f146"
+kind = "panel"
+anchor = "center"
+offset = [-378.9, 237.4]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f146"
+
+[[elements]]
+id = "f147"
+kind = "panel"
+anchor = "center"
+offset = [-326.1, 237.4]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f147"
+
+[[elements]]
+id = "f148"
+kind = "panel"
+anchor = "center"
+offset = [-273.2, 237.4]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f148"
+
+[[elements]]
+id = "f149"
+kind = "panel"
+anchor = "center"
+offset = [-220.4, 237.4]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f149"
+
+[[elements]]
+id = "f150"
+kind = "panel"
+anchor = "center"
+offset = [-167.5, 237.4]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f150"
+
+[[elements]]
+id = "f151"
+kind = "panel"
+anchor = "center"
+offset = [-114.6, 237.4]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f151"
+
+[[elements]]
+id = "f152"
+kind = "panel"
+anchor = "center"
+offset = [-61.9, 237.4]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f152"
+
+[[elements]]
+id = "f153"
+kind = "panel"
+anchor = "center"
+offset = [-9.0, 237.4]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f153"
+
+[[elements]]
+id = "f154"
+kind = "panel"
+anchor = "center"
+offset = [43.9, 237.4]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f154"
+
+[[elements]]
+id = "f155"
+kind = "panel"
+anchor = "center"
+offset = [-643.2, 290.1]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f155"
+
+[[elements]]
+id = "f156"
+kind = "panel"
+anchor = "center"
+offset = [-590.4, 290.1]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f156"
+
+[[elements]]
+id = "f157"
+kind = "panel"
+anchor = "center"
+offset = [-537.5, 290.1]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f157"
+
+[[elements]]
+id = "f158"
+kind = "panel"
+anchor = "center"
+offset = [-484.6, 290.1]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f158"
+
+[[elements]]
+id = "f159"
+kind = "panel"
+anchor = "center"
+offset = [-431.9, 290.1]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f159"
+
+[[elements]]
+id = "f160"
+kind = "panel"
+anchor = "center"
+offset = [-378.9, 290.1]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f160"
+
+[[elements]]
+id = "f161"
+kind = "panel"
+anchor = "center"
+offset = [-326.1, 290.1]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f161"
+
+[[elements]]
+id = "f162"
+kind = "panel"
+anchor = "center"
+offset = [-273.2, 290.1]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f162"
+
+[[elements]]
+id = "f163"
+kind = "panel"
+anchor = "center"
+offset = [-220.4, 290.1]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f163"
+
+[[elements]]
+id = "f164"
+kind = "panel"
+anchor = "center"
+offset = [-167.5, 290.1]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f164"
+
+[[elements]]
+id = "f165"
+kind = "panel"
+anchor = "center"
+offset = [-114.6, 290.1]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f165"
+
+[[elements]]
+id = "f166"
+kind = "panel"
+anchor = "center"
+offset = [-61.9, 290.1]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f166"
+
+[[elements]]
+id = "f167"
+kind = "panel"
+anchor = "center"
+offset = [-9.0, 290.1]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f167"
+
+[[elements]]
+id = "f168"
+kind = "panel"
+anchor = "center"
+offset = [43.9, 290.1]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f168"
+
+[[elements]]
+id = "f169"
+kind = "panel"
+anchor = "center"
+offset = [-643.2, 343.0]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f169"
+
+[[elements]]
+id = "f170"
+kind = "panel"
+anchor = "center"
+offset = [-590.4, 343.0]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f170"
+
+[[elements]]
+id = "f171"
+kind = "panel"
+anchor = "center"
+offset = [-537.5, 343.0]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f171"
+
+[[elements]]
+id = "f172"
+kind = "panel"
+anchor = "center"
+offset = [-484.6, 343.0]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f172"
+
+[[elements]]
+id = "f173"
+kind = "panel"
+anchor = "center"
+offset = [-431.9, 343.0]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f173"
+
+[[elements]]
+id = "f174"
+kind = "panel"
+anchor = "center"
+offset = [-378.9, 343.0]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f174"
+
+[[elements]]
+id = "f175"
+kind = "panel"
+anchor = "center"
+offset = [-326.1, 343.0]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f175"
+
+[[elements]]
+id = "f176"
+kind = "panel"
+anchor = "center"
+offset = [-273.2, 343.0]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f176"
+
+[[elements]]
+id = "f177"
+kind = "panel"
+anchor = "center"
+offset = [-220.4, 343.0]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f177"
+
+[[elements]]
+id = "f178"
+kind = "panel"
+anchor = "center"
+offset = [-167.5, 343.0]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f178"
+
+[[elements]]
+id = "f179"
+kind = "panel"
+anchor = "center"
+offset = [-114.6, 343.0]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f179"
+
+[[elements]]
+id = "f180"
+kind = "panel"
+anchor = "center"
+offset = [-61.9, 343.0]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f180"
+
+[[elements]]
+id = "f181"
+kind = "panel"
+anchor = "center"
+offset = [-9.0, 343.0]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f181"
+
+[[elements]]
+id = "f182"
+kind = "panel"
+anchor = "center"
+offset = [43.9, 343.0]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f182"
+
+[[elements]]
+id = "f183"
+kind = "panel"
+anchor = "center"
+offset = [-643.2, 395.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f183"
+
+[[elements]]
+id = "f184"
+kind = "panel"
+anchor = "center"
+offset = [-590.4, 395.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f184"
+
+[[elements]]
+id = "f185"
+kind = "panel"
+anchor = "center"
+offset = [-537.5, 395.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f185"
+
+[[elements]]
+id = "f186"
+kind = "panel"
+anchor = "center"
+offset = [-484.6, 395.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f186"
+
+[[elements]]
+id = "f187"
+kind = "panel"
+anchor = "center"
+offset = [-431.9, 395.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f187"
+
+[[elements]]
+id = "f188"
+kind = "panel"
+anchor = "center"
+offset = [-378.9, 395.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f188"
+
+[[elements]]
+id = "f189"
+kind = "panel"
+anchor = "center"
+offset = [-326.1, 395.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f189"
+
+[[elements]]
+id = "f190"
+kind = "panel"
+anchor = "center"
+offset = [-273.2, 395.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f190"
+
+[[elements]]
+id = "f191"
+kind = "panel"
+anchor = "center"
+offset = [-220.4, 395.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f191"
+
+[[elements]]
+id = "f192"
+kind = "panel"
+anchor = "center"
+offset = [-167.5, 395.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f192"
+
+[[elements]]
+id = "f193"
+kind = "panel"
+anchor = "center"
+offset = [-114.6, 395.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f193"
+
+[[elements]]
+id = "f194"
+kind = "panel"
+anchor = "center"
+offset = [-61.9, 395.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f194"
+
+[[elements]]
+id = "f195"
+kind = "panel"
+anchor = "center"
+offset = [-9.0, 395.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f195"
+
+[[elements]]
+id = "f196"
+kind = "panel"
+anchor = "center"
+offset = [43.9, 395.9]
+size = [53.5, 53.5]
+background = "#1B1620E4"
+show_if = "f196"
+
+[[elements]]
+id = "x1"
+kind = "panel"
+anchor = "center"
+offset = [-660.7, 52.0]
+size = [3.0, 740.0]
+background = "#FFF4D0A0"
+show_if = "x1"
+
+[[elements]]
+id = "y1"
+kind = "panel"
+anchor = "center"
+offset = [-300.0, -308.7]
+size = [740.0, 3.0]
+background = "#FFF4D0A0"
+show_if = "y1"
+
+[[elements]]
+id = "x2"
+kind = "panel"
+anchor = "center"
+offset = [-642.3, 52.0]
+size = [3.0, 740.0]
+background = "#FFF4D0A0"
+show_if = "x2"
+
+[[elements]]
+id = "y2"
+kind = "panel"
+anchor = "center"
+offset = [-300.0, -290.3]
+size = [740.0, 3.0]
+background = "#FFF4D0A0"
+show_if = "y2"
+
+[[elements]]
+id = "x3"
+kind = "panel"
+anchor = "center"
+offset = [-623.7, 52.0]
+size = [3.0, 740.0]
+background = "#FFF4D0A0"
+show_if = "x3"
+
+[[elements]]
+id = "y3"
+kind = "panel"
+anchor = "center"
+offset = [-300.0, -271.7]
+size = [740.0, 3.0]
+background = "#FFF4D0A0"
+show_if = "y3"
+
+[[elements]]
+id = "x4"
+kind = "panel"
+anchor = "center"
+offset = [-605.3, 52.0]
+size = [3.0, 740.0]
+background = "#FFF4D0A0"
+show_if = "x4"
+
+[[elements]]
+id = "y4"
+kind = "panel"
+anchor = "center"
+offset = [-300.0, -253.3]
+size = [740.0, 3.0]
+background = "#FFF4D0A0"
+show_if = "y4"
+
+[[elements]]
+id = "x5"
+kind = "panel"
+anchor = "center"
+offset = [-586.7, 52.0]
+size = [3.0, 740.0]
+background = "#FFF4D0A0"
+show_if = "x5"
+
+[[elements]]
+id = "y5"
+kind = "panel"
+anchor = "center"
+offset = [-300.0, -234.7]
+size = [740.0, 3.0]
+background = "#FFF4D0A0"
+show_if = "y5"
+
+[[elements]]
+id = "x6"
+kind = "panel"
+anchor = "center"
+offset = [-568.3, 52.0]
+size = [3.0, 740.0]
+background = "#FFF4D0A0"
+show_if = "x6"
+
+[[elements]]
+id = "y6"
+kind = "panel"
+anchor = "center"
+offset = [-300.0, -216.3]
+size = [740.0, 3.0]
+background = "#FFF4D0A0"
+show_if = "y6"
+
+[[elements]]
+id = "x7"
+kind = "panel"
+anchor = "center"
+offset = [-549.7, 52.0]
+size = [3.0, 740.0]
+background = "#FFF4D0A0"
+show_if = "x7"
+
+[[elements]]
+id = "y7"
+kind = "panel"
+anchor = "center"
+offset = [-300.0, -197.7]
+size = [740.0, 3.0]
+background = "#FFF4D0A0"
+show_if = "y7"
+
+[[elements]]
+id = "x8"
+kind = "panel"
+anchor = "center"
+offset = [-531.3, 52.0]
+size = [3.0, 740.0]
+background = "#FFF4D0A0"
+show_if = "x8"
+
+[[elements]]
+id = "y8"
+kind = "panel"
+anchor = "center"
+offset = [-300.0, -179.3]
+size = [740.0, 3.0]
+background = "#FFF4D0A0"
+show_if = "y8"
+
+[[elements]]
+id = "x9"
+kind = "panel"
+anchor = "center"
+offset = [-512.7, 52.0]
+size = [3.0, 740.0]
+background = "#FFF4D0A0"
+show_if = "x9"
+
+[[elements]]
+id = "y9"
+kind = "panel"
+anchor = "center"
+offset = [-300.0, -160.7]
+size = [740.0, 3.0]
+background = "#FFF4D0A0"
+show_if = "y9"
+
+[[elements]]
+id = "x10"
+kind = "panel"
+anchor = "center"
+offset = [-494.3, 52.0]
+size = [3.0, 740.0]
+background = "#FFF4D0A0"
+show_if = "x10"
+
+[[elements]]
+id = "y10"
+kind = "panel"
+anchor = "center"
+offset = [-300.0, -142.3]
+size = [740.0, 3.0]
+background = "#FFF4D0A0"
+show_if = "y10"
+
+[[elements]]
+id = "x11"
+kind = "panel"
+anchor = "center"
+offset = [-475.7, 52.0]
+size = [3.0, 740.0]
+background = "#FFF4D0A0"
+show_if = "x11"
+
+[[elements]]
+id = "y11"
+kind = "panel"
+anchor = "center"
+offset = [-300.0, -123.7]
+size = [740.0, 3.0]
+background = "#FFF4D0A0"
+show_if = "y11"
+
+[[elements]]
+id = "x12"
+kind = "panel"
+anchor = "center"
+offset = [-457.3, 52.0]
+size = [3.0, 740.0]
+background = "#FFF4D0A0"
+show_if = "x12"
+
+[[elements]]
+id = "y12"
+kind = "panel"
+anchor = "center"
+offset = [-300.0, -105.3]
+size = [740.0, 3.0]
+background = "#FFF4D0A0"
+show_if = "y12"
+
+[[elements]]
+id = "x13"
+kind = "panel"
+anchor = "center"
+offset = [-438.7, 52.0]
+size = [3.0, 740.0]
+background = "#FFF4D0A0"
+show_if = "x13"
+
+[[elements]]
+id = "y13"
+kind = "panel"
+anchor = "center"
+offset = [-300.0, -86.7]
+size = [740.0, 3.0]
+background = "#FFF4D0A0"
+show_if = "y13"
+
+[[elements]]
+id = "x14"
+kind = "panel"
+anchor = "center"
+offset = [-420.3, 52.0]
+size = [3.0, 740.0]
+background = "#FFF4D0A0"
+show_if = "x14"
+
+[[elements]]
+id = "y14"
+kind = "panel"
+anchor = "center"
+offset = [-300.0, -68.3]
+size = [740.0, 3.0]
+background = "#FFF4D0A0"
+show_if = "y14"
+
+[[elements]]
+id = "x15"
+kind = "panel"
+anchor = "center"
+offset = [-401.7, 52.0]
+size = [3.0, 740.0]
+background = "#FFF4D0A0"
+show_if = "x15"
+
+[[elements]]
+id = "y15"
+kind = "panel"
+anchor = "center"
+offset = [-300.0, -49.7]
+size = [740.0, 3.0]
+background = "#FFF4D0A0"
+show_if = "y15"
+
+[[elements]]
+id = "x16"
+kind = "panel"
+anchor = "center"
+offset = [-383.3, 52.0]
+size = [3.0, 740.0]
+background = "#FFF4D0A0"
+show_if = "x16"
+
+[[elements]]
+id = "y16"
+kind = "panel"
+anchor = "center"
+offset = [-300.0, -31.3]
+size = [740.0, 3.0]
+background = "#FFF4D0A0"
+show_if = "y16"
+
+[[elements]]
+id = "x17"
+kind = "panel"
+anchor = "center"
+offset = [-364.7, 52.0]
+size = [3.0, 740.0]
+background = "#FFF4D0A0"
+show_if = "x17"
+
+[[elements]]
+id = "y17"
+kind = "panel"
+anchor = "center"
+offset = [-300.0, -12.7]
+size = [740.0, 3.0]
+background = "#FFF4D0A0"
+show_if = "y17"
+
+[[elements]]
+id = "x18"
+kind = "panel"
+anchor = "center"
+offset = [-346.3, 52.0]
+size = [3.0, 740.0]
+background = "#FFF4D0A0"
+show_if = "x18"
+
+[[elements]]
+id = "y18"
+kind = "panel"
+anchor = "center"
+offset = [-300.0, 5.7]
+size = [740.0, 3.0]
+background = "#FFF4D0A0"
+show_if = "y18"
+
+[[elements]]
+id = "x19"
+kind = "panel"
+anchor = "center"
+offset = [-327.7, 52.0]
+size = [3.0, 740.0]
+background = "#FFF4D0A0"
+show_if = "x19"
+
+[[elements]]
+id = "y19"
+kind = "panel"
+anchor = "center"
+offset = [-300.0, 24.3]
+size = [740.0, 3.0]
+background = "#FFF4D0A0"
+show_if = "y19"
+
+[[elements]]
+id = "x20"
+kind = "panel"
+anchor = "center"
+offset = [-309.3, 52.0]
+size = [3.0, 740.0]
+background = "#FFF4D0A0"
+show_if = "x20"
+
+[[elements]]
+id = "y20"
+kind = "panel"
+anchor = "center"
+offset = [-300.0, 42.7]
+size = [740.0, 3.0]
+background = "#FFF4D0A0"
+show_if = "y20"
+
+[[elements]]
+id = "x21"
+kind = "panel"
+anchor = "center"
+offset = [-290.7, 52.0]
+size = [3.0, 740.0]
+background = "#FFF4D0A0"
+show_if = "x21"
+
+[[elements]]
+id = "y21"
+kind = "panel"
+anchor = "center"
+offset = [-300.0, 61.3]
+size = [740.0, 3.0]
+background = "#FFF4D0A0"
+show_if = "y21"
+
+[[elements]]
+id = "x22"
+kind = "panel"
+anchor = "center"
+offset = [-272.3, 52.0]
+size = [3.0, 740.0]
+background = "#FFF4D0A0"
+show_if = "x22"
+
+[[elements]]
+id = "y22"
+kind = "panel"
+anchor = "center"
+offset = [-300.0, 79.7]
+size = [740.0, 3.0]
+background = "#FFF4D0A0"
+show_if = "y22"
+
+[[elements]]
+id = "x23"
+kind = "panel"
+anchor = "center"
+offset = [-253.7, 52.0]
+size = [3.0, 740.0]
+background = "#FFF4D0A0"
+show_if = "x23"
+
+[[elements]]
+id = "y23"
+kind = "panel"
+anchor = "center"
+offset = [-300.0, 98.3]
+size = [740.0, 3.0]
+background = "#FFF4D0A0"
+show_if = "y23"
+
+[[elements]]
+id = "x24"
+kind = "panel"
+anchor = "center"
+offset = [-235.3, 52.0]
+size = [3.0, 740.0]
+background = "#FFF4D0A0"
+show_if = "x24"
+
+[[elements]]
+id = "y24"
+kind = "panel"
+anchor = "center"
+offset = [-300.0, 116.7]
+size = [740.0, 3.0]
+background = "#FFF4D0A0"
+show_if = "y24"
+
+[[elements]]
+id = "x25"
+kind = "panel"
+anchor = "center"
+offset = [-216.7, 52.0]
+size = [3.0, 740.0]
+background = "#FFF4D0A0"
+show_if = "x25"
+
+[[elements]]
+id = "y25"
+kind = "panel"
+anchor = "center"
+offset = [-300.0, 135.3]
+size = [740.0, 3.0]
+background = "#FFF4D0A0"
+show_if = "y25"
+
+[[elements]]
+id = "x26"
+kind = "panel"
+anchor = "center"
+offset = [-198.3, 52.0]
+size = [3.0, 740.0]
+background = "#FFF4D0A0"
+show_if = "x26"
+
+[[elements]]
+id = "y26"
+kind = "panel"
+anchor = "center"
+offset = [-300.0, 153.7]
+size = [740.0, 3.0]
+background = "#FFF4D0A0"
+show_if = "y26"
+
+[[elements]]
+id = "x27"
+kind = "panel"
+anchor = "center"
+offset = [-179.7, 52.0]
+size = [3.0, 740.0]
+background = "#FFF4D0A0"
+show_if = "x27"
+
+[[elements]]
+id = "y27"
+kind = "panel"
+anchor = "center"
+offset = [-300.0, 172.3]
+size = [740.0, 3.0]
+background = "#FFF4D0A0"
+show_if = "y27"
+
+[[elements]]
+id = "x28"
+kind = "panel"
+anchor = "center"
+offset = [-161.3, 52.0]
+size = [3.0, 740.0]
+background = "#FFF4D0A0"
+show_if = "x28"
+
+[[elements]]
+id = "y28"
+kind = "panel"
+anchor = "center"
+offset = [-300.0, 190.7]
+size = [740.0, 3.0]
+background = "#FFF4D0A0"
+show_if = "y28"
+
+[[elements]]
+id = "x29"
+kind = "panel"
+anchor = "center"
+offset = [-142.7, 52.0]
+size = [3.0, 740.0]
+background = "#FFF4D0A0"
+show_if = "x29"
+
+[[elements]]
+id = "y29"
+kind = "panel"
+anchor = "center"
+offset = [-300.0, 209.3]
+size = [740.0, 3.0]
+background = "#FFF4D0A0"
+show_if = "y29"
+
+[[elements]]
+id = "x30"
+kind = "panel"
+anchor = "center"
+offset = [-124.3, 52.0]
+size = [3.0, 740.0]
+background = "#FFF4D0A0"
+show_if = "x30"
+
+[[elements]]
+id = "y30"
+kind = "panel"
+anchor = "center"
+offset = [-300.0, 227.7]
+size = [740.0, 3.0]
+background = "#FFF4D0A0"
+show_if = "y30"
+
+[[elements]]
+id = "x31"
+kind = "panel"
+anchor = "center"
+offset = [-105.7, 52.0]
+size = [3.0, 740.0]
+background = "#FFF4D0A0"
+show_if = "x31"
+
+[[elements]]
+id = "y31"
+kind = "panel"
+anchor = "center"
+offset = [-300.0, 246.3]
+size = [740.0, 3.0]
+background = "#FFF4D0A0"
+show_if = "y31"
+
+[[elements]]
+id = "x32"
+kind = "panel"
+anchor = "center"
+offset = [-87.3, 52.0]
+size = [3.0, 740.0]
+background = "#FFF4D0A0"
+show_if = "x32"
+
+[[elements]]
+id = "y32"
+kind = "panel"
+anchor = "center"
+offset = [-300.0, 264.7]
+size = [740.0, 3.0]
+background = "#FFF4D0A0"
+show_if = "y32"
+
+[[elements]]
+id = "x33"
+kind = "panel"
+anchor = "center"
+offset = [-68.7, 52.0]
+size = [3.0, 740.0]
+background = "#FFF4D0A0"
+show_if = "x33"
+
+[[elements]]
+id = "y33"
+kind = "panel"
+anchor = "center"
+offset = [-300.0, 283.3]
+size = [740.0, 3.0]
+background = "#FFF4D0A0"
+show_if = "y33"
+
+[[elements]]
+id = "x34"
+kind = "panel"
+anchor = "center"
+offset = [-50.3, 52.0]
+size = [3.0, 740.0]
+background = "#FFF4D0A0"
+show_if = "x34"
+
+[[elements]]
+id = "y34"
+kind = "panel"
+anchor = "center"
+offset = [-300.0, 301.7]
+size = [740.0, 3.0]
+background = "#FFF4D0A0"
+show_if = "y34"
+
+[[elements]]
+id = "x35"
+kind = "panel"
+anchor = "center"
+offset = [-31.7, 52.0]
+size = [3.0, 740.0]
+background = "#FFF4D0A0"
+show_if = "x35"
+
+[[elements]]
+id = "y35"
+kind = "panel"
+anchor = "center"
+offset = [-300.0, 320.3]
+size = [740.0, 3.0]
+background = "#FFF4D0A0"
+show_if = "y35"
+
+[[elements]]
+id = "x36"
+kind = "panel"
+anchor = "center"
+offset = [-13.3, 52.0]
+size = [3.0, 740.0]
+background = "#FFF4D0A0"
+show_if = "x36"
+
+[[elements]]
+id = "y36"
+kind = "panel"
+anchor = "center"
+offset = [-300.0, 338.7]
+size = [740.0, 3.0]
+background = "#FFF4D0A0"
+show_if = "y36"
+
+[[elements]]
+id = "x37"
+kind = "panel"
+anchor = "center"
+offset = [5.3, 52.0]
+size = [3.0, 740.0]
+background = "#FFF4D0A0"
+show_if = "x37"
+
+[[elements]]
+id = "y37"
+kind = "panel"
+anchor = "center"
+offset = [-300.0, 357.3]
+size = [740.0, 3.0]
+background = "#FFF4D0A0"
+show_if = "y37"
+
+[[elements]]
+id = "x38"
+kind = "panel"
+anchor = "center"
+offset = [23.7, 52.0]
+size = [3.0, 740.0]
+background = "#FFF4D0A0"
+show_if = "x38"
+
+[[elements]]
+id = "y38"
+kind = "panel"
+anchor = "center"
+offset = [-300.0, 375.7]
+size = [740.0, 3.0]
+background = "#FFF4D0A0"
+show_if = "y38"
+
+[[elements]]
+id = "x39"
+kind = "panel"
+anchor = "center"
+offset = [42.3, 52.0]
+size = [3.0, 740.0]
+background = "#FFF4D0A0"
+show_if = "x39"
+
+[[elements]]
+id = "y39"
+kind = "panel"
+anchor = "center"
+offset = [-300.0, 394.3]
+size = [740.0, 3.0]
+background = "#FFF4D0A0"
+show_if = "y39"
+
+[[elements]]
+id = "x40"
+kind = "panel"
+anchor = "center"
+offset = [60.7, 52.0]
+size = [3.0, 740.0]
+background = "#FFF4D0A0"
+show_if = "x40"
+
+[[elements]]
+id = "y40"
+kind = "panel"
+anchor = "center"
+offset = [-300.0, 412.7]
+size = [740.0, 3.0]
+background = "#FFF4D0A0"
+show_if = "y40"
+
+[[elements]]
+id = "c1"
+kind = "slot"
+anchor = "center"
+offset = [-159.4, 103.8]
+size = [32.0, 32.0]
+value = "c1"
+background = "{c1b}"
+font = 20.0
+click = true
+show_if = "c1b"
+text = "1"
+color = "#FFFFFF"
+
+[[elements]]
+id = "c2"
+kind = "slot"
+anchor = "center"
+offset = [-55.8, 140.8]
+size = [32.0, 32.0]
+value = "c2"
+background = "{c2b}"
+font = 20.0
+click = true
+show_if = "c2b"
+text = "2"
+color = "#FFFFFF"
+
+[[elements]]
+id = "c3"
+kind = "slot"
+anchor = "center"
+offset = [-181.6, -44.2]
+size = [32.0, 32.0]
+value = "c3"
+background = "{c3b}"
+font = 20.0
+click = true
+show_if = "c3b"
+text = "3"
+color = "#FFFFFF"
+
+[[elements]]
+id = "c4"
+kind = "slot"
+anchor = "center"
+offset = [-78.0, -59.0]
+size = [32.0, 32.0]
+value = "c4"
+background = "{c4b}"
+font = 20.0
+click = true
+show_if = "c4b"
+text = "4"
+color = "#FFFFFF"
+
+[[elements]]
+id = "c5"
+kind = "slot"
+anchor = "center"
+offset = [-351.8, -73.8]
+size = [32.0, 32.0]
+value = "c5"
+background = "{c5b}"
+font = 20.0
+click = true
+show_if = "c5b"
+text = "5"
+color = "#FFFFFF"
+
+[[elements]]
+id = "c6"
+kind = "slot"
+anchor = "center"
+offset = [-277.8, -170.0]
+size = [32.0, 32.0]
+value = "c6"
+background = "{c6b}"
+font = 20.0
+click = true
+show_if = "c6b"
+text = "6"
+color = "#FFFFFF"
+
+[[elements]]
+id = "c7"
+kind = "slot"
+anchor = "center"
+offset = [-440.6, 59.4]
+size = [32.0, 32.0]
+value = "c7"
+background = "{c7b}"
+font = 20.0
+click = true
+show_if = "c7b"
+text = "7"
+color = "#FFFFFF"
+
+[[elements]]
+id = "c8"
+kind = "slot"
+anchor = "center"
+offset = [-544.2, 22.4]
+size = [32.0, 32.0]
+value = "c8"
+background = "{c8b}"
+font = 20.0
+click = true
+show_if = "c8b"
+text = "8"
+color = "#FFFFFF"
+
+[[elements]]
+id = "c9"
+kind = "slot"
+anchor = "center"
+offset = [-470.2, -96.0]
+size = [32.0, 32.0]
+value = "c9"
+background = "{c9b}"
+font = 20.0
+click = true
+show_if = "c9b"
+text = "9"
+color = "#FFFFFF"
+
+[[elements]]
+id = "b1"
+kind = "slot"
+anchor = "center"
+offset = [-41.0, 274.0]
+size = [50.0, 50.0]
+value = "b1"
+background = "{b1b}"
+font = 20.0
+click = true
+show_if = "b1b"
+color = "#FFFFFF"
+
+[[elements]]
+id = "b2"
+kind = "slot"
+anchor = "center"
+offset = [-11.4, -184.8]
+size = [50.0, 50.0]
+value = "b2"
+background = "{b2b}"
+font = 20.0
+click = true
+show_if = "b2b"
+color = "#FFFFFF"
+
+[[elements]]
+id = "b3"
+kind = "slot"
+anchor = "center"
+offset = [-174.2, -251.4]
+size = [50.0, 50.0]
+value = "b3"
+background = "{b3b}"
+font = 20.0
+click = true
+show_if = "b3b"
+color = "#FFFFFF"
+
+[[elements]]
+id = "b4"
+kind = "slot"
+anchor = "center"
+offset = [-566.4, -207.0]
+size = [50.0, 50.0]
+value = "b4"
+background = "{b4b}"
+font = 20.0
+click = true
+show_if = "b4b"
+color = "#FFFFFF"
+
+[[elements]]
+id = "gate"
+kind = "slot"
+anchor = "center"
+offset = [-300.0, 388.7]
+size = [36.0, 36.0]
+value = "gate"
+background = "{gateb}"
+font = 20.0
+click = true
+show_if = "gateb"
+color = "#FFFFFF"
+
+[[elements]]
+id = "shop"
+kind = "slot"
+anchor = "center"
+offset = [-266.7, 329.5]
+size = [36.0, 36.0]
+value = "shop"
+background = "{shopb}"
+font = 20.0
+click = true
+show_if = "shopb"
+color = "#FFFFFF"
+
+[[elements]]
+id = "board"
+kind = "slot"
+anchor = "center"
+offset = [-333.3, 329.5]
+size = [36.0, 36.0]
+value = "board"
+background = "{boardb}"
+font = 20.0
+click = true
+show_if = "boardb"
+color = "#FFFFFF"
+
+[[elements]]
+id = "god"
+kind = "slot"
+anchor = "center"
+offset = [-300.0, 37.2]
+size = [46.0, 46.0]
+value = "god"
+background = "{godb}"
+font = 20.0
+click = true
+show_if = "godb"
+color = "#FFFFFF"
+
+[[elements]]
+id = "spring"
+kind = "slot"
+anchor = "center"
+offset = [-411.0, 192.6]
+size = [36.0, 36.0]
+value = "spring"
+background = "{springb}"
+font = 20.0
+click = true
+show_if = "springb"
+color = "#FFFFFF"
+
+[[elements]]
+id = "mast"
+kind = "slot"
+anchor = "center"
+offset = [-596.0, 133.4]
+size = [36.0, 36.0]
+value = "mast"
+background = "{mastb}"
+font = 20.0
+click = true
+show_if = "mastb"
+color = "#FFFFFF"
+
+[[elements]]
+id = "mouth"
+kind = "slot"
+anchor = "center"
+offset = [-159.4, 229.6]
+size = [36.0, 36.0]
+value = "mouth"
+background = "{mouthb}"
+font = 20.0
+click = true
+show_if = "mouthb"
+color = "#FFFFFF"
+
+[[elements]]
+id = "m_sub"
+kind = "text"
+anchor = "center"
+offset = [383.0, -305.0]
+size = [574.0, 30.0]
+text = "{m_sub}"
+font = 22.0
+color = "#E8B84A"
+align = "left"
+
+[[elements]]
+id = "y_1"
+kind = "slot"
+anchor = "center"
+offset = [120.0, -258.0]
+size = [48.0, 48.0]
+value = "m_b1"
+background = "#221D27"
+font = 20.0
+show_if = "m_b1"
+color = "#F6E3A8"
+
+[[elements]]
+id = "m_n1"
+kind = "text"
+anchor = "center"
+offset = [306.0, -258.0]
+size = [300.0, 48.0]
+text = "{m_n1}"
+font = 22.0
+color = "#ECDFC4"
+align = "left"
+
+[[elements]]
+id = "m_s1"
+kind = "text"
+anchor = "center"
+offset = [563.0, -258.0]
+size = [214.0, 48.0]
+text = "{m_s1}"
+font = 20.0
+color = "{m_c1}"
+align = "right"
+
+[[elements]]
+id = "y_2"
+kind = "slot"
+anchor = "center"
+offset = [120.0, -202.0]
+size = [48.0, 48.0]
+value = "m_b2"
+background = "#221D27"
+font = 20.0
+show_if = "m_b2"
+color = "#F6E3A8"
+
+[[elements]]
+id = "m_n2"
+kind = "text"
+anchor = "center"
+offset = [306.0, -202.0]
+size = [300.0, 48.0]
+text = "{m_n2}"
+font = 22.0
+color = "#ECDFC4"
+align = "left"
+
+[[elements]]
+id = "m_s2"
+kind = "text"
+anchor = "center"
+offset = [563.0, -202.0]
+size = [214.0, 48.0]
+text = "{m_s2}"
+font = 20.0
+color = "{m_c2}"
+align = "right"
+
+[[elements]]
+id = "y_3"
+kind = "slot"
+anchor = "center"
+offset = [120.0, -146.0]
+size = [48.0, 48.0]
+value = "m_b3"
+background = "#221D27"
+font = 20.0
+show_if = "m_b3"
+color = "#F6E3A8"
+
+[[elements]]
+id = "m_n3"
+kind = "text"
+anchor = "center"
+offset = [306.0, -146.0]
+size = [300.0, 48.0]
+text = "{m_n3}"
+font = 22.0
+color = "#ECDFC4"
+align = "left"
+
+[[elements]]
+id = "m_s3"
+kind = "text"
+anchor = "center"
+offset = [563.0, -146.0]
+size = [214.0, 48.0]
+text = "{m_s3}"
+font = 20.0
+color = "{m_c3}"
+align = "right"
+
+[[elements]]
+id = "y_4"
+kind = "slot"
+anchor = "center"
+offset = [120.0, -90.0]
+size = [48.0, 48.0]
+value = "m_b4"
+background = "#221D27"
+font = 20.0
+show_if = "m_b4"
+color = "#F6E3A8"
+
+[[elements]]
+id = "m_n4"
+kind = "text"
+anchor = "center"
+offset = [306.0, -90.0]
+size = [300.0, 48.0]
+text = "{m_n4}"
+font = 22.0
+color = "#ECDFC4"
+align = "left"
+
+[[elements]]
+id = "m_s4"
+kind = "text"
+anchor = "center"
+offset = [563.0, -90.0]
+size = [214.0, 48.0]
+text = "{m_s4}"
+font = 20.0
+color = "{m_c4}"
+align = "right"
+
+[[elements]]
+id = "m_ct"
+kind = "text"
+anchor = "center"
+offset = [383.0, -34.0]
+size = [574.0, 28.0]
+text = "Camps"
+font = 20.0
+color = "#BC9850"
+align = "left"
+
+[[elements]]
+id = "m_ck"
+kind = "text"
+anchor = "center"
+offset = [266.0, 92.0]
+size = [340.0, 220.0]
+text = "{m_ck}"
+font = 20.0
+color = "#ECDFC4"
+align = "left"
+
+[[elements]]
+id = "m_cs"
+kind = "text"
+anchor = "center"
+offset = [553.0, 92.0]
+size = [234.0, 220.0]
+text = "{m_cs}"
+font = 20.0
+color = "#B3A894"
+align = "right"
+
+[[elements]]
+id = "m_jt"
+kind = "text"
+anchor = "center"
+offset = [383.0, 230.0]
+size = [574.0, 28.0]
+text = "{m_jt}"
+font = 20.0
+color = "#BC9850"
+align = "left"
+
+[[elements]]
+id = "m_j"
+kind = "text"
+anchor = "center"
+offset = [383.0, 296.0]
+size = [574.0, 104.0]
+text = "{m_j}"
+font = 20.0
+color = "#ECDFC4"
+align = "left"
+
+[[elements]]
+id = "m_f"
+kind = "text"
+anchor = "center"
+offset = [383.0, 386.0]
+size = [574.0, 60.0]
+text = "{m_f}"
+font = 20.0
+color = "#8FB8F0"
+align = "left"
+show_if = "m_f"
+
+[[elements]]
+id = "toast1"
+kind = "text"
+anchor = "top"
+offset = [0.0, 4.0]
+size = [860.0, 36.0]
+text = "{toast1}"
+font = 20.0
+color = "{toast1c}"
+show_if = "toast1"
+background = "#120F16E8"
+
+[[elements]]
+id = "toast2"
+kind = "text"
+anchor = "top"
+offset = [0.0, 44.0]
+size = [860.0, 36.0]
+text = "{toast2}"
+font = 20.0
+color = "{toast2c}"
+show_if = "toast2"
+background = "#120F16E8"
+
+[[elements]]
+id = "toast3"
+kind = "text"
+anchor = "top"
+offset = [0.0, 84.0]
+size = [860.0, 36.0]
+text = "{toast3}"
+font = 20.0
+color = "{toast3c}"
+show_if = "toast3"
+background = "#120F16E8"
+
+[[elements]]
+id = "fade"
+kind = "panel"
+anchor = "center"
+offset = [0.0, 0.0]
+size = [4000.0, 1080.0]
+background = "#08060AFF"
+show_if = "fade"

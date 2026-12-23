@@ -1,0 +1,30 @@
+format = 1
+model = "f84c6a4c53829f588b655a05f67b6af3"
+size = [
+    2,
+    9,
+    2,
+]
+solid = 8
+description = "part of the model skeleton_cartographer"
+source = "part of assets/clay/skeleton_cartographer.clay"
+created = "2026-12-23T18:05:16Z"
+materials = [
+    [
+    516,
+    6,
+],
+    [
+    527,
+    2,
+],
+]
+
+[fine]
+model = "ecaed1eafa97b4c675fbd147c9b2412e"
+size = [
+    6,
+    35,
+    7,
+]
+detail = 4

@@ -1,0 +1,23 @@
+model war_drum
+style plain shade=0 light=0 edges=0 grain=0
+output voxels
+color iron2 #3c4048 rough=0.75
+color wood #6b452a rough=0.75
+color wood2 #472c1a rough=0.75
+color bone #e8dfc4 rough=0.75
+color tusk #f3ead0 rough=0.75
+color red #b0242a rough=0.75
+color red2 #6e151b rough=0.75
+color drum #d8c49a rough=0.75
+part hips at=0,0,0 scale=1.1000
+  box at=.0,.07,.44 size=1.0,.12,.12 pair color=wood2
+  hull -.10,.1,.40 .10,.1,.40 -.10,.1,.50 .10,.1,.50 -.05,.86,.42 .05,.86,.42 -.05,.86,.50 .05,.86,.50 pair color=wood
+  ball at=0,.90,.46 size=.14 sides=6 pair color=bone
+  tube .0,.9,.48 -.04,1.1,.62 .04,1.32,.60 r=.05,.04,.006 sides=6 pair color=tusk
+part drum on hips at=0,0.8,0
+  cyl -.26,-.10,0 .26,.10,0 r=.42 sides=11 color=wood
+  cyl -.10,-.038,0 .10,.038,0 r=.45 sides=11 color=red2
+  ring r=.42 thick=.06 at=.25,.096,0 aim=1,.38,0 color=iron2
+  cyl .25,.096,0 .285,.11,0 r=.40 sides=11 color=drum
+  cyl .28,.108,0 .296,.114,0 r=.20 sides=9 color=red
+  cyl -.285,-.11,0 -.25,-.096,0 r=.40 sides=11 color=drum

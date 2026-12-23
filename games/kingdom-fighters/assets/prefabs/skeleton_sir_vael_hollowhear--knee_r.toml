@@ -1,0 +1,30 @@
+format = 1
+model = "f57314c3652163602b52f8329eacd649"
+size = [
+    3,
+    8,
+    2,
+]
+solid = 22
+description = "part of the model skeleton_sir_vael_hollowheart"
+source = "part of assets/clay/skeleton_sir_vael_hollowheart.clay"
+created = "2026-12-23T18:04:53Z"
+materials = [
+    [
+    505,
+    20,
+],
+    [
+    502,
+    2,
+],
+]
+
+[fine]
+model = "246e0b16e0dfd60655b7d08820a19471"
+size = [
+    10,
+    29,
+    8,
+]
+detail = 4

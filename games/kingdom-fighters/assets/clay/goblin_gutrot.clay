@@ -1,0 +1,102 @@
+model goblin_gutrot
+style plain shade=0 light=0 edges=0 grain=0
+output voxels
+color gskin #5f9a3a rough=0.75
+color gskin2 #477a2b rough=0.75
+color gear #b06a5a rough=0.75
+color hide3 #3a2214 rough=0.75
+color iron #5a5f68 rough=0.75
+color iron2 #3c4048 rough=0.75
+color iron3 #262930 rough=0.75
+color steel2 #6c7482 rough=0.75
+color edge #d5dbe2 rough=0.75
+color gold #dca832 rough=0.75
+color gold2 #96701c rough=0.75
+color wood #6b452a rough=0.75
+color wood2 #472c1a rough=0.75
+color bone #e8dfc4 rough=0.75
+color tusk #f3ead0 rough=0.75
+color dark #17161b rough=0.75
+color red #b0242a rough=0.75
+color eye #ffd83a glow=1 rough=0.5
+part mount at=0,0.544,0 scale=1.3600
+  box at=.08,.0,0 size=1.10,.14,.72 round=.02 color=wood
+  box at=.08,.02,0 size=1.14,.06,.76 color=iron2
+  box at=-.36,.44,0 size=.12,.86,.66 round=.02 color=wood
+  box at=-.36,.86,0 size=.16,.10,.76 round=.02 color=gold
+  box at=-.06,.26,.33 size=.56,.10,.10 round=.02 pair color=hide3
+  box at=-.06,.12,.33 size=.48,.22,.06 pair color=wood2
+  box at=-.28,.44,0 size=.05,.66,.48 round=.02 color=red
+  hull .60,.05,-.34 .60,.05,.34 .60,-.10,-.34 .60,-.10,.34 .92,-.06,0 .80,-.08,-.1 .80,-.08,.1 color=iron
+  cyl .64,.02,.22 .92,.06,.26 r=.05,.008 sides=5 pair color=edge
+  ball at=0.800,0.096,0.000 size=0.240 sides=7 color=bone
+  box at=0.867,-0.031,0.000 size=0.120,0.101,0.132 color=bone
+  ball at=0.901,0.079,-0.053 size=0.072 sides=5 color=dark
+  ball at=0.901,0.079,0.053 size=0.072 sides=5 color=dark
+part wheelf on mount at=0.38,-0.1,0.42 pair
+  ring r=0.264 thick=0.060,0.09 at=0.000,0.000,0.000 aim=right color=iron2
+  ring r=0.222 thick=0.048,0.081 at=0.000,0.000,0.000 aim=right color=wood
+  ball at=0.000,0.000,0.000 size=0.120,0.120,0.153 sides=7 color=iron2
+  box at=0.000,0.000,0.000 size=0.039,0.480,0.054 turn=0,0,0 color=wood
+  box at=0.000,0.000,0.000 size=0.039,0.480,0.054 turn=60,0,0 color=wood
+  box at=0.000,0.000,0.000 size=0.039,0.480,0.054 turn=120,0,0 color=wood
+part wheelb on mount at=-0.34,-0.1,0.42 pair
+  ring r=0.264 thick=0.060,0.09 at=0.000,0.000,0.000 aim=right color=iron2
+  ring r=0.222 thick=0.048,0.081 at=0.000,0.000,0.000 aim=right color=wood
+  ball at=0.000,0.000,0.000 size=0.120,0.120,0.153 sides=7 color=iron2
+  box at=0.000,0.000,0.000 size=0.039,0.480,0.054 turn=0,0,0 color=wood
+  box at=0.000,0.000,0.000 size=0.039,0.480,0.054 turn=60,0,0 color=wood
+  box at=0.000,0.000,0.000 size=0.039,0.480,0.054 turn=120,0,0 color=wood
+part hips on mount at=-0.04,0.16,0
+  ball at=0,0,0 size=0.380,.22,0.450 sides=7 color=hide3
+  tube 0,0,.10 .16,-.06,.26 .12,-.26,.30 r=.09,.075,.055 sides=6 pair color=gskin2
+  hull .06,-.24,.26 .06,-.24,.34 .06,-.32,.26 .06,-.32,.34 .26,-.27,.26 .26,-.27,.34 .24,-.32,.30 pair color=gskin
+  ball at=0,.06,0 size=.62,.30,.60 sides=8 color=hide3
+part chest on hips at=0,0.07,0
+  cyl at=.01,.17,0 r=0.216,0.212 height=.36 sides=7 round=.03 color=gskin
+  ball at=0.105,0.078,0 size=0.608,0.392,0.562 sides=8 color=gskin
+  box at=.0,.02,0 size=0.550,.05,0.580 round=.02 color=hide3
+  cyl 0,.28,0 .05,.50,0 r=.10,.08 sides=6 color=gskin2
+  hull .30,.06,-.22 .30,.06,.22 .32,.30,-.24 .32,.30,.24 .24,.06,-.24 .24,.06,.24 .22,.36,-.24 .22,.36,.24 color=wood
+  box at=.33,.12,0 size=.03,.02,.44 copies=3 step=0,.09,0 color=wood2
+  tube .0,.42,-.26 .30,.30,-.10 .36,.22,0 .30,.30,.10 .0,.42,.26 r=.035 sides=5 color=gold
+  ball at=.37,.18,0 size=.13 sides=6 color=gold
+part head on chest at=0.06,0.42,0
+  ball at=0.018,0.171,0 size=0.360,0.324,0.414 sides=8 color=gskin
+  ball at=0.072,0.072,0 size=0.288,0.171,0.306 sides=7 color=gskin2
+  hull -0.018,0.117,0.153 -0.018,0.243,0.162 0.054,0.180,0.162 -0.090,0.180,0.153 -0.117,0.297,0.459 pair color=gskin
+  hull 0.032,0.153,0.189 0.000,0.225,0.189 0.054,0.184,0.180 -0.063,0.270,0.360 pair color=gear
+  hull 0.180,0.198,-0.032 0.180,0.198,0.032 0.180,0.090,-0.045 0.180,0.090,0.045 0.297,0.108,0.000 0.261,0.045,0.000 color=gskin2
+  box at=0.176,0.194,0.081 size=.06,0.063,0.090 turn=0,-14,0 round=.02 pair color=eye
+  box at=0.189,0.243,0.081 size=.07,.035,0.135 turn=0,-20,0 pair color=gskin2
+  box at=0.194,0.041,0.000 size=.06,.03,0.198 color=dark
+  cyl 0.207,0.036,0.072 0.234,0.117,0.081 r=.022,.004 sides=5 pair color=tusk
+  cyl at=0.000,0.328,0.000 r=0.258,0.232 height=0.142 sides=8 color=steel2
+  cyl at=0.000,0.470,0.000 r=0.232,0.090 height=0.142 sides=8 color=steel2
+  ring r=0.258 thick=.05,.06 at=0.000,0.268,0.000 color=iron2
+  ring r=0.150 thick=0.034,0.06 at=0.000,0.600,0.000 aim=right color=wood2
+  ring r=0.126 thick=0.027,0.054 at=0.000,0.600,0.000 aim=right color=wood
+  ball at=0.000,0.600,0.000 size=0.068,0.068,0.102 sides=7 color=iron2
+  box at=0.000,0.600,0.000 size=0.022,0.272,0.036 turn=0,0,0 color=wood
+  box at=0.000,0.600,0.000 size=0.022,0.272,0.036 turn=60,0,0 color=wood
+  box at=0.000,0.600,0.000 size=0.022,0.272,0.036 turn=120,0,0 color=wood
+part arm on chest at=0,0.34,0.34 pair
+  tube 0,.02,0 0,-0.25,0 r=.062,.05 sides=6 color=gskin
+  ball at=0,0.056,0.031 size=0.328,0.250,0.312 sides=7 color=steel2
+  cyl at=0,-0.006,0.031 r=0.175,0.165 height=0.050 sides=7 color=iron2
+part elbow on arm at=0,-0.25,0
+  tube 0,0,0 0,-0.240,0 r=.052,.062 sides=6 color=gskin2
+  cyl 0,-.04,0 0,-0.239,0 r=0.070,0.087 sides=6 color=iron3
+  cyl 0,-0.203,0 0,-0.239,0 r=0.094 sides=6 color=gold
+part hand on elbow at=0,-0.26,0
+  ball at=.01,-.05,0 size=.14,.13,.12 sides=6 color=gskin
+to hand_r
+  cyl -0.400,-0.050,0.000 0.600,-0.050,0.000 r=0.032 sides=6 color=wood
+  cyl -0.090,-0.050,0.000 0.090,-0.050,0.000 r=0.043 sides=6 color=hide3
+to hand_r
+  ring r=0.211 thick=0.048,0.08 at=0.780,-0.050,0.000 aim=right color=gold
+  ring r=0.178 thick=0.038,0.072 at=0.780,-0.050,0.000 aim=right color=gold
+  ball at=0.780,-0.050,0.000 size=0.096,0.096,0.136 sides=7 color=gold2
+  box at=0.780,-0.050,0.000 size=0.031,0.384,0.048 turn=0,0,0 color=gold
+  box at=0.780,-0.050,0.000 size=0.031,0.384,0.048 turn=60,0,0 color=gold
+  box at=0.780,-0.050,0.000 size=0.031,0.384,0.048 turn=120,0,0 color=gold

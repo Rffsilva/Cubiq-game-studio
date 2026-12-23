@@ -1,0 +1,79 @@
+model goblin_fenwick
+style plain shade=0 light=0 edges=0 grain=0
+output voxels
+color gskin2 #477a2b rough=0.75
+color gpale #8fae3f rough=0.75
+color gear #b06a5a rough=0.75
+color hide #7a4a28 rough=0.75
+color hide3 #3a2214 rough=0.75
+color iron2 #3c4048 rough=0.75
+color steel #9aa2ae rough=0.75
+color steel2 #6c7482 rough=0.75
+color brass #c08a3a rough=0.75
+color wood #6b452a rough=0.75
+color tusk #f3ead0 rough=0.75
+color dark #17161b rough=0.75
+color red2 #6e151b rough=0.75
+color blue2 #2e4e78 rough=0.75
+color white #f2f0ea rough=0.75
+color eye #ffd83a glow=1 rough=0.5
+color goggle #8ff0e0 glow=1 rough=0.5
+part hips at=0,0.4992,0 scale=0.9600
+  ball at=0,0,0 size=0.270,.22,0.340 sides=7 color=blue2
+part chest on hips at=0,0.07,0
+  cyl at=.01,.17,0 r=0.150,0.190 height=.36 sides=7 round=.03 color=hide
+  ball at=0.050,0.100,0 size=0.300,0.260,0.320 sides=8 color=hide
+  box at=.0,.02,0 size=0.330,.05,0.360 round=.02 color=hide3
+  cyl 0,.28,0 .05,.50,0 r=.10,.08 sides=6 color=gskin2
+  box at=-.30,.20,0 size=.18,.46,.44 round=.02 color=wood
+  box at=-.40,.20,0 size=.03,.40,.10 color=iron2
+  ring r=.055 thick=.025 at=-.30,.48+.045*i,.13 copies=6 color=brass
+  ring r=.05 thick=.025 at=-.30,.48+.045*i,-.12 copies=4 color=steel
+  cyl -.42,.10,-.26 -.46,.10,-.30 r=.22 sides=9 color=iron2
+  box at=.17,.20,0 size=.05,.26,.24 round=.01 color=blue2
+  box at=.19,.14,.05 size=.05,.08,.10 color=hide3
+  cyl -0.420,0.270,-0.280 -0.500,0.350,-0.320 r=0.035,0.004 sides=5 color=steel
+  cyl -0.420,0.100,-0.110 -0.500,0.100,-0.070 r=0.035,0.004 sides=5 color=steel
+  cyl -0.420,-0.070,-0.280 -0.500,-0.150,-0.320 r=0.035,0.004 sides=5 color=steel
+  cyl -0.420,0.100,-0.450 -0.500,0.100,-0.570 r=0.035,0.004 sides=5 color=steel
+  cyl -0.420,0.219,-0.161 -0.500,0.275,-0.145 r=0.035,0.004 sides=5 color=steel
+  cyl -0.420,-0.019,-0.399 -0.500,-0.075,-0.495 r=0.035,0.004 sides=5 color=steel
+part head on chest at=0.06,0.38,0
+  ball at=0.020,0.186,0 size=0.392,0.353,0.451 sides=8 color=gpale
+  ball at=0.078,0.078,0 size=0.314,0.186,0.333 sides=7 color=gskin2
+  hull -0.020,0.127,0.167 -0.020,0.265,0.176 0.059,0.196,0.176 -0.098,0.196,0.167 -0.127,0.323,0.500 pair color=gpale
+  hull 0.034,0.167,0.206 0.000,0.245,0.206 0.059,0.201,0.196 -0.069,0.294,0.392 pair color=gear
+  hull 0.196,0.216,-0.034 0.196,0.216,0.034 0.196,0.098,-0.049 0.196,0.098,0.049 0.323,0.118,0.000 0.284,0.049,0.000 color=gskin2
+  box at=0.191,0.211,0.088 size=.06,0.069,0.098 turn=0,-14,0 round=.02 pair color=eye
+  box at=0.206,0.265,0.088 size=.07,.035,0.147 turn=0,-20,0 pair color=gskin2
+  box at=0.211,0.044,0.000 size=.06,.03,0.216 color=dark
+  cyl 0.225,0.039,0.078 0.255,0.127,0.088 r=.022,.004 sides=5 pair color=tusk
+  cyl at=0.000,0.305,0.000 r=0.235,0.211 height=0.141 sides=8 color=hide
+  cyl at=0.000,0.446,0.000 r=0.211,0.082 height=0.141 sides=8 color=hide
+  ring r=0.235 thick=.05,.06 at=0.000,0.245,0.000 color=hide3
+  cyl .18,.33,.10 .27,.35,.10 r=.085 sides=8 pair color=brass
+  cyl .25,.345,.10 .285,.353,.10 r=.062 sides=8 pair color=goggle
+  hull .20,.07,-.10 .20,.07,.10 .22,-.12,0 .12,.04,-.12 .12,.04,.12 color=white
+part arm on chest at=0,0.34,0.26 pair
+  tube 0,.02,0 0,-0.25,0 r=.062,.05 sides=6 color=gpale
+part elbow on arm at=0,-0.25,0
+  tube 0,0,0 0,-0.240,0 r=.052,.062 sides=6 color=gskin2
+  cyl 0,-.04,0 0,-0.239,0 r=0.070,0.087 sides=6 color=hide3
+  cyl 0,-0.203,0 0,-0.239,0 r=0.094 sides=6 color=brass
+part hand on elbow at=0,-0.26,0
+  ball at=.01,-.05,0 size=.14,.13,.12 sides=6 color=gpale
+part leg on hips at=0,-0.02,0.14 pair
+  tube 0,.03,0 0,-0.24,0 r=.085,.065 sides=6 color=blue2
+part knee on leg at=0,-0.24,0
+  tube 0,0,0 0,-0.22,0 r=.06,.045 sides=6 color=gskin2
+part foot on knee at=0,-0.22,0
+  hull -.07,-.06,-.05 -.07,-.06,.05 -.05,.05,-.04 -.05,.05,.04 .17,-.06,-.09 .17,-.06,.09 .14,-.01,-.06 .14,-.01,.06 color=gpale
+  cyl .15,-.03,-.06+.06*i .22,-.05,-.06+.06*i r=.022,.004 sides=4 color=tusk copies=3
+to hand_r
+  cyl -0.500,-0.050,0.000 0.780,-0.050,0.000 r=0.034 sides=6 color=steel2
+  cyl -0.090,-0.050,0.000 0.090,-0.050,0.000 r=0.046 sides=6 color=red2
+to hand_r
+  cyl .72,-.05,0 .86,-.05,0 r=.10,.13 sides=6 color=steel2
+  hull .84,.04,-.045 .84,.04,.045 .84,.16,-.045 .84,.16,.045 1.12,.06,-.04 1.12,.06,.04 1.08,.15,-.04 1.08,.15,.04 color=steel
+  hull .84,-.12,-.045 .84,-.12,.045 .84,-.24,-.045 .84,-.24,.045 1.06,-.15,-.04 1.06,-.15,.04 1.02,-.24,-.04 1.02,-.24,.04 color=steel
+  ball at=.78,-.05,.10 size=.10 sides=6 color=goggle

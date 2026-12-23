@@ -1,0 +1,42 @@
+format = 1
+model = "d704c9ef06e8d45eeaf992972704609e"
+size = [
+    8,
+    11,
+    9,
+]
+solid = 160
+description = "part of the model demon_karzul_oathbreaker"
+source = "part of assets/clay/demon_karzul_oathbreaker.clay"
+created = "2026-12-23T18:11:33Z"
+materials = [
+    [
+    626,
+    107,
+],
+    [
+    625,
+    28,
+],
+    [
+    672,
+    20,
+],
+    [
+    611,
+    3,
+],
+    [
+    608,
+    2,
+],
+]
+
+[fine]
+model = "2300a74de784e0b6de99d0e9ec071b9f"
+size = [
+    32,
+    43,
+    34,
+]
+detail = 4

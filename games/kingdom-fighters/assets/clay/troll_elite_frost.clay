@@ -1,0 +1,102 @@
+model troll_elite_frost "a troll elite of the high caves"
+style plain shade=0 light=0 grain=0 edges=0 facets=0
+output voxels
+color bark #785032 rough=0.75
+color bark_d #46321e rough=0.75
+color bark_l #aa7d4b rough=0.75
+color black #0f0f14 rough=0.75
+color bone #e6dcb9 rough=0.75
+color bone_d #af9b6e rough=0.75
+color cap #4b418c rough=0.75
+color cyan #41f0dc rough=0.5 glow=1
+color eye #ffd73c rough=0.5 glow=1
+color frost #4b82af rough=0.75
+color ice #5aa0d7 rough=0.75
+color ice_d #2d69aa rough=0.75
+color ice_l #aadcfa rough=0.75
+color iron_l #b9c3cd rough=0.4 metal=1
+color snow #f0f5fa rough=0.75
+color spot #dcd2eb rough=0.75
+color strap #3c2d1e rough=0.75
+
+def spike x=0 y=0 z=0 dx=0 dy=0.2 dz=0 r=0.04 c=bone n=5
+  tube x,y,z x+dx,y+dy,z+dz r=r,0.004 sides=n color=c
+end
+def shard x=0 y=0 z=0 dx=0 dy=0.3 dz=0 r=0.05 c=ice
+  tube x,y,z x+dx*0.6,y+dy*0.6,z+dz*0.6 x+dx,y+dy,z+dz r=r*0.75,r,0.004 sides=5 straight color=c
+end
+def rocky x=0 y=0 z=0 s=0.3 t=0.25 w=0.3 a=0 c=rock
+  ball at=x,y,z size=s,t,w sides=6 turn=a,a*0.7,a*1.7 color=c
+end
+def cap x=0 y=0 z=0 r=0.1 h=0.08 c=fungus c2=fungus_l
+  cyl r=r*0.35,r*0.3 height=h*1.1 base at=x,y-h*0.6,z color=c2
+  ball at=x,y+h*0.45,z size=r*2,h*1.2,r*2 color=c
+end
+def ringof n=8 r=0.15 h=0.2 y=0 k=0.03 lean=0.05 c=bone odd=0
+  for q 0..n-1
+    let g = h*(1-odd*(q%2))
+    tube r*cos(q*360/n),y,r*sin(q*360/n) (r+lean)*cos(q*360/n),y+g,(r+lean)*sin(q*360/n) r=k,0.004 sides=5 color=c
+  end
+end
+
+part hips at=0,1.274,0  scale=1.82
+  ball at=0,0.02,0 size=0.5,0.38,0.6048000000000001 color=ice_d
+  ring r=0.31 thick=0.06,0.12 at=0,0.06,0 color=strap
+  ball at=0.32,0.06,0 size=0.08,0.16,0.18 color=iron_l
+  hull 0.3,0.03,-0.14 0.3,0.03,0.14 0.34,-0.36,-0.1 0.34,-0.36,0.1 0.26,0.03,0 color=snow
+  hull 0.1,0.02,0.24 -0.12,0.02,0.26 0.14,-0.26,0.32 -0.14,-0.26,0.34 0.0,0.02,0.34 pair color=ice_l
+part chest on hips at=-0.02,0.12,0 
+  ball at=0.07,0.13,0 size=0.62,0.6,0.756 color=ice
+  ball at=-0.06,0.42,0 size=0.58,0.5,0.97524 color=ice
+  paint ball at=0.36,0.1,0 size=0.36,0.5,0.54 color=snow
+  ball at=0.38,0.05,0 size=0.03,0.05,0.05 color=ice_d
+  ball at=0.06,0.16,0 size=0.68,0.56,0.76 color=frost
+  ball at=-0.08,0.42,0 size=0.6,0.52,0.8618399999999999 color=frost
+  hull 0.36,0.36,0.24 0.36,0.36,-0.24 0.46,0.14,0.2 0.46,0.14,-0.2 0.4,-0.02,0.12 0.4,-0.02,-0.12 0.24,0.2,0 color=ice_l
+  use rocky x=-0.02 y=0.56 z=0.4536 s=0.46 t=0.36 w=0.44 a=20 c=ice_l pair
+  use rocky x=-0.02 y=0.42 z=0.517104 s=0.42 t=0.26 w=0.36 a=50 c=frost pair
+  use spike x=0.04-0.14*i y=0.66 z=0.4536 dx=0 dy=0.24 dz=0.1 r=0.06 c=bone copies=2 pair
+  use shard x=-0.28 y=0.5 z=0.0 dx=-0.16 dy=0.5 dz=0 r=0.09 c=cyan
+  use shard x=-0.3 y=0.44 z=0.12 dx=-0.2 dy=0.3 dz=0.08 r=0.07 c=cyan pair
+part head on chest at=0.2,0.5,0 scale=1.0
+  ball at=0.03,0.08,0 size=0.36,0.36,0.34 color=ice
+  ball at=0.09,-0.05,0 size=0.36,0.22,0.38 color=ice_l
+  tube 0.17,0.13,-0.15 0.215,0.15,0 0.17,0.13,0.15 r=0.045,0.055,0.045 color=ice_d
+  ball at=0.2,0.085,0.085 size=0.07,0.06,0.075 pair color=eye
+  box at=0.27,-0.06,0 size=0.03,0.025,0.26 color=black
+  ball at=0.28,0.04,0 size=0.19,0.17,0.13 color=ice_l
+  tube 0.24,-0.08,0.12 0.29,0.0,0.14 0.28,0.09,0.15 r=0.035,0.028,0.004 sides=5 pair color=bone
+  hull 0.02,0.12,0.14 0.02,0.0,0.14 -0.05,0.06,0.13 0.05,0.06,0.17 -0.1,0.16,0.4 -0.06,0.13,0.38 color=ice pair
+  ball at=-0.02,0.15,0 size=0.44,0.32,0.44 color=frost
+  hull 0.21,0.2,0.03 0.21,0.2,-0.03 0.18,0.04,0.02 0.18,0.04,-0.02 0.25,0.1,0 0.1,0.2,0 color=ice_l
+  hull 0.1,0.1,0.18 -0.1,0.1,0.2 0.12,-0.12,0.18 -0.06,-0.12,0.2 0.0,0.0,0.23 pair color=ice_l
+  use cap y=0.34 x=-0.03 r=0.25 h=0.16 c=cap c2=cyan
+  ball at=0.1-0.13*i,0.44-0.02*abs(i-1),0.11*(i%2)-0.05 size=0.08,0.06,0.08 copies=3 color=spot
+part arm on chest at=-0.02,0.42,0.4536 pair 
+  ball at=0,0,0.02 size=0.32,0.32,0.3 color=ice
+  tube 0,0,0.02 0.0,-0.38,0.07 r=0.13,0.11 color=ice
+part elbow on arm at=0,-0.38,0.07 
+  tube 0,0.02,0 0.02,-0.18,0 0.05,-0.36,0 r=0.11,0.145,0.12 color=ice
+  ball at=0.03,-0.24,0 size=0.31,0.24,0.31 color=ice_d
+  ball at=0.03,-0.21,0 size=0.35,0.28,0.35 color=ice_l
+  use spike x=-0.1 y=-0.12 z=0.06 dx=-0.16 dy=0.08 dz=0.06 r=0.05 c=bone
+part hand on elbow at=0.05,-0.36,0 
+  ball at=0.01,-0.09,0 size=0.24,0.24,0.2 color=ice_d
+  tube 0.09-0.075*i,-0.14,0.02 0.11-0.075*i,-0.24,0 0.08-0.075*i,-0.29,-0.06 r=0.045,0.045,0.035 copies=3 color=ice
+  tube 0.09,-0.06,-0.05 0.15,-0.12,-0.1 r=0.045,0.035 color=ice
+part leg on hips at=0,-0.04,0.1944 pair 
+  tube 0,0.03,0 0.05,-0.27,0.03 r=0.17,0.135 color=ice_d
+part knee on leg at=0.05,-0.27,0.03 
+  tube 0,0.02,0 -0.04,-0.27,0 r=0.13,0.115 color=ice
+  ball at=0.03,-0.06,0 size=0.26,0.24,0.28 color=ice_l
+part foot on knee at=-0.04,-0.27,0 
+  ball at=0.07,-0.06,0.01 size=0.4,0.16,0.28 color=ice
+  ball at=0.24,-0.07,0.09*(i-1)+0.01 size=0.13,0.1,0.09 copies=3 color=ice_d
+  ball at=0.295,-0.075,0.1*(i-1)+0.01 size=0.05,0.05,0.06 copies=3 color=bone_d
+part weapon on hand_r at=0.02,-0.1,0 
+  tube -0.4,0,0 0.3,0.01,0 0.8,-0.01,0 1.3,0.02,0 r=0.06,0.085,0.13,0.17 color=bark
+  tube 1.27,0.02,0 1.33,0.02,0 r=0.15 color=bark_l
+  tube 0.85,0.05,0.06 1.0,0.18,0.22 1.15,0.24,0.3 r=0.05,0.035,0.004 color=bark_d
+  tube 0.7,-0.02,-0.08 0.86,0.08,-0.24 0.98,0.2,-0.3 r=0.045,0.03,0.004 color=bark_d
+  tube 1.1,0,-0.1 1.25,-0.12,-0.25 r=0.05,0.004 color=bark_d
+  ring r=0.1 thick=0.04 at=0.02+0.12*i,0,0 aim=1,0,0 copies=3 color=strap

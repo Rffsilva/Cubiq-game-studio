@@ -1,0 +1,38 @@
+format = 1
+model = "61fd6a692616db5977a81671b1b86479"
+size = [
+    32,
+    17,
+    30,
+]
+solid = 3489
+description = "living moss with glowing caps"
+source = "written in Clay (assets/clay/moss_patch.clay)"
+created = "2026-12-23T18:11:02Z"
+materials = [
+    [
+    588,
+    2058,
+],
+    [
+    587,
+    1146,
+],
+    [
+    614,
+    268,
+],
+    [
+    615,
+    17,
+],
+]
+
+[fine]
+model = "8b1846ad5ddcfcdd97eeae810d19a7e8"
+size = [
+    125,
+    65,
+    120,
+]
+detail = 4

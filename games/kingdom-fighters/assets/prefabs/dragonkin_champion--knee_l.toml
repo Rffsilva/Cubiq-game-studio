@@ -1,0 +1,30 @@
+format = 1
+model = "787c1ffa0b36d1bc0607757ae440e82e"
+size = [
+    7,
+    11,
+    5,
+]
+solid = 129
+description = "part of the model dragonkin_champion"
+source = "part of assets/clay/dragonkin_champion.clay"
+created = "2026-12-23T18:13:03Z"
+materials = [
+    [
+    643,
+    71,
+],
+    [
+    642,
+    58,
+],
+]
+
+[fine]
+model = "19792725e7acc6fa5bb9d2ec5d80243f"
+size = [
+    27,
+    44,
+    19,
+]
+detail = 4

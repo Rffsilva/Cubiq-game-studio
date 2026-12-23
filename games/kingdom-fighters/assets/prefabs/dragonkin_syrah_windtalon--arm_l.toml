@@ -1,0 +1,24 @@
+format = 1
+model = "5b5ebbf83961ab7030b6ab6d83edcff7"
+size = [
+    5,
+    11,
+    5,
+]
+solid = 118
+description = "part of the model dragonkin_syrah_windtalon"
+source = "part of assets/clay/dragonkin_syrah_windtalon.clay"
+created = "2026-12-23T18:13:46Z"
+materials = [[
+    662,
+    118,
+]]
+
+[fine]
+model = "dbf8e5e898d2e035994d597d1b52b0f3"
+size = [
+    20,
+    41,
+    19,
+]
+detail = 4

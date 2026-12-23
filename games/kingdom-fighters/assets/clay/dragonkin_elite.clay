@@ -1,0 +1,100 @@
+model dragonkin_elite "a dragonkin elite"
+style plain shade=0 light=0 grain=0 edges=0 facets=0
+output voxels
+color bone #e6dcb9 rough=0.75
+color bone_d #af9b6e rough=0.75
+color dbelly #d7c891 rough=0.75
+color eye #ffd73c rough=0.5 glow=1
+color gold #e1af32 rough=0.4 metal=1
+color scale #288c73 rough=0.75
+color scale_d #195a46 rough=0.75
+color scale_l #5ab996 rough=0.75
+color sun #fff0a0 rough=0.5 glow=1
+
+def spike x=0 y=0 z=0 dx=0 dy=0.2 dz=0 r=0.04 c=bone n=5
+  tube x,y,z x+dx,y+dy,z+dz r=r,0.004 sides=n color=c
+end
+def shard x=0 y=0 z=0 dx=0 dy=0.3 dz=0 r=0.05 c=ice
+  tube x,y,z x+dx*0.6,y+dy*0.6,z+dz*0.6 x+dx,y+dy,z+dz r=r*0.75,r,0.004 sides=5 straight color=c
+end
+def rocky x=0 y=0 z=0 s=0.3 t=0.25 w=0.3 a=0 c=rock
+  ball at=x,y,z size=s,t,w sides=6 turn=a,a*0.7,a*1.7 color=c
+end
+def cap x=0 y=0 z=0 r=0.1 h=0.08 c=fungus c2=fungus_l
+  cyl r=r*0.35,r*0.3 height=h*1.1 base at=x,y-h*0.6,z color=c2
+  ball at=x,y+h*0.45,z size=r*2,h*1.2,r*2 color=c
+end
+def ringof n=8 r=0.15 h=0.2 y=0 k=0.03 lean=0.05 c=bone odd=0
+  for q 0..n-1
+    let g = h*(1-odd*(q%2))
+    tube r*cos(q*360/n),y,r*sin(q*360/n) (r+lean)*cos(q*360/n),y+g,(r+lean)*sin(q*360/n) r=k,0.004 sides=5 color=c
+  end
+end
+
+part hips at=0,1.333,0  scale=1.625
+  ball at=0,0.0,0 size=0.42,0.36,0.49280000000000007 color=scale
+  ring r=0.26 thick=0.07,0.11 at=0,0.05,0 color=gold
+  hull 0.23,0.03,-0.13 0.23,0.03,0.13 0.28,-0.46,-0.11 0.28,-0.38,0 0.28,-0.46,0.11 0.18,0.03,0 color=gold
+  hull 0.1,0.03,0.24 -0.12,0.03,0.25 0.1,-0.26,0.32 -0.12,-0.26,0.33 0,0,0.33 pair color=scale_d
+part chest on hips at=0,0.1,0 
+  ball at=0.03,0.16,0 size=0.4968000000000001,0.52,0.56 color=scale
+  ball at=0.0,0.37,0 size=0.46,0.36,0.7392000000000001 color=scale
+  paint ball at=0.28080000000000005,0.12,0 size=0.3,0.8,0.35840000000000005 color=dbelly
+  box at=0.273-0.006*(i-1.5)*(i-1.5),0.02+0.1*i,0 size=0.03,0.02,0.2912-0.02*abs(i-1.5) copies=4 color=bone_d
+  hull -0.16,0.52-0.17*i,0.02 -0.16,0.52-0.17*i,-0.02 -0.16,0.36-0.17*i,0.02 -0.16,0.36-0.17*i,-0.02 -0.36,0.54-0.17*i,0 copies=3 color=scale_l
+  ball at=0.095+0.0*i,0.4-0.12*i,0 size=0.42-0.02*i,0.17,0.66-0.05*i copies=4 color=scale_d
+  ball at=0.3-0.012*i,0.38-0.12*i,0.075*((i%2)*2-1) size=0.07,0.1,0.13 copies=4 color=scale_l
+  ball at=0,0.48,0.36556800000000006 size=0.42,0.32,0.4 pair color=scale_d
+  ball at=0,0.4,0.4300800000000001 size=0.34,0.2,0.3 pair color=scale_l
+  use spike x=0.1-0.11*i y=0.58 z=0.37632000000000004 dx=0.02-0.02*i dy=0.26 dz=0.12 r=0.05 c=bone copies=3 pair
+  ball at=-0.36,0.5,0 size=0.11199999999999999,0.32,0.32 color=gold
+  ball at=-0.32799999999999996,0.5,0 size=0.096,0.1984,0.1984 color=sun
+  tube -0.36,0.5+0.14400000000000002*cos(i*45),0.14400000000000002*sin(i*45) -0.36,0.5+0.272*cos(i*45),0.272*sin(i*45) r=0.041600000000000005,0.004 sides=4 copies=8 color=gold
+  tube 0.14,0.5,0.28672000000000003 0.29,0.36,0 r=0.03 pair color=gold
+part head on chest at=0.06,0.48,0 scale=1.0
+  tube -0.05-0.0,-0.08-0.0,0 -0.02-0.0,-0.0,0 0.02,0.08,0 r=0.15,0.125,0.115 color=scale
+  ball at=0.03,0.13,0 size=0.29,0.25,0.26 color=scale
+  tube 0.08,0.1,0 0.26,0.075,0 0.34,0.07,0 r=0.11,0.085x0.07,0.07x0.05 color=scale
+  tube 0.06,0.03,0 0.28,0.01,0 r=0.085x0.05,0.06x0.035 color=dbelly
+  tube 0.05,0.2,0.085 0.14,0.2,0.09 0.2,0.15,0.05 r=0.035,0.035,0.012 pair color=scale_d
+  ball at=0.135,0.155,0.1 size=0.075,0.055,0.05 pair color=eye
+  ball at=0.36,0.1,0.035 size=0.05,0.04,0.035 pair color=scale_d
+  tube 0.3-0.07*i,0.045,0.062+0.01*i 0.3-0.07*i,-0.01,0.066+0.01*i r=0.016,0.003 sides=4 copies=3 pair color=bone
+  tube -0.02,0.2,0.09 -0.14,0.29,0.14 -0.3,0.31,0.15 r=0.045,0.035,0.004 sides=6 pair color=bone
+  hull 0.06,0.24,0 -0.1,0.2,0.015 -0.1,0.2,-0.015 -0.12,0.4,0 -0.2,0.1,0 color=scale_l
+  ball at=-0.0,0.17,0 size=0.34,0.25,0.32 color=scale_d
+  tube 0.12,0.2,0.12 0.02,0.26,0.15 -0.12,0.22,0.13 r=0.03 pair color=gold
+  hull 0.12-0.1*i,0.25,0.02 0.12-0.1*i,0.25,-0.02 0.02-0.1*i,0.25,0 0.0-0.12*i,0.5-0.02*i,0 copies=3 color=gold
+part arm on chest at=0,0.4,0.3584 pair 
+  ball at=0,0,0.01 size=0.25,0.26,0.24 color=scale
+  tube 0,0,0.02 0.0,-0.3,0.05 r=0.1,0.082 color=scale
+part elbow on arm at=0,-0.3,0.05 
+  tube 0,0.01,0 0.01,-0.12,0 0.03,-0.28,0 r=0.08,0.1,0.075 color=scale
+  hull -0.06,0.02,0.02 -0.06,0.02,-0.02 -0.06,-0.16,0 -0.2,0.06,0 color=scale_l
+  ball at=0.015,-0.16,0 size=0.27,0.28,0.26 color=scale_d
+  use spike x=0.06 y=-0.12 z=0.1 dx=0.02 dy=0.1 dz=0.1 r=0.04 c=bone
+part hand on elbow at=0.03,-0.28,0 
+  ball at=0.0,-0.06,0 size=0.17,0.16,0.14 color=scale_d
+  tube 0.06-0.055*i,-0.1,0.01 0.075-0.055*i,-0.17,0 0.06-0.055*i,-0.225,-0.03 r=0.033,0.03,0.004 copies=3 color=bone
+  tube 0.05,-0.03,-0.04 0.11,-0.09,-0.06 r=0.034,0.008 color=bone
+part leg on hips at=0,-0.03,0.1792 pair 
+  tube 0,0.03,0 0.05,-0.14,0.02 0.09,-0.32,0.02 r=0.155,0.145,0.1 color=scale
+part knee on leg at=0.09,-0.32,0.02 
+  tube 0,0.01,0 -0.05,-0.13,0 -0.13,-0.3,0 r=0.1,0.09,0.068 color=scale_d
+  ball at=0.0,-0.06,0 size=0.25,0.28,0.25 color=scale_l
+part foot on knee at=-0.13,-0.3,0 
+  tube 0,0,0 0.08,-0.1,0 r=0.068,0.08 color=scale_d
+  tube 0.05,-0.12,0 0.24,-0.13,0.085*(i-1) r=0.065,0.045 copies=3 color=scale
+  tube 0.24,-0.125,0.085*(i-1) 0.34,-0.15,0.1*(i-1) r=0.038,0.004 copies=3 color=bone
+part tail on hips at=-0.14,0,0 
+  tube 0.1,0.02,0 -0.18,-0.1,0 -0.4,-0.3,0 r=0.17,0.13,0.095 color=scale
+  hull -0.06,0.1,0.015 -0.06,0.1,-0.015 -0.24,-0.03,0 -0.27,0.16,0 color=scale_l
+part tail2 on tail at=-0.4,-0.3,0 
+  tube 0.02,0.01,0 -0.2,-0.13,0 -0.45,-0.16,0 -0.72,-0.06,0 r=0.095,0.07,0.045,0.006 color=scale
+  hull -0.02,0.07,0.015 -0.02,0.07,-0.015 -0.16,-0.03,0 -0.22,0.13,0 color=scale_l
+part weapon on hand_r at=0.01,-0.075,0 
+  tube -0.6,0,0 0.95,0,0 r=0.034 color=scale_d
+  ring r=0.04 thick=0.022 at=-0.44999999999999996+0.32*i,0,0 aim=1,0,0 copies=4 color=gold
+  tube 0.92,0,0 1.0,0.16,0 1.12,0.24,0 r=0.035,0.03,0.004 color=gold
+  tube 0.92,0,0 1.0,-0.16,0 1.12,-0.24,0 r=0.035,0.03,0.004 color=gold
+  hull 0.94,0.05,0.03 0.94,-0.05,-0.03 0.94,0.05,-0.03 0.94,-0.05,0.03 1.12,0.11,0 1.12,-0.11,0 1.12,0,0.035 1.12,0,-0.035 1.5,0,0 color=bone

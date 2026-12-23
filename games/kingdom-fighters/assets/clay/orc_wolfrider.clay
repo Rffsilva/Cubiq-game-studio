@@ -1,0 +1,88 @@
+model orc_wolfrider
+style plain shade=0 light=0 edges=0 grain=0
+output voxels
+color hide2 #56331c rough=0.75
+color hide3 #3a2214 rough=0.75
+color iron #5a5f68 rough=0.75
+color iron2 #3c4048 rough=0.75
+color edge #d5dbe2 rough=0.75
+color wood #6b452a rough=0.75
+color black #1b1a20 rough=0.75
+color tusk #f3ead0 rough=0.75
+color dark #17161b rough=0.75
+color red #b0242a rough=0.75
+color red2 #6e151b rough=0.75
+color grey2 #5a5652 rough=0.75
+color oskin #7d8f4e rough=0.75
+color oskin2 #5f7038 rough=0.75
+color olive #6e7462 rough=0.75
+color olive2 #4c5144 rough=0.75
+color eyered #ff4a2e glow=1 rough=0.5
+part mount at=0,1.056,0 scale=1.3200
+  ball at=0.216,.02,0 size=0.684,0.540,0.450 sides=9 color=grey2
+  ball at=-0.302,-.01,0 size=0.612,0.450,0.396 sides=9 color=grey2
+  hull 0.446,.20,-.02 0.446,.20,.02 0.216,.36,0 -0.216,.24,0 -0.504,.12,0 0.216,.1,-.05 0.216,.1,.05 color=iron2
+  box at=-.02,.30,0 size=.48,.06,.46 round=.03 color=red
+  box at=.30,.04,0 size=.08,.56,.52 round=.03 color=hide3
+  box at=-.02,.10,.23 size=.40,.36,.03 pair color=red2
+part fleg on mount at=0.396,-0.05,0.1512 pair
+  tube 0,.05,0 -0.02,-0.400,0 r=0.094,0.058 sides=6 color=grey2
+part hleg on mount at=-0.4464,-0.05,0.1512 pair
+  tube 0,.05,0 0.03,-0.400,0 r=0.094,0.058 sides=6 color=grey2
+part mhead on mount at=0.54,0.16,0
+  ball at=.06,.0,0 size=.36,.30,.28 sides=8 color=grey2
+  cyl .16,-.02,0 .42,-.07,0 r=.105,.07 sides=7 color=grey2
+  hull .15,-.09,-.06 .15,-.09,.06 .38,-.14,-.04 .38,-.14,.04 .15,-.14,0 .36,-.17,0 color=iron2
+  ball at=.43,-.05,0 size=.07 sides=6 color=black
+  cyl .34,-.10,.05 .35,-.18,.055 r=.018,.003 sides=4 pair color=tusk
+  ball at=.19,.07,.09 size=.055 sides=6 pair color=eyered
+  hull -.06,.10,.04 .04,.10,.05 -.02,.10,.13 -.04,.30,.11 pair color=iron2
+  hull -.06,.13,-.14 -.06,.13,.14 .18,.12,-.11 .18,.12,.11 .04,.19,0 .26,.03,0 color=iron
+part tail on mount at=-0.684,0.1,0
+  tube 0,0,0 -.18,.0,0 -.36,-.12,0 r=.05,.09,.01 sides=6 color=iron2
+part fknee on fleg at=-0.02,-0.4,0
+  tube 0,.02,0 0,-0.310,0 r=0.054,0.040 sides=6 color=iron2
+  ball at=.02,-0.305,0 size=.13,.09,.11 sides=6 color=black
+part hknee on hleg at=0.03,-0.4,0
+  tube 0,.02,0 0,-0.310,0 r=0.054,0.040 sides=6 color=iron2
+  ball at=.02,-0.305,0 size=.13,.09,.11 sides=6 color=black
+part hips on mount at=0,0.38,0
+  ball at=0,0,0 size=0.288,.27,0.368 sides=8 color=hide2
+  tube 0,0,.10 .16,-.06,.26 .12,-.26,.30 r=.09,.075,.055 sides=6 pair color=oskin2
+  hull .06,-.24,.26 .06,-.24,.34 .06,-.32,.26 .06,-.32,.34 .26,-.27,.26 .26,-.27,.34 .24,-.32,.30 pair color=oskin
+part chest on hips at=0,0.11,0
+  hull -0.104,-0.040,-0.136 -0.104,-0.040,0.136 0.128,-0.040,-0.128 0.128,-0.040,0.128 -0.176,0.340,-0.256 -0.176,0.340,0.256 0.176,0.300,-0.248 0.176,0.300,0.248 -0.128,0.540,-0.160 -0.128,0.540,0.160 0.064,0.500,-0.192 0.064,0.500,0.192 round=.02 color=oskin
+  hull 0.112,0.180,0.020 0.112,0.180,0.224 0.104,0.420,0.020 0.080,0.420,0.224 0.208,0.240,0.050 0.200,0.240,0.176 0.192,0.340,0.040 pair color=oskin2
+  box at=0,-.02,0 size=0.296,.08,0.320 round=.02 color=hide3
+  cyl .02,.42,0 0.130,0.620,0.000 r=.14,.11 sides=7 color=oskin2
+part head on chest at=0.13,0.5,0
+  ball at=0.000,0.190,0.000 size=0.304,0.323,0.285 sides=8 color=oskin
+  hull -0.019,0.028,-0.123 -0.019,0.028,0.123 0.180,0.000,-0.114 0.180,0.000,0.114 -0.019,0.142,-0.142 -0.019,0.142,0.142 0.199,0.104,-0.114 0.199,0.104,0.114 color=oskin2
+  box at=0.138,0.204,0.071 size=.05,0.033,0.067 pair color=eyered
+  box at=0.142,0.252,0.000 size=.09,0.048,0.257 round=.01 color=oskin2
+  box at=0.162,0.157,0.000 size=.06,0.057,0.076 color=oskin
+  box at=0.195,0.100,0.000 size=.03,.025,0.162 color=dark
+  cyl 0.199,0.067,0.085 0.237,0.228,0.104 r=.032,.006 sides=5 pair color=tusk
+  hull -0.020,0.152,0.123 -0.020,0.228,0.123 0.040,0.190,0.133 -0.060,0.257,0.237 pair color=oskin2
+  cyl at=-0.010,0.294,0.000 r=0.204,0.183 height=0.081 sides=8 color=olive2
+  cyl at=-0.010,0.375,0.000 r=0.183,0.071 height=0.081 sides=8 color=olive2
+  ring r=0.204 thick=.05,.06 at=-0.010,0.263,0.000 color=iron2
+  cyl 0.020,0.366,0.000 0.000,0.556,0.000 r=0.04,0.005 sides=5 color=edge
+  cyl -0.060,0.366,0.000 -0.100,0.556,0.000 r=0.04,0.005 sides=5 color=edge
+  cyl -0.140,0.366,0.000 -0.200,0.556,0.000 r=0.04,0.005 sides=5 color=edge
+part arm on chest at=0,0.47,0.33 pair
+  ball at=0,0,.01 size=0.208,.28,0.192 sides=7 color=oskin
+  tube 0,0,0 0,-0.28,0 r=0.084,.08 sides=7 color=oskin
+  ball at=0,0.062,0.034 size=0.359,0.274,0.342 sides=7 color=olive
+  cyl at=0,-0.007,0.034 r=0.192,0.181 height=0.055 sides=7 color=red2
+part elbow on arm at=0,-0.28,0
+  tube 0,.02,0 0,-.13,0 0,-0.27,0 r=.08,0.080,.075 sides=7 color=oskin2
+part hand on elbow at=0,-0.27,0
+  ball at=.01,-.06,0 size=.19,.18,.16 sides=6 color=oskin
+to hand_r
+  cyl -0.500,-0.060,0.000 0.920,-0.060,0.000 r=0.028 sides=6 color=wood
+  cyl -0.090,-0.060,0.000 0.090,-0.060,0.000 r=0.038 sides=6 color=hide3
+to hand_r
+  cyl 0.900,-0.060,0.000 1.260,-0.060,0.000 r=0.07,0.008 sides=5 color=edge
+to hand_r
+  tube .84,-.10,0 .74,-.24,0 .62,-.26,0 r=.04,.035,.008 sides=5 color=red

@@ -1,0 +1,36 @@
+model troll_boulder "a thrown boulder at rest"
+style plain shade=0 light=0 grain=0 edges=0 facets=0
+output voxels
+color moss #509b37 rough=0.75
+color rock #8c8c87 rough=0.75
+color rock_d #555555 rough=0.75
+color rock_l #b9b9b4 rough=0.75
+
+def spike x=0 y=0 z=0 dx=0 dy=0.2 dz=0 r=0.04 c=bone n=5
+  tube x,y,z x+dx,y+dy,z+dz r=r,0.004 sides=n color=c
+end
+def shard x=0 y=0 z=0 dx=0 dy=0.3 dz=0 r=0.05 c=ice
+  tube x,y,z x+dx*0.6,y+dy*0.6,z+dz*0.6 x+dx,y+dy,z+dz r=r*0.75,r,0.004 sides=5 straight color=c
+end
+def rocky x=0 y=0 z=0 s=0.3 t=0.25 w=0.3 a=0 c=rock
+  ball at=x,y,z size=s,t,w sides=6 turn=a,a*0.7,a*1.7 color=c
+end
+def cap x=0 y=0 z=0 r=0.1 h=0.08 c=fungus c2=fungus_l
+  cyl r=r*0.35,r*0.3 height=h*1.1 base at=x,y-h*0.6,z color=c2
+  ball at=x,y+h*0.45,z size=r*2,h*1.2,r*2 color=c
+end
+def ringof n=8 r=0.15 h=0.2 y=0 k=0.03 lean=0.05 c=bone odd=0
+  for q 0..n-1
+    let g = h*(1-odd*(q%2))
+    tube r*cos(q*360/n),y,r*sin(q*360/n) (r+lean)*cos(q*360/n),y+g,(r+lean)*sin(q*360/n) r=k,0.004 sides=5 color=c
+  end
+end
+
+part rock at=0,0,0 
+  use rocky x=0 y=0.62 z=0 s=1.5 t=1.35 w=1.45 a=20 c=rock
+  use rocky x=0.2 y=0.9 z=0.15 s=1.0 t=0.85 w=1.0 a=60 c=rock_l
+  use rocky x=-0.3 y=0.34 z=-0.3 s=1.0 t=0.7 w=1.0 a=10 c=rock_d
+  ball at=-0.2,1.22,-0.1 size=0.8,0.2,0.7 color=moss
+  tube 0.6,0.9,0.3 0.7,0.6,0.1 0.62,0.35,0.25 r=0.03 color=rock_d
+part chip on rock at=0,0,0 
+  use rocky x=0.75 y=0.12 z=0.55 s=0.36 t=0.28 w=0.36 a=40 c=rock

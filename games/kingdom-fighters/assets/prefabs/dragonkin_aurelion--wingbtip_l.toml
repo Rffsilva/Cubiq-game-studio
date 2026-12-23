@@ -1,0 +1,34 @@
+format = 1
+model = "d8d620597fb5ca05d449101f444cc457"
+size = [
+    71,
+    17,
+    85,
+]
+solid = 6505
+description = "part of the model dragonkin_aurelion"
+source = "part of assets/clay/dragonkin_aurelion.clay"
+created = "2026-12-23T18:15:20Z"
+materials = [
+    [
+    664,
+    2944,
+],
+    [
+    673,
+    2510,
+],
+    [
+    674,
+    1051,
+],
+]
+
+[fine]
+model = "5b38169aa1260f7a8cfda7a5510eaf84"
+size = [
+    142,
+    34,
+    170,
+]
+detail = 2

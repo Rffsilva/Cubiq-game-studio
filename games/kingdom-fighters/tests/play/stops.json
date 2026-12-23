@@ -1,0 +1,259 @@
+{
+ "description": "Walk up to the Armory, the Trainer and the Dungeon gate and open them with the use key",
+ "world": "kingdom",
+ "bots": [
+  "ana"
+ ],
+ "steps": [
+  {
+   "ticks": 60
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "m1"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "t1"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "go"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "go"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "go"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "go"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "go"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "key_clear"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "key_A"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "key_L"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "go"
+    }
+   ]
+  },
+  {
+   "ticks": 30
+  },
+  {
+   "ticks": 10,
+   "inputs": [
+    {
+     "bot": "ana",
+     "cheat": {
+      "teleport": [
+       -29.8,
+       0.1,
+       7.4
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 3,
+   "inputs": [
+    {
+     "bot": "ana",
+     "controls": {
+      "use": true
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 8,
+   "inputs": [
+    {
+     "bot": "ana",
+     "controls": {
+      "use": false
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "close"
+    }
+   ]
+  },
+  {
+   "ticks": 10,
+   "inputs": [
+    {
+     "bot": "ana",
+     "cheat": {
+      "teleport": [
+       -16.6,
+       0.1,
+       8.6
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 3,
+   "inputs": [
+    {
+     "bot": "ana",
+     "controls": {
+      "use": true
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 8,
+   "inputs": [
+    {
+     "bot": "ana",
+     "controls": {
+      "use": false
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "close"
+    }
+   ]
+  },
+  {
+   "ticks": 10,
+   "inputs": [
+    {
+     "bot": "ana",
+     "cheat": {
+      "teleport": [
+       24.4,
+       0.1,
+       29.4
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 3,
+   "inputs": [
+    {
+     "bot": "ana",
+     "controls": {
+      "use": true
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 8,
+   "inputs": [
+    {
+     "bot": "ana",
+     "controls": {
+      "use": false
+     }
+    }
+   ]
+  }
+ ],
+ "expect": [
+  {
+   "expect": "no_errors"
+  },
+  {
+   "expect": "event",
+   "event": "ui_click",
+   "trigger": "close",
+   "bot": "ana"
+  },
+  {
+   "expect": "hud",
+   "bot": "ana",
+   "contains": "The Descent"
+  }
+ ]
+}

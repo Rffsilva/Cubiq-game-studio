@@ -1,0 +1,24 @@
+format = 1
+model = "5b73ca359173ee1d325266da56b7a5da"
+size = [
+    3,
+    2,
+    2,
+]
+solid = 2
+description = "part of the model skeleton_grunt_bow"
+source = "part of assets/clay/skeleton_grunt_bow.clay"
+created = "2026-12-23T18:04:48Z"
+materials = [[
+    516,
+    2,
+]]
+
+[fine]
+model = "df3fadac787ae00af8d88245c4f50071"
+size = [
+    12,
+    6,
+    6,
+]
+detail = 4

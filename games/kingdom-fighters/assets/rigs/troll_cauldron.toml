@@ -1,0 +1,28 @@
+description = "Greasetooth's cauldron, bubbling"
+
+[[parts]]
+name = "pot"
+model = "troll_cauldron--pot"
+pivot = [0.0, 0.0625, 0.0]
+offset = [0.015625, 0.703125, 0.0]
+
+[[parts]]
+name = "bubble"
+model = "troll_cauldron--bubble"
+parent = "pot"
+pivot = [0.11999999731779099, 1.2799999713897705, 0.10000000149011612]
+offset = [-0.11218749731779099, 0.016875028610229492, -0.08437500149011612]
+
+[[parts]]
+name = "stirrer"
+model = "troll_cauldron--stirrer"
+parent = "pot"
+pivot = [0.0, 1.25, 0.0]
+offset = [0.1484375, 0.296875, -0.078125]
+
+[clips.idle]
+length = 2.0
+looping = true
+[clips.idle.tracks]
+bubble=[{t=0,ease="linear"},{t=0.125,rot=[0,-11.5,0],pos=[0,0.055,0],ease="linear"},{t=0.208,rot=[0,-18.3,0],pos=[0,0.056,0],ease="linear"},{t=0.375,rot=[0,-27.7,0],pos=[0,-0.023,0],ease="linear"},{t=0.5,rot=[0,-30,0],pos=[0,-0.06,0],ease="linear"},{t=0.583,rot=[0,-29,0],pos=[0,-0.043,0],ease="linear"},{t=0.75,rot=[0,-21.2,0],pos=[0,0.042,0],ease="linear"},{t=0.833,rot=[0,-15,0],pos=[0,0.06,0],ease="linear"},{t=0.917,rot=[0,-7.8,0],pos=[0,0.043,0],ease="linear"},{t=1.083,rot=[0,7.8,0],pos=[0,-0.042,0],ease="linear"},{t=1.167,rot=[0,15,0],pos=[0,-0.06,0],ease="linear"},{t=1.25,rot=[0,21.2,0],pos=[0,-0.043,0],ease="linear"},{t=1.417,rot=[0,29,0],pos=[0,0.042,0],ease="linear"},{t=1.542,rot=[0,29.7,0],pos=[0,0.056,0],ease="linear"},{t=1.75,rot=[0,21.2,0],pos=[0,-0.042,0],ease="linear"},{t=1.833,rot=[0,15,0],pos=[0,-0.06,0],ease="linear"},{t=1.917,rot=[0,7.8,0],pos=[0,-0.043,0],ease="linear"}]
+stirrer=[{t=0,rot=[0,0,-12],ease="linear"},{t=0.25,rot=[8.5,0,-8.5],ease="linear"},{t=0.5,rot=[12,0,0],ease="linear"},{t=0.75,rot=[8.5,0,8.5],ease="linear"},{t=1,rot=[0,0,12],ease="linear"},{t=1.25,rot=[-8.5,0,8.5],ease="linear"},{t=1.5,rot=[-12,0,0],ease="linear"},{t=1.75,rot=[-8.5,0,-8.5],ease="linear"}]

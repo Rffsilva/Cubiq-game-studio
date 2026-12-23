@@ -1,0 +1,86 @@
+model goblin_grubnok_pitbrawler
+style plain shade=0 light=0 edges=0 grain=0
+output voxels
+color gskin3 #35601f rough=0.75
+color gdeep #3f6a2e rough=0.75
+color gear #b06a5a rough=0.75
+color hide #7a4a28 rough=0.75
+color hide3 #3a2214 rough=0.75
+color iron2 #3c4048 rough=0.75
+color steel #9aa2ae rough=0.75
+color steel2 #6c7482 rough=0.75
+color edge #d5dbe2 rough=0.75
+color gold #dca832 rough=0.75
+color wood #6b452a rough=0.75
+color black #1b1a20 rough=0.75
+color tusk #f3ead0 rough=0.75
+color dark #17161b rough=0.75
+color red #b0242a rough=0.75
+color red2 #6e151b rough=0.75
+color eye #ffd83a glow=1 rough=0.5
+part hips at=0,0.416,0 scale=0.8000
+  ball at=0,0,0 size=0.305,.22,0.375 sides=7 color=red2
+  plate -0.120,.04 0.120,.04 0.101,-0.240 0,-0.300 -0.101,-0.240 plane=front thick=.03 at=0.17,0,0 color=red
+  plate -0.120,.04 0.120,.04 0.101,-0.240 0,-0.300 -0.101,-0.240 plane=front thick=.03 at=-0.17,0,0 color=red
+part chest on hips at=0,0.07,0
+  cyl at=.01,.17,0 r=0.171,0.197 height=.36 sides=7 round=.03 color=gdeep
+  ball at=0.068,0.093,0 size=0.398,0.302,0.397 sides=8 color=gdeep
+  box at=.0,.02,0 size=0.400,.05,0.430 round=.02 color=hide3
+  cyl 0,.28,0 .05,.50,0 r=.10,.08 sides=6 color=gskin3
+  cyl 0.190,0.320,-0.150 0.210,0.220,-0.150 r=.026,.005 sides=4 color=tusk
+  cyl 0.202,0.290,-0.090 0.222,0.190,-0.090 r=.026,.005 sides=4 color=tusk
+  cyl 0.214,0.260,-0.030 0.234,0.160,-0.030 r=.026,.005 sides=4 color=tusk
+  cyl 0.214,0.260,0.030 0.234,0.160,0.030 r=.026,.005 sides=4 color=tusk
+  cyl 0.202,0.290,0.090 0.222,0.190,0.090 r=.026,.005 sides=4 color=tusk
+  cyl 0.190,0.320,0.150 0.210,0.220,0.150 r=.026,.005 sides=4 color=tusk
+part head on chest at=0.06,0.38,0
+  ball at=0.020,0.186,0 size=0.392,0.353,0.451 sides=8 color=gdeep
+  ball at=0.078,0.078,0 size=0.314,0.186,0.333 sides=7 color=gskin3
+  hull -0.020,0.127,0.167 -0.020,0.265,0.176 0.059,0.196,0.176 -0.098,0.196,0.167 -0.127,0.323,0.500 pair color=gdeep
+  hull 0.034,0.167,0.206 0.000,0.245,0.206 0.059,0.201,0.196 -0.069,0.294,0.392 pair color=gear
+  hull 0.196,0.216,-0.034 0.196,0.216,0.034 0.196,0.098,-0.049 0.196,0.098,0.049 0.323,0.118,0.000 0.284,0.049,0.000 color=gskin3
+  box at=0.191,0.211,0.088 size=.06,0.069,0.098 turn=0,-14,0 round=.02 pair color=eye
+  box at=0.206,0.265,0.088 size=.07,.035,0.147 turn=0,-20,0 pair color=gskin3
+  box at=0.211,0.044,0.000 size=.06,.03,0.216 color=dark
+  cyl 0.225,0.039,0.078 0.255,0.127,0.088 r=.022,.004 sides=5 pair color=tusk
+  hull .12,.36,-.03 .12,.36,.03 -.2,.3,-.03 -.2,.3,.03 -.02,.56,0 -.2,.48,0 color=black
+part arm on chest at=0,0.34,0.31 pair
+  tube 0,.02,0 0,-0.25,0 r=.062,.05 sides=6 color=gdeep
+part elbow on arm at=0,-0.25,0
+  tube 0,0,0 0,-0.240,0 r=.052,.062 sides=6 color=gskin3
+  cyl 0,-.04,0 0,-0.239,0 r=0.070,0.087 sides=6 color=hide
+  cyl 0,-0.203,0 0,-0.239,0 r=0.094 sides=6 color=iron2
+part hand on elbow at=0,-0.26,0
+  ball at=.01,-.05,0 size=.14,.13,.12 sides=6 color=gdeep
+part leg on hips at=0,-0.02,0.14 pair
+  tube 0,.03,0 0,-0.24,0 r=.085,.065 sides=6 color=red2
+part knee on leg at=0,-0.24,0
+  tube 0,0,0 0,-0.22,0 r=.06,.045 sides=6 color=gskin3
+part foot on knee at=0,-0.22,0
+  hull -.07,-.06,-.05 -.07,-.06,.05 -.05,.05,-.04 -.05,.05,.04 .17,-.06,-.09 .17,-.06,.09 .14,-.01,-.06 .14,-.01,.06 color=gdeep
+  cyl .15,-.03,-.06+.06*i .22,-.05,-.06+.06*i r=.022,.004 sides=4 color=tusk copies=3
+to arm_l
+  ball at=0,0.056,0.031 size=0.328,0.250,0.312 sides=7 color=iron2
+to arm_l
+  cyl at=0,-0.006,0.031 r=0.175,0.165 height=0.050 sides=7 color=hide3
+to arm_l
+  cyl 0.000,0.125,0.062 0.000,0.265,0.125 r=0.04,0.005 sides=5 color=steel
+to arm_l
+  cyl -0.078,0.109,0.037 -0.125,0.207,0.073 r=0.04,0.005 sides=5 color=steel
+to arm_l
+  cyl 0.078,0.109,0.037 0.125,0.207,0.073 r=0.04,0.005 sides=5 color=steel
+to hand_r
+  cyl -0.140,-0.050,0.000 0.680,-0.050,0.000 r=0.026 sides=6 color=wood
+  cyl -0.090,-0.050,0.000 0.090,-0.050,0.000 r=0.035 sides=6 color=hide3
+to hand_r
+  plate 0.544,-0.070 0.696,-0.070 0.750,-0.290 0.620,-0.319 0.490,-0.290 plane=side thick=0.045 color=steel2
+to hand_r
+  plate 0.745,-0.273 0.756,-0.295 0.620,-0.338 0.484,-0.295 0.495,-0.273 0.620,-0.304 plane=side thick=0.026 color=edge
+to hand_r
+  plate 0.544,-0.030 0.696,-0.030 0.750,0.190 0.620,0.219 0.490,0.190 plane=side thick=0.045 color=steel2
+to hand_r
+  plate 0.745,0.173 0.756,0.195 0.620,0.238 0.484,0.195 0.495,0.173 0.620,0.204 plane=side thick=0.026 color=edge
+to elbow_l
+  cyl 0,-0.156,0.100 0,-0.156,0.150 r=0.2 sides=10 color=iron2
+  cyl 0,-0.156,0.130 0,-0.156,0.175 r=0.168 sides=10 color=red2
+  ball at=0,-0.156,0.180 size=0.120,0.120,.1 sides=8 color=gold

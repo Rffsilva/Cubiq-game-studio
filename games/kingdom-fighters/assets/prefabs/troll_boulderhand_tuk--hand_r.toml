@@ -1,0 +1,30 @@
+format = 1
+model = "3f232005b3721c6445d5b2f687a2fae3"
+size = [
+    7,
+    8,
+    6,
+]
+solid = 105
+description = "part of the model troll_boulderhand_tuk"
+source = "part of assets/clay/troll_boulderhand_tuk.clay"
+created = "2026-12-23T18:09:10Z"
+materials = [
+    [
+    578,
+    63,
+],
+    [
+    576,
+    42,
+],
+]
+
+[fine]
+model = "318cc8ad51d35e32a0f07e8549d5a7ff"
+size = [
+    26,
+    31,
+    21,
+]
+detail = 4

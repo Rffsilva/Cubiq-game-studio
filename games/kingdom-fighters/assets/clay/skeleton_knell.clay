@@ -1,0 +1,83 @@
+model skeleton_knell
+style plain shade=0 light=0 edges=0 grain=0
+output voxels
+color hide #7a4a28 rough=0.75
+color hide3 #3a2214 rough=0.75
+color iron2 #3c4048 rough=0.75
+color iron3 #262930 rough=0.75
+color steel2 #6c7482 rough=0.75
+color edge #d5dbe2 rough=0.75
+color gold2 #96701c rough=0.75
+color brass #c08a3a rough=0.75
+color wood #6b452a rough=0.75
+color wood2 #472c1a rough=0.75
+color rope #b89a66 rough=0.75
+color bone2 #bfb08a rough=0.75
+color bone3 #8a7c5c rough=0.75
+color dark #17161b rough=0.75
+color coat #5e4630 rough=0.75
+color coat2 #3e2d1e rough=0.75
+color soil #4a3a2a rough=0.75
+color spark #ffd070 glow=1 rough=0.5
+part hips at=0,1.2,0 scale=1.5000
+  hull -.07,.06,-.14 -.07,.06,.14 .07,.05,-.15 .07,.05,.15 0,-.10,-.05 0,-.10,.05 color=bone2
+  tube 0,0,0 -.02,.20,0 r=.045 sides=6 color=bone3
+  cyl 0,0.08,0 0,-0.7000000000000001,0 r=0.21,0.37 sides=9 color=coat
+  cyl 0,-0.630,0 0,-0.705,0 r=0.364,0.377 sides=9 color=soil
+  cyl at=0.000,0.050,0.000 r=0.225,0.225 height=0.07 sides=10 color=coat2
+  cyl .30,-.02,.22 .30,.02,.22 r=.05 sides=6 color=iron3
+  cyl .30,-.16,.22 .30,-.02,.22 r=.055 sides=6 color=spark
+  cyl .30,-.20,.22 .30,-.16,.22 r=.07 sides=6 color=iron3
+part chest on hips at=0,0.17,0
+  ball at=-.01,.19,0 size=.20,.30,.26 sides=7 color=dark
+  ring at=.0,.09+.075*i,0 r=.128-.006*i thick=.036 turn=10,0,0 copies=4 color=bone2
+  box at=.125,.21,0 size=.04,.26,.05 color=bone2
+  tube -.10,0,0 -.12,.20,0 -.05,.40,0 r=.035 sides=5 color=bone3
+  tube 0,.34,-.23 .04,.35,0 0,.34,.23 r=.032 sides=5 color=bone2
+  cyl -.05,.36,0 0.000,0.520,0.000 r=.035 sides=6 color=bone3
+  cyl 0,-.02,0 0,.34,0 r=0.174,0.235 sides=8 color=coat
+  hull -.12,.28,-.27 -.12,.28,.27 .10,.28,-.27 .10,.28,.27 -.08,.40,-.18 -.08,.40,.18 .06,.39,-.18 .06,.39,.18 color=coat
+  cyl 0,.27,0 0,.41,0 r=.34,.18 sides=8 color=soil
+  hull .17,.30,-.24 .20,.24,-.20 -.02,.04,.24 .12,-.02,.22 .23,.14,.02 .20,.10,.06 .1,.34,-.24 color=rope
+  cyl -.34,.06,0 -.34,.24,0 r=.22,.16 sides=9 color=brass
+  cyl -.34,.24,0 -.34,.34,0 r=.16,.05 sides=9 color=brass
+  cyl -.34,.03,0 -.34,.08,0 r=.245,.225 sides=9 color=gold2
+  ball at=-.34,.0,0 size=.12 sides=6 color=iron3
+part head on chest at=0.03,0.42,0
+  ball at=-0.010,0.220,0.000 size=0.360,0.340,0.330 sides=9 color=bone2
+  box at=0.100,0.060,0.000 size=0.170,0.120,0.200 top=1,1.15 round=.015 color=bone2
+  ball at=0.145,0.200,0.075 size=0.090,0.120,0.115 sides=7 pair color=dark
+  ball at=0.175,0.195,0.075 size=0.045,0.055,0.055 sides=6 pair color=spark
+  box at=0.175,0.125,0.000 size=.03,0.050,0.045 color=dark
+  box at=0.185,0.055,-0.075 size=.02,0.070,.012 copies=5 step=0,0,0.0375 color=dark
+  cyl -.02,.31,0 -.02,.36,0 r=.44,.40 sides=10 color=coat2
+  cyl -.02,.35,0 -.03,.56,0 r=.24,.20 sides=8 color=coat2
+  ring r=.24 thick=.03,.06 at=-.02,.38,0 color=hide
+  box at=.22,.39,0 size=.04,.08,.08 color=brass
+  box at=.10,.0,0 size=.2,.12,.30 round=.03 color=soil
+part arm on chest at=0,0.33,0.28 pair
+  ball size=.11 sides=6 color=bone2
+  tube 0,0,0 0,-0.3,0 r=.034,.03 sides=6 color=bone2
+  cyl 0,.03,0 0,-0.300,0 r=.085,.065 sides=6 color=coat
+part elbow on arm at=0,-0.3,0
+  ball size=.085 sides=6 color=bone3
+  tube 0,0,0 0,-0.3,0 r=.03,.028 sides=6 color=bone2
+  cyl 0,.0,0 0,-0.276,0 r=0.08,0.13 sides=6 color=coat
+part hand on elbow at=0,-0.3,0
+  box at=.01,-.06,0 size=.12,.12,.10 round=.02 color=bone2
+part leg on hips at=0,-0.02,0.11 pair
+  ball size=.12 sides=6 color=bone3
+  tube 0,0,0 0,-0.38,0 r=.042,.034 sides=6 color=bone2
+part knee on leg at=0,-0.38,0
+  ball size=.10 sides=6 color=bone3
+  tube 0,0,0 0,-0.35,0 r=.036,.03 sides=6 color=bone2
+part foot on knee at=0,-0.35,0
+  hull -.06,-.07,-.04 -.06,-.07,.04 -.04,.04,-.035 -.04,.04,.035 .17,-.07,-.065 .17,-.07,.065 .10,-.01,-.04 .10,-.01,.04 color=bone2
+to hand_r
+  cyl -0.620,-0.060,0.000 0.720,-0.060,0.000 r=0.032 sides=6 color=wood
+  cyl -0.090,-0.060,0.000 0.090,-0.060,0.000 r=0.043 sides=6 color=hide3
+to hand_r
+  cyl -.62,-.06,-.12 -.62,-.06,.12 r=.028 sides=6 color=wood2
+  hull .70,-.06,-.17 .70,-.06,.17 .70,-.11,-.17 .70,-.11,.17 1.02,-.07,-.17 1.02,-.07,.17 1.22,-.10,0 1.0,-.13,0 color=steel2
+  hull 1.02,-.06,-.17 1.02,-.06,.17 .98,-.10,-.19 .98,-.10,.19 1.26,-.10,0 color=edge
+  cyl .62,-.06,0 .78,-.06,0 r=.05 sides=6 color=iron2

@@ -1,0 +1,106 @@
+model dragonkin_skaldrake "Skaldrake the Storm Drake: storm-violet, veined with lightning, wings like a sail"
+style plain shade=0 light=0 grain=0 edges=0 facets=0
+output voxels
+color bolt #a0f0ff rough=0.5 glow=1
+color bone #e6dcb9 rough=0.75
+color bone_d #af9b6e rough=0.75
+color cloud #5a5a73 rough=0.75
+color cloud_l #8c91aa rough=0.75
+color storm #4b3c9b rough=0.75
+color storm_d #281e5a rough=0.75
+color storm_l #7d6ed2 rough=0.75
+
+def spike x=0 y=0 z=0 dx=0 dy=0.2 dz=0 r=0.04 c=bone n=5
+  tube x,y,z x+dx,y+dy,z+dz r=r,0.004 sides=n color=c
+end
+def shard x=0 y=0 z=0 dx=0 dy=0.3 dz=0 r=0.05 c=ice
+  tube x,y,z x+dx*0.6,y+dy*0.6,z+dz*0.6 x+dx,y+dy,z+dz r=r*0.75,r,0.004 sides=5 straight color=c
+end
+def rocky x=0 y=0 z=0 s=0.3 t=0.25 w=0.3 a=0 c=rock
+  ball at=x,y,z size=s,t,w sides=6 turn=a,a*0.7,a*1.7 color=c
+end
+def cap x=0 y=0 z=0 r=0.1 h=0.08 c=fungus c2=fungus_l
+  cyl r=r*0.35,r*0.3 height=h*1.1 base at=x,y-h*0.6,z color=c2
+  ball at=x,y+h*0.45,z size=r*2,h*1.2,r*2 color=c
+end
+def ringof n=8 r=0.15 h=0.2 y=0 k=0.03 lean=0.05 c=bone odd=0
+  for q 0..n-1
+    let g = h*(1-odd*(q%2))
+    tube r*cos(q*360/n),y,r*sin(q*360/n) (r+lean)*cos(q*360/n),y+g,(r+lean)*sin(q*360/n) r=k,0.004 sides=5 color=c
+  end
+end
+
+part hips at=0,2.05,0  scale=2.5
+  ball at=0,0.0,0 size=0.42,0.36,0.49280000000000007 color=storm
+  ring r=0.26 thick=0.06,0.1 at=0,0.05,0 color=cloud
+  hull 0.24,0.03,-0.12 0.24,0.03,0.12 0.28,-0.4,-0.1 0.28,-0.4,0.1 0.18,0.03,0 color=cloud
+part chest on hips at=0,0.1,0 
+  ball at=0.03,0.16,0 size=0.45080000000000003,0.52,0.56 color=storm
+  ball at=0.0,0.37,0 size=0.46,0.36,0.7392000000000001 color=storm
+  paint ball at=0.2548,0.12,0 size=0.3,0.8,0.35840000000000005 color=cloud_l
+  box at=0.2505-0.006*(i-1.5)*(i-1.5),0.02+0.1*i,0 size=0.03,0.02,0.2912-0.02*abs(i-1.5) copies=4 color=bone_d
+  hull -0.16,0.52-0.17*i,0.02 -0.16,0.52-0.17*i,-0.02 -0.16,0.36-0.17*i,0.02 -0.16,0.36-0.17*i,-0.02 -0.36,0.54-0.17*i,0 copies=3 color=bolt
+  ball at=0,0.46,0.36556800000000006 size=0.42,0.34,0.4 pair color=storm_d
+  tube 0.26,0.44,0.12 0.31,0.34,0.02 0.29,0.28,0.1 0.31,0.14,0.0 0.27,0.04,0.06 r=0.02 color=bolt
+  tube 0.14,0.52,0.37632000000000004 0.2,0.42,0.41216 0.1,0.38,0.44800000000000006 0.14,0.28,0.4300800000000001 r=0.018 pair color=bolt
+  // a thundercloud for a mantle
+  ball at=-0.16,0.56,0 size=0.42,0.3,0.42 color=cloud
+  ball at=-0.2,0.56,0.24 size=0.36,0.28,0.36 pair color=cloud_l
+  ball at=-0.3,0.42,0.12 size=0.34,0.32,0.36 pair color=cloud
+  tube -0.34,0.36,0.1 -0.46,0.14,0.16 -0.38,0.08,0.1 -0.5,-0.2,0.14 r=0.03,0.025,0.02,0.004 pair color=bolt
+part head on chest at=0.109,0.62,0 scale=1.1
+  tube -0.05-0.049,-0.08-0.14,0 -0.02-0.014000000000000002,-0.05600000000000001,0 0.02,0.08,0 r=0.164,0.132,0.115 color=storm
+  ball at=0.03,0.13,0 size=0.29,0.25,0.26 color=storm
+  tube 0.08,0.1,0 0.325,0.075,0 0.42500000000000004,0.07,0 r=0.11,0.085x0.07,0.07x0.05 color=storm
+  tube 0.06,0.03,0 0.35000000000000003,0.01,0 r=0.085x0.05,0.06x0.035 color=cloud_l
+  tube 0.05,0.2,0.085 0.14,0.2,0.09 0.2,0.15,0.05 r=0.035,0.035,0.012 pair color=storm_d
+  ball at=0.135,0.155,0.1 size=0.075,0.055,0.05 pair color=bolt
+  ball at=0.44999999999999996,0.1,0.035 size=0.05,0.04,0.035 pair color=storm_d
+  tube 0.375-0.07*i,0.045,0.062+0.01*i 0.375-0.07*i,-0.01,0.066+0.01*i r=0.016,0.003 sides=4 copies=3 pair color=bone
+  hull 0.06,0.24,0 -0.1,0.2,0.015 -0.1,0.2,-0.015 -0.12,0.4,0 -0.2,0.1,0 color=bolt
+  // a crest of fins like a storm sail, sweeping back
+  hull 0.1,0.22,0.01 0.1,0.22,-0.01 -0.12,0.2,0.012 -0.12,0.2,-0.012 -0.1,0.5,0 -0.34,0.62,0 -0.16,0.2,0 color=storm_l
+  tube 0.08,0.22,0 -0.1,0.5,0 -0.36,0.64,0 r=0.035,0.03,0.004 color=bolt
+  hull -0.02,0.16,0.12 -0.08,0.06,0.12 -0.3,0.3,0.32 -0.34,0.1,0.34 -0.16,0.18,0.16 pair color=storm_l
+  use spike x=0.36 y=0.12 dx=0.1 dy=0.16 r=0.04 c=bolt
+part arm on chest at=0,0.4,0.3584 pair 
+  ball at=0,0,0.01 size=0.25,0.26,0.24 color=storm
+  tube 0,0,0.02 0.0,-0.3,0.05 r=0.1,0.082 color=storm
+part elbow on arm at=0,-0.3,0.05 
+  tube 0,0.01,0 0.01,-0.12,0 0.03,-0.28,0 r=0.08,0.1,0.075 color=storm
+  hull -0.06,0.02,0.02 -0.06,0.02,-0.02 -0.06,-0.16,0 -0.2,0.06,0 color=bolt
+part hand on elbow at=0.03,-0.28,0 
+  ball at=0.0,-0.06,0 size=0.17,0.16,0.14 color=storm_d
+  tube 0.06-0.055*i,-0.1,0.01 0.075-0.055*i,-0.17,0 0.06-0.055*i,-0.225,-0.03 r=0.033,0.03,0.004 copies=3 color=bone
+  tube 0.05,-0.03,-0.04 0.11,-0.09,-0.06 r=0.034,0.008 color=bone
+part leg on hips at=0,-0.03,0.1792 pair 
+  tube 0,0.03,0 0.05,-0.14,0.02 0.09,-0.32,0.02 r=0.155,0.145,0.1 color=storm
+part knee on leg at=0.09,-0.32,0.02 
+  tube 0,0.01,0 -0.05,-0.13,0 -0.13,-0.3,0 r=0.1,0.09,0.068 color=storm_d
+part foot on knee at=-0.13,-0.3,0 
+  tube 0,0,0 0.08,-0.1,0 r=0.068,0.08 color=storm_d
+  tube 0.05,-0.12,0 0.24,-0.13,0.085*(i-1) r=0.065,0.045 copies=3 color=storm
+  tube 0.24,-0.125,0.085*(i-1) 0.34,-0.15,0.1*(i-1) r=0.038,0.004 copies=3 color=bone
+part tail on hips at=-0.14,0,0 
+  tube 0.1,0.02,0 -0.243,-0.1,0 -0.54,-0.3,0 r=0.17,0.13,0.095 color=storm
+  hull -0.081,0.1,0.015 -0.081,0.1,-0.015 -0.324,-0.03,0 -0.36450000000000005,0.16,0 color=bolt
+part tail2 on tail at=-0.54,-0.3,0 
+  tube 0.02,0.01,0 -0.27,-0.13,0 -0.6075,-0.16,0 -0.972,-0.06,0 r=0.095,0.07,0.045,0.006 color=storm
+  hull -0.027000000000000003,0.07,0.015 -0.027000000000000003,0.07,-0.015 -0.21600000000000003,-0.03,0 -0.29700000000000004,0.13,0 color=bolt
+part wing on chest at=-0.16,0.4,0.14 pair turn=0,-24,0
+  plate 0.0,0 0.28,0.875 -0.735,0.9800000000000001 -0.525,0.525 -0.735,0.07 plane=top thick=0.04900000000000001 color=storm_l
+  tube 0,0,0 0.17500000000000002,0.0525,0.385 0.28,0,0.875 r=0.09625,0.07875,0.07 color=storm_d
+  tube 0.0,0,0.035 -0.7000000000000001,0,0.08750000000000001 r=0.0525,0.0175 color=storm_d
+  tube 0.2,0.03,0.3 -0.1,0.03,0.5 0.0,0.03,0.62 -0.5,0.03,0.9 r=0.024,0.02,0.02,0.006 color=bolt
+part wingtip on wing at=0.28,0,0.875 
+  plate 0,0 0.07,0.875 -0.24500000000000002,1.7149999999999999 -0.47250000000000003,1.085 -0.9800000000000001,1.05 -0.805,0.56 -1.015,0.105 plane=top thick=0.042 color=storm_l
+  tube 0,0,0 0.08750000000000001,0.035,0.875 -0.24500000000000002,0,1.75 r=0.07350000000000001,0.056,0.014 color=storm_d
+  tube 0,0,0 -0.385,0.035,0.63 -0.9974999999999999,0,1.0675 r=0.059500000000000004,0.0455,0.014 color=storm_d
+  tube 0,0,0 -0.49000000000000005,0.0175,0.105 -1.0325,0,0.105 r=0.059500000000000004,0.042,0.014 color=storm_d
+  tube 0,0,0 0.28,0.12250000000000001,0.035 r=0.059500000000000004,0.004 sides=5 color=bolt
+part weapon on hand_r at=0.01,-0.075,0 
+  tube -0.7,0,0 0.92,0,0 r=0.034 color=storm_d
+  ring r=0.04 thick=0.022 at=-0.5499999999999999+0.32*i,0,0 aim=1,0,0 copies=4 color=cloud_l
+  tube 0.9,0,0 1.08,0.05,0.2 1.36,0,0.14 1.62,0.0,0.18 r=0.045,0.045,0.035,0.004 pair color=storm_l
+  tube 0.9,0,0 1.75,0,0 r=0.05,0.004 color=bolt
+  ball at=0.92,0,0 size=0.16 color=bolt

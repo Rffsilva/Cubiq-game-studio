@@ -1,0 +1,48 @@
+
+[[parts]]
+name = "hips"
+model = "spirit_totem--hips"
+pivot = [0.0, 0.0, 0.0]
+offset = [0.0, 1.234375, 0.0]
+
+[[parts]]
+name = "flame"
+model = "spirit_totem--flame"
+parent = "hips"
+pivot = [0.0, 2.309999942779541, 0.0]
+offset = [-0.0078125, 0.18218755722045898, 0.0]
+
+[clips.cast_s]
+length = 0.4167
+looping = false
+events = [{t = 0.067, name = "hit"}]
+[clips.cast_s.tracks]
+flame=[{t=0,pos=[0,-0.044,0],ease="linear"},{t=0.017,pos=[0,0.001,0],ease="linear"},{t=0.05,pos=[0,0.148,0],ease="linear"},{t=0.083,pos=[0,0.24,0],ease="linear"},{t=0.15,pos=[0,0.207,0],ease="linear"},{t=0.35,pos=[0,0.023,0],ease="linear"},{t=0.417,ease="linear"}]
+hips=[{t=0,rot=[0,0,2.8],ease="linear"},{t=0.083,rot=[0,0,-6],ease="linear"},{t=0.417,ease="linear"}]
+
+[clips.cast_w]
+length = 0.4833
+looping = false
+[clips.cast_w.tracks]
+flame=[{t=0,ease="linear"},{t=0.1,pos=[0,-0.076,0],ease="linear"},{t=0.2,pos=[0,-0.116,0],ease="linear"},{t=0.3,pos=[0,-0.13,0],ease="linear"},{t=0.433,pos=[0,-0.126,0],ease="linear"},{t=0.467,pos=[0,-0.088,0],ease="linear"},{t=0.483,pos=[0,-0.044,0],ease="linear"}]
+hips=[{t=0,ease="linear"},{t=0.167,rot=[0,0,4.8],ease="linear"},{t=0.4,rot=[0,0,6],ease="linear"},{t=0.483,rot=[0,0,2.8],ease="linear"}]
+
+[clips.hurt]
+length = 0.3
+looping = false
+[clips.hurt.tracks]
+hips=[{t=0,ease="linear"},{t=0.033,rot=[0,0,6.4],pos=[0,0.02,0],ease="linear"},{t=0.067,rot=[0,0,6.8],pos=[0,0.022,0],ease="linear"},{t=0.133,rot=[0,0,-3],pos=[0,0.002,0],ease="linear"},{t=0.3,ease="linear"}]
+
+[clips.idle]
+length = 0.8
+looping = true
+events = [{t = 0.0, name = "b1_03a630ca9c28"}]
+[clips.idle.tracks]
+flame=[{t=0,rot=[5.7,0,0],ease="linear"},{t=0.033,rot=[6,-7.8,-3.5],pos=[0,0.026,0],ease="linear"},{t=0.067,rot=[5.9,-15,-6.1],pos=[0,0.026,0],ease="linear"},{t=0.133,rot=[4.5,-26,-6.1],pos=[0,-0.026,0],ease="linear"},{t=0.167,rot=[3.3,-29,-3.5],pos=[0,-0.026,0],ease="linear"},{t=0.233,rot=[0.3,-29,3.5],pos=[0,0.026,0],ease="linear"},{t=0.267,rot=[-1.2,-26,6.1],pos=[0,0.026,0],ease="linear"},{t=0.333,rot=[-4,-15,6.1],pos=[0,-0.026,0],ease="linear"},{t=0.367,rot=[-5,-7.8,3.5],pos=[0,-0.026,0],ease="linear"},{t=0.433,rot=[-6,7.8,-3.5],pos=[0,0.026,0],ease="linear"},{t=0.467,rot=[-5.9,15,-6.1],pos=[0,0.026,0],ease="linear"},{t=0.533,rot=[-4.5,26,-6.1],pos=[0,-0.026,0],ease="linear"},{t=0.567,rot=[-3.3,29,-3.5],pos=[0,-0.026,0],ease="linear"},{t=0.633,rot=[-0.3,29,3.5],pos=[0,0.026,0],ease="linear"},{t=0.667,rot=[1.2,26,6.1],pos=[0,0.026,0],ease="linear"},{t=0.733,rot=[4,15,6.1],pos=[0,-0.026,0],ease="linear"},{t=0.767,rot=[5,7.8,3.5],pos=[0,-0.026,0],ease="linear"}]
+
+[clips.ko]
+length = 0.8
+looping = false
+[clips.ko.tracks]
+flame=[{t=0,ease="linear"},{t=0.033,pos=[0,0.058,0],ease="linear"},{t=0.067,pos=[0,0.091,0],ease="linear"},{t=0.133,pos=[0,0.11,0],ease="linear"},{t=0.2,pos=[0,0.094,0],ease="linear"},{t=0.267,pos=[0,0.021,0],ease="linear"},{t=0.333,pos=[0,-0.109,0],ease="linear"},{t=0.367,pos=[0,-0.196,0],ease="linear"},{t=0.433,pos=[0,-0.413,0],ease="linear"},{t=0.5,pos=[0,-0.689,0],ease="linear"},{t=0.533,pos=[0,-0.848,0],ease="linear"},{t=0.6,pos=[0,-1.21,0],ease="linear"},{t=0.633,pos=[0,-1.218,0],ease="linear"},{t=0.733,pos=[0,-1.292,0],ease="linear"},{t=0.8,pos=[0,-1.32,0],ease="linear"}]
+hips=[{t=0,ease="linear"},{t=0.8,rot=[6,0,0],ease="linear"}]

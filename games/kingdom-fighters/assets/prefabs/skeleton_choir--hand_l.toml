@@ -1,0 +1,30 @@
+format = 1
+model = "6c78b65064221f5269d3f58be750a1d5"
+size = [
+    3,
+    3,
+    3,
+]
+solid = 14
+description = "part of the model skeleton_choir"
+source = "part of assets/clay/skeleton_choir.clay"
+created = "2026-12-23T18:05:10Z"
+materials = [
+    [
+    516,
+    9,
+],
+    [
+    523,
+    5,
+],
+]
+
+[fine]
+model = "b28aa73b257da8224bd0e4884e223036"
+size = [
+    10,
+    11,
+    9,
+]
+detail = 4

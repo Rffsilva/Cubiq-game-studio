@@ -1,0 +1,34 @@
+format = 1
+model = "ec36983c3c6d9e40573e6b6fbc34794d"
+size = [
+    7,
+    12,
+    6,
+]
+solid = 247
+description = "part of the model troll_old_knobb"
+source = "part of assets/clay/troll_old_knobb.clay"
+created = "2026-12-23T18:09:24Z"
+materials = [
+    [
+    635,
+    148,
+],
+    [
+    655,
+    79,
+],
+    [
+    633,
+    20,
+],
+]
+
+[fine]
+model = "ebe5ff55915a1a0be56644748e08d459"
+size = [
+    25,
+    48,
+    24,
+]
+detail = 4
