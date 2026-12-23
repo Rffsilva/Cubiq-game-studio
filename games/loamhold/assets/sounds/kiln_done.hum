@@ -1,0 +1,23 @@
+meant hot metal set down, soft clink len=0.2-0.9
+gain 3.0
+voice v130
+  noise 1 color=pink lp=2232 hp=600
+  amp 0.004 0.133 0 0.067
+  level 0.0
+voice v131
+  osc tri fixed=430
+  osc sine fixed=1165 level=0.45
+  osc pink level=0.5 lp=2600
+  pitch from=2 time=0.06
+  amp 0.002 0.12 0 0.05
+  level -2.0
+voice v132
+  osc sine fm=3.5:2.2 fmdecay=0.150
+  osc sine oct=1 level=0.18
+  amp 0.002 0.5 0 0.250
+  reverb 0.2 0.6
+  level -4.0
+at 0.000 v130 x 0.133 1
+at 0.000 v131 x 0.120
+at 0.030 v132 E6 0.50 0.7
+at 0.140 v132 B5 0.50 0.6

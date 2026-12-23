@@ -231,6 +231,54 @@ align = "left"
 max = "100"
 
 [[elements]]
+id = "ka7"
+kind = "text"
+anchor = "center"
+offset = [-75.0, 157.0]
+size = [240.0, 30.0]
+text = "1 to 5"
+font = 24.0
+color = "#E2B878"
+align = "left"
+max = "100"
+
+[[elements]]
+id = "kb7"
+kind = "text"
+anchor = "center"
+offset = [300.0, 157.0]
+size = [500.0, 30.0]
+text = "Skills, while you hold a class weapon"
+font = 24.0
+color = "#FFFFFF"
+align = "left"
+max = "100"
+
+[[elements]]
+id = "ka8"
+kind = "text"
+anchor = "center"
+offset = [-75.0, 199.0]
+size = [240.0, 30.0]
+text = "Shift+click"
+font = 24.0
+color = "#E2B878"
+align = "left"
+max = "100"
+
+[[elements]]
+id = "kb8"
+kind = "text"
+anchor = "center"
+offset = [300.0, 199.0]
+size = [500.0, 30.0]
+text = "In a chest or the bag: move a whole stack"
+font = 24.0
+color = "#FFFFFF"
+align = "left"
+max = "100"
+
+[[elements]]
 id = "note"
 kind = "text"
 anchor = "center"

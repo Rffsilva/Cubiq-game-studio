@@ -1,17 +1,29 @@
 model gloomling "a creeping cap of gloom with a lantern eye"
 style painted round=0
-color cap #4a3a68 to=#2c2242 along=down rough=0.9
-color rim #7a62b0
-color flesh #a99cc4 rough=0.8
-color eye #ffd45a glow=0.9
-color pupil #1a1024
-color spot #8f7ad0 glow=0.3
+color cap #55427a to=#2e2447 along=down rough=0.8
+color rim #6d56a0 rough=0.9
+color gill #8f7fb4 to=#5a4a80 along=back rough=0.9
+color flesh #a596bd to=#6a5a88 along=down rough=0.85
+color hang #7d6aa8 rough=1 surface=fur size=0.05 depth=0.003
+color lid #4a3a68 rough=0.9
+color eye #ffcf4a glow=0.8
+color pupil #140c1e rough=0.2 surface=leather size=0.03 depth=0.0005
+color glint #fff6dc rough=0.2 surface=leather size=0.03 depth=0.0005
+color spot #7d68d8 glow=0.3
 part body at=0,0.02,0
-  lathe 0,0 0.24,0.0 0.3,0.12 0.24,0.4 0,0.42 smooth color=flesh
-  lathe 0,0.72 0.2,0.66 0.4,0.48 0.47,0.32 0.4,0.32 0,0.38 smooth color=cap
-  ring r=0.44 thick=0.05 at=0,0.33,0 color=rim
-  ball at=0.26*cos(i*72+20),0.6,0.26*sin(i*72+20) size=0.13,0.08,0.13 copies=5 color=spot
-  tube 0.22*cos(i*60),0.06,0.22*sin(i*60) 0.36*cos(i*60),0.0,0.36*sin(i*60) r=0.06,0.02 copies=6 color=flesh
+  lathe 0,0 0.2,0.0 0.25,0.08 0.2,0.24 0.23,0.42 0,0.44 smooth color=flesh
+  lathe 0,0.71 0.12,0.7 0.26,0.62 0.38,0.5 0.455,0.36 0.44,0.315 0.36,0.35 0,0.42 smooth color=cap
+  ball at=-0.06,0.62,0.03 size=0.36,0.2,0.34 blend=0.05 color=cap
+  tube 0.2*cos(i*15),0.375,0.2*sin(i*15) 0.4*cos(i*15),0.335,0.4*sin(i*15) r=0.012x0.035 copies=24 color=gill
+  ring r=0.44 thick=0.04 at=0,0.335,0 color=rim
+  ball at=0.31*cos(i*67+25),0.565-0.03*(i%2),0.31*sin(i*67+25) size=0.12+0.05*(i%2),0.07,0.12+0.05*(i%2) copies=5 color=spot
+  ball at=-0.08,0.715,0.04 size=0.16,0.05,0.16 color=spot
+  tube 0.42*cos(i*24+48),0.33,0.42*sin(i*24+48) 0.435*cos(i*24+48),0.26,0.435*sin(i*24+48) 0.42*cos(i*24+48),0.17-0.07*rnd(i),0.42*sin(i*24+48) r=0.032,0.03,0.008 copies=12 color=hang
+  tube 0.17*cos(i*51+26),0.08,0.17*sin(i*51+26) 0.3*cos(i*51+26),0.07,0.3*sin(i*51+26) 0.38*cos(i*51+26),0.0,0.38*sin(i*51+26) r=0.065,0.05,0.022 copies=7 color=flesh
+  tube 0.1,0.3,0.2 0.2,0.24,0.3 0.32,0.12,0.24 r=0.045,0.036,0.03 pair color=flesh
 part eye on body at=0.24,0.22,0
-  ball at=0,0,0 size=0.16,0.2,0.2 color=eye
-  ball at=0.075,0,0 size=0.04,0.14,0.05 color=pupil
+  ball at=-0.02,0,0 size=0.17,0.25,0.27 color=lid
+  ball at=0.02,0,0 size=0.17,0.2,0.215 color=eye
+  ball at=0.095,-0.005,0 size=0.04,0.14,0.06 color=pupil
+  ball at=0.112,0.04,0.02 size=0.022,0.034,0.03 color=glint
+  tube 0.03,0.075,-0.12 0.085,0.105,0 0.03,0.075,0.12 r=0.034 color=lid

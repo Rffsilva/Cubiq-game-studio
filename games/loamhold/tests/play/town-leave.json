@@ -1,0 +1,277 @@
+{
+  "description": "Esc chooses nobody first and leaves next, the table opens again, E leaves at once",
+  "world": "main",
+  "bots": [
+    "ana"
+  ],
+  "steps": [
+    {
+      "ticks": 150,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 4,
+      "inputs": [
+        {
+          "act": "key9",
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 8,
+      "inputs": [
+        {
+          "act": "secondary",
+          "aim_at": [
+            40,
+            4.5,
+            25
+          ],
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 500,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "cheat": {
+            "teleport": [
+              43,
+              4.1,
+              25.5
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 20,
+      "inputs": [
+        {
+          "act": "interact",
+          "aim_at": [
+            40.5,
+            4.8,
+            25.5
+          ],
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "click": "t_ok",
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 5,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "press",
+            "screen": [
+              0.526,
+              0.368
+            ],
+            "at": [
+              36.165,
+              4.0,
+              25.262
+            ],
+            "button": "left",
+            "start": [
+              0.526,
+              0.368
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "release",
+            "screen": [
+              0.526,
+              0.368
+            ],
+            "at": [
+              36.165,
+              4.0,
+              25.262
+            ],
+            "button": "left",
+            "start": [
+              0.526,
+              0.368
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 3,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "move",
+            "screen": [
+              0.526,
+              0.368
+            ],
+            "at": [
+              36.165,
+              4.0,
+              25.262
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "controls": {
+            "town_slot1": true
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 2,
+      "inputs": [
+        {
+          "controls": {
+            "town_slot1": false
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "controls": {
+            "town_cancel": true
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 2,
+      "inputs": [
+        {
+          "controls": {
+            "town_cancel": false
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "controls": {
+            "town_cancel": true
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 20,
+      "inputs": [
+        {
+          "controls": {
+            "town_cancel": false
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 20,
+      "inputs": [
+        {
+          "act": "interact",
+          "aim_at": [
+            40.5,
+            4.8,
+            25.5
+          ],
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 20,
+      "inputs": [
+        {
+          "act": "interact",
+          "bot": "ana"
+        }
+      ]
+    }
+  ],
+  "expect": [
+    {
+      "expect": "no_errors"
+    },
+    {
+      "expect": "near",
+      "bot": "ana",
+      "at": [
+        43,
+        4,
+        25.5
+      ],
+      "within": 0.5
+    },
+    {
+      "expect": "on_ground",
+      "bot": "ana"
+    },
+    {
+      "expect": "event",
+      "event": "track",
+      "trigger": "ran_town"
+    }
+  ]
+}

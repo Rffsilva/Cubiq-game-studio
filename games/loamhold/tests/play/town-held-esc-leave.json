@@ -1,0 +1,247 @@
+{
+  "description": "Esc held while leaving the view from above does not open the menu: the next key opens the bag",
+  "world": "main",
+  "bots": [
+    "ana"
+  ],
+  "steps": [
+    {
+      "ticks": 150,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 4,
+      "inputs": [
+        {
+          "act": "key9",
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 8,
+      "inputs": [
+        {
+          "act": "secondary",
+          "aim_at": [
+            40,
+            4.5,
+            25
+          ],
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 500,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "cheat": {
+            "teleport": [
+              43,
+              4.1,
+              25.5
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 20,
+      "inputs": [
+        {
+          "act": "interact",
+          "aim_at": [
+            40.5,
+            4.8,
+            25.5
+          ],
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "click": "t_ok",
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 5,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "act": "key1",
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "act": "key2",
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "act": "key0",
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 11,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 4,
+      "inputs": [
+        {
+          "act": "menu",
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 4,
+      "inputs": [
+        {
+          "act": "menu",
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 4,
+      "inputs": [
+        {
+          "act": "menu",
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 4,
+      "inputs": [
+        {
+          "act": "menu",
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 4,
+      "inputs": [
+        {
+          "act": "menu",
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 4,
+      "inputs": [
+        {
+          "act": "menu",
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 4,
+      "inputs": [
+        {
+          "act": "menu",
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 4,
+      "inputs": [
+        {
+          "act": "menu",
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 4,
+      "inputs": [
+        {
+          "act": "menu",
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 30,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 5,
+      "inputs": [
+        {
+          "act": "inventory",
+          "bot": "ana"
+        }
+      ]
+    }
+  ],
+  "expect": [
+    {
+      "expect": "no_errors"
+    },
+    {
+      "expect": "near",
+      "bot": "ana",
+      "at": [
+        43,
+        4,
+        25.5
+      ],
+      "within": 1
+    },
+    {
+      "expect": "event",
+      "event": "track",
+      "trigger": "opened_bag"
+    }
+  ]
+}

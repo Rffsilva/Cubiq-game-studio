@@ -362,7 +362,7 @@ local function bite(z, p)
             return
         end
         if (e.pos.x - z.x) ^ 2 + (e.pos.z - z.z) ^ 2 < ((z.k.reach or 1.7) + 0.5) ^ 2 and math.abs(e.pos.y - z.y) < 2.2 then
-            game.sound(if z.kind == "brute" then "impact" else "zombie_bite", e.pos, 0.22)
+            game.sound(if z.kind == "brute" then "impact" else "zombie_bite", e.pos, 0.35)
             game.damage(p, z.k.damage, z.id)
         end
     end)
@@ -388,7 +388,7 @@ local function bash(z, x, y, zz)
                 -- something a player built
                 local at = ((y + up) * S + zz) * S + x
                 local harm = (c.hurt[at] or 0) + z.k.wreck
-                game.sound("dig", pos, 0.2, "bark")
+                game.sound("dig", pos, 0.35, "bark")
                 if harm >= c.hp[OTHER] then
                     c.hurt[at] = nil
                     host.break_other(c.ox + x, c.oy + y + up, c.oz + zz)
@@ -430,6 +430,7 @@ game.on("projectile_hit", function(hit)
     if harm then
         spat[hit.id] = nil
         local e = hit.target and game.entity(hit.target)
+        game.sound("slime_squish", hit.pos, 0.25)
         if e and e.is_player then
             game.damage(hit.target, harm, hit.owner)
         end

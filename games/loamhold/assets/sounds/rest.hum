@@ -1,0 +1,19 @@
+meant falling asleep, calm and soft len=0.8-3.5
+gain -3.4
+voice v133
+  osc tri
+  osc sine oct=1 level=0.35
+  filter lp cut=3000 env=1 a=0.14 d=0.8
+  amp 0.14 0.480 0.5 0.480
+  reverb 0.3 0.7
+  level 0.0
+voice v134
+  osc pink
+  filter bp cut=700 res=0.1 env=0.4 a=0.750 d=0.750
+  amp 0.750 0.750 0 0.08
+  level -12.0
+at 0.000 v133 B4 0.80 0.8
+at 0.360 v133 G5 0.80 0.7
+at 0.720 v133 E5 0.80 0.7
+at 1.100 v133 B4 0.80 0.6
+at 0.000 v134 x 1.500

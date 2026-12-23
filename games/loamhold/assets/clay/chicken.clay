@@ -1,30 +1,42 @@
 model chicken "a speckled loam hen with a fan tail"
 style painted round=0
-color hide #8a5a36 rough=0.95
-color pale #d9b98a rough=0.95
-color dark #3f2a1e rough=0.95
-color comb #c8452f
-color beak #d9a441
-color legs #b98a3a
-color pupil #15100e
+color coat #8f5c36 to=#a9774a along=down rough=0.95 surface=fur size=0.05 depth=0.005
+color pale #dcc094 rough=0.95 surface=fur size=0.05 depth=0.005
+color gold #c98d45 rough=0.95 surface=cloth size=0.09 depth=0.002
+color dark #3f2a1e rough=0.95 surface=leather size=0.05 depth=0.001
+color comb #c93f2e rough=0.6
+color beak #dba347 rough=0.5
+color legs #c0903c rough=0.7
+color pupil #15100e rough=0.2
+color glint #ffffff
 part body at=0,0.3,0
-  ball at=0,0,0 size=0.42,0.32,0.3 color=hide
-  ball at=0.1,-0.03,0 size=0.26,0.26,0.25 color=pale
-  paint ball at=0.02+0.15*cos(i*47),0.02+0.09*sin(i*77),0.13 size=0.045 copies=8 pair color=dark
-  plate -0.12,0.02 -0.2,0.26 -0.3,0.3 -0.36,0.22 -0.36,0.1 -0.28,0 plane=side thick=0.05 color=dark
-  plate -0.12,0.02 -0.24,0.2 -0.3,0.2 -0.3,0.08 plane=side thick=0.09 color=hide
+  tube -0.17,0.05,0 -0.04,0,0 0.09,0,0 0.16,0.06,0 r=0.08x0.09,0.15x0.15,0.145x0.15,0.09x0.1 color=coat
+  ball at=0.1,-0.04,0 size=0.24,0.22,0.24 color=pale blend=0.03
+  ball at=-0.12,-0.07,0 size=0.2,0.16,0.2 color=pale blend=0.03
+  plate 0,0.03 0.05,0 0,-0.035 -0.05,0 plane=side thick=0.02 at=0.13-0.075*(i%4),0.1-0.05*floor(i/4),0.1+0.013*floor(i/4) turn=0,-20,0 copies=8 pair color=gold
+  tube -0.13,0.05,0 -0.21,0.13+0.0,0 r=0.075,0.05 color=coat
+  tube -0.15,0.06,-0.012+0.024*(i%2) -0.2-0.022*i,0.24-0.014*i,-0.025+0.05*(i%2) -0.25-0.03*i,0.335-0.036*i,-0.03+0.06*(i%2) -0.3-0.022*i,0.32-0.046*i,-0.03+0.06*(i%2) r=0.03x0.03,0.02x0.038,0.018x0.036,0.006 copies=6 color=dark
+  tube -0.14,0.07,-0.04+0.08*(i%2) -0.2-0.02*i,0.18-0.014*i,-0.05+0.1*(i%2) -0.26-0.022*i,0.2-0.028*i,-0.05+0.1*(i%2) r=0.035,0.03,0.008 copies=5 color=gold
+  tube 0.02,-0.1,0.075 0.02,-0.17,0.075 r=0.06,0.035 pair color=pale
 part head on body at=0.13,0.1,0
-  tube -0.02,-0.04,0 0.05,0.13,0 r=0.085,0.06 color=pale
-  ball at=0.06,0.16,0 size=0.15,0.14,0.13 color=hide
-  cyl 0.11,0.15,0 0.2,0.135,0 r=0.032,0.005 color=beak
-  tube 0.09,0.22,0 0.03,0.27,0 -0.05,0.22,0 r=0.02,0.03,0.012 color=comb
-  ball at=0.115,0.09,0.02 size=0.04,0.07,0.03 pair color=comb
-  ball at=0.105,0.18,0.055 size=0.028 pair color=pupil
+  tube -0.03,-0.06,0 0.02,0.05,0 0.06,0.15,0 r=0.1,0.072,0.055 color=gold
+  tube 0.05*cos(i*36)+0.01,0.08,0.055*sin(i*36) 0.095*cos(i*36)-0.02,-0.02,0.1*sin(i*36) 0.105*cos(i*36)-0.03,-0.09-0.03*rnd(i),0.11*sin(i*36) r=0.024,0.024,0.006 copies=10 color=gold
+  ball at=0.065,0.165,0 size=0.13,0.125,0.115 color=coat
+  hull 0.115,0.175,0.022 0.115,0.175,-0.022 0.115,0.14,0.024 0.115,0.14,-0.024 0.2,0.143,0 color=beak
+  ball at=0.1+(-0.04)*i,0.235+0.012*(i%2),0 size=0.04,0.065-0.006*i,0.026 copies=4 color=comb
+  tube 0.08,0.215,0 -0.02,0.21,0 r=0.02,0.016 color=comb
+  ball at=0.12,0.1,0.02 size=0.035,0.07,0.024 pair color=comb
+  ball at=0.095,0.165,0.05 size=0.045,0.05,0.022 pair color=comb
+  ball at=0.105,0.18,0.056 size=0.026 pair color=pupil
+  ball at=0.112,0.187,0.066 size=0.01 pair color=glint
 part wing on body at=0.05,0.05,0.13 pair
-  ball at=-0.08,-0.05,0.01 size=0.26,0.18,0.06 color=dark
-  ball at=-0.05,-0.04,0.025 size=0.18,0.11,0.05 color=hide
+  ball at=-0.04,-0.02,0.015 size=0.2,0.16,0.065 color=coat
+  tube -0.05-0.012*i,0.03-0.027*i,0.03 -0.14-0.01*i,0.01-0.03*i,0.035 -0.22+0.012*i,-0.03-0.026*i,0.022 r=0.022x0.012,0.022x0.012,0.006 wide=up copies=4 color=dark
+  plate 0,0.025 0.04,0 0,-0.03 -0.04,0 plane=side thick=0.02 at=0.02-0.05*(i%3),0.02-0.045*floor(i/3),0.045 copies=6 color=gold
 part leg on body at=0,-0.1,0.07 pair
-  cyl 0,0.02,0 0,-0.18,0 r=0.022 color=legs
-  tube -0.05,-0.19,0 0.08,-0.19,0 r=0.016 color=legs
-  tube 0,-0.19,0 0.06,-0.19,0.04 r=0.014 color=legs
-  tube 0,-0.19,0 0.06,-0.19,-0.04 r=0.014 color=legs
+  tube 0,0.02,0 0,-0.06,0 r=0.045,0.024 color=pale
+  tube 0,-0.04,0 -0.01,-0.1,0 0,-0.185,0 r=0.021,0.019,0.02 color=legs
+  tube 0,-0.187,0 0.05,-0.18,0.0 0.095,-0.19,0 r=0.017,0.015,0.009 color=legs
+  tube 0,-0.187,0 0.045,-0.18,0.03 0.075,-0.19,0.05 r=0.016,0.014,0.008 color=legs
+  tube 0,-0.187,0 0.045,-0.18,-0.03 0.075,-0.19,-0.05 r=0.016,0.014,0.008 color=legs
+  tube 0,-0.187,0 -0.05,-0.19,0 r=0.015,0.008 color=legs

@@ -1,0 +1,14 @@
+meant spore creature wheezes len=0.3-1.4 noise=0.5-1
+gain 10.8
+voice v340
+  osc pink
+  filter bp cut=953 res=0.25 env=1.0 a=0.225 d=0.225
+  amp 0.225 0.225 0 0.08
+  level 0.0
+voice v341
+  osc pink
+  filter bp cut=1620 res=0.25 env=-0.8 a=0.165 d=0.385
+  amp 0.165 0.385 0 0.08
+  level 0.0
+at 0.000 v340 x 0.457
+at 0.459 v341 x 0.598

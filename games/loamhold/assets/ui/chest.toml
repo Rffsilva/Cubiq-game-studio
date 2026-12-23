@@ -37,10 +37,11 @@ max = "100"
 id = "title"
 kind = "text"
 anchor = "center"
-offset = [-200.0, -284.0]
+offset = [-186.0, -284.0]
 size = [220.0, 32.0]
 text = "Chest"
 font = 26.0
+align = "left"
 color = "#F0DDB8"
 max = "100"
 
@@ -399,10 +400,11 @@ click = true
 id = "t2"
 kind = "text"
 anchor = "center"
-offset = [-200.0, 6.0]
+offset = [-186.0, 6.0]
 size = [220.0, 32.0]
 text = "You carry"
 font = 22.0
+align = "left"
 color = "#F0DDB8"
 max = "100"
 

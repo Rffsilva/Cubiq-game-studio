@@ -95,6 +95,7 @@ local function think(w, now)
                 game.sound("bow_shot", e.pos, 0.2)
             else
                 game.damage(prey.id, 6, w.id)
+                game.sound("tool_hit", prey.pos, 0.3)
                 game.effect("hit", { x = prey.pos.x, y = prey.pos.y + 1, z = prey.pos.z })
             end
         end

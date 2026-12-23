@@ -40,7 +40,7 @@ local function think(self)
                 game.shoot({ from = from, dir = { x = dx, y = prey.pos.y + 0.8 - from.y, z = dz }, speed = 22, owner = self.id, damage = 0, radius = 0.35, model = self.shot, effect = self.fx, sound = "" })
             end
             if game.random() < 0.3 then
-                game.sound(if self.shot then "impish" elseif e.rig == "skeleton" then "rattler_voice" else "wolf_growl", e.pos, 0.12)
+                game.sound(if self.shot then "impish" elseif e.rig == "skeleton" then "rattler_voice" else "wolf_growl", e.pos, 0.2)
             end
             game.damage(prey.id, self.damage, owner)
         else

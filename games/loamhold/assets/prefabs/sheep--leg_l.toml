@@ -1,34 +1,46 @@
 format = 1
-model = "4b0aef89f22c47d4b7cf723774bbb94e"
+model = "13f3a14d906dc1c6d01811ad22e764e3"
 size = [
-    3,
-    7,
+    4,
+    6,
     3,
 ]
-solid = 10
+solid = 8
 description = "part of the model sheep"
 source = "part of assets/clay/sheep.clay"
-created = "2026-12-23T11:39:45Z"
+created = "2026-12-23T14:27:06Z"
 materials = [
     [
-    2484,
-    7,
-],
-    [
-    2482,
+    2646,
     2,
 ],
     [
-    2483,
+    2650,
+    2,
+],
+    [
+    2648,
+    1,
+],
+    [
+    2649,
+    1,
+],
+    [
+    2651,
+    1,
+],
+    [
+    2657,
     1,
 ],
 ]
 
 [fine]
-model = "699c4964fc0d871c313b43f16dd6b67d"
+model = "e35338a387a879d05101c129b64decbb"
 size = [
-    10,
-    26,
+    16,
+    22,
     12,
 ]
 detail = 4

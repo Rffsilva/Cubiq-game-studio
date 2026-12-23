@@ -1,0 +1,24 @@
+meant wolf growls len=0.4-1.6
+gain 9.8
+voice v347
+  osc saw
+  noise 1.0 color=pink
+  filter bp cut=972 res=0.2
+  filter hp cut=237
+  eq low=-6 mid=2 high=3
+  filter lp cut=1920
+  pitch slide=-2 vib=5/0.25
+  amp 0.08 0.560 0.6 0.200
+  drive 0.2
+  tremolo 29 0.75
+  level 0.0
+voice v348
+  osc saw
+  noise 1.0 color=pink
+  filter bp cut=1418 res=0.4
+  pitch slide=-2 vib=5/0.25
+  amp 0.08 0.480 0.45 0.160
+  tremolo 29 0.75
+  level 0.0
+at 0.000 v347 A2 0.842
+at 0.000 v348 A2 0.811

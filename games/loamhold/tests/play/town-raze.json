@@ -1,0 +1,476 @@
+{
+  "description": "From above: Delete, two seconds, Delete tears the chosen house down",
+  "world": "main",
+  "bots": [
+    "ana"
+  ],
+  "steps": [
+    {
+      "ticks": 150,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 4,
+      "inputs": [
+        {
+          "act": "key9",
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 8,
+      "inputs": [
+        {
+          "act": "secondary",
+          "aim_at": [
+            40,
+            4.5,
+            25
+          ],
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 500,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "cheat": {
+            "teleport": [
+              43,
+              4.1,
+              25.5
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 20,
+      "inputs": [
+        {
+          "act": "interact",
+          "aim_at": [
+            40.5,
+            4.8,
+            25.5
+          ],
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "click": "t_ok",
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 5,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "press",
+            "screen": [
+              0.526,
+              0.368
+            ],
+            "at": [
+              36.165,
+              4.0,
+              25.262
+            ],
+            "button": "left",
+            "start": [
+              0.526,
+              0.368
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "release",
+            "screen": [
+              0.526,
+              0.368
+            ],
+            "at": [
+              36.165,
+              4.0,
+              25.262
+            ],
+            "button": "left",
+            "start": [
+              0.526,
+              0.368
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 3,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "move",
+            "screen": [
+              0.526,
+              0.368
+            ],
+            "at": [
+              36.165,
+              4.0,
+              25.262
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "controls": {
+            "town_cancel": true
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 2,
+      "inputs": [
+        {
+          "controls": {
+            "town_cancel": false
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "controls": {
+            "town_slot1": true
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 2,
+      "inputs": [
+        {
+          "controls": {
+            "town_slot1": false
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "move",
+            "screen": [
+              0.88,
+              0.65
+            ],
+            "at": [
+              44.729,
+              4.0,
+              10.9
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "press",
+            "screen": [
+              0.88,
+              0.65
+            ],
+            "at": [
+              44.729,
+              4.0,
+              10.9
+            ],
+            "button": "left",
+            "start": [
+              0.88,
+              0.65
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "release",
+            "screen": [
+              0.88,
+              0.65
+            ],
+            "at": [
+              44.729,
+              4.0,
+              10.9
+            ],
+            "button": "left",
+            "start": [
+              0.88,
+              0.65
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 3,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "move",
+            "screen": [
+              0.88,
+              0.65
+            ],
+            "at": [
+              44.729,
+              4.0,
+              10.9
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 700,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "press",
+            "screen": [
+              0.902,
+              0.606
+            ],
+            "at": [
+              43.564,
+              4.0,
+              9.6
+            ],
+            "button": "left",
+            "start": [
+              0.902,
+              0.606
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "release",
+            "screen": [
+              0.902,
+              0.606
+            ],
+            "at": [
+              43.564,
+              4.0,
+              9.6
+            ],
+            "button": "left",
+            "start": [
+              0.902,
+              0.606
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 3,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "move",
+            "screen": [
+              0.902,
+              0.606
+            ],
+            "at": [
+              43.564,
+              4.0,
+              9.6
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "move",
+            "screen": [
+              0.5,
+              0.5
+            ],
+            "at": [
+              40.5,
+              4.0,
+              26.5
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "act": "key2",
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "act": "key3",
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "act": "key0",
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 75,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "act": "key2",
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "act": "key3",
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "act": "key0",
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 5,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    }
+  ],
+  "expect": [
+    {
+      "expect": "no_errors"
+    },
+    {
+      "expect": "hud",
+      "bot": "ana",
+      "contains": "Your town"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+meant creature dog yelps len=0.2-0.8
+gain 0.0
+voice v31
+  osc saw
+  noise 0.45 color=pink
+  filter bp cut=1305 res=0.2
+  filter hp cut=260
+  eq low=-6 mid=2 high=3
+  filter lp cut=2700
+  pitch slide=8 vib=5/0.25
+  amp 0.015 0.151 0.6 0.060
+  drive 0.2
+  level 0.0
+voice v32
+  osc saw
+  noise 0.45 color=pink
+  filter bp cut=1800 res=0.4
+  pitch slide=8 vib=5/0.25
+  amp 0.015 0.129 0.45 0.060
+  level 0.0
+voice v33
+  osc saw
+  noise 0.45 color=pink
+  filter bp cut=1232 res=0.2
+  filter hp cut=260
+  eq low=-6 mid=2 high=3
+  filter lp cut=2550
+  pitch slide=-9 vib=5/0.25
+  amp 0.02 0.163 0.6 0.060
+  drive 0.2
+  level -3.0
+voice v34
+  osc saw
+  noise 0.45 color=pink
+  filter bp cut=1700 res=0.4
+  pitch slide=-9 vib=5/0.25
+  amp 0.02 0.140 0.45 0.060
+  level -3.0
+at 0.000 v31 F4 0.215
+at 0.000 v32 F4 0.215
+at 0.200 v33 A#4 0.233
+at 0.200 v34 A#4 0.233

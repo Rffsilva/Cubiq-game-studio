@@ -1,34 +1,30 @@
 format = 1
-model = "12f8bdb1d7525a1d954c079b115002aa"
+model = "616cea275070dff6138506ff74d72de8"
 size = [
     2,
     4,
     2,
 ]
-solid = 10
+solid = 2
 description = "part of the model imp"
 source = "part of assets/clay/imp.clay"
-created = "2026-12-22T20:39:36Z"
+created = "2026-12-23T14:27:34Z"
 materials = [
     [
-    1320,
-    5,
+    2995,
+    1,
 ],
     [
-    1318,
-    3,
-],
-    [
-    1321,
-    2,
+    2996,
+    1,
 ],
 ]
 
 [fine]
-model = "4116b52b3e643d544cc96240a2b17074"
+model = "04caa80f58cdb038f5ecfa19ea8633a5"
 size = [
-    8,
-    15,
-    7,
+    6,
+    16,
+    6,
 ]
 detail = 4

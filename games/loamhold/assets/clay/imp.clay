@@ -1,48 +1,58 @@
-model imp "a small red fiend with bat wings"
-style painted round=0.012
-color main #c8402e rough=0.85
-color dark #8a2820 rough=0.85
-color acc #ffb03a rough=0.6
-color belt #3a1a1a rough=0.7
-color skin #c8402e
-color headc #c8402e
-color hand #8a2820
-color boot #5a1a18 rough=0.8
-color sleeve #c8402e rough=0.85
-color pupil #1c1614
-color wing #7d2430
-color horn #ecd9a8
-color eyes #ffe14a glow=1
+model imp "a small red fiend with bat wings and shaggy goat legs"
+style painted round=0.008
+color main #b5402f to=#8f2c24 along=down rough=0.8
+color belly #d9795a rough=0.8
+color shag #4a1f1e rough=1 surface=fur size=0.05 depth=0.003
+color belt #2d1716 rough=0.7
+color hand #7a2620 rough=0.8
+color hoof #241413 rough=0.5
+color pupil #1c1010 rough=0.4 surface=leather size=0.03 depth=0.0005
+color tooth #f3ead0 rough=0.4 surface=leather size=0.03 depth=0.0005
+color wing #7d2a30 to=#4a171f along=out rough=0.8
+color bone #3f1519 rough=0.8
+color horn #e3cf9c to=#6d5238 along=tip rough=0.5 surface=horn size=0.02 depth=0.002
+color eyes #ffd23a glow=0.8
 part hips at=0,0.4620,0 scale=0.55
-  box at=0,0.05,0 size=0.255,0.24,0.42 round=0.03 color=dark
-  box at=0,0.135,0 size=0.27,0.06,0.435 round=0.015 color=belt
-  tube -0.12,0,0 -0.3,-0.12,0 -0.42,0.05,0 -0.46,0.22,0 r=0.035,0.03,0.022,0.015 color=main
-  hull -0.46,0.2,-0.07 -0.46,0.2,0.07 -0.5,0.36,0 -0.44,0.22,0 -0.48,0.2,0.01 color=wing
+  ball at=0,0.05,0 size=0.29,0.28,0.42 color=shag
+  box at=0,0.15,0 size=0.27,0.06,0.42 round=0.015 color=belt
+  tube -0.1,0,0 -0.28,-0.14,0 -0.42,0.02,0 -0.46,0.2,0 r=0.045,0.035,0.028,0.02 color=main
+  hull -0.46,0.16,-0.1 -0.46,0.16,0.1 -0.5,0.38,0 -0.43,0.2,0 -0.49,0.2,0 color=bone
 part spine on hips at=0,0.16,0
-  box at=0,0.09,0 size=0.245,0.24,0.41 round=0.03 color=main
+  tube 0,-0.02,0 0,0.2,0 r=0.17x0.125,0.2x0.135 color=main
+  ball at=0.05,0.08,0 size=0.21,0.28,0.26 color=belly
 part chest on spine at=0,0.17,0
-  box at=0,0.13,0 size=0.27,0.3,0.45 round=0.04 color=main
-  plate 0.02,0.1 0.2,0.42 0.62,0.5 0.55,0.26 0.42,0.3 0.38,0.08 0.24,0.14 0.05,-0.08 plane=front thick=0.03 at=-0.16,0.08,0.05 pair color=wing
+  tube 0,0,0 0,0.14,0 0,0.25,0 r=0.2x0.135,0.235x0.155,0.17x0.12 color=main
+  ball at=0.075,0.14,0.09 size=0.16,0.16,0.18 pair blend=0.02 color=belly
+  tube -0.12,0.16,0.06 -0.2,0.42,0.3 -0.2,0.5,0.62 r=0.035,0.03,0.012 pair color=bone
+  tube -0.2,0.42,0.3 -0.2,0.2,0.56 -0.18,0.1,0.6 r=0.022,0.016,0.006 pair color=bone
+  tube -0.2,0.42,0.3 -0.18,0.12,0.36 -0.16,0,0.36 r=0.022,0.016,0.006 pair color=bone
+  plate 0.04,0.14 0.3,0.44 0.62,0.51 0.6,0.3 0.6,0.1 0.48,0.2 0.36,0.0 0.24,0.12 0.06,-0.06 plane=front thick=0.026 at=-0.19,0,0 pair color=wing
 part neck on chest at=0,0.25,0
-  cyl at=0,0.02,0 r=0.075 height=0.08 color=headc
+  cyl at=0,0.02,0 r=0.11 height=0.14 color=main
 part head on neck at=0,0.02,0
-  box at=0,0.15,0 size=0.31,0.31,0.31 round=0.045 color=headc
-  box at=0.0,0.15,0 size=0.38,0.36,0.42 round=0.06 color=headc
-  ball at=0.19,0.18,0.09 size=0.05,0.09,0.1 pair color=eyes
-  tube 0.19,0.06,-0.1 0.2,0.03,0 0.19,0.06,0.1 r=0.014 color=pupil
-  cyl 0,0.3,0.12 0.04,0.5,0.2 r=0.045,0.006 pair color=horn
-  hull -0.02,0.12,0.2 0.05,0.14,0.2 0,0.2,0.2 -0.06,0.26,0.42 0,0.15,0.17 pair color=headc
+  box at=0,0.16,0 size=0.34,0.32,0.4 round=0.09 color=main
+  box at=0.15,0.07,0 size=0.14,0.13,0.26 round=0.05 color=belly
+  ball at=0.225,0.115,0 size=0.05,0.05,0.09 color=hand
+  tube 0.16,0.27,0.04 0.17,0.27,0.12 0.12,0.32,0.2 r=0.035,0.035,0.012 pair color=main
+  ball at=0.165,0.205,0.1 size=0.05,0.08,0.1 pair color=eyes
+  ball at=0.192,0.2,0.09 size=0.022,0.055,0.028 pair color=pupil
+  tube 0.205,0.05,-0.1 0.225,0.03,0 0.205,0.05,0.1 r=0.016 color=pupil
+  cyl 0.215,0.052,0.03+0.035*i 0.222,0.022,0.03+0.035*i r=0.013,0.003 copies=2 pair color=tooth
+  tube 0.05,0.27,0.13 0.1,0.4,0.21 0.04,0.5,0.24 -0.03,0.54,0.2 r=0.055,0.045,0.028,0.006 pair color=horn
+  hull 0.04,0.12,0.17 0.05,0.2,0.18 -0.03,0.2,0.18 -0.03,0.12,0.18 -0.06,0.27,0.4 pair color=main
+  ball at=-0.06,0.31,0 size=0.24,0.12,0.2 color=shag
+  tube 0.14,0.0,-0.02+0.02*i 0.18,-0.07-0.02*rnd(i),-0.015+0.015*i r=0.024,0.008 copies=3 color=shag
 part arm on chest at=0,0.22,0.285 pair
-  box at=0,-0.1,0 size=0.145,0.31,0.135 round=0.03 color=sleeve
+  tube 0,0.02,0 0,-0.26,0 r=0.075,0.058 color=main
 part elbow on arm at=0,-0.25,0
-  box at=0,-0.09,0 size=0.13,0.25,0.125 round=0.025 color=sleeve
+  tube 0,0.02,0 0,-0.2,0 r=0.06,0.062 color=main
 part hand on elbow at=0,-0.202,0
-  box at=0.005,-0.055,0 size=0.13,0.13,0.12 round=0.03 color=hand
+  ball at=0.005,-0.045,0 size=0.13,0.12,0.12 color=hand
+  tube 0.03,-0.08,-0.045+0.045*i 0.05,-0.15,-0.05+0.05*i r=0.022,0.008 copies=3 color=hoof
 part leg on hips at=0,-0.01,0.105 pair
-  box at=0,-0.19,0 size=0.19,0.43,0.185 round=0.03 color=dark
+  tube 0.01,0.05,0 0.03,-0.2,0 0,-0.4,0 r=0.105x0.13,0.095x0.115,0.075 color=shag
 part knee on leg at=0,-0.394,0
-  box at=0,-0.14,0 size=0.175,0.35,0.175 round=0.025 color=dark
-  box at=0,-0.24,0 size=0.195,0.17,0.19 round=0.02 color=boot
+  tube 0,0.02,0 -0.04,-0.15,0 0,-0.3,0 r=0.08,0.07,0.055 color=shag
 part foot on knee at=0,-0.336,0
-  box at=0.04,-0.035,0 size=0.28,0.13,0.19 round=0.03 color=boot
-
+  hull -0.07,0,0.006 0.05,0.01,0.006 -0.08,-0.1,0.006 0.12,-0.1,0.006 -0.07,0,0.07 0.05,0,0.07 -0.08,-0.1,0.085 0.09,-0.1,0.085 pair color=hoof
+  ball at=0,0.01,0 size=0.17,0.12,0.18 color=shag

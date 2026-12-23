@@ -17,8 +17,8 @@
       "ticks": 4,
       "inputs": [
         {
-          "bot": "ana",
-          "act": "key9"
+          "act": "key9",
+          "bot": "ana"
         }
       ]
     },
@@ -26,13 +26,13 @@
       "ticks": 8,
       "inputs": [
         {
-          "bot": "ana",
           "act": "secondary",
           "aim_at": [
-            40.0,
+            40,
             4.5,
-            25.0
-          ]
+            25
+          ],
+          "bot": "ana"
         }
       ]
     },
@@ -48,38 +48,115 @@
       "ticks": 6,
       "inputs": [
         {
-          "bot": "ana",
           "cheat": {
             "teleport": [
-              43.0,
+              43,
               4.1,
               25.5
             ]
-          }
+          },
+          "bot": "ana"
         }
       ]
     },
     {
-      "ticks": 4,
+      "ticks": 20,
       "inputs": [
         {
-          "bot": "ana",
           "act": "interact",
           "aim_at": [
             40.5,
             4.8,
             25.5
-          ]
+          ],
+          "bot": "ana"
         }
       ]
     },
     {
-      "ticks": 25,
+      "ticks": 1,
       "inputs": [
         {
-          "bot": "ana",
-          "yaw": 180.0,
-          "pitch": -55.0
+          "click": "t_ok",
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 5,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "press",
+            "screen": [
+              0.526,
+              0.368
+            ],
+            "at": [
+              36.165,
+              4.0,
+              25.262
+            ],
+            "button": "left",
+            "start": [
+              0.526,
+              0.368
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "release",
+            "screen": [
+              0.526,
+              0.368
+            ],
+            "at": [
+              36.165,
+              4.0,
+              25.262
+            ],
+            "button": "left",
+            "start": [
+              0.526,
+              0.368
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 3,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "move",
+            "screen": [
+              0.526,
+              0.368
+            ],
+            "at": [
+              36.165,
+              4.0,
+              25.262
+            ]
+          },
+          "bot": "ana"
         }
       ]
     },
@@ -87,63 +164,129 @@
       "ticks": 4,
       "inputs": [
         {
-          "bot": "ana",
-          "act": "key1",
-          "aim_at": [
-            40.5,
-            10.0,
-            25.5
-          ]
+          "click": "ta1",
+          "bot": "ana"
         }
       ]
     },
     {
-      "ticks": 4,
+      "ticks": 1,
       "inputs": [
         {
-          "bot": "ana",
-          "yaw": 180.0,
-          "pitch": -55.0,
-          "click": "ta1"
+          "controls": {
+            "town_cancel": true
+          },
+          "bot": "ana"
         }
       ]
     },
     {
-      "ticks": 4,
+      "ticks": 2,
       "inputs": [
         {
-          "bot": "ana",
-          "act": "key1",
-          "aim_at": [
-            50.0,
-            3.0,
-            20.0
-          ]
+          "controls": {
+            "town_cancel": false
+          },
+          "bot": "ana"
         }
       ]
     },
     {
-      "ticks": 4,
+      "ticks": 3,
       "inputs": [
         {
-          "bot": "ana",
-          "yaw": 180.0,
-          "pitch": -55.0,
-          "click": "ta1"
+          "click": "ta1",
+          "bot": "ana"
         }
       ]
     },
     {
-      "ticks": 4,
+      "ticks": 6,
       "inputs": [
         {
-          "bot": "ana",
-          "act": "key1",
-          "aim_at": [
-            50.0,
-            4.0,
-            28.0
-          ]
+          "pointer": {
+            "phase": "move",
+            "screen": [
+              0.88,
+              0.65
+            ],
+            "at": [
+              44.729,
+              4.0,
+              10.9
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "press",
+            "screen": [
+              0.88,
+              0.65
+            ],
+            "at": [
+              44.729,
+              4.0,
+              10.9
+            ],
+            "button": "left",
+            "start": [
+              0.88,
+              0.65
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "release",
+            "screen": [
+              0.88,
+              0.65
+            ],
+            "at": [
+              44.729,
+              4.0,
+              10.9
+            ],
+            "button": "left",
+            "start": [
+              0.88,
+              0.65
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 3,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "move",
+            "screen": [
+              0.88,
+              0.65
+            ],
+            "at": [
+              44.729,
+              4.0,
+              10.9
+            ]
+          },
+          "bot": "ana"
         }
       ]
     },
@@ -151,9 +294,107 @@
       "ticks": 600,
       "inputs": [
         {
-          "bot": "ana",
-          "yaw": 180.0,
-          "pitch": -55.0
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "controls": {
+            "town_workers": true
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 2,
+      "inputs": [
+        {
+          "controls": {
+            "town_workers": false
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "press",
+            "screen": [
+              0.86,
+              0.3
+            ],
+            "at": [
+              33.639,
+              4.0,
+              8.514
+            ],
+            "button": "right",
+            "start": [
+              0.86,
+              0.3
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "release",
+            "screen": [
+              0.86,
+              0.3
+            ],
+            "at": [
+              33.639,
+              4.0,
+              8.514
+            ],
+            "button": "right",
+            "start": [
+              0.86,
+              0.3
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 3,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "move",
+            "screen": [
+              0.86,
+              0.3
+            ],
+            "at": [
+              33.639,
+              4.0,
+              8.514
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 200,
+      "inputs": [
+        {
+          "bot": "ana"
         }
       ]
     },
@@ -161,43 +402,8 @@
       "ticks": 4,
       "inputs": [
         {
-          "bot": "ana",
-          "yaw": 180.0,
-          "pitch": -55.0,
-          "act": "inventory"
-        }
-      ]
-    },
-    {
-      "ticks": 4,
-      "inputs": [
-        {
-          "bot": "ana",
-          "act": "key2",
-          "aim_at": [
-            41.5,
-            5.4,
-            39.5
-          ]
-        }
-      ]
-    },
-    {
-      "ticks": 300,
-      "inputs": [
-        {
-          "bot": "ana",
-          "yaw": 180.0,
-          "pitch": -55.0
-        }
-      ]
-    },
-    {
-      "ticks": 4,
-      "inputs": [
-        {
-          "bot": "ana",
-          "click": "close"
+          "click": "close",
+          "bot": "ana"
         }
       ]
     },
@@ -233,6 +439,16 @@
       "expect": "event",
       "event": "track",
       "trigger": "built_house"
+    },
+    {
+      "expect": "near",
+      "bot": "ana",
+      "at": [
+        43,
+        4,
+        25.5
+      ],
+      "within": 1
     }
   ]
 }

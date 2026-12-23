@@ -1,0 +1,24 @@
+meant creature cow bellows in pain len=0.4-1.2
+gain 7.1
+voice v3
+  osc saw
+  noise 0.45 color=pink
+  filter bp cut=681 res=0.2
+  filter hp cut=260
+  eq low=-6 mid=2 high=3
+  filter lp cut=1410
+  pitch slide=-8 vib=5/0.25
+  amp 0.03 0.530 0.6 0.189
+  drive 0.2
+  tremolo 21 0.25
+  level 0.0
+voice v4
+  osc saw
+  noise 0.45 color=pink
+  filter bp cut=950 res=0.4
+  pitch slide=-8 vib=5/0.25
+  amp 0.03 0.454 0.45 0.151
+  tremolo 21 0.25
+  level 0.0
+at 0.000 v3 A2 0.757
+at 0.000 v4 A2 0.757

@@ -1,25 +1,78 @@
 format = 1
-model = "32380a22b4526ceebc5a5fcd99704cdf"
+model = "edf6bfb03b108e78a2c31e12a24c61a6"
 size = [
     8,
-    7,
-    17,
+    8,
+    18,
 ]
-solid = 628
-description = "bear arm"
-source = "built from 7 shape(s)"
-created = "2026-12-20T09:10:18Z"
+solid = 399
+description = "the great brown bear's own arm, as its player sees it"
+source = "written in Clay (assets/clay/arm_bear.clay)"
+created = "2026-12-23T14:41:15Z"
 materials = [
     [
-    484,
-    334,
+    2815,
+    81,
 ],
     [
-    483,
-    270,
+    2856,
+    62,
 ],
     [
-    489,
-    24,
+    2814,
+    58,
+],
+    [
+    2827,
+    36,
+],
+    [
+    2836,
+    33,
+],
+    [
+    2824,
+    31,
+],
+    [
+    2822,
+    28,
+],
+    [
+    2831,
+    20,
+],
+    [
+    2845,
+    12,
+],
+    [
+    2839,
+    12,
+],
+    [
+    2813,
+    11,
+],
+    [
+    2869,
+    7,
+],
+    [
+    2811,
+    5,
+],
+    [
+    2850,
+    3,
 ],
 ]
+
+[fine]
+model = "4bfe621b88beaf2261bc119262e34163"
+size = [
+    62,
+    59,
+    138,
+]
+detail = 8

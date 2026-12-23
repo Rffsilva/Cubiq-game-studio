@@ -1,0 +1,29 @@
+meant buckle armour on len=0.2-0.9 noise=0.25-1
+gain 6.1
+voice v11
+  osc pink
+  filter bp cut=1167 res=0.3 env=1 a=0.100 d=0.100
+  amp 0.100 0.100 0 0.08
+  level 2.0
+voice v12
+  noise 1 color=pink lp=2185 hp=673
+  amp 0.004 0.114 0 0.057
+  level 2.0
+voice v13
+  osc sine fm=2.76:3 fmdecay=0.150 hp=869
+  osc sine semi=7 cents=30 level=0.4 fm=1.41:2 fmdecay=0.090
+  amp 0.004 0.3 0 0.120
+  reverb 0.15 0.4
+  level -10.0
+voice v14
+  osc sine fixed=66
+  osc brown lp=629 level=0.7
+  pitch from=8 time=0.05
+  amp 0.007 0.08 0 0.08
+  drive 0.25
+  level -8.0
+at 0.000 v11 x 0.187
+at 0.151 v12 x 0.111 1
+at 0.245 v12 x 0.122 1
+at 0.235 v13 B4 0.313
+at 0.159 v14 x 0.085

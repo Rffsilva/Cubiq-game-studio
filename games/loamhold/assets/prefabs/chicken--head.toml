@@ -1,46 +1,38 @@
 format = 1
-model = "c38066bb8483065bb4ca612c47ed42c0"
+model = "e85c0981b1319e311684a88ccab6c1f4"
 size = [
-    4,
+    5,
     6,
-    3,
+    4,
 ]
-solid = 18
+solid = 10
 description = "part of the model chicken"
 source = "part of assets/clay/chicken.clay"
-created = "2026-12-23T11:39:46Z"
+created = "2026-12-23T14:27:32Z"
 materials = [
     [
-    2498,
-    5,
+    2965,
+    4,
 ],
     [
-    2502,
-    5,
-],
-    [
-    2497,
+    2949,
     3,
 ],
     [
-    2499,
-    3,
+    2964,
+    2,
 ],
     [
-    2500,
-    1,
-],
-    [
-    2501,
+    2947,
     1,
 ],
 ]
 
 [fine]
-model = "e529b0a01ce8bee37721f56cb24bff2a"
+model = "cc3aead0659a8e519422be4170a6c4a0"
 size = [
-    16,
-    24,
-    10,
+    35,
+    43,
+    32,
 ]
-detail = 4
+detail = 8

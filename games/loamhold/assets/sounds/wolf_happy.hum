@@ -1,0 +1,52 @@
+meant creature dog pants len=0.5-1.6 noise=0.3-1
+gain 6.4
+voice v35
+  osc pink
+  filter bp cut=1243.2937863001096 res=0.25 env=-0.4 a=0.068 d=0.102
+  amp 0.068 0.102 0 0.08
+  level -4.0
+voice v36
+  osc pink
+  filter bp cut=1228.0503730943626 res=0.25 env=0.5 a=0.068 d=0.102
+  amp 0.068 0.102 0 0.08
+  level 0.0
+voice v37
+  osc pink
+  filter bp cut=1150.6704678299325 res=0.25 env=-0.4 a=0.068 d=0.102
+  amp 0.068 0.102 0 0.08
+  level -4.0
+voice v38
+  osc pink
+  filter bp cut=1070.1768648117231 res=0.25 env=0.5 a=0.068 d=0.102
+  amp 0.068 0.102 0 0.08
+  level 0.0
+voice v39
+  osc pink
+  filter bp cut=1170.443658290953 res=0.25 env=-0.4 a=0.068 d=0.102
+  amp 0.068 0.102 0 0.08
+  level -4.0
+voice v40
+  osc saw
+  noise 0.5 color=pink
+  filter bp cut=1015 res=0.2
+  filter hp cut=260
+  eq low=-6 mid=2 high=3
+  filter lp cut=2100
+  pitch slide=6 vib=5/0.25
+  amp 0.05 0.210 0.6 0.075
+  drive 0.2
+  level -7.0
+voice v41
+  osc saw
+  noise 0.5 color=pink
+  filter bp cut=1500 res=0.4
+  pitch slide=6 vib=5/0.25
+  amp 0.05 0.180 0.45 0.060
+  level -7.0
+at 0.000 v35 x 0.170
+at 0.240 v36 x 0.170
+at 0.480 v37 x 0.170
+at 0.720 v38 x 0.170
+at 0.960 v39 x 0.170
+at 0.500 v40 A3 0.300
+at 0.500 v41 A3 0.300

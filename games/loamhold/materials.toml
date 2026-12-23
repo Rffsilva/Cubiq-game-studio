@@ -23562,3 +23562,12036 @@ variation = 0.06
 [material.surface]
 relief = 1.0
 round = 1.0
+
+[[material]]
+id = 2593
+name = "cow_v2_0"
+description = "a colour of the model cow"
+color = "#190f0c"
+roughness = 0.7003467
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2594
+name = "cow_v2_1"
+description = "a colour of the model cow"
+color = "#ac7c69"
+roughness = 0.7003467
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2595
+name = "cow_v2_2"
+description = "a colour of the model cow"
+color = "#3b1a0d"
+roughness = 0.9605393
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.03
+width = 0.003
+density = 1.0
+bend = 0.5
+
+[[material]]
+id = 2596
+name = "cow_v2_3"
+description = "a colour of the model cow"
+color = "#5e2912"
+roughness = 0.9605393
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.03
+width = 0.003
+density = 1.0
+bend = 0.5
+
+[[material]]
+id = 2597
+name = "cow_v2_4"
+description = "a colour of the model cow"
+color = "#873a17"
+roughness = 0.9605393
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.03
+width = 0.003
+density = 1.0
+bend = 0.5
+
+[[material]]
+id = 2598
+name = "cow_v2_5"
+description = "a colour of the model cow"
+color = "#0f0503"
+roughness = 0.33079955
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "leather"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2599
+name = "cow_v2_6"
+description = "a colour of the model cow"
+color = "#7c5d5d"
+roughness = 0.33079955
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "leather"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2600
+name = "cow_v2_7"
+description = "a colour of the model cow"
+color = "#220e05"
+roughness = 0.9500457
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.095
+width = 0.004
+density = 0.9
+bend = 0.75
+
+[[material]]
+id = 2601
+name = "cow_v2_8"
+description = "a colour of the model cow"
+color = "#280f05"
+roughness = 0.9500457
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.095
+width = 0.004
+density = 0.9
+bend = 0.75
+
+[[material]]
+id = 2602
+name = "cow_v2_9"
+description = "a colour of the model cow"
+color = "#2d1205"
+roughness = 0.9500457
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2603
+name = "cow_v2_10"
+description = "a colour of the model cow"
+color = "#2d140a"
+roughness = 0.9500457
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.095
+width = 0.004
+density = 0.9
+bend = 0.75
+
+[[material]]
+id = 2604
+name = "cow_v2_11"
+description = "a colour of the model cow"
+color = "#331405"
+roughness = 0.9500457
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2605
+name = "cow_v2_12"
+description = "a colour of the model cow"
+color = "#32140a"
+roughness = 0.9500457
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.095
+width = 0.004
+density = 0.9
+bend = 0.75
+
+[[material]]
+id = 2606
+name = "cow_v2_13"
+description = "a colour of the model cow"
+color = "#32190a"
+roughness = 0.9500457
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2607
+name = "cow_v2_14"
+description = "a colour of the model cow"
+color = "#37140a"
+roughness = 0.9500457
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.095
+width = 0.004
+density = 0.9
+bend = 0.75
+
+[[material]]
+id = 2608
+name = "cow_v2_15"
+description = "a colour of the model cow"
+color = "#37190a"
+roughness = 0.9500457
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.095
+width = 0.004
+density = 0.9
+bend = 0.75
+
+[[material]]
+id = 2609
+name = "cow_v2_16"
+description = "a colour of the model cow"
+color = "#3c190a"
+roughness = 0.9500457
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.095
+width = 0.004
+density = 0.9
+bend = 0.75
+
+[[material]]
+id = 2610
+name = "cow_v2_17"
+description = "a colour of the model cow"
+color = "#3c1a0f"
+roughness = 0.9500457
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2611
+name = "cow_v2_18"
+description = "a colour of the model cow"
+color = "#41190d"
+roughness = 0.9500457
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.095
+width = 0.004
+density = 0.9
+bend = 0.75
+
+[[material]]
+id = 2612
+name = "cow_v2_19"
+description = "a colour of the model cow"
+color = "#421e0a"
+roughness = 0.9500457
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.095
+width = 0.004
+density = 0.9
+bend = 0.75
+
+[[material]]
+id = 2613
+name = "cow_v2_20"
+description = "a colour of the model cow"
+color = "#411e0f"
+roughness = 0.9500457
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.095
+width = 0.004
+density = 0.9
+bend = 0.75
+
+[[material]]
+id = 2614
+name = "cow_v2_21"
+description = "a colour of the model cow"
+color = "#461e0f"
+roughness = 0.9500457
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.095
+width = 0.004
+density = 0.9
+bend = 0.75
+
+[[material]]
+id = 2615
+name = "cow_v2_22"
+description = "a colour of the model cow"
+color = "#4b1e0f"
+roughness = 0.9500457
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.095
+width = 0.004
+density = 0.9
+bend = 0.75
+
+[[material]]
+id = 2616
+name = "cow_v2_23"
+description = "a colour of the model cow"
+color = "#4b230f"
+roughness = 0.9500457
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.095
+width = 0.004
+density = 0.9
+bend = 0.75
+
+[[material]]
+id = 2617
+name = "cow_v2_24"
+description = "a colour of the model cow"
+color = "#502314"
+roughness = 0.9500457
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.095
+width = 0.004
+density = 0.9
+bend = 0.75
+
+[[material]]
+id = 2618
+name = "cow_v2_25"
+description = "a colour of the model cow"
+color = "#50230f"
+roughness = 0.9500457
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.095
+width = 0.004
+density = 0.9
+bend = 0.75
+
+[[material]]
+id = 2619
+name = "cow_v2_26"
+description = "a colour of the model cow"
+color = "#50280f"
+roughness = 0.9500457
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2620
+name = "cow_v2_27"
+description = "a colour of the model cow"
+color = "#552313"
+roughness = 0.9500457
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.095
+width = 0.004
+density = 0.9
+bend = 0.75
+
+[[material]]
+id = 2621
+name = "cow_v2_28"
+description = "a colour of the model cow"
+color = "#56280f"
+roughness = 0.9500457
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.095
+width = 0.004
+density = 0.9
+bend = 0.75
+
+[[material]]
+id = 2622
+name = "cow_v2_29"
+description = "a colour of the model cow"
+color = "#552814"
+roughness = 0.9500457
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.095
+width = 0.004
+density = 0.9
+bend = 0.75
+
+[[material]]
+id = 2623
+name = "cow_v2_30"
+description = "a colour of the model cow"
+color = "#5a2814"
+roughness = 0.9500457
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.095
+width = 0.004
+density = 0.9
+bend = 0.75
+
+[[material]]
+id = 2624
+name = "cow_v2_31"
+description = "a colour of the model cow"
+color = "#5f2c14"
+roughness = 0.9500457
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.095
+width = 0.004
+density = 0.9
+bend = 0.75
+
+[[material]]
+id = 2625
+name = "cow_v2_32"
+description = "a colour of the model cow"
+color = "#682f19"
+roughness = 0.9500457
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.095
+width = 0.004
+density = 0.9
+bend = 0.75
+
+[[material]]
+id = 2626
+name = "cow_v2_33"
+description = "a colour of the model cow"
+color = "#662f14"
+roughness = 0.9500457
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.095
+width = 0.004
+density = 0.9
+bend = 0.75
+
+[[material]]
+id = 2627
+name = "cow_v2_34"
+description = "a colour of the model cow"
+color = "#6e3218"
+roughness = 0.9500457
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.095
+width = 0.004
+density = 0.9
+bend = 0.75
+
+[[material]]
+id = 2628
+name = "cow_v2_35"
+description = "a colour of the model cow"
+color = "#753719"
+roughness = 0.9500457
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.095
+width = 0.004
+density = 0.9
+bend = 0.75
+
+[[material]]
+id = 2629
+name = "cow_v2_36"
+description = "a colour of the model cow"
+color = "#813e1c"
+roughness = 0.9500457
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.095
+width = 0.004
+density = 0.9
+bend = 0.75
+
+[[material]]
+id = 2630
+name = "cow_v2_37"
+description = "a colour of the model cow"
+color = "#90461e"
+roughness = 0.9500457
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.095
+width = 0.004
+density = 0.9
+bend = 0.75
+
+[[material]]
+id = 2631
+name = "cow_v2_38"
+description = "a colour of the model cow"
+color = "#a65224"
+roughness = 0.9500457
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2632
+name = "cow_v2_39"
+description = "a colour of the model cow"
+color = "#7b675a"
+roughness = 0.55025667
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "bark"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2633
+name = "cow_v2_40"
+description = "a colour of the model cow"
+color = "#b79d88"
+roughness = 0.55025667
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "bark"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2634
+name = "cow_v2_41"
+description = "a colour of the model cow"
+color = "#2c0f03"
+roughness = 0.9996522
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.14
+width = 0.0045
+density = 0.8
+bend = 0.85
+
+[[material]]
+id = 2635
+name = "cow_v2_42"
+description = "a colour of the model cow"
+color = "#371407"
+roughness = 0.9996522
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.14
+width = 0.0045
+density = 0.8
+bend = 0.85
+
+[[material]]
+id = 2636
+name = "cow_v2_43"
+description = "a colour of the model cow"
+color = "#61311a"
+roughness = 0.9996522
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.14
+width = 0.0045
+density = 0.8
+bend = 0.85
+
+[[material]]
+id = 2637
+name = "cow_v2_44"
+description = "a colour of the model cow"
+color = "#824422"
+roughness = 0.9996522
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.14
+width = 0.0045
+density = 0.8
+bend = 0.85
+
+[[material]]
+id = 2638
+name = "cow_v2_45"
+description = "a colour of the model cow"
+color = "#ac5e2d"
+roughness = 0.9996522
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.14
+width = 0.0045
+density = 0.8
+bend = 0.85
+
+[[material]]
+id = 2639
+name = "sheep_v2_0"
+description = "a colour of the model sheep"
+color = "#0d0808"
+roughness = 0.7
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2640
+name = "sheep_v2_1"
+description = "a colour of the model sheep"
+color = "#160f0d"
+roughness = 0.7
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2641
+name = "sheep_v2_2"
+description = "a colour of the model sheep"
+color = "#261a16"
+roughness = 0.94385046
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.01
+width = 0.003
+density = 1.0
+bend = 0.4
+
+[[material]]
+id = 2642
+name = "sheep_v2_3"
+description = "a colour of the model sheep"
+color = "#392720"
+roughness = 0.94385046
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.01
+width = 0.003
+density = 1.0
+bend = 0.4
+
+[[material]]
+id = 2643
+name = "sheep_v2_4"
+description = "a colour of the model sheep"
+color = "#231410"
+roughness = 0.37903327
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "leather"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2644
+name = "sheep_v2_5"
+description = "a colour of the model sheep"
+color = "#f3eef3"
+roughness = 0.37903327
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "leather"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2645
+name = "sheep_v2_6"
+description = "a colour of the model sheep"
+color = "#3e312c"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.02
+width = 0.0055
+density = 1.3
+bend = 1.0
+
+[[material]]
+id = 2646
+name = "sheep_v2_7"
+description = "a colour of the model sheep"
+color = "#473832"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.02
+width = 0.0055
+density = 1.3
+bend = 1.0
+
+[[material]]
+id = 2647
+name = "sheep_v2_8"
+description = "a colour of the model sheep"
+color = "#4b3c37"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.02
+width = 0.0055
+density = 1.3
+bend = 1.0
+
+[[material]]
+id = 2648
+name = "sheep_v2_9"
+description = "a colour of the model sheep"
+color = "#503e37"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.02
+width = 0.0055
+density = 1.3
+bend = 1.0
+
+[[material]]
+id = 2649
+name = "sheep_v2_10"
+description = "a colour of the model sheep"
+color = "#53413c"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.02
+width = 0.0055
+density = 1.3
+bend = 1.0
+
+[[material]]
+id = 2650
+name = "sheep_v2_11"
+description = "a colour of the model sheep"
+color = "#56473c"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.02
+width = 0.0055
+density = 1.3
+bend = 1.0
+
+[[material]]
+id = 2651
+name = "sheep_v2_12"
+description = "a colour of the model sheep"
+color = "#594841"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.02
+width = 0.0055
+density = 1.3
+bend = 1.0
+
+[[material]]
+id = 2652
+name = "sheep_v2_13"
+description = "a colour of the model sheep"
+color = "#5f4c44"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.02
+width = 0.0055
+density = 1.3
+bend = 1.0
+
+[[material]]
+id = 2653
+name = "sheep_v2_14"
+description = "a colour of the model sheep"
+color = "#65504b"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.02
+width = 0.0055
+density = 1.3
+bend = 1.0
+
+[[material]]
+id = 2654
+name = "sheep_v2_15"
+description = "a colour of the model sheep"
+color = "#645547"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.02
+width = 0.0055
+density = 1.3
+bend = 1.0
+
+[[material]]
+id = 2655
+name = "sheep_v2_16"
+description = "a colour of the model sheep"
+color = "#644f46"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.02
+width = 0.0055
+density = 1.3
+bend = 1.0
+
+[[material]]
+id = 2656
+name = "sheep_v2_17"
+description = "a colour of the model sheep"
+color = "#695550"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.02
+width = 0.0055
+density = 1.3
+bend = 1.0
+
+[[material]]
+id = 2657
+name = "sheep_v2_18"
+description = "a colour of the model sheep"
+color = "#6a574b"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.02
+width = 0.0055
+density = 1.3
+bend = 1.0
+
+[[material]]
+id = 2658
+name = "sheep_v2_19"
+description = "a colour of the model sheep"
+color = "#725f53"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.02
+width = 0.0055
+density = 1.3
+bend = 1.0
+
+[[material]]
+id = 2659
+name = "sheep_v2_20"
+description = "a colour of the model sheep"
+color = "#6e5952"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.02
+width = 0.0055
+density = 1.3
+bend = 1.0
+
+[[material]]
+id = 2660
+name = "sheep_v2_21"
+description = "a colour of the model sheep"
+color = "#735a55"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.02
+width = 0.0055
+density = 1.3
+bend = 1.0
+
+[[material]]
+id = 2661
+name = "sheep_v2_22"
+description = "a colour of the model sheep"
+color = "#775f5a"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.02
+width = 0.0055
+density = 1.3
+bend = 1.0
+
+[[material]]
+id = 2662
+name = "sheep_v2_23"
+description = "a colour of the model sheep"
+color = "#796455"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.02
+width = 0.0055
+density = 1.3
+bend = 1.0
+
+[[material]]
+id = 2663
+name = "sheep_v2_24"
+description = "a colour of the model sheep"
+color = "#7b645d"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.02
+width = 0.0055
+density = 1.3
+bend = 1.0
+
+[[material]]
+id = 2664
+name = "sheep_v2_25"
+description = "a colour of the model sheep"
+color = "#7d695c"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.02
+width = 0.0055
+density = 1.3
+bend = 1.0
+
+[[material]]
+id = 2665
+name = "sheep_v2_26"
+description = "a colour of the model sheep"
+color = "#826962"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.02
+width = 0.0055
+density = 1.3
+bend = 1.0
+
+[[material]]
+id = 2666
+name = "sheep_v2_27"
+description = "a colour of the model sheep"
+color = "#846f5e"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.02
+width = 0.0055
+density = 1.3
+bend = 1.0
+
+[[material]]
+id = 2667
+name = "sheep_v2_28"
+description = "a colour of the model sheep"
+color = "#877064"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.02
+width = 0.0055
+density = 1.3
+bend = 1.0
+
+[[material]]
+id = 2668
+name = "sheep_v2_29"
+description = "a colour of the model sheep"
+color = "#876e69"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.02
+width = 0.0055
+density = 1.3
+bend = 1.0
+
+[[material]]
+id = 2669
+name = "sheep_v2_30"
+description = "a colour of the model sheep"
+color = "#8f7a67"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.02
+width = 0.0055
+density = 1.3
+bend = 1.0
+
+[[material]]
+id = 2670
+name = "sheep_v2_31"
+description = "a colour of the model sheep"
+color = "#8d726b"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.02
+width = 0.0055
+density = 1.3
+bend = 1.0
+
+[[material]]
+id = 2671
+name = "sheep_v2_32"
+description = "a colour of the model sheep"
+color = "#947a70"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.02
+width = 0.0055
+density = 1.3
+bend = 1.0
+
+[[material]]
+id = 2672
+name = "sheep_v2_33"
+description = "a colour of the model sheep"
+color = "#9c8075"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.02
+width = 0.0055
+density = 1.3
+bend = 1.0
+
+[[material]]
+id = 2673
+name = "sheep_v2_34"
+description = "a colour of the model sheep"
+color = "#a18a75"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.02
+width = 0.0055
+density = 1.3
+bend = 1.0
+
+[[material]]
+id = 2674
+name = "sheep_v2_35"
+description = "a colour of the model sheep"
+color = "#a4857e"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.02
+width = 0.0055
+density = 1.3
+bend = 1.0
+
+[[material]]
+id = 2675
+name = "sheep_v2_36"
+description = "a colour of the model sheep"
+color = "#a98e7e"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.02
+width = 0.0055
+density = 1.3
+bend = 1.0
+
+[[material]]
+id = 2676
+name = "sheep_v2_37"
+description = "a colour of the model sheep"
+color = "#b29686"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.02
+width = 0.0055
+density = 1.3
+bend = 1.0
+
+[[material]]
+id = 2677
+name = "sheep_v2_38"
+description = "a colour of the model sheep"
+color = "#bba28b"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2678
+name = "sheep_v2_39"
+description = "a colour of the model sheep"
+color = "#c9af96"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.02
+width = 0.0055
+density = 1.3
+bend = 1.0
+
+[[material]]
+id = 2679
+name = "sheep_v2_40"
+description = "a colour of the model sheep"
+color = "#ddc2a6"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.02
+width = 0.0055
+density = 1.3
+bend = 1.0
+
+[[material]]
+id = 2680
+name = "sheep_v2_41"
+description = "a colour of the model sheep"
+color = "#f7e1bd"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.02
+width = 0.0055
+density = 1.3
+bend = 1.0
+
+[[material]]
+id = 2681
+name = "sheep_v2_42"
+description = "a colour of the model sheep"
+color = "#5a3f27"
+roughness = 0.6466235
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "bark"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2682
+name = "sheep_v2_43"
+description = "a colour of the model sheep"
+color = "#987141"
+roughness = 0.6466235
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "bark"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2683
+name = "sheep_v2_44"
+description = "a colour of the model sheep"
+color = "#75615d"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.03
+width = 0.005
+density = 1.2
+bend = 1.0
+
+[[material]]
+id = 2684
+name = "sheep_v2_45"
+description = "a colour of the model sheep"
+color = "#ae9788"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.03
+width = 0.005
+density = 1.2
+bend = 1.0
+
+[[material]]
+id = 2685
+name = "pig_v2_0"
+description = "a colour of the model pig"
+color = "#221512"
+roughness = 0.6406404
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2686
+name = "pig_v2_1"
+description = "a colour of the model pig"
+color = "#b87673"
+roughness = 0.6406404
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2687
+name = "pig_v2_2"
+description = "a colour of the model pig"
+color = "#603830"
+roughness = 0.8888725
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.014
+width = 0.0025
+density = 0.35
+bend = 0.3
+
+[[material]]
+id = 2688
+name = "pig_v2_3"
+description = "a colour of the model pig"
+color = "#9c6258"
+roughness = 0.8888725
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.014
+width = 0.0025
+density = 0.35
+bend = 0.3
+
+[[material]]
+id = 2689
+name = "pig_v2_4"
+description = "a colour of the model pig"
+color = "#0d0604"
+roughness = 0.3343914
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "leather"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2690
+name = "pig_v2_5"
+description = "a colour of the model pig"
+color = "#1d0c08"
+roughness = 0.3343914
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "leather"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2691
+name = "pig_v2_6"
+description = "a colour of the model pig"
+color = "#1f110b"
+roughness = 0.9056489
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.028
+width = 0.0032
+density = 0.45
+bend = 0.3
+
+[[material]]
+id = 2692
+name = "pig_v2_7"
+description = "a colour of the model pig"
+color = "#2b170f"
+roughness = 0.9056489
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.028
+width = 0.0032
+density = 0.45
+bend = 0.3
+
+[[material]]
+id = 2693
+name = "pig_v2_8"
+description = "a colour of the model pig"
+color = "#361d14"
+roughness = 0.9056489
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.028
+width = 0.0032
+density = 0.45
+bend = 0.3
+
+[[material]]
+id = 2694
+name = "pig_v2_9"
+description = "a colour of the model pig"
+color = "#3c211b"
+roughness = 0.9056489
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2695
+name = "pig_v2_10"
+description = "a colour of the model pig"
+color = "#41241d"
+roughness = 0.9056489
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2696
+name = "pig_v2_11"
+description = "a colour of the model pig"
+color = "#482920"
+roughness = 0.9056489
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.028
+width = 0.0032
+density = 0.45
+bend = 0.3
+
+[[material]]
+id = 2697
+name = "pig_v2_12"
+description = "a colour of the model pig"
+color = "#4e2d28"
+roughness = 0.9056489
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.028
+width = 0.0032
+density = 0.45
+bend = 0.3
+
+[[material]]
+id = 2698
+name = "pig_v2_13"
+description = "a colour of the model pig"
+color = "#55312c"
+roughness = 0.9056489
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.028
+width = 0.0032
+density = 0.45
+bend = 0.3
+
+[[material]]
+id = 2699
+name = "pig_v2_14"
+description = "a colour of the model pig"
+color = "#5a342d"
+roughness = 0.9056489
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.028
+width = 0.0032
+density = 0.45
+bend = 0.3
+
+[[material]]
+id = 2700
+name = "pig_v2_15"
+description = "a colour of the model pig"
+color = "#5a3432"
+roughness = 0.9056489
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.028
+width = 0.0032
+density = 0.45
+bend = 0.3
+
+[[material]]
+id = 2701
+name = "pig_v2_16"
+description = "a colour of the model pig"
+color = "#603732"
+roughness = 0.9056489
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.028
+width = 0.0032
+density = 0.45
+bend = 0.3
+
+[[material]]
+id = 2702
+name = "pig_v2_17"
+description = "a colour of the model pig"
+color = "#5f372d"
+roughness = 0.9056489
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2703
+name = "pig_v2_18"
+description = "a colour of the model pig"
+color = "#643b37"
+roughness = 0.9056489
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.028
+width = 0.0032
+density = 0.45
+bend = 0.3
+
+[[material]]
+id = 2704
+name = "pig_v2_19"
+description = "a colour of the model pig"
+color = "#643c32"
+roughness = 0.9056489
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.028
+width = 0.0032
+density = 0.45
+bend = 0.3
+
+[[material]]
+id = 2705
+name = "pig_v2_20"
+description = "a colour of the model pig"
+color = "#693e38"
+roughness = 0.9056489
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.028
+width = 0.0032
+density = 0.45
+bend = 0.3
+
+[[material]]
+id = 2706
+name = "pig_v2_21"
+description = "a colour of the model pig"
+color = "#6e4037"
+roughness = 0.9056489
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.028
+width = 0.0032
+density = 0.45
+bend = 0.3
+
+[[material]]
+id = 2707
+name = "pig_v2_22"
+description = "a colour of the model pig"
+color = "#70413c"
+roughness = 0.9056489
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.028
+width = 0.0032
+density = 0.45
+bend = 0.3
+
+[[material]]
+id = 2708
+name = "pig_v2_23"
+description = "a colour of the model pig"
+color = "#73463d"
+roughness = 0.9056489
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.028
+width = 0.0032
+density = 0.45
+bend = 0.3
+
+[[material]]
+id = 2709
+name = "pig_v2_24"
+description = "a colour of the model pig"
+color = "#78483c"
+roughness = 0.9056489
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.028
+width = 0.0032
+density = 0.45
+bend = 0.3
+
+[[material]]
+id = 2710
+name = "pig_v2_25"
+description = "a colour of the model pig"
+color = "#784641"
+roughness = 0.9056489
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.028
+width = 0.0032
+density = 0.45
+bend = 0.3
+
+[[material]]
+id = 2711
+name = "pig_v2_26"
+description = "a colour of the model pig"
+color = "#7c4a46"
+roughness = 0.9056489
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.028
+width = 0.0032
+density = 0.45
+bend = 0.3
+
+[[material]]
+id = 2712
+name = "pig_v2_27"
+description = "a colour of the model pig"
+color = "#7c4b41"
+roughness = 0.9056489
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.028
+width = 0.0032
+density = 0.45
+bend = 0.3
+
+[[material]]
+id = 2713
+name = "pig_v2_28"
+description = "a colour of the model pig"
+color = "#86514b"
+roughness = 0.9056489
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.028
+width = 0.0032
+density = 0.45
+bend = 0.3
+
+[[material]]
+id = 2714
+name = "pig_v2_29"
+description = "a colour of the model pig"
+color = "#844f45"
+roughness = 0.9056489
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.028
+width = 0.0032
+density = 0.45
+bend = 0.3
+
+[[material]]
+id = 2715
+name = "pig_v2_30"
+description = "a colour of the model pig"
+color = "#905a4e"
+roughness = 0.9056489
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.028
+width = 0.0032
+density = 0.45
+bend = 0.3
+
+[[material]]
+id = 2716
+name = "pig_v2_31"
+description = "a colour of the model pig"
+color = "#8d554d"
+roughness = 0.9056489
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.028
+width = 0.0032
+density = 0.45
+bend = 0.3
+
+[[material]]
+id = 2717
+name = "pig_v2_32"
+description = "a colour of the model pig"
+color = "#955b55"
+roughness = 0.9056489
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.028
+width = 0.0032
+density = 0.45
+bend = 0.3
+
+[[material]]
+id = 2718
+name = "pig_v2_33"
+description = "a colour of the model pig"
+color = "#965c4f"
+roughness = 0.9056489
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.028
+width = 0.0032
+density = 0.45
+bend = 0.3
+
+[[material]]
+id = 2719
+name = "pig_v2_34"
+description = "a colour of the model pig"
+color = "#9c6054"
+roughness = 0.9056489
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.028
+width = 0.0032
+density = 0.45
+bend = 0.3
+
+[[material]]
+id = 2720
+name = "pig_v2_35"
+description = "a colour of the model pig"
+color = "#9e615a"
+roughness = 0.9056489
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.028
+width = 0.0032
+density = 0.45
+bend = 0.3
+
+[[material]]
+id = 2721
+name = "pig_v2_36"
+description = "a colour of the model pig"
+color = "#aa6b5c"
+roughness = 0.9056489
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.028
+width = 0.0032
+density = 0.45
+bend = 0.3
+
+[[material]]
+id = 2722
+name = "pig_v2_37"
+description = "a colour of the model pig"
+color = "#a5645b"
+roughness = 0.9056489
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.028
+width = 0.0032
+density = 0.45
+bend = 0.3
+
+[[material]]
+id = 2723
+name = "pig_v2_38"
+description = "a colour of the model pig"
+color = "#b87465"
+roughness = 0.9056489
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.028
+width = 0.0032
+density = 0.45
+bend = 0.3
+
+[[material]]
+id = 2724
+name = "pig_v2_39"
+description = "a colour of the model pig"
+color = "#cb836f"
+roughness = 0.9056489
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.028
+width = 0.0032
+density = 0.45
+bend = 0.3
+
+[[material]]
+id = 2725
+name = "pig_v2_40"
+description = "a colour of the model pig"
+color = "#e3957d"
+roughness = 0.9056489
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2726
+name = "pig_v2_41"
+description = "a colour of the model pig"
+color = "#faac8f"
+roughness = 0.9056489
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2727
+name = "pig_v2_42"
+description = "a colour of the model pig"
+color = "#2e1811"
+roughness = 0.9994049
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.08
+width = 0.004
+density = 0.8
+bend = 0.25
+
+[[material]]
+id = 2728
+name = "pig_v2_43"
+description = "a colour of the model pig"
+color = "#432619"
+roughness = 0.9994049
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.08
+width = 0.004
+density = 0.8
+bend = 0.25
+
+[[material]]
+id = 2729
+name = "wolf_v2_0"
+description = "a colour of the model wolf"
+color = "#2f2a30"
+roughness = 0.76285714
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2730
+name = "wolf_v2_1"
+description = "a colour of the model wolf"
+color = "#604645"
+roughness = 0.76285714
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2731
+name = "wolf_v2_2"
+description = "a glowing colour of the model wolf"
+color = "#af5f00"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2732
+name = "wolf_v2_3"
+description = "a glowing colour of the model wolf"
+color = "#af6400"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2733
+name = "wolf_v2_4"
+description = "a glowing colour of the model wolf"
+color = "#b45f00"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2734
+name = "wolf_v2_5"
+description = "a glowing colour of the model wolf"
+color = "#b46400"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2735
+name = "wolf_v2_6"
+description = "a glowing colour of the model wolf"
+color = "#c87300"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2736
+name = "wolf_v2_7"
+description = "a glowing colour of the model wolf"
+color = "#cd7800"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2737
+name = "wolf_v2_8"
+description = "a glowing colour of the model wolf"
+color = "#d77d00"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2738
+name = "wolf_v2_9"
+description = "a glowing colour of the model wolf"
+color = "#e68700"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2739
+name = "wolf_v2_10"
+description = "a glowing colour of the model wolf"
+color = "#ff9600"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2740
+name = "wolf_v2_11"
+description = "a glowing colour of the model wolf"
+color = "#ffa000"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2741
+name = "wolf_v2_12"
+description = "a colour of the model wolf"
+color = "#2e2d3b"
+roughness = 0.94241434
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.016
+width = 0.0025
+density = 1.0
+bend = 0.4
+
+[[material]]
+id = 2742
+name = "wolf_v2_13"
+description = "a colour of the model wolf"
+color = "#464046"
+roughness = 0.94241434
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.016
+width = 0.0025
+density = 1.0
+bend = 0.4
+
+[[material]]
+id = 2743
+name = "wolf_v2_14"
+description = "a colour of the model wolf"
+color = "#504e58"
+roughness = 0.94241434
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.016
+width = 0.0025
+density = 1.0
+bend = 0.4
+
+[[material]]
+id = 2744
+name = "wolf_v2_15"
+description = "a colour of the model wolf"
+color = "#6a6666"
+roughness = 0.94241434
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.016
+width = 0.0025
+density = 1.0
+bend = 0.4
+
+[[material]]
+id = 2745
+name = "wolf_v2_16"
+description = "a colour of the model wolf"
+color = "#857f7c"
+roughness = 0.94241434
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.016
+width = 0.0025
+density = 1.0
+bend = 0.4
+
+[[material]]
+id = 2746
+name = "wolf_v2_17"
+description = "a colour of the model wolf"
+color = "#beaea8"
+roughness = 0.94241434
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "skin"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2747
+name = "wolf_v2_18"
+description = "a colour of the model wolf"
+color = "#0f0d11"
+roughness = 0.42591602
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "leather"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2748
+name = "wolf_v2_19"
+description = "a colour of the model wolf"
+color = "#16171d"
+roughness = 0.42591602
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "leather"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2749
+name = "wolf_v2_20"
+description = "a colour of the model wolf"
+color = "#312c34"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2750
+name = "wolf_v2_21"
+description = "a colour of the model wolf"
+color = "#373239"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.05
+width = 0.003
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2751
+name = "wolf_v2_22"
+description = "a colour of the model wolf"
+color = "#373541"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2752
+name = "wolf_v2_23"
+description = "a colour of the model wolf"
+color = "#3c3c44"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2753
+name = "wolf_v2_24"
+description = "a colour of the model wolf"
+color = "#3c353c"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.05
+width = 0.003
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2754
+name = "wolf_v2_25"
+description = "a colour of the model wolf"
+color = "#3c3742"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.05
+width = 0.003
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2755
+name = "wolf_v2_26"
+description = "a colour of the model wolf"
+color = "#413c4b"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.05
+width = 0.003
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2756
+name = "wolf_v2_27"
+description = "a colour of the model wolf"
+color = "#413742"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.05
+width = 0.003
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2757
+name = "wolf_v2_28"
+description = "a colour of the model wolf"
+color = "#413c41"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.05
+width = 0.003
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2758
+name = "wolf_v2_29"
+description = "a colour of the model wolf"
+color = "#413c46"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.05
+width = 0.003
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2759
+name = "wolf_v2_30"
+description = "a colour of the model wolf"
+color = "#454150"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.05
+width = 0.003
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2760
+name = "wolf_v2_31"
+description = "a colour of the model wolf"
+color = "#464155"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.05
+width = 0.003
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2761
+name = "wolf_v2_32"
+description = "a colour of the model wolf"
+color = "#463c47"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.05
+width = 0.003
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2762
+name = "wolf_v2_33"
+description = "a colour of the model wolf"
+color = "#464146"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.05
+width = 0.003
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2763
+name = "wolf_v2_34"
+description = "a colour of the model wolf"
+color = "#46414b"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.05
+width = 0.003
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2764
+name = "wolf_v2_35"
+description = "a colour of the model wolf"
+color = "#4c474b"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.05
+width = 0.003
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2765
+name = "wolf_v2_36"
+description = "a colour of the model wolf"
+color = "#464652"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.05
+width = 0.003
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2766
+name = "wolf_v2_37"
+description = "a colour of the model wolf"
+color = "#4f4b54"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.05
+width = 0.003
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2767
+name = "wolf_v2_38"
+description = "a colour of the model wolf"
+color = "#4b414b"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.05
+width = 0.003
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2768
+name = "wolf_v2_39"
+description = "a colour of the model wolf"
+color = "#4d4550"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.05
+width = 0.003
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2769
+name = "wolf_v2_40"
+description = "a colour of the model wolf"
+color = "#4c4656"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.05
+width = 0.003
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2770
+name = "wolf_v2_41"
+description = "a colour of the model wolf"
+color = "#504b5a"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.05
+width = 0.003
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2771
+name = "wolf_v2_42"
+description = "a colour of the model wolf"
+color = "#504b5f"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.05
+width = 0.003
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2772
+name = "wolf_v2_43"
+description = "a colour of the model wolf"
+color = "#50505d"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.05
+width = 0.003
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2773
+name = "wolf_v2_44"
+description = "a colour of the model wolf"
+color = "#554c54"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.05
+width = 0.003
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2774
+name = "wolf_v2_45"
+description = "a colour of the model wolf"
+color = "#554b5b"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2775
+name = "wolf_v2_46"
+description = "a colour of the model wolf"
+color = "#55515d"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.05
+width = 0.003
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2776
+name = "wolf_v2_47"
+description = "a colour of the model wolf"
+color = "#565065"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.05
+width = 0.003
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2777
+name = "wolf_v2_48"
+description = "a colour of the model wolf"
+color = "#5a5667"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.05
+width = 0.003
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2778
+name = "wolf_v2_49"
+description = "a colour of the model wolf"
+color = "#5a505b"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.05
+width = 0.003
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2779
+name = "wolf_v2_50"
+description = "a colour of the model wolf"
+color = "#5a565d"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.05
+width = 0.003
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2780
+name = "wolf_v2_51"
+description = "a colour of the model wolf"
+color = "#636069"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.05
+width = 0.003
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2781
+name = "wolf_v2_52"
+description = "a colour of the model wolf"
+color = "#61565d"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.05
+width = 0.003
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2782
+name = "wolf_v2_53"
+description = "a colour of the model wolf"
+color = "#615866"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.05
+width = 0.003
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2783
+name = "wolf_v2_54"
+description = "a colour of the model wolf"
+color = "#60596f"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.05
+width = 0.003
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2784
+name = "wolf_v2_55"
+description = "a colour of the model wolf"
+color = "#646074"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.05
+width = 0.003
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2785
+name = "wolf_v2_56"
+description = "a colour of the model wolf"
+color = "#6e6c76"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.05
+width = 0.003
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2786
+name = "wolf_v2_57"
+description = "a colour of the model wolf"
+color = "#6d6269"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.05
+width = 0.003
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2787
+name = "wolf_v2_58"
+description = "a colour of the model wolf"
+color = "#696378"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.05
+width = 0.003
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2788
+name = "wolf_v2_59"
+description = "a colour of the model wolf"
+color = "#6e6a6c"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.05
+width = 0.003
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2789
+name = "wolf_v2_60"
+description = "a colour of the model wolf"
+color = "#707080"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.05
+width = 0.003
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2790
+name = "wolf_v2_61"
+description = "a colour of the model wolf"
+color = "#7b6b72"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.05
+width = 0.003
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2791
+name = "wolf_v2_62"
+description = "a colour of the model wolf"
+color = "#7f7a82"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2792
+name = "wolf_v2_63"
+description = "a colour of the model wolf"
+color = "#7e7677"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.05
+width = 0.003
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2793
+name = "wolf_v2_64"
+description = "a colour of the model wolf"
+color = "#8a8485"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2794
+name = "wolf_v2_65"
+description = "a colour of the model wolf"
+color = "#8a8c97"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2795
+name = "wolf_v2_66"
+description = "a colour of the model wolf"
+color = "#9c9290"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.05
+width = 0.003
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2796
+name = "wolf_v2_67"
+description = "a colour of the model wolf"
+color = "#b6ada8"
+roughness = 0.950147
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2797
+name = "wolf_v2_68"
+description = "a colour of the model wolf"
+color = "#1e1d2a"
+roughness = 0.9996686
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.08
+width = 0.0035
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2798
+name = "wolf_v2_69"
+description = "a colour of the model wolf"
+color = "#232331"
+roughness = 0.9996686
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.08
+width = 0.0035
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2799
+name = "wolf_v2_70"
+description = "a colour of the model wolf"
+color = "#282335"
+roughness = 0.9996686
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "cloth"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2800
+name = "wolf_v2_71"
+description = "a colour of the model wolf"
+color = "#282837"
+roughness = 0.9996686
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.08
+width = 0.0035
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2801
+name = "wolf_v2_72"
+description = "a colour of the model wolf"
+color = "#2d2d3d"
+roughness = 0.9996686
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.08
+width = 0.0035
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2802
+name = "wolf_v2_73"
+description = "a colour of the model wolf"
+color = "#343544"
+roughness = 0.9996686
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.08
+width = 0.0035
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2803
+name = "wolf_v2_74"
+description = "a colour of the model wolf"
+color = "#393d4d"
+roughness = 0.9996686
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.08
+width = 0.0035
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2804
+name = "wolf_v2_75"
+description = "a colour of the model wolf"
+color = "#443f4f"
+roughness = 0.9996686
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.08
+width = 0.0035
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2805
+name = "wolf_v2_76"
+description = "a colour of the model wolf"
+color = "#4b4957"
+roughness = 0.9996686
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.08
+width = 0.0035
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2806
+name = "wolf_v2_77"
+description = "a colour of the model wolf"
+color = "#534f61"
+roughness = 0.9996686
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.08
+width = 0.0035
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2807
+name = "wolf_v2_78"
+description = "a colour of the model wolf"
+color = "#5c5867"
+roughness = 0.9996686
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.08
+width = 0.0035
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2808
+name = "wolf_v2_79"
+description = "a colour of the model wolf"
+color = "#656272"
+roughness = 0.9996686
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.08
+width = 0.0035
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2809
+name = "wolf_v2_80"
+description = "a colour of the model wolf"
+color = "#737480"
+roughness = 0.9996686
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.08
+width = 0.0035
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2810
+name = "wolf_v2_81"
+description = "a colour of the model wolf"
+color = "#888a97"
+roughness = 0.9996686
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.08
+width = 0.0035
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2811
+name = "bear_v2_0"
+description = "a colour of the model bear"
+color = "#1e1510"
+roughness = 0.6017857
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2812
+name = "bear_v2_1"
+description = "a colour of the model bear"
+color = "#bc8961"
+roughness = 0.6017857
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2813
+name = "bear_v2_2"
+description = "a colour of the model bear"
+color = "#201006"
+roughness = 0.95894295
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.026
+width = 0.003
+density = 1.0
+bend = 0.4
+
+[[material]]
+id = 2814
+name = "bear_v2_3"
+description = "a colour of the model bear"
+color = "#2d160a"
+roughness = 0.95894295
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.026
+width = 0.003
+density = 1.0
+bend = 0.4
+
+[[material]]
+id = 2815
+name = "bear_v2_4"
+description = "a colour of the model bear"
+color = "#412214"
+roughness = 0.95894295
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.026
+width = 0.003
+density = 1.0
+bend = 0.4
+
+[[material]]
+id = 2816
+name = "bear_v2_5"
+description = "a colour of the model bear"
+color = "#643a25"
+roughness = 0.95894295
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.026
+width = 0.003
+density = 1.0
+bend = 0.4
+
+[[material]]
+id = 2817
+name = "bear_v2_6"
+description = "a colour of the model bear"
+color = "#7f4e32"
+roughness = 0.95894295
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.026
+width = 0.003
+density = 1.0
+bend = 0.4
+
+[[material]]
+id = 2818
+name = "bear_v2_7"
+description = "a colour of the model bear"
+color = "#0d0603"
+roughness = 0.34097287
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "leather"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2819
+name = "bear_v2_8"
+description = "a colour of the model bear"
+color = "#2e2724"
+roughness = 0.34097287
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "leather"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2820
+name = "bear_v2_9"
+description = "a colour of the model bear"
+color = "#140a05"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2821
+name = "bear_v2_10"
+description = "a colour of the model bear"
+color = "#190a05"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.08
+width = 0.004
+density = 0.9
+bend = 0.65
+
+[[material]]
+id = 2822
+name = "bear_v2_11"
+description = "a colour of the model bear"
+color = "#190f07"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.08
+width = 0.004
+density = 0.9
+bend = 0.65
+
+[[material]]
+id = 2823
+name = "bear_v2_12"
+description = "a colour of the model bear"
+color = "#1e0f05"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2824
+name = "bear_v2_13"
+description = "a colour of the model bear"
+color = "#1e0f0a"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.08
+width = 0.004
+density = 0.9
+bend = 0.65
+
+[[material]]
+id = 2825
+name = "bear_v2_14"
+description = "a colour of the model bear"
+color = "#1e140a"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2826
+name = "bear_v2_15"
+description = "a colour of the model bear"
+color = "#230f0a"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.08
+width = 0.004
+density = 0.9
+bend = 0.65
+
+[[material]]
+id = 2827
+name = "bear_v2_16"
+description = "a colour of the model bear"
+color = "#23140a"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.08
+width = 0.004
+density = 0.9
+bend = 0.65
+
+[[material]]
+id = 2828
+name = "bear_v2_17"
+description = "a colour of the model bear"
+color = "#23140f"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2829
+name = "bear_v2_18"
+description = "a colour of the model bear"
+color = "#23190f"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2830
+name = "bear_v2_19"
+description = "a colour of the model bear"
+color = "#281405"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2831
+name = "bear_v2_20"
+description = "a colour of the model bear"
+color = "#28140a"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.08
+width = 0.004
+density = 0.9
+bend = 0.65
+
+[[material]]
+id = 2832
+name = "bear_v2_21"
+description = "a colour of the model bear"
+color = "#28140f"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.08
+width = 0.004
+density = 0.9
+bend = 0.65
+
+[[material]]
+id = 2833
+name = "bear_v2_22"
+description = "a colour of the model bear"
+color = "#2a190a"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.08
+width = 0.004
+density = 0.9
+bend = 0.65
+
+[[material]]
+id = 2834
+name = "bear_v2_23"
+description = "a colour of the model bear"
+color = "#28190f"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2835
+name = "bear_v2_24"
+description = "a colour of the model bear"
+color = "#2d140f"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2836
+name = "bear_v2_25"
+description = "a colour of the model bear"
+color = "#2d190f"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.08
+width = 0.004
+density = 0.9
+bend = 0.65
+
+[[material]]
+id = 2837
+name = "bear_v2_26"
+description = "a colour of the model bear"
+color = "#2d1914"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2838
+name = "bear_v2_27"
+description = "a colour of the model bear"
+color = "#2d1e12"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2839
+name = "bear_v2_28"
+description = "a colour of the model bear"
+color = "#32190f"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.08
+width = 0.004
+density = 0.9
+bend = 0.65
+
+[[material]]
+id = 2840
+name = "bear_v2_29"
+description = "a colour of the model bear"
+color = "#321914"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2841
+name = "bear_v2_30"
+description = "a colour of the model bear"
+color = "#321e0f"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.08
+width = 0.004
+density = 0.9
+bend = 0.65
+
+[[material]]
+id = 2842
+name = "bear_v2_31"
+description = "a colour of the model bear"
+color = "#321e14"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2843
+name = "bear_v2_32"
+description = "a colour of the model bear"
+color = "#322314"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2844
+name = "bear_v2_33"
+description = "a colour of the model bear"
+color = "#371e0f"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.08
+width = 0.004
+density = 0.9
+bend = 0.65
+
+[[material]]
+id = 2845
+name = "bear_v2_34"
+description = "a colour of the model bear"
+color = "#371e14"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.08
+width = 0.004
+density = 0.9
+bend = 0.65
+
+[[material]]
+id = 2846
+name = "bear_v2_35"
+description = "a colour of the model bear"
+color = "#372314"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2847
+name = "bear_v2_36"
+description = "a colour of the model bear"
+color = "#3c1e0f"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2848
+name = "bear_v2_37"
+description = "a colour of the model bear"
+color = "#3c1e14"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.08
+width = 0.004
+density = 0.9
+bend = 0.65
+
+[[material]]
+id = 2849
+name = "bear_v2_38"
+description = "a colour of the model bear"
+color = "#3c230f"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2850
+name = "bear_v2_39"
+description = "a colour of the model bear"
+color = "#3c2314"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.08
+width = 0.004
+density = 0.9
+bend = 0.65
+
+[[material]]
+id = 2851
+name = "bear_v2_40"
+description = "a colour of the model bear"
+color = "#412319"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.08
+width = 0.004
+density = 0.9
+bend = 0.65
+
+[[material]]
+id = 2852
+name = "bear_v2_41"
+description = "a colour of the model bear"
+color = "#412314"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.08
+width = 0.004
+density = 0.9
+bend = 0.65
+
+[[material]]
+id = 2853
+name = "bear_v2_42"
+description = "a colour of the model bear"
+color = "#412814"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2854
+name = "bear_v2_43"
+description = "a colour of the model bear"
+color = "#462319"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.08
+width = 0.004
+density = 0.9
+bend = 0.65
+
+[[material]]
+id = 2855
+name = "bear_v2_44"
+description = "a colour of the model bear"
+color = "#462814"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2856
+name = "bear_v2_45"
+description = "a colour of the model bear"
+color = "#462819"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.08
+width = 0.004
+density = 0.9
+bend = 0.65
+
+[[material]]
+id = 2857
+name = "bear_v2_46"
+description = "a colour of the model bear"
+color = "#46281e"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2858
+name = "bear_v2_47"
+description = "a colour of the model bear"
+color = "#4b2d19"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.08
+width = 0.004
+density = 0.9
+bend = 0.65
+
+[[material]]
+id = 2859
+name = "bear_v2_48"
+description = "a colour of the model bear"
+color = "#4b2819"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.08
+width = 0.004
+density = 0.9
+bend = 0.65
+
+[[material]]
+id = 2860
+name = "bear_v2_49"
+description = "a colour of the model bear"
+color = "#512d1c"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.08
+width = 0.004
+density = 0.9
+bend = 0.65
+
+[[material]]
+id = 2861
+name = "bear_v2_50"
+description = "a colour of the model bear"
+color = "#55321d"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.08
+width = 0.004
+density = 0.9
+bend = 0.65
+
+[[material]]
+id = 2862
+name = "bear_v2_51"
+description = "a colour of the model bear"
+color = "#5a321e"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.08
+width = 0.004
+density = 0.9
+bend = 0.65
+
+[[material]]
+id = 2863
+name = "bear_v2_52"
+description = "a colour of the model bear"
+color = "#5d3720"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.08
+width = 0.004
+density = 0.9
+bend = 0.65
+
+[[material]]
+id = 2864
+name = "bear_v2_53"
+description = "a colour of the model bear"
+color = "#663d23"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.08
+width = 0.004
+density = 0.9
+bend = 0.65
+
+[[material]]
+id = 2865
+name = "bear_v2_54"
+description = "a colour of the model bear"
+color = "#704327"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.08
+width = 0.004
+density = 0.9
+bend = 0.65
+
+[[material]]
+id = 2866
+name = "bear_v2_55"
+description = "a colour of the model bear"
+color = "#7e4c2c"
+roughness = 0.9500477
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2867
+name = "bear_v2_56"
+description = "a colour of the model bear"
+color = "#1e0c00"
+roughness = 0.99955994
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.11
+width = 0.0045
+density = 0.85
+bend = 0.7
+
+[[material]]
+id = 2868
+name = "bear_v2_57"
+description = "a colour of the model bear"
+color = "#261102"
+roughness = 0.99955994
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.11
+width = 0.0045
+density = 0.85
+bend = 0.7
+
+[[material]]
+id = 2869
+name = "bear_v2_58"
+description = "a colour of the model bear"
+color = "#4a2b1f"
+roughness = 0.99955994
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.11
+width = 0.0045
+density = 0.85
+bend = 0.7
+
+[[material]]
+id = 2870
+name = "bear_v2_59"
+description = "a colour of the model bear"
+color = "#613b29"
+roughness = 0.99955994
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.11
+width = 0.0045
+density = 0.85
+bend = 0.7
+
+[[material]]
+id = 2871
+name = "bear_v2_60"
+description = "a colour of the model bear"
+color = "#7a4c32"
+roughness = 0.99955994
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.11
+width = 0.0045
+density = 0.85
+bend = 0.7
+
+[[material]]
+id = 2872
+name = "cat_v2_0"
+description = "a colour of the model cat"
+color = "#8e6998"
+roughness = 0.6833469
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2873
+name = "cat_v2_1"
+description = "a colour of the model cat"
+color = "#e0d5e6"
+roughness = 0.6833469
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2874
+name = "cat_v2_2"
+description = "a glowing colour of the model cat"
+color = "#422e97"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2875
+name = "cat_v2_3"
+description = "a glowing colour of the model cat"
+color = "#70dc2d"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2876
+name = "cat_v2_4"
+description = "a glowing colour of the model cat"
+color = "#4934a7"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2877
+name = "cat_v2_5"
+description = "a glowing colour of the model cat"
+color = "#503cb3"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2878
+name = "cat_v2_6"
+description = "a glowing colour of the model cat"
+color = "#5841c4"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2879
+name = "cat_v2_7"
+description = "a glowing colour of the model cat"
+color = "#644bde"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2880
+name = "cat_v2_8"
+description = "a glowing colour of the model cat"
+color = "#7559f7"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2881
+name = "cat_v2_9"
+description = "a colour of the model cat"
+color = "#161121"
+roughness = 0.8954027
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.012
+width = 0.0025
+density = 1.1
+bend = 0.4
+
+[[material]]
+id = 2882
+name = "cat_v2_10"
+description = "a colour of the model cat"
+color = "#211a2e"
+roughness = 0.8954027
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.012
+width = 0.0025
+density = 1.1
+bend = 0.4
+
+[[material]]
+id = 2883
+name = "cat_v2_11"
+description = "a colour of the model cat"
+color = "#312642"
+roughness = 0.8954027
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.012
+width = 0.0025
+density = 1.1
+bend = 0.4
+
+[[material]]
+id = 2884
+name = "cat_v2_12"
+description = "a colour of the model cat"
+color = "#3b2d4f"
+roughness = 0.8954027
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.012
+width = 0.0025
+density = 1.1
+bend = 0.4
+
+[[material]]
+id = 2885
+name = "cat_v2_13"
+description = "a colour of the model cat"
+color = "#443458"
+roughness = 0.8954027
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.012
+width = 0.0025
+density = 1.1
+bend = 0.4
+
+[[material]]
+id = 2886
+name = "cat_v2_14"
+description = "a colour of the model cat"
+color = "#6a587f"
+roughness = 0.8954027
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "skin"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2887
+name = "cat_v2_15"
+description = "a colour of the model cat"
+color = "#0f0d19"
+roughness = 0.3942025
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "leather"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2888
+name = "cat_v2_16"
+description = "a colour of the model cat"
+color = "#e485b4"
+roughness = 0.3942025
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "leather"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2889
+name = "cat_v2_17"
+description = "a colour of the model cat"
+color = "#0a0913"
+roughness = 0.90006465
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2890
+name = "cat_v2_18"
+description = "a colour of the model cat"
+color = "#0f0a14"
+roughness = 0.90006465
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.026
+width = 0.0028
+density = 1.1
+bend = 0.6
+
+[[material]]
+id = 2891
+name = "cat_v2_19"
+description = "a colour of the model cat"
+color = "#0f0a19"
+roughness = 0.90006465
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.026
+width = 0.0028
+density = 1.1
+bend = 0.6
+
+[[material]]
+id = 2892
+name = "cat_v2_20"
+description = "a colour of the model cat"
+color = "#140a19"
+roughness = 0.90006465
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2893
+name = "cat_v2_21"
+description = "a colour of the model cat"
+color = "#140a1e"
+roughness = 0.90006465
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2894
+name = "cat_v2_22"
+description = "a colour of the model cat"
+color = "#140f19"
+roughness = 0.90006465
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2895
+name = "cat_v2_23"
+description = "a colour of the model cat"
+color = "#140f1e"
+roughness = 0.90006465
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.026
+width = 0.0028
+density = 1.1
+bend = 0.6
+
+[[material]]
+id = 2896
+name = "cat_v2_24"
+description = "a colour of the model cat"
+color = "#140f23"
+roughness = 0.90006465
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2897
+name = "cat_v2_25"
+description = "a colour of the model cat"
+color = "#190f1e"
+roughness = 0.90006465
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2898
+name = "cat_v2_26"
+description = "a colour of the model cat"
+color = "#190f23"
+roughness = 0.90006465
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.026
+width = 0.0028
+density = 1.1
+bend = 0.6
+
+[[material]]
+id = 2899
+name = "cat_v2_27"
+description = "a colour of the model cat"
+color = "#191423"
+roughness = 0.90006465
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.026
+width = 0.0028
+density = 1.1
+bend = 0.6
+
+[[material]]
+id = 2900
+name = "cat_v2_28"
+description = "a colour of the model cat"
+color = "#191428"
+roughness = 0.90006465
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.026
+width = 0.0028
+density = 1.1
+bend = 0.6
+
+[[material]]
+id = 2901
+name = "cat_v2_29"
+description = "a colour of the model cat"
+color = "#1e1428"
+roughness = 0.90006465
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.026
+width = 0.0028
+density = 1.1
+bend = 0.6
+
+[[material]]
+id = 2902
+name = "cat_v2_30"
+description = "a colour of the model cat"
+color = "#1e142d"
+roughness = 0.90006465
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.026
+width = 0.0028
+density = 1.1
+bend = 0.6
+
+[[material]]
+id = 2903
+name = "cat_v2_31"
+description = "a colour of the model cat"
+color = "#1e1928"
+roughness = 0.90006465
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2904
+name = "cat_v2_32"
+description = "a colour of the model cat"
+color = "#1e192d"
+roughness = 0.90006465
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.026
+width = 0.0028
+density = 1.1
+bend = 0.6
+
+[[material]]
+id = 2905
+name = "cat_v2_33"
+description = "a colour of the model cat"
+color = "#23192d"
+roughness = 0.90006465
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2906
+name = "cat_v2_34"
+description = "a colour of the model cat"
+color = "#231932"
+roughness = 0.90006465
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.026
+width = 0.0028
+density = 1.1
+bend = 0.6
+
+[[material]]
+id = 2907
+name = "cat_v2_35"
+description = "a colour of the model cat"
+color = "#261937"
+roughness = 0.90006465
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2908
+name = "cat_v2_36"
+description = "a colour of the model cat"
+color = "#231e32"
+roughness = 0.90006465
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.026
+width = 0.0028
+density = 1.1
+bend = 0.6
+
+[[material]]
+id = 2909
+name = "cat_v2_37"
+description = "a colour of the model cat"
+color = "#231e37"
+roughness = 0.90006465
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2910
+name = "cat_v2_38"
+description = "a colour of the model cat"
+color = "#281e32"
+roughness = 0.90006465
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2911
+name = "cat_v2_39"
+description = "a colour of the model cat"
+color = "#281e37"
+roughness = 0.90006465
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.026
+width = 0.0028
+density = 1.1
+bend = 0.6
+
+[[material]]
+id = 2912
+name = "cat_v2_40"
+description = "a colour of the model cat"
+color = "#281e3c"
+roughness = 0.90006465
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.026
+width = 0.0028
+density = 1.1
+bend = 0.6
+
+[[material]]
+id = 2913
+name = "cat_v2_41"
+description = "a colour of the model cat"
+color = "#28233b"
+roughness = 0.90006465
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2914
+name = "cat_v2_42"
+description = "a colour of the model cat"
+color = "#2d1e3c"
+roughness = 0.90006465
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2915
+name = "cat_v2_43"
+description = "a colour of the model cat"
+color = "#2d233c"
+roughness = 0.90006465
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.026
+width = 0.0028
+density = 1.1
+bend = 0.6
+
+[[material]]
+id = 2916
+name = "cat_v2_44"
+description = "a colour of the model cat"
+color = "#2d2341"
+roughness = 0.90006465
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.026
+width = 0.0028
+density = 1.1
+bend = 0.6
+
+[[material]]
+id = 2917
+name = "cat_v2_45"
+description = "a colour of the model cat"
+color = "#2d2841"
+roughness = 0.90006465
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2918
+name = "cat_v2_46"
+description = "a colour of the model cat"
+color = "#322342"
+roughness = 0.90006465
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2919
+name = "cat_v2_47"
+description = "a colour of the model cat"
+color = "#322841"
+roughness = 0.90006465
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2920
+name = "cat_v2_48"
+description = "a colour of the model cat"
+color = "#322846"
+roughness = 0.90006465
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2921
+name = "cat_v2_49"
+description = "a colour of the model cat"
+color = "#372b4c"
+roughness = 0.90006465
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.026
+width = 0.0028
+density = 1.1
+bend = 0.6
+
+[[material]]
+id = 2922
+name = "cat_v2_50"
+description = "a colour of the model cat"
+color = "#372846"
+roughness = 0.90006465
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2923
+name = "cat_v2_51"
+description = "a colour of the model cat"
+color = "#3c2f51"
+roughness = 0.90006465
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2924
+name = "cat_v2_52"
+description = "a colour of the model cat"
+color = "#413458"
+roughness = 0.90006465
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2925
+name = "cat_v2_53"
+description = "a colour of the model cat"
+color = "#4a3c63"
+roughness = 0.90006465
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2926
+name = "cat_v2_54"
+description = "a colour of the model cat"
+color = "#36284a"
+roughness = 0.9989525
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.05
+width = 0.003
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2927
+name = "cat_v2_55"
+description = "a colour of the model cat"
+color = "#473960"
+roughness = 0.9989525
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.05
+width = 0.003
+density = 1.0
+bend = 0.6
+
+[[material]]
+id = 2928
+name = "cat_v2_56"
+description = "a colour of the model cat"
+color = "#604f80"
+roughness = 0.9989525
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "cloth"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2929
+name = "chicken_v2_0"
+description = "a colour of the model chicken"
+color = "#952d14"
+roughness = 0.66138214
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2930
+name = "chicken_v2_1"
+description = "a colour of the model chicken"
+color = "#8c601c"
+roughness = 0.66138214
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2931
+name = "chicken_v2_2"
+description = "a colour of the model chicken"
+color = "#230d09"
+roughness = 0.99822515
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.016
+width = 0.007
+density = 0.25
+bend = 0.2
+
+[[material]]
+id = 2932
+name = "chicken_v2_3"
+description = "a colour of the model chicken"
+color = "#32170f"
+roughness = 0.99822515
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.016
+width = 0.007
+density = 0.25
+bend = 0.2
+
+[[material]]
+id = 2933
+name = "chicken_v2_4"
+description = "a colour of the model chicken"
+color = "#462518"
+roughness = 0.99822515
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "leather"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2934
+name = "chicken_v2_5"
+description = "a colour of the model chicken"
+color = "#75472f"
+roughness = 0.99822515
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.016
+width = 0.007
+density = 0.25
+bend = 0.2
+
+[[material]]
+id = 2935
+name = "chicken_v2_6"
+description = "a colour of the model chicken"
+color = "#3e2213"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.024
+width = 0.008
+density = 0.35
+bend = 0.3
+
+[[material]]
+id = 2936
+name = "chicken_v2_7"
+description = "a colour of the model chicken"
+color = "#472714"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.024
+width = 0.008
+density = 0.35
+bend = 0.3
+
+[[material]]
+id = 2937
+name = "chicken_v2_8"
+description = "a colour of the model chicken"
+color = "#492919"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.024
+width = 0.008
+density = 0.35
+bend = 0.3
+
+[[material]]
+id = 2938
+name = "chicken_v2_9"
+description = "a colour of the model chicken"
+color = "#53392b"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.024
+width = 0.008
+density = 0.35
+bend = 0.3
+
+[[material]]
+id = 2939
+name = "chicken_v2_10"
+description = "a colour of the model chicken"
+color = "#55321a"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2940
+name = "chicken_v2_11"
+description = "a colour of the model chicken"
+color = "#502914"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2941
+name = "chicken_v2_12"
+description = "a colour of the model chicken"
+color = "#502d19"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.024
+width = 0.008
+density = 0.35
+bend = 0.3
+
+[[material]]
+id = 2942
+name = "chicken_v2_13"
+description = "a colour of the model chicken"
+color = "#5b4537"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.024
+width = 0.008
+density = 0.35
+bend = 0.3
+
+[[material]]
+id = 2943
+name = "chicken_v2_14"
+description = "a colour of the model chicken"
+color = "#552b14"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2944
+name = "chicken_v2_15"
+description = "a colour of the model chicken"
+color = "#552d19"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.024
+width = 0.008
+density = 0.35
+bend = 0.3
+
+[[material]]
+id = 2945
+name = "chicken_v2_16"
+description = "a colour of the model chicken"
+color = "#5a2d19"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2946
+name = "chicken_v2_17"
+description = "a colour of the model chicken"
+color = "#5a3219"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.024
+width = 0.008
+density = 0.35
+bend = 0.3
+
+[[material]]
+id = 2947
+name = "chicken_v2_18"
+description = "a colour of the model chicken"
+color = "#5f321d"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.024
+width = 0.008
+density = 0.35
+bend = 0.3
+
+[[material]]
+id = 2948
+name = "chicken_v2_19"
+description = "a colour of the model chicken"
+color = "#5f371e"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2949
+name = "chicken_v2_20"
+description = "a colour of the model chicken"
+color = "#65361e"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.024
+width = 0.008
+density = 0.35
+bend = 0.3
+
+[[material]]
+id = 2950
+name = "chicken_v2_21"
+description = "a colour of the model chicken"
+color = "#683c24"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2951
+name = "chicken_v2_22"
+description = "a colour of the model chicken"
+color = "#673c1e"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2952
+name = "chicken_v2_23"
+description = "a colour of the model chicken"
+color = "#684c38"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2953
+name = "chicken_v2_24"
+description = "a colour of the model chicken"
+color = "#684f41"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.024
+width = 0.008
+density = 0.35
+bend = 0.3
+
+[[material]]
+id = 2954
+name = "chicken_v2_25"
+description = "a colour of the model chicken"
+color = "#715647"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.024
+width = 0.008
+density = 0.35
+bend = 0.3
+
+[[material]]
+id = 2955
+name = "chicken_v2_26"
+description = "a colour of the model chicken"
+color = "#6e3c21"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2956
+name = "chicken_v2_27"
+description = "a colour of the model chicken"
+color = "#734023"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.024
+width = 0.008
+density = 0.35
+bend = 0.3
+
+[[material]]
+id = 2957
+name = "chicken_v2_28"
+description = "a colour of the model chicken"
+color = "#7b4325"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.024
+width = 0.008
+density = 0.35
+bend = 0.3
+
+[[material]]
+id = 2958
+name = "chicken_v2_29"
+description = "a colour of the model chicken"
+color = "#854f29"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2959
+name = "chicken_v2_30"
+description = "a colour of the model chicken"
+color = "#7f6050"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.024
+width = 0.008
+density = 0.35
+bend = 0.3
+
+[[material]]
+id = 2960
+name = "chicken_v2_31"
+description = "a colour of the model chicken"
+color = "#8b6a57"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2961
+name = "chicken_v2_32"
+description = "a colour of the model chicken"
+color = "#9e5c2d"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.024
+width = 0.008
+density = 0.35
+bend = 0.3
+
+[[material]]
+id = 2962
+name = "chicken_v2_33"
+description = "a colour of the model chicken"
+color = "#a38463"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2963
+name = "chicken_v2_34"
+description = "a colour of the model chicken"
+color = "#744219"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.03
+width = 0.008
+density = 0.35
+bend = 0.35
+
+[[material]]
+id = 2964
+name = "chicken_v2_35"
+description = "a colour of the model chicken"
+color = "#864d1e"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.03
+width = 0.008
+density = 0.35
+bend = 0.35
+
+[[material]]
+id = 2965
+name = "chicken_v2_36"
+description = "a colour of the model chicken"
+color = "#985a21"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.03
+width = 0.008
+density = 0.35
+bend = 0.35
+
+[[material]]
+id = 2966
+name = "chicken_v2_37"
+description = "a colour of the model chicken"
+color = "#c0772a"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "cloth"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2967
+name = "imp_v2_0"
+description = "a colour of the model imp"
+color = "#110505"
+roughness = 0.78245133
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2968
+name = "imp_v2_1"
+description = "a colour of the model imp"
+color = "#1d0708"
+roughness = 0.78245133
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2969
+name = "imp_v2_2"
+description = "a colour of the model imp"
+color = "#2f080c"
+roughness = 0.78245133
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2970
+name = "imp_v2_3"
+description = "a colour of the model imp"
+color = "#430c11"
+roughness = 0.78245133
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2971
+name = "imp_v2_4"
+description = "a colour of the model imp"
+color = "#540f0a"
+roughness = 0.78245133
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2972
+name = "imp_v2_5"
+description = "a colour of the model imp"
+color = "#500f15"
+roughness = 0.78245133
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2973
+name = "imp_v2_6"
+description = "a colour of the model imp"
+color = "#64140f"
+roughness = 0.78245133
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2974
+name = "imp_v2_7"
+description = "a colour of the model imp"
+color = "#63171f"
+roughness = 0.78245133
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2975
+name = "imp_v2_8"
+description = "a colour of the model imp"
+color = "#72180f"
+roughness = 0.78245133
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2976
+name = "imp_v2_9"
+description = "a colour of the model imp"
+color = "#77191a"
+roughness = 0.78245133
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2977
+name = "imp_v2_10"
+description = "a colour of the model imp"
+color = "#841f19"
+roughness = 0.78245133
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2978
+name = "imp_v2_11"
+description = "a colour of the model imp"
+color = "#7f190f"
+roughness = 0.78245133
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2979
+name = "imp_v2_12"
+description = "a colour of the model imp"
+color = "#821914"
+roughness = 0.78245133
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2980
+name = "imp_v2_13"
+description = "a colour of the model imp"
+color = "#8f1e14"
+roughness = 0.78245133
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2981
+name = "imp_v2_14"
+description = "a colour of the model imp"
+color = "#8c1e2d"
+roughness = 0.78245133
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2982
+name = "imp_v2_15"
+description = "a colour of the model imp"
+color = "#972521"
+roughness = 0.78245133
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2983
+name = "imp_v2_16"
+description = "a colour of the model imp"
+color = "#a42623"
+roughness = 0.78245133
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2984
+name = "imp_v2_17"
+description = "a colour of the model imp"
+color = "#c7583d"
+roughness = 0.78245133
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2985
+name = "imp_v2_18"
+description = "a colour of the model imp"
+color = "#bb2c1f"
+roughness = 0.78245133
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2986
+name = "imp_v2_19"
+description = "a glowing colour of the model imp"
+color = "#dca50f"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2987
+name = "imp_v2_20"
+description = "a glowing colour of the model imp"
+color = "#f3b712"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2988
+name = "imp_v2_21"
+description = "a glowing colour of the model imp"
+color = "#ffc914"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2989
+name = "imp_v2_22"
+description = "a glowing colour of the model imp"
+color = "#ffd714"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2990
+name = "imp_v2_23"
+description = "a colour of the model imp"
+color = "#251111"
+roughness = 0.5601217
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "leather"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2991
+name = "imp_v2_24"
+description = "a colour of the model imp"
+color = "#381b1b"
+roughness = 0.5601217
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "leather"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2992
+name = "imp_v2_25"
+description = "a colour of the model imp"
+color = "#190505"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2993
+name = "imp_v2_26"
+description = "a colour of the model imp"
+color = "#1e0507"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.045
+width = 0.004
+density = 0.9
+bend = 0.7
+
+[[material]]
+id = 2994
+name = "imp_v2_27"
+description = "a colour of the model imp"
+color = "#23090a"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.045
+width = 0.004
+density = 0.9
+bend = 0.7
+
+[[material]]
+id = 2995
+name = "imp_v2_28"
+description = "a colour of the model imp"
+color = "#280a0a"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.045
+width = 0.004
+density = 0.9
+bend = 0.7
+
+[[material]]
+id = 2996
+name = "imp_v2_29"
+description = "a colour of the model imp"
+color = "#2f0b0b"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.045
+width = 0.004
+density = 0.9
+bend = 0.7
+
+[[material]]
+id = 2997
+name = "imp_v2_30"
+description = "a colour of the model imp"
+color = "#390f0f"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2998
+name = "imp_v2_31"
+description = "a colour of the model imp"
+color = "#431212"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 2999
+name = "imp_v2_32"
+description = "a colour of the model imp"
+color = "#531817"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3000
+name = "imp_v2_33"
+description = "a colour of the model imp"
+color = "#593f29"
+roughness = 0.5539883
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "bark"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3001
+name = "imp_v2_34"
+description = "a colour of the model imp"
+color = "#83603d"
+roughness = 0.5539883
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "bark"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3002
+name = "gloomling_v2_0"
+description = "a colour of the model gloomling"
+color = "#190f2d"
+roughness = 0.82224226
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3003
+name = "gloomling_v2_1"
+description = "a colour of the model gloomling"
+color = "#201436"
+roughness = 0.82224226
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3004
+name = "gloomling_v2_2"
+description = "a colour of the model gloomling"
+color = "#2a1c40"
+roughness = 0.82224226
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3005
+name = "gloomling_v2_3"
+description = "a colour of the model gloomling"
+color = "#2f1e50"
+roughness = 0.82224226
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3006
+name = "gloomling_v2_4"
+description = "a colour of the model gloomling"
+color = "#302444"
+roughness = 0.82224226
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3007
+name = "gloomling_v2_5"
+description = "a colour of the model gloomling"
+color = "#322353"
+roughness = 0.82224226
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3008
+name = "gloomling_v2_6"
+description = "a colour of the model gloomling"
+color = "#37284e"
+roughness = 0.82224226
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3009
+name = "gloomling_v2_7"
+description = "a colour of the model gloomling"
+color = "#37235a"
+roughness = 0.82224226
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3010
+name = "gloomling_v2_8"
+description = "a colour of the model gloomling"
+color = "#37235f"
+roughness = 0.82224226
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3011
+name = "gloomling_v2_9"
+description = "a colour of the model gloomling"
+color = "#3c2863"
+roughness = 0.82224226
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3012
+name = "gloomling_v2_10"
+description = "a colour of the model gloomling"
+color = "#3c2d53"
+roughness = 0.82224226
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3013
+name = "gloomling_v2_11"
+description = "a colour of the model gloomling"
+color = "#412a69"
+roughness = 0.82224226
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3014
+name = "gloomling_v2_12"
+description = "a colour of the model gloomling"
+color = "#442e70"
+roughness = 0.82224226
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3015
+name = "gloomling_v2_13"
+description = "a colour of the model gloomling"
+color = "#423258"
+roughness = 0.82224226
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3016
+name = "gloomling_v2_14"
+description = "a colour of the model gloomling"
+color = "#453560"
+roughness = 0.82224226
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3017
+name = "gloomling_v2_15"
+description = "a colour of the model gloomling"
+color = "#574373"
+roughness = 0.82224226
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3018
+name = "gloomling_v2_16"
+description = "a colour of the model gloomling"
+color = "#573e89"
+roughness = 0.82224226
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3019
+name = "gloomling_v2_17"
+description = "a colour of the model gloomling"
+color = "#4d3a65"
+roughness = 0.82224226
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3020
+name = "gloomling_v2_18"
+description = "a colour of the model gloomling"
+color = "#6c4eaa"
+roughness = 0.82224226
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3021
+name = "gloomling_v2_19"
+description = "a colour of the model gloomling"
+color = "#8b65d5"
+roughness = 0.82224226
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3022
+name = "gloomling_v2_20"
+description = "a glowing colour of the model gloomling"
+color = "#895f1a"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3023
+name = "gloomling_v2_21"
+description = "a glowing colour of the model gloomling"
+color = "#7659df"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3024
+name = "gloomling_v2_22"
+description = "a glowing colour of the model gloomling"
+color = "#b0821b"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3025
+name = "gloomling_v2_23"
+description = "a colour of the model gloomling"
+color = "#0d0319"
+roughness = 0.39754555
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "leather"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3026
+name = "gloomling_v2_24"
+description = "a colour of the model gloomling"
+color = "#a196a8"
+roughness = 0.39754555
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "leather"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3027
+name = "gloomling_v2_25"
+description = "a colour of the model gloomling"
+color = "#3d2c5c"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.06
+width = 0.005
+density = 0.7
+bend = 0.9
+
+[[material]]
+id = 3028
+name = "gloomling_v2_26"
+description = "a colour of the model gloomling"
+color = "#574280"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.06
+width = 0.005
+density = 0.7
+bend = 0.9
+
+[[material]]
+id = 3029
+name = "skeleton_v2_0"
+description = "a colour of the model skeleton"
+color = "#341a0d"
+roughness = 0.81029445
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3030
+name = "skeleton_v2_1"
+description = "a colour of the model skeleton"
+color = "#502e1a"
+roughness = 0.81029445
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3031
+name = "skeleton_v2_2"
+description = "a colour of the model skeleton"
+color = "#57463a"
+roughness = 0.81029445
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3032
+name = "skeleton_v2_3"
+description = "a colour of the model skeleton"
+color = "#655249"
+roughness = 0.81029445
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3033
+name = "skeleton_v2_4"
+description = "a colour of the model skeleton"
+color = "#624c3d"
+roughness = 0.81029445
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3034
+name = "skeleton_v2_5"
+description = "a colour of the model skeleton"
+color = "#725a47"
+roughness = 0.81029445
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3035
+name = "skeleton_v2_6"
+description = "a colour of the model skeleton"
+color = "#725c52"
+roughness = 0.81029445
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3036
+name = "skeleton_v2_7"
+description = "a colour of the model skeleton"
+color = "#7f6a51"
+roughness = 0.81029445
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3037
+name = "skeleton_v2_8"
+description = "a colour of the model skeleton"
+color = "#7e695d"
+roughness = 0.81029445
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3038
+name = "skeleton_v2_9"
+description = "a colour of the model skeleton"
+color = "#8a7464"
+roughness = 0.81029445
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3039
+name = "skeleton_v2_10"
+description = "a colour of the model skeleton"
+color = "#968266"
+roughness = 0.81029445
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3040
+name = "skeleton_v2_11"
+description = "a colour of the model skeleton"
+color = "#9e8974"
+roughness = 0.81029445
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3041
+name = "skeleton_v2_12"
+description = "a colour of the model skeleton"
+color = "#ac9676"
+roughness = 0.81029445
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3042
+name = "skeleton_v2_13"
+description = "a colour of the model skeleton"
+color = "#af987f"
+roughness = 0.81029445
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3043
+name = "skeleton_v2_14"
+description = "a colour of the model skeleton"
+color = "#b6a27f"
+roughness = 0.81029445
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3044
+name = "skeleton_v2_15"
+description = "a colour of the model skeleton"
+color = "#b9a48a"
+roughness = 0.81029445
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3045
+name = "skeleton_v2_16"
+description = "a colour of the model skeleton"
+color = "#c9b295"
+roughness = 0.81029445
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3046
+name = "skeleton_v2_17"
+description = "a colour of the model skeleton"
+color = "#dec9a3"
+roughness = 0.81029445
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3047
+name = "skeleton_v2_18"
+description = "a colour of the model skeleton"
+color = "#fcf0c4"
+roughness = 0.81029445
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3048
+name = "skeleton_v2_19"
+description = "a metal colour of the model skeleton"
+color = "#512817"
+roughness = 0.6
+emission = 0.0
+metal = true
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3049
+name = "skeleton_v2_20"
+description = "a metal colour of the model skeleton"
+color = "#66341d"
+roughness = 0.6
+emission = 0.0
+metal = true
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3050
+name = "skeleton_v2_21"
+description = "a metal colour of the model skeleton"
+color = "#70391e"
+roughness = 0.6
+emission = 0.0
+metal = true
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3051
+name = "skeleton_v2_22"
+description = "a colour of the model skeleton"
+color = "#1b110f"
+roughness = 0.9585895
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "leather"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3052
+name = "skeleton_v2_23"
+description = "a colour of the model skeleton"
+color = "#fdfdfe"
+roughness = 0.9585895
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "leather"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3053
+name = "skeleton_v2_24"
+description = "a colour of the model skeleton"
+color = "#2f2121"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "cloth"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3054
+name = "skeleton_v2_25"
+description = "a colour of the model skeleton"
+color = "#473530"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "cloth"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3055
+name = "zombie_farmer_v2_0"
+description = "a colour of the model zombie_farmer"
+color = "#382a1f"
+roughness = 0.8289467
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3056
+name = "zombie_farmer_v2_1"
+description = "a colour of the model zombie_farmer"
+color = "#726140"
+roughness = 0.8289467
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3057
+name = "zombie_farmer_v2_2"
+description = "a colour of the model zombie_farmer"
+color = "#636c44"
+roughness = 0.8289467
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3058
+name = "zombie_farmer_v2_3"
+description = "a colour of the model zombie_farmer"
+color = "#796446"
+roughness = 0.8289467
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3059
+name = "zombie_farmer_v2_4"
+description = "a colour of the model zombie_farmer"
+color = "#68523a"
+roughness = 0.8289467
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3060
+name = "zombie_farmer_v2_5"
+description = "a colour of the model zombie_farmer"
+color = "#6f7c4b"
+roughness = 0.8289467
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3061
+name = "zombie_farmer_v2_6"
+description = "a colour of the model zombie_farmer"
+color = "#806c46"
+roughness = 0.8289467
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3062
+name = "zombie_farmer_v2_7"
+description = "a colour of the model zombie_farmer"
+color = "#86704b"
+roughness = 0.8289467
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3063
+name = "zombie_farmer_v2_8"
+description = "a colour of the model zombie_farmer"
+color = "#8e935a"
+roughness = 0.8289467
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3064
+name = "zombie_farmer_v2_9"
+description = "a glowing colour of the model zombie_farmer"
+color = "#c6ea46"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3065
+name = "zombie_farmer_v2_10"
+description = "a glowing colour of the model zombie_farmer"
+color = "#caf148"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3066
+name = "zombie_farmer_v2_11"
+description = "a colour of the model zombie_farmer"
+color = "#2c1f15"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.075
+width = 0.004
+density = 0.9
+bend = 0.7
+
+[[material]]
+id = 3067
+name = "zombie_farmer_v2_12"
+description = "a colour of the model zombie_farmer"
+color = "#3d2c1e"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.075
+width = 0.004
+density = 0.9
+bend = 0.7
+
+[[material]]
+id = 3068
+name = "zombie_moss_v2_0"
+description = "a colour of the model zombie_moss"
+color = "#1a150d"
+roughness = 0.8296701
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3069
+name = "zombie_moss_v2_1"
+description = "a colour of the model zombie_moss"
+color = "#231b10"
+roughness = 0.8296701
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3070
+name = "zombie_moss_v2_2"
+description = "a colour of the model zombie_moss"
+color = "#2c2615"
+roughness = 0.8296701
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3071
+name = "zombie_moss_v2_3"
+description = "a colour of the model zombie_moss"
+color = "#281e14"
+roughness = 0.8296701
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3072
+name = "zombie_moss_v2_4"
+description = "a colour of the model zombie_moss"
+color = "#34381b"
+roughness = 0.8296701
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3073
+name = "zombie_moss_v2_5"
+description = "a colour of the model zombie_moss"
+color = "#3d441f"
+roughness = 0.8296701
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3074
+name = "zombie_moss_v2_6"
+description = "a colour of the model zombie_moss"
+color = "#444e23"
+roughness = 0.8296701
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3075
+name = "zombie_moss_v2_7"
+description = "a colour of the model zombie_moss"
+color = "#4e5e34"
+roughness = 0.8296701
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3076
+name = "zombie_moss_v2_8"
+description = "a colour of the model zombie_moss"
+color = "#495623"
+roughness = 0.8296701
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3077
+name = "zombie_moss_v2_9"
+description = "a colour of the model zombie_moss"
+color = "#596b48"
+roughness = 0.8296701
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3078
+name = "zombie_moss_v2_10"
+description = "a colour of the model zombie_moss"
+color = "#627c53"
+roughness = 0.8296701
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3079
+name = "zombie_moss_v2_11"
+description = "a colour of the model zombie_moss"
+color = "#6f875b"
+roughness = 0.8296701
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3080
+name = "zombie_moss_v2_12"
+description = "a colour of the model zombie_moss"
+color = "#b23d24"
+roughness = 0.8296701
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3081
+name = "zombie_moss_v2_13"
+description = "a glowing colour of the model zombie_moss"
+color = "#c3e846"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3082
+name = "zombie_moss_v2_14"
+description = "a glowing colour of the model zombie_moss"
+color = "#c8eb46"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3083
+name = "zombie_moss_v2_15"
+description = "a colour of the model zombie_moss"
+color = "#415a12"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.045
+width = 0.005
+density = 0.9
+bend = 0.4
+
+[[material]]
+id = 3084
+name = "zombie_moss_v2_16"
+description = "a colour of the model zombie_moss"
+color = "#5f8a1b"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.045
+width = 0.005
+density = 0.9
+bend = 0.4
+
+[[material]]
+id = 3085
+name = "zombie_frost_v2_0"
+description = "a colour of the model zombie_frost"
+color = "#0f1725"
+roughness = 0.8298902
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3086
+name = "zombie_frost_v2_1"
+description = "a colour of the model zombie_frost"
+color = "#141f30"
+roughness = 0.8298902
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3087
+name = "zombie_frost_v2_2"
+description = "a colour of the model zombie_frost"
+color = "#2d2c36"
+roughness = 0.8298902
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3088
+name = "zombie_frost_v2_3"
+description = "a colour of the model zombie_frost"
+color = "#ed731d"
+roughness = 0.8298902
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3089
+name = "zombie_frost_v2_4"
+description = "a colour of the model zombie_frost"
+color = "#7a879a"
+roughness = 0.8298902
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3090
+name = "zombie_frost_v2_5"
+description = "a colour of the model zombie_frost"
+color = "#9ab7c6"
+roughness = 0.8298902
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3091
+name = "zombie_frost_v2_6"
+description = "a colour of the model zombie_frost"
+color = "#cf5512"
+roughness = 0.8298902
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3092
+name = "zombie_frost_v2_7"
+description = "a colour of the model zombie_frost"
+color = "#e25e14"
+roughness = 0.8298902
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3093
+name = "zombie_frost_v2_8"
+description = "a glowing colour of the model zombie_frost"
+color = "#d5ff4b"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3094
+name = "zombie_frost_v2_9"
+description = "a glowing colour of the model zombie_frost"
+color = "#ddff4f"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3095
+name = "zombie_frost_v2_10"
+description = "a colour of the model zombie_frost"
+color = "#afa7b8"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3096
+name = "zombie_frost_v2_11"
+description = "a colour of the model zombie_frost"
+color = "#f3f1f6"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.06
+width = 0.004
+density = 0.9
+bend = 0.6
+
+[[material]]
+id = 3097
+name = "town_villager_v2_0"
+description = "a colour of the model town_villager"
+color = "#311b0e"
+roughness = 0.832354
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3098
+name = "town_villager_v2_1"
+description = "a colour of the model town_villager"
+color = "#533219"
+roughness = 0.832354
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3099
+name = "town_villager_v2_2"
+description = "a colour of the model town_villager"
+color = "#402513"
+roughness = 0.832354
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3100
+name = "town_villager_v2_3"
+description = "a colour of the model town_villager"
+color = "#686134"
+roughness = 0.832354
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3101
+name = "town_villager_v2_4"
+description = "a colour of the model town_villager"
+color = "#4a2b16"
+roughness = 0.832354
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3102
+name = "town_villager_v2_5"
+description = "a colour of the model town_villager"
+color = "#502d17"
+roughness = 0.832354
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3103
+name = "town_villager_v2_6"
+description = "a colour of the model town_villager"
+color = "#61391b"
+roughness = 0.832354
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3104
+name = "town_villager_v2_7"
+description = "a colour of the model town_villager"
+color = "#885445"
+roughness = 0.832354
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3105
+name = "town_villager_v2_8"
+description = "a colour of the model town_villager"
+color = "#8d5b4c"
+roughness = 0.832354
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3106
+name = "town_villager_v2_9"
+description = "a colour of the model town_villager"
+color = "#82675b"
+roughness = 0.832354
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3107
+name = "town_villager_v2_10"
+description = "a colour of the model town_villager"
+color = "#7c933a"
+roughness = 0.832354
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3108
+name = "town_villager_v2_11"
+description = "a colour of the model town_villager"
+color = "#8f5b44"
+roughness = 0.832354
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3109
+name = "town_villager_v2_12"
+description = "a colour of the model town_villager"
+color = "#987e66"
+roughness = 0.832354
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3110
+name = "town_villager_v2_13"
+description = "a colour of the model town_villager"
+color = "#937663"
+roughness = 0.832354
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3111
+name = "town_villager_v2_14"
+description = "a colour of the model town_villager"
+color = "#9a624d"
+roughness = 0.832354
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3112
+name = "town_villager_v2_15"
+description = "a colour of the model town_villager"
+color = "#af957a"
+roughness = 0.832354
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3113
+name = "town_villager_v2_16"
+description = "a colour of the model town_villager"
+color = "#aa725a"
+roughness = 0.832354
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3114
+name = "town_villager_v2_17"
+description = "a colour of the model town_villager"
+color = "#a08669"
+roughness = 0.832354
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3115
+name = "town_villager_v2_18"
+description = "a colour of the model town_villager"
+color = "#a7896e"
+roughness = 0.832354
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3116
+name = "town_villager_v2_19"
+description = "a colour of the model town_villager"
+color = "#ac8969"
+roughness = 0.832354
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3117
+name = "town_villager_v2_20"
+description = "a colour of the model town_villager"
+color = "#c28456"
+roughness = 0.832354
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3118
+name = "town_villager_v2_21"
+description = "a colour of the model town_villager"
+color = "#c6ac8b"
+roughness = 0.832354
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3119
+name = "town_villager_v2_22"
+description = "a colour of the model town_villager"
+color = "#dbc39c"
+roughness = 0.832354
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3120
+name = "town_villager_v2_23"
+description = "a colour of the model town_villager"
+color = "#2e160a"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.035
+width = 0.004
+density = 0.9
+bend = 0.5
+
+[[material]]
+id = 3121
+name = "town_villager_v2_24"
+description = "a colour of the model town_villager"
+color = "#3d1d0f"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.035
+width = 0.004
+density = 0.9
+bend = 0.5
+
+[[material]]
+id = 3122
+name = "town_villager_v2_25"
+description = "a colour of the model town_villager"
+color = "#a07b2f"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.028
+width = 0.003
+density = 0.35
+bend = 0.1
+
+[[material]]
+id = 3123
+name = "town_villager_v2_26"
+description = "a colour of the model town_villager"
+color = "#bd9238"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.028
+width = 0.003
+density = 0.35
+bend = 0.1
+
+[[material]]
+id = 3124
+name = "town_villager_v2_27"
+description = "a colour of the model town_villager"
+color = "#e9be47"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.028
+width = 0.003
+density = 0.35
+bend = 0.1
+
+[[material]]
+id = 3125
+name = "town_archer_v2_0"
+description = "a colour of the model town_archer"
+color = "#25150a"
+roughness = 0.8573132
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3126
+name = "town_archer_v2_1"
+description = "a colour of the model town_archer"
+color = "#192f14"
+roughness = 0.8573132
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3127
+name = "town_archer_v2_2"
+description = "a colour of the model town_archer"
+color = "#1b3918"
+roughness = 0.8573132
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3128
+name = "town_archer_v2_3"
+description = "a colour of the model town_archer"
+color = "#1f431a"
+roughness = 0.8573132
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3129
+name = "town_archer_v2_4"
+description = "a colour of the model town_archer"
+color = "#24511d"
+roughness = 0.8573132
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3130
+name = "town_archer_v2_5"
+description = "a colour of the model town_archer"
+color = "#233c1e"
+roughness = 0.8573132
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3131
+name = "town_archer_v2_6"
+description = "a colour of the model town_archer"
+color = "#284823"
+roughness = 0.8573132
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3132
+name = "town_archer_v2_7"
+description = "a colour of the model town_archer"
+color = "#305d28"
+roughness = 0.8573132
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3133
+name = "town_archer_v2_8"
+description = "a colour of the model town_archer"
+color = "#32692b"
+roughness = 0.8573132
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3134
+name = "town_archer_v2_9"
+description = "a colour of the model town_archer"
+color = "#301b0d"
+roughness = 0.8573132
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3135
+name = "town_archer_v2_10"
+description = "a colour of the model town_archer"
+color = "#2f5227"
+roughness = 0.8573132
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3136
+name = "town_archer_v2_11"
+description = "a colour of the model town_archer"
+color = "#3e2313"
+roughness = 0.8573132
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3137
+name = "town_archer_v2_12"
+description = "a colour of the model town_archer"
+color = "#492a17"
+roughness = 0.8573132
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3138
+name = "town_archer_v2_13"
+description = "a colour of the model town_archer"
+color = "#553119"
+roughness = 0.8573132
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3139
+name = "town_archer_v2_14"
+description = "a colour of the model town_archer"
+color = "#755b49"
+roughness = 0.8573132
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3140
+name = "town_archer_v2_15"
+description = "a colour of the model town_archer"
+color = "#74421b"
+roughness = 0.8573132
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3141
+name = "town_archer_v2_16"
+description = "a colour of the model town_archer"
+color = "#b49d8e"
+roughness = 0.8573132
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3142
+name = "town_archer_v2_17"
+description = "a colour of the model town_archer"
+color = "#997457"
+roughness = 0.8573132
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3143
+name = "town_archer_v2_18"
+description = "a colour of the model town_archer"
+color = "#a88c69"
+roughness = 0.8573132
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3144
+name = "town_archer_v2_19"
+description = "a colour of the model town_archer"
+color = "#be996f"
+roughness = 0.8573132
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3145
+name = "town_archer_v2_20"
+description = "a colour of the model town_archer"
+color = "#bd6f28"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3146
+name = "town_archer_v2_21"
+description = "a colour of the model town_archer"
+color = "#db812f"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3147
+name = "treant_v2_0"
+description = "a colour of the model treant"
+color = "#3c2315"
+roughness = 0.9276345
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3148
+name = "treant_v2_1"
+description = "a colour of the model treant"
+color = "#492c19"
+roughness = 0.9276345
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3149
+name = "treant_v2_2"
+description = "a colour of the model treant"
+color = "#59361f"
+roughness = 0.9276345
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3150
+name = "treant_v2_3"
+description = "a colour of the model treant"
+color = "#80542e"
+roughness = 0.9276345
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3151
+name = "treant_v2_4"
+description = "a colour of the model treant"
+color = "#c37782"
+roughness = 0.9276345
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3152
+name = "treant_v2_5"
+description = "a glowing colour of the model treant"
+color = "#60832e"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3153
+name = "treant_v2_6"
+description = "a glowing colour of the model treant"
+color = "#82bc3c"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3154
+name = "treant_v2_7"
+description = "a glowing colour of the model treant"
+color = "#98dd45"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3155
+name = "treant_v2_8"
+description = "a glowing colour of the model treant"
+color = "#d6ff69"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3156
+name = "treant_v2_9"
+description = "a colour of the model treant"
+color = "#0e0601"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "bark"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3157
+name = "treant_v2_10"
+description = "a colour of the model treant"
+color = "#140a04"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "bark"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3158
+name = "treant_v2_11"
+description = "a colour of the model treant"
+color = "#190c05"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "bark"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3159
+name = "treant_v2_12"
+description = "a colour of the model treant"
+color = "#190f0a"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "bark"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3160
+name = "treant_v2_13"
+description = "a colour of the model treant"
+color = "#1f0f06"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "bark"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3161
+name = "treant_v2_14"
+description = "a colour of the model treant"
+color = "#231405"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "bark"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3162
+name = "treant_v2_15"
+description = "a colour of the model treant"
+color = "#23140a"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "bark"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3163
+name = "treant_v2_16"
+description = "a colour of the model treant"
+color = "#28140a"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "bark"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3164
+name = "treant_v2_17"
+description = "a colour of the model treant"
+color = "#28140f"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "bark"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3165
+name = "treant_v2_18"
+description = "a colour of the model treant"
+color = "#2c190b"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "bark"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3166
+name = "treant_v2_19"
+description = "a colour of the model treant"
+color = "#321b0e"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "bark"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3167
+name = "treant_v2_20"
+description = "a colour of the model treant"
+color = "#381e0f"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "bark"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3168
+name = "treant_v2_21"
+description = "a colour of the model treant"
+color = "#3f2313"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "bark"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3169
+name = "treant_v2_22"
+description = "a colour of the model treant"
+color = "#4b2b16"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "bark"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3170
+name = "treant_v2_23"
+description = "a colour of the model treant"
+color = "#653d20"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "bark"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3171
+name = "treant_v2_24"
+description = "a colour of the model treant"
+color = "#83512b"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "bark"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3172
+name = "treant_v2_25"
+description = "a colour of the model treant"
+color = "#194015"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "leaves"
+length = 0.06
+width = 0.032
+density = 1.6
+bend = 0.35
+
+[[material]]
+id = 3173
+name = "treant_v2_26"
+description = "a colour of the model treant"
+color = "#25581c"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "leaves"
+length = 0.06
+width = 0.032
+density = 1.6
+bend = 0.35
+
+[[material]]
+id = 3174
+name = "treant_v2_27"
+description = "a colour of the model treant"
+color = "#306e21"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "leaves"
+length = 0.06
+width = 0.032
+density = 1.6
+bend = 0.35
+
+[[material]]
+id = 3175
+name = "treant_v2_28"
+description = "a colour of the model treant"
+color = "#418b28"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "leaves"
+length = 0.06
+width = 0.032
+density = 1.6
+bend = 0.35
+
+[[material]]
+id = 3176
+name = "treant_v2_29"
+description = "a colour of the model treant"
+color = "#5eae2f"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "leaves"
+length = 0.06
+width = 0.032
+density = 1.6
+bend = 0.35
+
+[[material]]
+id = 3177
+name = "boss_bramble_v2_0"
+description = "a colour of the model boss_bramble"
+color = "#3e2516"
+roughness = 0.92739314
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3178
+name = "boss_bramble_v2_1"
+description = "a colour of the model boss_bramble"
+color = "#79502b"
+roughness = 0.92739314
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3179
+name = "boss_bramble_v2_2"
+description = "a colour of the model boss_bramble"
+color = "#cf5184"
+roughness = 0.92739314
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3180
+name = "boss_bramble_v2_3"
+description = "a colour of the model boss_bramble"
+color = "#b2967b"
+roughness = 0.92739314
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3181
+name = "boss_bramble_v2_4"
+description = "a glowing colour of the model boss_bramble"
+color = "#5b7a2a"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3182
+name = "boss_bramble_v2_5"
+description = "a glowing colour of the model boss_bramble"
+color = "#689031"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3183
+name = "boss_bramble_v2_6"
+description = "a glowing colour of the model boss_bramble"
+color = "#7fb53a"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3184
+name = "boss_bramble_v2_7"
+description = "a glowing colour of the model boss_bramble"
+color = "#94d743"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3185
+name = "boss_bramble_v2_8"
+description = "a glowing colour of the model boss_bramble"
+color = "#a8f34d"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3186
+name = "boss_bramble_v2_9"
+description = "a colour of the model boss_bramble"
+color = "#190a00"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "bark"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3187
+name = "boss_bramble_v2_10"
+description = "a colour of the model boss_bramble"
+color = "#190a05"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "bark"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3188
+name = "boss_bramble_v2_11"
+description = "a colour of the model boss_bramble"
+color = "#190f05"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "bark"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3189
+name = "boss_bramble_v2_12"
+description = "a colour of the model boss_bramble"
+color = "#1e0f05"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "bark"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3190
+name = "boss_bramble_v2_13"
+description = "a colour of the model boss_bramble"
+color = "#1e0f0a"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "bark"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3191
+name = "boss_bramble_v2_14"
+description = "a colour of the model boss_bramble"
+color = "#230f08"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "bark"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3192
+name = "boss_bramble_v2_15"
+description = "a colour of the model boss_bramble"
+color = "#281405"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "bark"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3193
+name = "boss_bramble_v2_16"
+description = "a colour of the model boss_bramble"
+color = "#2c190a"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "bark"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3194
+name = "boss_bramble_v2_17"
+description = "a colour of the model boss_bramble"
+color = "#2d190f"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "bark"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3195
+name = "boss_bramble_v2_18"
+description = "a colour of the model boss_bramble"
+color = "#32190d"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "bark"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3196
+name = "boss_bramble_v2_19"
+description = "a colour of the model boss_bramble"
+color = "#321e0e"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "bark"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3197
+name = "boss_bramble_v2_20"
+description = "a colour of the model boss_bramble"
+color = "#371e0f"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "bark"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3198
+name = "boss_bramble_v2_21"
+description = "a colour of the model boss_bramble"
+color = "#3c2314"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "bark"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3199
+name = "boss_bramble_v2_22"
+description = "a colour of the model boss_bramble"
+color = "#3c210f"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "bark"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3200
+name = "boss_bramble_v2_23"
+description = "a colour of the model boss_bramble"
+color = "#432513"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "bark"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3201
+name = "boss_bramble_v2_24"
+description = "a colour of the model boss_bramble"
+color = "#4d2c15"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "bark"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3202
+name = "boss_bramble_v2_25"
+description = "a colour of the model boss_bramble"
+color = "#5c371b"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "bark"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3203
+name = "boss_bramble_v2_26"
+description = "a colour of the model boss_bramble"
+color = "#1c4717"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "leaves"
+length = 0.13
+width = 0.07
+density = 0.9
+bend = 0.35
+
+[[material]]
+id = 3204
+name = "boss_bramble_v2_27"
+description = "a colour of the model boss_bramble"
+color = "#235e1d"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "leaves"
+length = 0.13
+width = 0.07
+density = 0.9
+bend = 0.35
+
+[[material]]
+id = 3205
+name = "boss_bramble_v2_28"
+description = "a colour of the model boss_bramble"
+color = "#2c7323"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "leaves"
+length = 0.13
+width = 0.07
+density = 0.9
+bend = 0.35
+
+[[material]]
+id = 3206
+name = "boss_bramble_v2_29"
+description = "a colour of the model boss_bramble"
+color = "#2b641e"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "leaves"
+length = 0.13
+width = 0.07
+density = 0.9
+bend = 0.35
+
+[[material]]
+id = 3207
+name = "boss_bramble_v2_30"
+description = "a colour of the model boss_bramble"
+color = "#428f28"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "leaves"
+length = 0.13
+width = 0.07
+density = 0.9
+bend = 0.35
+
+[[material]]
+id = 3208
+name = "boss_bramble_v2_31"
+description = "a colour of the model boss_bramble"
+color = "#387c24"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "leaves"
+length = 0.13
+width = 0.07
+density = 0.9
+bend = 0.35
+
+[[material]]
+id = 3209
+name = "boss_bramble_v2_32"
+description = "a colour of the model boss_bramble"
+color = "#63b430"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "leaves"
+length = 0.13
+width = 0.07
+density = 0.9
+bend = 0.35
+
+[[material]]
+id = 3210
+name = "boss_crag_v2_0"
+description = "a colour of the model boss_crag"
+color = "#21202b"
+roughness = 0.94988245
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3211
+name = "boss_crag_v2_1"
+description = "a colour of the model boss_crag"
+color = "#2b2c39"
+roughness = 0.94988245
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3212
+name = "boss_crag_v2_2"
+description = "a colour of the model boss_crag"
+color = "#363543"
+roughness = 0.94988245
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3213
+name = "boss_crag_v2_3"
+description = "a colour of the model boss_crag"
+color = "#3f3d4f"
+roughness = 0.94988245
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3214
+name = "boss_crag_v2_4"
+description = "a colour of the model boss_crag"
+color = "#464754"
+roughness = 0.94988245
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3215
+name = "boss_crag_v2_5"
+description = "a colour of the model boss_crag"
+color = "#4b4a5b"
+roughness = 0.94988245
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3216
+name = "boss_crag_v2_6"
+description = "a colour of the model boss_crag"
+color = "#504f5f"
+roughness = 0.94988245
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3217
+name = "boss_crag_v2_7"
+description = "a colour of the model boss_crag"
+color = "#5c5b6c"
+roughness = 0.94988245
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3218
+name = "boss_crag_v2_8"
+description = "a colour of the model boss_crag"
+color = "#565463"
+roughness = 0.94988245
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3219
+name = "boss_crag_v2_9"
+description = "a colour of the model boss_crag"
+color = "#6d6d79"
+roughness = 0.94988245
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3220
+name = "boss_crag_v2_10"
+description = "a colour of the model boss_crag"
+color = "#676175"
+roughness = 0.94988245
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3221
+name = "boss_crag_v2_11"
+description = "a colour of the model boss_crag"
+color = "#797686"
+roughness = 0.94988245
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3222
+name = "boss_crag_v2_12"
+description = "a colour of the model boss_crag"
+color = "#868593"
+roughness = 0.94988245
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3223
+name = "boss_crag_v2_13"
+description = "a colour of the model boss_crag"
+color = "#9b9da9"
+roughness = 0.94988245
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3224
+name = "boss_crag_v2_14"
+description = "a glowing colour of the model boss_crag"
+color = "#973600"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3225
+name = "boss_crag_v2_15"
+description = "a glowing colour of the model boss_crag"
+color = "#da710c"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3226
+name = "boss_crag_v2_16"
+description = "a colour of the model boss_crag"
+color = "#546320"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.12
+width = 0.008
+density = 0.6
+bend = 0.5
+
+[[material]]
+id = 3227
+name = "boss_crag_v2_17"
+description = "a colour of the model boss_crag"
+color = "#86a332"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.12
+width = 0.008
+density = 0.6
+bend = 0.5
+
+[[material]]
+id = 3228
+name = "boss_harrow_v2_0"
+description = "a colour of the model boss_harrow"
+color = "#0c0611"
+roughness = 0.89723474
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3229
+name = "boss_harrow_v2_1"
+description = "a colour of the model boss_harrow"
+color = "#1c1127"
+roughness = 0.89723474
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3230
+name = "boss_harrow_v2_2"
+description = "a colour of the model boss_harrow"
+color = "#24152c"
+roughness = 0.89723474
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3231
+name = "boss_harrow_v2_3"
+description = "a colour of the model boss_harrow"
+color = "#271835"
+roughness = 0.89723474
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3232
+name = "boss_harrow_v2_4"
+description = "a colour of the model boss_harrow"
+color = "#2d1d3c"
+roughness = 0.89723474
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3233
+name = "boss_harrow_v2_5"
+description = "a colour of the model boss_harrow"
+color = "#311e42"
+roughness = 0.89723474
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3234
+name = "boss_harrow_v2_6"
+description = "a colour of the model boss_harrow"
+color = "#352447"
+roughness = 0.89723474
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3235
+name = "boss_harrow_v2_7"
+description = "a colour of the model boss_harrow"
+color = "#553016"
+roughness = 0.89723474
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3236
+name = "boss_harrow_v2_8"
+description = "a colour of the model boss_harrow"
+color = "#50325a"
+roughness = 0.89723474
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3237
+name = "boss_harrow_v2_9"
+description = "a colour of the model boss_harrow"
+color = "#7e3e1c"
+roughness = 0.89723474
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3238
+name = "boss_harrow_v2_10"
+description = "a colour of the model boss_harrow"
+color = "#8d6731"
+roughness = 0.89723474
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3239
+name = "boss_harrow_v2_11"
+description = "a colour of the model boss_harrow"
+color = "#956d41"
+roughness = 0.89723474
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3240
+name = "boss_harrow_v2_12"
+description = "a colour of the model boss_harrow"
+color = "#ad471a"
+roughness = 0.89723474
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3241
+name = "boss_harrow_v2_13"
+description = "a colour of the model boss_harrow"
+color = "#a97e44"
+roughness = 0.89723474
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3242
+name = "boss_harrow_v2_14"
+description = "a colour of the model boss_harrow"
+color = "#bc8f48"
+roughness = 0.89723474
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3243
+name = "boss_harrow_v2_15"
+description = "a colour of the model boss_harrow"
+color = "#d76224"
+roughness = 0.89723474
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3244
+name = "boss_harrow_v2_16"
+description = "a metal colour of the model boss_harrow"
+color = "#a2a6b7"
+roughness = 0.35
+emission = 0.0
+metal = true
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3245
+name = "boss_harrow_v2_17"
+description = "a metal colour of the model boss_harrow"
+color = "#ccd3e3"
+roughness = 0.35
+emission = 0.0
+metal = true
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3246
+name = "boss_harrow_v2_18"
+description = "a glowing colour of the model boss_harrow"
+color = "#b45d08"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3247
+name = "boss_harrow_v2_19"
+description = "a glowing colour of the model boss_harrow"
+color = "#ff8d0a"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3248
+name = "boss_harrow_v2_20"
+description = "a colour of the model boss_harrow"
+color = "#96712e"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.14
+width = 0.008
+density = 0.4
+bend = 0.25
+
+[[material]]
+id = 3249
+name = "boss_harrow_v2_21"
+description = "a colour of the model boss_harrow"
+color = "#ddbc4a"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.14
+width = 0.008
+density = 0.4
+bend = 0.25
+
+[[material]]
+id = 3250
+name = "boss_heart_v2_0"
+description = "a colour of the model boss_heart"
+color = "#190c07"
+roughness = 0.9916272
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3251
+name = "boss_heart_v2_1"
+description = "a colour of the model boss_heart"
+color = "#2b180f"
+roughness = 0.9916272
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3252
+name = "boss_heart_v2_2"
+description = "a colour of the model boss_heart"
+color = "#26150a"
+roughness = 0.9916272
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3253
+name = "boss_heart_v2_3"
+description = "a colour of the model boss_heart"
+color = "#392014"
+roughness = 0.9916272
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3254
+name = "boss_heart_v2_4"
+description = "a colour of the model boss_heart"
+color = "#3b251e"
+roughness = 0.9916272
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3255
+name = "boss_heart_v2_5"
+description = "a colour of the model boss_heart"
+color = "#331c0f"
+roughness = 0.9916272
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3256
+name = "boss_heart_v2_6"
+description = "a colour of the model boss_heart"
+color = "#452819"
+roughness = 0.9916272
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3257
+name = "boss_heart_v2_7"
+description = "a colour of the model boss_heart"
+color = "#623d29"
+roughness = 0.9916272
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3258
+name = "boss_heart_v2_8"
+description = "a colour of the model boss_heart"
+color = "#5f4f4e"
+roughness = 0.9916272
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3259
+name = "boss_heart_v2_9"
+description = "a colour of the model boss_heart"
+color = "#533220"
+roughness = 0.9916272
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3260
+name = "boss_heart_v2_10"
+description = "a colour of the model boss_heart"
+color = "#5a3622"
+roughness = 0.9916272
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3261
+name = "boss_heart_v2_11"
+description = "a colour of the model boss_heart"
+color = "#90643d"
+roughness = 0.9916272
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3262
+name = "boss_heart_v2_12"
+description = "a colour of the model boss_heart"
+color = "#70717f"
+roughness = 0.9916272
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3263
+name = "boss_heart_v2_13"
+description = "a colour of the model boss_heart"
+color = "#623d23"
+roughness = 0.9916272
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3264
+name = "boss_heart_v2_14"
+description = "a colour of the model boss_heart"
+color = "#6f462d"
+roughness = 0.9916272
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3265
+name = "boss_heart_v2_15"
+description = "a colour of the model boss_heart"
+color = "#744b2e"
+roughness = 0.9916272
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3266
+name = "boss_heart_v2_16"
+description = "a colour of the model boss_heart"
+color = "#7d5231"
+roughness = 0.9916272
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3267
+name = "boss_heart_v2_17"
+description = "a glowing colour of the model boss_heart"
+color = "#aa1b3a"
+roughness = 0.36967182
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3268
+name = "boss_heart_v2_18"
+description = "a glowing colour of the model boss_heart"
+color = "#6e42b7"
+roughness = 0.36967182
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3269
+name = "boss_heart_v2_19"
+description = "a glowing colour of the model boss_heart"
+color = "#a578e1"
+roughness = 0.36967182
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3270
+name = "boss_heart_v2_20"
+description = "a colour of the model boss_heart"
+color = "#31641e"
+roughness = 0.94422
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.15
+width = 0.009
+density = 0.6
+bend = 0.5
+
+[[material]]
+id = 3271
+name = "boss_heart_v2_21"
+description = "a colour of the model boss_heart"
+color = "#48932b"
+roughness = 0.94422
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.15
+width = 0.009
+density = 0.6
+bend = 0.5
+
+[[material]]
+id = 3272
+name = "boss_rime_v2_0"
+description = "a colour of the model boss_rime"
+color = "#0e1c3d"
+roughness = 0.77100104
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3273
+name = "boss_rime_v2_1"
+description = "a colour of the model boss_rime"
+color = "#0f1f46"
+roughness = 0.77100104
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3274
+name = "boss_rime_v2_2"
+description = "a colour of the model boss_rime"
+color = "#142a55"
+roughness = 0.77100104
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3275
+name = "boss_rime_v2_3"
+description = "a colour of the model boss_rime"
+color = "#224072"
+roughness = 0.77100104
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3276
+name = "boss_rime_v2_4"
+description = "a colour of the model boss_rime"
+color = "#291712"
+roughness = 0.77100104
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3277
+name = "boss_rime_v2_5"
+description = "a colour of the model boss_rime"
+color = "#273c62"
+roughness = 0.77100104
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3278
+name = "boss_rime_v2_6"
+description = "a colour of the model boss_rime"
+color = "#33527d"
+roughness = 0.77100104
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3279
+name = "boss_rime_v2_7"
+description = "a colour of the model boss_rime"
+color = "#3a2317"
+roughness = 0.77100104
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3280
+name = "boss_rime_v2_8"
+description = "a colour of the model boss_rime"
+color = "#436797"
+roughness = 0.77100104
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3281
+name = "boss_rime_v2_9"
+description = "a colour of the model boss_rime"
+color = "#425a84"
+roughness = 0.77100104
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3282
+name = "boss_rime_v2_10"
+description = "a colour of the model boss_rime"
+color = "#405d8e"
+roughness = 0.77100104
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3283
+name = "boss_rime_v2_11"
+description = "a colour of the model boss_rime"
+color = "#5978a3"
+roughness = 0.77100104
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3284
+name = "boss_rime_v2_12"
+description = "a colour of the model boss_rime"
+color = "#556991"
+roughness = 0.77100104
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3285
+name = "boss_rime_v2_13"
+description = "a colour of the model boss_rime"
+color = "#77a1c8"
+roughness = 0.77100104
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3286
+name = "boss_rime_v2_14"
+description = "a metal colour of the model boss_rime"
+color = "#2f3245"
+roughness = 0.4
+emission = 0.0
+metal = true
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3287
+name = "boss_rime_v2_15"
+description = "a metal colour of the model boss_rime"
+color = "#434b5f"
+roughness = 0.4
+emission = 0.0
+metal = true
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3288
+name = "boss_rime_v2_16"
+description = "a glowing colour of the model boss_rime"
+color = "#619ac1"
+roughness = 0.1506358
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3289
+name = "boss_rime_v2_17"
+description = "a glowing colour of the model boss_rime"
+color = "#a1d2ea"
+roughness = 0.1506358
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3290
+name = "boss_rime_v2_18"
+description = "a colour of the model boss_rime"
+color = "#6b5b5f"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.13
+width = 0.006
+density = 0.7
+bend = 0.6
+
+[[material]]
+id = 3291
+name = "boss_rime_v2_19"
+description = "a colour of the model boss_rime"
+color = "#89777b"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.13
+width = 0.006
+density = 0.7
+bend = 0.6
+
+[[material]]
+id = 3292
+name = "boss_rime_v2_20"
+description = "a colour of the model boss_rime"
+color = "#a59393"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.13
+width = 0.006
+density = 0.7
+bend = 0.6
+
+[[material]]
+id = 3293
+name = "boss_rime_v2_21"
+description = "a colour of the model boss_rime"
+color = "#cfbcb8"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[material.strands]
+kind = "fur"
+length = 0.13
+width = 0.006
+density = 0.7
+bend = 0.6
+
+[[material]]
+id = 3294
+name = "puffcap_v2_0"
+description = "a colour of the model puffcap"
+color = "#40130f"
+roughness = 0.7554199
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3295
+name = "puffcap_v2_1"
+description = "a colour of the model puffcap"
+color = "#6c2119"
+roughness = 0.7554199
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3296
+name = "puffcap_v2_2"
+description = "a colour of the model puffcap"
+color = "#762319"
+roughness = 0.7554199
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3297
+name = "puffcap_v2_3"
+description = "a colour of the model puffcap"
+color = "#7c5847"
+roughness = 0.7554199
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3298
+name = "puffcap_v2_4"
+description = "a colour of the model puffcap"
+color = "#80281c"
+roughness = 0.7554199
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3299
+name = "puffcap_v2_5"
+description = "a colour of the model puffcap"
+color = "#7c6257"
+roughness = 0.86223996
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "skin"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3300
+name = "puffcap_v2_6"
+description = "a colour of the model puffcap"
+color = "#967b63"
+roughness = 0.86223996
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "skin"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3301
+name = "puffcap_v2_7"
+description = "a colour of the model puffcap"
+color = "#942e1e"
+roughness = 0.7554199
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3302
+name = "puffcap_v2_8"
+description = "a colour of the model puffcap"
+color = "#872a1e"
+roughness = 0.7554199
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3303
+name = "puffcap_v2_9"
+description = "a colour of the model puffcap"
+color = "#987769"
+roughness = 0.7554199
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3304
+name = "puffcap_v2_10"
+description = "a colour of the model puffcap"
+color = "#4f1711"
+roughness = 0.7554199
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3305
+name = "puffcap_v2_11"
+description = "a colour of the model puffcap"
+color = "#ca462f"
+roughness = 0.7554199
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3306
+name = "puffcap_v2_12"
+description = "a colour of the model puffcap"
+color = "#b33c28"
+roughness = 0.7554199
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3307
+name = "puffcap_v2_13"
+description = "a colour of the model puffcap"
+color = "#ecdcca"
+roughness = 0.7554199
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3308
+name = "puffcap_v2_14"
+description = "a colour of the model puffcap"
+color = "#963223"
+roughness = 0.7554199
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3309
+name = "puffcap_v2_15"
+description = "a colour of the model puffcap"
+color = "#6b574a"
+roughness = 0.86223996
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "skin"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3310
+name = "puffcap_v2_16"
+description = "a colour of the model puffcap"
+color = "#58433c"
+roughness = 0.86223996
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "skin"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3311
+name = "puffcap_v2_17"
+description = "a colour of the model puffcap"
+color = "#735d50"
+roughness = 0.86223996
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "skin"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3312
+name = "puffcap_v2_18"
+description = "a colour of the model puffcap"
+color = "#664f47"
+roughness = 0.86223996
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "skin"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3313
+name = "puffcap_v2_19"
+description = "a colour of the model puffcap"
+color = "#8c2d1e"
+roughness = 0.7554199
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3314
+name = "puffcap_v2_20"
+description = "a colour of the model puffcap"
+color = "#a23524"
+roughness = 0.7554199
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3315
+name = "puffcap_v2_21"
+description = "a colour of the model puffcap"
+color = "#912e23"
+roughness = 0.7554199
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3316
+name = "puffcap_v2_22"
+description = "a colour of the model puffcap"
+color = "#e95b3d"
+roughness = 0.7554199
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3317
+name = "puffcap_v2_23"
+description = "a colour of the model puffcap"
+color = "#5e4d40"
+roughness = 0.86223996
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "skin"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3318
+name = "puffcap_v2_24"
+description = "a colour of the model puffcap"
+color = "#654637"
+roughness = 0.7554199
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3319
+name = "puffcap_v2_25"
+description = "a colour of the model puffcap"
+color = "#826c5c"
+roughness = 0.86223996
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "skin"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3320
+name = "puffcap_v2_26"
+description = "a colour of the model puffcap"
+color = "#9b3223"
+roughness = 0.7554199
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3321
+name = "puffcap_v2_27"
+description = "a colour of the model puffcap"
+color = "#6d5950"
+roughness = 0.86223996
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "skin"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3322
+name = "puffcap_v2_28"
+description = "a colour of the model puffcap"
+color = "#aa3726"
+roughness = 0.7554199
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3323
+name = "puffcap_v2_29"
+description = "a colour of the model puffcap"
+color = "#802f24"
+roughness = 0.7554199
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3324
+name = "puffcap_v2_30"
+description = "a glowing colour of the model puffcap"
+color = "#ca7d14"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3325
+name = "puffcap_v2_31"
+description = "a glowing colour of the model puffcap"
+color = "#995b0f"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3326
+name = "puffcap_v2_32"
+description = "a glowing colour of the model puffcap"
+color = "#79460d"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3327
+name = "puffcap_v2_33"
+description = "a glowing colour of the model puffcap"
+color = "#ad6913"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3328
+name = "puffcap_v2_34"
+description = "a glowing colour of the model puffcap"
+color = "#8f520f"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3329
+name = "puffcap_v2_35"
+description = "a colour of the model puffcap"
+color = "#a68d90"
+roughness = 0.41717672
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "leather"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3330
+name = "puffcap_v2_36"
+description = "a colour of the model puffcap"
+color = "#160201"
+roughness = 0.41717672
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "leather"
+relief = 1.0
+round = 1.0

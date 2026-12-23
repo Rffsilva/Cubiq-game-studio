@@ -1,0 +1,46 @@
+format = 1
+model = "750807ffac42b185186712b6a99ce805"
+size = [
+    5,
+    5,
+    11,
+]
+solid = 15
+description = "part of the model skeleton"
+source = "part of assets/clay/skeleton.clay"
+created = "2026-12-23T14:27:37Z"
+materials = [
+    [
+    3037,
+    7,
+],
+    [
+    3035,
+    3,
+],
+    [
+    3043,
+    2,
+],
+    [
+    3030,
+    1,
+],
+    [
+    3038,
+    1,
+],
+    [
+    3040,
+    1,
+],
+]
+
+[fine]
+model = "92cdb700e1e6b3c6005c25c0a2e411f3"
+size = [
+    17,
+    20,
+    42,
+]
+detail = 4

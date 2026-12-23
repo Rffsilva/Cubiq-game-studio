@@ -1,0 +1,14 @@
+meant wheel clicks on a cable len=0.05-0.4
+gain 6.6
+voice v569
+  noise 1 color=pink lp=2173 hp=814
+  amp 0.004 0.095 0 0.048
+  level 1.0
+voice v570
+  osc sine fm=2.76:3 fmdecay=0.080 hp=857
+  osc sine semi=7 cents=30 level=0.4 fm=1.41:2 fmdecay=0.048
+  amp 0.004 0.16 0 0.064
+  level -6.0
+at 0.000 v569 x 0.100 1
+at 0.080 v569 x 0.103 1
+at 0.000 v570 B5 0.152

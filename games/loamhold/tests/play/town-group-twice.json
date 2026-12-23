@@ -1,0 +1,379 @@
+{
+  "description": "From above: 1 tapped twice goes to group 1",
+  "world": "main",
+  "bots": [
+    "ana"
+  ],
+  "steps": [
+    {
+      "ticks": 150,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 4,
+      "inputs": [
+        {
+          "act": "key9",
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 8,
+      "inputs": [
+        {
+          "act": "secondary",
+          "aim_at": [
+            40,
+            4.5,
+            25
+          ],
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 500,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "cheat": {
+            "teleport": [
+              43,
+              4.1,
+              25.5
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 20,
+      "inputs": [
+        {
+          "act": "interact",
+          "aim_at": [
+            40.5,
+            4.8,
+            25.5
+          ],
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "click": "t_ok",
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 5,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "press",
+            "screen": [
+              0.05,
+              0.1
+            ],
+            "at": [
+              24.835,
+              4.0,
+              52.165
+            ],
+            "button": "left",
+            "start": [
+              0.05,
+              0.1
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "drag",
+            "screen": [
+              0.275,
+              0.263
+            ],
+            "at": [
+              32.158,
+              4.0,
+              38.009
+            ],
+            "button": "left",
+            "start": [
+              0.05,
+              0.1
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "drag",
+            "screen": [
+              0.5,
+              0.425
+            ],
+            "at": [
+              38.112,
+              4.0,
+              26.5
+            ],
+            "button": "left",
+            "start": [
+              0.05,
+              0.1
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "drag",
+            "screen": [
+              0.725,
+              0.588
+            ],
+            "at": [
+              43.048,
+              4.0,
+              16.959
+            ],
+            "button": "left",
+            "start": [
+              0.05,
+              0.1
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "drag",
+            "screen": [
+              0.95,
+              0.75
+            ],
+            "at": [
+              47.206,
+              4.0,
+              8.922
+            ],
+            "button": "left",
+            "start": [
+              0.05,
+              0.1
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "release",
+            "screen": [
+              0.95,
+              0.75
+            ],
+            "at": [
+              47.206,
+              4.0,
+              8.922
+            ],
+            "button": "left",
+            "start": [
+              0.05,
+              0.1
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 3,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "move",
+            "screen": [
+              0.95,
+              0.75
+            ],
+            "at": [
+              47.206,
+              4.0,
+              8.922
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "move",
+            "at": [
+              40.5,
+              4.0,
+              26.5
+            ],
+            "screen": [
+              0.5,
+              0.5
+            ],
+            "ctrl": true
+          },
+          "act": "key1",
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 4,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 30,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "move",
+            "screen": [
+              0.5,
+              0.5
+            ],
+            "at": [
+              40.5,
+              4.0,
+              26.5
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 40,
+      "inputs": [
+        {
+          "controls": {
+            "town_left": true
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 20,
+      "inputs": [
+        {
+          "controls": {
+            "town_left": false
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 5,
+      "inputs": [
+        {
+          "act": "key1",
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 20,
+      "inputs": [
+        {
+          "act": "key1",
+          "bot": "ana"
+        }
+      ]
+    }
+  ],
+  "expect": [
+    {
+      "expect": "no_errors"
+    },
+    {
+      "expect": "near",
+      "bot": "ana",
+      "at": [
+        58.71,
+        32.38,
+        18.5
+      ],
+      "within": 1.5
+    },
+    {
+      "expect": "far",
+      "bot": "ana",
+      "at": [
+        58.71,
+        31.5,
+        59.74
+      ],
+      "beyond": 5
+    }
+  ]
+}

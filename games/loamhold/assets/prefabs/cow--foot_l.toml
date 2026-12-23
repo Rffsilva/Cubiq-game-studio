@@ -1,34 +1,30 @@
 format = 1
-model = "beea48a0fd87601392aa00e9494b8da4"
+model = "11fc22a58a35077f9e5c195725718118"
 size = [
     3,
     4,
-    4,
+    3,
 ]
-solid = 14
+solid = 15
 description = "part of the model cow"
 source = "part of assets/clay/cow.clay"
-created = "2026-12-23T11:39:43Z"
+created = "2026-12-23T14:26:57Z"
 materials = [
     [
-    2464,
+    2593,
     11,
 ],
     [
-    2467,
-    2,
-],
-    [
-    2466,
-    1,
+    2595,
+    4,
 ],
 ]
 
 [fine]
-model = "214be596dd5232286cb778d8bbacdd75"
+model = "c387811cef22b5c7ece85d7362f278c3"
 size = [
     12,
-    14,
     13,
+    10,
 ]
 detail = 4

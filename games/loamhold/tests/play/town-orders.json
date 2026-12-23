@@ -1,0 +1,452 @@
+{
+  "description": "From above: a box round the villagers and a right click on a tree sends them to fell it",
+  "world": "main",
+  "bots": [
+    "ana"
+  ],
+  "steps": [
+    {
+      "ticks": 150,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 4,
+      "inputs": [
+        {
+          "act": "key9",
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 8,
+      "inputs": [
+        {
+          "act": "secondary",
+          "aim_at": [
+            40,
+            4.5,
+            25
+          ],
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 500,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "cheat": {
+            "teleport": [
+              43,
+              4.1,
+              25.5
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 20,
+      "inputs": [
+        {
+          "act": "interact",
+          "aim_at": [
+            40.5,
+            4.8,
+            25.5
+          ],
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "click": "t_ok",
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 5,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "press",
+            "screen": [
+              0.05,
+              0.1
+            ],
+            "at": [
+              24.835,
+              4.0,
+              52.165
+            ],
+            "button": "left",
+            "start": [
+              0.05,
+              0.1
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "drag",
+            "screen": [
+              0.275,
+              0.263
+            ],
+            "at": [
+              32.158,
+              4.0,
+              38.009
+            ],
+            "button": "left",
+            "start": [
+              0.05,
+              0.1
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "drag",
+            "screen": [
+              0.5,
+              0.425
+            ],
+            "at": [
+              38.112,
+              4.0,
+              26.5
+            ],
+            "button": "left",
+            "start": [
+              0.05,
+              0.1
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "drag",
+            "screen": [
+              0.725,
+              0.588
+            ],
+            "at": [
+              43.048,
+              4.0,
+              16.959
+            ],
+            "button": "left",
+            "start": [
+              0.05,
+              0.1
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "drag",
+            "screen": [
+              0.95,
+              0.75
+            ],
+            "at": [
+              47.206,
+              4.0,
+              8.922
+            ],
+            "button": "left",
+            "start": [
+              0.05,
+              0.1
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "release",
+            "screen": [
+              0.95,
+              0.75
+            ],
+            "at": [
+              47.206,
+              4.0,
+              8.922
+            ],
+            "button": "left",
+            "start": [
+              0.05,
+              0.1
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 3,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "move",
+            "screen": [
+              0.95,
+              0.75
+            ],
+            "at": [
+              47.206,
+              4.0,
+              8.922
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "press",
+            "screen": [
+              0.92,
+              0.74
+            ],
+            "at": [
+              46.969,
+              4.0,
+              10.014
+            ],
+            "button": "right",
+            "start": [
+              0.92,
+              0.74
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "release",
+            "screen": [
+              0.92,
+              0.74
+            ],
+            "at": [
+              46.969,
+              4.0,
+              10.014
+            ],
+            "button": "right",
+            "start": [
+              0.92,
+              0.74
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 3,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "move",
+            "screen": [
+              0.92,
+              0.74
+            ],
+            "at": [
+              46.969,
+              4.0,
+              10.014
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 100,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "controls": {
+            "town_cancel": true
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 2,
+      "inputs": [
+        {
+          "controls": {
+            "town_cancel": false
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "press",
+            "screen": [
+              0.831,
+              0.663
+            ],
+            "at": [
+              45.073,
+              4.0,
+              13.01
+            ],
+            "button": "left",
+            "start": [
+              0.831,
+              0.663
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "release",
+            "screen": [
+              0.831,
+              0.663
+            ],
+            "at": [
+              45.073,
+              4.0,
+              13.01
+            ],
+            "button": "left",
+            "start": [
+              0.831,
+              0.663
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 3,
+      "inputs": [
+        {
+          "pointer": {
+            "phase": "move",
+            "screen": [
+              0.831,
+              0.663
+            ],
+            "at": [
+              45.073,
+              4.0,
+              13.01
+            ]
+          },
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 3,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    }
+  ],
+  "expect": [
+    {
+      "expect": "no_errors"
+    },
+    {
+      "expect": "hud",
+      "bot": "ana",
+      "contains": "Is gathering wood"
+    }
+  ]
+}

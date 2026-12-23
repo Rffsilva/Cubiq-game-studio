@@ -704,8 +704,8 @@ function T.wall(t, a, b, who)
     return first
 end
 
--- A gate where a wall is (it takes the wall's place), or on open ground.
-function T.gate(t, pos, who)
+-- Where a gate for this point goes: { x, z, y, turn, olds }, or nil and why not.
+local function gate_spot(t, pos)
     local over = T.building_at(pos.x, pos.z)
     if not over then
         -- close to a wall: in it
@@ -771,6 +771,16 @@ function T.gate(t, pos, who)
     if high - low > 2 then
         return nil, "The ground is too steep here"
     end
+    return { x = x, z = z, y = low, turn = turn, olds = olds }
+end
+
+-- A gate where a wall is (it takes the wall's place), or on open ground.
+function T.gate(t, pos, who)
+    local at, no = gate_spot(t, pos)
+    if not at then
+        return nil, no
+    end
+    local x, z, low, turn, olds = at.x, at.z, at.y, at.turn, at.olds
     pay(t, B.gate.cost)
     for old in olds do
         -- what is left of the old wall on both sides
@@ -810,6 +820,44 @@ function T.gate(t, pos, who)
     end
     send_builders(t, b, who)
     return b
+end
+
+-- What a building would take up if it were put here: { x0, z0, x1, z1, y, tall },
+-- and why it may not stand there (nil: it may). For the outline under the mouse.
+function T.outline(t, kind, pos)
+    local why = lacks(t, B[kind].cost)
+    if kind == "gate" then
+        local at, no = gate_spot(t, pos)
+        if at then
+            return { at.x, at.z, at.x + (if at.turn == 0 then 5 else 1), at.z + (if at.turn == 0 then 1 else 5), at.y, 5 }, why
+        end
+        local x, z = math.floor(pos.x), math.floor(pos.z)
+        return { x - 2, z, x + 3, z + 1, pos.y, 5 }, no
+    end
+    local s = B[kind].size
+    local at, no = room_for(kind, pos.x, pos.z)
+    local x, z = math.floor(pos.x - s / 2 + 0.5), math.floor(pos.z - s / 2 + 0.5)
+    return { x, z, x + s, z + s, if at then at.y else pos.y, if B[kind].flat then 1 else B[kind].tall - 2 }, no or why
+end
+
+-- The same for a wall between two points: its straight runs, how long it is, and why not.
+function T.wall_outline(t, a, b)
+    local list = runs(a, b)
+    local out, last = {}, nil
+    for _, c in list do
+        local y = nodes.ground(c[1] + 0.5, c[2] + 0.5)
+        if y and y >= 0 then
+            if last and y == last[5] and ((c[2] == last[2] and last[4] - last[2] == 1 and (c[1] == last[3] or c[1] == last[1] - 1)) or (c[1] == last[1] and last[3] - last[1] == 1 and (c[2] == last[4] or c[2] == last[2] - 1))) then
+                last[1], last[2] = math.min(last[1], c[1]), math.min(last[2], c[2])
+                last[3], last[4] = math.max(last[3], c[1] + 1), math.max(last[4], c[2] + 1)
+            else
+                last = { c[1], c[2], c[1] + 1, c[2] + 1, y, 3 }
+                table.insert(out, last)
+            end
+        end
+    end
+    local why = if #list == 0 then "No room for a wall there" elseif #list > 60 then "Too long: at most 60 m at once" else lacks(t, B.wall.cost, #list)
+    return out, #list, why
 end
 
 -- Take a building down. What was not begun is paid back.
@@ -862,6 +910,7 @@ local function add_unit(t, kind, pos, hp)
     return u
 end
 
+-- (move with `now`: soldiers go without stopping to fight)
 -- order: { type = "move" | "gather" | "farm" | "build" | "attack" | "follow" | "idle", ... }
 function T.order(t, u, job)
     if u.job.type == "gather" or u.job.type == "farm" then
@@ -878,9 +927,17 @@ function T.order(t, u, job)
     t.dirty = true
 end
 
+-- The "work" clip of assets/rigs/town_villager.toml: how long one swing lasts,
+-- and when the tool lands in it. Change these when the clip changes.
+local SWING, BLOW = 1.3, 1.1
+-- Players see others move this much late (the engine smooths them), but hear a
+-- sound at once: the sound of a blow waits as long.
+local SEEN_LATE = 0.1
+
 local function clip(u, name)
     if u.clip ~= name then
         u.clip = name
+        u.beat = if name == "work" then game.time() + BLOW else nil
         pcall(game.play, u.id, name)
     end
 end
@@ -925,6 +982,21 @@ function T.spread(pos, i)
     local x, z = math.floor(pos.x + math.cos(a) * r) + 0.5, math.floor(pos.z + math.sin(a) * r) + 0.5
     local y = walk.height(math.floor(x), math.floor(z))
     return if y and math.abs(y - pos.y) < 3 then { x = x, y = y, z = z } else pos
+end
+
+-- Places for a group of n sent to a point: rows across the way they come
+-- (dx, dz: that way, length 1), the front row first.
+function T.formation(pos, n, dx, dz)
+    local wide, out = math.ceil(math.sqrt(n * 1.7)), {}
+    for i = 1, n do
+        local row = (i - 1) // wide
+        local in_row = math.min(wide, n - row * wide)
+        local side, back = ((i - 1) % wide - (in_row - 1) / 2) * 1.5, row * 1.5
+        local x, z = pos.x - dz * side - dx * back, pos.z + dx * side - dz * back
+        local y = walk.height(math.floor(x), math.floor(z))
+        out[i] = if y and math.abs(y - pos.y) < 3 then { x = x, y = y, z = z } else T.spread(pos, i)
+    end
+    return out
 end
 
 -- A place to stand beside a node, each one another.
@@ -991,7 +1063,11 @@ function edge_of(b, pos, n)
 end
 T.edge_of = edge_of
 
-local SOUND = { wood = { "dig", "bark" }, stone = { "dig", "rock" }, gold = { "dig", "rock" }, food = { "dig", "grass" } }
+-- What a tool sounds like when it lands: sound, material, volume.
+local SOUND = {
+    wood = { "dig", "bark", 0.13 }, stone = { "dig", "rock", 0.11 }, gold = { "dig", "rock", 0.11 }, food = { "dig", "grass", 0.12 },
+    farm = { "dig", "dirt", 0.1 }, build = { "build", "planks", 0.15 },
+}
 
 -- Bring what is carried to the nearest store. True when the hands are empty.
 local function deliver(t, u, e)
@@ -1094,10 +1170,6 @@ function work.gather(t, u, e, now)
             local n, last = nodes.take(t.p, node, 1)
             u.carry = u.carry or { res = job.res, n = 0 }
             u.carry.n += n
-            if u.carry.n % 2 == 1 and T.heard(t, e.pos) then
-                local s = SOUND[job.res]
-                game.sound(s[1], e.pos, 0.12, s[2])
-            end
             if last and node.tree then
                 t.felled[math.floor(node.x) .. "," .. math.floor(node.z)] = { math.floor(node.x), math.floor(node.z), node.y, node.top - node.y, node.wide }
                 table.insert(t.fell_order, math.floor(node.x) .. "," .. math.floor(node.z))
@@ -1192,10 +1264,6 @@ function work.build(t, u, e, now)
             end
         else
             b.hp = math.min(b.max, b.hp + dt * b.max / math.max(all, 10))
-        end
-        if now - (u.knock or 0) > 0.8 and T.heard(t, e.pos) then
-            u.knock = now
-            game.sound("build", e.pos, 0.16, "planks")
         end
         u.worked = now
     else
@@ -1317,7 +1385,7 @@ local function think(t, u, now)
         return
     end
     if u.def.soldier then
-        if fight(t, u, e, now) then
+        if not (u.job.type == "move" and u.job.now) and fight(t, u, e, now) then
             return
         end
         if u.job.type == "idle" and u.post and kit.dist(u.post, e.pos) > 4 then
@@ -1339,6 +1407,32 @@ function T.heard(t, pos)
     return e ~= nil and kit.dist(e.pos, pos) < 45
 end
 
+-- The tool of `u` lands: its sound. With many at work each is heard only every
+-- few swings, and never two at the same moment: a murmur, not a machine.
+local function strike(t, u, now)
+    if u.clip ~= "work" then
+        u.beat = nil
+        return
+    end
+    u.beat += SWING
+    u.swings = (u.swings or u.n) + 1
+    local s = SOUND[if u.job.type == "gather" then u.job.res else u.job.type]
+    if not s or u.swings % math.ceil((t.busy or 1) / 4) ~= 0 then
+        return
+    elseif now - (t.struck or 0) < 0.08 then
+        u.swings -= 1 -- somebody else is heard right now: the next swing then
+        return
+    end
+    local e = game.entity(u.id)
+    if e and T.heard(t, e.pos) then
+        t.struck = now
+        -- (sent on its way now, so the last blow before walking off is heard too)
+        game.after(SEEN_LATE, function()
+            game.sound(s[1], e.pos, s[3] * (0.75 + math.random() * 0.4), s[2])
+        end)
+    end
+end
+
 local tick = 0
 game.on("tick", function(dt)
     tick += 1
@@ -1355,11 +1449,19 @@ game.on("tick", function(dt)
     end
     for _, t in towns do
         if not t.loading then
+            local busy = 0
             for i, u in t.units do
                 if (i + tick) % 6 == 0 then
                     think(t, u, now)
                 end
+                if u.beat then
+                    busy += 1
+                    if now + dt / 2 >= u.beat then
+                        strike(t, u, now)
+                    end
+                end
             end
+            t.busy = busy
             for _, b in t.builds do
                 if b.kind == "center" and not b.done then
                     -- the first building goes up by itself, with everybody helping

@@ -1,0 +1,14 @@
+meant pickup len=0.05-0.3
+gain 7.4
+voice v5
+  noise 1 color=pink lp=1960 hp=487
+  amp 0.004 0.095 0 0.048
+  level -3.0
+voice v6
+  osc tri
+  osc sine oct=1 level=0.3
+  pitch jump=7@0.04
+  amp 0.002 0.14 0 0.06
+  level 2.0
+at 0.000 v5 x 0.099 1
+at 0.000 v6 D5 0.161

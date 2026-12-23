@@ -169,6 +169,19 @@ max = "100"
 show_if = "message"
 
 [[elements]]
+id = "tgr"
+kind = "text"
+anchor = "bottom"
+offset = [0.0, -190.0]
+size = [1660.0, 30.0]
+text = "{t_groups}"
+font = 21.0
+align = "left"
+color = "#FFE9A8"
+max = "100"
+show_if = "t_groups"
+
+[[elements]]
 id = "bot"
 kind = "panel"
 anchor = "bottom"
@@ -183,10 +196,11 @@ max = "100"
 id = "ttl"
 kind = "text"
 anchor = "bottom"
-offset = [-540.0, -128.0]
-size = [580.0, 36.0]
+offset = [-530.0, -132.0]
+size = [590.0, 36.0]
 text = "{t_title}"
-font = 26.0
+font = 27.0
+align = "left"
 color = "#FFE9A8"
 max = "100"
 
@@ -194,10 +208,11 @@ max = "100"
 id = "tln"
 kind = "text"
 anchor = "bottom"
-offset = [-540.0, -66.0]
-size = [580.0, 60.0]
+offset = [-530.0, -62.0]
+size = [590.0, 64.0]
 text = "{t_line}"
-font = 19.0
+font = 21.0
+align = "left"
 color = "#FFFFFF"
 max = "100"
 
@@ -205,7 +220,7 @@ max = "100"
 id = "ta1"
 kind = "slot"
 anchor = "bottom"
-offset = [-180.0, -62.0]
+offset = [-150.0, -66.0]
 size = [78.0, 78.0]
 font = 20.0
 color = "#FFFFFF"
@@ -216,10 +231,22 @@ show_if = "ta1"
 click = true
 
 [[elements]]
+id = "tk1"
+kind = "text"
+anchor = "bottom"
+offset = [-176.0, -120.0]
+size = [24.0, 24.0]
+text = "{tk1}"
+font = 18.0
+color = "#FFE9A8"
+max = "100"
+show_if = "tk1"
+
+[[elements]]
 id = "ta2"
 kind = "slot"
 anchor = "bottom"
-offset = [-96.0, -62.0]
+offset = [-66.0, -66.0]
 size = [78.0, 78.0]
 font = 20.0
 color = "#FFFFFF"
@@ -230,10 +257,22 @@ show_if = "ta2"
 click = true
 
 [[elements]]
+id = "tk2"
+kind = "text"
+anchor = "bottom"
+offset = [-92.0, -120.0]
+size = [24.0, 24.0]
+text = "{tk2}"
+font = 18.0
+color = "#FFE9A8"
+max = "100"
+show_if = "tk2"
+
+[[elements]]
 id = "ta3"
 kind = "slot"
 anchor = "bottom"
-offset = [-12.0, -62.0]
+offset = [18.0, -66.0]
 size = [78.0, 78.0]
 font = 20.0
 color = "#FFFFFF"
@@ -244,10 +283,22 @@ show_if = "ta3"
 click = true
 
 [[elements]]
+id = "tk3"
+kind = "text"
+anchor = "bottom"
+offset = [-8.0, -120.0]
+size = [24.0, 24.0]
+text = "{tk3}"
+font = 18.0
+color = "#FFE9A8"
+max = "100"
+show_if = "tk3"
+
+[[elements]]
 id = "ta4"
 kind = "slot"
 anchor = "bottom"
-offset = [72.0, -62.0]
+offset = [102.0, -66.0]
 size = [78.0, 78.0]
 font = 20.0
 color = "#FFFFFF"
@@ -258,10 +309,22 @@ show_if = "ta4"
 click = true
 
 [[elements]]
+id = "tk4"
+kind = "text"
+anchor = "bottom"
+offset = [76.0, -120.0]
+size = [24.0, 24.0]
+text = "{tk4}"
+font = 18.0
+color = "#FFE9A8"
+max = "100"
+show_if = "tk4"
+
+[[elements]]
 id = "ta5"
 kind = "slot"
 anchor = "bottom"
-offset = [156.0, -62.0]
+offset = [186.0, -66.0]
 size = [78.0, 78.0]
 font = 20.0
 color = "#FFFFFF"
@@ -272,10 +335,22 @@ show_if = "ta5"
 click = true
 
 [[elements]]
+id = "tk5"
+kind = "text"
+anchor = "bottom"
+offset = [160.0, -120.0]
+size = [24.0, 24.0]
+text = "{tk5}"
+font = 18.0
+color = "#FFE9A8"
+max = "100"
+show_if = "tk5"
+
+[[elements]]
 id = "ta6"
 kind = "slot"
 anchor = "bottom"
-offset = [240.0, -62.0]
+offset = [270.0, -66.0]
 size = [78.0, 78.0]
 font = 20.0
 color = "#FFFFFF"
@@ -286,10 +361,22 @@ show_if = "ta6"
 click = true
 
 [[elements]]
+id = "tk6"
+kind = "text"
+anchor = "bottom"
+offset = [244.0, -120.0]
+size = [24.0, 24.0]
+text = "{tk6}"
+font = 18.0
+color = "#FFE9A8"
+max = "100"
+show_if = "tk6"
+
+[[elements]]
 id = "ta7"
 kind = "slot"
 anchor = "bottom"
-offset = [324.0, -62.0]
+offset = [354.0, -66.0]
 size = [78.0, 78.0]
 font = 20.0
 color = "#FFFFFF"
@@ -300,10 +387,22 @@ show_if = "ta7"
 click = true
 
 [[elements]]
+id = "tk7"
+kind = "text"
+anchor = "bottom"
+offset = [328.0, -120.0]
+size = [24.0, 24.0]
+text = "{tk7}"
+font = 18.0
+color = "#FFE9A8"
+max = "100"
+show_if = "tk7"
+
+[[elements]]
 id = "ta8"
 kind = "slot"
 anchor = "bottom"
-offset = [408.0, -62.0]
+offset = [438.0, -66.0]
 size = [78.0, 78.0]
 font = 20.0
 color = "#FFFFFF"
@@ -314,10 +413,22 @@ show_if = "ta8"
 click = true
 
 [[elements]]
+id = "tk8"
+kind = "text"
+anchor = "bottom"
+offset = [412.0, -120.0]
+size = [24.0, 24.0]
+text = "{tk8}"
+font = 18.0
+color = "#FFE9A8"
+max = "100"
+show_if = "tk8"
+
+[[elements]]
 id = "ta9"
 kind = "slot"
 anchor = "bottom"
-offset = [492.0, -62.0]
+offset = [522.0, -66.0]
 size = [78.0, 78.0]
 font = 20.0
 color = "#FFFFFF"
@@ -328,10 +439,22 @@ show_if = "ta9"
 click = true
 
 [[elements]]
+id = "tk9"
+kind = "text"
+anchor = "bottom"
+offset = [496.0, -120.0]
+size = [24.0, 24.0]
+text = "{tk9}"
+font = 18.0
+color = "#FFE9A8"
+max = "100"
+show_if = "tk9"
+
+[[elements]]
 id = "ta10"
 kind = "slot"
 anchor = "bottom"
-offset = [576.0, -62.0]
+offset = [606.0, -66.0]
 size = [78.0, 78.0]
 font = 20.0
 color = "#FFFFFF"
@@ -342,26 +465,26 @@ show_if = "ta10"
 click = true
 
 [[elements]]
+id = "tk10"
+kind = "text"
+anchor = "bottom"
+offset = [580.0, -120.0]
+size = [24.0, 24.0]
+text = "{tk10}"
+font = 18.0
+color = "#FFE9A8"
+max = "100"
+show_if = "tk10"
+
+[[elements]]
 id = "keys"
 kind = "text"
 anchor = "bottom"
-offset = [200.0, -18.0]
-size = [1260.0, 30.0]
-text = "Left click: choose  Right click: send  WASD: move  Wheel: height  Space: home  Q: circle  R: villagers  F: soldiers"
-font = 16.0
+offset = [0.0, -22.0]
+size = [1660.0, 30.0]
+text = "Pull a box: choose people     Right click: send them     W A S D or the edge of the screen: move     Wheel: height     Q R: turn     . (dot): idle villager     Ctrl + 1 to 9: make a group"
+font = 18.0
 color = "#C8C8D0"
-max = "100"
-
-[[elements]]
-id = "t_turn"
-kind = "button"
-anchor = "top_right"
-offset = [-24.0, 96.0]
-size = [170.0, 40.0]
-text = "Turn the view"
-font = 19.0
-color = "#FFFFFF"
-background = "#3A3A44F0"
 max = "100"
 
 [[elements]]
@@ -369,24 +492,434 @@ id = "close"
 kind = "button"
 anchor = "top_right"
 offset = [-24.0, 46.0]
-size = [170.0, 40.0]
+size = [190.0, 42.0]
 text = "Leave (E)"
-font = 19.0
+font = 20.0
 color = "#FFFFFF"
 background = "#A34A3CFF"
 max = "100"
+
+[[elements]]
+id = "t_keys"
+kind = "button"
+anchor = "top_right"
+offset = [-24.0, 96.0]
+size = [190.0, 42.0]
+text = "All keys (F1)"
+font = 20.0
+color = "#FFFFFF"
+background = "#3A3A44F0"
+max = "100"
+
+[[elements]]
+id = "th"
+kind = "panel"
+anchor = "center"
+offset = [0.0, -40.0]
+size = [960.0, 626.0]
+font = 32.0
+color = "#FFFFFF"
+background = "#14141AF2"
+max = "100"
+show_if = "t_help"
+
+[[elements]]
+id = "th_t"
+kind = "text"
+anchor = "center"
+offset = [0.0, -317.0]
+size = [900.0, 44.0]
+text = "Running your town"
+font = 32.0
+color = "#FFE9A8"
+max = "100"
+show_if = "t_help"
+
+[[elements]]
+id = "tha0"
+kind = "text"
+anchor = "center"
+offset = [-315.0, -271.0]
+size = [280.0, 32.0]
+text = "Left click"
+font = 21.0
+align = "left"
+color = "#8CFF6A"
+max = "100"
+show_if = "t_help"
+
+[[elements]]
+id = "thb0"
+kind = "text"
+anchor = "center"
+offset = [145.0, -271.0]
+size = [620.0, 32.0]
+text = "choose a person or a building. Twice: everyone like them"
+font = 21.0
+align = "left"
+color = "#FFFFFF"
+max = "100"
+show_if = "t_help"
+
+[[elements]]
+id = "tha1"
+kind = "text"
+anchor = "center"
+offset = [-315.0, -237.0]
+size = [280.0, 32.0]
+text = "Pull a box"
+font = 21.0
+align = "left"
+color = "#8CFF6A"
+max = "100"
+show_if = "t_help"
+
+[[elements]]
+id = "thb1"
+kind = "text"
+anchor = "center"
+offset = [145.0, -237.0]
+size = [620.0, 32.0]
+text = "choose everyone in it (soldiers before villagers)"
+font = 21.0
+align = "left"
+color = "#FFFFFF"
+max = "100"
+show_if = "t_help"
+
+[[elements]]
+id = "tha2"
+kind = "text"
+anchor = "center"
+offset = [-315.0, -203.0]
+size = [280.0, 32.0]
+text = "Shift + click or box"
+font = 21.0
+align = "left"
+color = "#8CFF6A"
+max = "100"
+show_if = "t_help"
+
+[[elements]]
+id = "thb2"
+kind = "text"
+anchor = "center"
+offset = [145.0, -203.0]
+size = [620.0, 32.0]
+text = "add people, or take them out"
+font = 21.0
+align = "left"
+color = "#FFFFFF"
+max = "100"
+show_if = "t_help"
+
+[[elements]]
+id = "tha3"
+kind = "text"
+anchor = "center"
+offset = [-315.0, -169.0]
+size = [280.0, 32.0]
+text = "Right click"
+font = 21.0
+align = "left"
+color = "#8CFF6A"
+max = "100"
+show_if = "t_help"
+
+[[elements]]
+id = "thb3"
+kind = "text"
+anchor = "center"
+offset = [145.0, -169.0]
+size = [620.0, 32.0]
+text = "send them: to walk, gather, build, mend, farm or fight"
+font = 21.0
+align = "left"
+color = "#FFFFFF"
+max = "100"
+show_if = "t_help"
+
+[[elements]]
+id = "thb4"
+kind = "text"
+anchor = "center"
+offset = [145.0, -135.0]
+size = [620.0, 32.0]
+text = "on the ground with a hall chosen: where new people go"
+font = 21.0
+align = "left"
+color = "#FFFFFF"
+max = "100"
+show_if = "t_help"
+
+[[elements]]
+id = "tha5"
+kind = "text"
+anchor = "center"
+offset = [-315.0, -101.0]
+size = [280.0, 32.0]
+text = "W A S D, arrows"
+font = 21.0
+align = "left"
+color = "#8CFF6A"
+max = "100"
+show_if = "t_help"
+
+[[elements]]
+id = "thb5"
+kind = "text"
+anchor = "center"
+offset = [145.0, -101.0]
+size = [620.0, 32.0]
+text = "move the view. The edge of the screen or the middle button too"
+font = 21.0
+align = "left"
+color = "#FFFFFF"
+max = "100"
+show_if = "t_help"
+
+[[elements]]
+id = "tha6"
+kind = "text"
+anchor = "center"
+offset = [-315.0, -67.0]
+size = [280.0, 32.0]
+text = "Wheel, Q, R"
+font = 21.0
+align = "left"
+color = "#8CFF6A"
+max = "100"
+show_if = "t_help"
+
+[[elements]]
+id = "thb6"
+kind = "text"
+anchor = "center"
+offset = [145.0, -67.0]
+size = [620.0, 32.0]
+text = "height, turn left, turn right"
+font = 21.0
+align = "left"
+color = "#FFFFFF"
+max = "100"
+show_if = "t_help"
+
+[[elements]]
+id = "tha7"
+kind = "text"
+anchor = "center"
+offset = [-315.0, -33.0]
+size = [280.0, 32.0]
+text = "Ctrl + 1 to 9"
+font = 21.0
+align = "left"
+color = "#8CFF6A"
+max = "100"
+show_if = "t_help"
+
+[[elements]]
+id = "thb7"
+kind = "text"
+anchor = "center"
+offset = [145.0, -33.0]
+size = [620.0, 32.0]
+text = "make a group. 1 to 9 chooses it, twice goes there"
+font = 21.0
+align = "left"
+color = "#FFFFFF"
+max = "100"
+show_if = "t_help"
+
+[[elements]]
+id = "tha8"
+kind = "text"
+anchor = "center"
+offset = [-315.0, 1.0]
+size = [280.0, 32.0]
+text = ". (dot)"
+font = 21.0
+align = "left"
+color = "#8CFF6A"
+max = "100"
+show_if = "t_help"
+
+[[elements]]
+id = "thb8"
+kind = "text"
+anchor = "center"
+offset = [145.0, 1.0]
+size = [620.0, 32.0]
+text = "the next villager with nothing to do"
+font = 21.0
+align = "left"
+color = "#FFFFFF"
+max = "100"
+show_if = "t_help"
+
+[[elements]]
+id = "tha9"
+kind = "text"
+anchor = "center"
+offset = [-315.0, 35.0]
+size = [280.0, 32.0]
+text = "F, G"
+font = 21.0
+align = "left"
+color = "#8CFF6A"
+max = "100"
+show_if = "t_help"
+
+[[elements]]
+id = "thb9"
+kind = "text"
+anchor = "center"
+offset = [145.0, 35.0]
+size = [620.0, 32.0]
+text = "all soldiers, all villagers"
+font = 21.0
+align = "left"
+color = "#FFFFFF"
+max = "100"
+show_if = "t_help"
+
+[[elements]]
+id = "tha10"
+kind = "text"
+anchor = "center"
+offset = [-315.0, 69.0]
+size = [280.0, 32.0]
+text = "Space, H"
+font = 21.0
+align = "left"
+color = "#8CFF6A"
+max = "100"
+show_if = "t_help"
+
+[[elements]]
+id = "thb10"
+kind = "text"
+anchor = "center"
+offset = [145.0, 69.0]
+size = [620.0, 32.0]
+text = "go to those chosen, to the town center"
+font = 21.0
+align = "left"
+color = "#FFFFFF"
+max = "100"
+show_if = "t_help"
+
+[[elements]]
+id = "tha11"
+kind = "text"
+anchor = "center"
+offset = [-315.0, 103.0]
+size = [280.0, 32.0]
+text = "Z X C V B N M J K L"
+font = 21.0
+align = "left"
+color = "#8CFF6A"
+max = "100"
+show_if = "t_help"
+
+[[elements]]
+id = "thb11"
+kind = "text"
+anchor = "center"
+offset = [145.0, 103.0]
+size = [620.0, 32.0]
+text = "the slots at the bottom, from the left"
+font = 21.0
+align = "left"
+color = "#FFFFFF"
+max = "100"
+show_if = "t_help"
+
+[[elements]]
+id = "tha12"
+kind = "text"
+anchor = "center"
+offset = [-315.0, 137.0]
+size = [280.0, 32.0]
+text = "Delete, twice"
+font = 21.0
+align = "left"
+color = "#8CFF6A"
+max = "100"
+show_if = "t_help"
+
+[[elements]]
+id = "thb12"
+kind = "text"
+anchor = "center"
+offset = [145.0, 137.0]
+size = [620.0, 32.0]
+text = "tear the chosen building down (wait 2 seconds between)"
+font = 21.0
+align = "left"
+color = "#FFFFFF"
+max = "100"
+show_if = "t_help"
+
+[[elements]]
+id = "tha13"
+kind = "text"
+anchor = "center"
+offset = [-315.0, 171.0]
+size = [280.0, 32.0]
+text = "Esc"
+font = 21.0
+align = "left"
+color = "#8CFF6A"
+max = "100"
+show_if = "t_help"
+
+[[elements]]
+id = "thb13"
+kind = "text"
+anchor = "center"
+offset = [145.0, 171.0]
+size = [620.0, 32.0]
+text = "cancel, choose nobody, then leave. E leaves at once"
+font = 21.0
+align = "left"
+color = "#FFFFFF"
+max = "100"
+show_if = "t_help"
+
+[[elements]]
+id = "t_ok"
+kind = "button"
+anchor = "center"
+offset = [0.0, 237.0]
+size = [240.0, 46.0]
+text = "Start"
+font = 24.0
+color = "#FFFFFF"
+background = "#4E7A3AFF"
+max = "100"
+show_if = "t_help"
 
 [preview]
 hint = "House is ready."
 t_food = "240"
 t_gold = "60"
-t_idle = "Tab: 2 idle"
+t_groups = "Groups  1: 6   2: 4"
+t_idle = "2 idle: press . (dot)"
 t_line = "Right click: send them there, to work, to build or to fight"
 t_night = "Morning"
 t_pop = "7 / 13"
 t_stone = "100"
 t_title = "2 villagers"
 t_wood = "185"
+tk1 = "Z"
+tk2 = "X"
+tk3 = "C"
+tk4 = "V"
+tk5 = "B"
+tk6 = "N"
+tk7 = "M"
+tk8 = "J"
+tk9 = "K"
 
 [preview.ta1]
 icon = "i_t_house"

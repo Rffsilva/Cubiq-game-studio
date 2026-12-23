@@ -1170,20 +1170,20 @@ function M.strike(p, aim, eye)
     b.back = not b.back
     moves.act(p, if how == "slash" and b.back then "slash_back" else how)
     if k.model then
-        play(if c.id == "hunter" then "bow_shot" else "zap_shot", e.pos, 0.14)
+        play(if c.id == "hunter" then "bow_shot" else "zap_shot", e.pos, 0.2)
         bolt({ p = p, e = e, pos = e.pos, aim = aim, eye = eye }, { speed = k.speed, gravity = k.gravity, model = k.model, fx = k.fx .. "_hit" }, function(id)
             if id then
-                play(if c.id == "hunter" then "arrow_hit" else "magic_hit", game.entity(id).pos, 0.14)
+                play(if c.id == "hunter" then "arrow_hit" else "magic_hit", game.entity(id).pos, if c.id == "hunter" then 0.5 else 0.25)
                 C.hurt(p, id, k.damage)
                 M.gain(p, 10)
             end
         end)
         return
     end
-    play("sword_swing", e.pos, 0.1)
+    play("sword_swing", e.pos, 0.18)
     local id, te = C.target(p, aim, eye, k.reach)
     if id and te then
-        play("sword_hit", te.pos, 0.12)
+        play("sword_hit", te.pos, 0.3)
         if k.bleed then
             C.dot(p, id, "claws", k.bleed, 3, "blood_hit")
         end
@@ -1210,7 +1210,8 @@ end
 function M.reset(p)
     C.unbuff_all(p)
     local m = C.of(p)
-    m.dash, m.channel = nil, nil
+    C.stop_dash(p)
+    m.channel = nil
 end
 
 local REGEN = { mana = 7, energy = 16 }

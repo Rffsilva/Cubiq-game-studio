@@ -1,0 +1,41 @@
+meant creature snaps and tears len=0.15-0.6
+gain 0.0
+voice v101
+  noise 1 color=pink lp=2098 hp=420
+  amp 0.004 0.133 0 0.067
+  level 2.0
+voice v102
+  osc saw
+  noise 0.12 color=pink
+  filter bp cut=1160 res=0.2
+  filter hp cut=260
+  eq low=-6 mid=2 high=3
+  filter lp cut=2400
+  pitch slide=-7 vib=5/0.25
+  amp 0.02 0.182 0.6 0.065
+  drive 0.2
+  tremolo 26 0.3
+  level 4.0
+voice v103
+  osc saw
+  noise 0.12 color=pink
+  filter bp cut=1600 res=0.4
+  pitch slide=-7 vib=5/0.25
+  amp 0.02 0.156 0.45 0.060
+  tremolo 26 0.3
+  level 4.0
+voice v104
+  noise 1 color=pink lp=1890 hp=800
+  amp 0.004 0.026999999999999996 0 0.02
+  level -6.0
+at 0.000 v101 x 0.133 1
+at 0.030 v101 x 0.133 1
+at 0.020 v102 D3 0.260
+at 0.020 v103 D3 0.260
+at 0.099 v104 x 0.04 0.78
+at 0.111 v104 x 0.04 0.79
+at 0.123 v104 x 0.04 0.59
+at 0.139 v104 x 0.04 0.58
+at 0.161 v104 x 0.04 0.74
+at 0.170 v104 x 0.04 0.37
+at 0.173 v104 x 0.04 0.42

@@ -1,0 +1,24 @@
+meant cloth and a buckle len=0.12-0.6 noise=0.5-1
+gain 8.7
+voice v112
+  osc pink
+  filter hp cut=320
+  filter lp cut=2085 res=0.1 env=-0.7 a=0.01 d=0.202
+  amp 0.02 0.202 0 0.06
+  level 0.0
+voice v113
+  osc pink
+  filter hp cut=320
+  filter lp cut=2962 res=0.1 env=-0.7 a=0.01 d=0.264
+  amp 0.02 0.264 0 0.06
+  level 3.0
+voice v114
+  osc tri fixed=1011
+  osc sine fixed=2742 level=0.45
+  osc pink level=0.5 lp=2600
+  pitch from=2 time=0.06
+  amp 0.002 0.08 0 0.05
+  level -12.0
+at 0.000 v112 x 0.202
+at 0.161 v113 x 0.264
+at 0.239 v114 x 0.080

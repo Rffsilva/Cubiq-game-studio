@@ -1,0 +1,13 @@
+meant a wet spit
+gain 8.0
+voice g
+  osc sine
+  osc pink level=0.5
+  pitch slide=10
+  amp 0.01 0.09 0 0.04
+voice w
+  noise 1 color=pink lp=1810 hp=421
+  amp 0.01 0.13 0 0.09
+at 0.000 g C5 0.104
+at 0.089 g F5 0.100
+at 0.159 w x 0.196

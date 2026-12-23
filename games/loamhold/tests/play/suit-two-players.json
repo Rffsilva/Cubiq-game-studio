@@ -1,0 +1,482 @@
+{
+  "description": "Ana in a suit opens her map table again and again; Ben, flying in his, does not notice",
+  "world": "main",
+  "bots": [
+    "ana",
+    "ben"
+  ],
+  "steps": [
+    {
+      "ticks": 60,
+      "inputs": [
+        {
+          "bot": "ana"
+        },
+        {
+          "bot": "ben"
+        }
+      ]
+    },
+    {
+      "ticks": 90,
+      "inputs": [
+        {
+          "bot": "ana"
+        },
+        {
+          "bot": "ben",
+          "cheat": {
+            "teleport": [
+              80,
+              12,
+              60
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "ticks": 4,
+      "inputs": [
+        {
+          "bot": "ana",
+          "act": "key9"
+        },
+        {
+          "bot": "ben"
+        }
+      ]
+    },
+    {
+      "ticks": 8,
+      "inputs": [
+        {
+          "bot": "ana",
+          "act": "secondary",
+          "aim_at": [
+            40,
+            4.5,
+            25
+          ]
+        },
+        {
+          "bot": "ben"
+        }
+      ]
+    },
+    {
+      "ticks": 500,
+      "inputs": [
+        {
+          "bot": "ana"
+        },
+        {
+          "bot": "ben"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "act": "interact"
+        },
+        {
+          "bot": "ben",
+          "act": "interact"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "click": "u2"
+        },
+        {
+          "bot": "ben",
+          "click": "u1"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "act": "interact"
+        },
+        {
+          "bot": "ben",
+          "act": "interact"
+        }
+      ]
+    },
+    {
+      "ticks": 8,
+      "inputs": [
+        {
+          "bot": "ana",
+          "cheat": {
+            "teleport": [
+              43,
+              4.1,
+              25.5
+            ]
+          }
+        },
+        {
+          "bot": "ben",
+          "cheat": {
+            "teleport": [
+              36,
+              5.1,
+              18
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "ticks": 20,
+      "inputs": [
+        {
+          "bot": "ana"
+        },
+        {
+          "bot": "ben"
+        }
+      ]
+    },
+    {
+      "ticks": 2,
+      "inputs": [
+        {
+          "bot": "ana"
+        },
+        {
+          "bot": "ben",
+          "yaw": 0,
+          "jump": true
+        }
+      ]
+    },
+    {
+      "ticks": 7,
+      "inputs": [
+        {
+          "bot": "ana"
+        },
+        {
+          "bot": "ben",
+          "yaw": 0
+        }
+      ]
+    },
+    {
+      "ticks": 40,
+      "inputs": [
+        {
+          "bot": "ana"
+        },
+        {
+          "bot": "ben",
+          "yaw": 0,
+          "move": [
+            1,
+            0
+          ],
+          "jump": true
+        }
+      ]
+    },
+    {
+      "ticks": 20,
+      "inputs": [
+        {
+          "bot": "ana"
+        },
+        {
+          "bot": "ben",
+          "yaw": 0,
+          "move": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "bot": "ana"
+        },
+        {
+          "bot": "ben",
+          "yaw": 0,
+          "move": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "ticks": 12,
+      "inputs": [
+        {
+          "bot": "ana",
+          "act": "interact",
+          "aim_at": [
+            40.5,
+            4.8,
+            25.5
+          ]
+        },
+        {
+          "bot": "ben",
+          "yaw": 0,
+          "move": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "ticks": 18,
+      "inputs": [
+        {
+          "bot": "ana",
+          "act": "interact"
+        },
+        {
+          "bot": "ben",
+          "yaw": 0,
+          "move": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "ticks": 12,
+      "inputs": [
+        {
+          "bot": "ana",
+          "act": "interact",
+          "aim_at": [
+            40.5,
+            4.8,
+            25.5
+          ]
+        },
+        {
+          "bot": "ben",
+          "yaw": 0,
+          "move": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "ticks": 18,
+      "inputs": [
+        {
+          "bot": "ana",
+          "act": "interact"
+        },
+        {
+          "bot": "ben",
+          "yaw": 0,
+          "move": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "ticks": 12,
+      "inputs": [
+        {
+          "bot": "ana",
+          "act": "interact",
+          "aim_at": [
+            40.5,
+            4.8,
+            25.5
+          ]
+        },
+        {
+          "bot": "ben",
+          "yaw": 0,
+          "move": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "ticks": 18,
+      "inputs": [
+        {
+          "bot": "ana",
+          "act": "interact"
+        },
+        {
+          "bot": "ben",
+          "yaw": 0,
+          "move": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "ticks": 12,
+      "inputs": [
+        {
+          "bot": "ana",
+          "act": "interact",
+          "aim_at": [
+            40.5,
+            4.8,
+            25.5
+          ]
+        },
+        {
+          "bot": "ben",
+          "yaw": 0,
+          "move": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "ticks": 18,
+      "inputs": [
+        {
+          "bot": "ana",
+          "act": "interact"
+        },
+        {
+          "bot": "ben",
+          "yaw": 0,
+          "move": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "ticks": 12,
+      "inputs": [
+        {
+          "bot": "ana",
+          "act": "interact",
+          "aim_at": [
+            40.5,
+            4.8,
+            25.5
+          ]
+        },
+        {
+          "bot": "ben",
+          "yaw": 0,
+          "move": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "ticks": 18,
+      "inputs": [
+        {
+          "bot": "ana",
+          "act": "interact"
+        },
+        {
+          "bot": "ben",
+          "yaw": 0,
+          "move": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "ticks": 12,
+      "inputs": [
+        {
+          "bot": "ana",
+          "act": "interact",
+          "aim_at": [
+            40.5,
+            4.8,
+            25.5
+          ]
+        },
+        {
+          "bot": "ben",
+          "yaw": 0,
+          "move": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "ticks": 18,
+      "inputs": [
+        {
+          "bot": "ana",
+          "act": "interact"
+        },
+        {
+          "bot": "ben",
+          "yaw": 0,
+          "move": [
+            1,
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "expect": [
+    {
+      "expect": "no_errors"
+    },
+    {
+      "expect": "event",
+      "event": "track",
+      "trigger": "ran_town"
+    },
+    {
+      "expect": "near",
+      "bot": "ben",
+      "at": [
+        134.61,
+        21.12,
+        18.0
+      ],
+      "within": 4
+    }
+  ]
+}

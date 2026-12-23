@@ -1,0 +1,52 @@
+meant giant's blow on the ground, boom
+gain 5.7
+reverb 0.1
+voice v71
+  noise 1 lp=3586 hp=735
+  amp 0.004 0.189 0 0.095
+  level 6.0
+voice v72
+  noise 1 color=pink lp=957 hp=128
+  amp 0.004 0.432 0 0.216
+  level 3.0
+voice v73
+  osc sine fixed=43
+  osc brown lp=694 level=0.7
+  pitch from=14 time=0.05
+  amp 0.007 0.5 0 0.08
+  drive 0.25
+  level 3.0
+voice v74
+  noise 1 color=pink lp=1877 hp=528
+  amp 0.004 0.052500000000000005 0 0.02
+  level -8.0
+voice v75
+  osc brown lp=390
+  osc sine fixed=46 level=0.35
+  amp 0.02 0.560 0.25 0.3
+  tremolo 9 0.35
+  level -1.0
+at 0.000 v71 x 0.176 1
+at 0.011 v72 x 0.466 1
+at 0.000 v73 x 0.506
+at 0.103 v74 x 0.042 0.60
+at 0.131 v74 x 0.040 0.66
+at 0.124 v74 x 0.039 0.44
+at 0.119 v74 x 0.038 0.36
+at 0.174 v74 x 0.044 0.46
+at 0.189 v74 x 0.039 0.38
+at 0.209 v74 x 0.043 0.71
+at 0.345 v74 x 0.040 0.87
+at 0.315 v74 x 0.040 0.71
+at 0.343 v74 x 0.042 0.41
+at 0.431 v74 x 0.039 0.88
+at 0.511 v74 x 0.040 0.56
+at 0.426 v74 x 0.038 0.34
+at 0.433 v74 x 0.037 0.58
+at 0.536 v74 x 0.044 0.96
+at 0.586 v74 x 0.042 0.56
+at 0.627 v74 x 0.041 0.35
+at 0.655 v74 x 0.038 0.60
+at 0.761 v74 x 0.042 0.50
+at 0.876 v74 x 0.040 0.33
+at 0.054 v75 x 0.694

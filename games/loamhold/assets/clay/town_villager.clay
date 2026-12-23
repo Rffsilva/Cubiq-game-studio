@@ -10,10 +10,10 @@ color hand #d9a27c
 color boot #7a4f2c rough=0.8
 color sleeve #e6d5b0 rough=0.85
 color pupil #1c1614
-color straw #e8c860 rough=1
+color straw #e8c860 rough=1 surface=cloth size=0.08 depth=0.002
 color straw2 #b8923a
 color vest #7d8f4a rough=0.95
-color hair #4a2f1e
+color hair #4a2f1e surface=fur size=0.05 depth=0.003
 color pack #8a5f38
 part hips at=0,0.84,0
   box at=0,0.05,0 size=0.255,0.24,0.42 round=0.03 color=dark

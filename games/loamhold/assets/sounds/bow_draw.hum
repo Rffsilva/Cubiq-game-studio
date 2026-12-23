@@ -1,0 +1,25 @@
+meant wood creaks under a pull len=0.2-0.9 noise=0.25-1
+gain 5.6
+voice v135
+  osc pink
+  filter bp cut=960 res=0.4 env=0.6 a=0.4 d=0.15
+  tremolo 24 0.7
+  amp 0.1 0.45 0.4 0.08
+  level 0.0
+voice v136
+  osc tri fixed=561
+  osc sine fixed=1522 level=0.45
+  osc pink level=0.5 lp=2600
+  pitch from=2 time=0.06
+  amp 0.002 0.08 0 0.05
+  level -12.0
+voice v137
+  osc tri fixed=693
+  osc sine fixed=1879 level=0.45
+  osc pink level=0.5 lp=2600
+  pitch from=2 time=0.06
+  amp 0.002 0.08 0 0.05
+  level -10.0
+at 0.000 v135 x 0.5
+at 0.100 v136 x 0.080
+at 0.310 v137 x 0.080

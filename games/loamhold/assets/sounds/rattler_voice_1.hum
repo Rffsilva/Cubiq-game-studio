@@ -1,0 +1,63 @@
+meant bones rattle len=0.2-0.9 noise=0.2-1
+gain 8.3
+voice v83
+  osc tri fixed=819
+  osc sine fixed=2221 level=0.45
+  osc pink level=0.5 lp=2600
+  pitch from=2 time=0.06
+  amp 0.002 0.08 0 0.05
+  level -2.0
+voice v84
+  osc tri fixed=867
+  osc sine fixed=2349 level=0.45
+  osc pink level=0.5 lp=2600
+  pitch from=2 time=0.06
+  amp 0.002 0.08 0 0.05
+  level -1.0
+voice v85
+  osc tri fixed=690
+  osc sine fixed=1870 level=0.45
+  osc pink level=0.5 lp=2600
+  pitch from=2 time=0.06
+  amp 0.002 0.08 0 0.05
+  level 0.0
+voice v86
+  osc tri fixed=753
+  osc sine fixed=2041 level=0.45
+  osc pink level=0.5 lp=2600
+  pitch from=2 time=0.06
+  amp 0.002 0.08 0 0.05
+  level -1.0
+voice v87
+  osc tri fixed=763
+  osc sine fixed=2069 level=0.45
+  osc pink level=0.5 lp=2600
+  pitch from=2 time=0.06
+  amp 0.002 0.08 0 0.05
+  level -2.0
+voice v88
+  osc tri fixed=994
+  osc sine fixed=2695 level=0.45
+  osc pink level=0.5 lp=2600
+  pitch from=2 time=0.06
+  amp 0.002 0.08 0 0.05
+  level -3.0
+voice v89
+  noise 1 color=pink lp=2047 hp=900
+  amp 0.004 0.026999999999999996 0 0.02
+  level -7.0
+at 0.000 v83 x 0.080
+at 0.084 v84 x 0.080
+at 0.185 v85 x 0.080
+at 0.292 v86 x 0.080
+at 0.388 v87 x 0.080
+at 0.366 v88 x 0.080
+at 0.001 v89 x 0.04 0.56
+at 0.069 v89 x 0.04 0.78
+at 0.091 v89 x 0.04 0.85
+at 0.098 v89 x 0.04 0.33
+at 0.212 v89 x 0.04 0.47
+at 0.246 v89 x 0.04 0.35
+at 0.267 v89 x 0.04 0.64
+at 0.333 v89 x 0.04 0.46
+at 0.339 v89 x 0.04 0.66

@@ -13,7 +13,7 @@ color pupil #1c1614
 color glow #d8ff6a glow=0.9
 color gore #6d2424 rough=0.7
 color bone #ddd3b4
-color fur #e6e9ea rough=1
+color fur #e6e9ea rough=1 surface=fur size=0.05 depth=0.003
 color ice #bfe9f7 rough=0.15
 color stripe #e8e27a
 part hips at=0,0.84,0

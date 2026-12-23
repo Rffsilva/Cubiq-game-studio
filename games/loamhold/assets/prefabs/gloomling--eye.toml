@@ -1,34 +1,42 @@
 format = 1
-model = "648e4ec858260df25b812853267d5fc0"
+model = "064d47842c98617f14c98673221a83be"
 size = [
     3,
-    3,
-    3,
+    4,
+    5,
 ]
-solid = 7
+solid = 25
 description = "part of the model gloomling"
 source = "part of assets/clay/gloomling.clay"
-created = "2026-12-23T11:39:47Z"
+created = "2026-12-23T14:27:36Z"
 materials = [
     [
-    2506,
+    3003,
+    9,
+],
+    [
+    3012,
+    9,
+],
+    [
+    3004,
     5,
 ],
     [
-    2508,
+    3008,
     1,
 ],
     [
-    2509,
+    3022,
     1,
 ],
 ]
 
 [fine]
-model = "045cac3c47fa1bb29c8504e2e921dc9c"
+model = "1e7db9332107b0151baddd95d55630e0"
 size = [
-    11,
-    10,
-    10,
+    12,
+    16,
+    20,
 ]
 detail = 4

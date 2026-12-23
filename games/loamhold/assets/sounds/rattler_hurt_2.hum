@@ -1,0 +1,57 @@
+meant bones clatter len=0.1-0.6 noise=0.2-1
+gain 9.2
+voice v68
+  noise 1 lp=2604 hp=700
+  amp 0.004 0.133 0 0.067
+  level -9.0
+voice v69
+  osc tri fixed=533
+  osc sine fixed=1445 level=0.45
+  osc pink level=0.5 lp=2600
+  pitch from=2 time=0.06
+  amp 0.002 0.09 0 0.05
+  level -5.0
+voice v70
+  osc tri fixed=765
+  osc sine fixed=2073 level=0.45
+  osc pink level=0.5 lp=2600
+  pitch from=2 time=0.06
+  amp 0.002 0.09 0 0.05
+  level -1.0
+voice v71
+  osc tri fixed=742
+  osc sine fixed=2011 level=0.45
+  osc pink level=0.5 lp=2600
+  pitch from=2 time=0.06
+  amp 0.002 0.09 0 0.05
+  level -3.0
+voice v72
+  osc tri fixed=1111
+  osc sine fixed=3011 level=0.45
+  osc pink level=0.5 lp=2600
+  pitch from=2 time=0.06
+  amp 0.002 0.09 0 0.05
+  level -1.0
+voice v73
+  osc tri fixed=546
+  osc sine fixed=1481 level=0.45
+  osc pink level=0.5 lp=2600
+  pitch from=2 time=0.06
+  amp 0.002 0.09 0 0.05
+  level -4.0
+voice v74
+  noise 1 color=pink lp=2100 hp=900
+  amp 0.004 0.026999999999999996 0 0.02
+  level -8.0
+at 0.000 v68 x 0.133 1
+at 0.000 v69 x 0.090
+at 0.076 v70 x 0.090
+at 0.121 v71 x 0.090
+at 0.212 v72 x 0.090
+at 0.226 v73 x 0.090
+at 0.028 v74 x 0.04 0.63
+at 0.194 v74 x 0.04 0.82
+at 0.227 v74 x 0.04 0.95
+at 0.243 v74 x 0.04 0.96
+at 0.272 v74 x 0.04 0.38
+at 0.284 v74 x 0.04 0.75

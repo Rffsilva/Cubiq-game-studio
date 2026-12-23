@@ -1,0 +1,61 @@
+model skeleton "a restless skeleton in rags and a rusted cap"
+style painted round=0
+color bone #d9cdac to=#b3a27e along=down rough=0.8
+color old #a8966f rough=0.9
+color dark #1d1715 rough=0.9 surface=leather size=0.03 depth=0.0005
+color tooth #efe6cb rough=0.6 surface=leather size=0.03 depth=0.0005
+color glow #7fe0c4 glow=0.8
+color rag #5a4a42 to=#3a302c along=down rough=1 surface=cloth size=0.08 depth=0.002
+color strap #5f3f28 rough=0.8
+color rust #8a5636 metal=0.6 rough=0.6
+part hips at=0,0.82,0
+  tube 0,0.02,0 0,0.18,0 r=0.045,0.04 color=old
+  hull -0.03,0.13,0.05 0.03,0.13,0.05 -0.07,0.15,0.2 0.07,0.15,0.2 -0.05,0.02,0.15 0.05,0.02,0.15 -0.03,0.0,0.05 0.03,0.0,0.05 round=0.02 pair color=bone
+  box at=0,0.15,0 size=0.2,0.05,0.42 round=0.015 color=strap
+  box at=0.1,0.15,0 size=0.03,0.07,0.08 round=0.01 color=rust
+  plate -0.09,0.15 0.09,0.15 0.085,-0.12 0.05,-0.2 0.02,-0.12 -0.03,-0.24 -0.08,-0.14 plane=front thick=0.022 at=0.105,0,0 color=rag
+  plate -0.12,0.15 0.12,0.15 0.12,-0.16 0.07,-0.1 0.03,-0.26 -0.03,-0.14 -0.1,-0.22 plane=front thick=0.022 at=-0.105,0,0 color=rag
+part belly on hips at=0,0.16,0
+  ball at=0,0.02+0.06*i,0 size=0.1,0.055,0.12 copies=3 color=bone
+  cyl 0,0,0 0,0.18,0 r=0.028 color=old
+part torso on belly at=0,0.17,0
+  cyl -0.05,0,0 -0.05,0.28,0 r=0.032 color=old
+  tube -0.06,0.03+0.062*i,0 -0.05,0.045+0.062*i,0.13+0.012*i 0.05,0.03+0.062*i,0.165+0.012*i 0.125,0.0+0.062*i,0.09 0.135,0.0+0.062*i,0.02 r=0.022,0.021,0.021,0.02,0.018 copies=4 pair color=bone
+  box at=0.13,0.12,0 size=0.035,0.22,0.055 round=0.012 color=bone
+  tube 0.11,0.25,0.02 0.06,0.265,0.15 0,0.24,0.27 r=0.022,0.02,0.03 pair color=bone
+  plate 0,0 0.1,0.02 0.13,0.16 0.03,0.2 plane=front thick=0.025 at=-0.095,0.03,0.04 pair color=bone
+  tube 0.12,0.27,0.14 0.15,0.14,0 0.12,0.0,-0.16 r=0.03x0.012 color=strap
+part head on torso at=0,0.258,0
+  cyl 0,-0.02,0 0,0.06,0 r=0.04 color=old
+  box at=-0.01,0.19,0 size=0.31,0.24,0.3 round=0.09 color=bone
+  box at=0.05,0.09,0 size=0.21,0.1,0.21 round=0.03 color=bone
+  ball at=0.135,0.175,0.07 size=0.09,0.1,0.095 pair color=dark
+  ball at=0.15,0.17,0.07 size=0.035 pair color=glow
+  hull 0.15,0.14,0 0.15,0.1,0.025 0.15,0.1,-0.025 0.17,0.11,0 0.15,0.1,0 color=dark
+  tube 0.13,0.225,0.03 0.15,0.235,0.08 0.1,0.225,0.13 r=0.018 pair color=bone
+  box at=0.055,0.015,0 size=0.19,0.05,0.18 round=0.02 color=old
+  box at=0.15,0.05,0 size=0.02,0.045,0.16 color=dark
+  box at=0.155,0.058,-0.0625+0.025*i size=0.018,0.028,0.017 copies=6 color=tooth
+  box at=0.15,0.034,-0.05+0.025*i size=0.016,0.018,0.016 copies=5 color=tooth
+part arm on torso at=0,0.22,0.28 pair
+  ball at=0,-0.005,0 size=0.1,0.1,0.1 color=bone
+  tube 0,0,0 0,-0.23,0 r=0.034,0.028 color=bone
+  ball at=0,-0.24,0 size=0.08,0.07,0.085 color=bone
+  plate -0.08,0.05 0.07,0.05 0.075,-0.09 0.03,-0.06 -0.01,-0.12 -0.06,-0.07 plane=side thick=0.025 at=0,0,0.055 color=rag
+part elbow on arm at=0,-0.25,0
+  tube 0.016,0,0.014 0.014,-0.19,0.018 r=0.021 color=bone
+  tube -0.016,0,-0.014 -0.014,-0.19,-0.018 r=0.019 color=old
+part hand on elbow at=0,-0.202,0
+  box at=0,-0.02,0 size=0.075,0.06,0.07 round=0.02 color=bone
+  tube 0.03-0.022*i,-0.04,0 0.036-0.022*i,-0.09,0.012 0.036-0.02*i,-0.12,-0.005 r=0.013,0.012,0.008 copies=4 color=bone
+part leg on hips at=0,0,0.1 pair
+  ball at=0,0.01,0 size=0.1,0.1,0.1 color=bone
+  tube 0,0,0.01 0.01,-0.2,0 0,-0.37,0 r=0.042,0.034,0.04 color=bone
+part knee on leg at=0,-0.394,0
+  ball at=0.015,0,0 size=0.12,0.1,0.11 color=bone
+  tube 0,0,0 0,-0.3,0 r=0.04,0.028 color=bone
+  tube -0.03,-0.02,0.025 -0.03,-0.3,0.02 r=0.018 color=old
+part foot on knee at=0,-0.326,0
+  box at=0.0,-0.02,0 size=0.1,0.08,0.09 round=0.025 color=bone
+  tube 0.02,-0.04,-0.045+0.03*i 0.1,-0.065,-0.055+0.036*i 0.16,-0.08,-0.06+0.04*i r=0.018,0.017,0.013 copies=4 color=bone
+  ball at=-0.05,-0.06,0 size=0.08,0.07,0.075 color=old

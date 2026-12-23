@@ -1,0 +1,33 @@
+meant giant's footstep, soft boom len=0.15-0.9 noise=0.5-1
+gain 2.0
+voice v571
+  noise 1 color=pink lp=2061 hp=276
+  amp 0.004 0.27 0 0.135
+  level 5.0
+voice v572
+  osc sine fixed=52
+  osc brown lp=747 level=0.7
+  pitch from=8 time=0.05
+  amp 0.007 0.22 0 0.08
+  drive 0.25
+  level -7.0
+voice v573
+  noise 1 color=pink lp=1505 hp=409
+  amp 0.004 0.06 0 0.02
+  level 8.0
+at 0.000 v571 x 0.292 1
+at 0.000 v572 x 0.236
+at 0.054 v573 x 0.039 0.87
+at 0.076 v573 x 0.038 0.78
+at 0.122 v573 x 0.041 0.54
+at 0.176 v573 x 0.044 0.59
+at 0.172 v573 x 0.043 0.76
+at 0.211 v573 x 0.043 0.49
+at 0.235 v573 x 0.038 0.77
+at 0.274 v573 x 0.040 0.32
+at 0.260 v573 x 0.043 0.45
+at 0.264 v573 x 0.044 0.99
+at 0.350 v573 x 0.042 0.86
+at 0.350 v573 x 0.040 0.54
+at 0.433 v573 x 0.041 0.56
+at 0.392 v573 x 0.039 0.76

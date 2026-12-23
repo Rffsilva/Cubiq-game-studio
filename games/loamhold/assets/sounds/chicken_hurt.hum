@@ -1,0 +1,46 @@
+meant creature hen squawks len=0.2-0.8
+gain -0.6
+voice v15
+  osc saw
+  noise 0.6 color=pink
+  filter bp cut=1812 res=0.2
+  filter hp cut=260
+  eq low=-6 mid=2 high=3
+  filter lp cut=3750
+  pitch slide=6 vib=5/0.25
+  amp 0.01 0.099 0.6 0.060
+  drive 0.2
+  tremolo 31 0.35
+  level -2.0
+voice v16
+  osc saw
+  noise 0.6 color=pink
+  filter bp cut=2400 res=0.4
+  pitch slide=6 vib=5/0.25
+  amp 0.01 0.085 0.45 0.060
+  tremolo 31 0.35
+  level -2.0
+voice v17
+  osc saw
+  noise 0.6 color=pink
+  filter bp cut=1885 res=0.2
+  filter hp cut=260
+  eq low=-6 mid=2 high=3
+  filter lp cut=3900
+  pitch slide=-8 vib=5/0.25
+  amp 0.015 0.195 0.6 0.070
+  drive 0.2
+  tremolo 33 0.4
+  level 0.0
+voice v18
+  osc saw
+  noise 0.6 color=pink
+  filter bp cut=2500 res=0.4
+  pitch slide=-8 vib=5/0.25
+  amp 0.015 0.167 0.45 0.060
+  tremolo 33 0.4
+  level 0.0
+at 0.000 v15 F5 0.141
+at 0.000 v16 F5 0.141
+at 0.145 v17 A5 0.279
+at 0.145 v18 A5 0.279

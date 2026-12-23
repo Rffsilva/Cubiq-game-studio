@@ -1,30 +1,30 @@
 format = 1
-model = "1d9c8d919426ac210951865e3665e7bd"
+model = "8ac3213b3508621679efb8e9ffc98631"
 size = [
     5,
-    3,
+    4,
     4,
 ]
-solid = 56
+solid = 28
 description = "part of the model bear"
 source = "part of assets/clay/bear.clay"
-created = "2026-12-22T20:40:09Z"
+created = "2026-12-23T14:27:24Z"
 materials = [
     [
-    1575,
-    40,
+    2813,
+    14,
 ],
     [
-    1576,
-    16,
+    2814,
+    14,
 ],
 ]
 
 [fine]
-model = "22e2392d47dd8863348df0686a9def84"
+model = "917b3b51cb9ab19f4ff56b79888be7ae"
 size = [
-    19,
-    11,
-    16,
+    18,
+    15,
+    14,
 ]
 detail = 4

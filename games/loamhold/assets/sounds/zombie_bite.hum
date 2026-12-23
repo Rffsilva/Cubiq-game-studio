@@ -1,15 +1,41 @@
-meant a snarl and a snap of teeth
-gain 8
-voice s
-  osc tri
-  noise 0.45 color=pink
-  filter bp cut=1100 res=0.3
-  pitch slide=-4
-  amp 0.012 0.14 0.2 0.06
-  tremolo 24 0.6
-voice k
-  noise 1 color=pink lp=2600 hp=500
-  amp 0.002 0.04 0 0.03
-at 0 s D4 0.24
-at 0.23 k x 0.05
-at 0.25 k x 0.05 0.6
+meant creature snaps and tears len=0.15-0.6
+gain -0.6
+voice v97
+  noise 1 color=pink lp=1985 hp=420
+  amp 0.004 0.133 0 0.067
+  level 2.0
+voice v98
+  osc saw
+  noise 0.12 color=pink
+  filter bp cut=1160 res=0.2
+  filter hp cut=260
+  eq low=-6 mid=2 high=3
+  filter lp cut=2400
+  pitch slide=-7 vib=5/0.25
+  amp 0.02 0.172 0.6 0.061
+  drive 0.2
+  tremolo 26 0.3
+  level 4.0
+voice v99
+  osc saw
+  noise 0.12 color=pink
+  filter bp cut=1600 res=0.4
+  pitch slide=-7 vib=5/0.25
+  amp 0.02 0.147 0.45 0.060
+  tremolo 26 0.3
+  level 4.0
+voice v100
+  noise 1 color=pink lp=1890 hp=800
+  amp 0.004 0.026999999999999996 0 0.02
+  level -6.0
+at 0.000 v97 x 0.133 1
+at 0.030 v97 x 0.133 1
+at 0.020 v98 E3 0.246
+at 0.020 v99 E3 0.246
+at 0.072 v100 x 0.04 0.59
+at 0.112 v100 x 0.04 0.64
+at 0.127 v100 x 0.04 0.62
+at 0.129 v100 x 0.04 0.91
+at 0.140 v100 x 0.04 0.82
+at 0.153 v100 x 0.04 0.31
+at 0.170 v100 x 0.04 0.72

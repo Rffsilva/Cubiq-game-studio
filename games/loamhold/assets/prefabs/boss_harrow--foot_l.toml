@@ -1,5 +1,5 @@
 format = 1
-model = "5f6dd9579b555d1d9bf7c646a6383ad5"
+model = "0bf7516079c89bd9fe87593672d43cf3"
 size = [
     10,
     4,
@@ -8,20 +8,24 @@ size = [
 solid = 127
 description = "part of the model boss_harrow"
 source = "part of assets/clay/boss_harrow.clay"
-created = "2026-12-22T20:39:22Z"
+created = "2026-12-23T14:27:58Z"
 materials = [
     [
-    1236,
-    111,
+    3235,
+    117,
 ],
     [
-    1233,
-    16,
+    3230,
+    8,
+],
+    [
+    3248,
+    2,
 ],
 ]
 
 [fine]
-model = "aaddd15648231afb3fea98a191adfee9"
+model = "9cd7bf51d0351517d010fd22ff5680e6"
 size = [
     20,
     8,

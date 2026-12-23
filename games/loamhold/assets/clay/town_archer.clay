@@ -13,7 +13,7 @@ color pupil #1c1614
 color hood #35602f rough=0.95
 color leather #8a5a32
 color fletch #f4f0e0
-color hair #a8703a
+color hair #a8703a surface=fur size=0.05 depth=0.003
 part hips at=0,0.84,0
   box at=0,0.05,0 size=0.255,0.24,0.42 round=0.03 color=dark
   box at=0,0.135,0 size=0.27,0.06,0.435 round=0.015 color=belt

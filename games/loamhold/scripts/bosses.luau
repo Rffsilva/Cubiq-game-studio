@@ -235,6 +235,7 @@ function MOVES.crows(f)
     end
     game.ring(p, 3.5, { color = "#3A2A4A", seconds = 4, size = 7 })
     game.follow_effect("bone_hit", p, { every = 0.3, seconds = 4, height = 2.6 })
+    game.sound("crows", game.entity(p).pos, 0.3)
     host.note(p, "Crows circle you: get away from the others!", 4)
     for _, q in fighters(f) do
         if q ~= p then
@@ -247,6 +248,8 @@ function MOVES.crows(f)
             return
         end
         game.effect("blood_burst", { x = e.pos.x, y = e.pos.y + 1, z = e.pos.z })
+        game.sound("crows", e.pos, 0.35)
+        game.sound("sword_swing", e.pos, 0.35)
         for _, q in inside(f, e.pos, 3.5) do
             hurt(f, q, if q == p then 15 else 45, true)
         end
@@ -258,6 +261,7 @@ function MOVES.scarecrows(f)
     for k = 1, 3 do
         local at = spot_in(f, 9)
         game.effect("poof", at)
+        game.sound("whoosh", at, 0.3)
         enemy(f, "scarecrow", at, "boss_harrow", nil, 10, 300, { run = true, reach = 1.8 })
     end
     return 1
@@ -272,6 +276,8 @@ function MOVES.roots(f)
     end
     local id = add(f, "bramble_root", e.pos, { kind = "bramble_root", name = "Roots", pos = e.pos, model = "bramble_root", size = { x = 1.6, y = 1.5, z = 1.6 }, props = { hp = 220, max_hp = 220 } })
     f.rooted[p] = { root = id, at = e.pos, till = game.time() + 20 }
+    game.movement_effect(p, "roots", { speed = 0, jump = 0 }, 20)
+    game.sound("sk_druid_2", e.pos, 0.3)
     host.note(p, "Roots hold you! Your friends must break them.", 4)
     for _, q in fighters(f) do
         if q ~= p then
@@ -290,6 +296,7 @@ function MOVES.saplings(f)
                 game.remove(id)
                 f.adds[id] = nil
                 game.effect("nature_burst", at)
+                game.sound("sk_druid_2", at, 0.3)
                 local t = enemy(f, "treant", at, "treant", nil, 14, 500, { run = false, reach = 2.2 })
                 if t then
                     game.set_movement({ height = 1.8 * 1.35, width = 0.6 * 1.35, eye_height = 1.6 * 1.35, jump = 1.5 }, t)
@@ -297,6 +304,7 @@ function MOVES.saplings(f)
             end
         end)
     end
+    game.sound("build", f.center, 0.5, "leaves")
     tell_all(f, "Saplings! Cut them down before they grow.", 4)
     return 1
 end
@@ -402,6 +410,7 @@ function MOVES.quake(f)
             spot = { x = f.center.x + d.x * (R - 3), y = f.center.y, z = f.center.z + d.z * (R - 3) }
         end
         game.effect("earth_burst", spot)
+        game.sound("rock_break", spot, 0.25)
         put_boulder(f, spot)
     end
     warn(at, R + 6, 5, "#FF9A3A")
@@ -436,6 +445,7 @@ function MOVES.avalanche(f)
         game.after(2, function()
             if fights[f.id] == f then
                 game.effect("earth_burst", at)
+                game.sound("rock_break", at, 0.3)
                 for _, q in inside(f, at, 2.5) do
                     hurt(f, q, 35, true)
                 end
@@ -498,6 +508,7 @@ function MOVES.scarabs(f)
         game.effect("earth_burst", at)
         enemy(f, "scarab", at, nil, "scarab", 8, 120, { run = true, reach = 1.4 })
     end
+    game.sound("burrow_up", f.center, 0.25)
     return 1
 end
 
@@ -566,6 +577,14 @@ function M.raise(f, at, hp)
     return id
 end
 
+-- The roots let go of a player.
+local function free(f, p)
+    f.rooted[p] = nil
+    if game.entity(p) then
+        game.end_movement_effect(p, "roots")
+    end
+end
+
 local function clear(f)
     for id in f.adds do
         if game.entity(id) then
@@ -578,7 +597,7 @@ local function clear(f)
     end
     f.boulders = {}
     for p in f.rooted do
-        f.rooted[p] = nil
+        free(f, p)
     end
 end
 
@@ -636,6 +655,7 @@ local function finish(f, won)
             host.give(p, "starstone", if f.def.final then 8 else 3)
             host.give(p, "glowshard", 6)
             kit.message(p, f.def.name .. " is beaten!", 5)
+            game.sound_to(p, "jingle_win", 0.35)
             host.note(p, if first then "A trophy, gold and starstone are yours." else "Gold and starstone are yours.", 6)
             local left = 0
             for _, id in NORMAL do
@@ -791,7 +811,8 @@ local function each_second(f)
                 if game.entity(r.root) then
                     game.remove(r.root)
                 end
-                f.rooted[p] = nil
+                free(f, p)
+                game.sound("break", e.pos, 0.25, "bark")
                 host.note(p, "You are free.", 2)
             else
                 hurt(f, p, 6)
@@ -896,7 +917,8 @@ kit.on("death", function(id)
             f.adds[id] = nil
         end
         if kit.is_player(id) then
-            f.venom[id], f.frost[id], f.rooted[id] = nil, nil, nil
+            f.venom[id], f.frost[id] = nil, nil
+            free(f, id)
         end
     end
 end)
@@ -905,7 +927,7 @@ game.every(0.1, function()
     local now = game.time()
     for _, f in table.clone(fights) do
         step(f, now)
-        -- roots hold
+        -- roots hold (a dash or a leap does not tear them)
         for p, r in f.rooted do
             local e = game.entity(p)
             if e and flatd(e.pos, r.at) > 0.5 then

@@ -1,0 +1,68 @@
+meant creature hen clucks len=0.15-0.9
+gain 1.4
+voice v595
+  osc saw
+  noise 0.35 color=pink
+  filter bp cut=1332 res=0.2
+  filter hp cut=266
+  eq low=-6 mid=2 high=3
+  filter lp cut=2746
+  pitch slide=-5 vib=5/0.25
+  amp 0.012 0.056 0.6 0.060
+  drive 0.25
+  tremolo 36 0.35
+  level 0.0
+voice v596
+  osc saw
+  noise 0.35 color=pink
+  filter bp cut=1830 res=0.4
+  pitch slide=-5 vib=5/0.25
+  amp 0.012 0.048 0.45 0.060
+  tremolo 36 0.35
+  level 0.0
+voice v597
+  osc saw
+  noise 0.35 color=pink
+  filter bp cut=1331 res=0.2
+  filter hp cut=255
+  eq low=-6 mid=2 high=3
+  filter lp cut=2645
+  pitch slide=-5 vib=5/0.25
+  amp 0.012 0.049 0.6 0.060
+  drive 0.25
+  tremolo 36 0.35
+  level -2.0
+voice v598
+  osc saw
+  noise 0.35 color=pink
+  filter bp cut=2011 res=0.4
+  pitch slide=-5 vib=5/0.25
+  amp 0.012 0.042 0.45 0.060
+  tremolo 36 0.35
+  level -2.0
+voice v599
+  osc saw
+  noise 0.35 color=pink
+  filter bp cut=1256 res=0.2
+  filter hp cut=256
+  eq low=-6 mid=2 high=3
+  filter lp cut=2640
+  pitch slide=-5 vib=5/0.25
+  amp 0.012 0.119 0.6 0.060
+  drive 0.25
+  tremolo 36 0.35
+  level 1.0
+voice v600
+  osc saw
+  noise 0.35 color=pink
+  filter bp cut=1873 res=0.4
+  pitch slide=-5 vib=5/0.25
+  amp 0.012 0.102 0.45 0.060
+  tremolo 36 0.35
+  level 1.0
+at 0.000 v595 D5 0.076
+at 0.000 v596 D5 0.082
+at 0.128 v597 C5 0.065
+at 0.134 v598 C5 0.067
+at 0.263 v599 F5 0.166
+at 0.272 v600 F5 0.162

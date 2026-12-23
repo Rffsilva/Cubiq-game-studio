@@ -1,54 +1,74 @@
 format = 1
-model = "5255ac463affbfe7c9ba98f914b8b625"
+model = "cf5be4ae8471c0247f6a7ce01651cfec"
 size = [
     8,
-    6,
+    7,
     7,
 ]
-solid = 90
+solid = 71
 description = "part of the model pig"
 source = "part of assets/clay/pig.clay"
-created = "2026-12-23T11:39:43Z"
+created = "2026-12-23T14:27:11Z"
 materials = [
     [
-    2474,
+    2688,
     24,
 ],
     [
-    2476,
-    20,
+    2707,
+    8,
 ],
     [
-    2473,
-    16,
+    2716,
+    8,
 ],
     [
-    2477,
-    11,
-],
-    [
-    2478,
+    2701,
     7,
 ],
     [
-    2475,
-    6,
+    2713,
+    5,
 ],
     [
-    2479,
+    2687,
     4,
 ],
     [
-    2472,
+    2710,
+    4,
+],
+    [
+    2692,
+    3,
+],
+    [
+    2727,
+    3,
+],
+    [
+    2703,
     2,
+],
+    [
+    2686,
+    1,
+],
+    [
+    2696,
+    1,
+],
+    [
+    2711,
+    1,
 ],
 ]
 
 [fine]
-model = "60af485e200e56c58af5bb0c09c48726"
+model = "bbbdf80efd5756405e720b8cfa0a1b89"
 size = [
-    32,
-    21,
-    26,
+    58,
+    51,
+    54,
 ]
-detail = 4
+detail = 8

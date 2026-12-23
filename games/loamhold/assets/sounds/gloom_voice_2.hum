@@ -1,0 +1,39 @@
+meant creature blob mutters len=0.25-1
+gain 8.2
+voice v79
+  osc saw
+  noise 0.45 color=pink
+  filter bp cut=1102 res=0.2
+  filter hp cut=260
+  eq low=-6 mid=2 high=3
+  filter lp cut=2280
+  pitch slide=-7 vib=5/0.25
+  amp 0.05 0.301 0.6 0.108
+  drive 0.2
+  tremolo 13 0.5
+  level 0.0
+voice v80
+  osc saw
+  noise 0.45 color=pink
+  filter bp cut=1500 res=0.4
+  pitch slide=-7 vib=5/0.25
+  amp 0.05 0.258 0.45 0.086
+  tremolo 13 0.5
+  level 0.0
+voice v81
+  osc pink lp=5200
+  filter bp cut=900 res=0.1 env=1.6 a=0.036 d=0.264
+  amp 0.036 0.264 0 0.08
+  level -10.0
+voice v82
+  noise 1 color=pink lp=2625 hp=900
+  amp 0.004 0.045 0 0.02
+  level -21.0
+at 0.000 v79 A2 0.430
+at 0.000 v80 A2 0.430
+at 0.080 v81 x 0.300
+at 0.176 v82 x 0.04 0.66
+at 0.243 v82 x 0.04 0.69
+at 0.257 v82 x 0.04 0.71
+at 0.287 v82 x 0.04 0.86
+at 0.361 v82 x 0.04 0.63

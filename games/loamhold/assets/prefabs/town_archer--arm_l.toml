@@ -1,5 +1,5 @@
 format = 1
-model = "9f75d095d6616c3f5716a92d01badd4b"
+model = "8371406fb444675f36ef549842b42275"
 size = [
     3,
     6,
@@ -8,28 +8,32 @@ size = [
 solid = 23
 description = "part of the model town_archer"
 source = "part of assets/clay/town_archer.clay"
-created = "2026-12-22T20:39:41Z"
+created = "2026-12-23T14:27:45Z"
 materials = [
     [
-    1368,
-    13,
+    3143,
+    15,
 ],
     [
-    1366,
-    7,
+    3144,
+    4,
 ],
     [
-    1367,
+    3141,
     2,
 ],
     [
-    1361,
+    3126,
+    1,
+],
+    [
+    3139,
     1,
 ],
 ]
 
 [fine]
-model = "0b0cf9dd8c1ba9aed7d3375068d0d9c1"
+model = "e6e4534d5d6bbc906af72524a511545f"
 size = [
     10,
     23,

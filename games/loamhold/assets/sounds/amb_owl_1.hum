@@ -1,0 +1,13 @@
+meant owl hoots len=0.8-3.5
+gain -3.6
+voice v435
+  osc sine
+  osc tri level=0.15
+  noise 0.06 color=pink lp=1208
+  pitch from=-2 time=0.06 slide=-1
+  amp 0.06 0.2 0.7 0.12
+  reverb 0.35 0.8
+  level 0.0
+at 0.000 v435 C5 0.235
+at 0.385 v435 C5 0.144
+at 0.532 v435 C5 0.586

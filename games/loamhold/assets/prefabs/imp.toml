@@ -1,62 +1,106 @@
 format = 1
-model = "818ef09691b6d5ca6cebae6b9de5fdef"
+model = "304ca727f39b6962a47d4c9ca84147bc"
 size = [
     7,
-    17,
-    12,
+    18,
+    11,
 ]
-solid = 160
-description = "a small red fiend with bat wings"
+solid = 135
+description = "a small red fiend with bat wings and shaggy goat legs"
 source = "written in Clay (assets/clay/imp.clay)"
-created = "2026-12-22T20:39:36Z"
+created = "2026-12-23T14:27:34Z"
 materials = [
     [
-    1325,
-    45,
+    2973,
+    27,
 ],
     [
-    1320,
-    26,
+    2975,
+    20,
 ],
     [
-    1321,
-    24,
-],
-    [
-    1318,
-    16,
-],
-    [
-    1324,
+    2996,
     13,
 ],
     [
-    1319,
-    9,
+    2979,
+    11,
 ],
     [
-    1322,
-    9,
-],
-    [
-    1326,
-    9,
-],
-    [
-    1323,
+    2995,
     8,
 ],
     [
-    1328,
+    2980,
+    7,
+],
+    [
+    2994,
+    6,
+],
+    [
+    2968,
+    5,
+],
+    [
+    2970,
+    5,
+],
+    [
+    2977,
+    5,
+],
+    [
+    2983,
+    4,
+],
+    [
+    2993,
+    4,
+],
+    [
+    2967,
+    3,
+],
+    [
+    2971,
+    3,
+],
+    [
+    2972,
+    3,
+],
+    [
+    2984,
+    3,
+],
+    [
+    2969,
+    2,
+],
+    [
+    2978,
+    2,
+],
+    [
+    2982,
+    2,
+],
+    [
+    2985,
+    1,
+],
+    [
+    2997,
     1,
 ],
 ]
 
 [fine]
-model = "a22ce7e6465df5dc38edef6017f98085"
+model = "cb80afafa5ac7f725f5d11dcb3a4e98b"
 size = [
-    26,
-    68,
-    48,
+    27,
+    70,
+    44,
 ]
 detail = 4

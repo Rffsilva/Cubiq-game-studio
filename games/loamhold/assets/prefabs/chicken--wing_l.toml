@@ -1,23 +1,37 @@
 format = 1
-model = "dc589787961a7c62ff80c312f37566ce"
+model = "e44ad65375710c57999626308c5147be"
 size = [
-    4,
+    5,
     3,
     1,
 ]
-solid = 2
+solid = 5
 description = "part of the model chicken"
 source = "part of assets/clay/chicken.clay"
-created = "2026-12-23T11:39:46Z"
-materials = [[
-    2495,
+created = "2026-12-23T14:27:32Z"
+materials = [
+    [
+    2936,
     2,
-]]
+],
+    [
+    2934,
+    1,
+],
+    [
+    2947,
+    1,
+],
+    [
+    2963,
+    1,
+],
+]
 
 [fine]
-model = "bba47f24907502d9a39f83db0715d2d5"
+model = "014120d28fb63dcd814e6eb0686947d6"
 size = [
-    16,
+    19,
     11,
     4,
 ]

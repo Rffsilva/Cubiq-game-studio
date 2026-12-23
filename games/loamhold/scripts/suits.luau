@@ -75,13 +75,29 @@ local function sound(name, u, volume, what)
     game.sound(name, u.at, volume, what)
 end
 
--- The velocity from now on. The engine pulls a flying body towards the
--- walking speed; what it took is put back by `coast`.
-local function go(u, v)
+-- The velocity from now on: set off at the end of the tick (`set_off`).
+-- loose: the walking keys go on pulling at it.
+local function go(u, v, loose)
     v = cap(v, 58)
-    u.sent = v
-    game.launch(u.p, v)
+    u.sent, u.want, u.loose = v, v, loose
 end
+
+-- While a mode goes on (or `steady` is set for this tick) the player is
+-- driven, which looks smooth to them; a single leap is a launch.
+local function set_off(u, going)
+    local v = u.want
+    u.want = nil
+    if v and (going or C.of(u.p).driven) then
+        C.drive(u.p, v, u.loose)
+    else
+        C.undrive(u.p)
+        if v then
+            game.launch(u.p, v)
+        end
+    end
+end
+
+-- The speed so far, without what the engine pulled it towards the walking speed.
 
 local function coast(u)
     local v, s = { x = u.v.x, y = u.v.y, z = u.v.z }, u.sent
@@ -246,7 +262,7 @@ S.cinderwing = {
             local idle = q and drop > 0.3 and drop < 0.6 and x * q.x + z * q.z < -0.97 * drop * level(q)
             -- no key down: stop sooner than the air alone would
             local k = if idle then math.max(0, 1 - 1.1 / math.max(s, 1.2)) else 1
-            go(u, { x = v.x * k, y = v.y + math.clamp(want - v.y, -1.6, 1.6) + DT, z = v.z * k })
+            go(u, { x = v.x * k, y = v.y + math.clamp(want - v.y, -1.6, 1.6) + DT, z = v.z * k }, true)
         end
         if u.n % 3 == 0 then
             game.effect("fire_trail", add(u.at, flat(u.aim), -0.4))
@@ -610,7 +626,7 @@ S.harebell = {
         else
             u.pace = math.max(8, u.pace - 40 * DT)
         end
-        moves(u, { walk = 5.5, run = math.floor(u.pace / 2) * 2, jump = 2.4, step = 1.05 })
+        moves(u, { walk = 5.5, run = math.floor(u.pace * 2) / 2, jump = 2.4, step = 1.05 })
         u.fast = if s > 9 then u.now else u.fast
         local quick = u.run and u.now - (u.fast or -9) < 0.5
         local w = u.run and (quick or u.mode == "wall") and wall(u, u.aim, 0.9)
@@ -634,8 +650,8 @@ S.harebell = {
         if u.run and s > 6 and u.v.y < 3 then
             local top = surface(u.at)
             if top then
-                go(u, { x = u.v.x, y = math.clamp((top + 0.12 - u.at.y) * 12, -2, 9) + 0.8, z = u.v.z })
-                u.sent = nil
+                go(u, { x = u.v.x, y = math.clamp((top + 0.12 - u.at.y) * 12, -2, 9) + 0.8, z = u.v.z }, true)
+                u.sent, u.steady = nil, true
                 if u.n % 8 == 0 then
                     game.effect("splash", { x = u.at.x, y = top, z = u.at.z })
                     sound("step", u, 0.1, "water")
@@ -853,7 +869,7 @@ local function swim_out(u, x, y, z)
     local c = { x = x, y = y, z = z, low = low, top = top, ends = u.now + 1.4 }
     open_at[key] = c
     table.insert(closing, c)
-    game.box({ x = x, y = y, z = z }, { x = x + 1, y = y + 1, z = z + 1 }, nil)
+    table.insert(u.out, { min = { x = x, y = y, z = z }, max = { x = x + 1, y = y + 1, z = z + 1 } })
     return true
 end
 game.on("tick", function()
@@ -926,6 +942,7 @@ S.moldwarp = {
             return
         end
         local clear = true
+        u.out = {} -- the cells to empty, all in one change
         local next_ = add(u.at, dir, 0.75)
         for x = math.floor(math.min(u.at.x, next_.x) - 0.34), math.floor(math.max(u.at.x, next_.x) + 0.34) do
             for z = math.floor(math.min(u.at.z, next_.z) - 0.34), math.floor(math.max(u.at.z, next_.z) + 0.34) do
@@ -933,6 +950,9 @@ S.moldwarp = {
                     clear = swim_out(u, x, y, z) and clear
                 end
             end
+        end
+        if #u.out > 0 then
+            game.edits(u.out)
         end
         local s = if u.run then 16 else 10
         go(u, { x = dir.x * s, y = dir.y * s + 24 * DT, z = dir.z * s })
@@ -1002,8 +1022,8 @@ S.kitewright = {
             local n = unit(d.x + (u.aim.x - d.x) * k, d.y + (u.aim.y - d.y) * k, d.z + (u.aim.z - d.z) * k)
             local sink = math.max(0, 12 - s) * 0.9 * DT
             local w = { x = n.x * s, y = n.y * s - sink, z = n.z * s }
-            go(u, w)
-            game.launch(u.p, cap({ x = w.x, y = w.y + 20 * DT, z = w.z }, 58))
+            go(u, { x = w.x, y = w.y + 20 * DT, z = w.z })
+            u.sent = w
             if s > 22 and u.n % 3 == 0 then
                 game.effect("steel_trail", u.at)
             end
@@ -1116,7 +1136,7 @@ S.linesman = {
             if d < 1.1 or l.stuck > 12 then
                 l.hang = true
                 l.at = { x = u.at.x, y = u.at.y + 1.3, z = u.at.z }
-                sound("impact", u, 0.14, "metal")
+                sound("impact", u, 0.3, "metal")
                 return
             end
             go(u, { x = to.x / d * s, y = to.y / d * s + 24 * DT + (if l.stuck > 2 then 9 else 0), z = to.z / d * s })
@@ -1142,7 +1162,7 @@ S.linesman = {
         u.line = { at = add(h.point, h.normal, 0.6), speed = 12, since = u.now }
         u.mark = game.beam(u.p, h.point, { color = "#e8d2a6", size = 5, seconds = 0, height = 1.1 })
         sound("suit_rope", u, 0.24)
-        game.sound("arrow_hit", h.point, 0.2)
+        game.sound("arrow_hit", h.point, 0.4)
         return 0.4
     end,
 }
@@ -1161,6 +1181,7 @@ function M.wear(p, id)
     local u = worn[p]
     if u then
         free(u)
+        C.undrive(p)
         drop_thing(u)
         meter(u, nil)
         if S[u.suit.id].off then
@@ -1191,7 +1212,7 @@ function M.wear(p, id)
     local e = game.entity(p)
     if e then
         game.effect("magic_sparkle", { x = e.pos.x, y = e.pos.y + 1, z = e.pos.z })
-        game.sound("equip", e.pos, 0.25)
+        game.sound("equip", e.pos, 0.4)
     end
     return suit
 end
@@ -1216,6 +1237,9 @@ function M.press(p)
         return nil
     end
     local wait, word = S[u.suit.id].r(u)
+    if u.want then
+        set_off(u, false)
+    end
     if wait then
         u.ready = u.now + wait
         game.track("suit_" .. u.suit.id, p)
@@ -1226,17 +1250,27 @@ function M.press(p)
     return word
 end
 
+-- Let go of whatever the suit is doing.
+function M.let_go(p)
+    local u = worn[p]
+    if not u then
+        return
+    end
+    if u.mode or u.thing then
+        free(u)
+        drop_thing(u)
+    end
+    C.undrive(p)
+    u.last, u.jump = nil, true
+    u.charge, u.want = nil, nil
+end
+
 -- busy(p): a menu is open, or the player is not there yet
 function M.tick(busy)
     for p, u in worn do
         local e = game.entity(p)
         if not e or health.is_dead(p) or busy(p) or C.of(p).dash then
-            if u.mode or u.thing then
-                free(u)
-                drop_thing(u)
-            end
-            u.last, u.jump = nil, true
-            u.charge = nil
+            M.let_go(p)
         else
             u.now, u.n, u.at = game.time(), u.n + 1, e.pos
             local v = if u.last then { x = (e.pos.x - u.last.x) / DT, y = (e.pos.y - u.last.y) / DT, z = (e.pos.z - u.last.z) / DT } else u.sent or { x = 0, y = 0, z = 0 }
@@ -1256,7 +1290,12 @@ function M.tick(busy)
             if g and u.press then
                 u.press = false -- the jump itself
             end
+            u.steady = nil
             S[u.suit.id].tick(u)
+            if u.want and not u.mode and not u.steady then
+                C.undrive(p)
+            end
+            set_off(u, u.mode ~= nil or u.steady)
         end
     end
 end

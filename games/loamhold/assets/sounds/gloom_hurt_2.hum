@@ -1,0 +1,40 @@
+meant creature blob squeals wetly len=0.25-0.8
+gain 7.1
+voice v50
+  osc saw
+  noise 1.2 color=pink
+  filter bp cut=1232 res=0.2
+  filter hp cut=260
+  eq low=-6 mid=2 high=3
+  filter lp cut=2550
+  pitch slide=-7 vib=5/0.25
+  amp 0.02 0.241 0.6 0.086
+  drive 0.2
+  tremolo 19 0.5
+  level 0.0
+voice v51
+  osc saw
+  noise 1.2 color=pink
+  filter bp cut=1700 res=0.4
+  pitch slide=-7 vib=5/0.25
+  amp 0.02 0.206 0.45 0.069
+  tremolo 19 0.5
+  level 0.0
+voice v52
+  osc pink lp=5200
+  filter bp cut=900 res=0.1 env=1.6 a=0.032 d=0.235
+  amp 0.032 0.235 0 0.08
+  level -5.0
+voice v53
+  noise 1 color=pink lp=2625 hp=900
+  amp 0.004 0.045 0 0.02
+  level -16.0
+at 0.000 v50 G3 0.344
+at 0.000 v51 G3 0.344
+at 0.020 v52 x 0.267
+at 0.078 v53 x 0.04 0.60
+at 0.083 v53 x 0.04 0.66
+at 0.085 v53 x 0.04 0.36
+at 0.140 v53 x 0.04 0.41
+at 0.186 v53 x 0.04 0.56
+at 0.211 v53 x 0.04 0.35

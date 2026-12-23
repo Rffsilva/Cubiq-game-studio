@@ -1,0 +1,24 @@
+meant creature sheep bleats sharply len=0.25-0.9
+gain 4.7
+voice v13
+  osc saw
+  noise 1.6 color=pink
+  filter bp cut=1450 res=0.2
+  filter hp cut=260
+  eq low=-6 mid=2 high=3
+  filter lp cut=3000
+  pitch slide=-6 vib=5/0.25
+  amp 0.02 0.304 0.6 0.108
+  drive 0.2
+  tremolo 11 0.5
+  level 0.0
+voice v14
+  osc saw
+  noise 1.6 color=pink
+  filter bp cut=1900 res=0.4
+  pitch slide=-6 vib=5/0.25
+  amp 0.02 0.260 0.45 0.087
+  tremolo 11 0.5
+  level 0.0
+at 0.000 v13 B4 0.434
+at 0.000 v14 B4 0.434

@@ -1,5 +1,5 @@
 format = 1
-model = "9c60aee16dbae84a999d4cbdac7f6abe"
+model = "f68c5aa4832b8f9057b85dd833697a02"
 size = [
     10,
     20,
@@ -8,14 +8,28 @@ size = [
 solid = 1029
 description = "part of the model boss_heart"
 source = "part of assets/clay/boss_heart.clay"
-created = "2026-12-22T20:39:33Z"
-materials = [[
-    1305,
-    1029,
-]]
+created = "2026-12-23T14:28:00Z"
+materials = [
+    [
+    3267,
+    489,
+],
+    [
+    3250,
+    364,
+],
+    [
+    3252,
+    167,
+],
+    [
+    3269,
+    9,
+],
+]
 
 [fine]
-model = "01e3e970ac4c9d9e0a5ff59d99ff6e16"
+model = "d7dba3fa41a5572da9ab6e410f1e7dca"
 size = [
     20,
     40,

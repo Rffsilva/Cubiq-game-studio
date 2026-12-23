@@ -1,0 +1,24 @@
+meant creature pig squeals len=0.25-0.9
+gain 3.8
+voice v5
+  osc saw
+  noise 1.3 color=pink
+  filter bp cut=1595 res=0.2
+  filter hp cut=260
+  eq low=-6 mid=2 high=3
+  filter lp cut=3300
+  pitch slide=5 vib=5/0.25
+  amp 0.02 0.233 0.6 0.083
+  drive 0.2
+  tremolo 27 0.4
+  level 0.0
+voice v6
+  osc saw
+  noise 1.3 color=pink
+  filter bp cut=2300 res=0.4
+  pitch slide=5 vib=5/0.25
+  amp 0.02 0.200 0.45 0.067
+  tremolo 27 0.4
+  level 0.0
+at 0.000 v5 A4 0.333
+at 0.000 v6 A4 0.333

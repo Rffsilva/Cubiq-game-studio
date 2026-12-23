@@ -3,8 +3,8 @@ style painted round=0.01
 color loam #6a4a34 to=#38261a along=down rough=1
 color loam2 #8a6446 rough=1
 color root #a5805a to=#6d5036 along=down rough=0.95
-color grass #5fae45 rough=0.95
-color grass2 #8fd05a
+color grass #5fae45 rough=0.95 surface=fur size=0.05 depth=0.003
+color grass2 #8fd05a surface=fur size=0.05 depth=0.003
 color stone #8b8f98 rough=0.9
 color crystal #c9a6ff to=#8a5cf0 along=down rough=0.15 glow=0.5
 color heart #ff4668 glow=1

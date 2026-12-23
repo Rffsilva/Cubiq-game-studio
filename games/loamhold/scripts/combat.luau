@@ -88,19 +88,23 @@ end
 local WALK, RUN, JUMP, GRAVITY = 4.4, 6.4, 1.235, 24
 
 local function body(p)
-    local base = C.of(p).base or {}
+    local m = C.of(p)
+    local base = m.base or {}
     local speed, hidden = 1, nil
     local jump, gravity = base.jump or JUMP, base.gravity or GRAVITY
-    for _, b in C.of(p).buffs do
+    for _, b in m.buffs do
         speed *= b.speed or 1
         jump = b.jump or jump
         gravity = b.gravity or gravity
         hidden = hidden or b.hidden
     end
-    if speed == 1 and jump == JUMP and gravity == GRAVITY and not next(base) then
+    if m.dash then
+        speed, jump = 0, 0 -- the dash carries them
+    end
+    if speed == 1 and jump == JUMP and gravity == GRAVITY and not next(base) and not m.air then
         game.set_movement(nil, p)
     else
-        game.set_movement({ walk = (base.walk or WALK) * speed, run = (base.run or RUN) * speed, jump = jump, gravity = gravity, step = base.step }, p)
+        game.set_movement({ walk = (base.walk or WALK) * speed, run = (base.run or RUN) * speed, jump = jump, gravity = gravity, step = base.step, air_accel = m.air }, p)
     end
     game.set_prop(p, "hidden", hidden)
     -- unseen for real: other players and bots no longer see the body
@@ -116,6 +120,41 @@ end
 function C.base(p, moves)
     C.of(p).base = moves
     body(p)
+end
+
+-- Fly a player at the velocity v, called every tick. A push the player's own
+-- machine knows of (game.set_motion), so the picture glides: a new launch each
+-- tick would come as a surprise to it, and the view would shake. Gravity goes
+-- on as ever. loose: the walking keys still pull at the speed.
+function C.drive(p, v, loose)
+    local m, now = C.of(p), game.motion(p)
+    if not now then
+        return
+    end
+    local air = if loose then nil else 0
+    if m.air ~= air then
+        m.air = air
+        body(p)
+    end
+    m.driven = true
+    local w, g = now.velocity, game.movement(p).gravity
+    local a = { x = (v.x - w.x) * 30, y = (v.y - w.y) * 30 - g, z = (v.z - w.z) * 30 }
+    if now.on_ground or a.x * a.x + a.y * a.y + a.z * a.z > 190 * 190 then
+        game.launch(p, v)
+        a = { x = 0, y = -g, z = 0 }
+    end
+    game.set_motion(p, { gravity = 0, accel = a })
+end
+
+function C.undrive(p)
+    local m = mine[p]
+    if m and m.driven then
+        m.driven, m.air = nil, nil
+        if game.entity(p) then
+            game.set_motion(p, nil)
+            body(p)
+        end
+    end
 end
 
 -- b: label, and any of cut (share of damage taken away), immune, hidden,
@@ -587,10 +626,16 @@ end
 
 ---------------------------------------------------------------- dashes and everything by the tick
 
--- Move a player fast along dir for a while. step(pos) runs each tick.
+-- Move a player fast along dir for a while. step(pos) runs each tick. The
+-- engine carries them (see C.drive), so the view does not shake.
 function C.dash(p, dir, speed, seconds, step, done)
-    local d = flat(dir)
-    C.of(p).dash = { x = d.x * speed, z = d.z * speed, y = dir.y and dir.y > 0.2 and dir.y * speed or nil, ends = game.time() + seconds, step = step, done = done, speed = speed }
+    local d, m = flat(dir), C.of(p)
+    C.undrive(p)
+    local up = if dir.y and dir.y > 0.2 then dir.y * speed else 0
+    m.dash = { x = d.x * speed, z = d.z * speed, ends = game.time() + seconds, step = step, done = done, speed = speed }
+    body(p)
+    game.launch(p, { x = 0, y = 0, z = 0 })
+    game.set_motion(p, { velocity = { x = d.x * speed, y = up - 0.8, z = d.z * speed }, gravity = 0 })
     C.soften(p, seconds + 1.5)
 end
 
@@ -600,9 +645,20 @@ function C.channel(p, times, every, fn)
     C.of(p).channel = { left = times, every = every, next = 0, fn = fn }
 end
 
+function C.stop_dash(p)
+    local m = C.of(p)
+    if m.dash then
+        m.dash = nil
+        if game.entity(p) then
+            game.set_motion(p, nil)
+            body(p)
+        end
+    end
+end
+
 local function end_dash(p, m, e)
     local d = m.dash
-    m.dash = nil
+    C.stop_dash(p)
     game.launch(p, { x = d.x * 0.15, y = 0, z = d.z * 0.15 })
     if d.done then
         d.done(e.pos)
@@ -615,7 +671,8 @@ game.on("tick", function(dt)
     for p, m in mine do
         local e = game.entity(p)
         if e and health.is_dead(p) then
-            m.dash, m.channel = nil, nil
+            C.stop_dash(p)
+            m.channel = nil
         elseif e then
             local d = m.dash
             if d then
@@ -626,15 +683,13 @@ game.on("tick", function(dt)
                     local went = if d.last then kit.dist({ x = d.last.x, y = 0, z = d.last.z }, { x = e.pos.x, y = 0, z = e.pos.z }) else 1
                     d.last = e.pos
                     d.slow = if went < d.speed * dt * 0.3 then (d.slow or 0) + 1 else 0
-                    local y = d.y or 0
                     if d.slow >= 2 and not d.hop then
-                        d.hop, y = 4, 0
+                        d.hop = 4
                     end
                     if d.hop and d.hop > 0 then
                         d.hop -= 1
-                        y = 8.5
+                        game.launch(p, { x = 0, y = if d.hop > 0 then 9.3 else 0, z = 0 })
                     end
-                    game.launch(p, { x = d.x, y = y, z = d.z })
                 end
             end
             local c = m.channel

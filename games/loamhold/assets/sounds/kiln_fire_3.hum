@@ -1,0 +1,28 @@
+meant embers crackle len=0.3-1.4 noise=0.6-1
+gain 12.0
+voice v127
+  osc pink
+  osc brown level=0.7
+  filter lp cut=1100 res=0.1 env=2 a=0.378 d=0.661
+  amp 0.378 0.567 0.15 0.331
+  tremolo 17 0.35
+  level -14.8
+voice v128
+  noise 1 color=pink lp=2100 hp=900
+  amp 0.004 0.026999999999999996 0 0.02
+  level 2.2
+voice v129
+  osc tri fixed=522
+  osc sine fixed=1417 level=0.45
+  osc pink level=0.5 lp=2600
+  pitch from=2 time=0.06
+  amp 0.002 0.08 0 0.05
+  level -5.8
+at 0.000 v127 x 0.945
+at 0.067 v128 x 0.04 0.60
+at 0.083 v128 x 0.04 0.79
+at 0.175 v128 x 0.04 0.62
+at 0.373 v128 x 0.04 0.90
+at 0.443 v128 x 0.04 0.65
+at 0.633 v128 x 0.04 0.86
+at 0.213 v129 x 0.080

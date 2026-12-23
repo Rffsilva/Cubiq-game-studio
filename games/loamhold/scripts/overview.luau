@@ -1,11 +1,19 @@
 -- The view from above: at the map table in the town center the player looks
--- down on the town, clicks people and buildings, and gives orders.
+-- down on the town, chooses people and buildings, and gives orders.
 -- world: none
 --
--- The player flies up (nobody can see or hurt them there) and looks down; a
--- screen with clickable slots then frees the mouse. While it is free the
--- number-key controls still come through with the direction the pointer is at,
--- so here they are bound to the mouse buttons and the keys that move the view.
+-- The player is the camera: they hang in the air (nobody can see or hurt them
+-- there), look down at a fixed slant, and the mouse is free. Everything the
+-- mouse does comes with the "pointer" event.
+--
+-- Keys. While the mouse is free the game window sends only presses of the
+-- engine's own sixteen controls: not whether a key is still down, and no
+-- controls of our own. So W A S D have a control each, 1 to 9 too, and every
+-- other key presses three at once: two of the numbers and then key0. How long
+-- a key is held is told from its repeats. Where our own controls do arrive (the
+-- editor, test players, a later engine), they are used instead.
+-- (Tab finds idle villagers too, but the window of engine 0.7 keeps it to
+-- itself, and takes no other key after it until Esc: the hints say the dot.)
 
 local kit = require("kit/core")
 local health = require("kit/health")
@@ -21,23 +29,61 @@ end
 
 local views = {} -- player -> view
 local B, U = town.B, town.U
-local FOV = 70
-local PAN, PAN_TIME = 16, 0.5
-local UP = { 16, 22, 28, 36, 46 } -- heights the wheel goes through
+local FOV, PITCH = 70, -55
+local TAN = math.tan(math.rad(FOV / 2)) -- half the screen's width, one metre away
+local UP = { 15, 20, 26, 33, 41, 50 } -- heights the wheel goes through
+local EDGE = 0.006 -- this close to the screen's edge (of its width or height) the mouse pushes the view
+local TURN_TIME = 0.3
+local TAPS = 0.21 -- seconds: presses of one key closer than this are taps, not the first repeat
+local CONFIRM = 2 -- seconds a key must have been quiet to say yes: longer than any keyboard waits to repeat
+local GREEN, AMBER, RED = "#8CFF6A", "#FFD95E", "#FF5A4A"
 
-local KEYS = {
-    key1 = { "MouseLeft", "1" }, key2 = { "MouseRight", "2" }, key3 = { "W", "Up" }, key4 = { "S", "Down" }, key5 = { "A", "Left" }, key6 = { "D", "Right" },
-    key7 = "Space", key8 = "Q", key9 = { "Tab", "Period" }, key0 = "F", drop = { "X", "Delete" }, inventory = "R", interact = "E",
-    forward = false, back = false, left = false, right = false, jump = false, run = false, primary = false, secondary = false, own_menu = true,
-}
+---------------------------------------------------------------- keys
 
--- (W, S, A, D: how far forward, how far right)
-local MOVES = {
-    key3 = { 1, 0 },
-    key4 = { -1, 0 },
-    key5 = { 0, -1 },
-    key6 = { 0, 1 },
+local PAN = { -- control -> name, keys, how far forward and right
+    primary = { "ahead", { "W", "Up" }, 1, 0 },
+    secondary = { "back", { "S", "Down" }, -1, 0 },
+    drop = { "left", { "A", "Left" }, 0, -1 },
+    inventory = { "right", { "D", "Right" }, 0, 1 },
 }
+local HOTKEYS = { "Z", "X", "C", "V", "B", "N", "M", "J", "K", "L" } -- of the slots in the panel
+local OTHER = {
+    { "cancel", { "Escape" } }, { "turn_left", { "Q" } }, { "turn_right", { "R" } }, { "look", { "Space" } }, { "home", { "H" } }, { "idle", { "Period", "Tab" } },
+    { "soldiers", { "F" } }, { "workers", { "G" } }, { "raze", { "Delete", "Backspace" } }, { "help", { "F1" } },
+}
+for i, key in HOTKEYS do
+    table.insert(OTHER, { "slot" .. i, { key } })
+end
+
+local KEYS = { forward = false, back = false, left = false, right = false, jump = false, run = false, menu = false, interact = "E", own_menu = true, key0 = {}, controls = {} }
+local CODE = {} -- two numbers (tens and ones) -> what the key does
+local MOVES = {}
+for control, m in PAN do
+    KEYS[control] = m[2]
+    KEYS.controls["town_" .. m[1]] = m[2]
+    MOVES[m[1]] = { m[3], m[4] }
+end
+for i = 1, 9 do
+    KEYS["key" .. i] = { tostring(i) }
+    KEYS.controls["town_g" .. i] = tostring(i)
+end
+do
+    local a, b = 1, 1
+    for _, o in OTHER do
+        b += 1
+        if b > 9 then
+            a += 1
+            b = a + 1
+        end
+        CODE[a * 10 + b] = o[1]
+        KEYS.controls["town_" .. o[1]] = o[2]
+        for _, key in o[2] do
+            table.insert(KEYS["key" .. a], key)
+            table.insert(KEYS["key" .. b], key)
+            table.insert(KEYS.key0, key)
+        end
+    end
+end
 
 function O.on(p)
     return views[p] ~= nil
@@ -58,45 +104,347 @@ local function no(p, text)
     game.sound_to(p, "ui_error", 0.12)
 end
 
+---------------------------------------------------------------- the camera
+
+-- Which way the view looks, its right and its up.
+local function basis(yaw)
+    local y, t = math.rad(yaw), math.rad(PITCH)
+    local c, s = math.cos(y), math.sin(y)
+    return { x = c * math.cos(t), y = math.sin(t), z = s * math.cos(t) }, { x = -s, y = 0, z = c }, { x = -c * math.sin(t), y = math.cos(t), z = -s * math.sin(t) }
+end
+
+-- The place on the ground in the middle of the view.
+local function focus(v)
+    local e = game.entity(v.p)
+    local k = (v.level - e.pos.y - v.eye) / v.f.y
+    return { x = e.pos.x + v.f.x * k, y = v.level, z = e.pos.z + v.f.z * k }
+end
+
+local function eye_over(v, at)
+    local k = UP[v.up] / v.f.y
+    return { x = at.x + v.f.x * k, y = v.level + UP[v.up], z = at.z + v.f.z * k }
+end
+
+local function camera(v)
+    game.set_camera({ view = "first", fov = FOV, pitch = PITCH, yaw = v.yaw, at = v.at }, v.p)
+end
+
+local function motion(v, x, y, z)
+    if not v.vel or math.abs(v.vel.x - x) + math.abs(v.vel.y - y) + math.abs(v.vel.z - z) > 1e-3 then
+        v.vel = { x = x, y = y, z = z }
+        game.set_motion(v.p, { mode = "fly", speed = 0.01, velocity = v.vel, drag = 0 })
+    end
+end
+
+-- Straight to another place. The camera is held there by itself while the
+-- player's body follows, so that both change in the same picture.
+local function jump(v, at)
+    v.vx, v.vz = 0, 0
+    motion(v, 0, 0, 0)
+    v.at = eye_over(v, at)
+    v.held_till = game.time() + 0.2
+    camera(v)
+    game.move(v.p, { x = v.at.x, y = v.at.y - v.eye, z = v.at.z })
+end
+
+-- Is this place on the screen? Its place there, 0 to 1 from the left and the
+-- top. `from` is where the camera is. The screen's shape is learned from the
+-- pointer (v.tv: half its height, one metre away), so this fits every window.
+local function project(v, from, x, y, z)
+    local dx, dy, dz = x - from.x, y - from.y, z - from.z
+    local f, r, u = v.f, v.r, v.u
+    local far = dx * f.x + dy * f.y + dz * f.z
+    if far < 0.5 then
+        return nil
+    end
+    return 0.5 + (dx * r.x + dz * r.z) / (far * 2 * TAN), 0.5 - (dx * u.x + dy * u.y + dz * u.z) / (far * 2 * v.tv)
+end
+
+local function learn_shape(v, at)
+    local d, f, r, u = at.dir, v.f, v.r, v.u
+    local far = d.x * f.x + d.y * f.y + d.z * f.z
+    if far < 0.1 or math.abs(at.y - 0.5) < 0.05 then
+        return
+    end
+    local across = (d.x * r.x + d.z * r.z) / far
+    local tv = (d.x * u.x + d.y * u.y + d.z * u.z) / far / (1 - 2 * at.y)
+    -- (only if the ray fits the view as it is now, not half way through a turn)
+    if math.abs(across - (at.x * 2 - 1) * TAN) < 0.03 and tv > TAN / 4 and tv < TAN * 2 then
+        v.tv = tv
+    end
+end
+
+-- Where someone is on the screen: left, top, right, bottom.
+local function on_screen(v, from, e)
+    local x, foot = project(v, from, e.pos.x, e.pos.y, e.pos.z)
+    local _, top = project(v, from, e.pos.x, e.pos.y + 1.8, e.pos.z)
+    if not x or not top then
+        return nil
+    end
+    local half = (foot - top) * 0.2
+    return x - half, top, x + half, foot
+end
+
+local function turn(v, way)
+    if v.turning then
+        return
+    end
+    v.turning = { from = v.yaw, to = v.yaw + 45 * way, at = focus(v), since = game.time(), up = game.entity(v.p).pos.y + v.eye }
+    v.vx, v.vz = 0, 0
+    motion(v, 0, 0, 0)
+end
+
+-- Was another key pressed since? (A moment ago: the presses of one key can
+-- arrive a little mixed with the next one's.)
+local function other_key(list, name, now)
+    return list.latest ~= list[name] and now - list.latest.last > 0.1
+end
+
+-- Is this press only a held key repeating? The first repeat comes a quarter to
+-- half a second after the press (`first`: the longest to expect), the others
+-- soon after each other; two taps in a row come faster than the first repeat.
+-- A keyboard repeats only the key pressed last: after another key it is a new
+-- press. `list` remembers each key's last press.
+function O.again(list, name, first)
+    local now = game.time()
+    local k = list[name]
+    local gap = if k then now - k.last else 99
+    local held = gap < first and (if k.held then gap < 0.3 else gap > TAPS and not other_key(list, name, now))
+    list[name] = { last = now, held = held }
+    list.latest = list[name]
+    return held, gap
+end
+
+-- A direction key went down, or repeated.
+local function push(v, name)
+    local now = game.time()
+    local k = v.keys[name]
+    local gap = if k then now - k.last else 99
+    if gap < 0.2 and k.gap and k.gap > 0.2 and k.gap < 1.2 then
+        v.wait = math.clamp(k.gap + 0.1, 0.3, 1.1) -- how long this keyboard waits before it repeats
+    end
+    local held = k and now < k.till
+    -- (the game hears a key at most every tenth of a second, some repeats only every fifth)
+    local till = now + (if held and gap < 0.4 then math.max(0.26, gap * 1.4) else v.wait)
+    -- only the last key repeats: another one that was held goes on too, for a
+    -- second (nobody tells when it is let go)
+    for other, o in v.keys do
+        if other ~= name and now < o.till then
+            local a, b = MOVES[name], MOVES[other]
+            if a[1] == -b[1] and a[2] == -b[2] then
+                o.till = 0
+            elseif o.sure then
+                o.till = math.max(o.till, math.min(till, o.last + 1))
+            end
+        end
+    end
+    v.keys[name] = { last = now, gap = gap, till = till, sure = held and (k.sure or gap > TAPS) }
+end
+
+-- Which way the view is pushed: forward, right, and how hard.
+local function pushed(v, now)
+    local a, r, hard = 0, 0, 1
+    local tapped = true
+    for name, m in MOVES do
+        local k = v.keys[name]
+        if v.down[name] or (k and now < k.till) then
+            a += m[1]
+            r += m[2]
+            tapped = tapped and not v.down[name] and not k.sure
+        end
+    end
+    if a ~= 0 or r ~= 0 then
+        return a, r, if tapped then 0.6 else 1
+    end
+    local at = v.ptr
+    if not at then
+        return 0, 0, 0
+    end
+    if v.mid and at.buttons.middle and now - v.ptr_at >= 0.25 then
+        return 0, 0, 0 -- let go outside the window, maybe
+    elseif v.mid and at.buttons.middle then
+        -- pulled with the middle button: the further, the faster
+        a, r = v.mid.y - at.y, (at.x - v.mid.x) * TAN / v.tv
+        hard = math.min(1.6, math.max(0, math.sqrt(a * a + r * r) - 0.02) * 6)
+    elseif not v.box and now - v.ptr_at < 0.25 and now > v.since + 0.6 then
+        -- (the pointer speaks up every tick while the view moves; silent, it left the window)
+        a = if at.y < EDGE then 1 elseif at.y > 1 - EDGE then -1 else 0
+        r = if at.x < EDGE then -1 elseif at.x > 1 - EDGE then 1 else 0
+    end
+    return a, r, hard
+end
+
+local function ease(from, to, step)
+    return if from < to then math.min(to, from + step) else math.max(to, from - step)
+end
+
+-- One tick of the view. Holding a key gives one steady speed: the player's own
+-- machine then moves the view and nothing has to be corrected.
+local function fly(v, now, dt)
+    local e = game.entity(v.p)
+    local turning = v.turning
+    if turning then
+        local k = math.min(1, (now - turning.since) / TURN_TIME)
+        v.yaw = turning.from + (turning.to - turning.from) * k * k * (3 - 2 * k)
+        v.f, v.r, v.u = basis(v.yaw)
+        local far = (v.level - turning.up) / v.f.y
+        v.at = { x = turning.at.x - v.f.x * far, y = turning.up, z = turning.at.z - v.f.z * far }
+        if k >= 1 then
+            v.yaw = (v.yaw + 180) % 360 - 180
+            v.turning = nil
+            v.held_till = now + 0.2
+            game.move(v.p, { x = v.at.x, y = v.at.y - v.eye, z = v.at.z })
+        end
+        camera(v)
+        return
+    end
+    if v.at then
+        if now < v.held_till then
+            return
+        end
+        v.at = nil
+        camera(v)
+    end
+    local a, r, hard = pushed(v, now)
+    local x, z = 0, 0
+    if a ~= 0 or r ~= 0 then
+        local flat = math.sqrt(v.f.x * v.f.x + v.f.z * v.f.z)
+        local n = math.sqrt(a * a + r * r)
+        local speed = (6 + 0.75 * UP[v.up]) * hard / n
+        x = (v.f.x / flat * a + v.r.x * r) * speed
+        z = (v.f.z / flat * a + v.r.z * r) * speed
+    end
+    -- not away from the town
+    local at = focus(v)
+    local ox, oz = at.x - v.home.x, at.z - v.home.z
+    local out = math.sqrt(ox * ox + oz * oz)
+    if out > v.reach then
+        local away = (x * ox + z * oz) / out
+        if away > 0 then
+            x -= ox / out * away
+            z -= oz / out * away
+            v.vx, v.vz = x, z
+        end
+    end
+    -- a short start and a shorter stop
+    local dx, dz = x - v.vx, z - v.vz
+    local d = math.sqrt(dx * dx + dz * dz)
+    local step = (if x == 0 and z == 0 then 130 else 100) * dt
+    if d <= step then
+        v.vx, v.vz = x, z
+    else
+        v.vx += dx / d * step
+        v.vz += dz / d * step
+    end
+    -- the height: the wheel moves along the line of sight; hills lift it slowly
+    v.level = ease(v.level, v.want, 5 * dt)
+    local err = v.level + UP[v.up] - v.eye - e.pos.y
+    local vy = if math.abs(err) < 0.02 then 0 else math.clamp(err * 7, -40, 40)
+    local zx, zz = 0, 0
+    if v.zooming then
+        zx, zz = v.f.x / v.f.y * vy, v.f.z / v.f.y * vy
+        if vy == 0 then
+            v.zooming = nil
+        end
+    end
+    motion(v, v.vx + zx, vy, v.vz + zz)
+end
+
+-- The height the view keeps is that of the land it is over, but only when that
+-- is really another height: not every bump, roof or tree.
+local function land_level(v)
+    local at = focus(v)
+    local sum, n = 0, 0
+    for _, q in { { 0, 0 }, { 9, 0 }, { -9, 0 }, { 0, 9 }, { 0, -9 } } do
+        local y = game.ground(at.x + q[1], at.z + q[2])
+        if y then
+            sum += math.max(0, y)
+            n += 1
+        end
+    end
+    if n > 0 and math.abs(sum / n - v.want) > 4 then
+        v.want = math.round(sum / n)
+    end
+    -- never into a mountain
+    local e = game.entity(v.p)
+    local under = game.ground(e.pos.x, e.pos.z)
+    if under and under + 10 > v.want + UP[v.up] then
+        v.want = math.round(under + 10 - UP[v.up])
+    end
+end
+
 ---------------------------------------------------------------- what is selected
 
-local function unmark(v)
-    for _, id in v.marks do
+local function wipe(list)
+    for _, id in list do
         game.unmark(id)
     end
-    v.marks = {}
+    table.clear(list)
+end
+
+local function well(u)
+    local k = health.get(u.id) / u.def.hp
+    return if k > 0.66 then GREEN elseif k > 0.33 then AMBER else RED
 end
 
 local function mark(v)
-    unmark(v)
+    wipe(v.marks)
+    local look = {}
     for _, u in v.units do
-        table.insert(v.marks, game.ring(u.id, 0.75, { color = "#8CFF6A", size = 5, seconds = 0, player = v.p }))
+        local color = well(u)
+        table.insert(look, color)
+        table.insert(v.marks, game.ring(u.id, 0.75, { color = color, size = 5, seconds = 0, player = v.p }))
     end
+    v.health = table.concat(look)
     if v.build then
         local m = town.middle_of(v.build)
         local r = if v.build.len then v.build.len / 2 + 0.6 else B[v.build.kind].size * 0.74
-        table.insert(v.marks, game.ring({ x = m.x, y = m.y + 0.3, z = m.z }, r, { color = "#8CFF6A", size = 6, seconds = 0, player = v.p }))
+        table.insert(v.marks, game.ring({ x = m.x, y = m.y + 0.3, z = m.z }, r, { color = GREEN, size = 6, seconds = 0, player = v.p }))
         local rally = v.build.rally
         if rally then
-            table.insert(v.marks, game.ring({ x = rally.pos.x, y = rally.pos.y + 0.2, z = rally.pos.z }, 0.9, { color = "#FFD95E", size = 5, seconds = 0, player = v.p }))
+            local q = { x = rally.pos.x, y = rally.pos.y + 0.2, z = rally.pos.z }
+            table.insert(v.marks, game.ring(q, 0.9, { color = AMBER, size = 5, seconds = 0, player = v.p }))
+            table.insert(v.marks, game.beam({ x = m.x, y = m.y + 0.3, z = m.z }, q, { color = "#FFD95E90", size = 2, seconds = 0, player = v.p }))
         end
-    end
-    if v.corner then
-        table.insert(v.marks, game.ring({ x = v.corner.x, y = v.corner.y + 0.2, z = v.corner.z }, 0.8, { color = "#FFFFFF", size = 6, seconds = 0, player = v.p }))
     end
 end
 
 local function select(v, units, build)
     v.units, v.build = units or {}, build
-    v.place, v.corner = nil, nil
+    v.place, v.corner, v.sure = nil, nil, nil
+    wipe(v.ghost)
     mark(v)
     O.show(v)
+end
+
+-- Put people to those chosen (Shift): the ones there already leave if `toggle`.
+local function add(v, units, toggle)
+    local out = table.clone(v.units)
+    for _, u in units do
+        local i = table.find(out, u)
+        if not i then
+            table.insert(out, u)
+        elseif toggle then
+            table.remove(out, i)
+        end
+    end
+    select(v, out)
 end
 
 local function chosen(v, soldier)
     local out = {}
     for _, u in v.units do
         if (u.def.soldier or false) == soldier and v.t.by_id[u.id] then
+            table.insert(out, u)
+        end
+    end
+    return out
+end
+
+local function pick_all(v, fn)
+    local out = {}
+    for _, u in v.t.units do
+        if fn(u) then
             table.insert(out, u)
         end
     end
@@ -128,7 +476,7 @@ local function actions(v)
                 table.insert(out, { do_ = "withdraw", arg = res, icon = o[1], count = o[2], tip = "Take " .. o[2] .. " " .. host.label(o[1]) .. " for yourself\n" .. o[3] .. " " .. res, dim = t.stock[res] < o[3] })
             end
         else
-            table.insert(out, { do_ = "raze", icon = "t_raze", tip = if b.prog == 0 then "Call it off (you get the cost back)" else "Tear it down" })
+            table.insert(out, { do_ = "raze", icon = "t_raze", tip = if b.prog == 0 then "Call it off (Delete)\nYou get the cost back" else "Tear it down (Delete)\nClick twice, or press Delete twice with a pause" })
         end
     elseif #v.units > 0 and #chosen(v, false) == 0 then
         table.insert(out, { do_ = "guard", icon = "t_follow", tip = "Guard me\nThey come with you when you leave the table" })
@@ -156,7 +504,7 @@ local function next_step(t)
         busy += if u.job.type ~= "idle" then 1 else 0
     end
     if busy == 0 and #t.units > 0 then
-        return "Click a villager, then right click a tree, a bush or a rock"
+        return "Pull a box over your villagers, then right click a tree, a bush or a rock"
     elseif town.heads(t) >= town.homes(t) then
         return "No room for more people: build houses"
     elseif #t.units < 6 and t.stock.food >= 50 then
@@ -170,15 +518,15 @@ local function next_step(t)
     elseif not have.wall then
         return "Walls keep raiders out. Put gates in them for your people"
     end
-    return "Click people or buildings. Right click: send them"
+    return "Pull a box over people to choose them. Right click: send them"
 end
 
 local function info(v)
     local t = v.t
     if v.place == "wall" then
-        return "Stone wall", if v.corner then "Now click where it ends. X: done" else "Click where the wall starts. X: cancel"
+        return "Stone wall", v.why or (if v.corner then v.long .. " m, " .. v.long * 3 .. " stone. Click where it ends. Right click: done" else "Press where it starts and pull to where it ends")
     elseif v.place then
-        return B[v.place].name, "Click where it goes. X: cancel"
+        return B[v.place].name, v.why or "Click where it goes. Shift: more than one. Right click: cancel"
     end
     local b = v.build
     if b then
@@ -234,11 +582,19 @@ function O.show(v)
     end
     local homes = town.homes(t)
     game.ui_set(p, "t_pop", #t.units .. " / " .. homes)
-    game.ui_set(p, "t_idle", if idle > 0 then "Tab: " .. idle .. " idle" else nil)
+    game.ui_set(p, "t_idle", if idle > 0 then idle .. " idle: press . (dot)" else nil)
     game.ui_set(p, "t_night", host.clock())
-    if v.look then
-        return
+    local groups = {}
+    for i = 1, 9 do
+        local n = 0
+        for _, u in t.groups and t.groups[i] or {} do
+            n += if t.by_id[u.id] then 1 else 0
+        end
+        if n > 0 then
+            table.insert(groups, i .. ": " .. n)
+        end
     end
+    game.ui_set(p, "t_groups", if #groups > 0 then "Groups  " .. table.concat(groups, "   ") else nil)
     local title, line = info(v)
     game.ui_set(p, "t_title", title)
     game.ui_set(p, "t_line", line)
@@ -246,35 +602,61 @@ function O.show(v)
     for i = 1, 10 do
         local a = v.acts[i]
         game.ui_set(p, "ta" .. i, if a then { icon = "i_" .. a.icon, tip = a.tip, dim = a.dim or nil, on = a.on or nil, count = a.count } else nil)
+        game.ui_set(p, "tk" .. i, if a then HOTKEYS[i] else nil)
     end
 end
 
 ---------------------------------------------------------------- going up and coming down
 
-function O.open(p, t, from_yaw)
+local function help(v, on)
+    v.help = on
+    game.ui_set(v.p, "t_help", on or nil)
+end
+
+function O.open(p, t)
     if views[p] or not t or t.loading or not t.builds[1].done then
         return false
     end
     local e = game.entity(p)
     local m = town.middle_of(t.builds[1])
-    local v = { p = p, t = t, from = { x = e.pos.x, y = e.pos.y, z = e.pos.z }, units = {}, marks = {}, pan = { x = 0, z = 0 }, pan_to = 0, up = 2, look = true, since = game.time() }
+    local aim, eye = game.aim(p)
+    local yaw = if aim and math.abs(aim.x) + math.abs(aim.z) > 0.05 then math.round(math.deg(math.atan2(aim.z, aim.x)) / 45) * 45 else 0
+    local v = {
+        p = p, t = t, from = { x = e.pos.x, y = e.pos.y, z = e.pos.z }, since = game.time(), units = {}, marks = {}, ghost = {}, lines = {},
+        home = m, up = 3, yaw = yaw, level = m.y, want = m.y, eye = if eye then eye.y - e.pos.y else 1.62, tv = TAN * 9 / 16, vx = 0, vz = 0,
+        keys = {}, down = {}, presses = {}, did = {}, wait = 0.55, long = 1,
+    }
+    v.f, v.r, v.u = basis(yaw)
+    v.reach = 80
+    for _, b in t.builds do
+        v.reach = math.max(v.reach, kit.dist(town.middle_of(b), m) + 50)
+    end
     views[p] = v
     combat.buff(p, "above", 1e6, { hidden = true, immune = true })
+    combat.soften(p, 1e6) -- coming down with the wheel is no fall
     game.set_prop(p, "above", true)
     game.set_keys(KEYS, p)
-    game.set_camera({ view = "first", fov = FOV }, p)
+    game.set_pointer({ free = true, events = true }, p)
     game.block_cursor(p, nil)
     game.hold(p, nil)
-    local aim = game.aim(p) or { x = 1, y = 0, z = 0 }
-    local flat = combat.flat(if math.abs(aim.x) + math.abs(aim.z) > 0.05 then aim else { x = 1, y = 0, z = 0 })
-    local back = UP[v.up] * 0.75
-    v.vel = nil
-    game.set_motion(p, { mode = "fly", speed = 0.01, velocity = { x = 0, y = 0, z = 0 } })
-    game.move(p, { x = m.x - flat.x * back, y = m.y + UP[v.up], z = m.z - flat.z * back })
-    game.ui(p, "town_look")
+    jump(v, m)
+    game.ui(p, "town")
+    help(v, not game.data(p, "town_keys"))
+    game.set_data(p, "town_keys", 1)
     game.sound_to(p, "ui_click", 0.1)
     O.show(v)
     return true
+end
+
+-- The view is gone, and what was drawn for it.
+function O.forget(p)
+    local v = views[p]
+    if v then
+        wipe(v.marks)
+        wipe(v.ghost)
+        wipe(v.lines)
+        views[p] = nil
+    end
 end
 
 function O.close(p)
@@ -282,64 +664,18 @@ function O.close(p)
     if not v then
         return
     end
-    unmark(v)
-    views[p] = nil
+    O.forget(p)
     if game.entity(p) then
+        combat.of(p).soft = 0
         combat.soften(p, 2)
         game.set_motion(p, nil)
         game.move(p, { x = v.from.x, y = v.from.y + 0.05, z = v.from.z })
         game.set_prop(p, "above", nil)
         combat.unbuff(p, "above")
         game.set_camera(nil, p)
+        game.set_pointer(nil, p)
     end
 end
-
--- What the view looks at on the ground.
-local function centre(v)
-    local aim, eye = game.aim(v.p)
-    if not aim then
-        return nil
-    end
-    local hit = aim.y < -0.2 and game.raycast(eye, aim, 160)
-    return hit and hit.point, aim, eye
-end
-
-local function go_to(v, pos)
-    local at, aim, eye = centre(v)
-    if not aim then
-        return
-    end
-    local k = UP[v.up] / math.max(0.35, -aim.y)
-    game.move(v.p, { x = pos.x - aim.x * k, y = pos.y + UP[v.up], z = pos.z - aim.z * k })
-end
-
-game.on("tick", function()
-    local now = game.time()
-    for p, v in views do
-        local e = game.entity(p)
-        if not e then
-            continue
-        end
-        local aim = game.aim(p)
-        if v.look and aim and aim.y < -0.66 and now > v.since + 0.4 then
-            -- looking down at last: the mouse comes free
-            v.look = nil
-            game.ui(p, "town")
-            O.show(v)
-        end
-        -- keep above the land, and move as the keys say
-        local ground = game.ground(e.pos.x, e.pos.z) or 0
-        local dy = math.max(0, ground) + UP[v.up] - e.pos.y
-        local vy = if math.abs(dy) < 0.7 then 0 else math.clamp(math.round(dy * 1.5), -14, 14)
-        local moving = now < v.pan_to
-        local want = { x = if moving then v.pan.x else 0, y = vy, z = if moving then v.pan.z else 0 }
-        local is = v.vel
-        if not is or is.x ~= want.x or is.y ~= want.y or is.z ~= want.z then
-            v.vel = want
-            game.set_motion(p, { mode = "fly", speed = 0.01, velocity = want, drag = 0 })
-        end
-    end
-end)
 
 game.every(0.25, function()
     for _, v in views do
@@ -355,6 +691,9 @@ game.every(0.25, function()
                 end
             end
         end
+        if not v.turning and not v.at then
+            land_level(v)
+        end
         -- who was lost is not selected any more
         local left = {}
         for _, u in v.units do
@@ -365,6 +704,13 @@ game.every(0.25, function()
         if #left ~= #v.units or (v.build and v.build.gone) then
             select(v, left, if v.build and v.build.gone then nil else v.build)
         else
+            local look = {}
+            for _, u in v.units do
+                table.insert(look, well(u))
+            end
+            if table.concat(look) ~= v.health then
+                mark(v)
+            end
             O.show(v)
         end
     end
@@ -380,21 +726,6 @@ local function off(eye, aim, q)
         return math.huge, along
     end
     return math.sqrt(math.max(0, dx * dx + dy * dy + dz * dz - along * along)), along
-end
-
--- Is the pointer on the panel at the bottom? (A click on a slot also comes as
--- a press in the world.) FOV is across the screen; 16:9 or squarer.
-local function on_panel(v, aim)
-    local look = game.aim(v.p)
-    if not look then
-        return false
-    end
-    local side = combat.unit(-look.z, 0, look.x)
-    -- up = side x look
-    local ux, uy, uz = side.y * look.z - side.z * look.y, side.z * look.x - side.x * look.z, side.x * look.y - side.y * look.x
-    local ahead = aim.x * look.x + aim.y * look.y + aim.z * look.z
-    local up = aim.x * ux + aim.y * uy + aim.z * uz
-    return ahead > 0.01 and up / ahead < -math.tan(math.rad(FOV / 2)) * 0.376
 end
 
 -- What is under the pointer: { unit, foe, build, node, pos }
@@ -457,88 +788,277 @@ local function ping(v, pos, color)
     game.ring({ x = pos.x, y = pos.y + 0.25, z = pos.z }, 1.8, { color = color, size = 7, to_radius = 0.3, seconds = 0.5, player = v.p })
 end
 
----------------------------------------------------------------- clicks
-
-local function put(v, at)
-    local t, kind = v.t, v.place
-    local who = chosen(v, false)
-    if kind == "wall" then
-        if not v.corner then
-            v.corner = at.pos
-            mark(v)
-            O.show(v)
-            return
-        end
-        local b, why = town.wall(t, v.corner, at.pos, who)
-        if not b then
-            no(v.p, why)
-            return
-        end
-        v.corner = at.pos -- the next piece goes on from here
-        mark(v)
-    else
-        local b, why = town.build(t, kind, at.pos, who)
-        if not b then
-            no(v.p, why)
-            return
-        end
-        v.place = nil
+-- The ground the pointer is over, through trees and roofs (for putting things down).
+local function spot(at)
+    local q = at.point
+    if not q or at.dir.y > -0.1 then
+        return nil
     end
-    ping(v, at.pos, "#8CFF6A")
-    game.sound_to(v.p, "build", 0.2)
-    O.show(v)
+    local over = town.building_at(q.x, q.z)
+    if over and over.kind == "wall" then
+        return { x = q.x, y = over.y, z = q.z } -- a gate goes in it
+    end
+    local y = q.y
+    for _ = 1, 3 do
+        local k = (y - at.from.y) / at.dir.y
+        q = { x = at.from.x + at.dir.x * k, y = y, z = at.from.z + at.dir.z * k }
+        y = nodes.ground(q.x, q.z) or y
+    end
+    return { x = q.x, y = y, z = q.z }
 end
 
-local function left_click(v, aim, eye)
-    local at = point(v, aim, eye)
-    if v.place then
-        if at.pos then
-            put(v, at)
+-- The edges of a block of air, green or red.
+local function frame(v, q, color)
+    local x0, z0, x1, z1, y, top = q[1], q[2], q[3], q[4], q[5] + 0.1, q[5] + q[6]
+    local c = { { x0, z0 }, { x1, z0 }, { x1, z1 }, { x0, z1 } }
+    for i = 1, 4 do
+        local a, b = c[i], c[i % 4 + 1]
+        table.insert(v.ghost, game.beam({ x = a[1], y = y, z = a[2] }, { x = b[1], y = y, z = b[2] }, { color = color, size = 5, seconds = 0, player = v.p }))
+        table.insert(v.ghost, game.beam({ x = a[1], y = top, z = a[2] }, { x = b[1], y = top, z = b[2] }, { color = color .. "A0", size = 2, seconds = 0, player = v.p }))
+        table.insert(v.ghost, game.beam({ x = a[1], y = y, z = a[2] }, { x = a[1], y = top, z = a[2] }, { color = color .. "A0", size = 2, seconds = 0, player = v.p }))
+    end
+end
+
+-- What would stand under the pointer, and whether it may.
+local function preview(v)
+    local at = v.ptr
+    if not v.place or not at or at.on_screen then
+        if #v.ghost > 0 then
+            wipe(v.ghost)
+            v.cell = nil
         end
         return
     end
     local now = game.time()
-    if at.unit then
-        if v.last == at.unit and now < v.last_at + 0.45 then
-            -- twice: everyone like them
-            local e, all = game.entity(at.unit.id), {}
-            for _, u in v.t.units do
-                local o = game.entity(u.id)
-                if u.kind == at.unit.kind and o and kit.dist(o.pos, e.pos) < 30 then
-                    table.insert(all, u)
-                end
-            end
-            select(v, all)
-        else
-            select(v, { at.unit })
+    if now < (v.drawn or 0) + 0.06 then
+        return
+    end
+    local pos = spot(at)
+    if not pos then
+        return
+    end
+    local cell = v.place .. math.floor(pos.x * 2) .. "," .. math.floor(pos.z * 2)
+    if cell == v.cell and now < v.drawn + 0.5 then
+        return
+    end
+    v.cell, v.drawn = cell, now
+    wipe(v.ghost)
+    local why
+    if v.place == "wall" then
+        local runs
+        runs, v.long, why = town.wall_outline(v.t, v.corner or pos, pos)
+        if v.corner and kit.dist(v.corner, pos) < 1.5 then
+            why = nil -- where the last piece ended
         end
-        v.last, v.last_at = at.unit, now
+        for i, q in runs do
+            if i <= 9 then
+                frame(v, q, if why then RED else GREEN)
+            end
+        end
+    else
+        local q
+        q, why = town.outline(v.t, v.place, pos)
+        frame(v, q, if why then RED else GREEN)
+    end
+    if why ~= v.why or v.corner then
+        v.why = why
+        O.show(v)
+    end
+end
+
+-- The box pulled with the left button: four lines, hung in the
+-- air far behind the town so that they lie flat on the screen.
+local function draw_box(v)
+    wipe(v.lines)
+    local at, a = v.ptr, v.press
+    if not v.box or not at or not a then
+        return
+    end
+    local far = 60
+    local function corner(x, y)
+        local r, u = (x * 2 - 1) * TAN * far, (1 - y * 2) * v.tv * far
+        return { x = at.from.x + v.f.x * far + v.r.x * r + v.u.x * u, y = at.from.y + v.f.y * far + v.u.y * u, z = at.from.z + v.f.z * far + v.r.z * r + v.u.z * u }
+    end
+    local x0, x1, y0, y1 = math.min(a.x, at.x), math.max(a.x, at.x), math.min(a.y, at.y), math.max(a.y, at.y)
+    local function line(ax, ay, bx, by, color, size)
+        table.insert(v.lines, game.beam(corner(ax, ay), corner(bx, by), { color = color, size = size, seconds = 0, player = v.p }))
+    end
+    line(x0, y0, x1, y0, "#D8FFC8", 2)
+    line(x0, y1, x1, y1, "#D8FFC8", 2)
+    line(x0, y0, x0, y1, "#D8FFC8", 2)
+    line(x1, y0, x1, y1, "#D8FFC8", 2)
+end
+
+---------------------------------------------------------------- clicks
+
+local function put(v, at)
+    local t, kind, pos = v.t, v.place, spot(at)
+    if not pos then
+        return
+    end
+    local who = chosen(v, false)
+    if kind == "wall" then
+        if not v.corner then
+            v.corner, v.cell = pos, nil
+            return
+        end
+        local b, why = town.wall(t, v.corner, pos, who)
+        if not b then
+            no(v.p, why)
+            return
+        end
+        v.corner = pos -- the next piece goes on from here
+    else
+        local b, why = town.build(t, kind, pos, who)
+        if not b then
+            no(v.p, why)
+            return
+        end
+        if not at.shift then
+            v.place = nil
+            wipe(v.ghost)
+        end
+    end
+    v.cell, v.why = nil, nil
+    ping(v, pos, GREEN)
+    game.sound_to(v.p, "build", 0.2)
+    O.show(v)
+end
+
+local function drop_place(v)
+    v.place, v.corner, v.why, v.cell = nil, nil, nil, nil
+    wipe(v.ghost)
+    O.show(v)
+end
+
+-- Everyone like someone, as far as the screen shows.
+local function alike(v, from, kind)
+    return pick_all(v, function(u)
+        local e = u.kind == kind and game.entity(u.id)
+        if not e then
+            return false
+        end
+        local x0, y0, x1, y1 = on_screen(v, from, e)
+        return x0 and x1 > 0 and x0 < 1 and y1 > 0 and y0 < 1
+    end)
+end
+
+local function left_click(v, at)
+    local hit = point(v, at.dir, at.from)
+    local now = game.time()
+    if hit.unit then
+        local twice = v.last == hit.unit and now < v.last_at + 0.45
+        local who = if twice then alike(v, at.from, hit.unit.kind) else { hit.unit }
+        if at.shift then
+            add(v, who, not twice)
+        else
+            select(v, who)
+        end
+        v.last, v.last_at = hit.unit, now
         game.sound_to(v.p, "ui_click", 0.08)
-    elseif at.build and at.build.t == v.t then
-        select(v, {}, at.build)
+    elseif at.shift then
+        return -- a miss does not lose the group
+    elseif hit.build and hit.build.t == v.t then
+        select(v, {}, hit.build)
         game.sound_to(v.p, "ui_click", 0.08)
     else
         select(v, {})
     end
 end
 
-local function right_click(v, aim, eye)
+-- Everyone the box touches. Soldiers and villagers together: the soldiers.
+local function box_select(v, a, at)
+    local x0, x1, y0, y1 = math.min(a.x, at.x), math.max(a.x, at.x), math.min(a.y, at.y), math.max(a.y, at.y)
+    local soldiers = {}
+    local all = pick_all(v, function(u)
+        local e = game.entity(u.id)
+        if not e then
+            return false
+        end
+        local ax, ay, bx, by = on_screen(v, at.from, e)
+        local inside = ax and bx >= x0 and ax <= x1 and by >= y0 and ay <= y1
+        if inside and u.def.soldier then
+            table.insert(soldiers, u)
+        end
+        return inside
+    end)
+    local who = if #soldiers > 0 then soldiers else all
+    if at.shift then
+        add(v, who)
+    else
+        select(v, who)
+    end
+    if #who > 0 then
+        game.sound_to(v.p, "ui_click", 0.08)
+    end
+end
+
+-- Send people to a place, in rows.
+local function march(v, who, pos)
+    local cx, cz, n, places = 0, 0, 0, {}
+    for _, u in who do
+        local e = game.entity(u.id)
+        if e then
+            cx, cz, n = cx + e.pos.x, cz + e.pos.z, n + 1
+            table.insert(places, { u = u, x = e.pos.x, z = e.pos.z })
+        end
+    end
+    if n == 0 then
+        return
+    end
+    local dx, dz = pos.x - cx / n, pos.z - cz / n
+    local d = math.sqrt(dx * dx + dz * dz)
+    if d < 0.5 then
+        dx, dz, d = 1, 0, 1
+    end
+    dx, dz = dx / d, dz / d
+    -- those who fight hand to hand in front, then villagers, archers last; the
+    -- nearest first within that
+    local RANK = { warrior = 1, villager = 2, archer = 3 }
+    table.sort(places, function(a, b)
+        local ra, rb = RANK[a.u.kind], RANK[b.u.kind]
+        if ra ~= rb then
+            return ra < rb
+        end
+        return a.x * dx + a.z * dz > b.x * dx + b.z * dz
+    end)
+    local slots = if n == 1 then { pos } else town.formation(pos, n, dx, dz)
+    local wide = math.ceil(math.sqrt(n * 1.7))
+    for from = 1, n, wide do
+        -- in each row from left to right, so that nobody crosses
+        local row = {}
+        for i = from, math.min(n, from + wide - 1) do
+            table.insert(row, places[i])
+        end
+        table.sort(row, function(a, b)
+            return a.z * dx - a.x * dz < b.z * dx - b.x * dz
+        end)
+        for i, q in row do
+            town.order(v.t, q.u, { type = "move", pos = slots[from + i - 1], now = true })
+        end
+    end
+end
+
+local function right_click(v, ptr)
     if v.place then
-        v.place, v.corner = nil, nil
-        mark(v)
-        O.show(v)
+        drop_place(v)
         return
     end
     local t = v.t
-    local at = point(v, aim, eye)
+    local at = point(v, ptr.dir, ptr.from)
     if not at.pos and not at.foe then
         return
     end
     local b = v.build
     if b and B[b.kind].trains then
-        b.rally = { pos = at.pos, node = at.node }
+        if at.build == b then
+            b.rally = nil
+        else
+            b.rally = { pos = at.pos, node = at.node }
+            ping(v, at.pos, AMBER)
+        end
         mark(v)
-        ping(v, at.pos, "#FFD95E")
+        game.sound_to(v.p, "ui_click", 0.08)
         return
     end
     local who = v.units
@@ -555,7 +1075,7 @@ local function right_click(v, aim, eye)
             end
         end
         if not u0 then
-            no(v.p, "Nobody is idle: click a villager first")
+            no(v.p, "Nobody is idle: choose a villager first")
             return
         end
         who = { u0 }
@@ -569,12 +1089,15 @@ local function right_click(v, aim, eye)
             end
         end
     end
-    for i, u in who do
+    if at.foe then
+        local e = game.entity(at.foe)
+        at.pos = at.pos or (e and e.pos)
+    end
+    local walkers = {}
+    for _, u in who do
         if at.foe then
-            local e = game.entity(at.foe)
-            at.pos = at.pos or (e and e.pos)
             if u.def.soldier then
-                color = "#FF5A4A"
+                color = RED
                 town.order(t, u, { type = "attack", id = at.foe })
             end
         elseif not u.def.soldier and at.node then
@@ -592,43 +1115,47 @@ local function right_click(v, aim, eye)
                 no(v.p, "This farm has its 2 farmers")
             end
         else
-            local pos = at.pos
-            if at.build then
-                pos = town.edge_of(at.build, at.pos)
-            end
-            town.order(t, u, { type = "move", pos = if #who > 1 then town.spread(pos, i) else pos })
+            table.insert(walkers, u)
         end
     end
-    ping(v, at.pos, color)
+    if #walkers > 0 then
+        march(v, walkers, if at.build then town.edge_of(at.build, at.pos) else at.pos)
+    end
+    if at.pos then
+        ping(v, at.pos, color)
+    end
     game.sound_to(v.p, "ui_click", 0.08)
     O.show(v)
 end
 
--- The panel's slots.
-function O.click(p, id)
-    local v = views[p]
-    if not v then
-        return false
+-- Take the chosen building down: at the second time of asking. `sure`: this
+-- can not be a held key repeating.
+local function raze(v, sure)
+    local b = v.build
+    if not b then
+        return
     end
-    if id == "close" then
-        host.close(p)
-        return true
-    elseif id == "t_turn" then
-        v.look, v.since = true, game.time() + 1.2
-        game.ui(p, "town_look")
-        return true
+    local now = game.time()
+    if b.prog > 0 and b.kind ~= "center" and not (sure and v.sure and now < v.sure + 8) then
+        v.sure = now
+        say(v.p, "Tear down the " .. string.lower(B[b.kind].name) .. "? Click it again, or wait " .. CONFIRM .. " seconds and press the key again", 6)
+        return
     end
-    local a = v.acts and v.acts[tonumber(string.match(id, "^ta(%d+)$") or "") or 0]
-    if not a then
-        return true
+    local why = town.raze(v.t, b)
+    if why then
+        no(v.p, why)
+    else
+        select(v, {})
     end
-    local why
+end
+
+-- A slot of the panel, clicked or by its key.
+local function use(v, a, sure)
+    local p, why = v.p, nil
     if a.do_ == "place" then
         why = town.lacks(v.t, B[a.arg].cost)
         if not why then
-            v.place = if v.place == a.arg then nil else a.arg
-            v.corner = nil
-            mark(v)
+            v.place, v.corner, v.cell, v.why = a.arg, nil, nil, nil
         end
     elseif a.do_ == "train" then
         why = town.train(v.t, v.build, a.arg)
@@ -637,10 +1164,7 @@ function O.click(p, id)
     elseif a.do_ == "withdraw" then
         why = town.withdraw(v.t, a.arg)
     elseif a.do_ == "raze" then
-        why = town.raze(v.t, v.build)
-        if not why then
-            select(v, {})
-        end
+        raze(v, sure)
     elseif a.do_ == "guard" then
         for _, u in v.units do
             town.order(v.t, u, { type = "follow", who = p })
@@ -657,114 +1181,295 @@ function O.click(p, id)
         game.sound_to(p, "ui_click", 0.1)
     end
     O.show(v)
+end
+
+-- The panel's slots and buttons.
+function O.click(p, id)
+    local v = views[p]
+    if not v then
+        return false
+    end
+    if id == "close" then
+        host.close(p)
+    elseif id == "t_keys" or id == "t_ok" then
+        help(v, not v.help)
+    else
+        local a = v.acts and v.acts[tonumber(string.match(id, "^ta(%d+)$") or "") or 0]
+        if a then
+            use(v, a, true)
+        end
+    end
     return true
 end
 
-local function pick_all(v, fn)
-    local out = {}
-    for _, u in v.t.units do
-        if fn(u) then
-            table.insert(out, u)
+---------------------------------------------------------------- the mouse
+
+game.on("pointer", function(p, at)
+    local v = views[p]
+    if not v then
+        return
+    end
+    v.ptr, v.ptr_at = at, game.time()
+    learn_shape(v, at)
+    if at.phase == "press" then
+        if at.on_screen then
+            return -- the panel's
+        elseif at.button == "left" then
+            v.press = { x = at.x, y = at.y }
+            if v.place == "wall" and not v.corner then
+                put(v, at)
+                v.pulling = v.corner
+            end
+        elseif at.button == "right" then
+            right_click(v, at)
+        elseif at.button == "middle" then
+            v.mid = { x = at.x, y = at.y }
+        end
+    elseif at.phase == "drag" then
+        local a = v.press
+        if a and at.buttons.left and not v.place and not v.box then
+            v.box = math.abs(at.x - a.x) > 0.008 or math.abs(at.y - a.y) > 0.012 or nil
+        end
+    elseif at.phase == "release" and at.button == "middle" then
+        v.mid = nil
+    elseif at.phase == "release" and at.button == "left" and v.press then
+        local a, box, pulling = v.press, v.box, v.pulling
+        v.press, v.box, v.pulling = nil, nil, nil
+        if v.place then
+            local pos = pulling and spot(at)
+            if not pulling or (pos and kit.dist(pos, pulling) > 1.5) then
+                put(v, at)
+            end
+        elseif box or math.abs(at.x - a.x) > 0.008 or math.abs(at.y - a.y) > 0.012 then
+            box_select(v, a, at)
+        else
+            left_click(v, at)
+        end
+    elseif at.phase == "move" then
+        v.press, v.box, v.mid, v.pulling = nil, nil, nil, nil -- let go outside the window
+    end
+end)
+
+---------------------------------------------------------------- the keys
+
+local function middle_of(units)
+    local x, z, n = 0, 0, 0
+    for _, u in units do
+        local e = game.entity(u.id)
+        if e then
+            x, z, n = x + e.pos.x, z + e.pos.z, n + 1
         end
     end
-    return out
+    return n > 0 and { x = x / n, z = z / n }
 end
 
--- Keys and mouse. Returns true when the press was for this view.
-function O.action(p, which, aim, eye)
+local function group(v, i)
+    local t = v.t
+    t.groups = t.groups or {}
+    if v.ptr and v.ptr.ctrl then
+        if #v.units > 0 then
+            t.groups[i] = table.clone(v.units)
+            say(v.p, "Group " .. i .. ": press " .. i .. " to choose them again")
+            O.show(v)
+        end
+        return
+    end
+    local who = {}
+    for _, u in t.groups[i] or {} do
+        if t.by_id[u.id] then
+            table.insert(who, u)
+        end
+    end
+    if #who == 0 then
+        say(v.p, "Nobody is in group " .. i .. ". Choose people and press Ctrl and " .. i)
+        return
+    end
+    local now = game.time()
+    if v.group == i and now < v.group_at + 0.5 then
+        jump(v, middle_of(who) or v.home)
+    end
+    select(v, who)
+    v.group, v.group_at = i, now
+end
+
+local KEY = {}
+
+function KEY.cancel(v)
+    if v.help then
+        help(v, false)
+    elseif v.place then
+        drop_place(v)
+    elseif #v.units > 0 or v.build then
+        select(v, {})
+    else
+        host.close(v.p, true)
+    end
+end
+
+function KEY.turn_left(v)
+    turn(v, -1)
+end
+
+function KEY.turn_right(v)
+    turn(v, 1)
+end
+
+function KEY.home(v)
+    jump(v, v.home)
+end
+
+function KEY.look(v)
+    jump(v, middle_of(v.units) or (if v.build then town.middle_of(v.build) else v.home))
+end
+
+function KEY.help(v)
+    help(v, not v.help)
+end
+
+function KEY.idle(v)
+    local idle = pick_all(v, function(u)
+        return not u.def.soldier and u.job.type == "idle"
+    end)
+    if #idle == 0 then
+        say(v.p, "Everybody is at work")
+        return
+    end
+    v.turn = (v.turn or 0) % #idle + 1
+    select(v, { idle[v.turn] })
+    jump(v, middle_of(v.units) or v.home)
+end
+
+function KEY.soldiers(v)
+    select(v, pick_all(v, function(u)
+        return u.def.soldier
+    end))
+    if #v.units == 0 then
+        say(v.p, "No soldiers yet: build a barracks")
+    end
+end
+
+function KEY.workers(v)
+    select(v, pick_all(v, function(u)
+        return not u.def.soldier
+    end))
+end
+
+KEY.raze = raze
+
+-- `real`: a control of our own, which comes once for every press.
+local function press(v, name, real)
+    if MOVES[name] then
+        push(v, name)
+        v.did.latest = v.keys[name]
+        return
+    end
+    local held, gap = O.again(v.did, name, math.max(0.55, v.wait))
+    if held and not real then
+        return
+    end
+    local sure = real or gap > CONFIRM
+    local slot = string.match(name, "^slot(%d+)$")
+    if string.match(name, "^g%d$") then
+        group(v, tonumber(string.sub(name, 2)))
+    elseif slot then
+        local a = v.acts and v.acts[tonumber(slot)]
+        if a then
+            use(v, a, sure)
+        end
+    elseif KEY[name] then
+        KEY[name](v, sure)
+    end
+end
+
+-- The presses since the last tick, as keys.
+local function read_keys(v, tick)
+    local keep, digits = {}, {}
+    for _, q in v.presses do
+        if v.told then
+            continue -- our own controls told it already
+        elseif PAN[q.which] then
+            press(v, PAN[q.which][1])
+        elseif q.which == "key0" then
+            local n = #digits
+            local name = n >= 2 and CODE[digits[n - 1].n * 10 + digits[n].n]
+            v.coded = tick
+            if name then
+                if n == 3 then
+                    press(v, "g" .. digits[1].n)
+                end
+                press(v, name)
+            end
+            digits = {}
+        else
+            table.insert(digits, { n = tonumber(string.sub(q.which, 4)), tick = q.tick, which = q.which })
+        end
+        if not views[v.p] then
+            return
+        end
+    end
+    -- a number by itself (the rest of a key may still be on its way)
+    if #digits > 0 and tick - digits[1].tick < 2 then
+        keep = digits
+    elseif #digits == 1 and tick - (v.coded or -9) > 4 then
+        press(v, "g" .. digits[1].n)
+    end
+    v.presses, v.told = keep, nil
+end
+
+game.on("control", function(p, name, down)
+    local v = views[p]
+    name = string.match(name, "^town_(.+)$")
+    if not v or not name then
+        return
+    end
+    if down then
+        v.told = true
+        if MOVES[name] then
+            v.down[name] = true
+        else
+            press(v, name, true)
+        end
+    else
+        v.told = true
+        v.down[name], v.keys[name] = nil, nil
+    end
+end)
+
+-- Presses of the engine's controls. True: it was for this view.
+function O.action(p, which)
     local v = views[p]
     if not v then
         return false
     end
     if which == "interact" then
         host.close(p)
-        return true
-    end
-    local m = MOVES[which]
-    if m then
-        local look = game.aim(p)
-        if look then
-            local f = combat.flat(look)
-            v.pan = { x = (f.x * m[1] - f.z * m[2]) * PAN, z = (f.z * m[1] + f.x * m[2]) * PAN }
-            v.pan_to = game.time() + PAN_TIME
-        end
-        return true
     elseif which == "scroll_up" or which == "scroll_down" then
-        v.up = math.clamp(v.up + (if which == "scroll_up" then -1 else 1), 1, #UP)
-        return true
-    elseif which == "key7" then
-        local u = v.units[1]
-        local e = u and game.entity(u.id)
-        go_to(v, if e then e.pos elseif v.build then town.middle_of(v.build) else town.middle_of(v.t.builds[1]))
-        return true
-    end
-    if v.look then
-        return true
-    end
-    if which == "key1" or which == "key2" then
-        if not on_panel(v, aim) then
-            (if which == "key1" then left_click else right_click)(v, aim, eye)
+        local up = math.clamp(v.up + (if which == "scroll_up" then -1 else 1), 1, #UP)
+        if up ~= v.up and not v.turning then
+            v.up, v.zooming = up, true
         end
-    elseif which == "key8" then
-        -- everyone within a circle round the pointer
-        local hit = game.raycast(eye, aim, 220)
-        if hit then
-            local q = hit.point
-            game.ring({ x = q.x, y = q.y + 0.3, z = q.z }, 7, { color = "#8CFF6A", size = 5, seconds = 0.5, player = p })
-            local all = pick_all(v, function(u)
-                local e = game.entity(u.id)
-                return e and (e.pos.x - q.x) ^ 2 + (e.pos.z - q.z) ^ 2 < 49
-            end)
-            local fighters = {}
-            for _, u in all do
-                if u.def.soldier then
-                    table.insert(fighters, u)
-                end
-            end
-            select(v, if #fighters > 0 then fighters else all)
-        end
-    elseif which == "key9" then
-        local idle = pick_all(v, function(u)
-            return not u.def.soldier and u.job.type == "idle"
-        end)
-        if #idle == 0 then
-            say(p, "Everybody is at work")
-        else
-            v.turn = (v.turn or 0) % #idle + 1
-            local u = idle[v.turn]
-            select(v, { u })
-            go_to(v, game.entity(u.id).pos)
-        end
-    elseif which == "key0" then
-        select(v, pick_all(v, function(u)
-            return u.def.soldier
-        end))
-        if #v.units == 0 then
-            say(p, "No soldiers yet: build a barracks")
-        end
-    elseif which == "inventory" then
-        select(v, pick_all(v, function(u)
-            return not u.def.soldier
-        end))
-    elseif which == "drop" then
-        if v.place then
-            v.place, v.corner = nil, nil
-            mark(v)
-        elseif v.build then
-            local why = town.raze(v.t, v.build)
-            if why then
-                no(p, why)
-            else
-                select(v, {})
-            end
-        end
-        O.show(v)
+    else
+        table.insert(v.presses, { which = which, tick = v.tick or 0 })
     end
     return true
 end
 
-function O.forget(p)
-    views[p] = nil
-end
+game.on("tick", function(dt)
+    local now = game.time()
+    for p, v in table.clone(views) do
+        if not game.entity(p) then
+            continue
+        end
+        v.tick = (v.tick or 0) + 1
+        read_keys(v, v.tick - 1)
+        if views[p] then
+            fly(v, now, dt)
+            preview(v)
+            if v.box or #v.lines > 0 then
+                draw_box(v)
+            end
+        end
+    end
+end)
 
 return O
