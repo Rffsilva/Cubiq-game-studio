@@ -5,15 +5,17 @@ This repository holds the studio's games, all made with
 get them: the README is the catalogue, GitHub Releases hold the downloads.
 
 - One folder per game in `games/`. Each is a complete Cubiq project with its
-  own `README.md` (how to play) and, if needed, `CLAUDE.md`. Emberwick's project
-  is in `games/emberwick/project`; the Python that builds it is in `source/`.
+  own `README.md` (how to play) and, if needed, `CLAUDE.md`.
+- `sources/<name>/` holds what a game is built from when that is more than the
+  project itself (Emberwick: map, cast, sounds, AI player). Not shipped to players.
 - `tools/cubiq` runs the engine for any game. `workshop/` is this computer's own
   (engine builds, videos) and is never committed.
 - We make games, not the engine. An engine problem becomes an issue on
   Rffsilva/Cubiq-Engine with what happened and how to check it.
 - Art and sound are our own, made with Clay, Kata and Hum. Anything borrowed
   needs a licence that allows it and a credit in the game.
-- Other sessions push here too: fetch first, work on `main`, never force-push.
+- Other sessions push here too: fetch first and look at every branch, never
+  force-push.
 - This repository is public: no private names, addresses or paths.
 
 ## Adding a game

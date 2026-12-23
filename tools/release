@@ -5,13 +5,12 @@
 set -e
 cd "$(dirname "$0")/.."
 game=$1; notes=${2:-}
-dir="games/$game"; [ -f "$dir/package.toml" ] || dir="games/$game/project"
-[ -n "$game" ] && [ -f "$dir/package.toml" ] || { echo "usage: tools/release GAME [NOTES]; games: $(ls games | tr '\n' ' ')" >&2; exit 1; }
-field() { sed -n "s/^$1 = \"\(.*\)\"/\1/p" "$dir/package.toml" | head -1; }
+[ -f "games/$game/package.toml" ] || { echo "usage: tools/release GAME [NOTES]; games: $(ls games | tr '\n' ' ')" >&2; exit 1; }
+field() { sed -n "s/^$1 = \"\(.*\)\"/\1/p" "games/$game/package.toml" | head -1; }
 name=$(field name); version=$(field version); tag="$game-v$version"
 [ -z "$(git status --porcelain "games/$game")" ] || { echo "games/$game has changes that are not committed" >&2; exit 1; }
 [ "$(git rev-parse HEAD)" = "$(git rev-parse '@{u}')" ] || { echo "push first: the release must point at published code" >&2; exit 1; }
 set --
-for f in "$dir/dist/"*"-$version-mac.zip" "$dir/dist/"*"-$version-windows.zip"; do [ -f "$f" ] && set -- "$@" "$f"; done
-[ $# -gt 0 ] || { echo "no packages of version $version in $dir/dist" >&2; exit 1; }
+for f in "games/$game/dist/"*"-$version-mac.zip" "games/$game/dist/"*"-$version-windows.zip"; do [ -f "$f" ] && set -- "$@" "$f"; done
+[ $# -gt 0 ] || { echo "no packages of version $version in games/$game/dist" >&2; exit 1; }
 gh release create "$tag" "$@" --target "$(git rev-parse HEAD)" --title "$name $version" --notes "$notes"

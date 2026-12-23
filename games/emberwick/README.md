@@ -1,33 +1,32 @@
 # Emberwick
 
-A lighthouse adventure for one player, 30 to 45 minutes. You are Wick, apprentice to the lighthouse of Emberwick: bring home three flames, beat four bosses, climb the tower and light the lamp. Made start to finish by AI with [Cubiq](https://github.com/Rffsilva/Cubiq-Engine).
+A game made with [Cubiq](https://github.com/Rffsilva/Cubiq-Engine), the voxel engine.
 
-![The town](pictures/town.jpg)
+You are Wick, apprentice to the lighthouse of Emberwick. The lamp is out, the dark has come ashore,
+and somebody has to go up and light it. One player, 30 to 45 minutes. The game saves at every lamp.
 
-## Play
+| Key | What it does |
+|---|---|
+| W A S D, Shift, Space | walk, run, jump (hold Space to glide once you have the gale flame) |
+| Left mouse | swing the pole |
+| Right mouse | fire the lantern's flame |
+| 1 2 3 4 | choose a flame: ember, tide, blast, gale |
+| 5 | eat a bun |
+| Q | dodge |
+| E | use, talk, light a lamp |
+| I | journal, and the way back to the last lamp if you are stuck |
 
-Download it from the [front page](../../README.md#emberwick), or play it from source:
+It needs engine 0.7.0 or newer; the release after 0.7.0 draws the towns in full detail.
+
+## Working on it
+
+From the top of this repository:
 
 ```sh
-../../tools/cubiq play project   # finds the engine, or says how to install it
+tools/cubiq play games/emberwick       # play it from source
+tools/cubiq edit games/emberwick       # the editor
+tools/cubiq package games/emberwick --platform mac,windows
 ```
 
-It needs engine **0.7.0 or newer**; from the release after 0.7.0 on, the towns are drawn in full detail. [project/README.md](project/README.md) lists the keys, and how to edit the game and package it for Mac and Windows.
-
-## What is here
-
-| Folder | What |
-|---|---|
-| `project/` | the game, ready to play. Voxel characters: this is the main version |
-| `source/` | what the game is built from: design, map, cast, sounds, scripts, AI player. Start with [source/README.md](source/README.md) |
-| `smooth/` | the files that differ for smooth characters, the second look |
-
-## The smooth version
-
-`./make-smooth.sh /tmp/emberwick-smooth` copies the game and lays the smooth cast over it. It needs an engine with [Cubiq-Engine PR 113](https://github.com/Rffsilva/Cubiq-Engine/pull/113), which was not merged on 2026-12-23, so 0.7.0 cannot draw it. World, scripts and sounds are the same in both.
-
-## Known gaps
-
-- Characters never break apart, by design. World and props stay voxel in both looks.
-- In the engine: `play_view` pictures have no HUD, the path finder takes 15 to 30 s in a few places and gives up on very far goals, nothing plans routes for gliding or updrafts, and `play_start` takes about 16 s on this world.
-- Report engine problems as issues on [Rffsilva/Cubiq-Engine](https://github.com/Rffsilva/Cubiq-Engine/issues).
+The island, cast, sounds and scripts are made from [sources/emberwick](../../sources/emberwick/README.md),
+which also holds an AI player that tests the game and the files for a second look with smooth characters.

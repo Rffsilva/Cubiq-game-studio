@@ -33,16 +33,16 @@ bosses; and break five dead cities down to the ground. Alone or together.
 
 ![The town of Emberwick](media/emberwick-town.jpg)
 
-The lamp is out and the dark has come ashore. You are Wick, apprentice to the
-lighthouse: bring home three flames, beat four bosses, climb the tower and light
-the lamp.
+The great lamp is out and the dark has come ashore. You are Wick, the
+lighthouse's apprentice: bring home three flames, beat four bosses, climb the
+tower and light it again.
 
 | Download | |
 |---|---|
 | **Mac** | [Emberwick 0.1.0 for Mac](https://github.com/Rffsilva/Cubiq-game-studio/releases/download/emberwick-v0.1.0/Emberwick-0.1.0-mac.zip): open the zip, then open Emberwick |
 | **Windows** | [Emberwick 0.1.0 for Windows](https://github.com/Rffsilva/Cubiq-game-studio/releases/download/emberwick-v0.1.0/Emberwick-0.1.0-windows.zip): unpack the zip, then run Emberwick |
 
-[How to play](games/emberwick/project/README.md)
+[How to play](games/emberwick/README.md)
 
 ## Moonlit Blade
 
@@ -66,11 +66,12 @@ Every version of every game is under [Releases](https://github.com/Rffsilva/Cubi
 
 ## Working on the games
 
-Each game is a complete Cubiq project in `games/`.
+Each game is a complete Cubiq project in `games/`; `sources/` holds what a game
+is built from when that is more than the project itself.
 
 ```sh
 tools/cubiq play games/loamhold              # play it from source
-tools/cubiq play games/emberwick/project
+tools/cubiq play games/emberwick
 tools/cubiq edit games/moonlit-blade         # open it in the editor
 tools/cubiq check games/loamhold             # run its tests
 ```

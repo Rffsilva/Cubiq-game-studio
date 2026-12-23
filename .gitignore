@@ -4,8 +4,8 @@
 .voxel/
 dist/
 .DS_Store
+# Python caches, and what sources/ builds on the way to a game
 __pycache__/
-# Emberwick's build steps
-/games/emberwick/source/out/*.pkl
-/games/emberwick/source/sound/parts/
-/games/emberwick/project/.island.json
+/sources/*/out/*.pkl
+/sources/*/sound/parts/
+/games/*/.island.json
