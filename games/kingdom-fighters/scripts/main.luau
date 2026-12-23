@@ -41,14 +41,17 @@ game.on("join", function(p, name)
     all("join", p, name)
 end)
 game.on("leave", function(p)
+    Go.gone(p) -- the place pays out what was won before the parts save and forget the player
     all("leave", p)
-    Go.gone(p)
     Store.flush(p)
     Party.gone(p)
 end)
+local warming, tick = true, 0
 game.on("tick", function(dt)
     all("tick", dt)
     Store.tick(dt)
+    tick += 1
+    if warming and tick % 5 == 0 then warming = require("db").warm() end
 end)
 game.on("action", function(...) all("action", ...) end)
 game.on("control", function(...) all("control", ...) end)

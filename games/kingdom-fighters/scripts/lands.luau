@@ -3,7 +3,7 @@
 -- somebody comes near, a beaten field boss lights a brazier for each who was there, four braziers open the god's gate.
 --   Go.to(p, "lands", {land = "scrapmoor"}) or {land = ..., arena = true, region = the arena's id} (the god); without a land: the one that suits the level.
 --   Lands.list(p) -> {{id, name, levels, open, lit = {4 booleans}, bosses = {{id, name, beaten}}, god, last}} for the gate; Lands.rewind(p, land, boss or nil) for the Timeline Manager.
---   Lands.map(p) -> {name, x, z (north west corner), cell = 2, w = 100, h = 100, rows, seen(x, z), marks = {{x, z, kind, label, done}}, me = {x, z}}; nil when p is not out.
+--   Lands.map(p) -> {name, x, z (north west corner), cell = 2, w = 100, h = 100, rows, seen(x, z), marks = {{x, z, kind, label, done, n, unit, hard, ready}}, me = {x, z}}; nil when p is not out.
 --   Lands.bounties(p) -> {title, jobs = {{text, gold, ready, claimed}}}; Lands.claim(p, i).
 local U = require("units")
 local DB = require("db")
@@ -16,21 +16,22 @@ local PURPOSE = {cook = "The cook's camp", gambling = "The gambling den", smithy
 local BOSS = {snaggle = "Snaggle the Pit Queen", fenwick = "Old Fenwick", gutrot = "Gutrot the Cart Baron", mazka = "Mazka Flamecaller"}
 -- The lands are two thirds of the original's size, so what is seen from afar is a little nearer too.
 local SPAWN, FAR, FAR_TICKS, WAKE, SIGHT, USE, AGAIN, MAX = 32, 45, 600, 12, 10.5, 2.75, 600, 40
+local WIDE = 4                           -- the camera steps back this far before a boss
 local ASLEEP, SPAWNING, HERE, CLEARED = 0, 1, 2, 3
 -- The hour and the air of each land and arena.
 local LIGHT = {
     scrapmoor = {16.6, {fog_m = 150, horizon_colour = "#e8a868", sky_colour = "#7d8fb0", ambient = .9, sun_strength = 1.3, sun_colour = "#ffd09a", exposure = 1.08, saturation = 1.08}},
-    barrowfields = {15.5, {fog_m = 55, horizon_colour = "#8794a6", sky_colour = "#5b6a85", ambient = .95, sun_strength = .5, sun_colour = "#b8ccec", exposure = 1.1, saturation = .82}},
-    warcamp = {15.4, {fog_m = 110, horizon_colour = "#d97a54", sky_colour = "#8c5a58", ambient = 1, sun_strength = 1.1, sun_colour = "#ffc49c", exposure = 1.05, saturation = .92}},
+    barrowfields = {16.2, {fog_m = 55, horizon_colour = "#8a93b0", sky_colour = "#5b6488", ambient = .85, sun_strength = .85, sun_colour = "#d4dcf4", exposure = 1.12, saturation = 1}},
+    warcamp = {15.4, {fog_m = 110, horizon_colour = "#d97a54", sky_colour = "#8c5a58", ambient = 1, sun_strength = 1.05, sun_colour = "#ffdcc0", exposure = 1, saturation = .9}},
     deepmoss = {13.5, {fog_m = 60, horizon_colour = "#5d8c94", sky_colour = "#37566c", ambient = .9, sun_strength = .6, sun_colour = "#c8e4dc", exposure = 1.08, saturation = .9, glow = 1.6}},
-    ember_marches = {15.6, {fog_m = 90, horizon_colour = "#a8452a", sky_colour = "#5a343a", ambient = 1.2, ambient_colour = "#e0b0a0", sun_strength = 1.1, sun_colour = "#ff9a6a", exposure = 1.2, glow = 1.5}},
+    ember_marches = {15.6, {fog_m = 90, horizon_colour = "#a8452a", sky_colour = "#5a343a", ambient = 1.2, ambient_colour = "#c8b4b4", sun_strength = 1, sun_colour = "#ffc8a8", exposure = 1.1, saturation = .95, glow = 1.6}},
     cinderspine = {12.5, {fog_m = 95, horizon_colour = "#c4ccd8", sky_colour = "#7f92b0", ambient = .7, sun_strength = .95, sun_colour = "#e8f0ff", exposure = .98, saturation = .95}},
 }
 local MOTES = {scrapmoor = "ld_fireflies", barrowfields = "ld_wisps", warcamp = "ld_ash", deepmoss = "ld_spores", ember_marches = "ld_embers", cinderspine = "ld_snow"}
 local COLORS = {scrapmoor = {"#6b5038", "#4f6239", "#304f54"}, barrowfields = {"#6b5d55", "#4d5a50", "#1a2933"}, warcamp = {"#9c573a", "#6e5a3c", "#541f21"}, deepmoss = {"#676d75", "#356549", "#1c3c4c"}, ember_marches = {"#6c3f2d", "#4a4043", "#db4c17"}, cinderspine = {"#544c52", "#85858d", "#9cd0ea"}}
 local WILD = "#17141A"
 local function opt(name) local ok, m = pcall(require, name) return ok and type(m) == "table" and m or nil end
-local F, Foes, AI, Boss, S, Loot, Q, UI, Hud, Snd, Fx, Look, Player, Go
+local F, Foes, AI, Boss, S, Loot, Q, UI, Hud, Snd, Fx, Look, Player, Go, Cam
 local runs, out, tick = {}, {}, 0        -- runs[region id], out[p] = {run, ...}
 
 -- ---- what a land is
@@ -44,6 +45,8 @@ local function region(id) return DB.get("world/regions/" .. id) end
 local function short(ref) return string.match(ref, "([%w_]+)$") end
 local function unit_name(r, b) return r.boss_names and r.boss_names[b] or BOSS[b] or (DB.get("units/" .. r.unit_prefix .. b) or {}).display_name or b end
 local function camp_name(r, purpose) return r.purpose_names and r.purpose_names[purpose] or PURPOSE[purpose] or "The camp" end
+-- Rattletown is the goblins' own: the data gives its name to every land without another.
+local function board_name(run) return run.id ~= "scrapmoor" and string.find(run.r.board_name, "Rattletown") and "Outpost bounty board" or run.r.board_name end
 local function lower(s) return string.lower(string.sub(s, 1, 1)) .. string.sub(s, 2) end
 local plain = {}                         -- marks of a player without a sheet
 local function flags(p)
@@ -311,7 +314,7 @@ function Lands.bounties(p)
     if not o or o.run.arena then return nil end
     local jobs = {}
     for i, j in o.run.jobs do table.insert(jobs, {text = j.text, gold = j.gold, ready = job_done(o.run, p, j) and not o.claimed[i], claimed = o.claimed[i] == true}) end
-    return {title = o.run.r.board_name, jobs = jobs}
+    return {title = board_name(o.run), jobs = jobs}
 end
 function Lands.claim(p, i)
     local o = out[p]
@@ -411,14 +414,22 @@ local function put(run, p, at, i)
 end
 local function brief(run, p) return {run = run, claimed = {}, seen = {}, hud = {}} end
 
+-- The figures of the land's soldiers, and of its bosses or its god, are read behind the dark.
+local function want(run)
+    if not (Look and Look.want) then return end
+    local race = run.d.race
+    if run.arena then Look.want(DB.ref(run.r.god).unit) else Look.want(race .. "_grunt", race .. "_grunt_bow", race .. "_champion", race .. "_elite") end
+    for _, c in run.camps do if c.boss then Look.want(run.r.unit_prefix .. c.boss) end end
+end
 function Lands.enter(party, opts)
     local lead = party.leader
     local id = opts.land and region(opts.land) and table.find(ORDER, opts.land) and opts.land or Lands.suits(level_of(lead))
-    if not Lands.is_open(lead, id) then id = Lands.suits(level_of(lead)) end
+    if not opts.follow and not Lands.is_open(lead, id) then id = Lands.suits(level_of(lead)) end
     local zone = region(id)
     local arena = opts.arena and true or false
     local key = arena and short(zone.arena) or id
     local run = runs[key] or open_run(id, arena, level_of(lead), party.size)
+    want(run)
     for i, p in party.members do
         run.men[p] = true
         out[p] = brief(run, p)
@@ -432,17 +443,19 @@ function Lands.enter(party, opts)
             Hud.set(p, "place", run.r.name)
             Hud.note(p, run.r.name, arena and "The god waits." or ("Levels " .. zone.levels.x .. " to " .. zone.levels.y), nil, 4)
         end
+        if Cam then Cam.wide(p, arena and WIDE + 1 or 0) end
         if arena then say(p, run.r.name .. ". The god waits.") else
             flag(p, "world_seen_" .. id, 1)
             flag(p, "world_last", table.find(ORDER, id))
             bump(p, "world_outings", 1, {land = id})
-            say(p, zone.name .. ". Follow the paths; a banner marks a camp.")
+            say(p, zone.name .. ". Follow the paths; M shows the map." .. (place_of(id).race == "skeleton" and " Strike the bones of the fallen, or they rise again." or ""))
         end
     end
     local n = 0
     for _ in run.men do n += 1 end
     run.party = U.clamp(math.max(run.party, n), 1, 4)
 end
+function Lands.open(q) return out[q] and "" or "Your friend has moved on." end
 function Lands.leave(p, why)
     local o = out[p]
     if not o then return end
@@ -452,11 +465,15 @@ function Lands.leave(p, why)
         game.set_lighting(nil, p)
         game.set_time_of_day(15.5, nil, p)
         if UI then UI.interact(p, nil) UI.guide(p, nil) end
+        if Cam then Cam.wide(p, 0) end
         if Hud then Hud.boss(p, nil) Hud.set(p, "map", nil) Hud.set(p, "side", nil) end
         local f = man(p)
         if f and f.dead and Player and Player.rise then Player.rise(p) end
     end
-    if next(o.run.men) == nil then close_run(o.run) end
+    if next(o.run.men) == nil then close_run(o.run) return end
+    local n = 0
+    for _ in o.run.men do n += 1 end
+    o.run.party = math.min(n, 4) -- who comes next is as strong, and pays as much, as those who stay deserve
 end
 
 -- ---- falling
@@ -522,7 +539,7 @@ end
 local function call_god(run)
     local c, god = run.camps[1], DB.ref(run.r.god)
     c.state, c.foes, run.failed = SPAWNING, {}, false
-    queue(run, c, {{race = run.d.race, unit = god.unit, level = level_at(run, "boss"), pos = {x = c.x, y = c.y, z = c.z - 5}, arena = {pos = run.c, radius = 19}, yaw = math.pi / 2, dormant = false}})
+    queue(run, c, {{race = run.d.race, unit = god.unit, level = level_at(run, "boss"), pos = {x = c.x, y = c.y, z = c.z}, arena = {pos = run.c, radius = 19}, yaw = math.pi / 2, dormant = false}})
 end
 
 -- ---- looking after camps, patrols and the ambush, three times a second
@@ -542,11 +559,25 @@ local function look_group(run, g, near, d)
     end
     return nil
 end
+-- No more than MAX about at once. A camp left behind that sleeps goes home early when another needs the room; a field boss always comes.
+local function room(run, c)
+    if crowd(run) < MAX - 8 then return true end
+    local far, most
+    for _, g in run.camps do
+        if g ~= c and not g.boss and g.state == HERE then
+            local _, e = nearest(run, g, false)
+            for _, f in g.foes do if g.awake and not f.dead then local _, q = nearest(run, f.pos) e = math.min(e, q) end end
+            if e > SPAWN * .8 and (not most or e > most) then far, most = g, e end
+        end
+    end
+    if far then put_away(run, far) end
+    return false
+end
 local function look_camp(run, k, c)
     local near, d = nearest(run, c, false)
     if c.state == ASLEEP then
         if c.god then if run.t0 + 1.5 < game.time() then call_god(run) end return end
-        if d < SPAWN and crowd(run) < MAX - 8 then
+        if d < SPAWN and (c.boss or room(run, c)) then
             if c.boss then -- a beaten boss stays beaten for those who beat it; it stands again for whoever has not
                 local wanted = false
                 for p in run.men do if not has(p, c.boss) and U.dist(pos_of(p) or run.d, c) < SPAWN + 12 then wanted = true end end
@@ -576,6 +607,7 @@ local function look_camp(run, k, c)
             for p in run.men do if music and U.dist(pos_of(p) or run.d, c) < SPAWN then Snd.music(p, music) end end
         end
     end
+    if c.boss and Cam then for p in run.men do if U.dist(pos_of(p) or run.d, c) < 24 then Cam.wide(p, c.awake and what ~= "won" and up(p) and WIDE or 0) elseif c.awake then Cam.wide(p, 0) end end end
     if c.awake and (c.boss or c.god) and Hud then for p in run.men do Hud.boss(p, U.dist(pos_of(p) or run.d, c) < 24 and c.foes[1] or nil) end end
     if not c.boss and not c.god then folk(run, c, near, d) end
 end
@@ -677,7 +709,7 @@ local function use_of(run, p, at)
             if Snd and Snd.cue then Snd.cue("potion", p) end
         end
     end
-    if U.dist(at, d.board) < 2.4 then return "Read the " .. r.board_name, function() board(p) end end
+    if U.dist(at, d.board) < 2.4 then return "Read the " .. board_name(run), function() board(p) end end
     if U.dist(at, d.god_gate) < 4 then
         if lit(p, r) >= 4 then
             return "Enter the " .. r.gate_name, function()
@@ -722,15 +754,22 @@ function Lands.map(p)
     local at = pos_of(p) or run.spawn
     if run.arena then return {name = run.r.name, arena = true, x = run.c.x - 25, z = run.c.z - 25, w = 25, h = 25, cell = 2, marks = {{x = run.gate.x, z = run.gate.z, kind = "gate", label = "Way out"}}, me = {x = at.x, z = at.z}} end
     local function seen(x, z) return o.all or o.seen[math.floor((x - d.x + 100) / 10) * 32 + math.floor((z - d.z + 100) / 10)] == true end
-    local marks = {{x = d.gate.x, z = d.gate.z, kind = "gate", label = "Castle gate"}, {x = d.quartermaster.x, z = d.quartermaster.z, kind = "shop", label = "Quartermaster"}, {x = d.board.x, z = d.board.z, kind = "board", label = run.r.board_name}}
-    local function add(q, kind, label, done, hard) if seen(q.x, q.z) then table.insert(marks, {x = q.x, z = q.z, kind = kind, label = label, done = done, hard = hard}) end end
-    add(d.god_gate, "god", run.r.gate_name, lit(p, run.r) >= 4)
+    local marks = {{x = d.gate.x, z = d.gate.z, kind = "gate", label = "Castle gate"}, {x = d.quartermaster.x, z = d.quartermaster.z, kind = "shop", label = "Quartermaster"}, {x = d.board.x, z = d.board.z, kind = "board", label = board_name(run)}}
+    local function add(q, kind, label, done, more)
+        if not seen(q.x, q.z) then return end
+        local m = more or {}
+        m.x, m.z, m.kind, m.label, m.done = q.x, q.z, kind, label, done
+        table.insert(marks, m)
+    end
+    add(d.god_gate, "god", run.r.gate_name, false, {open = lit(p, run.r) >= 4, unit = DB.ref(region(short(run.r.arena)).god).unit})
     add(d.spring, "spring", "Soak Spring")
     add(d.mast, "mast", "Beacon Mast", run.mast)
     add(d.mouth, "dungeon", run.r.dungeon_name)
-    for _, c in run.camps do add(c, c.boss and "boss" or "camp", c.boss and unit_name(run.r, c.boss) or camp_name(run.r, c.purpose), c.boss and has(p, c.boss) or not c.boss and c.state == CLEARED, c.hard) end
+    local bosses = {}
+    for _, b in run.r.boss_camps do table.insert(bosses, unit_name(run.r, b)) end
+    for k, c in run.camps do add(c, c.boss and "boss" or "camp", c.boss and unit_name(run.r, c.boss) or camp_name(run.r, c.purpose), c.boss and has(p, c.boss) or not c.boss and c.state == CLEARED, {n = c.index or k, unit = c.boss and run.r.unit_prefix .. c.boss, hard = c.hard, ready = c.ready, fighter = c.fighter ~= nil}) end
     for q in run.men do if q ~= p then local b = pos_of(q) if b then table.insert(marks, {x = b.x, z = b.z, kind = "friend", label = (game.entity(q) or {}).name}) end end end
-    return {name = run.r.name, levels = {run.r.levels.x, run.r.levels.y}, x = d.x - 100, z = d.z - 100, w = 100, h = 100, cell = 2, rows = d.rows, seen = seen, colors = {["="] = COLORS[run.id][1], ["."] = COLORS[run.id][2], ["~"] = COLORS[run.id][3], [" "] = WILD}, marks = marks, me = {x = at.x, z = at.z}}
+    return {id = run.id, theme = run.r.theme, name = run.r.name, levels = {run.r.levels.x, run.r.levels.y}, lit = lit(p, run.r), bosses = bosses, x = d.x - 100, z = d.z - 100, w = 100, h = 100, cell = 2, rows = d.rows, seen = seen, colors = {["="] = COLORS[run.id][1], ["."] = COLORS[run.id][2], ["~"] = COLORS[run.id][3], [" "] = WILD}, marks = marks, me = {x = at.x, z = at.z}}
 end
 -- The small map: 14 by 9 cells of 6 m round the player.
 local DOT = {camp = "#E0605C", boss = "#FF8A3A", god = "#E8B84A", spring = "#8FE0A0", mast = "#F6E3A8", dungeon = "#A890E0", gate = "#ECDFC4", friend = "#8FB8F0", shop = "#D99E2E", board = "#D99E2E"}
@@ -773,7 +812,7 @@ local function look_player(run, p, o)
     if UI and o.text ~= text then o.text = text UI.interact(p, text and (fn and "X: " .. text or text) or nil) end
     if run.arena then return end
     o.seen[math.floor((at.x - run.d.x + 100) / 10) * 32 + math.floor((at.z - run.d.z + 100) / 10)] = true
-    for _, v in {{8, 0}, {-8, 0}, {0, 7}, {0, -10}} do o.seen[math.floor((at.x + v[1] - run.d.x + 100) / 10) * 32 + math.floor((at.z + v[2] - run.d.z + 100) / 10)] = true end
+    for dx = -13, 13, 6.5 do for dz = -13, 6.5, 6.5 do o.seen[math.floor((at.x + dx - run.d.x + 100) / 10) * 32 + math.floor((at.z + dz - run.d.z + 100) / 10)] = true end end -- what the camera shows
     small_map(run, p, o, at)
     if f and not f.dead and f.hp < f.max_hp and U.dist(at, run.d.spring) < 4 then F.heal(f, f.max_hp * run.r.spring_heal_percent / 100 / 3, f) end
     if tick % 60 < 10 then
@@ -800,7 +839,7 @@ local function air(run, p)
 end
 
 function Lands.start()
-    F, Foes, AI, Boss, S, Loot, Q, UI, Hud, Snd, Fx, Look, Player, Go = opt("fight"), opt("foes"), opt("ai"), opt("boss"), opt("sheet"), opt("loot"), opt("quests"), opt("ui"), opt("hud"), opt("sound"), opt("fx"), opt("look"), opt("player"), require("go")
+    F, Foes, AI, Boss, S, Loot, Q, UI, Hud, Snd, Fx, Look, Player, Go, Cam = opt("fight"), opt("foes"), opt("ai"), opt("boss"), opt("sheet"), opt("loot"), opt("quests"), opt("ui"), opt("hud"), opt("sound"), opt("fx"), opt("look"), opt("player"), require("go"), opt("camera")
     Go.register("lands", Lands)
     if Player and Player.on_fall then Player.on_fall(fell) end
 end

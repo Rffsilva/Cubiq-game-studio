@@ -44,7 +44,9 @@ function Hud.set(p, key, v)
     if key == "map" then map(p, v)
     elseif key == "note" then note(p, v)
     elseif key == "place" then
-        -- "Crypt, floor 1: Crypt II: the Champions' Hall" is too long for its box; the floor's own name says enough.
+        -- "Crypt, floor 1: Crypt II: the Champions' Hall" reads "Crypt 1: the Champions' Hall", as at the Gatekeeper's.
+        local theme, floor, name = string.match(v or "", "^([^:,]+), floor (%d+): [^:]+: (.+)$")
+        if theme then v = theme .. " " .. floor .. ": " .. name end
         if v and #v > 36 then v = string.match(v, "^[^:]+: (.+)$") or v end
         put(p, "where", v and UI.cut(v, 36))
     elseif key == "side" then
@@ -209,6 +211,12 @@ function Hud.tick()
                 gauges(p, f)
                 skills(p, f)
                 potions(p, f)
+            elseif last[p].k6cc then
+                -- Costs, Barrier and cast stand on the screen by themselves: they go with the bar.
+                for i = 1, 6 do put(p, "k" .. i .. "c", nil) end
+                put(p, "v_b", nil)
+                Hud.set(p, "cast", nil)
+                last[p].k6cc = nil
             end
             if f then buffs(p, f) end
             local cast = sets[p] and sets[p].cast

@@ -15,6 +15,7 @@ local CENTRE = {x = -500, z = 0}
 local FORT = {x = -500, y = 0, z = -31.5}
 local RACES = {"goblin", "skeleton", "orc", "troll", "demon", "dragonkin"}
 local KINDS = {"elite", "champion", "archer", "grunt"}
+local QUIET, SOON = 600, 180            -- ticks60 of an empty field after which the next wave sets out, and how soon it is there
 local LEVELS_WALLS = 8                  -- percent the gate gains a level of the defender's Walls (castle_config: gate_percent_per_level)
 Battle.ORDERS = {"Push", "Hold", "Fall back to me"}
 local Go, F, Foes, AI, R
@@ -280,6 +281,13 @@ local function make_queue(soldiers)
 end
 local function spawn_due()
     local n = alive(war.foes)
+    -- Nobody waits a minute before an empty field: a beaten wave calls the next one.
+    if n > 0 or war.wave == 0 or not war.queue[1] then war.quiet = war.t
+    elseif war.t - war.quiet >= QUIET and war.queue[1].t - war.t > SOON then
+        local sooner = war.queue[1].t - war.t - SOON
+        for _, e in war.queue do e.t -= sooner end
+        war.quiet = war.t
+    end
     while war.queue[1] and (war.queue[1].t <= war.t or war.push) and n < Battle.FIELD + (war.queue[1].rank == "warlord" and 4 or 0) do
         local e = table.remove(war.queue, 1)
         n += 1
@@ -367,7 +375,7 @@ local WHY = {gate = "The gate fell.", fallen = "The leader lay too long.", spent
 function Battle.finish(won, why)
     if not war or war.over then return end
     war.over = won and "won" or "lost"
-    local title = TITLE[war.mode][won and 1 or 2]
+    local title = not won and war.mode == "defend" and why ~= "gate" and "The siege is lost" or TITLE[war.mode][won and 1 or 2]
     banner(title, won and "good" or "bad")
     local first = war.host
     local out = {}
@@ -378,8 +386,11 @@ function Battle.finish(won, why)
     end
     local common = {}
     if why and not won then table.insert(common, WHY[why] or why) end
-    table.insert(common, string.format("Time %s   Kills %d   Gate %d%%", K.clock(war.t / 60), war.kills, math.ceil(war.gate / war.gate_max * 100)))
-    if won and out.spoils then table.insert(common, string.format("Spoils: %d gold to the treasury. Renown: %d.", out.spoils or 0, out.renown or 0)) end
+    local numbers = {{"Time", K.clock(war.t / 60)}, {"Kills", war.kills}, {war.mode == "attack" and "Their gate" or "The gate", math.ceil(war.gate / war.gate_max * 100) .. "%"}, {"Experience", "+0"}}
+    if won and out.spoils then
+        table.insert(numbers, {"Gold to the treasury", "+" .. out.spoils})
+        table.insert(numbers, {"Renown", "+" .. (out.renown or 0)})
+    end
     if not won and (out.repair or 0) > 0 then table.insert(common, string.format("Repairs: %d gold from the treasury.", out.repair)) end
     table.insert(common, lost_text(war.lost))
     if won and war.mode == "defend" and war.threat < C.max_threat and (out.opened or war.open == war.threat) then table.insert(common, string.format("Threat %d is open.", war.threat + 1)) end
@@ -396,10 +407,10 @@ function Battle.finish(won, why)
         end
         xp = floor(xp)
         if xp > 0 then K.call("sheet", "xp", p, xp) end
-        local lines = table.clone(common)
-        table.insert(lines, "Experience +" .. xp)
+        local mine = table.clone(numbers)
+        mine[4] = {"Experience", "+" .. xp}
         game.after(2.5, function()
-            if l.here then K.result(p, {title = title, won = won, lines = lines, loot = loot, buttons = {{id = "leave", text = "Leave"}}}, function() Go.home(p, "battle") end) end
+            if l.here then K.result(p, {title = title, won = won, lines = table.clone(common), loot = loot, numbers = mine, buttons = {{id = "leave", text = "Leave"}}}, function() Go.home(p, "battle") end) end
         end)
     end)
 end
@@ -505,6 +516,7 @@ function Battle.enter(party, opts)
         next_ally = 0, next_foe = 0, wave = 0, waves = 0, n = 0, territory = kit.territory}
     for _, p in party.members do sit(p) end
     fort(mode == "attack" and war.race or "kingdom")
+    K.figures(war.race, table.unpack(Foes.roster(war.race)))
     -- Archers on the wall's inner side may stand there; nobody else passes the front.
     K.field(PLACE, CENTRE, {x = C.field_half_x_px / 40, z = C.field_half_y_px / 40}, function(x, z, r) return z - r < FORT.z + 1 and z > FORT.z end)
     if mode == "attack" then make_gate(100 + LEVELS_WALLS * (foe.walls or 0))
@@ -538,6 +550,11 @@ function Battle.enter(party, opts)
     banner(war.title)
     K.cue("jingle_fight")
     everyone(function(p) K.call("sound", "music", p, "battle") end)
+end
+-- May a friend of q still come in?
+function Battle.open(q)
+    if not war or war.over or not leader_of(q) then return "The battle is over." end
+    return ""
 end
 function Battle.leave(p, why)
     local l = leader_of(p)

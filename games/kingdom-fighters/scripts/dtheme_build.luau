@@ -5,6 +5,7 @@ local Gen = require("dgen")
 local SIZE = require("dtheme_sizes")
 local Build = {}
 local W, H, V = Gen.W, Gen.H, 1 / 16
+local OVER = 34    -- voxels: over the heads
 local floor, max, min = math.floor, math.max, math.min
 local function vox(t) return floor(25.6 * t + 0.5) end
 -- A fixed number 0..1 for a tile and a purpose: the same seed looks the same for everyone.
@@ -30,11 +31,13 @@ local function rest_until() till = game.time_left() - 12 end
 local function breathe() if game.time_left() < till then coroutine.yield() rest_until() end end
 
 local SOFT = {candles = true, bone_pile = true, grv_shrooms = true, dra_gold_2 = true}    -- low enough to walk over
--- Everything a floor is made of (call it in a coroutine). Returns {ops, solid = {[y * W + x + 1] = true}, breakables = {{room, x, z, model}}, gate = {x, z, turn, low, out}}.
+-- Everything a floor is made of (call it in a coroutine). Returns {ops, solid = {[y * W + x + 1] = true}, breakables = {{room, x, z, model}}, gate = {x, z, turn, low, out}, fires = {{x, y, z}}}.
 function Build.plan(map, th)
     rest_until()
     local P, seed = th.prefix, map.seed + map.level * 1000
     local ops, base = {}, floor((th.base or -0.375) * 16)
+    local fires = {}    -- what burns: {x, y, z} in metres from the corner
+    local function burns(x, z, y) table.insert(fires, {x = x * V, y = y, z = z * V}) end
     local function isf(x, y) return Gen.is_floor(map, x, y) end
     local function key(x, y) return y * W + x end
     -- the ground outside, sixteen metre patches
@@ -142,6 +145,7 @@ function Build.plan(map, th)
             if not isf(t[1], t[2]) and not in_gate[key(t[1], t[2])] then
                 local short = isf(t[1], t[2] - 1)
                 put(ops, P .. (short and "post_low" or "post"), vox(t[1]) + 13, vox(t[2]) + 13, 0, 0)
+                burns(vox(t[1]) + 13, vox(t[2]) + 13, short and 1.7 or 3.2)
                 tall[key(t[1], t[2])] = nil
             end
         end
@@ -163,7 +167,15 @@ function Build.plan(map, th)
                         h -= d.share
                     end
                 end
-                if name then put(ops, name, vox(x) + 13, vox(y + 1) + SIZE[name][8] / 2, 0, 0) end
+                -- Nothing at a fighter's height sticks out, or whoever walks along the wall gets caught: cloth and carvings
+                -- lie flush in it, lights hang above the heads.
+                if name then
+                    local q = SIZE[name]
+                    if name == th.sconce then burns(vox(x) + 13, vox(y + 1) + 12, 2.6) end
+                    if name ~= th.sconce then put(ops, name, vox(x) + 13, vox(y + 1) - q[6] - q[3] / 2, 0, 0)
+                    elseif q[5] > 0 then put(ops, name, vox(x) + 13, vox(y + 1) + q[8] / 2, max(OVER - q[5] - q[2] // 3, 0), 0)
+                    else put(ops, name, vox(x) + 13, vox(y) + 13, 10, 0) end    -- a lantern on its pole stands in the fence
+                end
             else run = 0 end
         end
     end
@@ -203,6 +215,7 @@ function Build.plan(map, th)
             if not done and free(q[1], q[2], 1, 1) and hash(seed, id, k, 6) < th.fires then
                 hold(q[1], q[2], 1, 1)
                 put(ops, P .. "brazier", vox(q[1]) + 13, vox(q[2]) + 13, 0, 0)
+                burns(vox(q[1]) + 13, vox(q[2]) + 13, 1.8)
             end
         end
         -- along the walls; what looks somewhere looks into the room
@@ -245,7 +258,7 @@ function Build.plan(map, th)
             end
         end end
     end
-    return {ops = ops, solid = solid, breakables = breakables, gate = gate}
+    return {ops = ops, solid = solid, breakables = breakables, gate = gate, fires = fires}
 end
 
 -- Digs the place out for a floor (base = how deep its outside lies) or gives it back to the grass.

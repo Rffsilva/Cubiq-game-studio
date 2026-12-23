@@ -83,6 +83,7 @@ local function sweep()
     for p in here do K.call("hud", "boss", p, nil) end
 end
 function Training.reset(p)
+    if not here[p] then return "Come in first." end
     sweep()
     for q, f in here do
         if q == p or f.dead then sit(q) end
@@ -108,7 +109,8 @@ local TURN = {
     unit = function(_, s) set.unit = wrap(set.unit, s, #UNITS) end,
     race = function(_, s) set.race = wrap(set.race, s, #RACES) end,
     fighter = function(_, s) set.fighter = wrap(set.fighter, s, 4) end,
-    level = function(_, s) set.level = U.clamp(set.level + s, 1, 60) end,
+    -- 1, 5, 10, 15 ... as in the original: one by one was sixty clicks.
+    level = function(_, s) set.level = math.max(1, U.clamp(set.level // 5 + s, 0, 12) * 5) end,
     behaves = function(_, s) set.behaves = wrap(set.behaves, s, 3) end,
     stamina = function() set.stamina = not set.stamina return true end,
     skills = function() set.skills = not set.skills return true end,
@@ -128,7 +130,7 @@ function Training.page(p)
     if unit and not boss() then table.insert(rows, {key = "race", label = "Race", text = RACE_NAMES[set.race]}) end
     if unit == "fighter" then
         local list = K.part("foes").roster and K.part("foes").roster(RACES[set.race]) or {}
-        table.insert(rows, {key = "fighter", label = "Which", text = #list > 0 and DB.get(list[(set.fighter - 1) % #list + 1]).display_name or "None"})
+        table.insert(rows, {key = "fighter", label = "Which", text = #list > 0 and DB.get(list[(set.fighter - 1) % #list + 1]).display_name or "None of this race: a Grunt"})
     end
     table.insert(rows, {key = "level", label = "Level", text = tostring(set.level)})
     if not boss() then table.insert(rows, {key = "behaves", label = "Opponent does", text = BEHAVES[set.behaves]}) end
@@ -194,7 +196,7 @@ function Training.tick()
         for p in here do
             local r = read[p]
             K.hud(p, "mode_clock", r.last > 0 and "Last hit " .. r.last or nil)
-            K.hud(p, "mode_right", r.hits > 0 and string.format("%d hits  %d damage", r.hits, r.damage) or nil)
+            K.hud(p, "mode_right", r.hits > 0 and string.format("%d hit%s  %d damage", r.hits, r.hits == 1 and "" or "s", math.floor(r.damage + .5)) or nil)
             K.hud(p, "mode_order", r.hits > 1 and string.format("%d a second   best %d", per_second(r), r.best) or nil)
         end
     end

@@ -1,6 +1,7 @@
 """Every screen of the game: python3 screens.py writes assets/ui/*.toml. What fills them: scripts/ui.luau (one painter a screen)."""
 import os, sys
 from kit import *
+import land_maps
 HERE = os.path.dirname(os.path.abspath(__file__)); OUT = HERE+'/../../../games/kingdom-fighters/assets/ui'
 W, H = 1400, 900
 
@@ -52,7 +53,7 @@ def grid(name, side):
     x0 = 190 if side else 30; cols = 6 if side else 8
     if side:
         s.text('a_title', 30, 164, 140, 28, '{a_title}', SMALL, HEAD)
-        for i in range(1, 6): tile(s, f'a{i}', 36, 200+(i-1)*118, 92, False); s.text(f'a{i}n', 20, 294+(i-1)*118, 132, 22, f'{{a{i}n}}', SMALL, MUTED, 'center', f'a{i}n')
+        for i in range(1, 6): tile(s, f'a{i}', 36, 200+(i-1)*118, 92, False); s.text(f'a{i}n', 16, 294+(i-1)*118, 132, 22, f'{{a{i}n}}', SMALL, MUTED, 'center', f'a{i}n')
     s.text('g_title', x0, 164, 104*cols, 28, '{g_title}', SMALL, HEAD)
     for i in range(1, cols*5+1): tile(s, f't{i}', x0+4+((i-1) % cols)*104, 200+((i-1)//cols)*104, 92)
     s.text('g_info', x0, 720, 104*cols-10, 74, '{g_info}', SMALL, MUTED); s.text('g_empty', x0, 330, 104*cols-10, 120, '{g_empty}', BODY, MUTED, 'center', 'g_empty')
@@ -142,7 +143,7 @@ def creator():
     s.text('title', 30, 18, 700, 50, '{title}', 38, PALE); s.button('close', 994, 20, 46, 46, 'X', 26, PALE, STONE, 'can_close')
     for i in range(1, 7): s.button(f'tab{i}', 30+(i-1)*167, 98, 160, 44, f'{{tab{i}}}', BODY, f'{{tab{i}f}}', f'{{tab{i}b}}', f'tab{i}')
     for i in range(1, 13):                 # the pictures: classes, weapons
-        x = 34+((i-1) % 5)*200; y = 166+((i-1)//5)*176; tile(s, f't{i}', x+34, y, 124, False); s.text(f't{i}n', x, y+128, 192, 30, f'{{t{i}n}}', BODY, f'{{t{i}c}}', 'center', f't{i}n')
+        x = 34+((i-1) % 5)*200; y = 166+((i-1)//5)*176; tile(s, f't{i}', x+34, y, 124, False); s.text(f't{i}n', x, y+127, 192, 48, f'{{t{i}n}}', SMALL, f'{{t{i}c}}', 'center', f't{i}n')
     s.panel('d_p', 30, 540, 1000, 300, STONE, 'd_name'); s.text('d_name', 50, 552, 960, 40, '{d_name}', 30, PALE, show='d_name'); s.text('d_text', 50, 594, 960, 62, '{d_text}', BODY, BONE, show='d_name'); s.text('d_sub', 50, 658, 960, 32, '{d_sub}', SMALL, MUTED, show='d_name')
     for i in range(1, 5): s.slot(f'd{i}', 50+(i-1)*240, 700, 84, bg=STONE_D, show=f'd{i}'); s.text(f'd{i}n', 140+(i-1)*240, 700, 140, 84, f'{{d{i}n}}', SMALL, BONE, show=f'd{i}')
     for q in range(1, 5):                  # four rows of choices: words or colours
@@ -154,7 +155,7 @@ def creator():
     for i, c in enumerate('ABCDEFGHIJKLMNOPQRSTUVWXYZ'): s.button(f'key_{c}', 130+(i % 9)*90, 340+(i//9)*70, 82, 62, c, 26, BONE, STONE, 'n_on')
     s.button('key_back', 130+8*90, 480, 82, 62, '<', 26, BONE, STONE_L, 'n_on'); s.button('key_space', 130, 560, 262, 62, 'Space', BODY, BONE, STONE_L, 'n_on'); s.button('key_dice', 400, 560, 262, 62, 'Another name', BODY, BONE, STONE_L, 'n_on'); s.button('key_clear', 670, 560, 262, 62, 'Clear', BODY, BONE, STONE_L, 'n_on')
     s.text('say', 30, 866, 1000, 36, '{say}', BODY, '{say_c}', 'center', 'say', '#0E0B12F0'); s.button('back', 30, 920, 240, 56, 'Back', 24, BONE, STONE, 'has_back'); s.button('go', 730, 920, 300, 56, '{go}', 26, '#FFF4D0', '#7A5A22')
-    s.frame('bottom_right', 660, 90, -60, -40); s.button('turn_l', 60, 10, 160, 60, '<', 30, PALE, STONE_D); s.text('turn', 230, 10, 200, 60, 'Turn', BODY, BONE, 'center', bg='#120F16C0'); s.button('turn_r', 440, 10, 160, 60, '>', 30, PALE, STONE_D)
+    s.frame('bottom_right', 660, 90, 30, -40); s.button('turn_l', 60, 10, 160, 60, '<', 30, PALE, STONE_D); s.text('turn', 230, 10, 200, 60, 'Turn', BODY, BONE, 'center', bg='#120F16C0'); s.button('turn_r', 440, 10, 160, 60, '>', 30, PALE, STONE_D)
     return s
 def title():
     s = Screen('title', 'the front door'); s.panel('shade', -1040, 0, 4000, 1080, '#08060A66'); s.frame('left', 700, 1080, 110)
@@ -224,7 +225,7 @@ def hud():
 ALL = [lambda: grid('grid', False), lambda: grid('worn', True), rows, cards, picks, tree, great, realm, person, book, creator, title, menu, ask, read, over_, hud]
 def build():
     out = []
-    for f in ALL: s = f(); over(s, 142 if s.name == 'hud' else 4); out.append(s)
+    for s in [f() for f in ALL]+land_maps.screens(window): over(s, 142 if s.name == 'hud' else 4); out.append(s)
     return out
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)

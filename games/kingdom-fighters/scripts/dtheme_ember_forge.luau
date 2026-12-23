@@ -3,8 +3,8 @@
 local function set(...) local t = {} for _, k in {...} do t[k] = true end return t end
 local GRAND = set("start", "chest", "mini_boss")
 return {prefix = "emb_", base = -1.5, under = "dg_emb_basalt_a", sconce = "emb_sconce", fires = 0.8, turn_floor = false,
-    light = {time = 21, sun_strength = 0.9, sun_colour = "#ffa888", sky_colour = "#5a2c22", horizon_colour = "#6a2a18", ambient = 1.0, fog_m = 100, exposure = 1.5, bloom = 0.45, warmth = 0.15, vignette = 0.3},
-    lamp = "#ffe6c8",
+    light = {time = 21, sun_strength = 0.9, sun_colour = "#ffa888", sky_colour = "#74443a", horizon_colour = "#7a3a28", ambient = 1.4, fog_m = 100, exposure = 1.5, bloom = 0.45, warmth = 0.15, vignette = 0.3},
+    glow = "#c85a24", lamp = "#ffe6c8",
     rugs = {start = "emb_rug_s", chest = "emb_rug", boss = "emb_rug"},
     wall = {{"emb_banner", share = 0.45, rooms = GRAND}, {"emb_chains", share = 0.35}, {"emb_gear", share = 0.25}, {"emb_banner", share = 0.08}},
     big = {{"emb_furnace", w = 3, h = 2, share = 0.45}, {"emb_crucible", w = 2, h = 2, share = 0.35}},

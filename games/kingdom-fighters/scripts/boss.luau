@@ -49,8 +49,18 @@ function Run:up(v, y) local p = self:m(v) p.y += y return p end
 function Run:at(f) return self:px(f.pos) end
 -- A body's or a blow's size in the fight's pixels: in an arena smaller than the original's it shrinks less than the distances do.
 function Run:r(px) return px * self.grow end
+-- A spot of the fight in metres; one in a wall or beyond it comes back towards the middle.
+function Run:inside(v, r)
+    local p = self:m(v)
+    for k = 1, 12 do
+        if not F.blocked(self.place, p.x, p.z, r or 0.5) then return p end
+        p.x += (self.c.x - p.x) * 0.15
+        p.z += (self.c.z - p.z) * 0.15
+    end
+    return self:m(v)
+end
 function Run:put(f, v)
-    F.warp(f, self:m(v))
+    F.warp(f, self:inside(v, f.r))
 end
 function Run:every(n, off, t) return ((t or self.tick) - (off or 0)) % n < 2 end
 local function spot(p) return {x = p.x, y = p.y or 0, z = p.z} end
@@ -158,7 +168,7 @@ function Run:move_thing(id, at) if game.entity(id) then local p = self:m(at) p.y
 function Run:add(unit, at, o)
     o = o or {}
     local level = math.max(1, (o.boss and self.boss.level or self.boss.level - (self.helper_offset or 2)))
-    local f = Foes.spawn{race = self.boss.race, unit = unit, level = level, pos = self:m(at), place = self.place, party = self.party, team = self.boss.team, helper = not o.counts, twin = o.twin, variant = o.variant or #self.helpers, yaw = o.yaw}
+    local f = Foes.spawn{race = self.boss.race, unit = unit, level = level, pos = self:inside(at), place = self.place, party = self.party, team = self.boss.team, helper = not o.counts, twin = o.twin, variant = o.variant or #self.helpers, yaw = o.yaw}
     f.foes.run = self
     f.foes.fixed = o.fixed
     table.insert(self.helpers, f)
@@ -294,7 +304,9 @@ local function beam(run, a)
     end
     for k = 2, #points do
         local p, q = points[k - 1], points[k]
-        game.beam({x = p.x, y = 1.2, z = p.z}, {x = q.x, y = 1.2, z = q.z}, {color = "#9fe8ff", size = 14, seconds = 0.5})
+        -- The first stretch is as wide as the blow itself, which the ground showed; the bounces are the beam's own.
+        local blow = k == 2 and F.shape_of(f, a, U.dir(f.yaw))
+        if Fx and Fx.beam then Fx.beam(p, q, math.max(width, blow and blow.half and U.m(blow.half) or 0) * 2, "ice", 0.5) end
     end
     run:event("beam")
 end
@@ -398,7 +410,8 @@ local function rules(run)
                 run.hunt = u.hunt_seconds * 60
                 if f.prey ~= run.last_prey or #ps > 1 then run:event("hunted", run:at(f.prey), "Throk has marked you. Run, and make him chase.") end
                 run.last_prey = f.prey
-                game.ring(f.prey.id, 1.1, {color = "#ff3020", seconds = u.hunt_seconds, size = 5})
+                if run.hunt_ring then game.unmark(run.hunt_ring) end
+                run.hunt_ring = game.ring(f.prey.id, 1.1, {color = "#ff3020", seconds = u.hunt_seconds, size = 5})
             end
         end
     end
@@ -662,6 +675,7 @@ function Boss.made(f, unit, o)
 end
 local function over(run, won)
     if run.ring_drawn then fire_ring(run) end
+    if run.hunt_ring then game.unmark(run.hunt_ring) end
     Boss.runs[run.boss.id] = nil
     clear_helpers(run)
     for _, id in run.things do unshow(id) end

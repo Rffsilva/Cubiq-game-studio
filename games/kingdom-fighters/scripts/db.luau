@@ -29,6 +29,15 @@ local function group(name)
     return g
 end
 
+-- The big files are read one by one in the first seconds, so that no fight stops for one (a boss's kit takes 11 ms).
+local SOON = {"units", "bosses", "specials", "supers", "weapons", "races", "statuses", "weapon_moves", "armor", "uniques", "loot", "world"}
+function DB.warm()
+    if #SOON > 0 and game.time_left() > 38 then
+        local name = table.remove(SOON, 1)
+        if index[name] and not groups[name] then group(name) end
+    end
+    return #SOON > 0
+end
 function DB.get(path)
     local g = string.match(path, "^([^/]+)/") or "config"
     return group(g)[path]

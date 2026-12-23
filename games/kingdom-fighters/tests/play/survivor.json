@@ -1,0 +1,185 @@
+{
+ "description": "Take the Survive door and stay a while",
+ "world": "kingdom",
+ "bots": [
+  "ana"
+ ],
+ "steps": [
+  {
+   "ticks": 60
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "m1"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "t2"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "go"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "go"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "go"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "go"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "go"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "key_clear"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "key_A"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "key_L"
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "go"
+    }
+   ]
+  },
+  {
+   "ticks": 30
+  },
+  {
+   "ticks": 10,
+   "inputs": [
+    {
+     "bot": "ana",
+     "cheat": {
+      "teleport": [
+       -29.6,
+       0.1,
+       25
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 3,
+   "inputs": [
+    {
+     "bot": "ana",
+     "controls": {
+      "use": true
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 8,
+   "inputs": [
+    {
+     "bot": "ana",
+     "controls": {
+      "use": false
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "ana",
+     "click": "k1"
+    }
+   ]
+  },
+  {
+   "ticks": 150
+  },
+  {
+   "ticks": 150
+  },
+  {
+   "ticks": 150
+  }
+ ],
+ "expect": [
+  {
+   "expect": "no_errors"
+  },
+  {
+   "expect": "event",
+   "event": "ui_click",
+   "trigger": "k1",
+   "bot": "ana"
+  },
+  {
+   "expect": "hud",
+   "bot": "ana",
+   "contains": "Kills"
+  }
+ ]
+}

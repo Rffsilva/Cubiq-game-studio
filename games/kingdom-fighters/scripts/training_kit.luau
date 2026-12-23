@@ -56,6 +56,17 @@ function K.spec(res, o)
     end
     return K.derive(spec)
 end
+-- The figures of a race are read ahead of its coming, one after another, not in the tick it stands there.
+local HIDES = {troll = {"_bog", "_frost", "_mountain"}, dragonkin = {"_ember", "_frost"}}
+function K.figures(race, ...)
+    local Look = K.part("look")
+    if not Look.want then return end
+    for _, unit in {"grunt", "grunt_bow", "champion", "elite"} do
+        Look.want(race .. "_" .. unit)
+        for _, hide in HIDES[race] or {} do Look.want(race .. "_" .. unit .. hide) end
+    end
+    for _, name in {...} do Look.want(string.match(name, "[^/]+$")) end
+end
 function K.moves(w)
     for _, path in DB.list("weapon_moves") do
         local set = DB.get(path)
@@ -127,6 +138,7 @@ function K.dress(f, class, char, weapon)
     if K.part("look").weapon then K.call("look", "weapon", f.body, weapon or f.weapon) end
 end
 function K.exit(p)
+    K.last[p] = nil -- a result page left open answers nothing any more
     if not inside[p] then return end
     inside[p] = nil
     K.lock(p, false)

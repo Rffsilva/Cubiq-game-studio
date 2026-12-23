@@ -45,7 +45,7 @@ S.LOOKS = {
 }
 local R = Rules.R
 local PLAYER = DB.get("fighters/player")
-local EVERY = 2 -- seconds between packing changes for the save
+local EVERY = 2 -- seconds between looking whether Renown waits
 
 local accounts = {}   -- p -> {acc, dirty = {acc, arm, [slot]}, version, cache}
 local refresh = {}
@@ -519,7 +519,7 @@ end
 -- Making, choosing and leaving characters -------------------------------------------------------------------------------------------
 local function clean_name(name)
     name = string.gsub(string.gsub(tostring(name or ""), "[%c<>{}|]", ""), "^%s*(.-)%s*$", "%1")
-    return name == "" and S.START_NAME or string.sub(name, 1, 24)
+    return name == "" and S.START_NAME or U.head(name, 24)
 end
 function S.create(p, o)
     if not ARCH[o.class] then return nil, "There is no such class." end
@@ -563,7 +563,7 @@ end
 function S.restyle(p, looks) S.char(p).looks = looks S.changed(p) return "" end
 function S.set_family(p, name, color)
     local acc = S.account(p)
-    if name then acc.family = string.sub((string.gsub(name, "[%c<>{}|]", "")), 1, 24) end
+    if name then acc.family = U.head(string.gsub(name, "[%c<>{}|]", ""), 24) end
     if color and string.match(color, "^#%x%x%x%x%x%x$") then acc.color = string.lower(color) end
     S.touch(p, "acc")
     refresh[p] = true
@@ -642,6 +642,7 @@ end
 
 -- What main calls ----------------------------------------------------------------------------------------------------------------
 function S.start()
+    Store.packer(function(p) local b = accounts[p] if b and next(b.dirty) ~= nil then save(p, b) end end)
     Items.index()
     Tree.path("fireball")
 end
@@ -653,7 +654,6 @@ function S.leave(p)
     local b = accounts[p]
     if not b then return end
     call("skillbook", "flush", p)
-    save(p, b)
     Store.flush(p)
     accounts[p] = nil
     refresh[p] = nil
@@ -670,7 +670,6 @@ function S.tick(dt)
     local Go = require("go")
     for p, b in accounts do
         if not game.entity(p) then accounts[p] = nil continue end
-        if next(b.dirty) ~= nil then save(p, b) end
         local at = Go.place(p)
         if at == nil or at == "castle" then pay_dues(p) end
     end

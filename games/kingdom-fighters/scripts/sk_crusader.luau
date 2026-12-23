@@ -28,6 +28,7 @@ end)
 local function chain(f, t, seconds)
     local s = K.of(t)
     if s.chain then s.chain.dead = true end
+    F.emit("tether", f, t, seconds * 60)
     s.chain = K.job(seconds * 60, 2, function()
         if not K.up(f) or not K.up(t) then return true end
         if K.px(f.pos, t.pos) > C.tether_leash_px then K.go(t, K.ahead(t.pos, K.toward(t.pos, f.pos), C.tether_pull_px * 2)) end

@@ -100,6 +100,7 @@ K.dragonkin_emberquill = {
             return
         end
         for _, d in R.cones do
+            F.emit("breath", R:m(R.from), {x = d.x, y = 0, z = d.z}, 560 / R.inv * 40, "fire", 0.7)
             for _, p in R:people() do if in_cone(R.from, d, R:at(p)) then R:hurt(p, 22) end end
             for j = 0, 4 do
                 local at = R.from + d * (110 + j * 100)
@@ -234,7 +235,7 @@ local PHASE = {
         end
         R:expire(R.arcs, function(c)
             for _, p in R:people() do if seg2(R:at(p), c.a, c.b) <= R:r(g.arc_half_px) ^ 2 then R:hurt(p, g.arc_percent) end end
-            game.beam(R:up(c.a, 1.5), R:up(c.b, 1.5), {color = "#c0e8ff", size = 20, seconds = 0.35})
+            F.emit("arc", R:m(c.a), R:m(c.b), "lightning")
             R:event("arc_strike", (c.a + c.b) * 0.5)
         end)
         if R:every(g.bolt_every, 0, R.pt) then for _, p in R:people() do R:strike("bolt", R:at(p), g.arc_telegraph, g.bolt_radius, g.bolt_percent) end end

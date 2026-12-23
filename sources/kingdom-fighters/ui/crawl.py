@@ -25,8 +25,7 @@ def main(project, kind, menus):
         for k in ('log', 'errors'):
             for l in r.get(k) or []:
                 l = str(l)
-                if "no prefab named '" in l and "named 'i_" not in l: continue      # the other parts' things: this copy has only the icons
-                if any(w in l for w in ('menu ', 'step:', 'runtime error', 'no menu', 'ui.', 'hud.')) and l not in bad: bad.add(l); print('LOG', where, l[:400], flush=True)
+                if any(w in l for w in ('menu ', 'step:', 'no prefab', 'script time', 'runtime error', 'no menu', 'ui.', 'hud.')) and l not in bad: bad.add(l); print('LOG', where, l[:400], flush=True)
     P.log = lambda r: log(r, now[0]); now = ['start']
     try:
         P.step(40); P.say('/run 1', 5)

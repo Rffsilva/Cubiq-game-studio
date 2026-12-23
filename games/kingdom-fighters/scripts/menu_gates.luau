@@ -67,7 +67,7 @@ UI.menu("deep", {screen = "grid", title = "The Descent", open = function(_, _, s
     local open, top, best = d.open, d.depth, d.best
     s.sel = s.sel or math.max(1, top)
     for d = 1, DEEP.last_depth do
-        tiles[d] = {icon = "i_m_hourglass", label = "Depth " .. d, dim = d > top, mark = d <= best and "on" or d > top and "shut" or nil, rim = d <= top and C.up or nil, on = d == s.sel, fn = function() s.sel = d end}
+        tiles[d] = {icon = "i_m_hourglass", label = d < 10 and "Depth " .. d or tostring(d), dim = d > top, mark = d <= best and "on" or d > top and "shut" or nil, rim = d <= top and C.up or nil, on = d == s.sel, fn = function() s.sel = d end}
     end
     local at = s.sel
     local rows = {{"Monsters", "level " .. math.min(DEEP.base_level + at, DEEP.max_enemy_level)}, {"Sand", UI.time(DEEP.clock_ticks / 60)}}
@@ -122,6 +122,57 @@ UI.menu("lands", {screen = "cards", title = "The Open World", view = function(p,
     end
     return {tabs = {"Go out", "Timeline"}, cards = cards, heading = "Six lands past the south gate. No clock runs there. " .. party_line(p), fill = function(_, on) on.tab2 = function() UI.swap(p, "timeline") end end}
 end})
+
+-- ---- the map of the land one is in: a screen for each land (sources/kingdom-fighters/ui/land_maps.py), fog of 14 x 14 pieces, 40 x 40 lines
+local FOG, LINES = 14, 40
+local ICON = {gate = "i_m_back", shop = "i_c_market", board = "i_m_info", spring = "i_l_potion_health", mast = "i_c_watchtower"}
+local ID = {dungeon = "mouth"}
+local WHERE = {[0] = "east", "south east", "south", "south west", "west", "north west", "north", "north east"}
+local function land_map(p)
+    local Lands = opt("lands")
+    local m = Lands and Lands.map(p)
+    if not m or m.arena then return {title = "The map", empty = "You are not out in a land."} end
+    local size = m.w * m.cell
+    return {title = m.name, hint = "The lines cross where you stand. Point at a mark for its name. M: close", fill = function(v)
+        for j = 0, FOG - 1 do
+            for i = 0, FOG - 1 do
+                local open = false
+                for _, a in {.25, .75} do for _, b in {.25, .75} do open = open or m.seen(m.x + (i + a) * size / FOG, m.z + (j + b) * size / FOG) end end
+                if not open then v["f" .. j * FOG + i + 1] = true end
+            end
+        end
+        v["x" .. math.clamp(math.ceil((m.me.x - m.x) / size * LINES), 1, LINES)] = true
+        v["y" .. math.clamp(math.ceil((m.me.z - m.z) / size * LINES), 1, LINES)] = true
+        local names, states, friends = {}, {}, {}
+        for i = 1, 9 do names[i], states[i] = i .. "  not found yet", " " end
+        for i = 1, 4 do v["m_n" .. i], v["m_s" .. i], v["m_c" .. i] = UI.words(m.bosses[i]), "not found yet", C.muted end
+        for _, k in m.marks do
+            local id, icon, bg, tip = ID[k.kind] or k.kind, ICON[k.kind], "#241E2AF0", k.label
+            if k.kind == "camp" then
+                id, bg, icon = "c" .. k.n, k.ready and "#7A5A22" or k.done and "#3A4A35" or k.hard and "#8E1F26" or "#A8452A", nil
+                states[k.n] = k.ready and "chest is ready" or k.done and "cleared" or k.hard and "hard" or k.fighter and "a Fighter leads it" or "stands"
+                names[k.n], tip = k.n .. "  " .. k.label, k.label .. "\n" .. states[k.n]
+            elseif k.kind == "boss" then
+                id, icon, bg, tip = "b" .. k.n, UI.boss_icon(k.unit), k.done and "#3A4A35" or "#7A2A20", k.label .. (k.done and "\nFallen" or "\nField boss")
+                v["m_b" .. k.n], v["m_n" .. k.n], v["m_s" .. k.n], v["m_c" .. k.n] = icon, UI.words(k.label), k.done and "fallen, brazier lit" or "stands", k.done and C.up or C.down
+            elseif k.kind == "god" then icon, bg, tip = UI.boss_icon(k.unit), k.open and "#7A5A22" or bg, k.label .. (k.open and "\nOpen" or "\nFour lit braziers open it")
+            elseif k.kind == "dungeon" then icon = "i_m_dungeon_" .. m.theme
+            elseif k.kind == "friend" then
+                id = nil
+                local dx, dz = k.x - m.me.x, k.z - m.me.z
+                table.insert(friends, string.format("%s: %d m %s", k.label or "Friend", math.floor(math.sqrt(dx * dx + dz * dz)), WHERE[math.floor(math.atan2(dz, dx) / (math.pi / 4) + 0.5) % 8]))
+            end
+            if id then v[id], v[id .. "b"] = {icon = icon or "", tip = tip}, bg end
+        end
+        v.m_sub, v.m_ct = "Levels " .. m.levels[1] .. " to " .. m.levels[2] .. ".  Braziers lit: " .. m.lit .. " of 4", "Camps"
+        v.m_ck, v.m_cs = UI.cut(table.concat(names, "\n"), 298), table.concat(states, "\n")
+        local b, jobs = Lands.bounties(p), {}
+        for _, j in b and b.jobs or {} do table.insert(jobs, UI.cut(j.text, 48) .. (j.claimed and ": paid" or j.ready and ": claim it at the board" or "")) end
+        v.m_jt, v.m_j = b and b.title, table.concat(jobs, "\n")
+        if friends[1] then v.m_f = UI.cut(table.concat(friends, "\n"), 200) end
+    end}
+end
+for _, l in {"scrapmoor", "barrowfields", "warcamp", "deepmoss", "ember_marches", "cinderspine"} do UI.menu("map_" .. l, {screen = "map_" .. l, title = "The map", live = 1, view = land_map}) end
 
 -- ---- the Survive door
 UI.menu("survive", {screen = "cards", title = "The Survive door", view = function(p)

@@ -78,6 +78,8 @@ function F.all(place)
 end
 function F.hostile(a, b) return a ~= b and a.team ~= b.team end
 function F.arena(place, rules) arenas[place] = rules end
+-- No room there for a body of r metres, by the place's own rules.
+function F.blocked(place, x, z, r) local a = arenas[place] return a ~= nil and a.blocked ~= nil and a.blocked(x, z, r or 0) end
 local function leave(f)
     local list = places[f.listed]
     local i = list and table.find(list, f)
@@ -183,6 +185,7 @@ function F.remove(f)
     emit("gone", f)
 end
 function F.warp(f, pos)
+    if f.gone then return end    -- a corpse taken away while a move still dragged it
     f.pos.x, f.pos.y, f.pos.z = pos.x, pos.y or f.pos.y, pos.z
     f.push_on, f.ray = nil, nil
     game.move(f.id, f.pos, f.player and nil or math.deg(f.shown_yaw))
@@ -205,6 +208,7 @@ function F.turn(f, dir)
 end
 -- Everything as it was at the start: for a new round, a new life.
 function F.renew(f)
+    local lay = f.dead
     F.drop_act(f, "renew")
     for id in f.buffs do F.unbuff(f, id) end
     f.dead, f.tomb, f.stun, f.stun_immune, f.root_immune, f.mark, f.hex, f.queued, f.push_on, f.safe = false, nil, nil, nil, nil, nil, nil, nil, nil, nil
@@ -213,6 +217,7 @@ function F.renew(f)
     if f.sk then f.sk.risen = nil end
     F.recount(f)
     f.hp, f.mana, f.stamina, f.barrier = f.max_hp, f.max_mana, f.max_stamina, f.max_barrier
+    if lay then emit("revive", f) end               -- the figure gets up and a tombstone goes
 end
 
 -- ---- moves and what stops them
@@ -786,6 +791,36 @@ local function advance(f, n, dt)
     return x, z
 end
 
+-- A lunge is held by the bodies in its way, as in the original: the one it runs into gives half of the way, a boss none.
+local function shoulder(f, x, z)
+    local step = sqrt(x * x + z * z)
+    if step < 0.15 then return x, z end
+    local ux, uz = x / step, z / step
+    local at, who = step, nil
+    for _, t in F.list(f.place) do
+        if t ~= f and not t.dead and not t.ghost and not t.hidden then
+            local dx, dz, r = t.pos.x - f.pos.x, t.pos.z - f.pos.z, f.r + t.r
+            local along, side = dx * ux + dz * uz, dx * uz - dz * ux
+            if along > 0 and side * side < r * r then
+                local s = max(0, along - sqrt(r * r - side * side))
+                if s < at then at, who = s, t end
+            end
+        end
+    end
+    if not who then return x, z end
+    local over = (step - at) / 2
+    if who.boss or who.still then over = 0 else who.sx, who.sz = (who.sx or 0) + ux * over, (who.sz or 0) + uz * over end
+    return ux * (at + over), uz * (at + over)
+end
+-- Where a body is drawn just after a blow (f.nudge = {x, z, k metres, left ticks}); its place in the fight stays.
+local function nudged(f)
+    local g = f.nudge
+    g.left -= 1
+    if g.left <= 0 then f.nudge, f.stir = nil, true return f.pos end
+    local k = g.k * g.left / 4
+    return {x = f.pos.x + g.x * k, y = f.pos.y, z = f.pos.z + g.z * k}
+end
+
 local over = 0
 function F.tick(dt)
     local began = game.clock()
@@ -816,6 +851,7 @@ function F.tick(dt)
             local asleep = f.dormant == true and not f.act and not f.stun and not f.push_on and next(f.buffs) == nil and f.hp >= f.max_hp
             if not asleep then
                 local x, z = advance(f, n, secs)
+                if f.act and f.act.a.kind == 0 and not f.ghost and (x ~= 0 or z ~= 0) then x, z = shoulder(f, x, z) end
                 x += f.sx or 0
                 z += f.sz or 0
                 f.sx, f.sz = nil, nil
@@ -852,10 +888,10 @@ function F.tick(dt)
         local yaw = turn_toward(f.shown_yaw, f.yaw, f.act and 1.2 or 0.45)
         if f.player and f.body ~= f.id then
             f.shown_yaw = yaw
-            game.move(f.body, f.pos, math.deg(yaw))
-        elseif not f.player and (f.stir or yaw ~= f.shown_yaw) then
+            game.move(f.body, f.nudge and nudged(f) or f.pos, math.deg(yaw))
+        elseif not f.player and (f.stir or f.nudge or yaw ~= f.shown_yaw) then
             f.shown_yaw, f.stir = yaw, nil
-            game.move(f.id, f.pos, math.deg(yaw))
+            game.move(f.id, f.nudge and nudged(f) or f.pos, math.deg(yaw))
         end
     end
     F.cost = F.cost * 0.95 + (game.clock() - began) * 0.05

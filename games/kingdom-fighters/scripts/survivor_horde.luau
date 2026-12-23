@@ -1,12 +1,12 @@
 -- world: none
--- The horde's own simple mind: straight at the nearest player over open ground, apart from its neighbours, a few strike at a time
--- and the rest circle. Each monster thinks every fifth tick; no path searches, no looking for others.
+-- The horde's own simple mind: straight at the nearest player over open ground, apart from its neighbours, as many
+-- strike at a time as their AiProfile allows and the rest circle. Each monster thinks every fifth tick; no path searches, no looking for others.
 local U = require("units")
 local DB = require("db")
 local K = require("training_kit")
 local Horde = {cost = 0}
 local list, tick_no = {}, 0
-local EVERY, SLOTS = 5, 4
+local EVERY = 5
 local CELL = 1.6
 local floor, sqrt = math.floor, math.sqrt
 local AI, F
@@ -74,18 +74,20 @@ function Horde.tick(run)
                 local wx, wz = x, z
                 local m = h.next or pick(h)
                 h.next = m
-                if gap <= m[4] - 6 then
-                    if h.cd <= 0 and (busy[best] or 0) < SLOTS then
-                        busy[best] = (busy[best] or 0) + 1
-                        h.cd, h.next = math.random(h.p.attack_cooldown_min, h.p.attack_cooldown_max), nil
-                        F.walk(f, 0, 0, 0)
-                        F.press(f, m[1], {x = x, y = 0, z = z})
-                        F.release(f, m[1])
-                        continue
-                    end
-                    -- In reach but not its turn: it circles.
-                    wx, wz = -z * h.side * .5, x * h.side * .5
-                    if gap < 14 then wx, wz = wx - x * .6, wz - z * .6 end
+                local ready = h.cd <= 0 and (busy[best] or 0) < h.p.max_attackers
+                if ready and gap <= m[4] - 6 then
+                    busy[best] = (busy[best] or 0) + 1
+                    h.cd, h.next = math.random(h.p.attack_cooldown_min, h.p.attack_cooldown_max), nil
+                    F.walk(f, 0, 0, 0)
+                    F.press(f, m[1], {x = x, y = 0, z = z})
+                    F.release(f, m[1])
+                    continue
+                elseif not ready then
+                    -- Between its blows it keeps a step off; while others strike it waits farther out and circles.
+                    local waits = h.cd <= 0
+                    local keep = waits and h.p.wait_spacing or h.p.spacing
+                    if gap < keep - h.p.spacing_tolerance then wx, wz = -x, -z
+                    elseif gap <= keep + h.p.spacing_tolerance then if waits then wx, wz = -z * h.side, x * h.side else wx, wz = 0, 0 end end
                 end
                 -- Neighbours push it aside.
                 local cx, cz = floor(px / CELL), floor(pz / CELL)

@@ -51,7 +51,8 @@ function UI.time(s)
     return m % 60 == 0 and m // 60 .. " h" or string.format("%d h %d min", m // 60, m % 60)
 end
 function UI.words(id) return (string.gsub(string.gsub(tostring(id), "_", " "), "^%l", string.upper)) end
-function UI.cut(text, n) text = tostring(text or "") return #text > n and string.sub(text, 1, n - 2) .. ".." or text end
+UI.head = require("units").head
+function UI.cut(text, n) text = tostring(text or "") return #text > n and UI.head(text, n - 2) .. ".." or text end
 -- The picture of a Skill (an ActionData or its id), of a weapon, a piece of armor or an instance of either.
 function UI.skill_icon(a)
     local s = a and I.skill[type(a) == "table" and a.id or a]
@@ -92,7 +93,8 @@ local function send(p, new)
 end
 
 -- ---- painters: view -> values, clicks
-local MARK = {up = {"⏶", C.up}, down = {"⏷", C.down}, lock = {"✖", "#8A8490"}, shut = {"🔒", "#C9C2D2"}, on = {"✔", C.gold}}
+-- Only signs of the game's own font (Latin, « » × √ ◊ •): arrows, stars and locks are empty boxes in the real window.
+local MARK = {up = {"+", C.up}, down = {"−", C.down}, lock = {"×", "#8A8490"}, shut = {"L", "#C9C2D2"}, on = {"√", C.gold}}
 -- A text stands in the middle of its box; empty lines below push it up to the top.
 local function top_of(text, letters, lines)
     if not text then return nil end
@@ -184,7 +186,7 @@ end
 function paint.picks(v, on, s, d)
     v.g_title = d.heading
     for i, c in d.cards or {} do
-        local k = (#d.cards > 3 and "q" or "k") .. i
+        local k = #d.cards > 3 and "q" .. i or #d.cards == 3 and "k" .. i or #d.cards == 2 and "q" .. i + 1 or "k2"
         v[k .. "on"], v[k .. "e"], v[k .. "i"], v[k .. "t"], v[k .. "s"], v[k .. "x"] = true, c.rim or C.dark, c.icon, c.title, c.sub, c.text and UI.cut(c.text, 298)
         on[k] = c.fn
     end
@@ -256,7 +258,17 @@ function paint.read(v, on, s, d)
     for _, line in string.split(d.text, "\n") do
         while line ~= "" and n < 8 do
             local at = #line
-            if at > 160 then at = 160 while at > 100 and string.sub(line, at, at) ~= " " do at -= 1 end end
+            if at > 160 then      -- cut after a sentence where there is one, else at a space
+                local stop, word
+                for i = 75, 160 do
+                    if string.sub(line, i, i) == " " then
+                        word = i
+                        local c = string.sub(line, i - 1, i - 1)
+                        if c == "." or c == ":" then stop = i end
+                    end
+                end
+                at = stop or word or 160
+            end
             n += 1
             v["a_l" .. n] = top_of(string.sub(line, 1, at), 84, 2)
             line = string.sub(line, at + 1)
@@ -270,6 +282,7 @@ function paint.summary(v, on, s, d)
     local shift = math.max(0, (8 - #tiles) // 2)
     for i = 1, 16 - shift do tile(v, on, "t" .. i + shift, tiles[i]) end
     local k = #(d.buttons or {}) > 2 and "c_b" or "a_b"
+    if #(d.buttons or {}) == 1 then button(v, on, "c_b2", "c_b2", "c_bc2", "c_bb2", d.buttons[1]) return end      -- one stands in the middle
     for i, b in d.buttons or {} do button(v, on, k .. i, k .. i, k .. "c" .. i, k .. "b" .. i, b) end
 end
 -- Screens with a layout of their own fill v and on by themselves: d.fill(v, on).
@@ -392,17 +405,23 @@ local function show_toasts(p)
 end
 function UI.toast(p, text, kind)
     if not text or text == "" then return end
+    if #text > 92 then                            -- a line holds 92 letters: the rest goes on the next
+        local at = 92
+        while at > 40 and string.sub(text, at, at) ~= " " do at -= 1 end
+        if at > 40 then UI.toast(p, string.sub(text, 1, at - 1), kind) text = string.sub(text, at + 1) end
+    end
     local list = toasts[p] or {}
     toasts[p] = list
     if list[#list] and list[#list].text == text then list[#list].till = game.time() + 4 return end
     if #list >= 3 then table.remove(list, 1) end
-    table.insert(list, {text = UI.cut(text, 92), color = KIND[kind] or C.bone, till = game.time() + 4})
+    table.insert(list, {text = UI.cut(text, 92), color = KIND[kind] or C.bone, till = game.time() + 3 + #text / 25})
     show_toasts(p)
 end
 -- UI.ask(p, title, text, {"Yes", "No"} or {{text, main = true}}, function(index) end)
 function UI.ask(p, title, text, choices, fn)
-    local _, lines = string.gsub(text or "", "\n", "")
-    return UI.open(p, (#(text or "") > 280 or lines > 4) and "read" or "ask", {title = title, text = text or "", choices = choices, fn = fn})
+    local rows = 0
+    for _, line in string.split(text or "", "\n") do rows += math.max(1, math.ceil(#line / 62)) end
+    return UI.open(p, rows > 5 and "read" or "ask", {title = title, text = text or "", choices = choices, fn = fn})
 end
 local function question(p, s, a)
     local buttons = {}
@@ -425,15 +444,15 @@ function UI.guide(p, pos, text)
     marks[p] = pos and {pos = pos, text = text or "", ring = game.ring(pos, 1.6, {color = "#E8B84A", seconds = 0, size = 5, player = p})} or nil
     if not pos then game.ui_set(p, "guide", nil) end
 end
--- North is up the screen: eight arrows are enough.
-local ARROW = {[0] = "➡", "⬊", "⬇", "⬋", "⬅", "⬉", "⬆", "⬈"}
+-- North is up the screen.
+local WAY = {[0] = "to the right", "down to the right", "down", "down to the left", "to the left", "up to the left", "up", "up to the right"}
 local function guides()
     for p, m in marks do
         local e = game.entity(p)
         if e then
             local dx, dz = m.pos.x - e.pos.x, m.pos.z - e.pos.z
             local far = math.sqrt(dx * dx + dz * dz)
-            game.ui_set(p, "guide", far < 3 and m.text or string.format("%s  %s  %d m", ARROW[math.floor(math.atan2(dz, dx) / (math.pi / 4) + 0.5) % 8], m.text, math.floor(far)))
+            game.ui_set(p, "guide", far < 3 and m.text or string.format("%s  %d m %s", m.text, math.floor(far), WAY[math.floor(math.atan2(dz, dx) / (math.pi / 4) + 0.5) % 8]))
         else marks[p] = nil end
     end
 end
@@ -461,6 +480,13 @@ end
 function UI.control(p, name, down)
     local menu = down and KEY[name]
     if not menu then return end
+    -- Out in a land the map is the land's own.
+    local Lands = menu == "map" and opt("lands")
+    local land = Lands and Lands.map(p)
+    if land then
+        if land.arena then return end
+        menu = "map_" .. land.id
+    end
     if UI.name(p) == menu then UI.close(p) elseif not top(p) and mods[menu] then UI.open(p, menu) end
 end
 function UI.join(p)
@@ -468,7 +494,10 @@ function UI.join(p)
     game.ui(p, "hud")
     if UI.welcome then UI.welcome(p) end
 end
-function UI.leave(p) stacks[p], shown[p], clicks[p], said[p], toasts[p], marks[p] = nil, nil, nil, nil, nil, nil end
+function UI.leave(p)
+    for _, t in stacks[p] or {} do if t.mod.close then pcall(t.mod.close, p, t.s) end end
+    stacks[p], shown[p], clicks[p], said[p], toasts[p], marks[p] = nil, nil, nil, nil, nil, nil
+end
 local n = 0
 function UI.tick()
     n += 1

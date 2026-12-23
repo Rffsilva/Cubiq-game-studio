@@ -73,7 +73,7 @@ UI.menu("menu", {screen = "menu", view = function(p)
         end
         for _, name in {"character", "party", "settings", "glossary", "title"} do on["m_" .. name] = function() UI.open(p, name) end end
         on.m_quests = function() UI.open(p, "quests") end
-        on.m_quit = function() UI.close(p) local Store = require("store") Store.flush(p) game.quit(p) end
+        on.m_quit = function() UI.close(p) Go.gone(p) require("store").flush(p) game.quit(p) end
     end}
 end})
 
@@ -85,8 +85,14 @@ local function begin(p)
     if Go.place(p) == nil then Go.home(p, "start") end
 end
 UI.begin = begin
-UI.menu("title", {screen = "title", view = function(p, s)
+UI.menu("title", {screen = "title", close = function(p) UI.view(p) end, view = function(p, s)
     local S, list = sheet(), {}
+    -- The castle over the roofs, as long as nobody stands somewhere else.
+    if Go.place(p) == nil or Go.place(p) == "castle" then
+        if Go.place(p) == nil then game.hide(p) end
+        require("camera").free(p)
+        game.set_camera({view = "third", at = {x = -9, y = 11, z = 21}, look_at = {x = 2, y = 3, z = -24}}, p)
+    end
     for i, c in fighters(p) do if c then table.insert(list, {i = i, c = c}) end end
     local active = S and S.char and S.char(p)
     return {title = "", fill = function(v, on)
@@ -120,7 +126,16 @@ local STEPS, RESTYLE = {"Class", "Weapon", "Face", "Hair", "Outfit", "Name"}, {"
 local ROWS = {Face = {{"Sex", "sex"}, {"Face", "face"}, {"Skin", "skin"}, {"Eyes", "eye_color"}}, Hair = {{"Hair", "hair"}, {"Hair color", "hair_color"}, {"Facial hair", "facial_hair"}, {"Jewelry color", "jewelry_color"}},
     Outfit = {{"Armor dye", "armor_dye"}, {"Clothes", "clothes_color"}, {"Markings", "markings"}, {"Marking color", "marking_color"}}}
 local NAMES = {"Ashgrove", "Thornwall", "Emberlyn", "Greywater", "Hollis", "Marrow", "Oakheart", "Ravenna", "Stormont", "Wulfric", "Briar", "Cinder", "Dunmere", "Eskil", "Fenwyn", "Isolde", "Kestrel", "Lorcan", "Maelis", "Rowan"}
--- The fighter as it is now stands in the world beside the window.
+-- The fighter as it is now stands in the world beside the window: a new one as a doll before the keep, one that is restyled where they are.
+local dolls, DOLL = {}, {x = 0, z = -7.5}
+local function doll_away(p) if dolls[p] and game.entity(dolls[p]) then game.remove(dolls[p]) end dolls[p] = nil end
+local function turned(p, s)
+    local deg = 90 - s.turn
+    if s.edit then
+        local f = opt("player") and opt("player").fighter(p)
+        if f then f.yaw = math.rad(deg) end
+    elseif dolls[p] then game.move(dolls[p], s.stand, deg) end
+end
 local function show_hero(p, s)
     local Look = opt("look")
     if not (Look and Look.hero) then return end
@@ -129,7 +144,15 @@ local function show_hero(p, s)
     if not s.edit then ok, char = pcall(S.new_char, s.class, s.name, s.looks, s.weapon) end
     if ok and char then
         if s.edit then char = setmetatable({looks = s.looks}, {__index = char}) end
-        local fine, err = pcall(Look.hero, p, char)
+        -- One chooses a face and hair without the helm on.
+        if s.bare then
+            local gear = {}
+            for k, v in char.gear do if k ~= "helm" then gear[k] = v end end
+            char = setmetatable({looks = s.looks, gear = gear}, {__index = char})
+        end
+        local who = s.edit and opt("player") and opt("player").body(p) or dolls[p]
+        if not who then return end
+        local fine, err = pcall(Look.hero, who, char)
         if not fine then game.log("creator: " .. tostring(err)) end
     end
 end
@@ -143,12 +166,11 @@ end
 local function near(p, s)
     local e = game.entity(p)
     if not e then return end
-    local a = math.rad(s.turn or 90)
     require("camera").free(p)
-    -- The camera looks a little past the fighter so that it stands right of the window.
-    local dir = {x = math.cos(a), z = math.sin(a)}
-    local at = {x = e.pos.x - dir.x * 4.4 + dir.z * 1.15, y = e.pos.y + 1.5, z = e.pos.z - dir.z * 4.4 - dir.x * 1.15}
-    game.set_camera({view = "third", at = at, pitch = -7, yaw = s.turn or 90}, p)
+    s.stand = s.stand or (s.edit and e.pos or {x = DOLL.x + (p % 5) * 1.6, y = 0.05, z = DOLL.z})
+    -- The camera stands south and looks a little past the fighter so that it is right of the window.
+    local far, high, side = s.bare and 2.1 or 4.6, s.bare and 1.75 or 1.45, s.bare and 0.78 or 1.75
+    game.set_camera({view = "third", at = {x = s.stand.x - side, y = s.stand.y + high, z = s.stand.z + far}, pitch = s.bare and -4 or -7, yaw = -90}, p)
 end
 local function choices(s, key)
     local L = sheet().LOOKS
@@ -162,20 +184,27 @@ UI.menu("creator", {screen = "creator", open = function(p, args, s)
     s.edit, s.slot = args and args.edit or false, args and args.slot
     s.page_data = S.page_creator(p)
     s.looks = s.edit and table.clone(S.char(p).looks or {}) or table.clone(s.page_data.default or {})
-    s.class, s.name, s.turn = "cleric", NAMES[game.random(#NAMES)], 90
+    s.class, s.name, s.turn = "cleric", NAMES[game.random(#NAMES)], 0
     if s.edit then s.name = S.char(p).name end
     near(p, s)
+    if not s.edit then
+        doll_away(p)
+        dolls[p] = game.spawn{kind = "hero", name = "", pos = s.stand, yaw = 90, rig = "human"}
+    end
+    turned(p, s)
     show_hero(p, s)
 end, close = function(p, s)
+    doll_away(p)
     UI.view(p)
-    local S, Look = sheet(), opt("look")
-    if S and S.char(p) and Look and Look.hero then pcall(Look.hero, p, S.char(p)) end
+    if s.edit and opt("player") then opt("player").refresh(p) end
 end, view = function(p, s)
     local S = sheet()
     if not (S and s.page_data) then return {title = "New fighter", fill = function(v) v.can_close = true end} end
     local steps = s.edit and RESTYLE or STEPS
     local tab = s.tab or 1
     local step, last = steps[tab], tab == #steps
+    local bare = step == "Face" or step == "Hair"
+    if bare ~= (s.bare or false) then s.bare = bare near(p, s) show_hero(p, s) end
     local cls
     for _, c in s.page_data.classes do if c.id == s.class then cls = c end end
     return {title = s.edit and "Appearance: " .. s.name or "New fighter", tabs = steps, fill = function(v, on)
@@ -190,8 +219,8 @@ end, view = function(p, s)
             UI.cue(p, "ui_confirm")
             begin(p)
         end
-        on.turn_l = function() s.turn = (s.turn - 45) % 360 near(p, s) end
-        on.turn_r = function() s.turn = (s.turn + 45) % 360 near(p, s) end
+        on.turn_l = function() s.turn = (s.turn - 45) % 360 turned(p, s) end
+        on.turn_r = function() s.turn = (s.turn + 45) % 360 turned(p, s) end
         if step == "Class" then
             for i, c in s.page_data.classes do
                 UI.tile(v, on, "t" .. i, {icon = UI.class_icon(c.id), rim = c.ring and c.ring[1], on = c.id == s.class, tip = c.name .. "\n" .. (c.stats or ""), fn = function() s.class, s.weapon = c.id, nil show_hero(p, s) end})
@@ -212,7 +241,7 @@ end, view = function(p, s)
                 local ch = string.char(b)
                 on["key_" .. ch] = function() add((s.name == "" or string.sub(s.name, -1) == " ") and ch or string.lower(ch)) end
             end
-            on.key_back = function() s.name = string.sub(s.name, 1, -2) end
+            on.key_back = function() s.name = UI.head(s.name, #s.name - 1) end
             on.key_space = function() if s.name ~= "" then add(" ") end end
             on.key_clear = function() s.name = "" end
             on.key_dice = function() s.name = NAMES[game.random(#NAMES)] end
@@ -244,9 +273,17 @@ end, view = function(p, s)
     end}
 end})
 function UI.chat(p, text)
+    local set = UI.name(p) == "settings" and UI.state(p)
+    if set and set.naming then
+        local S = sheet()
+        set.naming = nil
+        UI.did(p, S.set_family(p, string.sub(tostring(text), 1, 24)), "The family of " .. S.account(p).family .. ".")
+        UI.redraw(p)
+        return
+    end
     local s = UI.name(p) == "creator" and UI.state(p)
     if not s or s.edit then return end
-    s.name = string.sub(string.gsub(tostring(text), "[%c<>{}|]", ""), 1, 24)
+    s.name = UI.head(string.gsub(tostring(text), "[%c<>{}|]", ""), 24)
     UI.redraw(p)
 end
 function UI.welcome(p)
@@ -259,39 +296,50 @@ function UI.welcome(p)
 end
 
 -- ---- party
+local WHERE = {castle = "In the courtyard", dungeon = "Down in a dungeon", lands = "Out in the open lands", survivor = "Fighting the horde", battle = "In a battle", duel = "In the Duel Pit", training = "In the Training Room", tutorial = "At a lesson"}
+local function called(p) local S, e = sheet(), game.entity(p) local c = S and S.char and S.char(p) return c and c.name or e and e.name or "A fighter" end
+local function answer(p, yes)
+    if not yes then Party.decline(p) return end
+    if Party.accept(p) then UI.say(p, "You are in the party.") else UI.say(p, "The party is full, or has gone.", true) end
+end
 UI.menu("party", {screen = "rows", title = "Party", live = 1, view = function(p)
     local S, g, rows = sheet(), Party.of(p), {}
     local function face(m) local c = S and S.char and S.char(m) return c and UI.class_icon(c.class) or "i_m_rank_fighter", c end
     local from = Party.invited(p)
     if from then
-        local e = game.entity(from)
-        table.insert(rows, {icon = "i_m_join_party", title = (e and e.name or "Somebody") .. " asks you to join", sub = "You go out together: dungeons, lands and battles.", on = true,
-            buttons = {{text = "Join", fn = function() if Party.accept(p) then UI.say(p, "You are in the party.") else UI.say(p, "The party is full.", true) end end}}})
+        table.insert(rows, {icon = "i_m_join_party", title = called(from) .. " asks you to join", sub = "You go out together: dungeons, lands and battles.", on = true,
+            buttons = {{text = "Join", fn = function() answer(p, true) end}, {text = "Not now", fn = function() answer(p, false) end}}})
     end
     for _, m in g.members do
         local icon, c = face(m)
-        local e = game.entity(m)
-        table.insert(rows, {icon = icon, title = c and c.name or e and e.name or "?", sub = (c and S.class_name(c.class) .. " · Level " .. c.level or "") .. (e and e.name ~= "" and " · " .. e.name or ""), note = m == g.leader and "leader" or nil, on = m == p,
-            buttons = m == p and g.size > 1 and {{text = "Leave", fn = function() Party.leave(p) UI.say(p, "You left the party.") end}} or nil})
+        local e, b, place = game.entity(m), {}, Go.place(m)
+        if m == p then if g.size > 1 then b[1] = {text = "Leave", fn = function() Party.leave(p) UI.say(p, "You left the party.") end} end
+        else
+            if place ~= Go.place(p) and Go.can_follow(m) then b[1] = {text = "Go there", fn = function() local why = Go.follow(p, m) if why ~= "" then UI.say(p, why, true) else UI.close(p) end end} end
+            if g.leader == p then table.insert(b, {text = "Dismiss", fn = function() Party.kick(p, m) end}) end
+        end
+        table.insert(rows, {icon = icon, title = c and c.name or e and e.name or "?", sub = (c and S.class_name(c.class) .. " · Level " .. c.level or "") .. (e and e.name ~= "" and " · " .. e.name or "") .. (m ~= p and " · " .. (WHERE[place] or "At the door") or ""),
+            note = #b < 2 and m == g.leader and "leader" or nil, on = m == p, buttons = b})
     end
     for _, m in game.players() do
         if not table.find(g.members, m) then
             local icon, c = face(m)
-            local e = game.entity(m)
-            table.insert(rows, {icon = icon, title = c and c.name or e.name, sub = "In the Kingdom" .. (c and " · Level " .. c.level or ""), dim = true, buttons = g.size < Party.MAX and {{text = "Invite", fn = function()
+            table.insert(rows, {icon = icon, title = called(m), sub = (WHERE[Go.place(m)] or "At the door") .. (c and " · Level " .. c.level or ""), dim = true, buttons = c and g.size < Party.MAX and {{text = "Invite", fn = function()
                 Party.invite(p, m)
                 UI.say(p, "The invitation is on its way.")
-                UI.toast(m, (S and S.char(p) and S.char(p).name or "A fighter") .. " asks you to join a party. Esc, Party.", "gold")
+                if Go.place(m) == "castle" and not UI.is_open(m) then
+                    UI.ask(m, "A party", called(p) .. " asks you to join a party. You go out together: dungeons, lands and battles.", {"Join", "Not now"}, function(i) answer(m, i == 1) end)
+                else UI.toast(m, called(p) .. " asks you to join a party. Esc, Party.", "gold") end
             end}} or nil})
         end
     end
-    return {rows = rows, heading = string.format("%d of %d fighters. The leader opens the doors; everybody goes along.", g.size, Party.MAX)}
+    return {rows = rows, heading = string.format("%d of %d fighters. The leader opens the doors; everybody who is home goes along.", g.size, Party.MAX)}
 end})
 
 -- ---- settings: automatic attacks and the eye above
 local AUTO = {{"Combo", 1, "i_k_axis_damage"}, {"Unique", 2, "i_k_axis_poise"}, {"Specials", 4, "i_s_fireball_fire"}, {"Supers", 8, "i_k_mark_evolve"}}
 local PRESETS = {{"Manual", 0}, {"Survivor", 7}, {"Fully", 15}}
-UI.menu("settings", {screen = "rows", title = "Settings", view = function(p)
+UI.menu("settings", {screen = "rows", title = "Settings", view = function(p, s)
     local S, rows = sheet(), {}
     local a = S and S.account(p)
     local mask, name = a and a.auto or 0, "Custom"
@@ -311,7 +359,7 @@ UI.menu("settings", {screen = "rows", title = "Settings", view = function(p)
     if a then table.insert(rows, {icon = "i_m_kingdom", title = "Family", sub = a.family ~= "" and a.family or "Your family has no name yet", buttons = {{text = "Color", fn = function()
         local i = (table.find(S.COLORS, a.color) or 0) % #S.COLORS + 1
         UI.did(p, S.set_family(p, a.family, S.COLORS[i]), "A new sash.")
-    end}}, color = a.color}) end
+    end}, {text = "Name", fn = function() s.naming = true UI.say(p, "Type your family's name as a chat line.") end}}, color = a.color}) end
     return {rows = rows}
 end})
 

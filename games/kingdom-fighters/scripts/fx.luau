@@ -5,6 +5,7 @@ local DB = require("db")
 local U = require("units")
 local L = require("fx_looks")
 local K = require("fx_kit")
+local Cam = require("camera")
 local Fx = {}
 local F
 local cos, sin, max, min, deg, floor = math.cos, math.sin, math.max, math.min, math.deg, math.floor
@@ -93,6 +94,8 @@ local function area(shape, el, pos, R, g, last, yaw)
         if g >= 4 then K.form("pillar", {el = el, pos = pos, scale = R * 0.5}) end
     elseif shape == "rune_ring" then
         K.form("rune", {el = el, model = "z_" .. el, pos = pos, scale = R, seconds = max(1, last)}) form("wave")
+    elseif shape == "vortex" and el ~= "arcane" and el ~= "night" then           -- a storm, not a hole
+        form("tornado", {seconds = max(0.9, last), scale = R * 0.9}) form("spin", {seconds = max(0.9, last)}) form("wave")
     elseif shape == "vortex" then form("vortex", {seconds = max(0.9, last)})
     elseif shape == "meteor_shower" then
         form("rain", {model = "comet_fire", clip = long and "loop" or "go", seconds = max(1, last)}) form("wave")
@@ -111,6 +114,14 @@ Fx.area = area
 -- A blow in front: the reach and half width that hit, as an arc, a thrust, a slam or a bare fist.
 local combo = setmetatable({}, {__mode = "k"})     -- which side the next cut comes from
 local BODY = {fist = "fisthand", palm = "palmhand", knee = "fisthand"}
+-- Fire, frost or dust streaming out: large tongues, and smaller ones between them.
+local function breath(pos, yaw, R, el, seconds, follow)
+    local size = U.clamp(3.4 / R, 0.26, 0.62)
+    for i = 1, R > 8 and 3 or 2 do
+        K.form("breath", {el = el, pos = pos, yaw = yaw + ({0, 0.1, -0.11})[i], y = 0.05 + 0.3 * (i - 1), scale = R * ({1, 0.8, 0.9})[i], piece = size * ({1, 0.65, 0.8})[i], seconds = seconds, follow = follow, turn = follow and true or nil, vital = true})
+    end
+    for i = 1, 3 do K.burst("zone_" .. el, K.ahead(pos, yaw, R * i * 0.28), 0.6, U.dir(yaw), 2) end
+end
 local function blow(f, act, a, el, g)
     local R = reach_m(f, a)
     local half = half_m(f, a, R)
@@ -129,7 +140,11 @@ local function blow(f, act, a, el, g)
         return
     end
     local thrust = shape == "frost_stab" or shape == "lance" or half < R * 0.34 and L.el[a.id] == "pierce" or half < R * 0.2
-    if thrust then K.form("lance", {el = el, pos = pos, yaw = yaw, scale = R, y = lift})
+    if thrust then
+        -- A long thrust is a thin line with its point at the end, not a point as long as it reaches.
+        local point = min(R, 1.7)
+        K.form("lance", {el = el, pos = K.ahead(pos, yaw, R - point), yaw = yaw, scale = point, y = lift})
+        if R > point then Fx.beam(pos, K.ahead(pos, yaw, R - point * 0.5), U.clamp(half, 0.12, 0.3), el, 0.16) end
     elseif L.el[a.id] == "blunt" and g >= 2 and shape ~= "kick" then
         K.form("slam", {el = el, pos = K.ahead(pos, yaw, R * 0.66), yaw = yaw, scale = U.clamp(half * 1.1, 0.7, 2.6)})
         K.form("wave", {el = el, pos = K.ahead(pos, yaw, R * 0.66), scale = max(half, R * 0.34)})
@@ -179,7 +194,13 @@ function Fx.active(f, act)
     if a.area_radius > 0 and not a.no_hitbox then
         area(L.area[a.id] or "shockwave", el, pos, area_m(f, a), g, last, yaw_of(f, act))
         if g >= 3 and GLOWS[el] then K.light(pos, area_m(f, a) * 1.6 + 2, COLOR[el][1], GLOWS[el] * 1.6, 0.6, 2) end
-    elseif a.reach > 0 and not a.no_hitbox then blow(f, act, a, el, g) end
+    elseif a.reach > 0 and not a.no_hitbox then
+        if string.find(a.id or "", "breath", 1, true) then
+            local R = reach_m(f, a)
+            breath(pos, yaw_of(f, act), R, el, last + 0.12, f)
+            if GLOWS[el] then K.light(K.ahead(pos, yaw_of(f, act), R * 0.5), R + 2, COLOR[el][1], GLOWS[el] * 2, last + 0.2, 3) end
+        else blow(f, act, a, el, g) end
+    end
     if g >= 3 then
         if (a.move_distance or 0) >= 100 then table.insert(running, {f, act, el}) end
         if a.heal > 0 then K.form("pillar", {el = "holy", pos = pos, scale = 0.7}) if a.heal_radius > 0 then K.ring(pos, 0.3, a.heal_radius * PX, "#7fe08a", 0.7, 5) end end
@@ -196,6 +217,36 @@ function Fx.action(f, act)
 end
 
 -- ---- blows landing
+-- What a blow did, over the head of who took it, to the players it concerns only: larger with the rung, red when it is their own blood.
+local TEXTS, MAX_TEXTS = {}, 40
+local SIZE = {25, 30, 35, 42, 50}
+local function text(t, words, color, size, p, up)
+    if #TEXTS >= MAX_TEXTS or not K.seen(t.pos) then return end
+    local at = {x = t.pos.x + (game.random() - 0.5) * 0.7, y = (t.pos.y or 0) + 1.9 * sz(t) + (up or 0) + game.random() * 0.25, z = t.pos.z + (game.random() - 0.5) * 0.3}
+    game.float_text(at, words, {color = color, size = size, seconds = size >= 42 and 1.1 or 0.8, rise = 1.3, player = p})
+    table.insert(TEXTS, K.now() + (size >= 42 and 1.1 or 0.8))
+end
+local function told(s, t, words, color, size)
+    local by = s and (s.player or s.owner and type(s.owner) == "number" and s.owner) or nil
+    if t.player then text(t, words, color == "#FFFFFF" and "#FF7A68" or color, size, t.player, 0.2) end
+    if by and by ~= t.player then text(t, words, color, size, by) end
+end
+-- What bleeds and burns is added up and told twice a second.
+local wounds = {}
+local function tick_texts(n)
+    for i = #TEXTS, 1, -1 do if TEXTS[i] <= K.now() then table.remove(TEXTS, i) end end
+    if n % 15 ~= 0 then return end
+    for t, w in wounds do if w.n >= 0.5 and not t.gone then told(w.by, t, tostring(floor(w.n + 0.5)), w.color, 20) end end
+    table.clear(wounds)
+end
+-- The body gives way along the blow and comes back: only the picture moves (fight draws f.nudge).
+local KNOCK = {0.09, 0.15, 0.22, 0.3, 0.38}
+local function knock(t, dir, g)
+    if t.dead or not dir then return end
+    local k = KNOCK[g] * (t.boss and 0.35 or 1)
+    if t.nudge and t.nudge.k > k then return end
+    t.nudge = {x = dir.x, z = dir.z, k = k, left = 5}
+end
 function Fx.hit(h)
     if not h or h.fx or not h.target or h.damage == 0 and not h.a then return end
     h.fx = true
@@ -212,13 +263,26 @@ function Fx.hit(h)
     local mine = (s and s.player or t.player) and 1 or 0
     K.burst("hit" .. g .. "_" .. el, t.pos, chest(t), dir, min(3, g + mine - 1))
     if g >= 4 then K.form("wave", {el = el, pos = t.pos, scale = g == 5 and 1.6 or 1.1}) end
-    if h.crit or h.execute then K.burst("hit3_rage", t.pos, chest(t), dir, 2) end
+    if dir then knock(t, dir, g) end
+    -- A white blink of light on the heavy ones, and the caster's or the victim's own view gives a little.
+    if g >= 3 then K.light(K.at(t.pos), 2.4 + g * 0.5, "#fff4e0", g * 0.9, 0.12, 1) end
+    if g >= 3 or s and s.boss then
+        local k = s and s.boss and max(g, 4) or g
+        if s and s.player then Cam.punch(s.player, k) end
+        if t.player and t ~= s then Cam.punch(t.player, k) end
+    end
+    local n = floor((h.damage or 0) + 0.5)
+    if n > 0 then told(s, t, tostring(n), "#FFFFFF", SIZE[g]) end
 end
 function Fx.block(h)
     local t = h and h.target or h
     if not t or not t.pos then return end
     local yaw = h.src and h.src.pos and U.yaw({x = h.src.pos.x - t.pos.x, z = h.src.pos.z - t.pos.z}) or t.yaw or 0
     K.burst("block", K.ahead(t.pos, yaw, 0.6), 1.1, U.dir(yaw), 3)
+    -- Raised at the last moment: the same rule as sound's.
+    local act = t.act
+    if t.player and act and act.a.kind == 1 and act.t - act.a.startup <= 4 then Fx.parry(t) told(h.src, t, "Perfect block", "#F6E3A8", 30)
+    else told(h.src, t, "Blocked", "#9FC4DC", 22) end
 end
 function Fx.parry(f) K.form("ward", {el = "stun", pos = f.pos, scale = sz(f), seconds = 0.35, follow = f}) K.burst("block", f.pos, 1.2, nil, 3) end
 
@@ -253,10 +317,10 @@ local function flying(shape, a, el, r, pos, yaw, g)
     elseif shape == "palm" then return one("palmhand", max(1.4, big / 0.5)), 0.7, "trail_" .. el
     elseif shape == "glyph" then return K.form("bob", {model = "z_arcane", tilt = {0, 90, 0}, pos = pos, y = y, yaw = yaw, scale = max(0.4, r), vital = true}), y, "trail_" .. el
     elseif shape == "crawl_rune" then return K.form("rune", {el = el, model = "z_" .. (el == "ice" and "ice" or "arcane"), pos = pos, scale = r, vital = true}), 0.03, "trail_" .. el
-    elseif shape == "stampede" then return K.form("bob", {model = "pet_beast", clip = "run", pos = pos, yaw = yaw, scale = max(1, big / 0.9), vital = true}), 0.42, "dust"
+    elseif shape == "stampede" then return K.form("bob", {model = "pet_beast", clip = "run", pos = pos, yaw = yaw, scale = U.clamp(big / 0.9, 1, 2), vital = true}), 0.42, "dust"
     elseif shape == "chain" then return one("shard_" .. (raw == "holy" and "holy" or "slash"), max(0.6, big)), y, nil
     elseif shape == "roots" or shape == "fissure" or shape == "vine" then return K.put{pos = pos, vital = true}, 0, nil
-    elseif shape == "beam" then return one("orb_" .. el, big / 0.6), y, nil end
+    elseif shape == "beam" then return one("orb_" .. el, min(big, 1.3) / 0.6), y, nil end
     return one("orb_" .. el, big / 0.6), y, "trail_" .. el
 end
 
@@ -280,7 +344,7 @@ local ZONE = {
     fire = {plate = "fire", over = "flames"}, ice = {plate = "ice"}, nature = {plate = "nature"}, holy = {plate = "holy"}, arcane = {plate = "arcane"}, lightning = {plate = "lightning", zaps = true},
     sacred = {plate = "sacred"}, ki = {plate = "ki"}, blunt = {plate = "blunt"}, rage = {plate = "rage"}, night = {plate = "night"}, saffron = {plate = "saffron"}, slash = {plate = "slash"}, pierce = {plate = "pierce"},
     heal = {plate = "heal", el = "nature"}, brambles = {plate = "nature", over = "spikes", el = "nature"}, consecration = {plate = "holy", over = "ward", el = "holy"},
-    black_hole = {hole = true, el = "arcane"}, clock = {clock = true, el = "sacred"}, storm = {plate = "lightning", zaps = true, el = "lightning"}, frost = {plate = "ice", over = "spikes", el = "ice"},
+    black_hole = {hole = true, el = "arcane"}, clock = {clock = true, el = "sacred"}, storm = {plate = "lightning", zaps = true, el = "lightning"}, frost = {plate = "ice", over = "spikes", el = "ice"}, caltrops = {plate = "pierce", over = "spikes", el = "blunt"},
 }
 local KIND = {thorns = "brambles", lightning = "storm", clock = "clock"}
 local function zone_kind(a, d, el)
@@ -302,6 +366,8 @@ function Fx.zone(s)
     local a, d = shot_action(s) or {}, shot_data(s) or {}
     local el = element(a)
     local kind = s.look and ZONE[s.look] and s.look or zone_kind(a, d, el)
+    -- Red ground means danger: a player's own snare lies on bone-coloured plates, with iron on it.
+    if kind == "rage" and s.owner and s.owner.team == "kingdom" then kind = "caltrops" end
     local Z = ZONE[kind]
     local R = shot_radius(s, d)
     local z = {s = s, R = R, el = Z.el or el, Z = Z, kind = kind, t = game.random() * 0.5, y = plate_y()}
@@ -358,6 +424,13 @@ function Fx.shot(s)
     end
     local x = {s = s, r = r, el = el, g = g, shape = shape, from = K.at(s.pos), bomb = d.burst_radius > 0 and d.burst_radius * PX or nil}
     x.id, x.y, x.trail = flying(shape, a, el, r, s.pos, yaw, g)
+    if shape == "stampede" and r > 1.2 then                    -- a herd as wide as what it tramples
+        x.herd = {}
+        for i, k in {-0.75, -0.38, 0.4, 0.78} do
+            local back = -0.8 - i % 2 * 1.3
+            x.herd[i] = {K.form("bob", {model = "pet_beast", clip = "run", pos = K.ahead(s.pos, yaw, back, k * r), yaw = yaw, scale = 1.4 + i % 3 * 0.25, vital = true}), back, k * r}
+        end
+    end
     if g >= 3 and GLOWS[el] and x.id then x.light = K.light(x.id, 3 + r * 4, COLOR[el][1], GLOWS[el] * 1.4, seconds + 0.2, g) end
     if x.id and not K.seen(s.pos) then x.trail = nil end
     shots[s] = x
@@ -379,8 +452,9 @@ function Fx.shot_end(s, why)
     local pos = s.pos or x.last
     if x.light then game.unmark(x.light) end
     K.drop(x.id)
+    for _, h in x.herd or {} do K.drop(h[1]) end
     if x.bomb then return end                                  -- Fx.blast shows it
-    if x.g and x.g >= 3 then K.form("nova", {el = x.el, pos = pos, y = x.y > 0.4 and 0.4 or 0, scale = max(0.6, x.r * 1.3)}) K.burst("hit3_" .. x.el, pos, x.y, nil, 2)
+    if x.g and x.g >= 3 then K.form("nova", {el = x.el, pos = pos, y = x.y > 0.4 and 0.4 or 0, scale = U.clamp(x.r * 1.3, 0.6, 2.4)}) K.burst("hit3_" .. x.el, pos, x.y, nil, 2)
     else K.burst("hit1_" .. x.el, pos, x.y, nil, 1) end
 end
 local function tick_shots(n)
@@ -394,19 +468,25 @@ local function tick_shots(n)
         if moved then
             local yaw = x.orbit and last and U.yaw({x = pos.x - last.x, z = pos.z - last.z}) or shot_yaw(s)
             K.shift(x.id, pos, x.y, yaw)
+            for _, h in x.herd or {} do K.shift(h[1], K.ahead(pos, yaw, h[2], h[3]), x.y, yaw) end
             local shape = x.shape
             if shape == "beam" or shape == "chain" or shape == "roots" or shape == "fissure" or shape == "vine" then
-                local step = shape == "beam" and 1.7 * max(1, x.r / 0.14) or max(0.5, x.r * 1.3)
+                -- A wide beam is several strands side by side, higher in the middle.
+                local rows = shape == "beam" and U.clamp(math.ceil(2 * x.r / 1.1), 1, 5) or 1
+                local wide = 2 * x.r / rows
+                local step = shape == "beam" and 1.7 * max(1, wide / 0.25) or max(0.5, x.r * 1.3)
                 x.laid = x.laid or x.from
-                local d = U.dist(pos, x.laid)
-                if d >= step then
+                local d = rows > 1 and U.dist(pos, x.from) - U.dist(x.laid, x.from) or U.dist(pos, x.laid)
+                if d >= (rows > 1 and step * 0.3 or step) then
                     if shape == "beam" then
-                        local k = K.ahead(x.laid, yaw, step / 2)
-                        K.put{model = "fx_beam_" .. x.el, pos = k, y = 1 - x.r, yaw = yaw, scale = x.r / 0.125, seconds = 0.3}
+                        for i = 1, rows do
+                            local side = ((i - 0.5) / rows - 0.5) * 2 * x.r
+                            K.put{model = "fx_beam_" .. x.el, pos = K.ahead(x.laid, yaw, step / 2, side), y = rows > 1 and 0.3 * math.cos(side / x.r * 1.57) - 0.15 or max(0.05, 1 - wide / 2), yaw = yaw, scale = wide / 0.25, seconds = 0.3}
+                        end
                     elseif shape == "chain" then
                         K.beam(K.at(x.from, 1), K.at(pos, 1), COLOR[x.el][1], 0.1, 7)
                     else K.form("spikes", {el = shape == "fissure" and "blunt" or "nature", pos = pos, scale = x.r, yaw = game.random() * 6}) end
-                    x.laid = K.at(pos)
+                    x.laid = rows > 1 and K.ahead(x.laid, yaw, step) or K.at(pos)
                 end
             elseif x.trail and (n + (x.g or 0)) % (x.g and x.g >= 3 and 2 or 3) == 0 then K.burst(x.trail, pos, x.y, nil, 1) end
             x.last = K.at(pos)
@@ -440,8 +520,15 @@ local tells = {}
 local LANE_MAX = 360                   -- the longest lane painted, as in the original
 local CONES = {20, 40, 70, 100, 200}
 -- Lanes are laid with square-cut tiles, so any length keeps its true width.
-local function lane(t, kind, pos, yaw, L_, W, y, seconds)
+local lane
+function lane(t, kind, pos, yaw, L_, W, y, seconds)
     if L_ < W then pos, yaw, L_, W = K.ahead(pos, yaw, L_ / 2, -W / 2), yaw + math.pi / 2, W, L_ end
+    -- A tile can be 4 m wide at most (a larger one is cut by the engine's size limit and sinks into the floor): a wide lane is several side by side.
+    if W > 3.5 then
+        local rows = math.ceil(W / 3.5)
+        for r = 1, rows do lane(t, kind, K.ahead(pos, yaw, 0, ((r - 0.5) / rows - 0.5) * W), yaw, L_, W / rows, y, seconds) end
+        return
+    end
     local at_, left = 0, L_ / W
     for _, k in {8, 4, 2, 1} do
         while left >= k do
@@ -456,6 +543,7 @@ end
 -- Returns a handle for Fx.untell.
 function Fx.telegraph(t)
     if not t then return end
+    if t.owner and t.owner.siege and t.owner.siege.side == 1 then return end     -- one's own soldiers in a battle: red ground means danger
     local q = type(t.shape) == "table" and t.shape or t
     local kind, pos = q.kind, q.pos
     local seconds = (t.left or t.ticks or 60) / 60
@@ -567,7 +655,14 @@ local function tick_auras(n)
 end
 
 -- ---- life and death
-function Fx.heal(f, n) if f and f.pos and (n or 1) > 0 then K.burst("heal", f.pos, 0.4, nil, f.player and 2 or 1) end end
+function Fx.heal(f, n, src)
+    if not f or not f.pos or (n or 1) <= 0 then return end
+    K.burst("heal", f.pos, 0.4, nil, f.player and 2 or 1)
+    if (n or 0) >= max(1, (f.max_hp or 0) * 0.01) then              -- a trickle is not told
+        if f.player then text(f, "+" .. floor(n + 0.5), "#7AE08A", 25, f.player) end
+        if src and src.player and src ~= f then text(f, "+" .. floor(n + 0.5), "#7AE08A", 25, src.player) end
+    end
+end
 function Fx.level(f)
     f = type(f) == "number" and {id = f, pos = game.entity(f).pos} or f
     K.burst("level", f.pos, 0.2, nil, 3)
@@ -629,15 +724,22 @@ end
 function Fx.floor_out(ids) for _, id in ids or {} do K.drop(id) end end
 -- A breath: tongues of the element streaming through the cone that hits (0.4 as wide as long to each side).
 function Fx.breath(pos, dir, reach_px, el, seconds, follow)
-    return K.form("breath", {el = el or "fire", pos = pos, yaw = type(dir) == "table" and U.yaw(dir) or dir, scale = reach_px * PX, seconds = seconds or 0.6, follow = follow, vital = true})
+    breath(pos, type(dir) == "table" and U.yaw(dir) or dir, reach_px * PX, el or "fire", seconds or 0.6, follow)
 end
 -- A beam from a to b, `width` metres wide, for `seconds`: glowing pieces, as wide as it hits.
 function Fx.beam(a, b, width, el, seconds)
     local d, yaw = U.dist(a, b), U.yaw({x = b.x - a.x, z = b.z - a.z})
-    local s = width / 0.25
+    -- A wide one is several strands side by side, higher in the middle, so that it is as wide as what it hits and no wall.
+    local rows = U.clamp(math.ceil(width / 1.1), 1, 5)
+    local w = width / rows
+    local s = w / 0.25
     local step = 1.88 * s
-    local n = max(1, math.ceil(d / step))
-    for i = 1, min(n, 14) do K.put{model = "fx_beam_" .. (el or "arcane"), pos = K.ahead(a, yaw, min((i - 0.5) * step, max(d - step / 2, step / 2))), y = max(0.05, 1 - width / 2), yaw = yaw, scale = s, seconds = seconds or 0.3, vital = true} end
+    local n = min(max(1, math.ceil(d / step)), 14)
+    for r = 1, rows do
+        local side = ((r - 0.5) / rows - 0.5) * width
+        local y = rows > 1 and 0.3 * math.cos(side / width * 3.14) - 0.15 or max(0.05, 1 - w / 2)
+        for i = 1, n do K.put{model = "fx_beam_" .. (el or "arcane"), pos = K.ahead(a, yaw, min((i - 0.5) * step, max(d - step / 2, step / 2)), side), y = y, yaw = yaw, scale = s, seconds = seconds or 0.3, vital = true} end
+    end
 end
 -- Lightning jumping from one to the next.
 function Fx.chain(list, el)
@@ -645,9 +747,16 @@ function Fx.chain(list, el)
     for i = 2, #list do
         local a, b = list[i - 1], list[i]
         K.bolt(a.pos and mid(a) or a, b.pos and mid(b) or b, c[1], c[2], 0.22, 8)
-        K.burst("hit2_" .. (el or "lightning"), b.pos or b, b.pos and chest(b) or 0, nil, 2)
     end
 end
+-- From one place on the ground to another, breast high.
+function Fx.arc(a, b, what)
+    if not K.seen(a) and not K.seen(b) then return end
+    local el = type(what) == "string" and what or element(what)
+    Fx.chain({K.at(a, 1.05), K.at(b, 1.05)}, el)
+end
+-- A chain between two who are bound together.
+function Fx.tether(f, t, ticks60) game.beam(f.body or f.id, t.body or t.id, {color = "#f2c14e", size = 6, seconds = ticks60 / 60}) end
 -- Easier to hurt for a while (a boss's opening), or hunted.
 function Fx.mark(f, ticks60) K.form("rune", {el = "holy", model = "z_pierce", pos = f.pos, scale = max(0.9, (f.radius or 25) * PX * 1.4), y = 0.03, follow = f, seconds = (ticks60 or 120) / 60}) end
 
@@ -724,6 +833,7 @@ function Fx.tick()
         elseif n % 2 == 0 then K.burst(r[3] == "dust" and "dust" or "trail_" .. r[3], f.pos, r[3] == "dust" and 0.1 or 0.9, nil, f.player and 2 or 1) end
     end
     tick_auras(n)
+    tick_texts(n)
     local ms = game.clock() - t0
     local c = Fx.cost
     c.ms, c.ticks = c.ms + ms, c.ticks + 1
@@ -741,6 +851,16 @@ function Fx.start()
     hook("active", Fx.active)
     hook("hit", Fx.hit)
     hook("block", Fx.block)
+    hook("arc", Fx.arc)
+    hook("tether", Fx.tether)
+    hook("breath", Fx.breath)
+    hook("hurt", function(t, k, src)
+        if not t.player and not (src and src.player) then return end
+        local w = wounds[t]
+        if not w then w = {n = 0, by = src, color = "#D9A0FF"} wounds[t] = w end
+        if t.player then w.color = "#FF7A68" end
+        w.n += k
+    end)
     hook("shot", Fx.shot)
     hook("shot_end", Fx.shot_end)
     hook("buff", Fx.buff)

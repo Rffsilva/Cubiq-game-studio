@@ -16,7 +16,7 @@ local ROLES = {"Damage: hit hard and fast.", "Tank: hold the monsters with a shi
 local NEXT = {"Next: the courtyard. The Helper there teaches more whenever you want.", "Next: Advanced. In the Training Room you can try ready-made fighters.", "You've learned the basics. Next: the castle, or duel a friend at the Duel Pit."}
 local HALLS = {{x = 0, z = 415}, {x = -27, z = 415}, {x = 27, z = 415}}
 local HALF = {x = 11.2, z = 8.2}
-local KEYS = {move = "WASD", normal = "J", light = "J", medium = "J", unique = "K", heavy = "K", parry = "K", block = "K", dodge = "Space", special_1 = "Q", special_2 = "E", special_3 = "F", super = "R", use = "X", interact = "X", map = "M", character = "C"}
+local KEYS = {move = "WASD", normal = "J (left mouse)", light = "J (left mouse)", medium = "J (left mouse)", unique = "K (right mouse)", heavy = "K (right mouse)", parry = "K (right mouse)", block = "K (right mouse)", dodge = "Space", special_1 = "Q", special_2 = "E", special_3 = "F", super = "R", use = "X", interact = "X", map = "M", character = "C"}
 local GOAL = {REACH = 0, HIT = 1, PARRY = 2, EVADE = 4, START = 5, STATUS = 6, KO = 7, NO_DODGE = 8, DODGE_FULL = 9, READY = 10, HURT = 11, INTERRUPT = 12, MANA = 13}
 local DIR = {E = {1, 0}, SE = {1, 1}, S = {0, 1}, SW = {-1, 1}, W = {-1, 0}, NW = {-1, -1}, N = {0, -1}, NE = {1, -1}}
 local BUTTON = {normal = "combo", light = "combo", medium = "combo", unique = "unique", heavy = "unique", parry = "unique", dodge = "dodge", dash = "dodge", sp1 = "special1", sp2 = "special2", sp3 = "special3", super = "super",
@@ -29,7 +29,14 @@ local done = {}                         -- player -> {[lesson id] = true}
 local lessons = {}
 for i, r in COURSE.lessons do lessons[i] = DB.ref(r) end
 local function id_of(i) return string.match(COURSE.lessons[i], "[^/]+$") end
-local function words(t) return (string.gsub(t or "", "{([%w_]+)}", function(k) return KEYS[k] or k end)) end
+-- What the lessons say about a gamepad, said for mouse and keys.
+local SWAPS = {{" (the left trigger on a pad)", ""}, {"point the stick", "point with the mouse"}, {"You wear Archmage robes, so you have a Barrier (the blue bar). Stand in front of the dummy and let its attack land: watch the Barrier take the hit instead of your Health. Take a hit.", "Stand by the dummy and take a hit: the Barrier, the thin bar under your Health, takes it."},
+    {"3 times in a row as", "3 times quickly, one right after the other, as"}, {", until its bar is full.", ", and watch its poise bar fill."}}
+local function words(t)
+    t = string.gsub(t or "", "{([%w_]+)}", function(k) return KEYS[k] or k end)
+    for _, s in SWAPS do t = table.concat(string.split(t, s[1]), s[2]) end
+    return t
+end
 local function lesson_done(p, i) return done[p] ~= nil and done[p][id_of(i)] == true end
 local function at(r, pos) return {x = r.hall.x + (pos.x or 0) / 40, y = 0, z = r.hall.z + (pos.y or 0) / 40} end
 local function step(r) return r.lesson.steps[r.step] end
@@ -106,7 +113,7 @@ local function stand(r)
     if r.foe then K.remove(r.foe) r.foe = nil end
     if l.opponent then
         local res = DB.ref(l.opponent)
-        local o = K.spec(res, {team = "wild", place = r.place, rank = l.opponent_rank})
+        local o = K.spec(res, {team = "wild", place = r.place, rank = l.opponent_rank, base_health = res.ai and res.max_health * 6 or nil})     -- the last test's Brigand fell to two hits
         r.foe = K.spawn(o, at(r, l.opponent_pos), l.opponent_facing * math.pi / 4, {kind = "dummy", race = "human", unit = res.ai and "champion" or "dummy", ai = res.ai and string.sub(res.ai, 2) or nil})
         if not res.ai then r.foe.tireless, r.foe.free_skills = true, true end
         r.foe_ai = res.ai ~= nil

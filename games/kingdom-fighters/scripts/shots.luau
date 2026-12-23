@@ -465,7 +465,7 @@ return function(F)
             local count = #list
             for i = 1, count do
                 local s = list[i]
-                if s.left > 0 and s.owner.gone then F.end_shot(s, "gone") end
+                if s.left > 0 and (s.owner.gone or s.owner.place ~= place) then F.end_shot(s, "gone") end      -- what circles its owner does not follow it home
                 if s.left > 0 then
                     local p = s.p
                     s.age += n

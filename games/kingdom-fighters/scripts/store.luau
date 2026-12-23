@@ -1,14 +1,15 @@
 -- world: none
 -- Saves whole tables in the player's saved values (300 letters each), and the Kingdom's in every member's.
 local Store = {}
-local PIECE, EVERY = 290, 5
-local waiting, shared, due = {}, {}, 0
+local PIECE, EVERY = 290, 3
+local waiting, shared, due, packers = {}, {}, 0, {}
 
 local function enc(v, out)
     local t = type(v)
     if t == "number" then table.insert(out, (v == math.floor(v) and math.abs(v) < 1e15) and string.format("%d;", v) or string.format("%.6g;", v))
     elseif t == "boolean" then table.insert(out, v and "T" or "F")
-    elseif t == "string" then table.insert(out, "s" .. #v .. ":" .. v)
+    elseif t == "string" then if string.find(v, "[\128-\255]") then v = string.gsub(v, ".", function(c) return string.format("%02x", string.byte(c)) end) table.insert(out, "x" .. #v .. ":" .. v) -- a piece may end inside a letter
+        else table.insert(out, "s" .. #v .. ":" .. v) end
     elseif t == "table" then
         table.insert(out, "{")
         for k, x in v do
@@ -20,10 +21,12 @@ end
 local function dec(s, i)
     local c = string.sub(s, i, i)
     if c == "T" then return true, i + 1 elseif c == "F" then return false, i + 1 end
-    if c == "s" then
+    if c == "s" or c == "x" then
         local colon = string.find(s, ":", i, true)
         local n = tonumber(string.sub(s, i + 1, colon - 1))
-        return string.sub(s, colon + 1, colon + n), colon + n + 1
+        local text = string.sub(s, colon + 1, colon + n)
+        if c == "x" then text = string.gsub(text, "%x%x", function(h) return string.char(tonumber(h, 16)) end) end
+        return text, colon + n + 1
     elseif c == "{" then
         local t = {}
         i += 1
@@ -44,8 +47,9 @@ function Store.encode(t) local out = {} enc(t, out) return table.concat(out) end
 function Store.decode(s) return (dec(s, 1)) end
 
 -- Two copies in turn, so a save that is cut off never costs the last good one.
-local function write(p, key, t)
-    local s = Store.encode(t)
+local function write(p, key, t, packed)
+    local s = packed and packed[t] or Store.encode(t)
+    if packed then packed[t] = s end    -- the Kingdom is the same text for every member
     local side = game.data(p, key .. ".side") == "a" and "b" or "a"
     local n = math.ceil(#s / PIECE)
     for i = 1, n do game.set_data(p, key .. "." .. side .. i, string.sub(s, (i - 1) * PIECE + 1, i * PIECE)) end
@@ -77,8 +81,15 @@ function Store.save(p, key, t)
     waiting[p] = waiting[p] or {}
     waiting[p][key] = t
 end
-function Store.flush(p)
-    for key, t in waiting[p] or {} do write(p, key, t) end
+-- fn(p) hands over (Store.save) what a part has changed; asked right before everything is written, so that one moment is saved, not two:
+-- a piece that went to the Bank is never in both places.
+function Store.packer(fn) table.insert(packers, fn) end
+function Store.flush(p, packed)
+    for _, fn in packers do
+        local ok, err = pcall(fn, p)
+        if not ok then game.log("saving: " .. tostring(err)) end
+    end
+    for key, t in waiting[p] or {} do write(p, key, t, packed) end
     waiting[p] = nil
 end
 
@@ -92,7 +103,8 @@ function Store.save_shared(key, t)
     shared[key] = s
     s.t = t
     s.n += 1
-    for _, p in game.players() do Store.save(p, "kingdom." .. key, {n = s.n, t = t}) end
+    local both = {n = s.n, t = t}
+    for _, p in game.players() do Store.save(p, "kingdom." .. key, both) end
 end
 -- A member who comes in may carry a newer Kingdom than the server remembers.
 function Store.join(p, keys)
@@ -108,8 +120,8 @@ function Store.tick(dt)
     due += dt
     if due < EVERY then return end
     due = 0
-    for p in waiting do
-        if game.entity(p) then Store.flush(p) else waiting[p] = nil end
-    end
+    local packed = {}
+    for _, p in game.players() do Store.flush(p, packed) end
+    for p in waiting do if not game.entity(p) then waiting[p] = nil end end
 end
 return Store

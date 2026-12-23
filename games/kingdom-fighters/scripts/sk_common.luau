@@ -29,6 +29,7 @@ function F.cast_heal(f, a, percent, who)
             for _, t in K.allies(f, at.pos, C.heal_chain_range_px, false) do if not linked[t] then best = t break end end
             if not best then break end
             linked[best] = true
+            F.emit("arc", at.pos, best.pos, a)
             mended(f, best, n, a, percent, reached)
             at = best
         end

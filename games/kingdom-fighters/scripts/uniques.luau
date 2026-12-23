@@ -766,9 +766,10 @@ K.on("shot", function(s)
 end)
 function M.threat(f) return 1 + line(f, "threat") / 10000 end
 local function heals(a, depth)
-    if a.heal > 0 or a.ally_heal_percent > 0 or a.projectile and a.projectile.heal_pulse > 0 then return true end
+    local shot = F.ref(a.projectile)
+    if a.heal > 0 or a.ally_heal_percent > 0 or shot and shot.heal_pulse > 0 then return true end
     if depth >= 3 then return false end
-    for _, k in {"part2", "trail_action", "after_zone", "next_action"} do if a[k] and heals(a[k], depth + 1) then return true end end
+    for _, k in {"part2", "trail_action", "after_zone", "next_action"} do local o = F.ref(a[k]) if o and heals(o, depth + 1) then return true end end
     return false
 end
 K.on("cost", function(f, a) return heals(a, 0) and K.rule(f, "heal_mana_discount") or 0 end)

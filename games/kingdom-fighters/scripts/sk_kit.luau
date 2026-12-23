@@ -233,7 +233,7 @@ function K.slide(f, t, to, ticks)
     if d then K.push(f, t, d, K.px(t.pos, to), ticks or 10) end
 end
 function K.go(f, pos, look)
-    if F.warp then F.warp(f, pos) else game.teleport(f.id, pos) f.pos = pos end
+    F.warp(f, pos)
     if look and F.face then F.face(f, look) end
 end
 -- Beside a fighter, on the side you come from.

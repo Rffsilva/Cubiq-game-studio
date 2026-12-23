@@ -471,9 +471,11 @@ local function way(f, p)
     local key = floor(p.x / 3) .. ":" .. floor(p.z / 3) .. ":" .. floor(f.pos.x / 6) .. ":" .. floor(f.pos.z / 6)
     local w = ways[key]
     if w and w.till > tick_no then return w end
-    if searches >= 1 then return nil end
-    searches += 1
-    local r = game.path({x = f.pos.x, y = f.pos.y or 0, z = f.pos.z}, {x = p.x, y = p.y or 0, z = p.z}, {jump = false, max_nodes = 4000})
+    if searches > tick_no then return nil end
+    -- Ground nobody has searched yet costs up to 0.1 ms a square: short searches (what lies further is found on the way), and a rest after a dear one.
+    local at, d = game.clock(), sqrt((p.x - f.pos.x) ^ 2 + (p.z - f.pos.z) ^ 2)
+    local r = game.path({x = f.pos.x, y = f.pos.y or 0, z = f.pos.z}, {x = p.x, y = p.y or 0, z = p.z}, {jump = false, max_nodes = math.clamp(floor(d * 60), 300, 1200)})
+    searches = tick_no + 1 + math.min(30, floor((game.clock() - at) * 0.75))
     w = {till = tick_no + 45, points = r and r.points}
     ways[key] = w
     return w
@@ -516,7 +518,6 @@ end
 function AI.tick()
     local began = game.clock()
     tick_no += 1
-    searches = 0
     for _, n in busy do table.clear(n) end
     for _, b in list do
         local f, t = b.f, b.target

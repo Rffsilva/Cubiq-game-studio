@@ -38,6 +38,7 @@ local function call(name, fn, ...)
     return nil
 end
 local SLOTS, EDITS, NEAR, SEE, REACH = 8, 56, 12, 6, 3.6    -- edits a tick; tiles round a room at which its monsters appear; tiles seen; metres from the gate
+local USUAL_FAR, BOSS_FAR = 13, 15.5    -- the camera's metres: a boss is up to four metres tall
 local HOME_HOUR = 15.5    -- the world's own (lighting.toml)
 local COLORS = {"#5A9BE8", "#6FBF5A", "#A66CFF", "#4FD0D0"}
 local runs, of = {}, {}
@@ -144,7 +145,8 @@ end
 -- ---- making a floor ----------------------------------------------------------------------------------------------------------------
 local function clear_things(run)
     for _, id in run.things or {} do if game.entity(id) then game.remove(id) end end
-    run.things, run.spikes, run.crates, run.bars = {}, {}, {}, nil
+    for _, id in run.lit or {} do game.unmark(id) end
+    run.things, run.spikes, run.crates, run.bars, run.lit, run.stood = {}, {}, {}, nil, {}, {}
     call("foes", "clear", run.place)
     call("loot", "clear", run.place)
     if F.clear then F.clear(run.place) end
@@ -160,18 +162,54 @@ local function light(run, p)
     l.time = nil
     game.set_time_of_day(th.light.time, nil, p)
     game.set_lighting(l, p)
+    call("camera", "far", p, USUAL_FAR)
+    game.set_movement({walk = 5.2, run = 5.2, jump = 0, step = 0.65}, p)    -- over bones and candles
+    if run.lamps[p] then game.unmark(run.lamps[p]) end
     run.lamps[p] = game.light(p, 9, {color = th.lamp, strength = 1.2, height = 2.6})
 end
 local function unlight(run, p)
     if run.lamps[p] then game.unmark(run.lamps[p]) run.lamps[p] = nil end
     if game.entity(p) then
+        call("camera", "far", p, USUAL_FAR)
+        game.set_movement(nil, p)
         game.set_lighting(nil, p)
         game.set_time_of_day(HOME_HOUR, nil, p)
     end
 end
 local function titles(run)
     if run.depth > 0 then return "The Deep, Depth " .. run.depth, run.data.name end
-    return run.data.name .. ", floor " .. run.floor, run.map.name
+    -- "Crypt II: the Champions' Hall" is the original's own count, which starts below ours: only the hall's name
+    local hall = string.match(run.map.name, ":%s*(.+)$") or run.map.name
+    return run.data.name .. ", floor " .. run.floor, (string.gsub(hall, "^%l", string.upper))
+end
+-- The figures of a floor and of what its boss calls are read while the way is dark.
+local RIGS = require("look_rigs")
+local HIDES = {troll = {"bog", "frost", "mountain"}, dragonkin = {"ember", "frost"}}
+local function figures(run)
+    local Look = opt("look")
+    if not Look or not Look.want then return end
+    local race, asked = run.data.race, {}
+    local function want(name)
+        if name and not asked[name] then
+            asked[name] = true
+            if RIGS[name] then Look.want(name) end
+        end
+    end
+    local function scan(v, deep)
+        if type(v) == "string" then
+            want(string.match(v, "([%w_]+)$"))
+            if string.sub(v, 1, 1) == "@" and deep > 0 then scan(DB.ref(v), deep - 1) end
+        elseif type(v) == "table" and deep > 0 then for _, x in v do scan(x, deep - 1) end end
+    end
+    for _, s in run.map.spawns do
+        want(s.fighter)
+        want(s.unit)
+        if s.archer or s.rank == "grunt" then want(s.unit .. "_bow") end
+        if s.rank == "boss" then scan(DB.by_id("units", s.unit), 3) end
+    end
+    local names = {}
+    for name in asked do if RIGS[name] then table.insert(names, name) end end
+    for _, name in names do for _, hide in HIDES[race] or {} do want(name .. "_" .. hide) end end
 end
 -- Opts of one floor -> the run's fields; the map is made at once, its stones over the next ticks.
 local function begin(run, o)
@@ -195,9 +233,11 @@ local function begin(run, o)
     run.asked = {}
     for i, r in run.map.rooms do run.rooms[i] = {data = r, monsters = {}, inner = Gen.grow(r.rect, -1), near = Gen.grow(r.rect, NEAR)} end
     run.maker = coroutine.create(Build.plan)
+    figures(run)
     -- Nobody sees the place before it stands; they wait where it will be.
     each(run, function(p)
         game.after(0, function() if of[p] == run and run.state == "build" then game.ui_set(p, "fade", 1) end end)
+        call("ui", "close", p)    -- a friend may still be reading how the last floor ended
         call("player", "lock", p, true)
     end)
 end
@@ -205,10 +245,27 @@ local function gate_place(run)
     local g = run.plan.gate
     return {x = run.corner.x + g.x / 16, y = 0, z = run.corner.z + g.z / 16}
 end
+-- A player's fighter onto the floor of a run.
+local function seat(run, p, at)
+    local f = fighter(p)
+    if f then
+        if f.dead then call("player", "rise", p, nil, nil) end
+        F.enter(f, run.place, at)
+        F.renew(f)
+        f.tombstone = true
+    else game.move(p, at) end
+    light(run, p)
+    call("player", "lock", p, false)
+    call("sound", "place", p, run.theme)
+    local title, sub = titles(run)
+    call("hud", "set", p, "place", run.depth > 0 and title or title .. ": " .. sub)
+    call("hud", "set", p, "goal", "Reach the exit gate.")
+end
 local function open_floor(run)
     local map, plan = run.map, run.plan
     run.state = "play"
-    F.arena(run.place, {blocked = blocked_by(run), ground = function() return 0 end})
+    run.blocked = blocked_by(run)
+    F.arena(run.place, {blocked = run.blocked, ground = function() return 0 end})
     -- spikes: one entity a tile, below the floor until they rise
     for _, f in map.features do
         if f.kind == "spikes" then
@@ -230,19 +287,7 @@ local function open_floor(run)
     local i = 0
     each(run, function(p)
         i += 1
-        local f = fighter(p)
-        local at = spot(run, map.start_tiles[(i - 1) % 4 + 1])
-        if f then
-            if f.dead then call("player", "rise", p, nil, nil) end
-            F.enter(f, run.place, at)
-            F.renew(f)
-            f.tombstone = true
-        else game.move(p, at) end
-        light(run, p)
-        call("player", "lock", p, false)
-        call("sound", "place", p, run.theme)
-        call("hud", "set", p, "place", run.depth > 0 and title or title .. ": " .. sub)
-        call("hud", "set", p, "goal", "Reach the exit gate.")
+        seat(run, p, spot(run, map.start_tiles[(i - 1) % 4 + 1]))
         game.after(0.25, function() if of[p] == run then game.ui_set(p, "fade", nil) end end)
     end)
     note(run, title, sub, nil, 3.5)
@@ -266,11 +311,11 @@ local function work(run)
         return true
     elseif run.at then
         run.at = Build.place(run.plan.ops, run.at, EDITS, run.corner)
-        if not run.at then run.wait = 6 end    -- a moment for the players' machines to draw it
+        if not run.at then run.wait = 0 end    -- a moment for the players' machines to draw it, and for the figures
         return true
     elseif run.wait then
-        run.wait -= 1
-        if run.wait <= 0 then run.wait = nil open_floor(run) end
+        run.wait += 1
+        if run.wait >= 6 and not call("look", "wanted") or run.wait >= 75 then run.wait = nil open_floor(run) end
     end
     return false
 end
@@ -323,9 +368,10 @@ local function wake(run, state)
                 local name, epithet, intro = name_card(s.fighter, run.data.race)
                 if name then note(run, name, epithet .. (intro ~= "" and ": \"" .. intro .. "\"" or ""), "#FF9A6A", 4) end
             elseif s.rank == "boss" and f then
-                note(run, f.name, run.map.name, "#FF6A5A", 3.5)
+                note(run, f.name, select(2, titles(run)), "#FF6A5A", 3.5)
                 cue(run, "boss_warn")
                 each(run, function(p)
+                    call("camera", "far", p, BOSS_FAR)
                     call("hud", "boss", p, f)
                     call("sound", "music", p, call("sound", "boss_track", s.unit) or "boss")
                 end)
@@ -524,7 +570,8 @@ local function on_fall(p, f)
     if up then
         cue(run, "tombstone", f.pos)
         each(run, function(m) call("ui", "toast", m, m == p and "You are down. A friend's hits break your tombstone." or (f.name or "A friend") .. " is down: hit the tombstone to raise them.", "bad") end)
-    elseif run.state == "play" then lose(run) end
+    elseif run.state == "play" then lose(run)
+    else game.after(2, function() if of[p] == run and run.state == "won" then each(run, function(m) call("player", "rise", m) end) end end) end    -- won: nobody has to stay down
     return true
 end
 
@@ -562,6 +609,7 @@ local function win(run)
         call("hud", "set", p, "goal", "Leave through the exit gate with your loot.")
         call("ui", "guide", p, run.gate_at, "The exit gate")
         call("hud", "boss", p, nil)
+        call("camera", "far", p, USUAL_FAR)
         call("sound", "music", p, run.theme)
     end)
 end
@@ -580,7 +628,7 @@ local function pay(run, p)
     local loot = opt("loot")
     if not loot or not loot.finish_dungeon then return {}, {xp = 0, levels = 0} end
     local ok, drops, info = pcall(loot.finish_dungeon, p, {theme = run.theme, floor = run.floor, level = run.level, monster_level = run.monster_level, boss = boss, fighters = fighters, seed = run.seed, seat = table.find(run.seats, p) or 1,
-        deep = run.depth > 0 and run.depth or nil, in_time = run.in_time, ticks = run.clear_ticks, week = run.weekly and this_week() or nil, clean = not run.hurt_by_trap and not run.fell})
+        deep = run.depth > 0 and run.depth or nil, in_time = run.in_time, ticks = run.clear_ticks, week = run.weekly and this_week() or nil, clean = not run.hurt_by_trap and not run.fell, party = run.party})
     if not ok then game.log("dungeon pay: " .. tostring(drops)) return {}, {xp = 0, levels = 0} end
     if run.depth > 0 then call("quests", "bump", p, "deep", run.depth) end
     return drops, info
@@ -687,10 +735,72 @@ local function draw_map(run, p)
     call("hud", "set", p, "map", {w = 14, h = 9, cells = cells, label = m.sub})
 end
 
+-- ---- fire light and firm ground -----------------------------------------------------------------------------------------------------------------
+-- A picture shows sixteen lights, the fight has up to eight: the fires nearest to somebody get the others.
+local FIRES, FIRE_NEAR = 6, 15
+local function firelight(run)
+    local list = {}
+    for i, q in run.plan.fires do
+        local x, z, near = run.corner.x + q.x, run.corner.z + q.z, FIRE_NEAR
+        -- a burning one is kept a little longer: no flicker between two that are as far
+        if run.lit[i] then near += 2 end
+        each(run, function(p)
+            local f = fighter(p)
+            if f then near = min(near, math.sqrt((f.pos.x - x) ^ 2 + (f.pos.z - z) ^ 2) - (run.lit[i] and 1.5 or 0)) end
+        end)
+        if near < FIRE_NEAR then table.insert(list, {i = i, near = near}) end
+    end
+    table.sort(list, function(a, b) return a.near < b.near end)
+    local keep = {}
+    for k = 1, min(#list, FIRES) do keep[list[k].i] = true end
+    for i, id in run.lit do if not keep[i] then game.unmark(id) run.lit[i] = nil end end
+    for i in keep do
+        if not run.lit[i] then
+            local q = run.plan.fires[i]
+            run.lit[i] = game.light({x = run.corner.x + q.x, y = q.y, z = run.corner.z + q.z}, 7, {color = run.look.glow, strength = 1.5, flicker = 0.25})
+        end
+    end
+end
+-- Whoever is thrown or steps over a low wall stands in the room again; so does who leapt into a brazier and cannot move.
+local STUCK = 12
+local function firm(run)
+    local map = run.map
+    each(run, function(p)
+        local f = fighter(p)
+        if not f then return end
+        local x, z = f.pos.x, f.pos.z
+        local lx, lz = (x - run.corner.x) / T, (z - run.corner.z) / T
+        local function on(a, b)
+            local tx, ty = floor(a), floor(b)
+            return tx >= 0 and ty >= 0 and tx < W and map.floor[ty * W + tx + 1] == 1
+        end
+        local good = run.stood[p]
+        if not good then
+            good = {x = x, y = 0, z = z, was = {x = x, z = z}, held = 0}
+            run.stood[p] = good
+        end
+        if on(lx, lz) then
+            local free = f.pos.y < 0.3 and not run.blocked(x, z, 0.3)
+            if free then good.x, good.z = x, z end
+            local still = not free and f.stick and not f.act and math.abs(x - good.was.x) + math.abs(z - good.was.z) < 0.01
+            good.held = still and good.held + 1 or 0
+            good.was.x, good.was.z = x, z
+            if good.held < STUCK then return end
+            good.held = 0
+            -- pressed against a thing's side is not stuck in it
+            for _, y in {0.8, 1.4} do for dx = -0.25, 0.25, 0.25 do for dz = -0.25, 0.25, 0.25 do
+                if game.voxel({x = x + dx, y = f.pos.y + y, z = z + dz}) then F.warp(f, {x = good.x, y = 0, z = good.z}) return end
+            end end end
+        elseif not (on(lx + 0.3, lz) or on(lx - 0.3, lz) or on(lx, lz + 0.3) or on(lx, lz - 0.3)) then F.warp(f, {x = good.x, y = 0, z = good.z}) end
+    end)
+end
+
 -- ---- every tick --------------------------------------------------------------------------------------------------------------------------------
 local function play(run)
     local beat = game.tick()
     explore(run)
+    firm(run)
+    if beat % 8 == 0 then firelight(run) end
     if run.state == "play" and beat % 2 == 0 then
         for _, state in run.rooms do
             if not state.cleared then
@@ -759,7 +869,24 @@ end
 
 -- ---- coming and going ------------------------------------------------------------------------------------------------------------------------------
 local Place = {}
+-- May a friend of q still come down?
+function Place.open(q)
+    local run = of[q]
+    if not run or run.state ~= "build" and run.state ~= "play" then return "That floor is over. Wait for the next one." end
+    return #run.members < 4 and "" or "Four are down there already."
+end
+-- A latecomer lands beside a friend who stands; the floor stays as strong as it was made.
+local function follow(run, p)
+    table.insert(run.members, p)
+    if not table.find(run.seats, p) then table.insert(run.seats, p) end
+    of[p] = run
+    if run.state == "build" then call("player", "lock", p, true) game.after(0, function() if of[p] == run and run.state == "build" then game.ui_set(p, "fade", 1) end end) return true end
+    local at = spot(run, run.map.start_tiles[1])
+    each(run, function(m) local f = m ~= p and fighter(m) if f and not f.dead then at = {x = f.pos.x, y = 0, z = f.pos.z} end end)
+    seat(run, p, at)
+end
 function Place.enter(party, o)
+    if o.follow then return follow(of[o.follow], party.leader) end
     o = plain(o)
     local slot
     for s = 1, SLOTS do if not runs[s] then slot = s break end end
@@ -775,6 +902,7 @@ function Place.enter(party, o)
     runs[slot] = run
     for _, p in run.members do of[p] = run end
     begin(run, o)
+    return true
 end
 function Place.leave(p, why)
     local run = of[p]
@@ -801,11 +929,11 @@ function Place.leave(p, why)
         return
     end
     -- the last one standing left the fallen behind
-    if run.state == "play" then
-        local up = false
-        each(run, function(m) local t = fighter(m) if t and not t.dead then up = true end end)
-        if not up then lose(run) end
-    end
+    local up = false
+    each(run, function(m) local t = fighter(m) if t and not t.dead then up = true end end)
+    if up then return end
+    if run.state == "play" then lose(run)
+    elseif run.state == "won" then each(run, function(m) call("player", "rise", m) end) end    -- nobody is left to raise them, and the loot waits
 end
 function Dungeon.start()
     Go.register("dungeon", Place)

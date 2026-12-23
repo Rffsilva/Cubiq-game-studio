@@ -48,7 +48,7 @@ def num(s, v):
     try: return float(s)
     except ValueError: x = v.get(s); return float(x) if isinstance(x, (int, float)) else None
 def picture(name, v, out=None, size=(1920, 1080), back=(70, 84, 62)):
-    lay = tomllib.load(open(f'{UI}{name}.toml', 'rb')); W, H = size; k = H/1080; im = Image.new('RGB', size, back); bad = []; clicks = []
+    lay = tomllib.load(open(f'{UI}{name}.toml', 'rb')); W, H = size; k = H/1080; im = back.convert('RGB').resize(size) if isinstance(back, Image.Image) else Image.new('RGB', size, back); bad = []; clicks = []
     def rect(r, c, rad=0):
         if not c or c[3] == 0: return
         o = Image.new('RGBA', (max(1, round(r[2])), max(1, round(r[3]))), (0, 0, 0, 0)); ImageDraw.Draw(o).rounded_rectangle([0, 0, o.width-1, o.height-1], rad, fill=c); im.paste(o, (round(r[0]), round(r[1])), o)
@@ -72,7 +72,7 @@ def picture(name, v, out=None, size=(1920, 1080), back=(70, 84, 62)):
             if q:
                 p = pic(q, px)
                 if p is None:
-                    if not q.startswith(('w_', 'hero')): bad.append(f"{e['id']}: no picture {q}")
+                    if not q.startswith(('w_', 'hero', 'ld_map')): bad.append(f"{e['id']}: no picture {q}")
                 else:
                     if it.get('dim'): p = p.copy(); p.putalpha(p.getchannel('A').point(lambda a: a*80//255))
                     im.paste(p, (round(r[0]+(w-px)/2), round(r[1]+(h-px)/2)), p)

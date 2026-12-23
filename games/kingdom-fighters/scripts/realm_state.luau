@@ -39,7 +39,7 @@ function X.spend(s, who, n, what, at)
 end
 local DEEDS = {boss = true, god = true, deep = true, land = true, siege = true}
 function X.deed(s, who, kind, what, at)
-    what = string.sub(what, 1, K.deed_name_length)
+    what = require("units").head(what, K.deed_name_length)
     if not DEEDS[kind] or what == "" or who == "" then return false end
     local times = 1
     for i = #s.deeds, 1, -1 do
@@ -663,7 +663,7 @@ function X.advice(s, at)
         local name = C.name_of(c.id) .. " " .. level
         if why == "" then
             local secs = X.seconds(s, base)
-            c.line, c.button = name .. (secs == 0 and ", at once." or ", " .. C.time_text(secs) .. "."), "Order"
+            c.line, c.button = "Next, I would " .. (level == 1 and "build the " .. C.name_of(c.id) or "raise the " .. C.name_of(c.id) .. " to level " .. level) .. (secs == 0 and ". It stands at once." or ". It takes " .. C.time_text(secs) .. "."), "Order"
             return c
         elseif not saving and (string.find(why, "Short", 1, true) or why == "The queue is full.") then
             saving = {kind = "save", id = c.id, plot = c.plot, line = name .. ": " .. why, button = ""}

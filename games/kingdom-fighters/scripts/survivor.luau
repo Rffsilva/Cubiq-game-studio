@@ -161,6 +161,12 @@ local function set_act(n)
         K.call("sound", "place", p, th.id)
     end)
 end
+-- An act's soldiers, duelists and boss: this act's at once, the next one's while this one is fought.
+local function figures(n)
+    if not themes[n] then return end
+    local names = Foes.roster and Foes.roster(themes[n].race) or {}
+    K.figures(themes[n].race, run.act_bosses[n], table.unpack(names))
+end
 local function act_boss(n)
     local th = themes[n]
     local last = n == #themes
@@ -196,7 +202,7 @@ local function schedule(from, to)
         local ended = to // len
         act_boss(ended)
         get_up()
-        if ended < #themes then set_act(ended + 1) end
+        if ended < #themes then set_act(ended + 1) figures(ended + 2) end
     end
     if to >= C.packs_from and every(from, to, C.champion_every) then
         pack("champion", C.champion_pack + (run.act - 1) // C.pack_growth_acts)
@@ -327,10 +333,10 @@ local function pay(s, how)
     K.call("quests", "bump", p, "survivors_best_seconds", run.t // 60)
     if how == "won" then K.call("quests", "bump", p, "survivors_won", 1) end
     table.insert(lines, string.format(how == "won" and "You survived all %d acts." or how == "fell" and "You fell in act %d." or "You left the field in act %d.", how == "won" and #themes or run.act))
-    table.insert(lines, string.format("Time %s   Kills %d   Bosses %d   Run level %d", clock_text(), run.kills, run.bosses, run.level))
-    table.insert(lines, string.format("Experience +%d%s   Gold +%d", xp, K.level(p) > before and "   Level up! Visit the Trainer" or "", gold))
-    if not lasted then table.insert(lines, string.format("Survive %d minutes to bring loot home", chest_ticks(perks) // 3600)) end
-    return lines, loot
+    local numbers = {{"Time", clock_text()}, {"Kills", run.kills}, {"Bosses", run.bosses}, {"Run level", run.level}, {"Experience", "+" .. xp}, {"Gold", "+" .. gold}}
+    if K.level(p) > before then table.insert(lines, "Level up! Visit the Trainer.") end
+    if not lasted then table.insert(lines, string.format("Survive %d minutes to bring loot home.", chest_ticks(perks) // 3600)) end
+    return lines, loot, numbers
 end
 function Survivor.finish(how)
     if not run or run.over then return end
@@ -341,10 +347,10 @@ function Survivor.finish(how)
     banner(how == "won" and "Victory" or "You fell", how == "won" and "good" or "bad")
     everyone(function(p, s)
         K.cue(how == "won" and "jingle_victory" or "jingle_defeat", p)
-        local lines, loot = pay(s, how)
+        local lines, loot, numbers = pay(s, how)
         game.after(2, function()
             if not s.here then return end
-            K.result(p, {title = title, won = how == "won", lines = lines, loot = loot, buttons = {{id = "again", text = "Play again"}, {id = "leave", text = "Leave"}}}, function(id)
+            K.result(p, {title = title, won = how == "won", lines = lines, loot = loot, numbers = numbers, buttons = {{id = "again", text = "Play again"}, {id = "leave", text = "Leave"}}}, function(id)
                 if id == "again" and Party.of(p).leader == p then Go.to(p, "survivor", {}) else Go.home(p, "survivor") end
             end)
         end)
@@ -407,15 +413,27 @@ function Survivor.enter(party, opts)
     if fresh then
         K.field(PLACE, Survivor.CENTRE, {x = Survivor.HALF + 1.5, z = Survivor.HALF + 1.5})
         set_act(run.act)
+        figures(run.act)
+        figures(run.act + 1)
     end
+end
+-- May a friend of q still come in?
+function Survivor.open(q)
+    if not run or run.over or not seat_of(q) then return "The run is over." end
+    local n = 0
+    for _, s in run.seats do if s.here then n += 1 end end
+    return n < Survivor.SEATS and "" or "The field is full: four fight there already."
 end
 function Survivor.leave(p, why)
     local s = seat_of(p)
     if s then
         if s.hand then s.hand = nil K.call("ui", "close", p) end
         if not run.over and why ~= "gone" then
-            local lines = pay(s, "left")
-            if lines then for _, l in lines do K.say(p, l) end end
+            local lines, _, numbers = pay(s, "left")
+            if lines then
+                for _, l in lines do K.say(p, l) end
+                K.say(p, string.format("Experience %s   Gold %s", numbers[5][2], numbers[6][2]))
+            end
         end
         s.here = false
         local left = 0

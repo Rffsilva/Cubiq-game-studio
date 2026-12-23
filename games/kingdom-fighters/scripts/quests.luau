@@ -30,7 +30,9 @@ local dirty = {}
 -- Beaten bosses of the open lands: which unit stands for which camp or god ------------------------------------------------------------------
 local foe_of, camps, gods = {}, {}, {}
 local function lands()
-    for _, path in DB.list("world/regions") do
+    -- DB.list names a whole group (the first part of the path), so the regions are picked out of "world".
+    for _, path in DB.list("world") do
+        if string.sub(path, 1, 14) ~= "world/regions/" then continue end
         local g = DB.get(path)
         for _, camp in g.boss_camps or {} do
             foe_of[(g.unit_prefix or "goblin_") .. camp] = camp
@@ -241,14 +243,14 @@ function Q.bump(p, counter, n, detail)
     if counter == "stop_used" then counter = "visit_" .. tostring(detail) end
     if counter == "visit_book" then
         flags.book_new = nil
-        flags.book_seen = 1
+        flags.book_seen, flags.visit_book = 1, 1
     elseif counter == "floor_cleared" then
         -- The chest reports it as well as the dungeon may: one floor counts once.
         if (floor_at[p] or -60) + 20 > game.time() then return end
         floor_at[p] = game.time()
         if type(detail) == "table" and detail.theme and detail.floor and (detail.deep or 0) == 0 then char.floors[detail.theme] = math.max(char.floors[detail.theme] or 0, detail.floor) end
         S.call("skillbook", "floor", p)
-        if require("party").of(p).size > 1 then flags.party_floors = (flags.party_floors or 0) + 1 end
+        if (type(detail) == "table" and detail.party or require("party").of(p).size) > 1 then flags.party_floors = (flags.party_floors or 0) + 1 end
     elseif counter == "duels_won" then S.call("skillbook", "deed", p, "duel_wins", n)
     elseif counter == "lessons_done" and detail then flags["lesson_" .. detail] = 1
     elseif counter == "survivors_best_seconds" then flags[counter] = math.max(flags[counter] or 0, math.floor(n))

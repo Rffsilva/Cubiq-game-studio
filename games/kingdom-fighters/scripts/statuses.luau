@@ -170,6 +170,7 @@ return function(F)
             left -= n * (1 + f.cooldown_cut / 100) * F.total(f, "cooldown")
             f.cd[slot] = left > 0 and left or nil
         end
+        if f.dead then return end -- the fallen get nothing back
         if f.hp < f.max_hp and f.health_rate > 0 then f.hp = min(f.max_hp, f.hp + f.health_rate * F.total(f, "health_regen") * dt) end
         if f.mana < f.max_mana then f.mana = min(f.max_mana, f.mana + f.mana_rate * (1 + f.cooldown_cut / 100) * F.total(f, "mana_regen") * dt) end
         if f.stamina < f.max_stamina then

@@ -44,6 +44,10 @@ local function friends(p, yard)
     for q, w in last do if q ~= p and w.yard == yard and now - w.at <= 60 then n += 1 end end
     return math.min(n, 3)
 end
+local function rate(hour, what)
+    local minute = math.floor(hour / 60)
+    return "about " .. C.commas(minute > 0 and minute or math.floor(hour)) .. " " .. what .. (minute > 0 and " a minute" or " an hour")
+end
 -- One line: what this yard pays now.
 function Trades.plate(p, yard)
     local s, trade = R.state(), trade_of(yard)
@@ -56,13 +60,13 @@ function Trades.plate(p, yard)
     elseif yard == "work_stall" then
         local X = require("realm_state")
         local towns = X.towns(s)
-        pay = "about " .. C.commas(math.floor((T.merchant_base_per_hour + T.merchant_per_town_per_hour * towns) * mult / 60)) .. " gold a minute (" .. towns .. (towns == 1 and " town)" or " towns)")
+        pay = rate((T.merchant_base_per_hour + T.merchant_per_town_per_hour * towns) * mult, "gold") .. " (" .. towns .. (towns == 1 and " town)" or " towns)")
     elseif yard == "work_bench" then pay = "siege kit " .. s.bench_fill * 100 // C.kit_full .. "% (" .. s.siege_kits .. "/" .. T.siege_kit_cap .. " kits)"
     elseif yard == "work_forge" then pay = "tempered steel " .. s.forge_fill * 100 // C.steel_full .. "% (" .. s.tempered .. "/" .. T.tempered_cap .. " bars)"
     elseif yard == "work_build" then pay = #s.queue == 0 and "no order is being built" or "takes time off the order"
     else
         local good = C.good_of(yard)
-        pay = "about " .. C.commas(math.floor(C.field_cart(good, require("realm_state").yard_level(s, yard)) * mult / T.field_minutes)) .. " " .. good .. " a minute"
+        pay = rate(C.field_cart(good, require("realm_state").yard_level(s, yard)) * mult * 60 / T.field_minutes, good)
     end
     return C.title(trade) .. " " .. lv .. "  -  " .. pay
 end
@@ -90,7 +94,7 @@ local function told(p, yard, out)
     if XP[p] then XP[p][trade] = xp_of(p, trade) + out.xp end
     if out.goods > 0 then table.insert(bits, "+" .. C.commas(out.goods) .. " " .. out.good) end
     if out.gold > 0 then table.insert(bits, "+" .. C.commas(out.gold) .. " gold") end
-    if out.seconds > 0 then table.insert(bits, "-" .. C.time_text(out.seconds) .. " off the order") end
+    if out.seconds > 0 then table.insert(bits, "-" .. (out.seconds < 60 and math.floor(out.seconds) .. " s" or C.time_text(out.seconds)) .. " off the order") end
     if out.kits > 0 then table.insert(bits, "+" .. out.kits .. (out.kits == 1 and " siege kit" or " siege kits")) end
     if out.steel > 0 then table.insert(bits, "+" .. out.steel .. " tempered steel") end
     if out.feasts > 0 then table.insert(bits, "a feast is set") end
@@ -110,7 +114,8 @@ local function flush(p, w)
     local others = friends(p, w.yard)
     local out = require("realm_state").work(R.state(), R.member(p), R.who(p), w.yard, n, clean, Trades.level(p, trade_of(w.yard)), others, R.now())
     bump(p, "work_strokes", n)
-    if others > 0 then bump(p, "party_work") end
+    -- The friends' quest asks for a friend in the courtyard, at whatever they do; `others` (the pay) counts hands at this yard.
+    for _, q in game.players() do if q ~= p and call("go", "place", q) == "castle" then bump(p, "party_work") break end end
     told(p, w.yard, out)
 end
 local function ring_off(w) if w.ring then game.unmark(w.ring) w.ring = nil end end

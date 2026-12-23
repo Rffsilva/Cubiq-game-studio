@@ -20,7 +20,7 @@ UI.menu("helper", {screen = "rows", title = "The Helper", view = function(p)
     end
     for _, c in order do
         local lesson = c.first or c.start
-        table.insert(rows, {icon = c.done >= c.all and "i_m_brazier_lit" or "i_m_tutorial", title = c.name, sub = UI.cut(table.concat(c.titles, ", "), 88), bar = {c.done, c.all, C.gold}, note = c.done .. " / " .. c.all, buttons = {{text = "Play", fn = function() UI.close(p) Go.to(p, "tutorial", {lesson = lesson, alone = true}) end}}})
+        table.insert(rows, {icon = c.done >= c.all and "i_m_brazier_lit" or "i_m_tutorial", title = c.name, sub = UI.cut(table.concat(c.titles, ", "), 88), bar = {c.done, c.all, C.gold}, note = c.done .. " / " .. c.all, buttons = {{text = "Play", fn = function() UI.close(p) Go.to(p, "tutorial", {alone = true, lesson = lesson, alone = true}) end}}})
     end
     if #order > 0 and UI.has("tutorial") then table.insert(rows, {icon = "i_m_info", title = "All lessons", sub = "Pick one by its name.", buttons = {{text = "Open", fn = function() UI.open(p, "tutorial") end}}}) end
     local Q = opt("quests")
@@ -55,9 +55,9 @@ UI.menu("bounties", {screen = "rows", title = "Bounties", live = 1, view = funct
     local d = L and L.bounties(p)
     if not d then return {empty = "The board is empty."} end
     for i, j in d.jobs do
-        table.insert(rows, {icon = j.claimed and "i_m_brazier_lit" or "i_l_gold_coin", title = j.text, sub = "Pays " .. UI.num(j.gold) .. " gold", dim = j.claimed, on = j.ready, note = j.claimed and "✔" or nil, buttons = j.ready and {{text = "Take", fn = function() L.claim(p, i) UI.cue(p, "coins") end}} or nil})
+        table.insert(rows, {icon = j.claimed and "i_m_brazier_lit" or "i_l_gold_coin", title = j.text, sub = "Pays " .. UI.num(j.gold) .. " gold", dim = j.claimed, on = j.ready, note = j.claimed and "√" or nil, buttons = j.ready and {{text = "Take", fn = function() L.claim(p, i) UI.cue(p, "coins") end}} or nil})
     end
-    return {title = d.title, rows = rows, heading = "Jobs of this outing. They pay as soon as they are done."}
+    return {title = d.title, rows = rows, heading = "Jobs of this outing. When one is done, come back here for its pay."}
 end})
 
 -- ---- the Timeline Manager: beaten field bosses stand again

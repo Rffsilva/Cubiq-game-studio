@@ -11,4 +11,10 @@ function U.lerp(a, b, t) return a + (b - a) * t end
 function U.clamp(v, lo, hi) return v < lo and lo or v > hi and hi or v end
 -- Whole numbers the way the original divides them: towards zero.
 function U.div(a, b) local q = a / b return q < 0 and math.ceil(q) or math.floor(q) end
+-- The first n bytes of a text, never half a letter.
+function U.head(text, n)
+    text = string.sub(text, 1, n)
+    while #text > 0 and not utf8.len(text) do text = string.sub(text, 1, -2) end
+    return text
+end
 return U

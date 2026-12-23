@@ -112,3 +112,8 @@ An empty list or missing resource in the original is `nil`: write `for _, v in x
 - Rigs are read lazily by `rig_reader.luau`, one a tick; `Look.rig` answers at once and the figure is dressed when its rig is read. `Look.want("rig", ...)` asks for rigs before a place opens. `look_rigs.luau` (made by `lib/slim.py`, the last step of `build.py`) lists rigs and clips: run slim.py after baking a rig.
 - A script that overruns 50 ms three times in ten seconds is stopped, and everything runs from `main`: spread work, check `game.time_left()`.
 - `game.clock()` counts milliseconds, `game.time()` seconds.
+- Out in a land M opens that land's own map (`map_<land>`): screen by `ui/land_maps.py` from `lands/layout.py`, picture `ld_map_<land>_1..9` by `lands/build.py` (`LANDS=none` builds only colours and pictures), filled in `menu_gates.luau` from `Lands.map(p)`.
+- `Cam.wide(p, metres)` steps the camera back before a field boss or a god; 0 brings it back.
+- The first `game.path` over ground nobody has searched costs up to 0.1 ms a square: keep `max_nodes` small.
+- A place whose `enter` answers `true` lifts the dark (`game.ui_set(p, "fade", nil)`) itself when it stands (the dungeon does).
+- What hangs on dungeon walls lies flush in them and lights hang above 1.8 m: anything that sticks out at body height catches whoever walks along the wall.

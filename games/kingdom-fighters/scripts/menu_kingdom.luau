@@ -23,7 +23,7 @@ local function stock(g) return string.format("Food %s · Timber %s · Stone %s",
 local function goods_of(d) local out = {} for _, g in d.goods or {} do out[g.id] = g end return out end
 local function cost_rows(d, cost, seconds)
     local have, rows = goods_of(d), {}
-    if (cost.gold or 0) > 0 then table.insert(rows, {"Gold of the treasury", UI.num(d.gold), UI.num(cost.gold), d.gold >= cost.gold and 1 or -1}) end
+    if (cost.gold or 0) > 0 then table.insert(rows, {"Gold of the treasury", UI.short(d.gold), UI.num(cost.gold), d.gold >= cost.gold and 1 or -1}) end
     for _, g in GOODS do if (cost[g] or 0) > 0 then table.insert(rows, {UI.words(g), UI.num(have[g] and have[g].have), UI.num(cost[g]), (have[g] and have[g].have or 0) >= cost[g] and 1 or -1}) end end
     if seconds then table.insert(rows, {"Time", UI.time(seconds)}) end
     return rows
@@ -107,7 +107,7 @@ UI.menu("buildings", {screen = "worn", title = "The builders' table", live = 1, 
     local card = {icon = "i_c_" .. cur.id, name = cur.name, sub = "Level " .. cur.level .. (cur.max and ", its highest" or ""), text = cur.gives .. (cur.max and "" or "\nAt " .. cur.next .. ": " .. cur.next_gives), rows = not cur.max and cost_rows(d, cur.cost, cur.seconds) or nil, state = cur.problem ~= "" and cur.problem or nil, bad = not cur.max,
         buttons = {{text = cur.max and "Finished" or "Build level " .. cur.next, main = true, off = cur.problem ~= "" and cur.problem or nil, fn = function() done(p, R.order(p, cur.id)) end},
             {text = "Ask the Steward", fn = function() UI.swap(p, "steward") end}}}
-    return tabbed(p, {side = side, side_title = "Building", tiles = tiles, card = card, heading = string.format("%d gold in the treasury · %s", d.gold, stock(goods_of(d))), info = string.format("%d of %d orders wait, %d crew%s at work.\n%s", #d.queue, #d.queue + d.room, d.crews, d.crews == 1 and "" or "s", d.advice and d.advice.line or "")})
+    return tabbed(p, {side = side, side_title = "Building", tiles = tiles, card = card, heading = string.format("%s gold · %s", UI.num(d.gold), stock(goods_of(d))), info = string.format("%d of %d orders wait, %d crew%s to build them.\n%s", #d.queue, #d.queue + d.room, d.crews, d.crews == 1 and "" or "s", d.advice and d.advice.line or "")})
 end})
 UI.menu("steward", {screen = "ask", title = "The Steward", view = function(p)
     local R = realm()
@@ -156,7 +156,7 @@ UI.menu("estate", {screen = "grid", title = "The estate", live = 2, open = funct
             card.buttons[4] = {text = d.market.give .. " for " .. d.market.get, main = true, fn = function() done(p, R.swap(p, GOODS[s.from], GOODS[s.to], 1)) end}
         end
     end
-    return tabbed(p, {tiles = tiles, card = card, heading = string.format("%d gold in the treasury · %s", d.gold, stock(goods_of(d))), info = "Each building stands once. It makes the Kingdom's goods grow faster, or a siege easier."})
+    return tabbed(p, {tiles = tiles, card = card, heading = string.format("%s gold · %s", UI.num(d.gold), stock(goods_of(d))), info = "Each building stands once. It makes the Kingdom's goods grow faster, or a siege easier."})
 end})
 
 -- ---- the Great Tree
@@ -234,7 +234,7 @@ UI.menu("map", {screen = "realm", title = "The map table", live = 2, open = tab(
     local d, tiles, lands, ours = R.page_map(p), {}, {}, {}
     for _, t in d.territories do
         if t.held then ours[t.land] = (ours[t.land] or 0) + 1 end
-        tiles[t.id + 1] = {icon = KIND[t.kind] or "i_m_kingdom", rim = t.raided and C.down or t.held and C.gold or t.can_attack and C.up or nil, bg = t.held and "#4A3A1C" or nil, on = s.sel == t.id, dim = not t.held and not t.can_attack, mark = t.raided and "!" or t.chest > 0 and "★" or nil, mark_color = t.raided and C.down or C.gold,
+        tiles[t.id + 1] = {icon = KIND[t.kind] or "i_m_kingdom", rim = t.raided and C.down or t.held and C.gold or t.can_attack and C.up or nil, bg = t.held and "#4A3A1C" or nil, on = s.sel == t.id, dim = not t.held and not t.can_attack, mark = t.raided and "!" or t.chest > 0 and "◊" or nil, mark_color = t.raided and C.down or C.gold,
             tip = t.name .. "\nThreat " .. t.threat .. (t.held and " · ours" or t.can_attack and " · within reach" or ""), fn = function() s.sel = s.sel ~= t.id and t.id or nil end}
     end
     for i, l in LANDS do lands[i] = {name = LAND_NAME[l] .. (ours[l] and "  " .. ours[l] .. " / 6" or ""), bg = ours[l] and "#33291C" or nil} end
@@ -279,7 +279,7 @@ UI.menu("map", {screen = "realm", title = "The map table", live = 2, open = tab(
             buttons = {{text = "Collect", main = d.waiting > 0, off = d.waiting <= 0 and "Nothing waits yet." or nil, fn = function() done(p, R.collect(p)) end}, {text = "The army", fn = function() UI.open(p, "army") end}, d.raid and {text = "Defend " .. UI.cut(d.raid.name, 14), main = true, fn = function() war(p, {mode = "outpost"}) end} or nil}}
         for i, n in d.news do if i <= 4 then table.insert(card.rows, {UI.cut(n.text, 26), n.ago}) end end
     end
-    return tabbed(p, {title = "The map table", heading = "Gold: ours. Green: within reach. A star: a chest waits.", lands = lands, tiles = tiles, card = card})
+    return tabbed(p, {title = "The map table", heading = "Gold: ours. Green: within reach. A diamond: a chest waits.", lands = lands, tiles = tiles, card = card})
 end})
 
 -- ---- the Marshal
@@ -289,12 +289,12 @@ UI.menu("army", {screen = "rows", title = "The Marshal", live = 2, view = functi
     if not R then return shut() end
     local d, rows = R.page_army(p), {}
     s.threat = math.clamp(s.threat or d.open, 1, math.max(1, d.open))
-    table.insert(rows, {head = true, icon = "i_c_barracks", title = "The army  " .. d.total .. " / " .. d.cap, sub = string.format("%s gold and %s food in the stores · soldiers of level %d", UI.num(d.gold), UI.num(d.food), d.soldier_level), bar = {d.total, d.cap, C.gold}})
+    table.insert(rows, {head = true, icon = "i_c_barracks", title = "The army  " .. d.total .. " / " .. d.cap, sub = string.format("%s gold and %s food in the stores · they fight %s", UI.num(d.gold), UI.num(d.food), d.soldier_level > 0 and d.soldier_level .. (d.soldier_level > 1 and " levels" or " level") .. " above you" or "at your level"), bar = {d.total, d.cap, C.gold}})
     for _, k in d.kinds do
         table.insert(rows, {icon = MAN[k.id] or "i_m_soldier_grunt", title = k.name .. "  " .. k.have, sub = k.gold .. " gold, " .. k.food .. " food each" .. (k.problem ~= "" and " · " .. k.problem or ""),
             buttons = {{text = "Hire 1", fn = function() done(p, R.hire(p, k.id, 1)) end}, {text = "Hire 5", fn = function() done(p, R.hire(p, k.id, 5)) end}}})
     end
-    table.insert(rows, {icon = "i_m_siege_gate", title = "Hold the castle's gate, threat " .. s.threat, sub = d.open < d.max and "Win it to open threat " .. d.open + 1 .. "." or "Every threat is open.", on = true, buttons = {{text = s.threat < d.open and "Harder" or "Easier", fn = function() s.threat = s.threat < d.open and s.threat + 1 or 1 end}, {text = "Fight", fn = function() war(p, {threat = s.threat}) end}}})
+    table.insert(rows, {icon = "i_m_siege_gate", title = "Hold the castle's gate, threat " .. s.threat, sub = d.open < d.max and "Win it to open threat " .. d.open + 1 .. "." or "Every threat is open.", on = true, buttons = {{text = "Fight", fn = function() war(p, {threat = s.threat}) end}, d.open > 1 and {text = s.threat < d.open and "Harder" or "Easiest", fn = function() s.threat = s.threat < d.open and s.threat + 1 or 1 end} or nil}})
     table.insert(rows, {icon = "i_m_take_field", title = "The map table", sub = "March on the lands of the races, or defend your own.", buttons = {{text = "Open", fn = function() UI.open(p, "map") end}}})
     return {rows = rows, heading = string.format("The gate holds %s%%. Archers on the walls: %s. Siege kits: %s.", tostring(d.gate), tostring(d.archers), tostring(d.kits))}
 end})

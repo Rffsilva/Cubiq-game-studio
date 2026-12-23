@@ -29,6 +29,7 @@ K.on("hit", function(h)
         met[t] = true
         percent = percent * (100 - a.chain_falloff) / 100
         K.strike(f, t, a, percent, {from = from})
+        F.emit("arc", from, t.pos, a)
         from = t.pos
     end
 end)

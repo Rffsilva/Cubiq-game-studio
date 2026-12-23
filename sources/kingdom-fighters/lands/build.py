@@ -1,4 +1,4 @@
-"""The six Open World lands and their gods' arenas: python3 ../build.py PROJECT lands. Env LANDS="1 3 a2" builds only some (a = arena)."""
+"""The six Open World lands and their gods' arenas: python3 ../build.py PROJECT lands. Env LANDS="1 3 a2" builds only some (a = arena), LANDS=none none: only colours, motes, chests and the pictures of the maps."""
 import multiprocessing, os, queue, sys, time
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [HERE, os.path.join(HERE, '..', 'lib')]
 import numpy as np
@@ -40,7 +40,19 @@ def motes(m):
     save('fireflies', ['fire', 'green'], 3, [2, 3.5], [.2, .5], [0, .5, 0], 0, [.05, 0]); save('wisps', ['blue', 'white'], 2, [2.5, 4], [.15, .4], [0, .6, 0], 0, [.07, 0]); save('ash', ['bone_b', 'wa_mu1'], 4, [2, 3.5], [.6, 1.2], [1, .1, .2], .15, [.06, .03])
     save('spores', ['green', 'blue'], 4, [3, 4.5], [.15, .4], [0, 1, 0], 0, [.06, 0]); save('embers', ['ember', 'fire'], 5, [1.6, 3], [.5, 1.2], [.3, 1, 0], -.2, [.06, 0]); save('snow', ['white'], 9, [2, 3.5], [.8, 1.6], [.8, -1, .2], .1, [.06, .05], 6)
 def build(m):
-    root = project_of(m); materials(m); motes(m); prefabs(m, root); world(m, root, (os.environ.get('LANDS') or '1 2 3 4 5 6 a1 a2 a3 a4 a5 a6').split())
+    root = project_of(m); materials(m); motes(m); prefabs(m, root); maps(m, root); world(m, root, [w for w in (os.environ.get('LANDS') or '1 2 3 4 5 6 a1 a2 a3 a4 a5 a6').split() if w != 'none'])
+def picture(i, n=264):
+    """A land from above, n x n material ids, north first: its ground with an ink line round what can be walked and the far wild dark. A piece of 88 goes on the screen at 2 pixels a cell."""
+    L = layout.land(i); F = paint.Field(L, 100); M = props.L[L['id']]; ax = (np.arange(n)+.5)*200/n-100; X, Z = np.meshgrid(ax.astype(np.float32), ax.astype(np.float32)); d = F.at(F.d, X, Z); H = F.at(F.H, X, Z)
+    a = paint.ground(L, F, X, Z, np.zeros_like(H), np.minimum(d, 0), np.zeros_like(H)); a = np.where((d < 0) & (F.at(F.road, X, Z) < 2.2), M.mu[1], a); wet = (d > .8) & (H < paint.WL[L['id']]) & paint.F_wet(F, X, Z); a = np.where(d > 0, np.where(d < 7, M.gr[2], mats.char[1]), a); a = np.where(wet, M.liq, a); return np.where((d > 0) & (d < 1.3), mats.black, a).astype(np.uint8)
+def maps(m, root):
+    """The pictures of the lands' maps, nine pieces each, flat and upright, with one cell of the neighbours round each: ui/land_maps.py lays them together."""
+    f = os.path.join(root, 'assets/import/lands_m.npy'); os.makedirs(os.path.dirname(f), exist_ok=True)
+    for i, name in enumerate(layout.IDS):
+        a = np.pad(picture(i), 1, mode='edge')
+        for k in range(9):
+            q = a[k//3*88:k//3*88+90, k % 3*88:k % 3*88+90]; np.save(f, q[::-1].T[:, :, None].copy()); m.call('voxels_import', dict(path='assets/import/lands_m.npy', materials=names(), prefab=f'ld_map_{name}_{k+1}', overwrite=True))
+    os.remove(f)
 def prefabs(m, root):
     P = props; M = mats; d = os.path.join(root, 'assets/import'); os.makedirs(d, exist_ok=True); f = d+'/lands_p.npy'
     def chest(w, open_=False, band=M.iron):

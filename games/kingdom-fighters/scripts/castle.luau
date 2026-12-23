@@ -20,7 +20,7 @@ local function call(name, fn, ...)
     end
     return nil
 end
-local here = {}                                 -- player -> true
+local here, dry = {}, {}                        -- player -> true; player -> where they last stood out of the water
 local shown, queue = {}, {}                     -- slot -> model standing there; slots to change
 
 -- What stands in the slots ------------------------------------------------------------------------------------------------
@@ -117,7 +117,7 @@ function Castle.enter(party, opts)
     end
 end
 function Castle.leave(p)
-    here[p] = nil
+    here[p], dry[p] = nil, nil
     call("trades", "stop", p)
     call("ui", "interact", p, nil)
 end
@@ -148,8 +148,32 @@ function Castle.join(p)
     local UI = mod("ui")
     if not (UI and UI.has and UI.has("title")) then Go.to(p, "castle", {alone = true}) end
 end
+-- The banks of the pond and the moat are steep: who falls in climbs out where they last stood dry.
+local beat = 0
+local function out_of_water()
+    for p in here do
+        local e, m = game.entity(p), game.motion(p)
+        if e and m and Go.place(p) == "castle" then
+            local d = dry[p] or {}
+            dry[p] = d
+            if e.pos.y > -0.2 then
+                d.wet = nil
+                if m.on_ground then d.old, d.new = d.new or e.pos, e.pos end
+            else
+                d.wet = (d.wet or 0) + 1
+                if d.wet >= 3 and d.old then
+                    d.wet = nil
+                    local f, pos = call("player", "fighter", p), {x = d.old.x, y = d.old.y + 0.05, z = d.old.z}
+                    if f then call("fight", "warp", f, pos) else game.move(p, pos) end
+                end
+            end
+        end
+    end
+end
 local slow = 0
 function Castle.tick(dt)
+    beat += 1
+    if beat % 12 == 0 then out_of_water() end
     if next(queue) then build_next() end
     slow += dt
     if slow >= 30 then slow = 0 look_again() end   -- the pond's fish grow old without a change

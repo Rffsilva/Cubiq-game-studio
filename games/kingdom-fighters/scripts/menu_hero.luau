@@ -57,7 +57,7 @@ UI.menu("character", {screen = "person", title = "Character", view = function(p,
     end
     if (s.tab or 1) == 2 and #groups < 4 and #(d.check or {}) > 0 then
         local rows = {}
-        for j, c in d.check do if j <= 9 then table.insert(rows, {UI.cut(c.label, 25), c.ok and "✔" or "look"}) end end
+        for j, c in d.check do if j <= 9 then table.insert(rows, {UI.cut(c.label, 25), c.ok and "√" or "look"}) end end
         table.insert(groups, {title = "Ready to go?", rows = rows})
     end
     local tabs = {"Overview", "More"}
@@ -336,7 +336,7 @@ UI.menu("blacksmith", {screen = "worn", title = "Celestial Blacksmith", open = f
             end
         end
     end
-    return {tabs = d.tabs, side = side, side_title = "Jewels", tiles = tiles, heading = "What you wear (✔) and the Armory", info = tab == "Upgrade" and "A jewel makes a piece stronger. Up to +6 a failure costs little; beyond it can cost the piece." or d.notes[tab], empty = "Nothing to forge.", card = card}
+    return {tabs = d.tabs, side = side, side_title = "Jewels", tiles = tiles, heading = "What you wear (√) and the Armory", info = tab == "Upgrade" and "A jewel makes a piece stronger. Up to +6 a failure costs little; beyond it can cost the piece." or d.notes[tab], empty = "Nothing to forge.", card = card}
 end})
 
 -- ---- Gambler
@@ -373,7 +373,7 @@ UI.menu("quests", {screen = "rows", title = "Quest log", live = 2, view = functi
     if s.tab == 7 and lists[8] then table.move(lists[8].quests, 1, #lists[8].quests, #all + 1, all) end
     for _, x in all do
         table.insert(rows, {icon = x.done and "i_m_brazier_lit" or x.icon and UI.art(x.icon) or "i_m_tutorial", title = x.title or x.name, sub = x.done and "Done" or UI.cut(x.text, 90), dim = x.done or x.open == false, on = x.tracked, bar = not x.done and (x.need or 1) > 1 and {x.have or 0, x.need, C.gold} or nil,
-            note = x.done and "✔" or (x.need or 1) > 1 and (x.have or 0) .. " / " .. x.need or nil, buttons = not x.done and x.open ~= false and {{text = x.tracked and "Stop" or "Track", fn = function() UI.did(p, Q.track(p, not x.tracked and x.id or nil)) end}} or nil,
+            note = x.done and "√" or (x.need or 1) > 1 and (x.have or 0) .. " / " .. x.need or nil, buttons = not x.done and x.open ~= false and {{text = x.tracked and "Stop" or "Track", fn = function() UI.did(p, Q.track(p, not x.tracked and x.id or nil)) end}} or nil,
             fn = function() UI.say(p, (x.hint or x.text or "") .. (x.reward and x.reward ~= "" and "  Pays " .. x.reward .. "." or "")) end})
     end
     return {tabs = tabs, rows = rows, heading = l and l.blurb or "", empty = "Nothing in this list."}

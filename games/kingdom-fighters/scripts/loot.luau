@@ -215,7 +215,7 @@ function Loot.finish_dungeon(p, o)
     info.xp, info.levels = S.xp(p, Rules.chest_xp(level, depth, char.level))
     realm("cart", p, level, depth, deep > 0 and "deep" or "dungeon")
     realm("use_fed", p)
-    S.call("quests", "bump", p, "floor_cleared", 1, {theme = o.theme, floor = o.floor, deep = deep, clean = o.clean})
+    S.call("quests", "bump", p, "floor_cleared", 1, {theme = o.theme, floor = o.floor, deep = deep, clean = o.clean, party = o.party})
     return drops, info
 end
 

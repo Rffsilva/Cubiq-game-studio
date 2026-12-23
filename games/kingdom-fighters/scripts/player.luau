@@ -206,8 +206,20 @@ function Player.control(p, name, down)
     set_aim(m)
     F.press(f, name, name == "dodge" and f.stick or aim_dir(m))
 end
+-- Names over the fighters as soon as there is more than one, in their family's color.
+local function tags()
+    local many = next(men, (next(men))) ~= nil
+    for _, m in men do
+        local f = m.f
+        local name = many and f and not f.gone and f.name or nil
+        local color = name and f.sheet and f.sheet.color or "#ECDFC4"
+        local want = name and name .. color
+        if m.body and m.tag ~= want then m.tag = want game.label(m.body, name, {color = color, size = 17, height = 2.4}) end
+    end
+end
 function Player.tick()
     local Go = opt("go")
+    if game.tick() % 30 == 0 then tags() end
     for p, m in men do
         local f = m.f
         if not f or f.gone then

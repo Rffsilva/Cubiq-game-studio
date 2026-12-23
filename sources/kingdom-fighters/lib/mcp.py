@@ -13,7 +13,7 @@ class Mcp:
                 except OSError: f.close()
             else: time.sleep(1)
         s.err = f'{TMP}/mcp-{os.getpid()}.err'
-        a = [CUBIQ, 'mcp', '--pool-scale', '0.25']+(['--project', project] if project else [])
+        a = [CUBIQ, 'mcp', '--pool-scale', os.environ.get('KF_POOL', '0.25')]+(['--project', project] if project else [])
         s.p = subprocess.Popen(a, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=open(s.err, 'w'), text=True, env=ENV, bufsize=1)
         s.n = 0
         s.rpc('initialize', dict(protocolVersion='2025-06-18', capabilities={}, clientInfo=dict(name='kingdom-fighters', version='1')))

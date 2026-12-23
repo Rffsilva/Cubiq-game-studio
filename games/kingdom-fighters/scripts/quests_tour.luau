@@ -63,7 +63,7 @@ function Tour.page(p)
         if done(p)[s.id] then n += 1 end
         rows[i] = {id = s.id, title = s.title, hint = s.hint, done = done(p)[s.id] == true}
     end
-    return {name = Tour.NAME, text = Tour.TEXT, done = n, total = #STOPS, stops = rows, walking = walks[p] ~= nil}
+    return {name = Tour.NAME, text = Tour.TEXT, done = n, total = #STOPS, stops = rows, walking = walks[p] ~= nil and not walks[p].first}
 end
 
 local function card(p, s, i)
