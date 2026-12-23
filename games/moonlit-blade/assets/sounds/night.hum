@@ -1,0 +1,46 @@
+gain 9
+length 16
+loop
+meant night ambience
+voice wind
+  noise 1 color=pink lp=1100 hp=140
+  amp 1 1 1 1
+  tremolo 0.13 0.5
+  level -12
+voice leaves
+  noise 1 color=white hp=3800 lp=11000
+  amp 1 1 1 1
+  tremolo 0.31 0.7
+  level -25
+voice cr
+  osc sine fixed=4350
+  osc sine fixed=4480 level=0.6
+  amp 0.01 0.02 0.7 0.02
+  tremolo 34 0.9
+  level -31
+at 0 wind x 16
+at 0 leaves x 16
+at 1.20 cr x 0.13 0.6
+at 1.39 cr x 0.13 0.6
+at 1.58 cr x 0.13 0.6
+at 2.60 cr x 0.13 0.8
+at 2.79 cr x 0.13 0.8
+at 2.98 cr x 0.13 0.8
+at 4.40 cr x 0.13 0.6
+at 4.59 cr x 0.13 0.6
+at 4.78 cr x 0.13 0.6
+at 7.10 cr x 0.13 0.8
+at 7.29 cr x 0.13 0.8
+at 7.48 cr x 0.13 0.8
+at 8.40 cr x 0.13 0.5
+at 8.59 cr x 0.13 0.5
+at 8.78 cr x 0.13 0.5
+at 10.90 cr x 0.13 0.8
+at 11.09 cr x 0.13 0.8
+at 11.28 cr x 0.13 0.8
+at 12.40 cr x 0.13 0.7
+at 12.59 cr x 0.13 0.7
+at 12.78 cr x 0.13 0.7
+at 14.20 cr x 0.13 0.5
+at 14.39 cr x 0.13 0.5
+at 14.58 cr x 0.13 0.5

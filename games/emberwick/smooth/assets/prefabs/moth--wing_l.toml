@@ -1,0 +1,24 @@
+format = 1
+model = "cc17689cab15ab4b2faa212c710c031d"
+size = [
+    3,
+    1,
+    4,
+]
+solid = 2
+description = "part of the model moth"
+source = "part of assets/clay/moth.clay"
+created = "2026-12-22T21:55:27Z"
+materials = [[
+    2341,
+    2,
+]]
+
+[fine]
+model = "af5edf6f959bb6ba9f2347440b8e2610"
+size = [
+    12,
+    4,
+    15,
+]
+detail = 4

@@ -1,0 +1,10 @@
+//! wind=3 rise=-3
+body human height=1.75
+hold pole hand_r length=1.08 butt=0.62 angle=80
+pose dip: hips bend=14; spine bend=12; chest bend=4; neck bend=-14; legs swing=40; knees bend=58; feet point=-20; arm_l swing=-34 spread=20; elbow_l bend=50; hand_r at=0.26,1.00,0.32; pole to=0.7,0.7,0.25
+pose go: hips bend=4 twist=-8; spine bend=-2; chest bend=-4; neck bend=-4; leg_r swing=52; knee_r bend=74; foot_r point=20; leg_l swing=-16; knee_l bend=12; foot_l point=42; arm_l swing=70 spread=34; elbow_l bend=52; hand_r at=0.32,1.36,0.36; pole to=0.45,0.85,0.30
+pose hang: hips bend=10 twist=-4; spine bend=4; chest bend=2; neck bend=-8; leg_r swing=62; knee_r bend=88; foot_r point=24; leg_l swing=4; knee_l bend=62; foot_l point=34; arm_l swing=44 spread=62; elbow_l bend=36; hand_r at=0.30,1.40,0.42; pole to=0.4,0.88,0.38
+at 0 dip: hips up=-0.10
+at 0.10 go: hips up=0
+at 0.34 hang: hips up=0
+at 0.60 hang stop: hips up=0; arm_l spread=70; leg_l swing=8; knee_l bend=54

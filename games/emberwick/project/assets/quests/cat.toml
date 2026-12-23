@@ -1,0 +1,14 @@
+title = "A duke is missing"
+description = "Pip's cat Soot likes high places and the smell of bread."
+
+[[steps]]
+id = "find"
+text = "Find Soot, a black cat who likes high places and bread"
+goal = "flag"
+target = "q_cat_found"
+
+[[steps]]
+id = "home"
+text = "Bring Soot home to Pip in the square"
+goal = "flag"
+target = "cat_home"

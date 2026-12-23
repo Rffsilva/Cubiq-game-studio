@@ -1,0 +1,26 @@
+model bladetest
+style plain
+color skin #ecc4a6 rough=0.6
+color hair #1b1719 rough=0.4
+color white #e9e7e4 rough=0.85
+color trim #d2d0d2 rough=0.85
+color sash #8a1f2e rough=0.7
+color sashdark #521320 rough=0.7
+color iris #2c1a12
+color lips #b5525a
+color lash #1a1414
+color eyewhite #e6dedb
+color hakama #b3202b rough=0.7
+color fold #6d1119 rough=0.8
+color steel #e4ebf0 rough=0.3 glow=0.32
+color grip #17141c
+color gold #c9a55a rough=0.4
+color saya #2a0f14 rough=0.25
+color cord #c23a44
+color straw #b59a68
+color strap #2a2024
+part blade
+  tube 0,0.03,0 -0.004,0.3,0 -0.018,0.55,0 -0.04,0.775,0 r=0.024x0.015,0.024x0.015,0.022x0.015,0.014 wide=front color=steel
+  cyl r=0.036 height=0.016 at=0,0.028,0 color=gold
+  tube 0,0.025,0 0.002,-0.09,0 0.006,-0.165,0 r=0.021x0.019 wide=front flat color=grip
+  ball at=0.006,-0.165,0 size=0.036,0.022,0.032 color=gold

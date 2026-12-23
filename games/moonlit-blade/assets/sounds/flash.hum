@@ -1,0 +1,15 @@
+gain 2
+length 0.8
+reverb 0.15
+voice z
+  noise 1 color=white
+  filter bp cut=2600 res=0.3 env=-2 d=0.3
+  amp 0.002 0.35 0 0.1
+voice c = crack
+voice e
+  osc sine fm=5.3:3 fmdecay=0.1
+  amp 0.001 0.3 0 0.1
+  level -16
+at 0 z x 0.5
+at 0 c x 0.2
+at 0.01 e A6 0.4

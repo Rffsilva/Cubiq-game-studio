@@ -1,0 +1,66 @@
+format = 1
+model = "1e4a423d847b8097ada1f6b972a6e9d1"
+size = [
+    3,
+    5,
+    5,
+]
+solid = 35
+description = "part of the model etta_x1"
+source = "part of assets/clay/etta_x1.clay"
+created = "2026-12-22T21:06:06Z"
+materials = [
+    [
+    1331,
+    7,
+],
+    [
+    1855,
+    7,
+],
+    [
+    1852,
+    5,
+],
+    [
+    833,
+    3,
+],
+    [
+    1329,
+    3,
+],
+    [
+    1662,
+    3,
+],
+    [
+    835,
+    2,
+],
+    [
+    1851,
+    2,
+],
+    [
+    1334,
+    1,
+],
+    [
+    1663,
+    1,
+],
+    [
+    1669,
+    1,
+],
+]
+
+[fine]
+model = "ae528a14b9e12e7872d0c032b8b4c912"
+size = [
+    11,
+    18,
+    18,
+]
+detail = 4

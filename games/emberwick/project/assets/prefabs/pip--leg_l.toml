@@ -1,0 +1,30 @@
+format = 1
+model = "74ef4bd5966b423e12f43138a529fa4e"
+size = [
+    2,
+    5,
+    2,
+]
+solid = 4
+description = "part of the model pip"
+source = "part of assets/clay/pip.clay"
+created = "2026-12-23T09:42:55Z"
+materials = [
+    [
+    674,
+    3,
+],
+    [
+    676,
+    1,
+],
+]
+
+[fine]
+model = "a2d34da11bd235999d5770d0679bd019"
+size = [
+    8,
+    18,
+    7,
+]
+detail = 4

@@ -1,0 +1,30 @@
+format = 1
+model = "6476da15817ed756401fb1e1282b3973"
+size = [
+    3,
+    4,
+    2,
+]
+solid = 8
+description = "part of the model samurai"
+source = "part of assets/clay/samurai.clay"
+created = "2026-12-22T20:48:31Z"
+materials = [
+    [
+    586,
+    5,
+],
+    [
+    584,
+    3,
+],
+]
+
+[fine]
+model = "eaf3e8661f71a4436033bbf11b111884"
+size = [
+    11,
+    16,
+    8,
+]
+detail = 4

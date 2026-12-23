@@ -1,0 +1,35 @@
+// Emberwick: glide. Oilskin snaps full of wind and holds.
+meant coat snapping open into a glide
+length 1.6
+gain -8.2
+voice snap
+  noise 1 color=pink hp=250 lp=3500
+  amp 0.002 0.07 0 0.04
+  level 20
+voice low
+  noise 1 color=brown hp=50 lp=350
+  amp 0.002 0.12 0 0.05
+  drive 0.15
+  level 16
+voice air
+  noise 1 color=white
+  filter bp cut=600 res=0.3 env=1.1 a=0.3 d=0.9
+  amp 0.2 0.8 0.2 0.4
+  level 17
+voice flut
+  noise 1 color=pink hp=300 lp=2500
+  amp 0.01 0.05 0 0.03
+  level 9
+at 0.000 snap x 0.1 1.00
+at 0.000 low x 0.16 0.90
+at 0.070 snap x 0.08 0.55
+at 0.050 air x 1.2 0.90
+at 0.200 flut x 0.07 0.75
+at 0.292 flut x 0.07 0.70
+at 0.384 flut x 0.07 0.65
+at 0.449 flut x 0.07 0.60
+at 0.541 flut x 0.07 0.55
+at 0.633 flut x 0.07 0.50
+at 0.698 flut x 0.07 0.45
+at 0.790 flut x 0.07 0.40
+at 0.882 flut x 0.07 0.35

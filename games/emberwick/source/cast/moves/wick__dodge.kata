@@ -1,0 +1,15 @@
+//! flare=0.05
+//! wind=5 tailup=0.6
+body human height=1.75
+hold pole hand_r length=1.08 butt=0.62 angle=80
+grip hand_l pole at=-0.44
+meant roll
+pose go: hips bend=30; spine bend=20; chest bend=10; neck bend=6; legs swing=60; knees bend=80; feet point=10; hand_r at=0.44,0.92,0.24; pole to=0.05,0,1
+pose ball: spine bend=32; chest bend=26; neck bend=36; head bend=20; legs swing=112; knees bend=124; feet point=10; arms swing=62 spread=14; elbows bend=62; pole to=0.05,0,1
+at 0 go: hips up=-0.18 fwd=0
+at 0.09 ball: hips bend=100 up=-0.44 fwd=0.30; legs swing=60; knees bend=60
+at 0.18 ball: hips bend=180 up=-0.60 fwd=0.75
+at 0.27 ball: hips bend=262 up=-0.66 fwd=1.18
+at 0.36 ball: hips bend=330 up=-0.60 fwd=1.55; neck bend=16; head bend=4
+at 0.43 go: hips bend=384 up=-0.36 fwd=1.85; legs swing=88; knees bend=104; feet point=-14; neck bend=-20
+at 0.52 go stop: hips bend=374 up=-0.12 fwd=2.0; spine bend=10; chest bend=4; neck bend=-12; legs swing=40; knees bend=52; feet point=-12; hand_r at=0.34,1.08,0.24; pole to=0.5,0.5,0.7

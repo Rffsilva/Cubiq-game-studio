@@ -1,0 +1,8 @@
+body human height=1.65
+loop
+pose p: hips bend=4 turn=22; spine bend=4 twist=-6; chest twist=-8; neck bend=-4 twist=-8; hand_r at=0.30,0.92,0.20; hand_l at=0.20,1.02,-0.20; arms spread=14; foot_r at=0.24,0,0.12; foot_l at=-0.22,0,-0.12 point=14
+at 0 p: hips up=-0.075
+at 1.5 p: hips up=-0.088
+length 3
+wave chest bend=1.6 every=3
+wave spine bend=0.8 every=3 phase=0.1

@@ -1,0 +1,6 @@
+//! couple=0.26
+//! pace=0.7
+//! wind=0.9
+body human height=1.8
+base walk
+at 0: spine bend=3; hand_r at=0.31,1.19,0.10; hand_l at=0.22,1.08,-0.05; arms spread=10

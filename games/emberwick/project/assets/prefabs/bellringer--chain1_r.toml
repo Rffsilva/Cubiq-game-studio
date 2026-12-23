@@ -1,0 +1,38 @@
+format = 1
+model = "ea4e185b2e969c149ada8bef19a1f4a0"
+size = [
+    7,
+    7,
+    4,
+]
+solid = 10
+description = "part of the model bellringer"
+source = "part of assets/clay/bellringer.clay"
+created = "2026-12-23T09:46:23Z"
+materials = [
+    [
+    1414,
+    3,
+],
+    [
+    1418,
+    3,
+],
+    [
+    1421,
+    2,
+],
+    [
+    1422,
+    2,
+],
+]
+
+[fine]
+model = "6a7cdb3355739370313e77ccea973a36"
+size = [
+    28,
+    27,
+    15,
+]
+detail = 4

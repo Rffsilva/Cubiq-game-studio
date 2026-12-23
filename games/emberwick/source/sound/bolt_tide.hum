@@ -1,0 +1,23 @@
+// Emberwick: bolt_tide. A drop of the sea thrown hard: wet, round, cold at the edge.
+meant bolt of cold blue light
+length 0.55
+gain -7.4
+voice pop
+  noise 1 color=pink hp=250 lp=2600
+  amp 0.001 0.06 0 0.04
+  level 18
+voice fly
+  noise 1 color=white
+  filter bp cut=1500 res=0.5 env=1.1 a=0.09 d=0.24
+  amp 0.02 0.3 0 0.09
+  level 17
+voice spray
+  noise 1 color=white hp=3500 lp=9000
+  amp 0.04 0.25 0 0.1
+  level 7
+at 0.000 pop x 0.09 0.90
+at 0.005 fly x 0.38 1.00
+at 0.050 spray x 0.32 0.90
+tone: 0.000:420:-60 0.020:480:-4 0.070:760:-4 0.110:980:-22
+tone: 0.090:620:-60 0.105:660:-7 0.150:1020:-8 0.190:1320:-30
+tone: 0.180:820:-60 0.195:860:-11 0.235:1290:-14 0.270:1600:-34

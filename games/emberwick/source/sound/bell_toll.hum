@@ -1,0 +1,57 @@
+// Emberwick: bell_toll. G below the staff, its overtones a G minor chord; cracked, so it beats and buzzes; the lagoon takes the top off.
+meant huge cracked church bell tolling, drowned noise=0.02-1
+length 6.5
+reverb 0.35
+band 40 5000
+envelope hop=2ms   // no tick at the start
+~ -50 -14 -5 -1 0
+gain -21.1
+ring: 0.000:98:4:13000:90 0.000:99:-1:10400:90 0.000:196:4:9750:90 0.000:198:-1:7800:90 0.000:233:2:8060:90 0.000:235:-3:6448:90 0.000:294:-3:5850:90 0.000:297:-8:4680:90 0.000:392:6:7150:90 0.000:396:1:5720:90
+ring: 0.000:492:3:5200:90 0.000:497:-2:4160:90 0.000:523:2:4680:90 0.000:529:-3:3744:90 0.000:590:6:4940:90 0.000:597:1:3952:90 0.000:817:4:3640:90 0.000:829:-1:2912:90 0.000:1064:-1:2600:90 0.000:1082:-6:2080:90
+ring: 0.000:1333:-5:1690:90 0.000:1359:-10:1352:90
+voice clap
+  noise 1 color=pink hp=150 lp=2600
+  amp 0.001 0.08 0 0.04
+  level 13
+  drive 0.2
+voice buzz
+  noise 1 color=white
+  filter bp cut=1250 res=0.6
+  amp 0.004 0.5 0 0.2
+  level 4
+  drive 0.2
+  tremolo 23 0.7
+voice water
+  noise 1 color=pink hp=120 lp=1200
+  amp 0.5 3 0 1
+  level 2
+  tremolo 0.9 0.5
+voice bub
+  noise 1 color=white
+  filter bp cut=800 res=0.8 env=1.2 a=0.04 d=0.04
+  amp 0.004 0.05 0 0.03
+  level 5
+  drive 0.2
+at 0.000 clap x 0.12 1.00
+at 0.000 buzz x 0.8 0.90
+at 0.100 water x 4.5 0.80
+at 0.616 bub x 0.065 0.50
+at 0.878 bub x 0.071 0.59
+at 0.899 bub x 0.06 0.31
+at 1.161 bub x 0.071 0.39
+at 1.305 bub x 0.069 0.54
+at 1.686 bub x 0.06 0.54
+at 1.720 bub x 0.055 0.51
+at 1.749 bub x 0.063 0.31
+at 1.860 bub x 0.05 0.40
+at 1.864 bub x 0.056 0.40
+at 1.972 bub x 0.054 0.40
+at 2.009 bub x 0.054 0.26
+at 2.299 bub x 0.061 0.38
+at 2.330 bub x 0.067 0.53
+at 2.786 bub x 0.073 0.42
+at 2.826 bub x 0.062 0.53
+at 3.196 bub x 0.059 0.28
+at 3.646 bub x 0.08 0.29
+at 3.807 bub x 0.071 0.34
+at 4.129 bub x 0.06 0.40

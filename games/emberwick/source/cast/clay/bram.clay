@@ -1,0 +1,95 @@
+model bram "Bram, an old fisherman: yellow oilskin hat, white beard, pipe, knitted jumper, waders"
+style painted shade=0.5 edges=0.35 light=0.35 grain=0 sat=1 bright=1.12 round=0
+color skin #cf8f6c rough=0.65
+color blush #bb6549
+color lips #8e4e42
+color lash #33241f
+color iris #4e86a3
+color eyewhite #efe7da
+color hair #ece6da to=#cfcac0 along=down rough=0.8
+color hat #d9a52e to=#b57f20 along=down rough=0.45
+color hatrim #a8741e rough=0.45
+color jumper #2d4a63 to=#243c54 along=down rough=0.95 surface=cloth size=0.02 depth=0.003
+color knit #5d7f97
+color wader #5f5138 to=#4a3f2d along=down rough=0.5
+color waderrim #85734f
+color strap #7a4c2e
+color brass #d3a548 rough=0.35 metal=0.6
+color pipe #5a3220 rough=0.4
+color ember #ff8a3a glow=0.8
+color sole #26201a
+meant arm=2 leg=2 head=1 hat=1 beard=1 pipe=1
+//use people
+body human height=1.66 heads=6.0 build=1.12 fat=0.45 muscle=0.15 shoulders=1.08 limbs=1.1 hands=1.3 feet=1.35 face=0 top=jumper sleeves=jumper arms=jumper bottom=wader shins=wader shoes=wader skin=skin
+bare head
+bare hand_l
+bare foot
+bare hand_r
+bare hips
+bare spine
+bare chest
+to hips
+  use seat w=0.17 d=0.14 color=wader
+to spine
+  tube 0,-0.05,0 0.015,0.06,0 0.008,0.18,0 r=0.15x0.18,0.168x0.19,0.15x0.18 wide=front flat color=jumper
+to hand_l
+  use mitt size=body_unit*0.122
+to hand_r
+  use mitt size=body_unit*0.122
+to head
+  use face size=head_size age=1 nose=1.5 cheek=1.06 jaw=1.05 open=0.72
+to foot
+  ball at=-0.01,-0.03,0 size=0.115,0.13,0.12 color=wader
+  hull -0.075,-0.095,-0.045 -0.075,-0.095,0.045 0.13,-0.095,-0.055 0.13,-0.095,0.06 0.13,-0.03,-0.04 0.13,-0.03,0.045 0.02,0.02,-0.04 0.02,0.02,0.04 -0.07,0.0,-0.035 -0.07,0.0,0.035 round=0.014 blend=0.03 color=wader
+  box at=0.025,-0.098,0.002 size=0.225,0.022,0.125 round=0.008 color=sole
+part beard on head at=0,0,0
+  let s = head_size
+  ball at=s*0.2,s*0.12,0 size=s*0.46,s*0.36,s*0.66 color=hair
+  tube -s*0.02,s*0.5,s*0.36 s*0.06,s*0.26,s*0.35 s*0.2,s*0.08,s*0.24 r=s*0.05,s*0.1,s*0.12 blend=s*0.05 pair color=hair
+  tube s*0.26,s*0.06,s*(-0.2+0.1*i) s*0.33,-s*0.12,s*(-0.2+0.1*i) s*0.3,-s*(0.34-0.05*abs(i-2)),s*(-0.15+0.075*i) r=s*0.11,s*0.1,s*0.02 blend=s*0.02 copies=5 color=hair
+  tube s*0.46,s*0.27,s*0.02 s*0.44,s*0.225,s*0.13 s*0.34,s*0.13,s*0.25 r=s*0.05,s*0.06,s*0.015 blend=s*0.02 pair color=hair
+  tube -s*0.2,s*0.6,s*0.3 -s*0.3,s*0.3,s*0.34 -s*0.3,s*0.08,s*0.3 r=s*0.1,s*0.1,s*0.02 pair color=hair
+  ball at=-s*0.32,s*0.3,0 size=s*0.36,s*0.5,s*0.56 color=hair
+part eyebrow on head at=0,0,0 pair
+  tube s*0.42,s*0.6,s*0.06 s*0.43,s*0.65,s*0.16 s*0.34,s*0.61,s*0.28 r=s*0.035,s*0.045,s*0.015 color=hair
+part pipe on head at=s*0.42,s*0.19,s*0.1
+  tube 0,0,0 s*0.22,-s*0.07,s*0.05 s*0.32,-s*0.1,s*0.07 r=s*0.026,s*0.026,s*0.034 color=pipe
+  lathe s*0.05,-s*0.12 s*0.075,-s*0.02 s*0.075,s*0.12 s*0.045,s*0.12 s*0.04,s*0.02 0,0 at=s*0.35,s*0.0,s*0.075 color=pipe
+  ball at=s*0.35,s*0.09,s*0.075 size=s*0.1,s*0.05,s*0.1 color=ember
+part hat on head at=-s*0.03,s*0.7,0 turn=-7,0,0
+  // a sou'wester: a soft ribbed crown, the brim narrow in front and long down the neck
+  lathe 0,s*0.46 s*0.2,s*0.42 s*0.38,s*0.24 s*0.46,s*0.0 s*0.44,-s*0.06 0,-s*0.06 smooth color=hat
+  tube s*0.46*cos(i*60),s*0.0,s*0.46*sin(i*60) s*0.39*cos(i*60),s*0.24,s*0.39*sin(i*60) s*0.2*cos(i*60),s*0.425,s*0.2*sin(i*60) 0,s*0.47,0 r=s*0.017 copies=6 color=hatrim
+  hull s*0.42,s*0.01,0 s*0.36,s*0.01,s*0.26 s*0.66,-s*0.1,0 s*0.58,-s*0.11,s*0.3 s*0.64,-s*0.15,0 s*0.56,-s*0.16,s*0.3 s*0.4,-s*0.07,0 0,s*0.0,s*0.44 0,-s*0.13,s*0.64 0,-s*0.18,s*0.62 0,-s*0.08,s*0.42 pair color=hat
+  hull 0,s*0.0,s*0.44 0,-s*0.13,s*0.64 0,-s*0.18,s*0.62 0,-s*0.08,s*0.42 -s*0.44,s*0.0,0 -s*0.38,s*0.0,s*0.24 -s*0.6,-s*0.28,s*0.46 -s*0.58,-s*0.33,s*0.45 -s*0.86,-s*0.46,0 -s*0.84,-s*0.51,0 -s*0.4,-s*0.1,0 pair color=hat
+  tube s*0.66,-s*0.13,0 s*0.58,-s*0.14,s*0.3 0,-s*0.165,s*0.64 -s*0.6,-s*0.31,s*0.47 -s*0.86,-s*0.49,0 r=s*0.024 straight pair color=hatrim
+  tube s*0.45,-s*0.02,0 s*0.34,-s*0.02,s*0.3 0,-s*0.02,s*0.45 -s*0.34,-s*0.02,s*0.3 -s*0.45,-s*0.02,0 r=s*0.026 pair color=hatrim
+part rollneck on neck at=0,0,0
+  // rolled collar
+  lathe 0.05,-0.02 0.082,-0.015 0.092,0.02 0.08,0.05 0.05,0.045 smooth color=knit
+to chest
+  use trunk sh=shoulder w=0.185 d=0.14 color=jumper
+  // the pattern knitted into the breast
+  paint box at=0,0.02,0 size=1,0.018,1 color=knit
+  paint box at=0,0.13,0 size=1,0.018,1 color=knit
+  paint ball at=0.17,0.075,-0.12+0.048*i size=0.12,0.04,0.026 copies=6 color=knit
+  paint ball at=-0.17,0.075,-0.12+0.048*i size=0.12,0.04,0.026 copies=6 color=knit
+part braces on chest at=0,0,0
+  // braces of the waders
+  tube 0.165,0.05,0.088 0.14,0.14,0.1 0.07,0.212,0.105 -0.02,0.232,0.1 -0.1,0.19,0.085 -0.142,0.08,0.05 -0.15,-0.05,0.02 -0.15,-0.22,0.0 r=0.024x0.014 wide=right pair color=strap
+part bib on spine at=0,0,0
+  tube 0,-0.09,0 0.015,0.05,0 0.02,0.16,0 r=0.184x0.206,0.19x0.21,0.176x0.2 wide=front flat color=wader
+  cut hull -0.5,0.5,-0.4 -0.5,0.5,0.4 -0.5,0.05,-0.4 -0.5,0.05,0.4 0.04,0.5,-0.4 0.04,0.5,0.4 0.07,0.05,-0.4 0.07,0.05,0.4 color=wader
+  hull 0.17,0.13,-0.12 0.17,0.13,0.12 0.17,0.23,-0.1 0.17,0.23,0.1 0.12,0.13,-0.13 0.12,0.13,0.13 0.12,0.23,-0.1 0.12,0.23,0.1 0.192,0.13,0 round=0.008 blend=0.015 color=wader
+  tube 0.15,0.235,-0.1 0.178,0.235,0 0.15,0.235,0.1 r=0.012 color=waderrim
+  box at=0.19,0.13,0 size=0.03,0.08,0.12 round=0.008 color=waderrim
+  ball at=0.178,0.2,0.082 size=0.03,0.032,0.032 pair color=brass
+to knee
+  lathe 0.05,-0.36 0.068,-0.28 0.086,-0.14 0.09,-0.02 0.0,0 smooth color=wader
+  lathe 0.084,-0.045 0.104,-0.04 0.108,0.012 0.098,0.02 0.07,0.0 smooth color=waderrim
+to elbow_l
+  lathe 0.045,-0.165 0.062,-0.165 0.064,-0.215 0.05,-0.22 0,-0.2 color=knit
+to elbow_r
+  lathe 0.045,-0.165 0.062,-0.165 0.064,-0.215 0.05,-0.22 0,-0.2 color=knit
+pose arm spread=12 swing=4
+pose elbow bend=26

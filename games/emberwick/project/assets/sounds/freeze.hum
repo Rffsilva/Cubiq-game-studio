@@ -1,0 +1,118 @@
+// Emberwick: freeze. A sheet runs out over the water: crackle, a long groan of new ice, frost settling.
+meant ice crackling as it spreads over water
+length 1.7
+gain -8.3
+voice ick
+  noise 1 color=white
+  filter bp cut=3300 res=0.45
+  amp 0.002 0.02 0 0.015
+  level 16
+voice ick2
+  noise 1 color=white
+  filter bp cut=1900 res=0.6
+  amp 0.001 0.035 0 0.02
+  level 19
+voice sheet
+  noise 1 color=white hp=1000 lp=6000
+  filter bp cut=1700 res=0.15 env=1 a=0.5 d=0.6
+  amp 0.08 1.0 0 0.3
+  level 7
+voice bodyw
+  noise 1 color=pink hp=150 lp=1100
+  amp 0.02 0.9 0 0.3
+  level 20
+at 0.034 ick x 0.021 0.80
+at 0.062 ick x 0.031 0.42
+at 0.067 ick x 0.025 0.91
+at 0.090 ick x 0.021 0.31
+at 0.116 ick x 0.027 0.85
+at 0.119 ick x 0.034 0.59
+at 0.160 ick x 0.03 0.71
+at 0.161 ick x 0.023 0.53
+at 0.177 ick x 0.023 0.51
+at 0.183 ick x 0.021 0.85
+at 0.199 ick x 0.034 0.86
+at 0.234 ick x 0.023 0.30
+at 0.237 ick x 0.032 0.41
+at 0.239 ick x 0.02 0.51
+at 0.258 ick x 0.034 0.61
+at 0.286 ick x 0.032 0.28
+at 0.303 ick x 0.026 0.37
+at 0.323 ick x 0.022 0.31
+at 0.327 ick x 0.034 0.45
+at 0.332 ick x 0.021 0.51
+at 0.345 ick x 0.027 0.40
+at 0.402 ick x 0.022 0.75
+at 0.424 ick x 0.035 0.48
+at 0.456 ick x 0.025 0.52
+at 0.506 ick x 0.022 0.74
+at 0.550 ick x 0.023 0.68
+at 0.567 ick x 0.026 0.38
+at 0.576 ick x 0.022 0.76
+at 0.651 ick x 0.031 0.35
+at 0.653 ick x 0.025 0.49
+at 0.699 ick x 0.024 0.43
+at 0.701 ick x 0.021 0.64
+at 0.713 ick x 0.03 0.66
+at 0.724 ick x 0.026 0.52
+at 0.735 ick x 0.028 0.54
+at 0.746 ick x 0.021 0.39
+at 0.804 ick x 0.022 0.48
+at 0.846 ick x 0.03 0.64
+at 0.849 ick x 0.034 0.22
+at 0.887 ick x 0.028 0.22
+at 0.888 ick x 0.033 0.57
+at 0.889 ick x 0.024 0.53
+at 0.915 ick x 0.02 0.30
+at 0.968 ick x 0.029 0.52
+at 1.012 ick x 0.02 0.39
+at 1.035 ick x 0.032 0.39
+at 1.039 ick x 0.028 0.40
+at 1.048 ick x 0.032 0.35
+at 1.085 ick x 0.021 0.29
+at 1.087 ick x 0.032 0.55
+at 1.104 ick x 0.025 0.40
+at 1.147 ick x 0.022 0.20
+at 1.230 ick x 0.025 0.39
+at 1.281 ick x 0.026 0.52
+at 1.282 ick x 0.034 0.21
+at 1.286 ick x 0.029 0.48
+at 1.298 ick x 0.033 0.43
+at 1.323 ick x 0.031 0.32
+at 1.338 ick x 0.027 0.32
+at 1.346 ick x 0.031 0.46
+at 0.010 ick2 x 0.049 0.70
+at 0.012 ick2 x 0.041 0.87
+at 0.019 ick2 x 0.038 0.89
+at 0.078 ick2 x 0.047 0.77
+at 0.102 ick2 x 0.041 0.58
+at 0.113 ick2 x 0.031 0.69
+at 0.117 ick2 x 0.047 0.71
+at 0.155 ick2 x 0.049 0.55
+at 0.180 ick2 x 0.049 0.54
+at 0.252 ick2 x 0.037 0.46
+at 0.282 ick2 x 0.039 0.57
+at 0.333 ick2 x 0.032 0.81
+at 0.453 ick2 x 0.04 0.61
+at 0.477 ick2 x 0.038 0.64
+at 0.491 ick2 x 0.032 0.79
+at 0.511 ick2 x 0.039 0.63
+at 0.541 ick2 x 0.044 0.59
+at 0.563 ick2 x 0.036 0.58
+at 0.589 ick2 x 0.049 0.61
+at 0.652 ick2 x 0.034 0.59
+at 0.659 ick2 x 0.037 0.68
+at 0.849 ick2 x 0.049 0.51
+at 1.006 ick2 x 0.042 0.34
+at 1.062 ick2 x 0.036 0.35
+at 1.069 ick2 x 0.039 0.50
+at 1.074 ick2 x 0.044 0.24
+at 1.083 ick2 x 0.049 0.39
+at 1.097 ick2 x 0.045 0.53
+at 1.130 ick2 x 0.033 0.22
+at 1.198 ick2 x 0.034 0.24
+at 0.000 sheet x 1.4 0.90
+at 0.000 bodyw x 0.8 0.90
+tone: 0.100:2600:-60 0.110:2300:-9 0.150:1250:-8 0.220:640:-11 0.330:390:-20 0.420:330:-60
+tone: 0.520:3100:-60 0.530:2700:-13 0.565:1500:-12 0.630:760:-15 0.740:470:-24 0.820:410:-60
+tone: 0.880:2200:-60 0.890:1950:-16 0.930:1100:-16 1.000:600:-20 1.100:420:-60

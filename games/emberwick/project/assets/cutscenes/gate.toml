@@ -1,0 +1,30 @@
+bars = true
+ease = true
+
+[[keys]]
+t = 0.0
+pos = [6.0, 9.5, -62.0]
+look_at = [0.0, 11.0, -77.0]
+fov = 60.0
+
+[[keys]]
+t = 4.0
+pos = [2.0, 9.0, -63.5]
+look_at = [0.0, 14.0, -77.0]
+fov = 60.0
+
+[[keys]]
+t = 8.5
+pos = [0.0, 8.0, -66.0]
+look_at = [0.0, 9.0, -80.0]
+fov = 60.0
+
+[[captions]]
+t = 0.5
+seconds = 4.0
+text = "Three flames kept the dark from Emberwick."
+
+[[captions]]
+t = 5.0
+seconds = 3.2
+text = "The keepers let you by."

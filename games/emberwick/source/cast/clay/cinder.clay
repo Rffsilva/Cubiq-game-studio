@@ -1,0 +1,144 @@
+model cinder "Old Cinder: a hulking golem of coal, stone plates and mine timbers with fire inside"
+style painted shade=0.5 edges=0.35 light=0.35 grain=0 sat=1 bright=1.12 round=0
+color coal #2b272c to=#47414a along=up rough=0.55 surface=rock size=0.2 depth=0.02
+color slag #3b3439 to=#6b6066 along=up rough=0.6 surface=rock size=0.2 depth=0.015
+color stone #6f665f to=#9a8f83 along=up rough=0.85 surface=rock size=0.3 depth=0.02
+color stonedark #4c4643 rough=0.9
+color wood #6b4c33 to=#8f6a48 along=up rough=0.85 surface=planks size=0.13 depth=0.01
+color grain #b58a5c rough=0.9
+color burnt #2a1f1b rough=0.9
+color iron #4d4a4b rough=0.5 metal=0.7 surface=worn
+color rust #7a4630 rough=0.7
+color fire #ff6a2a glow=1
+color hot #ffc05a glow=1
+color white #ffe9b0 glow=1
+color ember #b8361a glow=0.6
+meant head=1 arm=2 leg=2 plate=3 eye=2
+
+// lumps of coal lying over a glowing body, so that the fire shows between them
+def crust n=30 sx=1 sy=1 sz=1 s=0.4 seed=1 c=coal
+  hull -s*0.5,-s*0.12,-s*0.4 s*0.45,-s*0.12,-s*0.48 s*0.52,-s*0.12,s*0.36 -s*0.4,-s*0.12,s*0.5 -s*0.36,s*0.2,-s*0.26 s*0.26,s*0.3,-s*0.3 s*0.3,s*0.22,s*0.2 -s*0.2,s*0.32,s*0.28 round=s*0.03 copies=n over=sx,sy,sz shell vary=0.35 wild=12 seed=seed color=c
+end
+// a hewn block about its middle
+def block x=0.4 y=0.4 z=0.4 seed=1 c=stone
+  hull x*(0.42+0.1*rnd(seed)),y*0.36,z*0.36 x*0.36,y*(0.42+0.1*rnd(seed+1)),-z*0.4 -x*0.4,y*0.4,z*(0.36+0.12*rnd(seed+2)) -x*(0.36+0.1*rnd(seed+3)),y*0.44,-z*0.36 x*0.44,-y*0.4,z*0.42 x*(0.4+0.1*rnd(seed+4)),-y*0.42,-z*0.36 -x*0.42,-y*(0.36+0.1*rnd(seed+5)),z*0.4 -x*0.36,-y*0.4,-z*(0.4+0.1*rnd(seed+6)) x*0.5,0,0 -x*0.5,0,0 0,0,z*0.52 0,0,-z*0.52 0,y*0.5,0 round=0.02 color=c
+end
+// a pit prop standing on its place: iron-shod, snapped at the top
+def prop l=1.5 w=0.2 seed=1
+  box size=w,l,w base round=0.012 color=wood
+  hull -w*0.48,l,-w*0.48 w*0.48,l,-w*0.48 -w*0.48,l,w*0.48 w*0.48,l,w*0.48 w*0.2,l+w*(0.9+rnd(seed)),-w*0.2 color=wood
+  hull -w*0.48,l,w*0.1 w*0.3,l,w*0.1 -w*0.48,l,w*0.48 w*0.3,l,w*0.48 -w*0.25,l+w*(0.6+0.7*rnd(seed+2)),w*0.35 color=grain
+  box size=w*1.14,w*0.35,w*1.14 at=0,l*0.62,0 color=iron
+  ball size=w*0.24 at=w*0.57,l*0.62,0 color=rust
+end
+
+part hips at=-0.12,1.36,0
+  ball at=0,0.02,0 size=0.95,0.72,1.2 color=ember
+  use crust n=26 sx=0.95 sy=0.75 sz=1.2 s=0.42 seed=3 at=0,0.02,0
+  box size=0.2,0.24,1.42 at=0.44,0.16,0 round=0.015 color=wood
+  box size=0.24,0.28,0.09 at=0.44,0.16,0.48 pair color=iron
+  use block x=0.5 y=0.5 z=0.55 seed=4 at=0.32,-0.2,0 c=stone
+part chest on hips at=0.12,0.4,0
+  // the furnace: a body of fire
+  ball at=0.1,0.72,0 size=1.35,1.55,1.9 color=ember
+  ball at=0.32,0.74,0 size=1.1,1.0,1.2 color=fire
+  ball at=0.62,0.74,0 size=0.6,0.72,0.8 color=hot
+  ball at=0.76,0.74,0 size=0.38,0.45,0.5 color=white
+  // the back and the shoulders in coal, open in front
+  use crust n=58 sx=1.45 sy=1.65 sz=2.05 s=0.52 seed=5 at=0.02,0.72,0
+  cut ball at=1.0,0.72,0 size=1.05,1.22,1.46 blend=0.02 color=ember
+  ball at=0.54,0.73,0 size=0.8,1.06,1.24 color=fire
+  ball at=0.68,0.74,0 size=0.6,0.8,0.92 color=hot
+  ball at=0.84,0.74,0 size=0.34,0.48,0.54 color=white
+  // a cage of mine iron holds the core
+  tube 0.6,1.3,0.22*(i-1) 0.98,0.95,0.24*(i-1) 0.98,0.5,0.24*(i-1) 0.62,0.14,0.22*(i-1) r=0.045 copies=3 color=iron
+  tube 0.62,0.72,-0.6 0.96,0.72,-0.3 1.0,0.72,0 0.96,0.72,0.3 0.62,0.72,0.6 r=0.045 color=iron
+  // rocks grown on the back and big shoulder stones
+  use block x=0.95 y=0.75 z=0.95 seed=11 at=-0.42,1.3,0.45 c=slag
+  use block x=0.9 y=0.85 z=0.9 seed=17 at=-0.46,1.32,-0.42 c=slag
+  use block x=0.7 y=0.6 z=0.7 seed=23 at=-0.62,0.75,0.05 c=coal
+  use block x=0.85 y=0.5 z=0.85 seed=29 at=0.02,1.5,0.72 c=stone
+  use block x=0.85 y=0.55 z=0.8 seed=31 at=0.0,1.5,-0.72 c=stone
+  // pit props driven through him
+  use prop l=1.55 w=0.21 seed=1 at=-0.35,1.1,0.55 turn=-24,20,0
+  use prop l=1.3 w=0.2 seed=5 at=-0.4,1.15,-0.5 turn=-28,-16,0
+  use prop l=0.95 w=0.17 seed=8 at=-0.62,1.0,0.1 turn=-52,5,0
+  use prop l=0.7 w=0.16 seed=11 at=-0.15,1.3,-0.95 turn=-10,-40,0
+  // embers in the cracks of the back
+  tube -0.55,1.0,-0.1 -0.72,0.85,0.18 -0.6,0.5,0.3 r=0.04 color=fire
+
+// three plates of stone over the core
+part plate_1 on chest at=0.76,0.2,0
+  hull 0.02,-0.12,0.24 0.02,-0.12,-0.24 0.12,0.34,0.44 0.12,0.34,-0.44 0.2,0.5,0.2 0.2,0.5,-0.2 0.24,-0.02,0.2 0.24,-0.02,-0.2 0.32,0.36,0.24 0.32,0.36,-0.24 0.34,0.2,0 round=0.03 color=stone
+  paint tube 0.33,0.4,0.06 0.35,0.26,-0.05 0.33,0.14,0.05 0.25,-0.03,0.0 r=0.03 straight color=fire
+  paint tube 0.35,0.26,-0.05 0.3,0.22,-0.2 r=0.024 color=fire
+  ball size=0.09 at=0.26,0.33,0.3 pair color=iron
+part plate_2 on chest at=0.86,0.98,0.52
+  hull -0.02,-0.36,-0.44 0.04,-0.34,0.08 0.04,0.24,-0.44 -0.14,0.36,0.12 -0.12,-0.12,0.28 0.18,-0.36,-0.42 0.24,-0.28,0.0 0.24,0.2,-0.42 0.12,0.34,-0.05 0.1,0.0,0.24 0.28,-0.08,-0.16 round=0.03 color=stone
+  paint tube 0.24,0.24,-0.28 0.27,0.05,-0.14 0.28,-0.06,-0.2 0.24,-0.12,0.0 0.17,-0.2,0.14 r=0.032 straight color=fire
+  paint tube 0.27,0.05,-0.14 0.16,0.12,0.1 r=0.024 color=fire
+  ball size=0.09 at=0.22,0.1,-0.32 color=iron
+  ball size=0.09 at=0.19,-0.2,0.02 color=iron
+part plate_3 on chest at=0.86,0.98,-0.52
+  hull -0.02,-0.34,0.44 0.04,-0.38,-0.08 0.04,0.28,0.44 -0.14,0.3,-0.14 -0.12,-0.16,-0.28 0.18,-0.34,0.42 0.24,-0.3,0.0 0.24,0.24,0.42 0.12,0.3,0.05 0.1,-0.04,-0.24 0.28,-0.04,0.16 round=0.03 color=stone
+  paint tube 0.22,-0.3,0.22 0.28,-0.1,0.1 0.27,0.0,0.2 0.24,0.1,0.02 0.16,0.24,0.12 r=0.032 straight color=fire
+  paint tube 0.28,-0.1,0.1 0.16,-0.14,-0.12 r=0.024 color=fire
+  ball size=0.09 at=0.22,0.14,0.34 color=iron
+  ball size=0.09 at=0.19,-0.18,-0.04 color=iron
+
+// a low head, no neck: a cracked furnace of stone
+part head on chest at=0.82,1.2,0
+  ball at=0.16,0.16,0 size=0.6,0.56,0.62 color=fire
+  use block x=0.72 y=0.42 z=0.82 seed=41 at=0.12,0.42,0 c=slag
+  hull -0.2,0.5,0.4 -0.2,0.5,-0.4 0.44,0.44,0.36 0.44,0.44,-0.36 0.6,0.3,0.14 0.6,0.3,-0.14 0.5,0.27,0.4 0.5,0.27,-0.4 0.0,0.25,0.44 0.0,0.25,-0.44 0.0,0.66,0.2 0.0,0.66,-0.2 round=0.03 color=stone
+  hull 0.1,0.26,0.27 0.1,0.26,0.42 0.42,0.12,0.26 0.42,0.12,0.38 0.38,-0.14,0.2 0.38,-0.14,0.32 0.02,-0.1,0.3 0.02,-0.1,0.44 round=0.03 pair color=coal
+  // brow, a wedge between the eyes, the grate of the mouth
+  hull 0.42,0.3,0.05 0.42,0.3,-0.05 0.58,0.3,0.05 0.58,0.3,-0.05 0.56,0.06,0.06 0.56,0.06,-0.06 0.4,0.06,0.06 0.4,0.06,-0.06 round=0.02 color=stone
+  tube 0.44,0.06,-0.24+0.12*i 0.5,-0.06,-0.24+0.12*i 0.42,-0.18,-0.22+0.11*i r=0.03 copies=5 color=iron
+  // a miner's cap of iron, crushed onto the stone, its lamp long dead
+  lathe 0.0,0.2 0.2,0.17 0.3,0.06 0.33,0.0 0.44,-0.03 0.43,-0.07 0.3,-0.06 0,-0.05 smooth at=0.1,0.66,0 turn=9,5,0 color=iron
+  cyl 0.3,0.72,0 0.45,0.7,0 r=0.09,0.11 color=rust
+  ball at=0.45,0.7,0 size=0.06,0.17,0.17 color=ember
+part eye on head at=0.45,0.19,0.18 pair
+  hull -0.08,0.08,-0.11 -0.08,-0.03,-0.1 -0.08,0.1,0.11 -0.08,0.01,0.1 0.07,0.03,-0.1 0.07,-0.02,-0.09 0.05,0.08,0.1 0.05,0.03,0.1 color=white
+part jaw on head at=0.12,-0.12,0
+  hull 0.05,-0.02,0.34 0.05,-0.02,-0.34 0.44,-0.06,0.27 0.44,-0.06,-0.27 0.1,-0.24,0.26 0.1,-0.24,-0.26 0.38,-0.22,0.2 0.38,-0.22,-0.2 0.5,-0.12,0.1 0.5,-0.12,-0.1 round=0.03 color=stone
+  hull -0.05,-0.05,-0.05 0.05,-0.05,-0.05 -0.05,-0.05,0.05 0.05,-0.05,0.05 0,0.13,0 at=0.42-0.03*odd(i),0.0,-0.2+0.13*i copies=4 color=coal
+
+// arms: too long, the fists of quarry stone
+part arm on chest at=0.22,1.16,1.06 pair
+  ball at=0,-0.12,0.1 size=0.66,0.6,0.56 color=ember
+  ball at=0.03,-0.5,0.2 size=0.52,0.85,0.5 color=ember
+  use crust n=26 sx=0.62 sy=1.0 sz=0.6 s=0.4 seed=8 at=0.03,-0.45,0.2
+  // the shoulder cap
+  hull -0.42,0.1,-0.2 0.42,0.08,-0.2 -0.36,-0.12,0.44 0.38,-0.14,0.44 -0.2,0.38,0.0 0.25,0.4,0.0 0.0,0.2,0.46 -0.45,-0.05,0.1 0.48,-0.06,0.1 round=0.03 color=stone
+  paint tube 0.4,0.15,-0.1 0.3,0.25,0.05 0.32,0.14,0.2 0.12,0.12,0.44 r=0.034 straight color=fire
+part elbow on arm at=0.06,-0.92,0.24
+  ball at=0.02,0.02,0 size=0.42,0.42,0.42 color=fire
+  ball at=0.12,-0.36,-0.02 size=0.56,0.95,0.56 color=ember
+  use crust n=30 sx=0.7 sy=1.0 sz=0.7 s=0.42 seed=12 at=0.11,-0.38,-0.02
+  // splints of timber strapped round the forearm
+  use prop l=0.95 w=0.15 seed=13 at=0.1,-0.85,0.34 turn=5,4,0
+  use prop l=0.8 w=0.14 seed=15 at=-0.2,-0.8,0.16 turn=6,2,0
+  tube 0.1+0.4*cos(i*40),-0.32,0.42*sin(i*40) 0.1+0.4*cos(i*40+40),-0.32,0.42*sin(i*40+40) r=0.035x0.06 copies=9 color=iron
+part hand on elbow at=0.2,-0.8,-0.02
+  ball at=0.02,-0.18,0 size=0.55,0.5,0.55 color=fire
+  use block x=0.66 y=0.5 z=0.62 seed=51 at=0.0,-0.14,0.03 c=stone
+  // four finger blocks and a thumb
+  use block x=0.2 y=0.42 z=0.36 seed=53 at=0.25,-0.42,-0.02 c=slag
+  use block x=0.19 y=0.44 z=0.38 seed=57 at=0.07,-0.45,0.0 c=slag
+  use block x=0.19 y=0.42 z=0.36 seed=59 at=-0.12,-0.43,0.0 c=slag
+  use block x=0.17 y=0.36 z=0.32 seed=61 at=-0.28,-0.38,0.02 c=slag
+  use block x=0.22 y=0.4 z=0.2 seed=67 at=0.24,-0.28,-0.32 c=slag
+
+// short legs like chimney stacks
+part leg on hips at=0.02,-0.12,0.42 pair
+  ball at=0.02,-0.18,0.02 size=0.62,0.68,0.58 color=ember
+  use crust n=18 sx=0.66 sy=0.7 sz=0.62 s=0.38 seed=21 at=0.02,-0.2,0.02
+part knee on leg at=0.08,-0.52,0.04
+  ball at=0,0.0,0 size=0.4,0.36,0.42 color=fire
+  use block x=0.6 y=0.52 z=0.62 seed=71 at=-0.02,-0.27,0.0 c=stonedark
+  use block x=0.3 y=0.34 z=0.44 seed=73 at=0.26,-0.03,0 c=stone
+part foot on knee at=-0.02,-0.5,0
+  use block x=0.95 y=0.32 z=0.72 seed=77 at=0.12,-0.08,0.02 c=stone
+  use block x=0.3 y=0.26 z=0.24 seed=79+i at=0.52,-0.12,-0.2+0.22*i copies=3 c=slag

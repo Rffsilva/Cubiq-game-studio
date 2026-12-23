@@ -1,0 +1,38 @@
+format = 1
+model = "d18ee2469b4cfc484b99048e931a8dc9"
+size = [
+    2,
+    2,
+    2,
+]
+solid = 8
+description = "part of the model soot"
+source = "part of assets/clay/soot.clay"
+created = "2026-12-22T21:04:57Z"
+materials = [
+    [
+    1545,
+    2,
+],
+    [
+    1557,
+    2,
+],
+    [
+    1751,
+    2,
+],
+    [
+    1756,
+    2,
+],
+]
+
+[fine]
+model = "fb13097e77799aa396c551631906de21"
+size = [
+    7,
+    8,
+    8,
+]
+detail = 4

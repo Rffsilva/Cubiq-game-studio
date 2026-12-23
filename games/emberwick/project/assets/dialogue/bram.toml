@@ -1,0 +1,117 @@
+start = "first"
+starts = ["again", "tide", "blast", "gale", "gate", "dawn"]
+
+[[nodes]]
+id = "first"
+speaker = "Bram"
+text = "Wick! By the tide, child, you fell past my window an hour ago. I had you down as a gull."
+
+[[nodes.choices]]
+text = "What happened to the light?"
+goto = "light"
+
+[[nodes.choices]]
+text = "Where is Maren?"
+goto = "maren"
+
+[[nodes]]
+id = "light"
+speaker = "Bram"
+text = "The Moth King came in off the reef and drank it. Three flames made that light, and his creatures carried them off: one to Low Wick, one to Rootdeep, one up to Windspire."
+
+[[nodes.choices]]
+text = "Then I will fetch them back."
+goto = "plan"
+
+[[nodes.choices]]
+text = "Where is Maren?"
+goto = "maren"
+
+[[nodes]]
+id = "maren"
+speaker = "Bram"
+text = "Up there with him. She barred the keepers' gate behind her. It takes the three flames to open it again."
+
+[[nodes.choices]]
+text = "Then I need the flames."
+goto = "plan"
+
+[[nodes]]
+id = "plan"
+speaker = "Bram"
+text = "Start with the tide flame. North to the standing stones, then west to Low Wick. The water is black tonight, so stay on the roofs. And light every lamp you pass. They remember you."
+
+[[nodes.choices]]
+text = "I will."
+
+[[nodes]]
+id = "again"
+speaker = "Bram"
+text = "West from the standing stones, over the roofs of Low Wick. Listen for the bell, and then walk softly."
+
+[[nodes.choices]]
+text = "Any advice for a fight?"
+goto = "fight"
+
+[[nodes.choices]]
+text = "Goodbye."
+
+[[nodes]]
+id = "fight"
+speaker = "Bram"
+text = "Three blows with the pole, the last one heavy. Roll out of the way when they rear up. And the lantern spits fire, if you ask it nicely."
+
+[[nodes.choices]]
+text = "Thanks, Bram."
+
+[[nodes]]
+id = "tide"
+speaker = "Bram"
+text = "You are carrying the tide in a lantern. I have fished this harbour fifty years and never once been able to walk home over it. Rootdeep next: the east bridge is down, but that will not stop you now."
+
+[[nodes.choices]]
+text = "Tell me about the bellringer."
+goto = "ringer"
+
+[[nodes.choices]]
+text = "I will go east."
+
+[[nodes]]
+id = "ringer"
+speaker = "Bram"
+text = "Joss. My brother. He went back for the bell. Thank you for letting him put it down."
+
+[[nodes.choices]]
+text = "I am sorry, Bram."
+
+[[nodes]]
+id = "blast"
+speaker = "Bram"
+text = "I felt that in the pier! Whatever you have in there, point it at the rocks on the cliff road and not at my boat."
+
+[[nodes.choices]]
+text = "To Windspire, then."
+
+[[nodes]]
+id = "gale"
+speaker = "Bram"
+text = "Three flames. Look at you. The gate is north, under the lighthouse. Tell Maren the kettle is on."
+
+[[nodes.choices]]
+text = "I will tell her."
+
+[[nodes]]
+id = "gate"
+speaker = "Bram"
+text = "The gate is open? Then why are you talking to an old man? Go on up."
+
+[[nodes.choices]]
+text = "On my way."
+
+[[nodes]]
+id = "dawn"
+speaker = "Bram"
+text = "Would you look at that. Fifty years I have called it 'the light', as if there was only the one."
+
+[[nodes.choices]]
+text = "Good morning, Bram."

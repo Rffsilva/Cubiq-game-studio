@@ -1,0 +1,83 @@
+model oda "Sister Oda of the chapel: tall and thin, a dark robe to the ground, a white coif under a long veil, a candle in her hand"
+style painted shade=0.5 edges=0.35 light=0.35 grain=0 sat=1 bright=1.12 round=0
+color skin #c59075 rough=0.6
+color blush #b86e58
+color lips #9d4239
+color lash #2b2026
+color iris #6a5c86
+color eyewhite #f1eae2
+color hair #4a3a34
+color robe #473a5c to=#33294a along=down rough=0.85
+color trim #a795c4
+color seam #2a2140
+color veil #3a3050 to=#2c243f along=down rough=0.8
+color coif #ece6da rough=0.85
+color rope #c8b182
+color boot #2a2228
+color brass #d6ab52 rough=0.35 metal=0.6
+color wax #f2e6c8
+color flame #ffc866 glow=0.95
+meant arm=2 leg=2 head=1 candle=1 skirtb=2 skirts=2 skirtf=2
+//use people
+body human height=1.8 heads=7.1 build=0.82 female=0.6 muscle=0.05 shoulders=0.84 limbs=0.86 hands=1.0 feet=0.95 face=0 top=robe sleeves=robe arms=robe bottom=robe shins=robe shoes=boot skin=skin
+bare head
+bare hand_l
+bare hand_r
+bare hips
+to hips
+  use seat w=0.12 d=0.09 color=robe
+to hand_l
+  use mitt size=body_unit*0.1
+to hand_r
+  use fist size=body_unit*0.1
+to head
+  use face size=head_size nose=1.0 cheek=0.9 jaw=0.82 open=0.85 ear=0
+part coif on head at=0,0,0
+  let s = head_size
+  ball at=-s*0.05,s*0.62,0 size=s*0.98,s*0.92,s*0.88 color=coif
+  ball at=-s*0.04,s*0.2,0 size=s*0.7,s*0.6,s*0.74 blend=s*0.08 color=coif
+  cut ball at=s*0.44,s*0.42,0 size=s*0.72,s*0.86,s*0.62 color=coif
+part veil on head at=0,0,0
+  // from the brow over the crown and down to the shoulder blades
+  ball at=-s*0.1,s*0.66,0 size=s*1.02,s*0.98,s*0.98 color=veil
+  cut hull s*0.9,s*1.4,-s*0.8 s*0.9,s*1.4,s*0.8 s*0.9,-s,-s*0.8 s*0.9,-s,s*0.8 s*0.2,s*1.4,-s*0.8 s*0.2,s*1.4,s*0.8 s*0.16,s*0.7,-s*0.8 s*0.16,s*0.7,s*0.8 -s*0.1,-s,-s*0.8 -s*0.1,-s,s*0.8 color=veil
+  tube -s*0.3,s*0.6,0 -s*0.46,s*0.1,0 -s*0.52,-s*0.45,0 -s*0.62,-s*1.1,0 r=s*0.44x0.22*s,s*0.5x0.16*s,s*0.58x0.12*s,s*0.64x0.1*s wide=right flat color=veil
+  tube s*0.18,s*1.1,0 s*0.17,s*0.98,s*0.3 s*0.1,s*0.7,s*0.47 -s*0.06,s*0.3,s*0.47 r=s*0.035 pair color=trim
+  tube -s*0.68,-s*1.08,-s*0.6 -s*0.73,-s*1.09,0 -s*0.68,-s*1.08,s*0.6 r=s*0.035 color=trim
+part gorget on neck at=0,0,0
+  lathe 0.045,-0.05 0.12,-0.04 0.1,0.0 0.075,0.05 0.05,0.09 smooth color=coif
+to chest
+  // a plain scapular collar, a small brass flame on a cord
+  lathe 0.07,0.225 0.13,0.19 0.17,0.11 0.155,0.1 0.1,0.17 smooth color=coif
+  tube 0.09,0.17,0.05 0.125,0.06,0.02 0.13,0.0,0 r=0.007 pair color=rope
+  hull 0.13,0.035,0 0.13,-0.045,0 0.13,-0.015,0.028 0.13,-0.015,-0.028 0.148,-0.015,0 0.12,-0.015,0 color=brass
+def widesleeve "a hanging sleeve"
+  hull 0.045,0.03,0.045 0.045,0.03,-0.045 -0.05,0.03,0.045 -0.05,0.03,-0.045 0.05,-0.19,0.055 0.05,-0.19,-0.055 -0.15,-0.19,0.035 -0.15,-0.19,-0.035 -0.14,-0.13,0.03 -0.14,-0.13,-0.03 round=0.01 color=robe
+  hull 0.055,-0.172,0.06 0.055,-0.172,-0.06 -0.155,-0.172,0.04 -0.155,-0.172,-0.04 0.055,-0.2,0.06 0.055,-0.2,-0.06 -0.155,-0.2,0.04 -0.155,-0.2,-0.04 color=trim
+  tube 0.004,-0.17,0 0.006,-0.25,0 r=0.022,0.02 color=skin
+end
+to elbow_l
+  use widesleeve
+to elbow_r
+  use widesleeve
+part cord on hips at=0,0.12,0
+  tube 0,-0.016,0 0,0.016,0 r=0.112x0.14 wide=front flat color=rope
+  ball at=0.11,-0.01,0.05 size=0.04 color=rope
+  tube 0.11,-0.01,0.05 0.13,-0.18,0.06 0.16,-0.4,0.065 r=0.011 color=rope
+  tube 0.11,-0.01,0.05 0.135,-0.16,0.085 0.165,-0.31,0.095 r=0.011 color=rope
+  ball at=0.16,-0.4,0.065 size=0.032,0.045,0.032 color=rope
+  ball at=0.165,-0.31,0.095 size=0.032,0.045,0.032 color=rope
+part skirtb on hips at=0.112*cos(148),0.1,0.14*sin(148) pair is=panel a=148 half=45 x0=0.112 z0=0.14 x1=0.18 z1=0.205 x2=0.245 z2=0.27 up=0.46 low=0.45 cloth=robe rim=trim rimh=0.03
+part skirts on hips at=0.116*cos(88),0.1,0.144*sin(88) pair is=panel a=88 half=44 x0=0.116 z0=0.144 x1=0.184 z1=0.209 x2=0.249 z2=0.274 up=0.46 low=0.45 cloth=robe rim=trim rimh=0.03
+part skirtf on hips at=0.112*cos(28),0.1,0.14*sin(28) pair is=panel a=28 half=40 x0=0.112 z0=0.14 x1=0.18 z1=0.205 x2=0.245 z2=0.27 up=0.46 low=0.45 cloth=robe rim=trim rimh=0.03
+part candle on hand_r at=0.03,-0.075,-0.01 aim=1,0,0
+  // a chamber stick with a pan and a ring, carried upright
+  lathe 0,0.05 0.02,0.052 0.075,0.055 0.085,0.075 0.072,0.07 0,0.066 color=brass
+  tube 0,-0.03,0 0,0.06,0 r=0.013 color=brass
+  cyl 0,0.06,0 0,0.18,0 r=0.022 color=wax
+  ball at=0.012,0.12,0.015 size=0.025,0.05,0.025 color=wax
+  tube 0,0.185,0 0.0,0.215,0 0,0.26,0 r=0.013,0.022,0.004 color=flame
+pose arm_l spread=8 swing=16
+pose elbow_l bend=70
+pose arm_r spread=8 swing=16
+pose elbow_r bend=74

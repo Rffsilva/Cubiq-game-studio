@@ -1,0 +1,49 @@
+start = "first"
+starts = ["after"]
+
+[[nodes]]
+id = "first"
+speaker = "Maren"
+text = "You took the stairs, then. All hundred and ninety-two?"
+
+[[nodes.choices]]
+text = "I flew some of it."
+goto = "flew"
+
+[[nodes.choices]]
+text = "Are you hurt?"
+goto = "hurt"
+
+[[nodes]]
+id = "flew"
+speaker = "Maren"
+text = "Show off. I taught you that. ...I did not teach you that."
+
+[[nodes.choices]]
+text = "Are you hurt?"
+goto = "hurt"
+
+[[nodes]]
+id = "hurt"
+speaker = "Maren"
+text = "I argued with a moth for a whole night. I am hoarse. Wick, listen: he only ever wanted to be near it. When you light it, light it for him as well."
+
+[[nodes.choices]]
+text = "You should be the one to light it."
+goto = "you"
+
+[[nodes]]
+id = "you"
+speaker = "Maren"
+text = "My arms are tired and it has been your lamp for some time. I was only waiting for you to notice. Go on. Before the bread burns."
+
+[[nodes.choices]]
+text = "Yes, Keeper."
+
+[[nodes]]
+id = "after"
+speaker = "Maren"
+text = "Good morning, Keeper."
+
+[[nodes.choices]]
+text = "Good morning, Maren."

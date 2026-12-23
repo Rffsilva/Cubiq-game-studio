@@ -1,0 +1,7 @@
+body human height=1.65
+pose p: hips bend=8 turn=18; spine bend=6; neck bend=-10 twist=-14; hand_r at=0.34,1.30,0.30; hand_l at=0.42,1.24,-0.14; arms spread=26; foot_r at=0.40,0,0.16; foot_l at=-0.40,0,-0.16 point=16
+pose push: hips bend=0 turn=-4; spine bend=-2 twist=-8; neck bend=0 twist=6; hand_r at=0.52,1.50,0.10; hand_l at=0.42,1.40,-0.18; arms spread=30; foot_r at=0.40,0,0.16; foot_l at=-0.40,0,-0.16 point=16
+at 0 p: hips up=-0.15
+at 0.07 push snap: hips up=-0.10
+at 0.18 push: hips up=-0.10
+at 0.40 p stop: hips up=-0.15

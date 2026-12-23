@@ -1,0 +1,111 @@
+// Emberwick: m_mothking_c. The storm: choir, organ and bells, the call climbing from D to F to G and up to a C sharp that will not resolve.
+meant music last boss battle
+// next: 18.0000   (seconds from the start of this part to the start of the next; the rest of the file is ringing tail)
+tempo 160
+meter 4/4
+key D phrygian
+gain -0.4
+voice ahh
+  osc saw unison=5 detune=22
+  noise 0.12 color=pink hp=900 lp=4000
+  filter hp cut=640 res=0.45
+  filter lp cut=1180 res=0.55
+  amp 0.2 0.5 0.9 0.5
+  pitch vib=4.7/0.13
+  reverb 0.4 0.85
+voice brass
+  osc saw unison=3 detune=7
+  filter lp cut=900 res=0.08 env=1.6 a=0.05 d=0.4 key=0.5
+  amp 0.035 0.3 0.8 0.25
+  reverb 0.25 0.75
+voice high
+  osc saw unison=4 detune=10
+  filter lp cut=2600 res=0.05 key=0.3
+  filter hp cut=250
+  amp 0.09 0.4 0.85 0.4
+  pitch vib=5.5/0.12 glide=0.05
+  reverb 0.3 0.8
+voice organ
+  osc sine
+  osc sine oct=1 level=0.6
+  osc sine oct=2 level=0.3
+  osc sine semi=19 level=0.2
+  osc saw level=0.12 lp=2500
+  amp 0.03 0.2 1 0.2
+  reverb 0.35 0.9
+voice bells
+  osc sine
+  osc sine oct=-1 level=0.5
+  osc sine semi=3.1 level=0.2 decay=1.6
+  osc sine semi=7.05 level=0.14 decay=1
+  osc sine oct=1 level=0.5 decay=1.8
+  osc sine semi=17.8 level=0.14 decay=0.7
+  osc sine semi=24.3 level=0.12 decay=0.45
+  noise 0.12 color=pink hp=500 lp=3000 decay=0.03
+  amp 0.003 3.4 0 1.2
+  tremolo 1.3 0.18
+  reverb 0.4 0.9
+voice taiko
+  osc sine fixed=66
+  osc sine fixed=108 level=0.5 decay=0.22
+  noise 0.9 color=pink lp=1600 hp=90 decay=0.05
+  pitch from=6 time=0.05
+  amp 0.001 0.6 0 0.12
+  drive 0.15
+  reverb 0.22 0.75
+voice tom
+  osc sine fixed=122
+  osc sine fixed=196 level=0.4 decay=0.12
+  noise 0.7 color=pink lp=2500 hp=150 decay=0.04
+  pitch from=4 time=0.05
+  amp 0.001 0.28 0 0.08
+  reverb 0.2 0.7
+voice crash
+  noise 1 color=white hp=2800 lp=11000
+  noise 0.6 color=pink hp=700 lp=3000 decay=0.5
+  amp 0.004 2.2 0 0.8
+  reverb 0.2 0.8
+voice bass
+  osc sine
+  osc tri level=0.6
+  osc saw level=0.18
+  filter lp cut=700 key=0.3
+  amp 0.02 0.5 0.75 0.2
+part tune voice=ahh vol=-11.9
+  | A4 - D5 - | Eb5 - - F5 | Bb5! - - - | D5 - G5 - |
+  | C5 - F5 - | G5 - - Bb5 | C6! - - Ab5 | Bb5 - G5 - |
+  | Bb5 - D6 - | C#6! - - A5 | D6 - F5 - | E5 - A5 - |
+part horns voice=brass vol=-9.8
+  | . . . . | Bb3 - Eb4 - | D4 - F4 - | Bb4! - G4 - |
+  | A3 - C4 F4 | Bb4 - G4 - | Ab4 - Eb4 C4 | G4 - Bb4 - |
+  | D4 - G4 Bb4 | A4 - E4 C#4 | F4 - Bb4 - | A4 - C#5 - |
+part swarm voice=high vol=-13.0
+  | (D4! F4? A4? D5?) (F5 D5? A4? F4?) (D4 F4? A4? D5?) (F5 D5? A4? F4?) | (Eb4! G4? Bb4? Eb5?) (G5 Eb5? Bb4? G4?) (Eb4 G4? Bb4? Eb5?) (G5 Eb5? Bb4? G4?) | (D4! F4? Bb4? D5?) (F5 D5? Bb4? F4?) (D4 F4? Bb4? D5?) (F5 D5? Bb4? F4?) | (D4! G4? Bb4? D5?) (G5 D5? Bb4? G4?) (D4 G4? Bb4? D5?) (G5 D5? Bb4? G4?) |
+  | (F4! A4? C5? F5?) (A5 F5? C5? A4?) (F4 A4? C5? F5?) (A5 F5? C5? A4?) | (D4! G4? Bb4? D5?) (G5 D5? Bb4? G4?) (D4 G4? Bb4? D5?) (G5 D5? Bb4? G4?) | (Eb4! Ab4? C5? Eb5?) (Ab5 Eb5? C5? Ab4?) (Eb4 Ab4? C5? Eb5?) (Ab5 Eb5? C5? Ab4?) | (Eb4! G4? Bb4? Eb5?) (G5 Eb5? Bb4? G4?) (Eb4 G4? Bb4? Eb5?) (G5 Eb5? Bb4? G4?) |
+  | (D4! G4? Bb4? D5?) (G5 D5? Bb4? G4?) (D4 G4? Bb4? D5?) (G5 D5? Bb4? G4?) | (E4! A4? Db5? E5?) (A5 E5? Db5? A4?) (E4 A4? Db5? E5?) (A5 E5? Db5? A4?) | (D4! F4? Bb4? D5?) (F5 D5? Bb4? F4?) (D4 F4? Bb4? D5?) (F5 D5? Bb4? F4?) | (E4! A4? Db5? E5?) (A5 E5? Db5? A4?) (E4 A4? Db5? E5?) (A5 E5? Db5? A4?) |
+part organ voice=organ vol=-24.3
+  | [D4 F4 A4] | [Eb4 G4 Bb4]@0.65 | [D4 F4 Bb4]@0.75 | [D4 G4 Bb4]@0.6 |
+  | [C4 F4 A4] | [D4 G4 Bb4]@0.65 | [Eb4 Ab4 C5]@0.75 | [Eb4 G4 Bb4]@0.6 |
+  | [D4 G4 Bb4] | [Db4 E4 A4]@0.65 | [D4 F4 Bb4]@0.75 | [Db4 E4 A4]@0.6 |
+part bells voice=bells vol=-8.8
+  | D4 - - - | . . . . | Bb3 - - - | . . . . |
+  | F4 - - - | . . . . | Eb4 - - - | . . . . |
+  | G4 - - - | A4? - - - | D4 - - - | A4 - E4? - |
+part drum voice=taiko vol=-8.4
+  | X . . x . . X . | x . x . X . x x | X . . x . . X . | x . x . X x x x |
+part tom voice=tom vol=-5.1
+  | . x? x? . x? x? . x? | . x? . x . x? . . | . x? x? . x? x? . x? | . x . x . x x x |
+part crash voice=crash vol=-9.4
+  | x . . . | . . . . | x . . . | . . . . |
+  | x . . . | . . . . | x . . . | . . . . |
+  | x . . . | x . . . | x . . . | . . x . |
+part low voice=bass vol=-10.4
+  | D2! - - D2 - - A2? - | Eb2! - - Eb2 - - Bb2? - | Bb2! - - Bb2 - - F2? - | G2! - - G2 - - D2? - |
+  | F2! - - F2 - - C3? - | G2! - - G2 - - D2? - | Ab2! - - Ab2 - - Eb2? - | Eb2! - - Eb2 - - Bb2? - |
+  | G2! - - G2 - - D2? - | A2! - - A2 - - E2? - | Bb2! - - Bb2 - - F2? - | A2! - - A2 - - E2? - |
+envelope hop=100ms   // the last notes ring on past the end, then fade before the 20 s limit
+~ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+~ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+~ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+~ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -0.5 -1 -1.5 -2 -3 -4 -5 -6 -8 -10 -12 -15 -18 -22 -27 -33 -40 -50 -65
+~ -80 -80 -80 -80 -80 -80 -80

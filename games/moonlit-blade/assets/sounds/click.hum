@@ -1,0 +1,17 @@
+gain 12
+length 0.35
+voice c
+  noise 1 color=white hp=1200 lp=7000
+  amp 0.001 0.03 0 0.02
+voice w
+  noise 1 color=pink lp=1200 hp=300
+  amp 0.001 0.06 0 0.03
+  level -3
+voice r
+  osc sine fm=3.1:0.7 fmdecay=0.05
+  amp 0.001 0.18 0 0.05
+  level -17
+at 0 c x 0.05
+at 0.004 w x 0.08
+at 0 r C7 0.25
+at 0.055 c x 0.04 0.6

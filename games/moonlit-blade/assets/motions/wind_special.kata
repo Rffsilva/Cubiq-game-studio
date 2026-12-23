@@ -1,0 +1,17 @@
+body human height=1.65
+pose a: hips turn=-24 bend=-2; spine bend=-3; chest twist=16; neck twist=8 bend=2; hand_r at=-0.02,1.50,0.42; hand_l at=0.46,1.22,-0.16; arms spread=20; foot_l at=0.20,0,-0.10 point=26; foot_r at=-0.18,0,0.10
+pose sweep: hips bend=8; spine bend=8 twist=8; neck bend=-8; hand_r at=0.12,1.14,0.60; hand_l at=0.06,1.34,-0.56; arms spread=66; foot_r at=0.08,0,0.16; foot_l at=-0.06,0,-0.14 point=30
+pose tip: hips bend=4; spine bend=2 twist=8; neck bend=-4; hand_r at=0.12,1.36,0.58; hand_l at=0.06,1.10,-0.58; arms spread=66; foot_r at=0.06,0,0.08 point=40; foot_l at=0.10,0.30,-0.12
+pose end: hips bend=10; spine bend=10 twist=-10; neck bend=-14 twist=10; hand_r at=0.46,0.86,-0.24; hand_l at=-0.12,1.36,-0.50; arms spread=30; foot_r at=0.40,0,0.16; foot_l at=-0.40,0,-0.16 point=16
+at 0 a: hips turn=-24 up=-0.06
+at 0.18 sweep: hips turn=60 up=-0.20
+at 0.36 tip: hips turn=-160 up=-0.04
+at 0.60 sweep: hips turn=-450 up=-0.20
+at 0.84 tip: hips turn=-740 up=-0.04
+at 1.08 sweep: hips turn=-1030 up=-0.18
+at 1.24 end: hips turn=-1100 up=-0.22
+at 1.60 end stop: hips turn=-1080 up=-0.18
+event 0.30 hit
+event 0.55 hit
+event 0.80 hit
+event 1.05 hit

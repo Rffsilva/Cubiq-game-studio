@@ -1,0 +1,42 @@
+format = 1
+model = "82a7255c3e56207222ecdfc395b2ee9b"
+size = [
+    3,
+    6,
+    2,
+]
+solid = 9
+description = "part of the model bram"
+source = "part of assets/clay/bram.clay"
+created = "2026-12-22T20:55:10Z"
+materials = [
+    [
+    802,
+    5,
+],
+    [
+    1268,
+    1,
+],
+    [
+    1702,
+    1,
+],
+    [
+    1703,
+    1,
+],
+    [
+    1704,
+    1,
+],
+]
+
+[fine]
+model = "f1e63a0a633e35cc39a52f54aeb7b543"
+size = [
+    10,
+    24,
+    8,
+]
+detail = 4

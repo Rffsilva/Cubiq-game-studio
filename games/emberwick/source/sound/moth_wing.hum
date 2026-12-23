@@ -1,0 +1,48 @@
+// Emberwick: moth_wing. Big soft wings: ten quick strokes of felt with a low body under them.
+meant moth wings fluttering soft and low
+length 0.7
+gain -12.6
+voice felt
+  noise 1 color=pink
+  filter bp cut=780 res=0.2 env=0.8 a=0.02 d=0.03
+  amp 0.02 0.035 0 0.02
+  level 18
+voice body
+  noise 1 color=brown hp=48 lp=360
+  amp 0.014 0.04 0 0.02
+  level 17
+  drive 0.15
+voice dust
+  noise 1 color=white hp=2500 lp=7000
+  amp 0.02 0.03 0 0.02
+  level 3
+at 0.000 felt x 0.05 0.55
+at 0.006 body x 0.05 0.55
+at 0.000 dust x 0.05 0.55
+at 0.064 felt x 0.05 0.80
+at 0.070 body x 0.05 0.80
+at 0.064 dust x 0.05 0.80
+at 0.116 felt x 0.05 0.95
+at 0.122 body x 0.05 0.95
+at 0.116 dust x 0.05 0.95
+at 0.180 felt x 0.05 1.00
+at 0.186 body x 0.05 1.00
+at 0.180 dust x 0.05 1.00
+at 0.232 felt x 0.05 0.95
+at 0.238 body x 0.05 0.95
+at 0.232 dust x 0.05 0.95
+at 0.296 felt x 0.05 0.85
+at 0.302 body x 0.05 0.85
+at 0.296 dust x 0.05 0.85
+at 0.348 felt x 0.05 0.75
+at 0.354 body x 0.05 0.75
+at 0.348 dust x 0.05 0.75
+at 0.412 felt x 0.05 0.60
+at 0.418 body x 0.05 0.60
+at 0.412 dust x 0.05 0.60
+at 0.464 felt x 0.05 0.45
+at 0.470 body x 0.05 0.45
+at 0.464 dust x 0.05 0.45
+at 0.528 felt x 0.05 0.30
+at 0.534 body x 0.05 0.30
+at 0.528 dust x 0.05 0.30

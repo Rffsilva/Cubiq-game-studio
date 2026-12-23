@@ -1,0 +1,8 @@
+//! pace=0.8
+body human height=1.66
+base walk
+at 0: spine bend=9; neck bend=-8; chest twist=-8.0; neck twist=4.8; arm_l swing=21 spread=17; arm_r swing=-13 spread=17; elbow_l bend=36; elbow_r bend=16
+at 0.275: spine bend=9; neck bend=-8; chest twist=-2.0; neck twist=1.2; arm_l swing=8 spread=17; arm_r swing=-0 spread=17; elbow_l bend=28; elbow_r bend=24
+at 0.55: spine bend=9; neck bend=-8; chest twist=8.0; neck twist=-4.8; arm_l swing=-13 spread=17; arm_r swing=21 spread=17; elbow_l bend=16; elbow_r bend=36
+at 0.825: spine bend=9; neck bend=-8; chest twist=2.0; neck twist=-1.2; arm_l swing=-0 spread=17; arm_r swing=8 spread=17; elbow_l bend=24; elbow_r bend=28
+wave hips lean=4 every=1.1

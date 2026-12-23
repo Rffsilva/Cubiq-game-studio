@@ -1,0 +1,14 @@
+description = ""
+burst = 60
+rate = 0.0
+duration = 0.0
+life = [0.25, 0.6]
+speed = [6.0, 14.0]
+direction = [0.0, 1.0, 0.0]
+spread = 24.0
+radius = 0.3
+gravity = 0.0
+drag = 2.0
+size = [0.08, 0.01]
+materials = ["fx_wind", "fx_white"]
+spin = true

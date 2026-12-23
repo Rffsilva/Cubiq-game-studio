@@ -1,0 +1,25 @@
+bars = true
+ease = true
+
+[[keys]]
+t = 0.0
+pos = [87.0, -3.2, 17.4]
+look_at = [84.0, -3.6, 20.2]
+fov = 60.0
+
+[[keys]]
+t = 3.0
+pos = [86.2, -3.4, 18.6]
+look_at = [84.0, -3.4, 20.2]
+fov = 60.0
+
+[[keys]]
+t = 6.0
+pos = [84.0, -2.6, 17.4]
+look_at = [84.0, -3.6, 20.2]
+fov = 60.0
+
+[[captions]]
+t = 0.4
+seconds = 5.0
+text = "The blast flame. It has been waiting for somebody to say: go on, then."

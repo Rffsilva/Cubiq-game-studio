@@ -1,0 +1,31 @@
+// Emberwick: vane_flap. Sheets of iron that have learned to beat: a buckling thunder in each stroke.
+meant iron sheet wings flapping
+length 0.95
+gain -5.4
+voice sheet
+  noise 1 color=pink
+  filter bp cut=1050 res=0.45 env=-0.8 d=0.1
+  amp 0.004 0.11 0 0.05
+  level 19
+  drive 0.2
+voice air
+  noise 1 color=white
+  filter bp cut=700 res=0.25 env=1 a=0.06 d=0.1
+  amp 0.05 0.12 0 0.05
+  level 16
+voice low
+  noise 1 color=brown hp=48 lp=300
+  amp 0.004 0.14 0 0.06
+  level 18
+  drive 0.15
+at 0.000 sheet x 0.13 0.95
+at 0.000 air x 0.16 0.95
+at 0.015 low x 0.14 0.95
+at 0.270 sheet x 0.13 0.85
+at 0.270 air x 0.16 0.85
+at 0.285 low x 0.14 0.85
+at 0.530 sheet x 0.13 1.00
+at 0.530 air x 0.16 1.00
+at 0.545 low x 0.14 1.00
+ring: 0.010:169:-10:200:90 0.010:298:-10:145:90 0.010:455:-13:113:90 0.010:672:-12:88:90 0.010:1011:-16:70:90 0.280:167:-9:200:90 0.280:298:-12:145:90 0.280:466:-11:113:90 0.280:688:-14:88:90 0.280:1012:-17:70:90
+ring: 0.540:172:-8:200:90 0.540:295:-10:145:90 0.540:461:-10:113:90 0.540:684:-13:88:90 0.540:992:-16:70:90

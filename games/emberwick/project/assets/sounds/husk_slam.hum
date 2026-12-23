@@ -1,0 +1,42 @@
+// Emberwick: husk_slam. Iron lamp and wet weight on stone.
+meant drowned man slamming his lamp and chain down
+length 1.1
+envelope hop=2ms   // no tick at the start
+~ -50 -14 -5 -1 0
+gain -12.6
+voice iron
+  noise 1 color=white
+  filter bp cut=1450 res=0.6
+  amp 0.004 0.1 0 0.05
+  level 21
+  drive 0.2
+voice wetb
+  noise 1 color=pink hp=150 lp=2200
+  amp 0.002 0.2 0 0.08
+  level 20
+  drive 0.2
+voice low
+  noise 1 color=brown hp=48 lp=240
+  amp 0.002 0.4 0 0.15
+  level 20
+  drive 0.15
+voice splat
+  noise 1 color=white hp=800 lp=5000
+  amp 0.02 0.25 0 0.1
+  level 10
+voice chain
+  noise 1 color=white
+  filter bp cut=2700 res=0.7
+  amp 0.001 0.05 0 0.03
+  level 20
+  drive 0.2
+at 0.000 iron x 0.14 1.00
+at 0.000 wetb x 0.28 1.00
+at 0.000 low x 0.5 1.00
+at 0.020 splat x 0.35 0.90
+at 0.050 chain x 0.06 0.90
+at 0.100 chain x 0.06 0.70
+at 0.150 chain x 0.06 0.80
+at 0.230 chain x 0.06 0.50
+at 0.340 chain x 0.06 0.35
+ring: 0.000:58:7:420:90 0.000:487:-3:420:90 0.000:823:-3:340:90 0.000:1291:-4:280:90 0.000:1977:-7:200:90 0.000:2710:-10:150:90

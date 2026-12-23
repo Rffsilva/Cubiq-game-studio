@@ -1,0 +1,71 @@
+// Emberwick: rock_break. A deep split, then the pieces roll away.
+meant rock breaking apart
+length 1.5
+envelope hop=2ms   // no tick at the start
+~ -50 -14 -5 -1 0
+gain -7.9
+voice split
+  noise 1 color=white hp=700 lp=6000
+  amp 0.001 0.07 0 0.04
+  level 19
+  drive 0.2
+voice crunch
+  noise 1 color=pink hp=200 lp=2200
+  amp 0.004 0.22 0 0.08
+  level 20
+  drive 0.2
+voice low
+  noise 1 color=brown hp=48 lp=260
+  amp 0.002 0.35 0 0.12
+  level 19
+  drive 0.15
+voice stone
+  noise 1 color=pink
+  filter bp cut=700 res=0.55
+  amp 0.001 0.07 0 0.03
+  level 19
+  drive 0.2
+voice chip
+  noise 1 color=white
+  filter bp cut=2100 res=0.6
+  amp 0.001 0.03 0 0.02
+  level 12
+at 0.000 split x 0.1 1.00
+at 0.055 split x 0.08 0.60
+at 0.000 crunch x 0.3 1.00
+at 0.000 low x 0.45 1.00
+at 0.130 crunch x 0.2 0.70
+at 0.127 stone x 0.086 0.43
+at 0.143 stone x 0.099 0.92
+at 0.178 stone x 0.094 0.76
+at 0.256 stone x 0.085 0.70
+at 0.261 stone x 0.077 0.39
+at 0.278 stone x 0.097 0.61
+at 0.352 stone x 0.072 0.73
+at 0.463 stone x 0.095 0.51
+at 0.518 stone x 0.087 0.73
+at 0.530 stone x 0.083 0.69
+at 0.532 stone x 0.085 0.58
+at 0.589 stone x 0.089 0.52
+at 0.739 stone x 0.088 0.34
+at 0.748 stone x 0.084 0.38
+at 0.800 stone x 0.079 0.35
+at 0.900 stone x 0.073 0.35
+at 1.098 stone x 0.095 0.21
+at 1.147 stone x 0.1 0.43
+at 0.067 chip x 0.045 0.78
+at 0.090 chip x 0.048 0.54
+at 0.101 chip x 0.044 0.46
+at 0.115 chip x 0.05 0.75
+at 0.134 chip x 0.038 0.35
+at 0.161 chip x 0.03 0.46
+at 0.164 chip x 0.039 0.36
+at 0.293 chip x 0.046 0.58
+at 0.335 chip x 0.042 0.33
+at 0.438 chip x 0.047 0.26
+at 0.520 chip x 0.043 0.50
+at 0.668 chip x 0.04 0.36
+at 0.675 chip x 0.041 0.46
+at 0.796 chip x 0.031 0.26
+at 0.951 chip x 0.038 0.31
+at 1.071 chip x 0.031 0.39

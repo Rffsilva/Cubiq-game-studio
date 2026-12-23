@@ -1,0 +1,9 @@
+tempo 63
+key D minor
+reverb 0.3
+voice koto = harp
+voice low = pad: level -17; filter hp cut=220
+voice shaku = flute: level -3; pitch vib=4.5/0.12 glide=0.05
+koto oct=4: | D4 A4 Bb4 D5 | F5 - E5 D5 | Bb4 A4 G4 - | A4 - - . |
+low: | [D2 A2] | [F2 C3] | [G2 D3] | [A2 E3] |
+shaku: | . | A5 - G5 F5 | D5 - - E5 | A4 - - - |

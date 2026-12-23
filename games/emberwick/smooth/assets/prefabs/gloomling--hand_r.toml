@@ -1,0 +1,30 @@
+format = 1
+model = "6f111482bd6e06a04c9615bff2f3afcc"
+size = [
+    4,
+    4,
+    3,
+]
+solid = 2
+description = "part of the model gloomling"
+source = "part of assets/clay/gloomling.clay"
+created = "2026-12-22T21:54:33Z"
+materials = [
+    [
+    2127,
+    1,
+],
+    [
+    2141,
+    1,
+],
+]
+
+[fine]
+model = "e682abd7c21d6273dd2158709634fd02"
+size = [
+    13,
+    16,
+    10,
+]
+detail = 4

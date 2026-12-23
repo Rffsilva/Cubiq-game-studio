@@ -1,0 +1,9 @@
+model flame_gale "the gale flame: a pale green fire that turns like the wind"
+style painted shade=0.5 edges=0.35 light=0.35 grain=0 sat=1 bright=1.12 round=0
+color a #58d8a0 glow=1
+color b #a8ffd0 glow=1
+color c #f4fff8 glow=1
+tube 0.15*cos(i*48)*(1-i/18),0.08+0.042*i,0.15*sin(i*48)*(1-i/18) 0.15*cos(i*48+24)*(1-i/18),0.1+0.042*i,0.15*sin(i*48+24)*(1-i/18) 0.15*cos(i*48+48)*(1-(i+1)/18),0.122+0.042*i,0.15*sin(i*48+48)*(1-(i+1)/18) r=0.062-0.0032*i copies=17 color=b
+tube 0.15*cos(i*48+180)*(1-i/16),0.07+0.036*i,0.15*sin(i*48+180)*(1-i/16) 0.15*cos(i*48+204)*(1-i/16),0.09+0.036*i,0.15*sin(i*48+204)*(1-i/16) 0.15*cos(i*48+228)*(1-(i+1)/16),0.106+0.036*i,0.15*sin(i*48+228)*(1-(i+1)/16) r=0.055-0.003*i copies=15 color=a
+tube 0,0.06,0 0,0.3,0 0.02,0.55,0 r=0.1,0.11,0.02 color=c
+tube 0,0,0 0.12,0.05,0.08 0.13,0.12,0.2 r=0.022,0.018,0.003 at=0.13*cos(i*120),0.3+0.09*i,0.13*sin(i*120) turn=0,0,i*120 copies=3 color=b

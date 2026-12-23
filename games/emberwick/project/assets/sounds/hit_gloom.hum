@@ -1,0 +1,39 @@
+// Emberwick: hit_gloom. A dull slap in wet fur, the shell gives, soot puffs out.
+meant pole striking wet fur and shell
+length 0.5
+envelope hop=2ms   // no tick at the start
+~ -50 -14 -5 -1 0
+gain -6.0
+voice slap
+  noise 1 color=pink hp=250 lp=2600
+  amp 0.004 0.09 0 0.04
+  level 15
+  drive 0.2
+voice wet
+  noise 1 color=white
+  filter bp cut=1300 res=0.45 env=-1.6 d=0.13
+  amp 0.004 0.22 0 0.06
+  level 17
+  drive 0.2
+voice shell
+  noise 1 color=white
+  filter bp cut=2300 res=0.6
+  amp 0.002 0.035 0 0.02
+  level 24
+voice thud
+  noise 1 color=brown hp=70 lp=300
+  amp 0.001 0.1 0 0.05
+  level 9
+  drive 0.15
+voice soot
+  noise 1 color=white hp=2500 lp=8000
+  amp 0.03 0.25 0 0.1
+  level -2
+at 0.000 slap x 0.12 1.00
+at 0.000 thud x 0.16 1.00
+at 0.012 wet x 0.2 0.90
+at 0.018 shell x 0.05 1.00
+at 0.041 shell x 0.05 0.70
+at 0.070 shell x 0.05 0.80
+at 0.105 shell x 0.05 0.40
+at 0.050 soot x 0.3 0.80

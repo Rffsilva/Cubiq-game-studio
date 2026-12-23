@@ -1,0 +1,81 @@
+start = "first"
+starts = ["waiting", "found", "after", "dawn"]
+
+[[nodes]]
+id = "first"
+speaker = "Pip"
+text = "I am not scared. I am LOOKING for something. It is different."
+
+[[nodes.choices]]
+text = "What are you looking for?"
+goto = "cat"
+
+[[nodes.choices]]
+text = "Good luck."
+
+[[nodes]]
+id = "cat"
+speaker = "Pip"
+text = "Soot! He is black and it is night so it is really unfair. He likes high places and the smell of bread."
+
+[[nodes.choices]]
+text = "I will find him."
+goto = "yes"
+
+[nodes.choices.set]
+quest_cat = "active"
+
+[[nodes.choices]]
+text = "I cannot right now."
+
+[[nodes]]
+id = "yes"
+speaker = "Pip"
+text = "You have to say 'Soot, you are a duke.' Otherwise he does not come."
+
+[[nodes.choices]]
+text = "Soot, you are a duke."
+
+[[nodes]]
+id = "waiting"
+speaker = "Pip"
+text = "High places. Bread. Duke. Have you got all that?"
+
+[[nodes.choices]]
+text = "I have got all that."
+
+[[nodes]]
+id = "found"
+speaker = "Pip"
+text = "You have a lump in your coat. The lump is PURRING."
+
+[[nodes.choices]]
+text = "Here is your duke."
+goto = "thanks"
+
+[nodes.choices.set]
+cat_home = true
+
+[[nodes]]
+id = "thanks"
+speaker = "Pip"
+text = "SOOT! You are in so much trouble. Here, these floated into my room. You can have them, I have named them all but they do not mind."
+
+[[nodes.choices]]
+text = "Look after him."
+
+[[nodes]]
+id = "after"
+speaker = "Pip"
+text = "Soot says you walk too loud. He means it nicely."
+
+[[nodes.choices]]
+text = "Goodbye, Pip. Goodbye, Soot."
+
+[[nodes]]
+id = "dawn"
+speaker = "Pip"
+text = "I stayed up ALL night. I saw all of it. When I am big I am going to be the lamp."
+
+[[nodes.choices]]
+text = "Good morning, Pip."

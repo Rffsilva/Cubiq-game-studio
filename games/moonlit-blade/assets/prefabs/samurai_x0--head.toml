@@ -1,0 +1,42 @@
+format = 1
+model = "fbd10550914b1ef8fe9dfa16f139c38e"
+size = [
+    4,
+    4,
+    3,
+]
+solid = 17
+description = "part of the model samurai_x0"
+source = "part of assets/clay/samurai_x0.clay"
+created = "2026-12-22T20:48:32Z"
+materials = [
+    [
+    256,
+    8,
+],
+    [
+    273,
+    3,
+],
+    [
+    587,
+    3,
+],
+    [
+    625,
+    2,
+],
+    [
+    626,
+    1,
+],
+]
+
+[fine]
+model = "4d0a70d3186beaf171c99070a1f2c2ee"
+size = [
+    13,
+    15,
+    12,
+]
+detail = 4

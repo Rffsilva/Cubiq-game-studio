@@ -1,0 +1,111 @@
+model maren "Maren, the old keeper of the light: long white braid, dark blue keeper's coat with brass buttons, a grey shawl, keys at the belt"
+style painted shade=0.5 edges=0.35 light=0.35 grain=0 sat=1 bright=1.12 round=0
+color skin #be8467 rough=0.65
+color blush #b0614a
+color lips #944036
+color lash #3a2c2c
+color iris #4d7fa0
+color eyewhite #efe9de
+color hair #e9e6df to=#c6c8cc along=down rough=0.6
+color brow #cfccc6
+color coat #2f4664 to=#22344e along=down rough=0.75
+color trim #c9a04a rough=0.5
+color seam #1b2839
+color shawl #8d98a0 to=#6f7b86 along=down rough=0.9
+color fringe #b9c0c4
+color dress #54424e rough=0.85
+color boot #3a2a24 rough=0.55
+color bootcuff #5a4335
+color sole #211915
+color belt #54392a
+color brass #dcae52 rough=0.35 metal=0.6
+color iron #59616a rough=0.4 metal=0.6
+meant arm=2 leg=2 head=1 coatb=2 coats=2 coatf=2 braid=1
+//use people
+body human height=1.7 heads=6.5 build=0.95 female=0.5 muscle=0.05 shoulders=0.88 limbs=0.92 hands=1.1 feet=1.1 face=0 top=coat sleeves=coat arms=coat bottom=dress shins=dress shoes=boot skin=skin
+bare head
+bare chest
+bare arm_l
+bare arm_r
+bare elbow_l
+bare elbow_r
+bare hand_l
+bare hand_r
+bare hips
+bare spine
+to hips
+  use seat w=0.125 d=0.095 color=dress
+to head
+  use face size=head_size age=1 brows=brow jaw=0.9 nose=1.12 cheek=0.96 open=0.88
+part hairdo on head at=0,0,0
+  let s = head_size
+  ball at=-s*0.08,s*0.67,0 size=s*0.92,s*0.78,s*0.83 color=hair
+  cut hull s*0.9,s*0.78,-s*0.16 s*0.9,s*0.78,s*0.16 s*0.9,s*0.5,-s*0.4 s*0.9,s*0.5,s*0.4 s*0.9,-s*0.3,-s*0.5 s*0.9,-s*0.3,s*0.5 s*0.22,s*0.78,-s*0.14 s*0.22,s*0.78,s*0.14 s*0.14,s*0.5,-s*0.36 s*0.14,s*0.5,s*0.36 s*0.08,-s*0.3,-s*0.5 s*0.08,-s*0.3,s*0.5 color=hair
+  // combed back from a middle parting, in heavy strands
+  tube s*0.26,s*0.93,s*0.03 s*0.34,s*0.76,s*0.22 s*0.16,s*0.52,s*0.4 -s*0.2,s*0.34,s*0.36 r=s*0.05,s*0.075,s*0.075,s*0.05 pair color=hair
+  tube s*0.12,s*1.02,s*0.05 s*0.08,s*0.86,s*0.32 -s*0.12,s*0.6,s*0.42 -s*0.36,s*0.36,s*0.26 r=s*0.06,s*0.075,s*0.075,s*0.05 pair color=hair
+  tube -s*0.12,s*1.05,s*0.05 -s*0.32,s*0.86,s*0.24 -s*0.44,s*0.6,s*0.22 -s*0.46,s*0.36,s*0.06 r=s*0.06,s*0.075,s*0.075,s*0.06 pair color=hair
+  // loose wisps
+  tube s*0.24,s*0.62,s*0.35 s*0.22,s*0.4,s*0.41 s*0.16,s*0.2,s*0.38 r=s*0.03,s*0.028,s*0.008 pair color=hair
+  ball at=-s*0.42,s*0.32,0 size=s*0.34,s*0.34,s*0.36 color=hair
+part braid on hairdo at=-s*0.55,s*0.24,0
+  ring r=0.03 thick=0.02 at=0,0,0 color=trim
+  ball at=-0.009*i-0.006*(i%2),-0.03-0.045*i,0.013-0.026*(i%2) size=0.066,0.066,0.072 copies=4 color=hair
+part braid2 on braid at=-0.035,-0.185,0
+  ball at=-0.007*i-0.006*(i%2),-0.0-0.045*i,0.013-0.026*(i%2) size=0.062,0.064,0.068 copies=5 color=hair
+part braid3 on braid2 at=-0.03,-0.2,0
+  ball at=-0.006*(i%2),-0.0-0.04*i,0.011-0.022*(i%2) size=0.056,0.058,0.06 copies=3 color=hair
+  ring r=0.022 thick=0.018 at=0,-0.115,0 color=trim
+  tube 0,-0.11,0 0,-0.15,0 0,-0.2,0 r=0.02,0.028,0.006 color=hair
+to chest
+  let t = body_unit
+  use trunk sh=shoulder w=0.152 d=0.113
+  // the double row of brass buttons and the lapel
+  ball at=0.108,-0.035-0.06*i,0.055 size=0.03,0.032,0.032 copies=2 pair color=brass
+  tube 0.116,0.02,0.0 0.112,-0.15,0.0 r=0.008 color=seam
+part shawl on chest at=-0.004,0,0
+  // a grey shawl over both shoulders, crossed and pinned in front, its corner hanging behind
+  tube 0,0.25,0 0,0.222,0 0,0.17,0 0,0.09,0 0,0.03,0 r=0.066x0.072,0.094x0.112,0.128x0.192,0.152x0.232,0.16x0.24 wide=front flat color=shawl
+  cut tube 0,0.05,0 0,-0.1,0 r=0.132x0.212,0.14x0.22 wide=front flat color=shawl
+  hull -0.13,0.13,-0.15 -0.13,0.13,0.15 -0.165,0.04,-0.17 -0.165,0.04,0.17 -0.175,-0.2,0 -0.12,0.04,-0.17 -0.12,0.04,0.17 -0.14,-0.2,0 -0.19,0.06,0 round=0.01 color=shawl
+  tube -0.17,0.03-0.043*i,0.165-0.03*i -0.178,-0.012-0.043*i,0.163-0.03*i r=0.0105 copies=6 pair color=fringe
+  cut hull 0.4,0.3,-0.03 0.4,0.3,0.03 0.03,0.3,-0.03 0.03,0.3,0.03 0.4,0.16,0 0.03,0.16,0 color=shawl
+  // hem in front: rising in a flat curve to the pin
+  cut hull 0.4,0.06,0 -0.1,0.06,0 0.4,0.005,-0.3 0.4,0.005,0.3 -0.1,0.005,-0.3 -0.1,0.005,0.3 0.4,-0.3,-0.3 0.4,-0.3,0.3 -0.1,-0.3,-0.3 -0.1,-0.3,0.3 color=shawl
+  tube 0.07,0.235,0.06 0.13,0.17,0.035 0.15,0.12,0.0 0.155,0.055,-0.035 r=0.026x0.014,0.03x0.015,0.03x0.015,0.026x0.013 wide=right pair color=shawl
+  ball at=0.168,0.125,0 size=0.03,0.046,0.046 color=brass
+  tube -0.07,0.27,0.05 0.0,0.262,0.075 0.055,0.24,0.055 r=0.018x0.026 wide=up pair color=coat
+to arm_l
+  tube 0,0.01,0 0,-0.1,0.004 0,-0.275,0.004 r=0.054,0.052,0.048 color=coat
+to arm_r
+  tube 0,0.01,0 0,-0.1,0.004 0,-0.275,0.004 r=0.054,0.052,0.048 color=coat
+def cuffarm "forearm in a coat sleeve with a trimmed cuff"
+  tube 0,0.02,0 0,-0.1,0 0.002,-0.19,0 r=0.047,0.048,0.054 color=coat
+  lathe 0.05,-0.15 0.062,-0.148 0.064,-0.195 0.04,-0.2 0,-0.19 color=coat
+  ring r=0.058 thick=0.016 at=0,-0.158,0 color=trim
+  tube 0.004,-0.17,0 0.006,-0.235,0 r=0.026,0.023 color=skin
+end
+to elbow_l
+  use cuffarm
+to elbow_r
+  use cuffarm
+to hand_l
+  use mitt size=body_unit*0.104
+to hand_r
+  use mitt size=body_unit*0.104
+to spine
+  tube 0,-0.03,0 0,0.09,0 0,0.17,0 r=0.1x0.135,0.1x0.135,0.106x0.142 wide=front flat color=coat
+part belt on hips at=0,0.11,0
+  tube 0,-0.026,0 0,0.026,0 r=0.114x0.15 wide=front flat color=belt
+  box at=0.116,0,0 size=0.02,0.062,0.062 round=0.01 color=brass
+  // the ring of keys
+  ring r=0.034 thick=0.012 at=0.05,-0.065,0.155 aim=0,0,1 color=iron
+  tube 0.03+0.022*i,-0.09,0.162 0.02+0.03*i,-0.2+0.02*(i%2),0.172 r=0.01 copies=3 color=iron
+  box at=0.03+0.03*i,-0.195+0.02*(i%2),0.172 size=0.032,0.026,0.012 copies=3 color=brass
+part coatb on hips at=0.118*cos(146),0.095,0.152*sin(146) pair is=panel a=146 half=37 x0=0.118 z0=0.152 x1=0.185 z1=0.215 x2=0.25 z2=0.28 up=0.29 low=0.3 cloth=coat rim=trim rimh=0.02
+part coats on hips at=0.123*cos(86),0.095,0.157*sin(86) pair is=panel a=86 half=34 x0=0.123 z0=0.157 x1=0.19 z1=0.22 x2=0.255 z2=0.285 up=0.29 low=0.3 cloth=coat rim=trim rimh=0.02
+part coatf on hips at=0.118*cos(33),0.095,0.152*sin(33) pair is=panel a=33 half=31 x0=0.118 z0=0.152 x1=0.185 z1=0.215 x2=0.25 z2=0.28 up=0.29 low=0.3 cloth=coat rim=trim n=2 rimh=0.02
+to knee
+  use shaft top=0.2 r=0.06 low=0.35
+pose arm spread=9 swing=6
+pose elbow bend=30

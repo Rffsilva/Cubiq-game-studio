@@ -1,0 +1,20 @@
+// Emberwick: gust. The Gale flame shoves the air.
+meant whoosh of the gale
+length 1.2
+gain -8.9
+voice air
+  noise 1 color=white
+  filter bp cut=520 res=0.3 env=1.9 a=0.18 d=0.6
+  amp 0.14 0.55 0 0.25
+  level 16
+voice low
+  noise 1 color=pink hp=70 lp=600
+  amp 0.1 0.5 0 0.25
+  level 20
+voice leaf
+  noise 1 color=white hp=3200 lp=9000
+  amp 0.2 0.5 0 0.25
+  level 1
+at 0.000 air x 0.95 1.00
+at 0.000 low x 0.8 1.00
+at 0.080 leaf x 0.8 0.90

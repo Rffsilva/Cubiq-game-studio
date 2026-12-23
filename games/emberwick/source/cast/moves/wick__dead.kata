@@ -1,0 +1,21 @@
+body human height=1.75
+hold pole hand_r length=1.08 butt=0.62 angle=80
+meant fall
+lag 0.02
+pose a: hips bend=4; spine bend=6; hand_r at=0.28,1.08,0.30; pole to=0.3,1,0.2; arm_l swing=20 spread=14; elbow_l bend=50; legs swing=3; knees bend=6
+pose stagger: hips bend=14; spine bend=20 lean=6; chest bend=14; neck bend=16; head bend=12; hand_r at=0.30,1.06,0.32; pole to=0.05,1,0.1; hand_l at=0.12,1.02,-0.10; foot_l on=0.06,0,-0.14; foot_r on=-0.08,0,0.14
+pose kneel: hips bend=8; spine bend=18 lean=6; chest bend=12; neck bend=22; head bend=14; legs swing=16 spread=8; knees bend=98; feet point=40; arm_l swing=8 spread=14; elbow_l bend=30; hand_r at=0.34,0.80,0.34; pole to=0.15,1,0.2
+pose tip: hips bend=26 lean=34; spine bend=16 lean=6; chest bend=8; neck bend=16 lean=-8; legs swing=34 spread=4; knees bend=92; feet point=50; arm_l swing=36 spread=6; elbow_l bend=36; arm_r swing=62 spread=20; elbow_r bend=30; pole to=1,0.05,0.3
+pose flat: hips bend=14 lean=84; spine bend=16 lean=2; chest bend=10; neck bend=12 lean=8; head bend=10; leg_l swing=52; knee_l bend=78; leg_r swing=30; knee_r bend=62; feet point=40; arm_l swing=58 spread=-8; elbow_l bend=50; arm_r swing=92 spread=4; elbow_r bend=20; pole to=1,0,0.1
+at 0 a: hips up=-0.02
+at 0.22 stagger: hips up=-0.07 fwd=-0.06
+at 0.55 stagger: hips up=-0.14 fwd=-0.05 lean=4
+at 0.85 kneel: hips fwd=0.02
+at 1.00 kneel: hips fwd=0.03 lean=8
+at 1.26 tip: hips fwd=0.05 right=0.16
+at 1.44 flat snap: hips fwd=0.07 right=0.30
+at 1.52 flat: hips fwd=0.07 right=0.31 lean=80
+at 1.62 flat: hips fwd=0.07 right=0.31
+at 2.0 flat stop: hips fwd=0.07 right=0.31; neck lean=11
+event 0.85 step
+event 1.44 land

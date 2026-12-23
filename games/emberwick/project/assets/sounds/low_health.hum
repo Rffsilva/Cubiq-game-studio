@@ -1,0 +1,27 @@
+// Emberwick: low_health. Two dull beats in the ears and a short tight breath.
+meant heartbeat warning
+length 0.95
+envelope hop=2ms   // no tick at the start
+~ -50 -14 -5 -1 0
+gain -16.7
+voice beat
+  noise 1 color=brown hp=48 lp=420
+  amp 0.006 0.13 0 0.05
+  level 19
+  drive 0.15
+voice ear
+  noise 1 color=pink hp=300 lp=1800
+  amp 0.004 0.08 0 0.04
+  level 23
+  drive 0.2
+voice breath
+  noise 1 color=white
+  filter bp cut=1500 res=0.35 env=0.6 a=0.12 d=0.2
+  amp 0.1 0.22 0 0.1
+  level 7
+at 0.000 beat x 0.17 1.00
+at 0.000 ear x 0.1 0.90
+at 0.210 beat x 0.17 0.75
+at 0.210 ear x 0.1 0.65
+at 0.420 breath x 0.35 0.80
+ring: 0.000:57:4:220:90 0.210:53:1:220:90

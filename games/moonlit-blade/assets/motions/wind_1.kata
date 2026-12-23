@@ -1,0 +1,10 @@
+body human height=1.65
+pose a: hips turn=-24 bend=-2; spine bend=-3; chest twist=16; neck twist=8 bend=2; hand_r at=-0.02,1.50,0.42; hand_l at=0.46,1.22,-0.16; arms spread=20; foot_l at=0.20,0,-0.10 point=26; foot_r at=-0.18,0,0.10
+pose gather: hips bend=6; spine bend=8 twist=-10; neck twist=10 bend=-6; hand_r at=0.24,0.90,-0.24; hand_l at=0.10,1.20,-0.36; arms spread=30; foot_l at=0.12,0,-0.10; foot_r at=-0.06,0.05,0.14
+pose rise: hips bend=-6; spine bend=-8 twist=8; chest twist=10; neck bend=4 twist=-10; hand_r at=0.44,1.68,0.26; hand_l at=-0.14,1.06,-0.50; arms spread=34; foot_r at=0.28,0,0.12; foot_l at=-0.22,0.03,-0.12 point=40
+at 0 a: hips turn=-24 up=-0.06
+at 0.14 gather: hips turn=-40 fwd=0.04 up=-0.16
+at 0.28 rise: hips turn=10 fwd=0.34 up=-0.01
+at 0.38 rise: hips turn=26 fwd=0.44 up=0
+at 0.56 rise stop: hips turn=24 fwd=0.46 up=-0.03
+event 0.24 hit

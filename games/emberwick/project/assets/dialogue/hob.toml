@@ -1,0 +1,107 @@
+start = "first"
+starts = ["again", "done", "dawn"]
+
+[[nodes]]
+id = "first"
+speaker = "Hob"
+text = "Hm. That pole is ash. Good for lamps. Bad for monsters."
+
+[[nodes.choices]]
+text = "Can you make it better?"
+goto = "shop"
+
+[nodes.choices.set]
+met_hob = true
+
+[[nodes.choices]]
+text = "It is all I have."
+goto = "shop"
+
+[nodes.choices.set]
+met_hob = true
+
+[[nodes]]
+id = "again"
+speaker = "Hob"
+text = "Hm. Back."
+
+[[nodes.choices]]
+text = "Look at the pole again."
+goto = "shop"
+
+[[nodes.choices]]
+text = "Just passing."
+
+[[nodes]]
+id = "shop"
+speaker = "Hob"
+text = "You have {glimmers_now} glimmers. They melt into a metal I have never seen come from anywhere else."
+
+[[nodes.choices]]
+text = "Shoe the pole in iron (60 glimmers)."
+goto = "made"
+if = "pole1"
+
+[nodes.choices.set]
+buy_pole1 = true
+
+[[nodes.choices]]
+text = "What would it cost?"
+goto = "cost1"
+if = "pole1_no"
+
+[[nodes.choices]]
+text = "Shoe it in lamp steel (140 glimmers)."
+goto = "made"
+if = "pole2"
+
+[nodes.choices.set]
+buy_pole2 = true
+
+[[nodes.choices]]
+text = "What is next?"
+goto = "cost2"
+if = "pole2_no"
+
+[[nodes.choices]]
+text = "Another time."
+
+[[nodes]]
+id = "cost1"
+speaker = "Hob"
+text = "Sixty glimmers for iron. They like to float where a path is worth walking."
+
+[[nodes.choices]]
+text = "I will find them."
+
+[[nodes]]
+id = "cost2"
+speaker = "Hob"
+text = "Hundred and forty. Lamp steel. My grandfather made one such pole. It is up the tower, holding a window open."
+
+[[nodes.choices]]
+text = "I will find them."
+
+[[nodes]]
+id = "made"
+speaker = "Hob"
+text = "Hm. There. Now it is bad for monsters in the other way."
+
+[[nodes.choices]]
+text = "Thank you, Hob."
+
+[[nodes]]
+id = "done"
+speaker = "Hob"
+text = "Nothing left to teach that pole. It could teach me."
+
+[[nodes.choices]]
+text = "Thank you, Hob."
+
+[[nodes]]
+id = "dawn"
+speaker = "Hob"
+text = "Hm. Sun. ...Good."
+
+[[nodes.choices]]
+text = "Good morning, Hob."

@@ -1,0 +1,142 @@
+model hob "Hob, the smith: a broad man, bald, big copper beard, leather apron, rolled sleeves, a hammer"
+style painted shade=0.5 edges=0.35 light=0.35 grain=0 sat=1 bright=1.12 round=0
+color skin #c88a66 rough=0.6
+color blush #b1623f
+color lips #8f4d3c
+color lash #2a1a14
+color iris #5a6a3a
+color eyewhite #efe7da
+color hair #93471f to=#6f3319 along=down rough=0.7
+color shirt #7d7a68 to=#686655 along=down rough=0.9
+color shirtrim #a09c84
+color leather #6d4429 to=#54331f along=down rough=0.55
+color leatherrim #96653f
+color trouser #3a3f45 to=#2d3136 along=down rough=0.85
+color boot #38291f rough=0.5
+color bootcuff #5c4431
+color sole #1f1814
+color brass #c99a48 rough=0.4 metal=0.6
+color steel #9aa3ab rough=0.35 metal=0.7
+color wood #8a5f3a
+color soot #8c5b42
+// Shared pieces of the people of Emberwick. people.py puts this text into each model at the line "//use people".
+
+// A painterly face made for 1.6 cm voxels: solid head, painted eyes, brows and mouth. s = chin to crown.
+def face "a head with a painted face" size=0.26 skin=skin blush=blush eyes=iris brows=hair age=0 jaw=1 nose=1 cheek=1 lash=lash mouth=lips ear=1 open=1 ey=0.468
+  let s = size
+  let e = s*(ey-0.468)
+  ball at=-s*0.03,s*0.62,0 size=s*0.86,s*0.76,s*0.74 color=skin
+  ball at=s*0.09,s*0.37,0 size=s*0.62,s*0.62,s*0.62*cheek blend=s*0.14 color=skin
+  ball at=s*0.19,s*0.13,0 size=s*0.3,s*0.22,s*0.3*jaw blend=s*0.14 color=skin
+  ball at=s*0.2,s*0.32,s*0.16*cheek size=s*0.26,s*0.24,s*0.22 blend=s*0.12 pair color=skin
+  // brow bone over the sockets
+  tube s*0.37,s*0.575,s*0.03 s*0.35,s*0.59,s*0.15 s*0.27,s*0.56,s*0.25 r=s*0.035,s*0.04,s*0.03 blend=s*0.05 pair color=skin
+  // nose
+  tube s*0.37,s*0.53,0 s*0.43,s*0.41,0 s*0.475,s*0.335,0 r=s*0.03,s*0.036*nose,s*0.052*nose blend=s*0.04 color=skin
+  if ear>0
+    ball at=-s*0.02,s*0.44,s*0.355 size=s*0.15,s*0.22,s*0.07 turn=-8,8,-24 blend=s*0.02 pair color=skin
+    paint ball at=s*0.0,s*0.44,s*0.41 size=s*0.07,s*0.12,s*0.06 pair color=blush
+  end
+  paint ball at=s*0.36,s*0.33,s*0.2 size=s*0.2,s*0.16,s*0.17 blend=s*0.06 pair color=blush
+  paint ball at=s*0.5,s*0.335,0 size=s*0.12,s*0.12,s*0.12 blend=s*0.05 color=blush
+  // eyes: white, a tall iris, a dark line above
+  paint ball at=s*0.38,s*0.468+e,s*0.155 size=s*0.34,s*(0.125*open),s*0.18 pair color=eyewhite
+  paint ball at=s*0.38,s*0.468+e,s*0.148 size=s*0.34,s*(0.14*open),s*0.1 pair color=eyes
+  paint tube s*0.42,s*(0.488+0.035*open)+e,s*0.07 s*0.4,s*(0.505+0.04*open)+e,s*0.15 s*0.33,s*(0.47+0.03*open)+e,s*0.26 r=s*0.05x0.022*s wide=front pair color=lash
+  if age>0
+    paint tube s*0.42,s*0.395,s*0.09 s*0.38,s*0.385,s*0.17 s*0.33,s*0.41,s*0.24 r=s*0.05x0.012*s wide=front pair color=blush
+    dent tube s*0.44,s*0.35,s*0.09 s*0.39,s*0.26,s*0.14 s*0.34,s*0.17,s*0.15 r=s*0.03 by=s*0.02 pair color=blush
+  end
+  paint tube s*0.42,s*0.6+e*0.8,s*0.055 s*0.4,s*0.645+e*0.8,s*0.15 s*0.31,s*0.61+e*0.8,s*0.27 r=s*0.08x0.026*s wide=front pair color=brows
+  paint tube s*0.4,s*0.195,-s*0.085 s*0.43,s*0.185,0 s*0.4,s*0.195,s*0.085 r=s*0.06x0.017*s wide=front color=mouth
+end
+
+// Left or right half of a hanging cloth: a panel of a coat or skirt in two links, joints NAME and NAME_hem.
+// a = middle of the panel seen from above (0 front, 90 side, 180 back), half = half its width in degrees.
+def panel "a hanging panel in two links" a=90 half=34 x0=0.13 z0=0.16 x1=0.2 z1=0.24 x2=0.26 z2=0.3 up=0.26 low=0.26 cloth=coat rim=trim line=seam thick=0.02 rimh=0.032 n=3
+  let w = 2*half/n
+  let ox = x0*cos(a)
+  let oz = z0*sin(a)
+  for c 0..n-1
+    let b = a-half+c*w
+    let d = b+w
+    hull x0*cos(b)-ox,0.012,z0*sin(b)-oz x0*cos(d)-ox,0.012,z0*sin(d)-oz (x0-thick)*cos(b)-ox,0.012,(z0-thick)*sin(b)-oz (x0-thick)*cos(d)-ox,0.012,(z0-thick)*sin(d)-oz \
+      x1*cos(b)-ox,-up,z1*sin(b)-oz x1*cos(d)-ox,-up,z1*sin(d)-oz (x1-thick)*cos(b)-ox,-up,(z1-thick)*sin(b)-oz (x1-thick)*cos(d)-ox,-up,(z1-thick)*sin(d)-oz color=cloth
+  end
+  part hem at=x1*cos(a)-ox,-up,z1*sin(a)-oz
+    let px = x1*cos(a)
+    let pz = z1*sin(a)
+    for c 0..n-1
+      let b = a-half+c*w
+      let d = b+w
+      hull x1*cos(b)-px,0.012,z1*sin(b)-pz x1*cos(d)-px,0.012,z1*sin(d)-pz (x1-thick)*cos(b)-px,0.012,(z1-thick)*sin(b)-pz (x1-thick)*cos(d)-px,0.012,(z1-thick)*sin(d)-pz \
+        x2*cos(b)-px,-low,z2*sin(b)-pz x2*cos(d)-px,-low,z2*sin(d)-pz (x2-thick)*cos(b)-px,-low,(z2-thick)*sin(b)-pz (x2-thick)*cos(d)-px,-low,(z2-thick)*sin(d)-pz color=cloth
+      if rimh>0
+        let t = 0.008
+        hull (x2+t-0.003)*cos(b)-px,-low+rimh,(z2+t-0.003)*sin(b)-pz (x2+t-0.003)*cos(d)-px,-low+rimh,(z2+t-0.003)*sin(d)-pz (x2-thick-t)*cos(b)-px,-low+rimh,(z2-thick-t)*sin(b)-pz (x2-thick-t)*cos(d)-px,-low+rimh,(z2-thick-t)*sin(d)-pz \
+          (x2+t)*cos(b)-px,-low-0.004,(z2+t)*sin(b)-pz (x2+t)*cos(d)-px,-low-0.004,(z2+t)*sin(d)-pz (x2-thick-t)*cos(b)-px,-low-0.004,(z2-thick-t)*sin(b)-pz (x2-thick-t)*cos(d)-px,-low-0.004,(z2-thick-t)*sin(d)-pz color=rim
+      end
+    end
+end
+
+// A fist round a rod that runs front to back.
+def fist "a hand closed round a pole" size=0.19 skin=skin
+  let q = size
+  ball at=0,-q*0.12,0 size=q*0.4,q*0.45,q*0.32 color=skin
+  box at=q*0.0,-q*0.42,q*0.03 size=q*0.5,q*0.5,q*0.38 round=q*0.12 blend=q*0.12 color=skin
+  tube q*0.2-q*0.135*i,-q*0.62,q*0.13 q*0.2-q*0.135*i,-q*0.7,-q*0.02 q*0.2-q*0.135*i,-q*0.56,-q*0.2 r=q*0.085 copies=4 blend=q*0.03 color=skin
+  tube q*0.18,-q*0.2,-q*0.08 q*0.3,-q*0.36,-q*0.2 q*0.16,-q*0.5,-q*0.26 r=q*0.09 blend=q*0.05 color=skin
+end
+
+// A relaxed hand with fingers together, thumb forward.
+def mitt "a relaxed hand" size=0.19 skin=skin
+  let q = size
+  ball at=0,-q*0.1,0 size=q*0.38,q*0.4,q*0.3 color=skin
+  box at=0,-q*0.36,0 size=q*0.46,q*0.46,q*0.26 round=q*0.1 blend=q*0.1 color=skin
+  tube q*0.17-q*0.115*i,-q*0.5,0 q*0.18-q*0.12*i,-q*0.75,-q*0.03 q*0.17-q*0.115*i,-q*(0.96-0.05*abs(i-1.3)),-q*0.12 r=q*0.075,q*0.07,q*0.055 copies=4 blend=q*0.03 color=skin
+  tube q*0.16,-q*0.16,-q*0.02 q*0.31,-q*0.38,-q*0.07 q*0.3,-q*0.6,-q*0.13 r=q*0.085,q*0.075,q*0.055 blend=q*0.06 color=skin
+end
+
+// A tall boot: the shaft goes on the knee, the shoe on foot and toe (made by the body in the same colour).
+def shaft "a boot's shaft with a folded cuff" top=0.2 r=0.075 leather=boot cuff=bootcuff low=0.4
+  lathe r*0.72,-low r*0.8,-low*0.82 r*0.92,-low*0.65 r*1.02,-top-0.03 r*0.98,-top 0,-top smooth color=leather
+  lathe r*1.1,-top-0.075 r*1.22,-top-0.07 r*1.24,-top-0.01 r*1.16,-top+0.006 r*0.9,-top smooth color=cuff
+end
+
+// The seat of a pair of trousers, on the hips; w and d are half width and half depth.
+def seat "the seat of trousers" w=0.15 d=0.115 color=trouser
+  tube 0,0.13,0 0,0.05,0 -0.004,-0.05,0 r=dxw,d*1.03xw*1.03,d*0.94xw*0.98 wide=front flat color=color
+  ball at=-0.004,-0.055,w*0.5 size=d*1.85,0.15,w*0.98 blend=0.03 pair color=color
+end
+
+// The clothed upper body on the chest joint: half depths and widths at shoulder, breast and below.
+def trunk "a clothed upper body" sh=0.18 w=0.165 d=0.12 low=0.95 deep=1 color=coat
+  tube 0,0.19,0 0.0,0.05,0 0.0,-0.15,0 r=d*0.84xw*0.88,d*deepxw,d*low*deepxw*low wide=front flat color=color
+  ball at=-0.005,0.165,sh*0.5 size=d*1.65,0.14,sh*0.98 blend=0.05 pair color=color
+end
+
+body human height=1.85 heads=6.7 build=1.2 muscle=0.75 fat=0.2 shoulders=1.28 limbs=1.28 hands=1.35 feet=1.25 face=0 top=shirt sleeves=shirt arms=skin bottom=trouser shins=boot shoes=boot skin=skin
+bare chest
+bare arm
+bare elbow
+bare hand
+bare foot
+bare head
+bare hips
+bare spine
+bare neck
+bare leg
+bare knee
+bare toe
+to hips
+  ball at=0,0,0 size=0.04 color=skin
+to hand
+  ball at=0,0,0 size=0.04 color=skin
+part hammer on hand_r at=0,-0.09,0 aim=1,-0.18,0
+  tube 0,-0.16,0 0,0.3,0 r=0.019,0.017 color=wood
+  ring r=0.02 thick=0.012 at=0,-0.14,0 color=leatherrim
+  box at=0,0.31,0 size=0.2,0.092,0.092 round=0.012 color=steel
+  hull 0.09,0.275,-0.04 0.09,0.275,0.04 0.09,0.345,-0.04 0.09,0.345,0.04 0.165,0.31,-0.045 0.165,0.31,0.045 color=steel
+pose arm spread=18 swing=5
+pose elbow bend=34
+

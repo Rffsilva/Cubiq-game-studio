@@ -1,0 +1,20 @@
+//! flare=0.2
+//! slide=0:0.1 0.2:-0.34 0.6:-0.34 0.8:-0.1 lampmax=100 soft=0.014
+body human height=1.75
+hold pole hand_r length=1.42 butt=0.28 angle=80
+grip hand_l pole at=-0.19
+meant strike
+lag 0.01
+pose load: hips bend=18; spine bend=14 twist=8; chest bend=4 twist=8; neck bend=-20 twist=-12; hand_r at=0.24,0.98,0.26; pole to=-0.2,0.5,0.8; foot_l on=0.12,0,-0.15; foot_r on=-0.16,0,0.15
+pose up: hips bend=-8; spine bend=-12; chest bend=-10; neck bend=6; hand_r at=0.02,1.92,0.10; pole to=-0.8,0.62,0.05; leg_r swing=-14; knee_r bend=74; foot_r point=30; leg_l swing=34; knee_l bend=70; foot_l point=24
+pose over: hips bend=10; spine bend=8; chest bend=4; neck bend=-8; hand_r at=0.48,1.62,0.06; pole to=0.55,1,0; leg_r swing=6; knee_r bend=40; foot_r point=20; leg_l swing=46; knee_l bend=44; foot_l point=6
+pose hit: hips bend=30; spine bend=22; chest bend=10; neck bend=-34; hand_r at=0.60,0.76,0.05; pole to=1,-0.22,0; foot_l on=0.86,0,-0.17; foot_r on=0.24,0,0.17
+at 0 load: hips up=-0.10
+at 0.14 load: hips up=-0.21 fwd=0.02
+at 0.23 load: hips up=-0.02 fwd=0.10 bend=4; spine bend=0; neck bend=-4; hand_r at=0.20,1.50,0.20; pole to=-0.6,0.8,0.3; foot_l point=30; foot_r point=30
+at 0.34 up: hips up=0.12 fwd=0.26
+at 0.44 over: hips up=0.10 fwd=0.44
+at 0.50 hit: hips up=-0.24 fwd=0.56
+at 0.55 hit: hips up=-0.30 fwd=0.58; hand_r at=0.58,0.70,0.05; pole to=1,-0.27,0
+at 0.80 hit stop: hips up=-0.18 fwd=0.58 bend=20; spine bend=14; neck bend=-22; hand_r at=0.52,0.92,0.06; pole to=1,0.05,0.05
+event 0.49 hit

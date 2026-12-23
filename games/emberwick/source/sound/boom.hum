@@ -1,0 +1,83 @@
+// Emberwick: boom. Clay bursts, the ground jumps, the hill answers and stones come down.
+meant explosion of a clay bomb
+length 2.8
+envelope hop=2ms   // no tick at the start
+~ -50 -14 -5 -1 0
+gain -13.0
+voice burst
+  noise 1 color=white hp=900 lp=7000
+  amp 0.001 0.09 0 0.06
+  level 19
+  drive 0.2
+voice blast
+  noise 1 color=pink hp=120 lp=2600
+  filter lp cut=900 env=2 d=0.35
+  amp 0.002 0.6 0 0.2
+  level 22
+  drive 0.2
+  drive 0.35
+voice deep
+  noise 1 color=brown hp=48 lp=260
+  amp 0.004 0.8 0 0.3
+  drive 0.15
+  level 16
+voice sub
+  osc sine fixed=47
+  osc sine fixed=71 level=0.4 decay=0.5
+  pitch from=11 time=0.22
+  amp 0.004 1.1 0 0.3
+  drive 0.12
+  level 19
+voice hill
+  noise 1 color=pink hp=90 lp=1200
+  amp 0.2 2.4 0 0.5
+  level 19
+voice clay
+  noise 1 color=white
+  filter bp cut=1900 res=0.65
+  amp 0.001 0.04 0 0.02
+  level 10
+voice stone
+  noise 1 color=pink
+  filter bp cut=620 res=0.6
+  amp 0.001 0.07 0 0.03
+  drive 0.2
+  level 16
+voice dust
+  noise 1 color=white hp=1200 lp=5000
+  amp 0.3 1.8 0 0.5
+  level 5
+at 0.000 burst x 0.16 1.00
+at 0.000 blast x 0.8 1.00
+at 0.000 deep x 1.2 1.00
+at 0.000 sub x 1.7 1.00
+at 0.100 hill x 2 0.80
+at 0.200 dust x 1.9 0.80
+at 0.095 clay x 0.049 0.77
+at 0.163 clay x 0.056 0.42
+at 0.225 clay x 0.058 0.61
+at 0.324 clay x 0.045 0.47
+at 0.378 clay x 0.04 0.35
+at 0.401 clay x 0.043 0.28
+at 0.404 clay x 0.055 0.49
+at 0.417 clay x 0.058 0.30
+at 0.533 clay x 0.044 0.27
+at 0.570 clay x 0.055 0.41
+at 0.540 stone x 0.094 0.81
+at 0.760 stone x 0.07 0.67
+at 0.905 stone x 0.098 0.76
+at 0.907 stone x 0.088 0.45
+at 1.037 stone x 0.073 0.38
+at 1.077 stone x 0.093 0.46
+at 1.148 stone x 0.089 0.60
+at 1.271 stone x 0.076 0.55
+at 1.272 stone x 0.073 0.65
+at 1.349 stone x 0.079 0.65
+at 1.429 stone x 0.076 0.47
+at 1.436 stone x 0.095 0.38
+at 1.512 stone x 0.082 0.44
+at 1.583 stone x 0.078 0.53
+at 1.624 stone x 0.095 0.40
+at 1.645 stone x 0.078 0.51
+at 1.646 stone x 0.099 0.23
+ring: 0.000:46:9:900:90 0.000:63:6:500:90

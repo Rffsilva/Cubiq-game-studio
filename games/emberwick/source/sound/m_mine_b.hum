@@ -1,0 +1,77 @@
+// Emberwick: m_mine_b. Deeper: a cello carries the call up from E over the knocking.
+meant mine music tempo=50-110
+// next: 17.7778   (seconds from the start of this part to the start of the next; the rest of the file is ringing tail)
+tempo 108
+meter 4/4
+key E minor
+gain 0.2
+voice solo
+  osc saw unison=2 detune=5
+  osc tri level=0.5
+  filter lp cut=1500 res=0.08 key=0.5
+  amp 0.11 0.5 0.85 0.4
+  pitch vib=5.2/0.14 glide=0.07
+  eq mid=1
+  reverb 0.3 0.8
+voice marimba
+  osc sine
+  osc sine oct=2 level=0.22 decay=0.09
+  osc tri level=0.35 decay=0.3
+  noise 0.1 color=pink hp=400 lp=2500 decay=0.02
+  amp 0.002 0.8 0 0.35
+  reverb 0.28 0.8
+voice pulse
+  osc sine
+  osc saw level=0.35
+  filter lp cut=260 res=0.15 env=1.8 d=0.14 key=0.3
+  amp 0.004 0.28 0.15 0.08
+voice vio
+  osc saw unison=4 detune=11
+  filter lp cut=2000 res=0.05 key=0.4
+  filter hp cut=180
+  amp 0.25 0.5 0.85 0.6
+  pitch vib=5.3/0.09
+  reverb 0.3 0.8
+voice knock
+  noise 1 color=pink
+  filter bp cut=620 res=0.72
+  amp 0.001 0.1 0 0.04
+  reverb 0.35 0.85
+voice pick
+  osc sine fixed=2090
+  osc sine fixed=3310 level=0.6 decay=0.25
+  osc sine fixed=5120 level=0.3 decay=0.12
+  noise 0.5 color=white hp=2500 lp=9000 decay=0.015
+  amp 0.001 0.5 0 0.2
+  reverb 0.4 0.9
+voice deep
+  osc sine fixed=52
+  osc sine fixed=81 level=0.4 decay=0.2
+  noise 0.5 color=pink lp=700 decay=0.06
+  pitch from=7 time=0.06
+  amp 0.002 0.7 0 0.15
+  reverb 0.25 0.85
+part tune voice=solo vol=-9.6
+  | E4 - A4 - | - (B4 C5) - - | B4 - - G4 | E4 - - - |
+  | F4 - A4 - | C5! - - (B4 A4) | B4 - - - | F#4 - D#4 - |
+part bars voice=marimba vol=-2.7
+  | A3 . E4? C4? . A4? E4? . | . C4? A4 . F4? C4? . F4? | B3 . G4? E4? . B4? G4? . | . E4? B4 . G4? E4? . G4? |
+  | A3 . F4? C4? . A4? F4? . | . C4? A4 . E4? C4? . E4? | B3 . F#4? D#4? . B4? F#4? . | . D#4? B4 . F#4? D#4? . F#4? |
+part pulse voice=pulse vol=-0.2
+  | A2! . A2? A2? . A2? . A2 | F2! . F2? F2? . F2? . F2 | E2! . E2? E2? . E2? . E2 | E2! . E2? E2? . E2? . E2 |
+  | F2! . F2? F2? . F2? . F2 | A2! . A2? A2? . A2? . A2 | B2! . B2? B2? . B2? . B2 | B2! . B2? B2? . B2? . B2 |
+part dark voice=vio vol=-20.0
+  | [A3 E4] | [A3 F4] | [G3 E4] | [G3 B3] |
+  | [A3 C4] | [A3 E4] | [F#3 D#4] | [F#3 A3] |
+part knock voice=knock vol=3.5
+  | . . x . . x? . . | . . . . x . . x? | . . x . . . x . | . x? . . x . (x? x) . |
+part pick voice=pick vol=-4.2
+  | . . x? . | . . . . | . x? . . | . . . (. x?) |
+part deep voice=deep vol=-6.4
+  | X . . . | . . x? . | X . . . | . . x? x? |
+envelope hop=100ms   // the last notes ring on past the end, then fade before the 20 s limit
+~ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+~ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+~ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+~ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -0.5 -1 -1.5 -2 -3 -4 -5 -6 -8 -10 -12 -15 -18 -22 -27 -33 -40 -50 -65 -80 -80
+~ -80 -80 -80 -80 -80

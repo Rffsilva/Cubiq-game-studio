@@ -1,0 +1,10 @@
+model page "a keeper's letter: a folded sheet with a wax seal"
+style painted shade=0.5 edges=0.35 light=0.35 grain=0 sat=1 bright=1.12 round=0
+color paper #dccfae to=#c2b08a along=down rough=0.9
+color ink #5b4a3a rough=0.9
+color wax #9e2f28 rough=0.35
+hull 0.018,0.0,-0.13 -0.022,0.0,-0.13 0.018,0.02,0.13 -0.022,0.02,0.13 0.012,0.36,-0.12 -0.03,0.36,-0.12 0.012,0.38,0.13 -0.03,0.38,0.13 color=paper
+hull 0.03,0.25,-0.125 0.0,0.25,-0.125 0.03,0.26,0.13 0.0,0.26,0.13 0.045,0.36,-0.1 0.0,0.36,-0.1 0.05,0.35,0.11 0.0,0.35,0.11 color=paper
+paint box at=0.018,0.215-0.034*i,-0.02+0.01*odd(i) size=0.04,0.014,0.16+0.03*rnd(i) copies=6 color=ink
+cyl r=0.032 height=0.024 at=0.03,0.262,0.0 aim=1,0.1,0 color=wax
+ball at=0.04,0.264,0 size=0.02,0.025,0.025 color=wax

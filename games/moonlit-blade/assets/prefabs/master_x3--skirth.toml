@@ -1,0 +1,38 @@
+format = 1
+model = "0f315e96faf2cbe632e08fe20ba293ad"
+size = [
+    4,
+    7,
+    3,
+]
+solid = 18
+description = "part of the model master_x3"
+source = "part of assets/clay/master_x3.clay"
+created = "2026-12-22T20:48:52Z"
+materials = [
+    [
+    398,
+    9,
+],
+    [
+    410,
+    6,
+],
+    [
+    467,
+    2,
+],
+    [
+    411,
+    1,
+],
+]
+
+[fine]
+model = "845bed2325a32f7b819ac9aef62be645"
+size = [
+    13,
+    27,
+    12,
+]
+detail = 4

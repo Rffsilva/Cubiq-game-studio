@@ -1,0 +1,13 @@
+model flame_ember "a flame of the great lamp: warm, steady, golden"
+style painted shade=0.5 edges=0.35 light=0.35 grain=0 sat=1 bright=1.12 round=0
+color a #ff9a3c glow=1
+color b #ffcf86 glow=1
+color c #fff6dc glow=1
+tube 0,0.04,0 0.02,0.2,0 -0.02,0.45,0.01 0.02,0.62,0 0.0,0.8,0 r=0.09,0.17,0.12,0.06,0.003 color=a
+tube 0,0,0 0.05,0.12,0 0.02,0.27+0.06*i,0 at=0.1*cos(i*90+30),0.1,0.1*sin(i*90+30) turn=0,0,i*90+30 r=0.05,0.05,0.003 copies=4 color=a
+paint ball at=0.12,0.24,0 size=0.22,0.42,0.26 blend=0.02 color=b
+paint ball at=-0.12,0.24,0 size=0.2,0.4,0.24 blend=0.02 color=b
+ball at=0.05,0.2,0 size=0.22,0.26,0.22 color=b
+paint ball at=0.17,0.19,0 size=0.12,0.2,0.16 blend=0.01 color=c
+ball at=0.07,0.18,0 size=0.21,0.17,0.17 color=c
+ball size=0.03 at=0,0.6,0 copies=5 over=0.3,0.36,0.3 round seed=4 color=b

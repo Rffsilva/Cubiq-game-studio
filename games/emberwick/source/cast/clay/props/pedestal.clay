@@ -1,0 +1,15 @@
+model pedestal "a round keeper's pedestal with a brass bowl for a flame"
+style painted shade=0.5 edges=0.35 light=0.35 grain=0 sat=1 bright=1.12 round=0
+color stone #7d8184 to=#5d6367 along=down rough=0.9 surface=rough size=0.12 depth=0.01
+color dark #4a5054 rough=0.9
+color brass #b08a45 rough=0.35 metal=0.8 surface=worn
+color moss #51624a to=#6b7d55 along=up rough=0.95
+cyl r=0.62,0.6 height=0.14 at=0,0.07,0 sides=8 round=0.02 color=stone
+cyl r=0.5,0.48 height=0.14 at=0,0.2,0 sides=8 round=0.02 color=stone
+lathe 0.4,0.26 0.36,0.32 0.27,0.38 0.24,0.5 0.24,0.78 0.28,0.88 0.38,0.95 0.4,1.0 0.4,1.06 0,1.06 smooth color=stone
+cut cyl r=0.028 height=0.36 at=0.245,0.63,0 ring=12 color=dark
+box size=0.05,0.1,0.02 at=0.39,1.0,0 ring=16 color=dark
+lathe 0.12,1.04 0.2,1.08 0.29,1.16 0.33,1.22 0.31,1.23 0.25,1.17 0.12,1.11 0,1.11 smooth color=brass
+// three flames cut into the shaft
+plate 0,0 0.07,0.06 0.06,0.14 0.0,0.27 -0.025,0.17 -0.07,0.11 plane=front thick=0.05 smooth at=0.25,0.5,0 ring=3 color=brass
+ball size=0.12,0.05,0.12 at=0,0.13,0 copies=22 over=1.2,0.2,1.2 round land seed=3 vary=0.5 color=moss

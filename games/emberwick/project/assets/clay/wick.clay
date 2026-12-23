@@ -1,0 +1,226 @@
+model wick "Wick, 16, the lamplighter's apprentice: an oilskin coat too big for them, red scarf, messy hair, a pole with a lantern"
+style painted shade=0.5 edges=0.35 light=0.35 grain=0 sat=1 bright=1.12 round=0
+color skin #c68a65 rough=0.6
+color blush #be654b
+color lips #a03d32
+color lash #2a1a18
+color iris #3f6f6a
+color eyewhite #f1e9dc
+color hair #5f3520 to=#8a5230 along=up rough=0.55
+color coat #a87c34 to=#835927 along=down rough=0.55
+color cape #bb8e40 to=#9d7032 along=down rough=0.55
+color trim #ddb970 rough=0.6
+color seam #6f431f
+color lining #5a3a24
+color scarf #b2392e to=#8e2a28 along=down rough=0.85
+color fringe #d9694a
+color shirt #d8c8a6
+color trouser #39455a to=#2b3446 along=down rough=0.85
+color boot #4d3324 rough=0.5
+color bootcuff #8a6040 rough=0.6
+color sole #2a1f1a
+color belt #4a2f20
+color brass #d8a648 rough=0.35 metal=0.6
+color wood #7c5535 to=#94683f along=tip rough=0.7
+color wrap #3f2b20
+color iron #3b444c rough=0.4 metal=0.5
+color glass #ffcf7a glow=0.9
+meant arm=2 leg=2 head=1 
+// Shared pieces of the people of Emberwick. people.py puts this text into each model at the line "//use people".
+
+// A painterly face made for 1.6 cm voxels: solid head, painted eyes, brows and mouth. s = chin to crown.
+def face "a head with a painted face" size=0.26 skin=skin blush=blush eyes=iris brows=hair age=0 jaw=1 nose=1 cheek=1 lash=lash mouth=lips ear=1 open=1 ey=0.468
+  let s = size
+  let e = s*(ey-0.468)
+  ball at=-s*0.03,s*0.62,0 size=s*0.86,s*0.76,s*0.74 color=skin
+  ball at=s*0.09,s*0.37,0 size=s*0.62,s*0.62,s*0.62*cheek blend=s*0.14 color=skin
+  ball at=s*0.19,s*0.13,0 size=s*0.3,s*0.22,s*0.3*jaw blend=s*0.14 color=skin
+  ball at=s*0.2,s*0.32,s*0.16*cheek size=s*0.26,s*0.24,s*0.22 blend=s*0.12 pair color=skin
+  // brow bone over the sockets
+  tube s*0.37,s*0.575,s*0.03 s*0.35,s*0.59,s*0.15 s*0.27,s*0.56,s*0.25 r=s*0.035,s*0.04,s*0.03 blend=s*0.05 pair color=skin
+  // nose
+  tube s*0.37,s*0.53,0 s*0.43,s*0.41,0 s*0.475,s*0.335,0 r=s*0.03,s*0.036*nose,s*0.052*nose blend=s*0.04 color=skin
+  if ear>0
+    ball at=-s*0.02,s*0.44,s*0.355 size=s*0.15,s*0.22,s*0.07 turn=-8,8,-24 blend=s*0.02 pair color=skin
+    paint ball at=s*0.0,s*0.44,s*0.41 size=s*0.07,s*0.12,s*0.06 pair color=blush
+  end
+  paint ball at=s*0.36,s*0.33,s*0.2 size=s*0.2,s*0.16,s*0.17 blend=s*0.06 pair color=blush
+  paint ball at=s*0.5,s*0.335,0 size=s*0.12,s*0.12,s*0.12 blend=s*0.05 color=blush
+  // eyes: white, a tall iris, a dark line above
+  paint ball at=s*0.38,s*0.468+e,s*0.155 size=s*0.34,s*(0.125*open),s*0.18 pair color=eyewhite
+  paint ball at=s*0.38,s*0.468+e,s*0.148 size=s*0.34,s*(0.14*open),s*0.1 pair color=eyes
+  paint tube s*0.42,s*(0.488+0.035*open)+e,s*0.07 s*0.4,s*(0.505+0.04*open)+e,s*0.15 s*0.33,s*(0.47+0.03*open)+e,s*0.26 r=s*0.05x0.022*s wide=front pair color=lash
+  if age>0
+    paint tube s*0.42,s*0.395,s*0.09 s*0.38,s*0.385,s*0.17 s*0.33,s*0.41,s*0.24 r=s*0.05x0.012*s wide=front pair color=blush
+    dent tube s*0.44,s*0.35,s*0.09 s*0.39,s*0.26,s*0.14 s*0.34,s*0.17,s*0.15 r=s*0.03 by=s*0.02 pair color=blush
+  end
+  paint tube s*0.42,s*0.6+e*0.8,s*0.055 s*0.4,s*0.645+e*0.8,s*0.15 s*0.31,s*0.61+e*0.8,s*0.27 r=s*0.08x0.026*s wide=front pair color=brows
+  paint tube s*0.4,s*0.195,-s*0.085 s*0.43,s*0.185,0 s*0.4,s*0.195,s*0.085 r=s*0.06x0.017*s wide=front color=mouth
+end
+
+// Left or right half of a hanging cloth: a panel of a coat or skirt in two links, joints NAME and NAME_hem.
+// a = middle of the panel seen from above (0 front, 90 side, 180 back), half = half its width in degrees.
+def panel "a hanging panel in two links" a=90 half=34 x0=0.13 z0=0.16 x1=0.2 z1=0.24 x2=0.26 z2=0.3 up=0.26 low=0.26 cloth=coat rim=trim line=seam thick=0.02 rimh=0.032 n=3
+  let w = 2*half/n
+  let ox = x0*cos(a)
+  let oz = z0*sin(a)
+  for c 0..n-1
+    let b = a-half+c*w
+    let d = b+w
+    hull x0*cos(b)-ox,0.012,z0*sin(b)-oz x0*cos(d)-ox,0.012,z0*sin(d)-oz (x0-thick)*cos(b)-ox,0.012,(z0-thick)*sin(b)-oz (x0-thick)*cos(d)-ox,0.012,(z0-thick)*sin(d)-oz \
+      x1*cos(b)-ox,-up,z1*sin(b)-oz x1*cos(d)-ox,-up,z1*sin(d)-oz (x1-thick)*cos(b)-ox,-up,(z1-thick)*sin(b)-oz (x1-thick)*cos(d)-ox,-up,(z1-thick)*sin(d)-oz color=cloth
+  end
+  part hem at=x1*cos(a)-ox,-up,z1*sin(a)-oz
+    let px = x1*cos(a)
+    let pz = z1*sin(a)
+    for c 0..n-1
+      let b = a-half+c*w
+      let d = b+w
+      hull x1*cos(b)-px,0.012,z1*sin(b)-pz x1*cos(d)-px,0.012,z1*sin(d)-pz (x1-thick)*cos(b)-px,0.012,(z1-thick)*sin(b)-pz (x1-thick)*cos(d)-px,0.012,(z1-thick)*sin(d)-pz \
+        x2*cos(b)-px,-low,z2*sin(b)-pz x2*cos(d)-px,-low,z2*sin(d)-pz (x2-thick)*cos(b)-px,-low,(z2-thick)*sin(b)-pz (x2-thick)*cos(d)-px,-low,(z2-thick)*sin(d)-pz color=cloth
+      if rimh>0
+        let t = 0.008
+        hull (x2+t-0.003)*cos(b)-px,-low+rimh,(z2+t-0.003)*sin(b)-pz (x2+t-0.003)*cos(d)-px,-low+rimh,(z2+t-0.003)*sin(d)-pz (x2-thick-t)*cos(b)-px,-low+rimh,(z2-thick-t)*sin(b)-pz (x2-thick-t)*cos(d)-px,-low+rimh,(z2-thick-t)*sin(d)-pz \
+          (x2+t)*cos(b)-px,-low-0.004,(z2+t)*sin(b)-pz (x2+t)*cos(d)-px,-low-0.004,(z2+t)*sin(d)-pz (x2-thick-t)*cos(b)-px,-low-0.004,(z2-thick-t)*sin(b)-pz (x2-thick-t)*cos(d)-px,-low-0.004,(z2-thick-t)*sin(d)-pz color=rim
+      end
+    end
+end
+
+// A fist round a rod that runs front to back.
+def fist "a hand closed round a pole" size=0.19 skin=skin
+  let q = size
+  ball at=0,-q*0.12,0 size=q*0.4,q*0.45,q*0.32 color=skin
+  box at=q*0.0,-q*0.42,q*0.03 size=q*0.5,q*0.5,q*0.38 round=q*0.12 blend=q*0.12 color=skin
+  tube q*0.2-q*0.135*i,-q*0.62,q*0.13 q*0.2-q*0.135*i,-q*0.7,-q*0.02 q*0.2-q*0.135*i,-q*0.56,-q*0.2 r=q*0.085 copies=4 blend=q*0.03 color=skin
+  tube q*0.18,-q*0.2,-q*0.08 q*0.3,-q*0.36,-q*0.2 q*0.16,-q*0.5,-q*0.26 r=q*0.09 blend=q*0.05 color=skin
+end
+
+// A relaxed hand with fingers together, thumb forward.
+def mitt "a relaxed hand" size=0.19 skin=skin
+  let q = size
+  ball at=0,-q*0.1,0 size=q*0.38,q*0.4,q*0.3 color=skin
+  box at=0,-q*0.36,0 size=q*0.46,q*0.46,q*0.26 round=q*0.1 blend=q*0.1 color=skin
+  tube q*0.17-q*0.115*i,-q*0.5,0 q*0.18-q*0.12*i,-q*0.75,-q*0.03 q*0.17-q*0.115*i,-q*(0.96-0.05*abs(i-1.3)),-q*0.12 r=q*0.075,q*0.07,q*0.055 copies=4 blend=q*0.03 color=skin
+  tube q*0.16,-q*0.16,-q*0.02 q*0.31,-q*0.38,-q*0.07 q*0.3,-q*0.6,-q*0.13 r=q*0.085,q*0.075,q*0.055 blend=q*0.06 color=skin
+end
+
+// A tall boot: the shaft goes on the knee, the shoe on foot and toe (made by the body in the same colour).
+def shaft "a boot's shaft with a folded cuff" top=0.2 r=0.075 leather=boot cuff=bootcuff low=0.4
+  lathe r*0.72,-low r*0.8,-low*0.82 r*0.92,-low*0.65 r*1.02,-top-0.03 r*0.98,-top 0,-top smooth color=leather
+  lathe r*1.1,-top-0.075 r*1.22,-top-0.07 r*1.24,-top-0.01 r*1.16,-top+0.006 r*0.9,-top smooth color=cuff
+end
+
+// The seat of a pair of trousers, on the hips; w and d are half width and half depth.
+def seat "the seat of trousers" w=0.15 d=0.115 color=trouser
+  tube 0,0.13,0 0,0.05,0 -0.004,-0.05,0 r=dxw,d*1.03xw*1.03,d*0.94xw*0.98 wide=front flat color=color
+  ball at=-0.004,-0.055,w*0.5 size=d*1.85,0.15,w*0.98 blend=0.03 pair color=color
+end
+
+// The clothed upper body on the chest joint: half depths and widths at shoulder, breast and below.
+def trunk "a clothed upper body" sh=0.18 w=0.165 d=0.12 low=0.95 deep=1 color=coat
+  tube 0,0.19,0 0.0,0.05,0 0.0,-0.15,0 r=d*0.84xw*0.88,d*deepxw,d*low*deepxw*low wide=front flat color=color
+  ball at=-0.005,0.165,sh*0.5 size=d*1.65,0.14,sh*0.98 blend=0.05 pair color=color
+end
+
+body human height=1.75 heads=6.5 build=0.92 muscle=0.1 shoulders=0.98 limbs=1.0 hands=1.15 feet=1.32 face=0 top=coat sleeves=coat arms=coat bottom=trouser shins=boot shoes=boot skin=skin
+bare head
+bare chest
+bare arm
+bare elbow
+bare hand
+bare foot
+bare hips
+to hips
+  use seat w=0.14 d=0.105
+to head
+  use face size=head_size nose=0.92 jaw=0.92 cheek=1.02
+part mop on head at=0,0,0
+  // messy hair: a cap, then big locks swept back and to the left, a tuft that will not lie down
+  let s = head_size
+  ball at=-s*0.08,s*0.68,0 size=s*0.92,s*0.78,s*0.86 color=hair
+  cut hull s*0.9,s*0.7,-s*0.3 s*0.9,s*0.7,s*0.3 s*0.9,-s*0.3,-s*0.5 s*0.9,-s*0.3,s*0.5 s*0.24,s*0.7,-s*0.3 s*0.24,s*0.7,s*0.3 s*0.08,s*0.5,-s*0.5 s*0.08,s*0.5,s*0.5 s*0.04,-s*0.3,-s*0.5 s*0.04,-s*0.3,s*0.5 color=hair
+  // fringe, falling to one side
+  tube s*0.08,s*0.99,-s*0.05 s*0.36,s*0.92,s*0.0 s*0.43,s*0.72,s*0.14 s*0.36,s*0.58,s*0.27 r=s*0.1,s*0.11,s*0.075,s*0.015 color=hair
+  tube s*0.08,s*0.98,-s*0.12 s*0.36,s*0.88,-s*0.1 s*0.45,s*0.7,-s*0.02 s*0.42,s*0.6,s*0.06 r=s*0.1,s*0.1,s*0.07,s*0.015 color=hair
+  tube s*0.05,s*0.96,-s*0.2 s*0.28,s*0.84,-s*0.26 s*0.34,s*0.64,-s*0.29 s*0.27,s*0.48,-s*0.36 r=s*0.1,s*0.1,s*0.07,s*0.015 color=hair
+  tube s*0.0,s*0.96,s*0.2 s*0.16,s*0.84,s*0.34 s*0.2,s*0.62,s*0.4 s*0.14,s*0.42,s*0.42 r=s*0.1,s*0.1,s*0.07,s*0.015 color=hair
+  // crown and back: layers of thick pointed locks
+  tube -s*0.1,s*1.0,s*(-0.24+0.16*i) -s*0.38,s*0.98,s*(-0.32+0.21*i) -s*0.6,s*(0.82+0.05*(i%2)),s*(-0.37+0.24*i) r=s*0.12,s*0.13,s*0.015 copies=4 color=hair
+  tube -s*0.36,s*0.8,s*(-0.3+0.15*i) -s*0.54,s*0.55,s*(-0.36+0.18*i) -s*(0.62-0.05*(i%2)),s*(0.3+0.06*(i%2)),s*(-0.42+0.2*i) r=s*0.13,s*0.12,s*0.015 copies=5 color=hair
+  tube -s*0.32,s*0.52,s*(-0.28+0.14*i) -s*0.46,s*0.24,s*(-0.32+0.16*i) -s*(0.52+0.05*(i%2)),s*(0.0+0.07*(i%2)),s*(-0.34+0.17*i) r=s*0.13,s*0.11,s*0.015 copies=5 color=hair
+  tube -s*0.05,s*0.7,s*0.36 -s*0.16,s*0.45,s*0.42 -s*0.24,s*0.18,s*0.44 r=s*0.1,s*0.09,s*0.012 pair color=hair
+  // the tuft
+  tube -s*0.12,s*1.0,s*0.02 -s*0.14,s*1.18,s*0.08 -s*0.28,s*1.29,s*0.13 r=s*0.09,s*0.075,s*0.012 color=hair
+  tube -s*0.05,s*1.0,-s*0.1 s*0.0,s*1.13,-s*0.16 -s*0.07,s*1.22,-s*0.24 r=s*0.08,s*0.06,s*0.012 color=hair
+to chest
+  let t = body_unit
+  // the shirt, seen at the open collar
+  ball at=0.01,0.06,0 size=t*0.13,0.42,shoulder*1.5 color=shirt
+  // the coat body: boxy, hanging from the shoulders
+  use trunk sh=shoulder w=0.172 d=0.126
+  cut hull 0.3,0.26,-0.06 0.3,0.26,0.06 0.06,0.26,-0.05 0.06,0.26,0.05 0.3,0.06,0 0.09,0.06,0 color=shirt
+  // buttoned front
+  tube 0.128,0.06,0.012 0.135,-0.03,0.012 0.128,-0.13,0.012 r=0.012x0.01 wide=right color=seam
+  ball at=0.138,0.03-0.075*i,0.04 size=0.022,0.03,0.03 copies=3 color=brass
+part mantle on chest at=-0.008,0,0
+  // the lamplighter's short cape over the shoulders, its edge lighter
+  tube 0,0.255,0 0,0.228,0 0,0.175,0 0,0.09,0 0,-0.03,0 r=0.075x0.08,0.105x0.13,0.148x0.225,0.18x0.272,0.205x0.292 wide=front flat color=cape
+  cut tube 0,0.06,0 0,-0.1,0 r=0.15x0.24,0.182x0.268 wide=front flat color=lining
+  tube 0.21*cos(i*22.5),-0.024,0.297*sin(i*22.5) 0.21*cos(i*22.5+22.5),-0.024,0.297*sin(i*22.5+22.5) r=0.015 copies=16 color=trim
+  cut hull 0.4,0.3,-0.045 0.4,0.3,0.045 0.02,0.3,-0.03 0.02,0.3,0.03 0.4,-0.1,-0.13 0.4,-0.1,0.13 0.1,-0.1,-0.1 0.1,-0.1,0.1 color=lining
+  // seams running down the back of the cape
+  tube -0.112,0.228,0 -0.154,0.17,0 -0.186,0.09,0 -0.207,-0.01,0 r=0.008 color=seam
+  tube -0.075,0.222,0.1 -0.1,0.165,0.175 -0.115,0.085,0.215 -0.132,-0.01,0.232 r=0.007 pair color=seam
+  // standing collar
+  tube 0.03,0.262,0.085 -0.05,0.275,0.08 -0.085,0.28,0 -0.05,0.275,-0.08 0.03,0.262,-0.085 r=0.014x0.034 wide=up color=trim
+to arm
+  tube 0,0.015,0 0.0,-0.1,0.004 0.0,-0.29,0.004 r=0.062,0.062,0.06 color=coat
+to elbow
+  tube 0,0.02,0 0.0,-0.1,0 0.002,-0.185,0 r=0.058,0.062,0.07 color=coat
+  // the big turned-back cuff
+  lathe 0.066,-0.135 0.084,-0.13 0.092,-0.205 0.084,-0.215 0.05,-0.2 0.05,-0.15 color=trim
+  lathe 0.05,-0.19 0.078,-0.208 0.05,-0.212 0,-0.2 0,-0.18 color=lining
+  tube 0.004,-0.17,0 0.006,-0.245,0 r=0.03,0.027 color=skin
+to hand_r
+  use fist size=body_unit*0.108
+to hand_l
+  use mitt size=body_unit*0.108
+to spine
+  tube 0,-0.03,0 0,0.09,0 0,0.18,0 r=0.112x0.152,0.114x0.156,0.12x0.162 wide=front flat color=coat
+part belt on hips at=0,0.115,0
+  tube 0,-0.028,0 0,0.028,0 r=0.128x0.166 wide=front flat color=belt
+  box at=0.128,0,0 size=0.02,0.07,0.07 round=0.01 color=brass
+  box at=0.134,0,0 size=0.02,0.036,0.036 color=belt
+  // a pouch for wicks, a tin of oil
+  box at=0.02,-0.055,-0.185 size=0.12,0.11,0.06 round=0.02 color=bootcuff
+  box at=0.02,-0.025,-0.196 size=0.126,0.045,0.06 round=0.015 color=belt
+  ball at=0.02,-0.045,-0.228 size=0.022 color=brass
+  // the half belt behind with its two buttons
+  tube -0.1,0,-0.115 -0.142,0,-0.06 -0.15,0,0 -0.142,0,0.06 -0.1,0,0.115 r=0.028x0.013 wide=up color=trim
+  ball at=-0.158,0.0,0.062 size=0.03,0.034,0.034 pair color=brass
+to knee
+  use shaft top=0.13 r=0.076 low=0.36
+to foot
+  ball at=-0.01,-0.03,0 size=0.11,0.13,0.11 color=boot
+  hull -0.075,-0.095,-0.045 -0.075,-0.095,0.045 0.13,-0.095,-0.055 0.13,-0.095,0.06 0.13,-0.03,-0.04 0.13,-0.03,0.045 0.02,0.02,-0.04 0.02,0.02,0.04 -0.07,0.0,-0.035 -0.07,0.0,0.035 round=0.012 blend=0.03 color=boot
+  box at=0.025,-0.098,0.002 size=0.225,0.022,0.12 round=0.008 color=sole
+part scarf on neck at=0,0,0
+  // the scarf: two thick turns round the neck
+  tube 0.09,0.0,0 0.05,0.012,0.09 -0.04,0.03,0.105 -0.1,0.04,0 -0.04,0.03,-0.105 0.05,0.012,-0.09 r=0.036x0.03 closed wide=up color=scarf
+  tube 0.09,0.052,0.01 0.04,0.06,0.085 -0.05,0.07,0.085 -0.085,0.078,0 -0.04,0.07,-0.09 0.04,0.06,-0.09 r=0.032x0.027 closed wide=up color=scarf
+  ball at=-0.085,0.045,-0.06 size=0.07,0.075,0.07 color=scarf
+part tail on scarf at=-0.125,0.05,-0.065
+  // at rest it stands off behind, clear of the cape; in the clips it hangs and blows
+  tube 0.02,0.01,0 -0.07,-0.035,0 -0.15,-0.09,0 r=0.04x0.024,0.05x0.024,0.056x0.023 wide=right flat color=scarf
+part tail2 on tail at=-0.145,-0.09,0
+  tube 0.01,0.006,0 -0.07,-0.043,0 -0.15,-0.095,0 r=0.056x0.023,0.061x0.023,0.064x0.022 wide=right flat color=scarf
+part tail3 on tail2 at=-0.145,-0.09,0
+  tube 0.01,0.006,0 -0.06,-0.037,0 -0.13,-0.08,0 r=0.063x0.022,0.066x0.022,0.066x0.022 wide=right flat color=scarf
+  paint tube -0.075,-0.046,-0.1 -0.075,-0.046,0.1 r=0.011x0.06 wide=0.86,0.5,0 color=fringe
+  tube -0.13,-0.08,-0.054+0.027*i -0.17,-0.104,-0.056+0.028*i r=0.0095 copies=5 color=fringe
+// The pole: its up side is the way to the tip. 0 is the fist. At rest it stands 20 cm outside the hand, clear of the coat
+// (parts must not overlap at rest: they would cut holes in each other); every clip brings it into the fist (cloth.py).
+pose arm_l swing=4 spread=12
+pose elbow_l bend=18
+pose arm_r swing=14 spread=14
+pose elbow_r bend=74

@@ -1,0 +1,25 @@
+bars = true
+ease = true
+
+[[keys]]
+t = 0.0
+pos = [-119.0, 3.6, 10.0]
+look_at = [-125.9, 3.0, 4.0]
+fov = 60.0
+
+[[keys]]
+t = 3.0
+pos = [-121.0, 3.4, 7.6]
+look_at = [-125.9, 3.4, 4.0]
+fov = 60.0
+
+[[keys]]
+t = 6.0
+pos = [-122.4, 5.4, -1.0]
+look_at = [-125.9, 3.2, 4.0]
+fov = 60.0
+
+[[captions]]
+t = 0.4
+seconds = 5.0
+text = "The tide flame. It smells of salt and long evenings."

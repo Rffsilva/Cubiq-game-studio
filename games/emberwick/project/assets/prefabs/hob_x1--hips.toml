@@ -1,0 +1,30 @@
+format = 1
+model = "3c6f28928a82b91ee51f7e64576edb4c"
+size = [
+    1,
+    2,
+    10,
+]
+solid = 4
+description = "part of the model hob_x1"
+source = "part of assets/clay/hob_x1.clay"
+created = "2026-12-23T09:42:43Z"
+materials = [
+    [
+    574,
+    2,
+],
+    [
+    578,
+    2,
+],
+]
+
+[fine]
+model = "d380a09dcec6e1390312807634ccf4e2"
+size = [
+    3,
+    6,
+    40,
+]
+detail = 4

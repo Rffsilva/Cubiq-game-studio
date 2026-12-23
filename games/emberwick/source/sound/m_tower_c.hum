@@ -1,0 +1,80 @@
+// Emberwick: m_tower_c. Third floor: horns and drums, violins above.
+meant music tower
+// next: 17.1429   (seconds from the start of this part to the start of the next; the rest of the file is ringing tail)
+tempo 112
+meter 4/4
+key D minor
+gain -0.6
+voice horn
+  osc saw
+  osc tri level=0.7
+  filter lp cut=620 res=0.05 env=1.1 a=0.09 d=0.6 key=0.6
+  amp 0.06 0.4 0.8 0.35
+  pitch glide=0.03
+  reverb 0.32 0.8
+voice high
+  osc saw unison=4 detune=10
+  filter lp cut=2600 res=0.05 key=0.3
+  filter hp cut=250
+  amp 0.09 0.4 0.85 0.4
+  pitch vib=5.5/0.12 glide=0.05
+  reverb 0.3 0.8
+voice bass
+  osc sine
+  osc tri level=0.6
+  osc saw level=0.18
+  filter lp cut=700 key=0.3
+  amp 0.02 0.5 0.75 0.2
+voice celli
+  osc saw unison=3 detune=8
+  osc tri level=0.5
+  filter lp cut=850 res=0.05 key=0.4
+  amp 0.22 0.6 0.85 0.55
+  pitch vib=4.8/0.07
+  reverb 0.28 0.8
+voice pulse
+  osc sine
+  osc saw level=0.35
+  filter lp cut=260 res=0.15 env=1.8 d=0.14 key=0.3
+  amp 0.004 0.28 0.15 0.08
+voice harp = harp: reverb 0.28 0.75
+voice taiko
+  osc sine fixed=66
+  osc sine fixed=108 level=0.5 decay=0.22
+  noise 0.9 color=pink lp=1600 hp=90 decay=0.05
+  pitch from=6 time=0.05
+  amp 0.001 0.6 0 0.12
+  drive 0.15
+  reverb 0.22 0.75
+voice rattle
+  noise 1 color=white hp=2200 lp=8000
+  noise 0.7 color=pink lp=1800 hp=500 decay=0.04
+  amp 0.001 0.07 0 0.03
+  reverb 0.15 0.6
+part tune voice=horn vol=-5.0
+  | D4 - - - A4 - - - | . . . . C4 - E4 - | A4 - D4 - - E4 F4 - | Bb4! - - - - - G4 - |
+  | A4 - - - F4 - D4 - | F4 - - - Bb4 - F4 - | G4 - - E4 G4 - C5 - | A4 - - - E4 - C#4 - |
+part above voice=high vol=-13.1
+  | F5 - - - | E5 - G5 - | F5 - - A5 | G5 - - Bb5 |
+  | A5 - - - | F5 - - D5 | E5 - - G5 | A5 - - - |
+part climb voice=bass vol=-9.4
+  | D2 | E2 | F2 | G2 |
+  | A2 | Bb2 | C3 | C#3 |
+part low voice=celli vol=-19.4
+  | D3 | E3 | F3 | G3 |
+  | A3 | Bb3 | C4 | C#4 |
+part steps voice=pulse vol=-3.8
+  | D4! D4? A4? D4? F4 D4? A4? D4? | C4! C4? G4? C4? E4 C4? G4? C4? | F3! F3? C4? F3? A3 F3? C4? F3? | G3! G3? D4? G3? Bb3 G3? D4? G3? |
+  | D4! D4? A4? D4? F4 D4? A4? D4? | Bb3! Bb3? F4? Bb3? D4 Bb3? F4? Bb3? | C4! C4? G4? C4? E4 C4? G4? C4? | A3! A3? E4? A3? Db4 A3? E4? A3? |
+part stair voice=harp vol=-15.5
+  | D4 F4? A4? D5 A4? F4? A4? D5? | E4? G4? C5 E5? G5 E5? C5? G4? | F4 A4? C5? F5 C5? A4? C5? F5? | D4? G4? Bb4 D5? G5 D5? Bb4? G4? |
+  | D4 F4? A4? D5 A4? F4? A4? D5? | D4? F4? Bb4 D5? F5 D5? Bb4? F4? | E4 G4? C5? E5 C5? G4? C5? E5? | E4? A4? Db5 E5? A5 E5? Db5? A4? |
+part drum voice=taiko vol=-9.0
+  | X . . x? . . x . | x . . x? . x? x . |
+part rattle voice=rattle vol=3.0
+  | . . x? . . . x? x? | . . x? . . . x . |
+envelope hop=100ms   // the last notes ring on past the end, then fade before the 20 s limit
+~ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+~ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+~ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+~ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -0.5 -1 -1.5 -2 -3 -4 -5 -6 -8 -10 -12 -15 -18 -22 -27 -33 -40 -50 -65 -80 -80 -80 -80 -80 -80 -80

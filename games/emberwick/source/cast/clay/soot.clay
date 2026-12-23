@@ -1,0 +1,56 @@
+model soot "Soot, Pip's black cat: green eyes, white bib and one white sock"
+style painted shade=0.5 edges=0.35 light=0.35 grain=0 sat=1 bright=1.12 round=0
+color fur #35343f to=#282733 along=down rough=0.7
+color light #4a4a5c
+color white #e8e2d8
+color pink #c98080
+color eyegreen #6fc83a glow=0.35
+color pupil #10130c
+color collar #b83a30
+color brass #e0b050 rough=0.35 metal=0.5
+meant leg=2 arm=2 tail=1 ear=2
+part hips at=-0.13,0.2,0
+  ball size=0.16,0.15,0.125 color=fur
+part spine on hips at=0.06,0.005,0 melt=0.03
+  ball at=0.05,0,0 size=0.2,0.135,0.115 color=fur
+part chest on spine at=0.11,0.0,0 melt=0.03
+  ball at=0.02,0.0,0 size=0.15,0.15,0.115 color=fur
+  paint ball at=0.09,-0.03,0 size=0.07,0.11,0.07 color=white
+part neck on chest at=0.06,0.04,0 melt=0.02
+  tube -0.02,-0.02,0 0.03,0.04,0 r=0.045,0.038 color=fur
+  ring r=0.042 thick=0.018 at=0.015,0.022,0 aim=0.6,0.8,0 color=collar
+  ball at=0.062,-0.008,0 size=0.026 color=brass
+part head on neck at=0.03,0.045,0
+  ball at=0.015,0.045,0 size=0.12,0.115,0.13 color=fur
+  ball at=0.065,0.022,0 size=0.055,0.045,0.066 blend=0.015 color=fur
+  ball at=0.03,0.02,0.04 size=0.07,0.055,0.05 blend=0.02 pair color=fur
+  paint ball at=0.09,0.004,0 size=0.05,0.024,0.046 color=white
+  ball at=0.092,0.034,0 size=0.014,0.014,0.018 color=pink
+  // the eyes: big almonds that shine
+  paint box at=0.075,0.056,0.04 size=0.07,0.03,0.031 pair color=eyegreen
+  paint box at=0.085,0.056,0.033 size=0.07,0.03,0.015 pair color=pupil
+part ear on head at=0,0.085,0.042 pair
+  hull 0.018,-0.005,-0.03 0.012,-0.012,0.024 -0.022,0,-0.024 -0.02,-0.008,0.02 -0.004,0.075,0.012 round=0.004 color=fur
+  hull 0.02,0.0,-0.012 0.016,-0.002,0.012 0.012,0.024,0.006 0.01,0.004,0 color=pink
+part arm on chest at=0.03,-0.03,0.035 pair melt=0.02
+  tube 0,0.02,0 0,-0.075,0 r=0.032,0.021 color=fur
+part elbow on arm at=0,-0.075,0 melt=0.01
+  tube 0,0,0 0,-0.06,0 r=0.021,0.018 color=fur
+part hand on elbow at=0,-0.06,0 melt=0.01
+  ball at=0.012,-0.02,0 size=0.055,0.034,0.042 color=fur
+part leg on hips at=-0.01,-0.02,0.04 pair melt=0.02
+  ball at=0.01,-0.025,0 size=0.1,0.12,0.055 color=fur
+  tube 0.01,-0.05,0 0.025,-0.085,0 r=0.03,0.022 color=fur
+part knee on leg at=0.025,-0.085,0 melt=0.01
+  tube 0,0,0 -0.045,-0.045,0 r=0.021,0.017 color=fur
+part foot on knee at=-0.045,-0.045,0 melt=0.01
+  tube 0,0,0 -0.002,-0.035,0 r=0.017,0.016 color=fur
+  ball at=0.016,-0.036,0 size=0.055,0.03,0.04 color=fur
+to hand_r
+  paint ball at=0.01,-0.02,0 size=0.08,0.05,0.06 color=white
+part tail on hips at=-0.075,0.04,0 melt=0.01
+  tube 0.01,-0.01,0 -0.04,0.02,0 -0.07,0.09,0 r=0.022,0.019,0.018 color=fur
+part tail2 on tail at=-0.07,0.09,0 melt=0.01
+  tube 0,0,0 -0.005,0.07,0 -0.035,0.13,0 r=0.018,0.018,0.016 color=fur
+part tail3 on tail2 at=-0.035,0.13,0 melt=0.01
+  tube 0,0,0 -0.03,0.03,0 -0.045,0.02,0 r=0.016,0.016,0.012 color=light

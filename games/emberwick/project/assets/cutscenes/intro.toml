@@ -1,0 +1,55 @@
+bars = true
+ease = true
+
+[[keys]]
+t = 0.0
+pos = [60.0, 30.0, 190.0]
+look_at = [0.0, 46.0, -60.0]
+fov = 60.0
+
+[[keys]]
+t = 6.0
+pos = [34.0, 26.0, 150.0]
+look_at = [0.0, 52.0, -80.0]
+fov = 60.0
+
+[[keys]]
+t = 6.01
+pos = [16.0, 74.0, -98.0]
+look_at = [0.0, 71.0, -122.0]
+fov = 60.0
+cut = true
+
+[[keys]]
+t = 11.5
+pos = [-10.0, 73.0, -100.0]
+look_at = [0.0, 68.0, -122.0]
+fov = 60.0
+
+[[keys]]
+t = 11.51
+pos = [-24.0, 7.0, 138.0]
+look_at = [-36.0, 1.2, 122.6]
+fov = 60.0
+cut = true
+
+[[keys]]
+t = 18.0
+pos = [-32.4, 2.6, 127.6]
+look_at = [-36.9, 0.9, 122.5]
+fov = 60.0
+
+[[captions]]
+t = 0.6
+seconds = 5.0
+text = "For three hundred years the light of Emberwick has never gone out."
+
+[[captions]]
+t = 6.6
+seconds = 4.6
+text = "Tonight the Moth King came in off the sea, and drank it."
+
+[[captions]]
+t = 12.2
+seconds = 5.2
+text = "Maren the keeper went up to stop him. You are her apprentice. You came down rather faster."

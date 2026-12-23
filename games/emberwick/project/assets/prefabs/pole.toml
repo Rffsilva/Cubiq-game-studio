@@ -1,0 +1,46 @@
+format = 1
+model = "03309dd1c83f1d7c6d480293a9f2d585"
+size = [
+    4,
+    27,
+    3,
+]
+solid = 14
+description = "the lamplighter's pole"
+source = "written in Clay (assets/clay/pole.clay)"
+created = "2026-12-23T09:43:04Z"
+materials = [
+    [
+    820,
+    6,
+],
+    [
+    1577,
+    3,
+],
+    [
+    793,
+    2,
+],
+    [
+    796,
+    1,
+],
+    [
+    808,
+    1,
+],
+    [
+    818,
+    1,
+],
+]
+
+[fine]
+model = "8853d5ba3f5570a4579a58c1cc6bdeb0"
+size = [
+    16,
+    108,
+    10,
+]
+detail = 4

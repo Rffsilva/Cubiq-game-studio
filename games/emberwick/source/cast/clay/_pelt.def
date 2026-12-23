@@ -1,0 +1,13 @@
+// rows of locks lying over a rounded form of half-sizes rx,ry,rz, like fur combed downward and back
+def pelt rx=0.2 ry=0.2 rz=0.2 hi=80 lo=-30 rows=6 n=12 len=0.1 w=0.02 out=0.4 back=0 c=fur
+  for j 0..rows-1
+    let e = hi+(lo-hi)*j/(rows-1)
+    let m = max(5,round(n*max(0.3,cos(e))))
+    let q = 360/m
+    let k = j*0.5
+    tube rx*0.94*cos(e)*cos((i+k)*q),ry*0.94*sin(e),rz*0.94*cos(e)*sin((i+k)*q) \
+      (rx*cos(e)+len*0.5*(sin(e)+1.5*out*cos(e)))*cos((i+k)*q)-back*len*0.4,ry*sin(e)+len*0.5*(1.5*out*sin(e)-cos(e)),(rz*cos(e)+len*0.5*(sin(e)+1.5*out*cos(e)))*sin((i+k)*q) \
+      (rx*cos(e)+len*(0.75+0.5*rnd(i*5+j*11))*(sin(e)+out*cos(e)))*cos((i+k)*q+6)-back*len,ry*sin(e)+len*(0.75+0.5*rnd(i*5+j*11))*(out*sin(e)-cos(e)),(rz*cos(e)+len*(0.75+0.5*rnd(i*5+j*11))*(sin(e)+out*cos(e)))*sin((i+k)*q+6) \
+      r=w*1.25,w,w*0.25 copies=m color=c
+  end
+end

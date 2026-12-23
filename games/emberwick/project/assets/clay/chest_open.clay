@@ -1,0 +1,30 @@
+model chest_open "a sea chest with iron bands"
+style painted shade=0.5 edges=0.35 light=0.35 grain=0 sat=1 bright=1.12 round=0
+color wood #6d4f38 to=#84603f along=up rough=0.85 surface=planks size=0.09 depth=0.006
+color in #35281f rough=0.9
+color iron #474c52 rough=0.5 metal=0.7 surface=worn
+color brass #b08a45 rough=0.35 metal=0.8
+color rope #b8a27a rough=0.9
+color gold #ff9e38 glow=1
+color barn #b3a994 rough=0.8
+def lid
+  cyl r=0.295 height=0.9 at=-0.35,0.62,0 aim=0,0,1 color=wood
+  cut box size=0.6,0.9,1 at=-0.02,0.63,0 turn=18,0,0 color=in
+  cut cyl r=0.24 height=0.8 at=-0.33,0.63,0 aim=0,0,1 color=in
+end
+hull -0.26,0.03,0.4 -0.26,0.03,-0.4 0.26,0.03,0.4 0.26,0.03,-0.4 -0.29,0.36,0.44 -0.29,0.36,-0.44 0.29,0.36,0.44 0.29,0.36,-0.44 round=0.008 color=wood
+box size=0.6,0.05,0.92 at=0,0.035,0 round=0.01 color=in
+box size=0.61,0.05,0.93 at=0,0.345,0 round=0.008 color=iron
+hull -0.27,0.02,0.24 0.275,0.02,0.24 -0.27,0.02,0.32 0.275,0.02,0.32 -0.302,0.36,0.25 0.302,0.36,0.25 -0.302,0.36,0.33 0.302,0.36,0.33 pair color=iron
+ball size=0.03 at=0.29,0.08+0.12*i,0.285 copies=3 pair color=brass
+tube 0,0.24,0.44 0,0.2,0.5 0,0.12,0.5 0,0.08,0.44 at=-0.1,0.0,0 r=0.018 pair color=rope
+tube 0.1,0.24,0.44 0.09,0.2,0.5 0,0.17,0.51 -0.09,0.2,0.5 -0.1,0.24,0.44 r=0.018 pair color=rope
+cut box size=0.5,0.3,0.8 at=0,0.27,0 color=in
+
+// the lid thrown back, light in the straw
+use lid
+tube -0.35+0.3*cos(i*30+102),0.62+0.3*sin(i*30+102),0.285 -0.35+0.3*cos(i*30+132),0.62+0.3*sin(i*30+132),0.285 r=0.016x0.042 wide=0,0,1 copies=6 pair color=iron
+box size=0.07,0.2,0.09 at=-0.32,0.42,0.285 round=0.008 pair color=iron
+ball at=0,0.22,0 size=0.44,0.17,0.72 color=gold
+ball size=0.085 at=0,0.29,0 copies=20 over=0.4,0.1,0.66 round seed=3 color=brass
+lathe 0.02,0 0.016,0.012 0.007,0.02 0,0.012 copies=16 over=0.5,0.24,0.9 shell at=0,0.18,0 vary=0.5 seed=2 color=barn

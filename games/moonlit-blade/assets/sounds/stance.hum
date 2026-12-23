@@ -1,0 +1,11 @@
+gain 7
+length 0.6
+voice a
+  noise 1 color=white
+  filter bp cut=1800 res=0.3 env=1 a=0.1 d=0.3
+  amp 0.08 0.3 0 0.08
+voice t = harp
+  level -8
+at 0 a x 0.45
+at 0.02 t D5 0.5
+at 0.09 t A5 0.45

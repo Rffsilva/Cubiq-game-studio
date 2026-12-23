@@ -1,0 +1,14 @@
+description = ""
+burst = 26
+rate = 0.0
+duration = 0.0
+life = [0.4, 1.1]
+speed = [1.0, 4.0]
+direction = [0.0, 1.0, 0.0]
+spread = 120.0
+radius = 0.0
+gravity = -6.0
+drag = 1.5
+size = [0.05, 0.025]
+materials = ["fx_leaf", "fx_white", "fx_leaf"]
+spin = true

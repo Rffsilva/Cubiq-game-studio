@@ -1,0 +1,6 @@
+model pole_lantern_gale "the light in the lantern"
+style plain
+color glass #a8ffd0 glow=0.95
+color hot #f0fff6 glow=1
+cyl at=0,0.0675,0 r=0.052 height=0.135 color=glass
+paint ball at=0,0.055,0 size=0.3,0.075,0.3 color=hot

@@ -1,0 +1,9 @@
+body human height=1.12
+loop
+lag 0.02
+pose a: hips bend=0; spine bend=-3; neck bend=-10; arm_l swing=6 spread=24; elbow_l bend=30; arm_r swing=20 spread=140; elbow_r bend=30; foot_l on=0.0,0,-0.08; foot_r on=0.0,0,0.08
+at 0 a: hips up=0.0 lean=-4; chest lean=5; elbow_r bend=10; foot_l point=20; foot_r point=20
+at 0.25 a: hips up=-0.02 lean=-2; chest lean=3; elbow_r bend=62
+at 0.5 a: hips up=0.0 lean=3; chest lean=-3; elbow_r bend=10; head lean=6; foot_l point=20; foot_r point=20
+at 0.75 a: hips up=-0.02 lean=2; chest lean=-2; elbow_r bend=62; head lean=4
+length 1

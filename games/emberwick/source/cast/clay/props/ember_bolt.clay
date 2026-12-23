@@ -1,0 +1,8 @@
+model ember_bolt "a bolt of warm lamp fire"
+style painted shade=0.5 edges=0.35 light=0.35 grain=0 sat=1 bright=1.12 round=0
+color g #ff9a3c glow=1
+color w #fff0c4 glow=1
+color d #ff6a2a glow=1
+ball at=0.06,0.1,0 size=0.16,0.14,0.14 color=w
+tube 0.04,0.1,0 -0.1,0.1,0 -0.3,0.1,0 r=0.075,0.055,0.004 color=g
+tube 0,0,0 -0.1,0.02*sin(i*90+20),0.02*cos(i*90+20) -0.2-0.05*odd(i),0.05*sin(i*90+50),0.05*cos(i*90+50) at=0.02,0.1+0.05*sin(i*90),0.05*cos(i*90) r=0.032,0.024,0.004 copies=4 color=d

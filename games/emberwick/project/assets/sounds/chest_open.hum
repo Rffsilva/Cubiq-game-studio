@@ -1,0 +1,42 @@
+// Emberwick: chest_open. Latch, a dry hinge, the lid knocks back, something glows inside.
+meant old wooden chest opening
+length 2.1
+gain -7.8
+voice latch
+  noise 1 color=white
+  filter bp cut=2300 res=0.6
+  amp 0.001 0.03 0 0.02
+  level 16
+voice wood
+  noise 1 color=pink
+  filter bp cut=560 res=0.6
+  amp 0.001 0.1 0 0.05
+  level 21
+voice hinge
+  noise 1 color=white
+  filter bp cut=1150 res=0.86 env=0.7 a=0.3 d=0.3
+  amp 0.04 0.35 0.3 0.1
+  level 13
+  tremolo 27 0.8
+voice lid
+  noise 1 color=brown hp=48 lp=350
+  amp 0.002 0.14 0 0.06
+  level 15
+  drive 0.15
+voice box
+  osc sine
+  osc sine oct=2 level=0.25 decay=0.3
+  osc sine semi=38 level=0.08 decay=0.06
+  amp 0.001 1.3 0 0.6
+  reverb 0.25 0.8
+  level 12
+at 0.000 latch x 0.05 1.00
+at 0.050 latch x 0.05 0.70
+at 0.060 wood x 0.12 0.70
+at 0.120 hinge x 0.42 0.80
+at 0.620 wood x 0.14 1.00
+at 0.620 lid x 0.2 1.00
+at 0.700 wood x 0.1 0.45
+at 0.72 box D5 0.5 0.6
+at 0.84 box F#5 0.5 0.6
+at 0.96 box A5 1 0.7

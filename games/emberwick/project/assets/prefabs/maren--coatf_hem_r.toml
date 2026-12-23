@@ -1,0 +1,50 @@
+format = 1
+model = "f54181bacf86b9a3ef94a4b235844604"
+size = [
+    3,
+    5,
+    3,
+]
+solid = 23
+description = "part of the model maren"
+source = "part of assets/clay/maren.clay"
+created = "2026-12-22T19:52:12Z"
+materials = [
+    [
+    772,
+    6,
+],
+    [
+    775,
+    5,
+],
+    [
+    771,
+    4,
+],
+    [
+    776,
+    3,
+],
+    [
+    777,
+    2,
+],
+    [
+    779,
+    2,
+],
+    [
+    789,
+    1,
+],
+]
+
+[fine]
+model = "9320c62de6810081f46eb984ec61e789"
+size = [
+    10,
+    19,
+    12,
+]
+detail = 4

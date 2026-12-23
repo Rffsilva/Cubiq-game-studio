@@ -1,0 +1,66 @@
+// Emberwick: m_cliffs_b. Higher: the flute climbs in long steps, a horn answers from the next spire.
+meant music cliffs
+// next: 17.7778   (seconds from the start of this part to the start of the next; the rest of the file is ringing tail)
+tempo 108
+meter 4/4
+key D major
+gain -0.1
+voice flute
+  osc sine
+  osc tri level=0.3
+  osc sine oct=1 level=0.14
+  noise 0.1 color=pink hp=1200 lp=6000
+  amp 0.07 0.25 0.85 0.22
+  pitch vib=5/0.13 glide=0.04
+  reverb 0.32 0.8
+voice horn
+  osc saw
+  osc tri level=0.7
+  filter lp cut=620 res=0.05 env=1.1 a=0.09 d=0.6 key=0.6
+  amp 0.06 0.4 0.8 0.35
+  pitch glide=0.03
+  reverb 0.32 0.8
+voice vio
+  osc saw unison=4 detune=11
+  filter lp cut=2000 res=0.05 key=0.4
+  filter hp cut=180
+  amp 0.25 0.5 0.85 0.6
+  pitch vib=5.3/0.09
+  reverb 0.3 0.8
+voice celli
+  osc saw unison=3 detune=8
+  osc tri level=0.5
+  filter lp cut=850 res=0.05 key=0.4
+  amp 0.22 0.6 0.85 0.55
+  pitch vib=4.8/0.07
+  reverb 0.28 0.8
+voice harp = harp: reverb 0.28 0.75
+voice frame
+  osc sine fixed=88
+  noise 0.7 color=pink lp=1400 hp=120 decay=0.07
+  pitch from=3 time=0.05
+  amp 0.002 0.4 0 0.12
+  reverb 0.25 0.8
+part tune voice=flute vol=-10.0
+  | F#5 - - - B5 - A5 F#5 | G5 - - F#5 D5 - - - | A5! - - - F#5 - E5 D5 | E5 - - - C#5 - A4 - |
+  | D5 - F#5 - B5! - - - | C6 - - B5 G5 - E5 - | B5 - A5 G5 D5 - - - | E5 - - - - - . . |
+part horn voice=horn vol=-7.7
+  | . . . . | . B3 D4 G4 | F#4 - - - | . . A3 C#4 |
+  | B3 - D4 - | E4 - - - | D4 - G4 - | E4 - - - |
+part open voice=vio vol=-21.9
+  | [F#4 B4] | [D4 G4] | [D4 A4] | [E4 A4] |
+  | [D4 F#4] | [E4 G4] | [D4 G4] | [C#4 E4] |
+part low voice=celli vol=-18.0
+  | [B2 F#3] | [G2 D3] | [D3 A3] | [A2 E3] |
+  | [B2 F#3] | [C3 G3] | [G2 D3] | [A2 E3] |
+part runs voice=harp vol=-11.6
+  | (D4? F#4? B4?) (D5 B4? F#4?) (D4? F#4? D5?) (F#5 D5? B4?) | (D4? G4? B4?) (D5 G5? D5?) (B4? G4? B4?) (D5? B4? G4?) | (D4? F#4? A4?) (D5 A4? F#4?) (D4? F#4? D5?) (F#5 D5? A4?) | (E4? A4? C#5?) (E5 A5? E5?) (C#5? A4? C#5?) (E5? C#5? A4?) |
+  | (D4? F#4? B4?) (D5 B4? F#4?) (D4? F#4? D5?) (F#5 D5? B4?) | (E4? G4? C5?) (E5 G5? E5?) (C5? G4? C5?) (E5? C5? G4?) | (D4? G4? B4?) (D5 B4? G4?) (D4? G4? D5?) (G5 D5? B4?) | (E4? A4? C#5?) (E5 A5? E5?) (C#5? A4? C#5?) (E5? C#5? A4?) |
+part frame voice=frame vol=-4.7
+  | x . . x? . . x? . | . . x? . x? . . . | x . . x? . . x? . | . . x? . x . x? x? |
+envelope hop=100ms   // the last notes ring on past the end, then fade before the 20 s limit
+~ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+~ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+~ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+~ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -0.5 -1 -1.5 -2 -3 -4 -5 -6 -8 -10 -12 -15 -18 -22 -27 -33 -40 -50 -65 -80 -80
+~ -80 -80 -80 -80 -80

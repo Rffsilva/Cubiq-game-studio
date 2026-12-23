@@ -1,0 +1,50 @@
+// Emberwick: lamp_light. Flint, the wick takes with a soft whump, glass hums the first two notes of the call.
+meant lamp catching light
+length 1.9
+gain -10.2
+voice flint
+  noise 1 color=white hp=2500 lp=9000
+  amp 0.001 0.03 0 0.02
+  level 10
+voice whump
+  noise 1 color=pink hp=60 lp=2500
+  filter lp cut=700 env=1.8 a=0.06 d=0.3
+  amp 0.05 0.28 0 0.12
+  level 18
+voice deep
+  noise 1 color=brown hp=48 lp=200
+  amp 0.03 0.25 0 0.1
+  drive 0.15
+  level 16
+voice flame
+  noise 1 color=pink hp=700 lp=3500
+  amp 0.1 0.7 0.2 0.3
+  level 13
+voice tick
+  noise 1 color=white
+  filter bp cut=3400 res=0.5
+  amp 0.001 0.02 0 0.015
+  level 3
+voice box
+  osc sine
+  osc sine oct=2 level=0.25 decay=0.3
+  osc sine semi=38 level=0.08 decay=0.06
+  amp 0.001 1.3 0 0.6
+  reverb 0.25 0.8
+  level 11
+at 0.000 flint x 0.05 0.90
+at 0.070 flint x 0.05 1.00
+at 0.110 whump x 0.4 1.00
+at 0.110 deep x 0.3 0.80
+at 0.140 flame x 0.9 0.90
+at 0.263 tick x 0.033 0.43
+at 0.311 tick x 0.031 0.58
+at 0.393 tick x 0.03 0.68
+at 0.473 tick x 0.035 0.47
+at 0.476 tick x 0.028 0.43
+at 0.536 tick x 0.02 0.62
+at 0.747 tick x 0.031 0.47
+at 0.824 tick x 0.029 0.23
+at 1.045 tick x 0.027 0.36
+at 0.2 box A5 0.7 0.6
+at 0.42 box D6 1.1 0.75

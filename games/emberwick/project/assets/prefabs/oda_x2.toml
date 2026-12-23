@@ -1,0 +1,38 @@
+format = 1
+model = "4b323432c3db5ab90080cbe395603f66"
+size = [
+    10,
+    17,
+    9,
+]
+solid = 7
+description = "Sister Oda of the chapel: tall and thin, a dark robe to the ground, a white coif under a long veil, a candle in her hand"
+source = "written in Clay (assets/clay/oda_x2.clay)"
+created = "2026-12-23T09:42:49Z"
+materials = [
+    [
+    644,
+    2,
+],
+    [
+    648,
+    2,
+],
+    [
+    666,
+    2,
+],
+    [
+    646,
+    1,
+],
+]
+
+[fine]
+model = "306c9ccb2863e6cbe400526cc3287839"
+size = [
+    39,
+    67,
+    35,
+]
+detail = 4

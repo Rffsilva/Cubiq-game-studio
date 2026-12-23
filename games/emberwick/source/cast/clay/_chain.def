@@ -1,0 +1,17 @@
+// two links of a chain from the joint to dx,dy,dz; one lies flat, the next stands
+def chainbit dx=0 dy=-0.16 dz=0 w=0.04 r=0.013 c=chain
+  let l = sqrt(dx*dx+dy*dy+dz*dz)
+  let ux = dx/l
+  let uy = dy/l
+  let uz = dz/l
+  let h = sqrt(ux*ux+uy*uy)+0.0001
+  let px = -uy/h
+  let py = ux/h
+  let qx = -uz*py
+  let qy = uz*px
+  let qz = ux*py-uy*px
+  let a = l*0.27
+  let b = l*0.17
+  tube dx*0.25+ux*a,dy*0.25+uy*a,dz*0.25+uz*a dx*0.25+ux*b+qx*w,dy*0.25+uy*b+qy*w,dz*0.25+uz*b+qz*w dx*0.25-ux*b+qx*w,dy*0.25-uy*b+qy*w,dz*0.25-uz*b+qz*w dx*0.25-ux*a,dy*0.25-uy*a,dz*0.25-uz*a dx*0.25-ux*b-qx*w,dy*0.25-uy*b-qy*w,dz*0.25-uz*b-qz*w dx*0.25+ux*b-qx*w,dy*0.25+uy*b-qy*w,dz*0.25+uz*b-qz*w closed r=r color=c
+  tube dx*0.75+ux*a,dy*0.75+uy*a,dz*0.75+uz*a dx*0.75+ux*b+px*w,dy*0.75+uy*b+py*w,dz*0.75+uz*b dx*0.75-ux*b+px*w,dy*0.75-uy*b+py*w,dz*0.75-uz*b dx*0.75-ux*a,dy*0.75-uy*a,dz*0.75-uz*a dx*0.75-ux*b-px*w,dy*0.75-uy*b-py*w,dz*0.75-uz*b dx*0.75+ux*b-px*w,dy*0.75+uy*b-py*w,dz*0.75+uz*b closed r=r color=c
+end
