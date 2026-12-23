@@ -58,3 +58,4 @@ python3 test/film.py /tmp/emberwick-test town /tmp/film  # pictures of a scene, 
 ```
 
 `test/run-voxel.txt` and `test/run-smooth.txt` are full runs from 2026-12-23: 1138 s of game time, no deaths, 26 of 32 lamps. They used an engine with the fix from [Cubiq-Engine PR 115](https://github.com/Rffsilva/Cubiq-Engine/pull/115) (`go_to` notices a missed leap), which came after 0.7.0.
+On plain 0.7.0 `full.py` plays up to the end of the mine and then gets stuck at a jump on the way out; use `p2.py` for the later stages, or a newer engine. The jump itself can be made: `run-voxel.txt` gets through it.
