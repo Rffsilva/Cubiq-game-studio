@@ -1,0 +1,21 @@
+meant landing on both feet, cloth
+gain 9.0
+voice c
+  osc pink
+  filter bp cut=888 res=0.12 env=0.7 a=0.010 d=0.220
+  amp 0.010 0.220 0 0.06
+  level 3.4
+voice f
+  noise 1 color=pink lp=3200 hp=900
+  amp 0.015 0.05 0 0.03
+  level -5.6
+at 0 c x 0.230
+at 0.007 f x 0.08 0.8
+at 0.076 f x 0.08 0.42
+voice t
+  osc sine fixed=165
+  noise 1.6 color=pink lp=1200 hp=250 decay=0.08
+  pitch from=3 time=0.03
+  amp 0.003 0.1 0 0.05
+  level -2.6
+at 0 t x 0.15

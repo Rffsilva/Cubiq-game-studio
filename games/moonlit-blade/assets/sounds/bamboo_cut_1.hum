@@ -1,0 +1,27 @@
+meant a blade through bamboo
+gain 11.5
+length 0.5
+voice s
+  osc pink
+  filter bp cut=2963 res=0.1 env=-0.8 a=0.002 d=0.05
+  amp 0.001 0.05 0 0.03
+  level 5.7
+voice k
+  osc tri fixed=566 decay=0.06
+  osc sine fixed=1359 decay=0.03 level=0.5
+  amp 0.001 0.1 0 0.03
+  level 5.7
+voice h
+  noise 1 color=pink lp=1800 hp=350
+  amp 0.001 0.11 0 0.05
+  level 5.7
+voice l
+  osc pink
+  filter bp cut=3000 res=0.1
+  amp 0.12 0.2 0 0.1
+  level -8.3
+at 0 s x 0.06
+at 0 k x 0.12
+at 0.003 h x 0.14
+at 0.067 k x 0.1 0.35
+at 0.1 l x 0.35

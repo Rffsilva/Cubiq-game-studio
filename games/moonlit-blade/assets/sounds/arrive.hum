@@ -1,0 +1,15 @@
+meant a shadow gathering out of smoke
+gain 4.7
+length 1.3
+reverb 0.25
+voice a
+  osc pink
+  filter bp cut=420 res=0.2 env=1.3 a=0.6 d=0.4
+  amp 0.55 0.45 0 0.2
+voice b
+  osc sine fixed=147
+  osc sine fixed=220.5 level=0.5
+  amp 0.45 0.5 0 0.2
+  level -13
+at 0 a x 1.05
+at 0 b x 1.05

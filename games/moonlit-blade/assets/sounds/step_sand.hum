@@ -1,0 +1,36 @@
+meant footstep on gravel
+gain 10.3
+voice heel
+  osc pink
+  filter hp cut=300
+  filter lp cut=3466 res=0.12 env=-0.8 a=0.004 d=0.164
+  amp 0.006 0.164 0 0.04
+voice toe
+  osc pink
+  filter hp cut=300
+  filter lp cut=4506 res=0.12 env=-0.8 a=0.004 d=0.11
+  amp 0.007 0.122 0 0.03
+  level -4.9
+voice grit
+  noise 1 color=pink lp=3000 hp=1200
+  amp 0.004 0.02 0 0.02
+  level -3
+at 0 heel x 0.164
+at 0.069 toe x 0.12
+at 0.027 grit x 0.04 0.54
+at 0.045 grit x 0.04 0.47
+at 0.125 grit x 0.04 0.71
+at 0.119 grit x 0.04 0.43
+at 0.118 grit x 0.04 0.63
+at 0.154 grit x 0.04 0.54
+at 0.011 grit x 0.04 0.87
+at 0.131 grit x 0.04 0.65
+at 0.087 grit x 0.04 0.64
+at 0.062 grit x 0.04 0.52
+at 0.041 grit x 0.04 0.40
+at 0.018 grit x 0.04 0.44
+at 0.123 grit x 0.04 0.76
+at 0.021 grit x 0.04 0.66
+at 0.014 grit x 0.04 0.91
+at 0.106 grit x 0.04 0.72
+at 0.152 grit x 0.04 0.57

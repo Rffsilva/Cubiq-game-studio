@@ -1,0 +1,19 @@
+meant a sword raised, cloth and grip
+gain 8.2
+voice c
+  osc pink
+  filter bp cut=971 res=0.12 env=0.7 a=0.055 d=0.167
+  amp 0.055 0.167 0 0.06
+voice f
+  noise 1 color=pink lp=3200 hp=900
+  amp 0.015 0.05 0 0.03
+  level -9
+at 0 c x 0.222
+at 0.038 f x 0.08 0.8
+at 0.105 f x 0.08 0.41
+voice g
+  osc tri fixed=1150 decay=0.05
+  noise 0.7 color=pink lp=3500 hp=900 decay=0.03
+  amp 0.002 0.07 0 0.03
+  level -10
+at 0.1 g x 0.08

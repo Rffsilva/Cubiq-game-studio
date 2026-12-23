@@ -1,7 +1,7 @@
 length 0.32
-gain 9
+gain 11.7
 voice air
-  noise 1 color=white
+  noise 1 color=pink
   filter bp cut=900 res=0.35 env=2.0 a=0.144 d=0.176
   amp 0.144 0.141 0 0.03
 voice body
@@ -11,7 +11,7 @@ voice body
 voice edge
   noise 1 color=white hp=5000 lp=9000
   amp 0.130 0.080 0 0.02
-  level -21
+  level -27
 at 0 air x 0.30
 at 0 body x 0.30
 at 0 edge x 0.26

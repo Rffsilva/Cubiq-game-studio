@@ -1,0 +1,13 @@
+meant cloth of a jump
+gain 6.8
+voice c
+  osc pink
+  filter bp cut=843 res=0.12 env=0.7 a=0.057 d=0.219
+  amp 0.057 0.219 0 0.06
+voice f
+  noise 1 color=pink lp=3200 hp=900
+  amp 0.015 0.05 0 0.03
+  level -9
+at 0 c x 0.276
+at 0.040 f x 0.08 0.8
+at 0.123 f x 0.08 0.47

@@ -1,0 +1,37 @@
+meant hollow bamboo clattering on stone
+gain 7.2
+voice d
+  noise 1 color=pink lp=1200 hp=200
+  amp 0.002 0.06 0 0.03
+  level -7
+at 0 d x 0.08
+voice k0
+  osc sine fixed=873
+  osc tri fixed=2113 level=0.3 decay=0.03
+  noise 0.55 color=pink lp=3000 hp=500 decay=0.012
+  pitch from=1 time=0.01
+  amp 0.0015 0.066 0 0.03
+voice k1
+  osc sine fixed=792
+  osc tri fixed=1918 level=0.3 decay=0.03
+  noise 0.55 color=pink lp=3000 hp=500 decay=0.012
+  pitch from=1 time=0.01
+  amp 0.0015 0.084 0 0.03
+voice k2
+  osc sine fixed=805
+  osc tri fixed=1947 level=0.3 decay=0.03
+  noise 0.55 color=pink lp=3000 hp=500 decay=0.012
+  pitch from=1 time=0.01
+  amp 0.0015 0.066 0 0.03
+voice k3
+  osc sine fixed=580
+  osc tri fixed=1404 level=0.3 decay=0.03
+  noise 0.55 color=pink lp=3000 hp=500 decay=0.012
+  pitch from=1 time=0.01
+  amp 0.0015 0.060 0 0.03
+at 0.000 k2 x 0.09 0.91
+at 0.040 k1 x 0.09 0.81
+at 0.092 k2 x 0.09 0.78
+at 0.159 k3 x 0.09 0.60
+at 0.249 k3 x 0.09 0.54
+at 0.288 k2 x 0.09 0.41

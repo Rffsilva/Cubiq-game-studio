@@ -1,0 +1,48 @@
+meant a bamboo cane creaking and coming down
+gain 7.4
+voice l
+  osc pink
+  filter bp cut=2544 res=0.1 env=-0.5 a=0.25 d=0.5
+  amp 0.2 0.5 0 0.15
+  level -8
+voice cr
+  osc tri fixed=383
+  noise 0.8 color=pink lp=2200 hp=400
+  amp 0.002 0.018 0 0.01
+  level -9
+at 0 l x 0.75
+at 0.020 cr x 0.02 0.56
+at 0.056 cr x 0.02 0.53
+at 0.087 cr x 0.02 0.56
+at 0.131 cr x 0.02 0.68
+at 0.171 cr x 0.02 0.87
+at 0.195 cr x 0.02 0.95
+at 0.194 cr x 0.02 0.95
+voice k0
+  osc sine fixed=615
+  osc tri fixed=1487 level=0.3 decay=0.03
+  noise 0.55 color=pink lp=3000 hp=500 decay=0.012
+  pitch from=1 time=0.01
+  amp 0.0015 0.056 0 0.03
+voice k1
+  osc sine fixed=505
+  osc tri fixed=1222 level=0.3 decay=0.03
+  noise 0.55 color=pink lp=3000 hp=500 decay=0.012
+  pitch from=1 time=0.01
+  amp 0.0015 0.072 0 0.03
+voice k2
+  osc sine fixed=699
+  osc tri fixed=1692 level=0.3 decay=0.03
+  noise 0.55 color=pink lp=3000 hp=500 decay=0.012
+  pitch from=1 time=0.01
+  amp 0.0015 0.067 0 0.03
+voice k3
+  osc sine fixed=753
+  osc tri fixed=1821 level=0.3 decay=0.03
+  noise 0.55 color=pink lp=3000 hp=500 decay=0.012
+  pitch from=1 time=0.01
+  amp 0.0015 0.067 0 0.03
+at 0.300 k2 x 0.09 0.79
+at 0.392 k0 x 0.09 0.82
+at 0.489 k1 x 0.09 0.57
+at 0.694 k1 x 0.09 0.46

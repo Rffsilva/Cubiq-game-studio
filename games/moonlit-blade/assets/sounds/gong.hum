@@ -1,24 +1,20 @@
-gain 2
+meant a large temple bell
+gain 5.4
 length 7
 reverb 0.3
 voice g
-  osc sine fixed=98
-  osc sine fixed=196.8 level=0.8 decay=3
-  osc sine fixed=261 level=0.45 decay=2.5
-  osc sine fixed=391 level=0.4 decay=1.8
-  osc sine fixed=538 level=0.3 decay=1.2
-  osc sine fixed=812 level=0.16 decay=0.7
+  osc sine fixed=147 level=0.6
+  osc sine fixed=148.2 level=0.4
+  osc sine fixed=294 level=0.9 decay=3.8
+  osc sine fixed=295.6 level=0.5 decay=3.6
+  osc sine fixed=441 level=0.55 decay=2.4
+  osc sine fixed=589 level=0.9 decay=2.2
+  osc sine fixed=786 level=0.7 decay=1.5
+  osc sine fixed=1177 level=0.4 decay=0.8
   amp 0.004 5.5 0 0.5
-  tremolo 1.7 0.18
 voice k
-  noise 1 color=pink lp=700 hp=120
-  amp 0.002 0.12 0 0.05
-  level -6
-voice b
-  osc sine fixed=1290 fm=1.41:0.8 fmdecay=0.2
-  noise 0.25 color=white hp=1000 lp=5000 decay=0.08
-  amp 0.001 0.9 0 0.2
-  level -13
+  noise 1 color=pink lp=900 hp=200
+  amp 0.002 0.1 0 0.05
+  level -7
 at 0 g x 6.5
-at 0 b x 1
-at 0 k x 0.2
+at 0 k x 0.15

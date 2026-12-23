@@ -1,14 +1,17 @@
-gain 12
+meant a shadow falling apart into smoke and petals
+gain 11.1
 length 1.4
 reverb 0.3
 voice a
-  noise 1 color=pink lp=3000 hp=200
-  filter lp cut=3000 env=-2 d=1
-  amp 0.05 1.1 0 0.2
+  osc pink
+  filter hp cut=220
+  filter lp cut=2600 env=-2 d=1
+  amp 0.05 1.0 0 0.2
 voice b
-  noise 1 color=white hp=5000
+  osc pink
+  filter bp cut=2600 res=0.1
   amp 0.3 0.8 0 0.2
   tremolo 9 0.5
-  level -16
+  level -14
 at 0 a x 1.2
 at 0 b x 1.2

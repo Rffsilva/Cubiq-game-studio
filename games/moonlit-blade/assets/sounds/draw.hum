@@ -1,12 +1,18 @@
-gain 8
-length 0.5
+meant a sword drawn from a wooden scabbard
+gain 11.1
 voice s
-  noise 1 color=white
-  filter bp cut=3200 res=0.45 env=1.2 a=0.12 d=0.2
-  amp 0.10 0.22 0 0.05
-voice r
-  osc sine fm=2.76:0.8 fmdecay=0.3
-  amp 0.05 0.35 0 0.05
-  level -20
-at 0 s x 0.4
-at 0.1 r D7 0.35
+  osc pink
+  filter bp cut=1160 res=0.22 env=1.0 a=0.208 d=0.1
+  amp 0.143 0.156 0 0.05
+voice m
+  osc sine fm=2.76:0.5 fmdecay=0.2
+  amp 0.130 0.25 0 0.06
+  level -21
+voice k
+  osc tri fixed=849 decay=0.035
+  noise 0.9 color=pink lp=3500 hp=600 decay=0.02
+  amp 0.0015 0.05 0 0.03
+  level -8
+at 0 s x 0.260
+at 0 m A6 0.410
+at 0.000 k x 0.06

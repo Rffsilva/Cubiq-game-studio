@@ -1,0 +1,18 @@
+meant a sword slid into a wooden scabbard
+gain 2.4
+voice s
+  osc pink
+  filter bp cut=1893 res=0.22 env=-0.8 a=0.360 d=0.1
+  amp 0.248 0.270 0 0.05
+voice m
+  osc sine fm=2.76:0.5 fmdecay=0.2
+  amp 0.225 0.25 0 0.06
+  level -21
+voice k
+  osc tri fixed=897 decay=0.035
+  noise 0.9 color=pink lp=3500 hp=600 decay=0.02
+  amp 0.0015 0.05 0 0.03
+  level -30
+at 0 s x 0.450
+at 0 m A6 0.600
+at 0.436 k x 0.06

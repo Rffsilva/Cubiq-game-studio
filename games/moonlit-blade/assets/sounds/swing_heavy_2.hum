@@ -1,0 +1,17 @@
+length 0.6
+gain 10.6
+voice air
+  noise 1 color=pink
+  filter bp cut=411 res=0.35 env=2.2 a=0.330 d=0.270
+  amp 0.330 0.216 0 0.03
+voice body
+  noise 1 color=pink lp=1514 hp=216
+  amp 0.363 0.189 0 0.03
+  level -2
+voice edge
+  noise 1 color=white hp=5408 lp=9735
+  amp 0.297 0.150 0 0.02
+  level -27
+at 0 air x 0.57
+at 0 body x 0.57
+at 0 edge x 0.48

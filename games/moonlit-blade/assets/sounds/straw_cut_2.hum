@@ -1,0 +1,29 @@
+meant a blade through wet straw
+gain 10.6
+voice s
+  osc pink
+  filter bp cut=2399 res=0.12 env=-0.9 a=0.008 d=0.14
+  amp 0.004 0.15 0 0.05
+  level 4.9
+voice b
+  noise 1 color=pink lp=900 hp=170
+  amp 0.003 0.09 0 0.05
+  level 5.9
+voice r
+  noise 1 color=pink lp=4200 hp=1300
+  amp 0.004 0.025 0 0.02
+  level -2.1
+at 0 s x 0.17
+at 0 b x 0.12
+at 0.203 r x 0.04 0.33
+at 0.295 r x 0.04 0.54
+at 0.173 r x 0.04 0.38
+at 0.125 r x 0.04 0.55
+at 0.200 r x 0.04 0.41
+at 0.267 r x 0.04 0.90
+at 0.032 r x 0.04 0.38
+at 0.112 r x 0.04 0.45
+at 0.123 r x 0.04 0.57
+at 0.226 r x 0.04 0.74
+at 0.245 r x 0.04 0.84
+at 0.184 r x 0.04 0.52

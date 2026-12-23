@@ -32,9 +32,9 @@ part blade on base at=3.20,0,0
   tube 0,0.025,0 0.002,-0.09,0 0.006,-0.165,0 r=0.021x0.019 wide=front flat color=grip
   ball at=0.006,-0.165,0 size=0.036,0.022,0.032 color=gold
 part saya on base at=4.80,0,0
-  tube 0,0,0 -0.28,-0.1,-0.02 -0.56,-0.24,-0.04 -0.72,-0.34,-0.05 r=0.026x0.021,0.026x0.021,0.025x0.02,0.018 wide=up color=saya
-  ball at=0,0,0 size=0.05,0.05,0.042 color=gold
-  ball at=-0.72,-0.34,-0.05 size=0.045,0.04,0.034 color=gold
+  tube 0.0243,0.0212,0.0016 -0.2522,-0.0937,-0.0180 -0.4788,-0.1990,-0.0341 -0.6793,-0.3024,-0.0483 -0.7099,-0.3200,-0.0505 r=0.034x0.029,0.034x0.029,0.033x0.028,0.029x0.025,0.022 wide=up color=saya
+  ball at=0.024,0.021,0.002 size=0.05,0.056,0.05 color=gold
+  ball at=-0.710,-0.320,-0.050 size=0.045,0.046,0.042 color=gold
   tube -0.1,-0.035,0.02 -0.12,-0.1,0.0 -0.2,-0.13,-0.02 r=0.009 color=cord
 color hat #4a3d28 surface=planks size=0.02 depth=0.002
 color cloth #101015

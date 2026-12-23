@@ -1,0 +1,22 @@
+gain 6
+length 1.6
+reverb 0.2
+voice ring
+  osc sine fm=2.76:1.6 fmdecay=0.25
+  osc sine semi=7.4 fm=3.41:1.2 fmdecay=0.12 level=0.6
+  osc sine semi=19.3 level=0.35 decay=0.48
+  amp 0.001 1.2 0 0.1
+  level -6
+voice hit
+  noise 1 color=white hp=2383
+  amp 0.001 0.05 0 0.02
+  level -6
+voice knock
+  noise 1 color=pink lp=858 hp=191
+  amp 0.001 0.06 0 0.02
+  level -8
+at 0 hit x 0.08
+at 0 knock x 0.08
+at 0 ring D#6 1.3 1
+at 0.02 ring A#6 1.0 0.5
+at 0.05 ring G6 0.9 0.35

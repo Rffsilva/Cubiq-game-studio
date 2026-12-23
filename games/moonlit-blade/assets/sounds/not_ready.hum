@@ -1,0 +1,8 @@
+meant a soft dull tick: not yet
+gain 9.2
+voice k
+  osc tri fixed=640
+  osc pink level=1.2 lp=2200 hp=400
+  amp 0.003 0.06 0 0.03
+at 0 k x 0.07
+at 0.085 k x 0.07 0.6

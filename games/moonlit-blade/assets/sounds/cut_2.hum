@@ -1,0 +1,18 @@
+gain 11.6
+length 0.45
+voice a
+  noise 1 color=pink hp=1017 lp=4623
+  amp 0.002 0.12 0 0.05
+  level 6.4
+voice b
+  noise 1 color=pink lp=1387 hp=166
+  amp 0.002 0.16 0 0.05
+  level 6.4
+voice c
+  noise 1 color=pink
+  filter bp cut=2404 res=0.4 env=-1.5 d=0.2
+  amp 0.02 0.25 0 0.05
+  level 1.4
+at 0 a x 0.14
+at 0 b x 0.2
+at 0.03 c x 0.3

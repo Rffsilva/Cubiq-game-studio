@@ -1,0 +1,9 @@
+meant a small bell: the special move is ready
+gain -9.5
+length 0.9
+reverb 0.2
+voice b
+  osc sine fm=3.5:0.5 fmdecay=0.1
+  amp 0.003 0.6 0 0.1
+at 0 b D6 0.6 0.8
+at 0.07 b A6 0.6 0.6

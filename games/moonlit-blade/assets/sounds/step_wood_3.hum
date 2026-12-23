@@ -1,0 +1,29 @@
+meant footstep on wood
+gain 9.0
+voice heel
+  osc pink
+  filter hp cut=300
+  filter lp cut=1330 res=0.12 env=-0.8 a=0.004 d=0.140
+  amp 0.006 0.140 0 0.04
+  level 5.0
+voice toe
+  osc pink
+  filter hp cut=300
+  filter lp cut=1729 res=0.12 env=-0.8 a=0.004 d=0.11
+  amp 0.007 0.119 0 0.03
+  level -1.6
+voice grit
+  noise 1 color=pink lp=1900 hp=500
+  amp 0.004 0.02 0 0.02
+  level -4.0
+voice knock
+  osc pink
+  filter bp cut=510 res=0.5 env=-0.3 a=0.002 d=0.05
+  amp 0.002 0.075 0 0.03
+  level 8.0
+at 0 knock x 0.075
+at 0 heel x 0.140
+at 0.072 toe x 0.12
+at 0.066 grit x 0.04 0.71
+at 0.043 grit x 0.04 0.95
+at 0.049 grit x 0.04 0.74

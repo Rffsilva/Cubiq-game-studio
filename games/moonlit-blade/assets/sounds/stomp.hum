@@ -1,0 +1,15 @@
+meant a foot planted hard on stone
+gain 11.1
+voice t
+  osc sine fixed=150
+  noise 2.2 color=pink lp=1900 hp=300 decay=0.09
+  amp 0.002 0.2 0 0.07
+  level 7.4
+voice g
+  osc pink
+  filter hp cut=300
+  filter lp cut=2400 res=0.1 env=-1 a=0.003 d=0.2
+  amp 0.003 0.24 0 0.06
+  level 2.4
+at 0 t x 0.22 0.7
+at 0 g x 0.28

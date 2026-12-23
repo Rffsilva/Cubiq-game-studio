@@ -1,46 +1,30 @@
 format = 1
-model = "5306f170834aafc3195584942d44bbde"
+model = "2a237dc89b2a023df389dd1683189963"
 size = [
     13,
-    6,
+    7,
     2,
 ]
-solid = 31
+solid = 3
 description = "part of the model ronin_x4"
 source = "part of assets/clay/ronin_x4.clay"
-created = "2026-12-22T20:48:45Z"
+created = "2026-12-23T14:14:20Z"
 materials = [
     [
-    600,
-    18,
-],
-    [
-    611,
-    5,
+    543,
+    2,
 ],
     [
     599,
-    3,
-],
-    [
-    537,
-    2,
-],
-    [
-    549,
-    2,
-],
-    [
-    550,
     1,
 ],
 ]
 
 [fine]
-model = "8dd76bed00fc408fce718a6698978690"
+model = "7787428fe8a17f8e73b6fc6104d77b99"
 size = [
-    49,
-    24,
-    6,
+    51,
+    27,
+    11,
 ]
 detail = 4
