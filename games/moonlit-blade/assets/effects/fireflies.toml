@@ -1,0 +1,14 @@
+description = ""
+burst = 3
+rate = 0.0
+duration = 0.0
+life = [2.5, 5.0]
+speed = [0.1, 0.4]
+direction = [0.0, 1.0, 0.0]
+spread = 180.0
+radius = 2.0
+gravity = 0.05
+drag = 0.5
+size = [0.035, 0.02]
+materials = ["fx_firefly"]
+spin = true

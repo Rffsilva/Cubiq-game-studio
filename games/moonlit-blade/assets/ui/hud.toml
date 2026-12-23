@@ -1,0 +1,404 @@
+description = "health, style, special move, help"
+
+[[elements]]
+id = "hp_back"
+kind = "panel"
+anchor = "bottom_left"
+offset = [44.0, -52.0]
+size = [430.0, 22.0]
+font = 32.0
+color = "#FFFFFF"
+background = "#00000090"
+max = "100"
+
+[[elements]]
+id = "hp_bar"
+kind = "bar"
+anchor = "bottom_left"
+offset = [46.0, -54.0]
+size = [426.0, 18.0]
+font = 32.0
+color = "#d8483f"
+background = "#00000000"
+value = "hp"
+max = "100"
+
+[[elements]]
+id = "style_name"
+kind = "text"
+anchor = "bottom_left"
+offset = [44.0, -118.0]
+size = [420.0, 46.0]
+text = "{style}"
+font = 44.0
+color = "{style_color}"
+max = "100"
+
+[[elements]]
+id = "style_what"
+kind = "text"
+anchor = "bottom_left"
+offset = [46.0, -84.0]
+size = [420.0, 26.0]
+text = "{what}"
+font = 21.0
+color = "#d5dae0"
+max = "100"
+
+[[elements]]
+id = "sp_bar"
+kind = "bar"
+anchor = "bottom_right"
+offset = [-46.0, -54.0]
+size = [330.0, 18.0]
+font = 32.0
+color = "{style_color}"
+background = "#00000090"
+value = "charge"
+max = "100"
+
+[[elements]]
+id = "sp_name"
+kind = "text"
+anchor = "bottom_right"
+offset = [-46.0, -84.0]
+size = [330.0, 30.0]
+text = "E   {special}"
+font = 26.0
+color = "#eef2f6"
+max = "100"
+
+[[elements]]
+id = "k1"
+kind = "text"
+anchor = "bottom"
+offset = [-255.0, -50.0]
+size = [165.0, 30.0]
+text = "1  Water"
+font = 24.0
+color = "{c1}"
+max = "100"
+
+[[elements]]
+id = "k2"
+kind = "text"
+anchor = "bottom"
+offset = [-85.0, -50.0]
+size = [165.0, 30.0]
+text = "2  Lightning"
+font = 24.0
+color = "{c2}"
+max = "100"
+
+[[elements]]
+id = "k3"
+kind = "text"
+anchor = "bottom"
+offset = [85.0, -50.0]
+size = [165.0, 30.0]
+text = "3  Wind"
+font = 24.0
+color = "{c3}"
+max = "100"
+
+[[elements]]
+id = "k4"
+kind = "text"
+anchor = "bottom"
+offset = [255.0, -50.0]
+size = [165.0, 30.0]
+text = "4  Mountain"
+font = 24.0
+color = "{c4}"
+max = "100"
+
+[[elements]]
+id = "title"
+kind = "text"
+anchor = "top"
+offset = [0.0, 190.0]
+size = [1400.0, 84.0]
+text = "{title}"
+font = 72.0
+color = "#f4efe4"
+max = "100"
+show_if = "title"
+
+[[elements]]
+id = "sub"
+kind = "text"
+anchor = "top"
+offset = [0.0, 280.0]
+size = [1400.0, 40.0]
+text = "{sub}"
+font = 30.0
+color = "#c9d3dc"
+max = "100"
+show_if = "sub"
+
+[[elements]]
+id = "bell"
+kind = "text"
+anchor = "center"
+offset = [0.0, 190.0]
+size = [900.0, 40.0]
+text = "E   ring the bell: the shadows will come"
+font = 30.0
+color = "#ffd58a"
+max = "100"
+show_if = "near_bell"
+
+[[elements]]
+id = "help_back"
+kind = "panel"
+anchor = "left"
+offset = [44.0, -40.0]
+size = [560.0, 452.0]
+font = 32.0
+color = "#FFFFFF"
+background = "#0a1018c8"
+max = "100"
+show_if = "help"
+
+[[elements]]
+id = "help_t"
+kind = "text"
+anchor = "left"
+offset = [72.0, -222.0]
+size = [500.0, 44.0]
+text = "MOONLIT BLADE"
+font = 38.0
+color = "#ffc4d6"
+max = "100"
+show_if = "help"
+
+[[elements]]
+id = "ha0"
+kind = "text"
+anchor = "left"
+offset = [72.0, -172.0]
+size = [210.0, 30.0]
+text = "Left click"
+font = 22.0
+color = "#ffd58a"
+max = "100"
+show_if = "help"
+
+[[elements]]
+id = "hb0"
+kind = "text"
+anchor = "left"
+offset = [282.0, -172.0]
+size = [320.0, 30.0]
+text = "cut (three in a row)"
+font = 22.0
+color = "#e6ebf0"
+max = "100"
+show_if = "help"
+
+[[elements]]
+id = "ha1"
+kind = "text"
+anchor = "left"
+offset = [72.0, -136.0]
+size = [210.0, 30.0]
+text = "Hold right click"
+font = 22.0
+color = "#ffd58a"
+max = "100"
+show_if = "help"
+
+[[elements]]
+id = "hb1"
+kind = "text"
+anchor = "left"
+offset = [282.0, -136.0]
+size = [320.0, 30.0]
+text = "guard; just in time = parry"
+font = 22.0
+color = "#e6ebf0"
+max = "100"
+show_if = "help"
+
+[[elements]]
+id = "ha2"
+kind = "text"
+anchor = "left"
+offset = [72.0, -100.0]
+size = [210.0, 30.0]
+text = "E"
+font = 22.0
+color = "#ffd58a"
+max = "100"
+show_if = "help"
+
+[[elements]]
+id = "hb2"
+kind = "text"
+anchor = "left"
+offset = [282.0, -100.0]
+size = [320.0, 30.0]
+text = "special move of your style"
+font = 22.0
+color = "#e6ebf0"
+max = "100"
+show_if = "help"
+
+[[elements]]
+id = "ha3"
+kind = "text"
+anchor = "left"
+offset = [72.0, -64.0]
+size = [210.0, 30.0]
+text = "Q"
+font = 22.0
+color = "#ffd58a"
+max = "100"
+show_if = "help"
+
+[[elements]]
+id = "hb3"
+kind = "text"
+anchor = "left"
+offset = [282.0, -64.0]
+size = [320.0, 30.0]
+text = "dodge the way you walk"
+font = 22.0
+color = "#e6ebf0"
+max = "100"
+show_if = "help"
+
+[[elements]]
+id = "ha4"
+kind = "text"
+anchor = "left"
+offset = [72.0, -28.0]
+size = [210.0, 30.0]
+text = "1  2  3  4"
+font = 22.0
+color = "#ffd58a"
+max = "100"
+show_if = "help"
+
+[[elements]]
+id = "hb4"
+kind = "text"
+anchor = "left"
+offset = [282.0, -28.0]
+size = [320.0, 30.0]
+text = "change fighting style"
+font = 22.0
+color = "#e6ebf0"
+max = "100"
+show_if = "help"
+
+[[elements]]
+id = "ha5"
+kind = "text"
+anchor = "left"
+offset = [72.0, 8.0]
+size = [210.0, 30.0]
+text = "Space, Shift"
+font = 22.0
+color = "#ffd58a"
+max = "100"
+show_if = "help"
+
+[[elements]]
+id = "hb5"
+kind = "text"
+anchor = "left"
+offset = [282.0, 8.0]
+size = [320.0, 30.0]
+text = "jump, run"
+font = 22.0
+color = "#e6ebf0"
+max = "100"
+show_if = "help"
+
+[[elements]]
+id = "ha6"
+kind = "text"
+anchor = "left"
+offset = [72.0, 44.0]
+size = [210.0, 30.0]
+text = "Bamboo, straw"
+font = 22.0
+color = "#ffd58a"
+max = "100"
+show_if = "help"
+
+[[elements]]
+id = "hb6"
+kind = "text"
+anchor = "left"
+offset = [282.0, 44.0]
+size = [320.0, 30.0]
+text = "both can be cut"
+font = 22.0
+color = "#e6ebf0"
+max = "100"
+show_if = "help"
+
+[[elements]]
+id = "ha7"
+kind = "text"
+anchor = "left"
+offset = [72.0, 80.0]
+size = [210.0, 30.0]
+text = "Bell in the yard"
+font = 22.0
+color = "#ffd58a"
+max = "100"
+show_if = "help"
+
+[[elements]]
+id = "hb7"
+kind = "text"
+anchor = "left"
+offset = [282.0, 80.0]
+size = [320.0, 30.0]
+text = "E next to it: a duel"
+font = 22.0
+color = "#e6ebf0"
+max = "100"
+show_if = "help"
+
+[[elements]]
+id = "ha8"
+kind = "text"
+anchor = "left"
+offset = [72.0, 116.0]
+size = [210.0, 30.0]
+text = "H"
+font = 22.0
+color = "#ffd58a"
+max = "100"
+show_if = "help"
+
+[[elements]]
+id = "hb8"
+kind = "text"
+anchor = "left"
+offset = [282.0, 116.0]
+size = [320.0, 30.0]
+text = "show or hide this"
+font = 22.0
+color = "#e6ebf0"
+max = "100"
+show_if = "help"
+
+[preview]
+c1 = "#7fd4ff"
+c2 = "#8b929c"
+c3 = "#8b929c"
+c4 = "#8b929c"
+charge = 60
+help = true
+hp = 80
+special = "Moonlit Lunge"
+style = "WATER"
+style_color = "#7fd4ff"
+sub = ""
+title = "First bell: one shadow"
+what = "round, flowing cuts"

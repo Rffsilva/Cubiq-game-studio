@@ -3,6 +3,14 @@
 Games made with [Cubiq](https://github.com/Rffsilva/Cubiq-Engine), our voxel
 engine. Pick one, download it, play.
 
+| Game | What | Players |
+|---|---|---|
+| [Loamhold](#loamhold) | survive, build and break a world of blocks | one or more |
+| [Emberwick](#emberwick) | a lighthouse adventure, 30 to 45 minutes | one |
+| [Moonlit Blade](#moonlit-blade) | sword duels in a temple at night | one |
+
+Windows may warn about an unknown publisher: choose More info, then Run anyway.
+
 ## Loamhold
 
 ![A wayfarer on the shore](media/loamhold-shore.jpg)
@@ -15,7 +23,7 @@ bosses; and break five dead cities down to the ground. Alone or together.
 | Download | |
 |---|---|
 | **Mac** | [Loamhold 0.12.0 for Mac](https://github.com/Rffsilva/Cubiq-game-studio/releases/download/loamhold-v0.12.0/Loamhold-0.12.0-mac.zip): open the zip, then open Loamhold |
-| **Windows** | [Loamhold 0.12.0 for Windows](https://github.com/Rffsilva/Cubiq-game-studio/releases/download/loamhold-v0.12.0/Loamhold-0.12.0-windows.zip): unpack the zip, then run Loamhold. Windows may warn about an unknown publisher |
+| **Windows** | [Loamhold 0.12.0 for Windows](https://github.com/Rffsilva/Cubiq-game-studio/releases/download/loamhold-v0.12.0/Loamhold-0.12.0-windows.zip): unpack the zip, then run Loamhold |
 
 [How to play](games/loamhold/README.md)
 
@@ -23,15 +31,34 @@ bosses; and break five dead cities down to the ground. Alone or together.
 
 ## Emberwick
 
-![The town of Emberwick at night](media/emberwick-town.jpg)
+![The town of Emberwick](media/emberwick-town.jpg)
 
-A lighthouse adventure for one player, 30 to 45 minutes. The great lamp is out
-and the dark has come ashore. You are Wick, the apprentice: bring home three
-flames, beat four bosses, climb the tower and light it again.
+The great lamp is out and the dark has come ashore. You are Wick, the
+lighthouse's apprentice: bring home three flames, beat four bosses, climb the
+tower and light it again.
 
-No download yet: play it from source with `tools/cubiq play games/emberwick`.
+| Download | |
+|---|---|
+| **Mac** | [Emberwick 0.1.0 for Mac](https://github.com/Rffsilva/Cubiq-game-studio/releases/download/emberwick-v0.1.0/Emberwick-0.1.0-mac.zip): open the zip, then open Emberwick |
+| **Windows** | [Emberwick 0.1.0 for Windows](https://github.com/Rffsilva/Cubiq-game-studio/releases/download/emberwick-v0.1.0/Emberwick-0.1.0-windows.zip): unpack the zip, then run Emberwick |
 
 [How to play](games/emberwick/README.md)
+
+## Moonlit Blade
+
+![The Moon Oni's temple](media/moonlit-blade-temple.jpg)
+
+Ring the bell and the shadows come. A swordswoman, four fighting styles, parries
+to the instant, and the Moon Oni at the end of the night.
+
+| Download | |
+|---|---|
+| **Mac** | [Moonlit Blade 0.1.0 for Mac](https://github.com/Rffsilva/Cubiq-game-studio/releases/download/moonlit-blade-v0.1.0/Moonlit.Blade-0.1.0-mac.zip): open the zip, then open Moonlit Blade |
+| **Windows** | [Moonlit Blade 0.1.0 for Windows](https://github.com/Rffsilva/Cubiq-game-studio/releases/download/moonlit-blade-v0.1.0/Moonlit.Blade-0.1.0-windows.zip): unpack the zip, then run Moonlit Blade |
+
+[How to play](games/moonlit-blade/README.md)
+
+![A duel](media/moonlit-blade-duel.jpg)
 
 ## All downloads
 
@@ -39,13 +66,16 @@ Every version of every game is under [Releases](https://github.com/Rffsilva/Cubi
 
 ## Working on the games
 
-Each game is a complete Cubiq project in `games/`.
+Each game is a complete Cubiq project in `games/`; `sources/` holds what a game
+is built from when that is more than the project itself.
 
 ```sh
-tools/cubiq play games/loamhold      # play it from source
-tools/cubiq edit games/loamhold      # open it in the editor
-tools/cubiq check games/loamhold     # run its tests
+tools/cubiq play games/loamhold              # play it from source
+tools/cubiq play games/emberwick
+tools/cubiq edit games/moonlit-blade         # open it in the editor
+tools/cubiq check games/loamhold             # run its tests
 ```
 
 `tools/cubiq` finds the engine, or says how to install it. `CLAUDE.md` says how
-to add a game and how to release one.
+to add a game and how to release one. Something broken in the engine itself?
+Tell us on [Cubiq-Engine](https://github.com/Rffsilva/Cubiq-Engine/issues).

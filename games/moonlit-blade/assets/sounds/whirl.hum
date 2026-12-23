@@ -1,0 +1,13 @@
+gain 8
+length 1.5
+voice a
+  noise 1 color=white
+  filter bp cut=1000 res=0.35 env=1.6 a=0.7 d=0.7
+  amp 0.25 0.3 0.7 0.4
+  tremolo 4 0.7
+voice b
+  noise 1 color=pink lp=900 hp=120
+  amp 0.3 0.3 0.7 0.4
+  level -6
+at 0 a x 1.1
+at 0 b x 1.1

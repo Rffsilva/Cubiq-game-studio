@@ -1,0 +1,31 @@
+tempo 138
+key D minor
+loop
+reverb 0.15
+voice big
+  osc sine fixed=74 decay=0.4
+  osc sine fixed=122 level=0.5 decay=0.15
+  noise 0.8 color=pink lp=1000 hp=110 decay=0.05
+  pitch from=5 time=0.04
+  amp 0.001 0.45 0 0.08
+  level -2
+voice rim
+  noise 1 color=pink lp=5000 hp=900
+  amp 0.001 0.05 0 0.02
+  level -11
+voice koto = harp
+voice str = strings: level -14
+voice bass = bass: level -9
+section a
+big: | X . . x . . x . | X . x . X . (x x) x |
+rim: | . . x . . . x x | . x . x . . x . |
+bass: | D2 . D2 . . D2 F2 . | D2 . D2 . Bb1 . C2 . |
+str: | [D3 A3] | [D3 A3] | [Bb2 F3] | [C3 G3] |
+koto: | D5 . A4 D5 . F5 E5 D5 | A4 . D5 . C5 A4 G4 . | Bb4 . D5 F5 . D5 Bb4 . | C5 . E5 G5 . E5 C5 (D5 E5) |
+section b
+big: | X . x x . x X . | X . x . X X (x x) (x x) |
+rim: | x . x . x . x x | . x . x x . x . |
+bass: | G2 . G2 . . G2 Bb2 . | A2 . A2 . A2 . C#3 . |
+str: | [G3 D4] | [F3 A3] | [E3 Bb3] | [A3 E4] |
+koto: | G5 . D5 G5 . Bb5 A5 G5 | F5 . C5 F5 . A5 G5 F5 | E5 . G5 . Bb5 . G5 E5 | A5 - E5 C#5 A4 . (C#5 E5) . |
+song a b

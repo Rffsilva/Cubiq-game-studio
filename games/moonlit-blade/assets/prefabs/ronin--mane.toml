@@ -1,0 +1,24 @@
+format = 1
+model = "b37d55ca2d705d2b7faef1fb00fc9409"
+size = [
+    2,
+    6,
+    1,
+]
+solid = 3
+description = "part of the model ronin"
+source = "part of assets/clay/ronin.clay"
+created = "2026-12-22T20:48:40Z"
+materials = [[
+    460,
+    3,
+]]
+
+[fine]
+model = "d898003a92399386da60839626ef9661"
+size = [
+    5,
+    24,
+    4,
+]
+detail = 4

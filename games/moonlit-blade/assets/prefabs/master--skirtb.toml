@@ -1,0 +1,30 @@
+format = 1
+model = "bb3f0bf4ad017cdd8fbb73c3506d85da"
+size = [
+    3,
+    7,
+    3,
+]
+solid = 27
+description = "part of the model master"
+source = "part of assets/clay/master.clay"
+created = "2026-12-22T20:48:48Z"
+materials = [
+    [
+    410,
+    24,
+],
+    [
+    363,
+    3,
+],
+]
+
+[fine]
+model = "cfec8c72e10e5a5be5e4e7af3c52e121"
+size = [
+    9,
+    28,
+    10,
+]
+detail = 4

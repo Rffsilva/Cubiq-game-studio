@@ -1,0 +1,14 @@
+description = ""
+burst = 90
+rate = 0.0
+duration = 0.0
+life = [0.8, 2.4]
+speed = [0.6, 3.5]
+direction = [0.0, 1.0, 0.0]
+spread = 120.0
+radius = 0.0
+gravity = -0.5
+drag = 1.6
+size = [0.05, 0.03]
+materials = ["fx_petal", "fx_petal_b"]
+spin = true

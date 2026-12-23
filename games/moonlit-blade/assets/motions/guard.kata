@@ -1,0 +1,6 @@
+body human height=1.65
+loop
+pose p: hips bend=8 turn=18; spine bend=6; neck bend=-10 twist=-14; hand_r at=0.34,1.30,0.30; hand_l at=0.42,1.24,-0.14; arms spread=26; foot_r at=0.40,0,0.16; foot_l at=-0.40,0,-0.16 point=16
+at 0 p: hips up=-0.15
+at 0.8 p: hips up=-0.16
+length 1.6

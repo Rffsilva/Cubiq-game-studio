@@ -14,6 +14,8 @@ get them: the README is the catalogue, GitHub Releases hold the downloads.
   Rffsilva/Cubiq-Engine with what happened and how to check it.
 - Art and sound are our own, made with Clay, Kata and Hum. Anything borrowed
   needs a licence that allows it and a credit in the game.
+- Other sessions push here too: fetch first and look at every branch, never
+  force-push.
 - This repository is public: no private names, addresses or paths.
 
 ## Adding a game

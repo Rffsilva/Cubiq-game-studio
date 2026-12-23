@@ -1,0 +1,20 @@
+gain 9
+length 0.9
+voice ring
+  osc sine fm=2.76:1.6 fmdecay=0.25
+  osc sine semi=7.4 fm=3.41:1.2 fmdecay=0.12 level=0.6
+  osc sine semi=19.3 level=0.35 decay=0.22
+  amp 0.001 0.55 0 0.1
+  level -7
+voice hit
+  noise 1 color=white hp=2500
+  amp 0.001 0.05 0 0.02
+  level -6
+voice knock
+  noise 1 color=pink lp=900 hp=200
+  amp 0.001 0.06 0 0.02
+  level -8
+at 0 hit x 0.08
+at 0 knock x 0.08
+at 0 ring B5 0.7 0.9
+at 0.012 ring F6 0.5 0.5
