@@ -1,11 +1,28 @@
 #!/bin/sh
 # Runs the Cubiq engine for any game here: tools/cubiq play games/loamhold
 # Looks for it in $CUBIQ, this studio's own workshop, the installed copy, then PATH.
+# After "package", the zips of the game's other versions leave its dist folder: they are big,
+# and published ones stay on GitHub Releases.
+run() {
+  [ "$2" = package ] || exec "$@"
+  "$@" || exit $?
+  for a; do case $a in --out|--out=*|--name|--name=*|--version|--version=*|--no-zip) exit 0;; esac; done
+  for a; do [ -f "$a/package.toml" ] && old_zips "$a"; done
+  exit 0
+}
+old_zips() {
+  name=$(sed -n 's/^name = "\(.*\)"/\1/p' "$1/package.toml" | head -1)
+  version=$(sed -n 's/^version = "\(.*\)"/\1/p' "$1/package.toml" | head -1)
+  [ -n "$name" ] && [ -n "$version" ] || return 0
+  for z in "$1/dist/$name-"[0-9]*-mac.zip "$1/dist/$name-"[0-9]*-windows.zip; do
+    case $z in "$1/dist/$name-$version-"*) ;; *) [ -f "$z" ] && rm -- "$z" && echo "removed old build: $z";; esac
+  done
+}
 here=$(cd "$(dirname "$0")/.." && pwd)
 for c in "$CUBIQ" "$here/workshop/engine/target/release/cubiq" "$HOME/.voxel/bin/cubiq"; do
-  [ -n "$c" ] && [ -x "$c" ] && exec "$c" "$@"
+  [ -n "$c" ] && [ -x "$c" ] && run "$c" "$@"
 done
-command -v cubiq >/dev/null 2>&1 && exec cubiq "$@"
+c=$(command -v cubiq) && run "$c" "$@"
 echo "The Cubiq engine is not installed. Install it with:" >&2
 echo "  curl -fsSL https://github.com/Rffsilva/Cubiq-Engine/releases/latest/download/install.sh | sh" >&2
 exit 1

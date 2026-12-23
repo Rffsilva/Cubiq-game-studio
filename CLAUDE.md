@@ -32,5 +32,6 @@ get them: the README is the catalogue, GitHub Releases hold the downloads.
 
 1. Raise `version` in its `package.toml`, then commit and push.
 2. `tools/cubiq package games/<name> --platform mac,windows`
+   (this also deletes the zips of the game's older versions from its `dist/`)
 3. `tools/release <name> "What is new"` makes the tag `<name>-v<version>` and
    uploads the builds. Update the version in the README's download links.
