@@ -1,0 +1,26 @@
+meant many arrows loosed len=0.2-0.9 noise=0.4-1
+gain 5.9
+voice v132
+  noise 1 color=pink lp=2418 hp=700
+  amp 0.004 0.095 0 0.048
+  level 1.0
+voice v133
+  osc pink lp=5200
+  filter bp cut=900 res=0.3 env=1.3 a=0.126 d=0.294
+  amp 0.126 0.294 0 0.08
+  level 3.0
+voice v134
+  osc tri
+  osc pink level=0.3
+  pitch slide=-9
+  amp 0.004 0.08 0 0.03
+  level -7.0
+at 0.000 v132 x 0.095 1
+at 0.040 v132 x 0.095 1
+at 0.080 v132 x 0.095 1
+at 0.120 v132 x 0.095 1
+at 0.160 v132 x 0.095 1
+at 0.020 v133 x 0.420
+at 0.000 v134 A4 0.09
+at 0.080 v134 C5 0.09
+at 0.160 v134 G4 0.09

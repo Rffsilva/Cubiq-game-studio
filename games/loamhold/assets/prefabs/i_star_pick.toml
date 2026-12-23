@@ -1,0 +1,42 @@
+format = 1
+model = "ae85c782a852a9de71e3e852fda58b6b"
+size = [
+    18,
+    16,
+    2,
+]
+solid = 70
+description = "a starstone pick with one long beak and an adze"
+source = "written in Clay (assets/clay/i_star_pick.clay)"
+created = "2026-12-23T11:39:27Z"
+materials = [
+    [
+    2511,
+    24,
+],
+    [
+    2515,
+    16,
+],
+    [
+    2510,
+    14,
+],
+    [
+    2512,
+    12,
+],
+    [
+    2513,
+    4,
+],
+]
+
+[fine]
+model = "2234655defa13782d81cf496d136b161"
+size = [
+    71,
+    64,
+    8,
+]
+detail = 4

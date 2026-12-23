@@ -1,0 +1,30 @@
+format = 1
+model = "0193e25207cbcfe314cb6d2aeaa93c2a"
+size = [
+    4,
+    8,
+    4,
+]
+solid = 58
+description = "part of the model suit_moldwarp"
+source = "part of assets/clay/suit_moldwarp.clay"
+created = "2026-12-22T20:39:59Z"
+materials = [
+    [
+    1500,
+    31,
+],
+    [
+    1499,
+    27,
+],
+]
+
+[fine]
+model = "d3834c4ef96911d087956179b9910821"
+size = [
+    14,
+    32,
+    13,
+]
+detail = 4

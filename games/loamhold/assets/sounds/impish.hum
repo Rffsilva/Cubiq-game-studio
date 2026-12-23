@@ -1,0 +1,82 @@
+meant imp chatters len=0.2-1
+gain 0.0
+voice v349
+  osc saw
+  noise 0.4 color=pink
+  filter bp cut=1885 res=0.2
+  filter hp cut=260
+  eq low=-6 mid=2 high=3
+  filter lp cut=3900
+  pitch slide=-7 vib=5/0.25
+  amp 0.01 0.084 0.6 0.060
+  drive 0.2
+  level 0.0
+voice v350
+  osc saw
+  noise 0.4 color=pink
+  filter bp cut=2700 res=0.4
+  pitch slide=-7 vib=5/0.25
+  amp 0.01 0.072 0.45 0.060
+  level 0.0
+voice v351
+  osc saw
+  noise 0.4 color=pink
+  filter bp cut=1885 res=0.2
+  filter hp cut=260
+  eq low=-6 mid=2 high=3
+  filter lp cut=3900
+  pitch slide=-7 vib=5/0.25
+  amp 0.01 0.084 0.6 0.060
+  drive 0.2
+  level 0.0
+voice v352
+  osc saw
+  noise 0.4 color=pink
+  filter bp cut=2700 res=0.4
+  pitch slide=-7 vib=5/0.25
+  amp 0.01 0.072 0.45 0.060
+  level 0.0
+voice v353
+  osc saw
+  noise 0.4 color=pink
+  filter bp cut=1885 res=0.2
+  filter hp cut=260
+  eq low=-6 mid=2 high=3
+  filter lp cut=3900
+  pitch slide=-7 vib=5/0.25
+  amp 0.01 0.084 0.6 0.060
+  drive 0.2
+  level 0.0
+voice v354
+  osc saw
+  noise 0.4 color=pink
+  filter bp cut=2700 res=0.4
+  pitch slide=-7 vib=5/0.25
+  amp 0.01 0.072 0.45 0.060
+  level 0.0
+voice v355
+  osc saw
+  noise 0.4 color=pink
+  filter bp cut=1885 res=0.2
+  filter hp cut=260
+  eq low=-6 mid=2 high=3
+  filter lp cut=3900
+  pitch slide=-7 vib=5/0.25
+  amp 0.01 0.084 0.6 0.060
+  drive 0.2
+  level 0.0
+voice v356
+  osc saw
+  noise 0.4 color=pink
+  filter bp cut=2700 res=0.4
+  pitch slide=-7 vib=5/0.25
+  amp 0.01 0.072 0.45 0.060
+  level 0.0
+at 0.000 v349 C5 0.120
+at 0.000 v350 C5 0.120
+at 0.130 v351 A4 0.120
+at 0.130 v352 A4 0.120
+at 0.260 v353 B4 0.120
+at 0.260 v354 B4 0.120
+at 0.390 v355 G4 0.120
+at 0.390 v356 G4 0.120

@@ -1,0 +1,7 @@
+model p_spit "a glob of green bile"
+style painted round=0
+color bile #b9f23a glow=0.8
+color dark #6f9a2a
+ball at=0,0,0 size=0.34,0.28,0.28 color=bile
+ball at=-0.16,0.02,0.03 size=0.16,0.14,0.14 color=dark
+ball at=-0.26,-0.02,-0.03 size=0.1,0.1,0.1 color=bile

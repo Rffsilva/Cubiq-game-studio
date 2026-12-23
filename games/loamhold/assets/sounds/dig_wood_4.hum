@@ -1,0 +1,40 @@
+meant axe bites wood len=0.05-0.5 noise=0.3-1
+gain 8.3
+voice v380
+  noise 1 color=pink lp=2356 hp=600
+  amp 0.004 0.171 0 0.086
+  level 0.0
+voice v381
+  osc tri fixed=490
+  osc sine fixed=1329 level=0.45
+  osc pink level=0.5 lp=2600
+  pitch from=3 time=0.02
+  amp 0.002 0.14 0 0.03
+  level 1.0
+voice v382
+  osc tri fixed=780
+  osc sine fixed=2115 level=0.45
+  osc pink level=0.5 lp=2600
+  pitch from=3 time=0.02
+  amp 0.002 0.1 0 0.03
+  level -5.0
+voice v383
+  osc pink
+  filter hp cut=300
+  filter lp cut=1700 res=0.15 env=-0.8 a=0.004 d=0.180
+  amp 0.006 0.192 0 0.048
+  level 0.0
+voice v384
+  noise 1 color=pink lp=1995 hp=900
+  amp 0.004 0.021 0 0.02
+  level -9.0
+at 0.000 v380 x 0.171 1
+at 0.000 v381 x 0.140
+at 0.012 v382 x 0.100
+at 0.000 v383 x 0.192
+at 0.069 v384 x 0.04 0.48
+at 0.116 v384 x 0.04 0.42
+at 0.119 v384 x 0.04 0.47
+at 0.133 v384 x 0.04 0.89
+at 0.136 v384 x 0.04 0.98
+at 0.161 v384 x 0.04 0.41

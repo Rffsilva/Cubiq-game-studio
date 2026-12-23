@@ -1,0 +1,13 @@
+model wp_stillwater "a monk's staff capped in jade"
+style painted round=0
+color wood #a5703a
+color jade #3fd89a rough=0.25
+color gold #f0b83a metal=0.5
+color wrap #e8dcc0
+tube 0,-0.7,0 0.01,-0.3,0.008 -0.008,0.2,-0.006 0,0.72,0 r=0.022,0.026 color=wood
+
+cyl 0,0.6,0 0,0.86,0 r=0.045 round=0.015 color=jade
+cyl 0,-0.86,0 0,-0.6,0 r=0.045 round=0.015 color=jade
+ring r=0.05 thick=0.025 at=0,0.59,0 color=gold
+ring r=0.05 thick=0.025 at=0,-0.59,0 color=gold
+cyl 0,-0.1,0 0,0.1,0 r=0.032 color=wrap

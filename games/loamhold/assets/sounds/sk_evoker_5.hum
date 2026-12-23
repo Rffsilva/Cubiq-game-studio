@@ -1,0 +1,21 @@
+meant huge wing beat len=0.3-1.4 noise=0.6-1
+gain 4.9
+voice v306
+  osc pink
+  filter bp cut=480 res=0.2 env=1.9 a=0.210 d=0.390
+  amp 0.210 0.390 0 0.08
+  level 4.0
+voice v307
+  noise 1 color=pink lp=930 hp=180
+  amp 0.004 0.189 0 0.095
+  level 0.0
+voice v308
+  osc sine fixed=58
+  osc brown lp=700 level=0.7
+  pitch from=8 time=0.05
+  amp 0.007 0.16 0 0.08
+  drive 0.25
+  level -6.0
+at 0.000 v306 x 0.600
+at 0.160 v307 x 0.189 1
+at 0.160 v308 x 0.160

@@ -1,0 +1,34 @@
+meant gob of lava thrown len=0.4-1.4 noise=0.5-1
+gain 8.3
+voice v180
+  osc pink
+  osc brown level=0.7
+  filter lp cut=1000 res=0.1 env=2 a=0.120 d=0.420
+  amp 0.120 0.480 0.15 0.210
+  tremolo 17 0.35
+  level 2.0
+voice v181
+  noise 1 color=pink lp=2625 hp=900
+  amp 0.004 0.045 0 0.02
+  level -6.0
+voice v182
+  osc sine fixed=62
+  osc brown lp=700 level=0.7
+  pitch from=8 time=0.05
+  amp 0.007 0.14 0 0.08
+  drive 0.25
+  level -7.0
+at 0.000 v180 x 0.600
+at 0.109 v181 x 0.04 0.79
+at 0.115 v181 x 0.04 0.46
+at 0.141 v181 x 0.04 0.76
+at 0.193 v181 x 0.04 0.86
+at 0.199 v181 x 0.04 0.48
+at 0.217 v181 x 0.04 0.78
+at 0.268 v181 x 0.04 0.84
+at 0.353 v181 x 0.04 0.76
+at 0.397 v181 x 0.04 0.40
+at 0.409 v181 x 0.04 0.96
+at 0.454 v181 x 0.04 0.76
+at 0.546 v181 x 0.04 0.55
+at 0.000 v182 x 0.140

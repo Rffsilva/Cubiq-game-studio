@@ -1,0 +1,16 @@
+model wp_elderbough "a living branch curled round a glowing seed"
+style painted round=0
+color wood #8a5a30 to=#a87840 along=up
+color leaf #7fc84a
+color sap #ffd24a glow=1
+color bloom #f08ab0
+tube 0,-0.7,0 0.01,-0.3,0.008 -0.008,0.2,-0.006 0,0.72,0 r=0.022,0.026 color=wood
+
+tube 0,0.66,0 0.13,0.78,0 0.15,0.96,0 0,1.08,0 -0.13,0.98,0 -0.12,0.84,0 -0.02,0.8,0 r=0.032,0.034,0.03,0.026,0.022,0.016,0.008 color=wood
+ball at=0.01,0.92,0 size=0.11 color=sap
+ball at=0.16,1.0,0.01 size=0.1,0.12,0.04 turn=30,0,0 color=leaf
+ball at=0.03,1.13,0.01 size=0.12,0.1,0.04 color=leaf
+ball at=-0.16,0.95,0 size=0.1,0.12,0.04 color=leaf
+ball at=0.05,0.45,0.02 size=0.09,0.12,0.04 turn=-40,0,0 color=leaf
+ball at=-0.04,0.25,-0.01 size=0.08,0.1,0.04 turn=40,0,0 color=leaf
+ball at=0.13,0.79,0.03 size=0.06 color=bloom

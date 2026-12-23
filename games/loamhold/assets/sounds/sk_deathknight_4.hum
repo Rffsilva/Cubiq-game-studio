@@ -1,0 +1,33 @@
+meant bones rise len=0.5-2
+gain 2.4
+voice v283
+  noise 1 lp=2604 hp=900
+  amp 0.004 0.095 0 0.048
+  level 1.0
+voice v284
+  osc tri
+  amp 0.004 0.09 0 0.04
+  level 0.0
+voice v285
+  osc tri fm=1.5:2.5 fmdecay=0.9
+  osc sine level=0.5
+  osc pink level=0.3
+  filter lp cut=2400 env=1 a=0.270 d=0.630
+  pitch slide=0
+  amp 0.04 0.720 0.4 0.360
+  tremolo 11 0.3
+  reverb 0.3 0.7
+  level -9.0
+at 0.050 v283 x 0.095 1
+at 0.130 v283 x 0.095 1
+at 0.200 v283 x 0.095 1
+at 0.310 v283 x 0.095 1
+at 0.370 v283 x 0.095 1
+at 0.480 v283 x 0.095 1
+at 0.050 v284 G5 0.05
+at 0.130 v284 D5 0.05
+at 0.200 v284 A5 0.05
+at 0.310 v284 E5 0.05
+at 0.370 v284 B5 0.05
+at 0.480 v284 F5 0.05
+at 0.000 v285 D5 0.90

@@ -1,0 +1,78 @@
+meant giant scorpion: chittering screech len=0.8-3
+gain 11.6
+reverb 0.12
+voice v369
+  noise 1 color=pink
+  osc square level=0.35
+  filter bp cut=2300 res=0.35 env=-0.6 a=0.1 d=1
+  tremolo 27 0.95
+  amp 0.04 1 0.5 0.25
+  pitch slide=-5
+  level 2.0
+voice v370
+  osc saw unison=2 detune=14
+  noise 0.8 color=pink
+  filter bp cut=1305 res=0.2
+  filter hp cut=260
+  eq low=-6 mid=2 high=3
+  filter lp cut=2700
+  pitch slide=-7 vib=5/0.25
+  amp 0.05 0.840 0.6 0.300
+  drive 0.2
+  tremolo 27 0.8
+  level -3.0
+voice v371
+  osc saw
+  noise 0.8 color=pink
+  filter bp cut=2200 res=0.4
+  pitch slide=-7 vib=5/0.25
+  amp 0.05 0.720 0.45 0.240
+  tremolo 27 0.8
+  level -3.0
+voice v372
+  noise 1 color=pink lp=2887 hp=1300
+  amp 0.004 0.03 0 0.02
+  level -6.0
+at 0.000 v369 C5 1.3
+at 0.000 v370 D4 1.200
+at 0.000 v371 D4 1.200
+at 0.020 v372 x 0.04 0.83
+at 0.049 v372 x 0.04 0.57
+at 0.098 v372 x 0.04 0.37
+at 0.103 v372 x 0.04 0.89
+at 0.163 v372 x 0.04 0.31
+at 0.219 v372 x 0.04 0.66
+at 0.220 v372 x 0.04 0.46
+at 0.251 v372 x 0.04 0.75
+at 0.264 v372 x 0.04 0.48
+at 0.279 v372 x 0.04 0.38
+at 0.315 v372 x 0.04 0.32
+at 0.327 v372 x 0.04 0.62
+at 0.347 v372 x 0.04 0.33
+at 0.381 v372 x 0.04 0.30
+at 0.411 v372 x 0.04 0.75
+at 0.476 v372 x 0.04 0.89
+at 0.484 v372 x 0.04 0.87
+at 0.530 v372 x 0.04 0.58
+at 0.572 v372 x 0.04 0.68
+at 0.607 v372 x 0.04 0.33
+at 0.611 v372 x 0.04 0.33
+at 0.668 v372 x 0.04 0.94
+at 0.826 v372 x 0.04 0.68
+at 0.849 v372 x 0.04 0.34
+at 0.864 v372 x 0.04 0.38
+at 0.872 v372 x 0.04 0.39
+at 0.875 v372 x 0.04 0.98
+at 0.906 v372 x 0.04 0.68
+at 0.915 v372 x 0.04 0.53
+at 0.943 v372 x 0.04 0.87
+at 0.968 v372 x 0.04 0.53
+at 0.999 v372 x 0.04 0.82
+at 1.112 v372 x 0.04 0.78
+at 1.163 v372 x 0.04 0.74
+at 1.170 v372 x 0.04 0.73
+at 1.175 v372 x 0.04 0.33
+at 1.207 v372 x 0.04 0.42
+at 1.342 v372 x 0.04 0.38
+at 1.385 v372 x 0.04 0.79
+at 1.393 v372 x 0.04 0.55

@@ -1,0 +1,41 @@
+meant victory fanfare len=1-4
+gain 1.7
+voice v29
+  osc saw
+  filter lp cut=1700 env=1.4 a=0.03 d=0.25 key=0.4
+  amp 0.02 0.2 0.7 0.18
+  reverb 0.2 0.6
+  level -2.0
+voice v30
+  osc tri
+  osc sine oct=1 level=0.35
+  filter lp cut=2600 env=1 a=0.04 d=0.9
+  amp 0.04 0.540 0.5 0.540
+  reverb 0.3 0.7
+  level -4.0
+voice v31
+  noise 1 lp=3100 hp=400
+  amp 0.004 0.171 0 0.086
+  level -12.0
+voice v32
+  osc sine fixed=60
+  osc brown lp=700 level=0.7
+  pitch from=8 time=0.05
+  amp 0.007 0.25 0 0.08
+  drive 0.25
+  level -8.0
+at 0.000 v29 G4 0.13
+at 0.150 v29 G4 0.13
+at 0.300 v29 C5 0.26
+at 0.600 v29 E5 0.26
+at 0.900 v29 G5 0.8
+at 0.900 v30 C4 0.90 0.8
+at 0.900 v30 E4 0.90 0.7
+at 0.900 v30 G4 0.90 0.7
+at 0.000 v31 x 0.171 1
+at 0.150 v31 x 0.171 1
+at 0.300 v31 x 0.171 1
+at 0.600 v31 x 0.171 1
+at 0.900 v31 x 0.171 1
+at 0.300 v32 x 0.250
+at 0.900 v32 x 0.250

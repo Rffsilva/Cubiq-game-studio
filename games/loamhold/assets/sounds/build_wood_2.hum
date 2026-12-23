@@ -1,0 +1,18 @@
+meant wooden block set down len=0.08-0.4 noise=0.35-1
+gain 12.0
+voice v539
+  noise 1 color=pink lp=2343 hp=300
+  amp 0.004 0.114 0 0.057
+  level 3.8
+voice v540
+  osc brown lp=1200
+  filter bp cut=760 res=0.45
+  amp 0.004 0.15 0 0.05
+  level 8.8
+voice v541
+  noise 1 color=pink lp=1674 hp=500
+  amp 0.004 0.114 0 0.057
+  level 0.8
+at 0.000 v539 x 0.114 1
+at 0.000 v540 x 0.16
+at 0.070 v541 x 0.114 1

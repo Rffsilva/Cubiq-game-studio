@@ -1,0 +1,28 @@
+meant wade splash through shallow water len=0.2-0.7
+gain 1.4
+voice v488
+  osc pink lp=5200
+  filter bp cut=1070 res=0.1 env=1.2 a=0.085 d=0.255
+  amp 0.085 0.255 0 0.08
+  level 5.0
+voice v489
+  noise 1 color=pink lp=1890 hp=700
+  amp 0.004 0.052500000000000005 0 0.02
+  level -6.0
+voice v490
+  osc sine
+  osc pink level=0.2
+  pitch slide=9
+  amp 0.004 0.06 0 0.03
+  level -9.0
+at 0.000 v488 x 0.340
+at 0.064 v489 x 0.04 0.75
+at 0.076 v489 x 0.04 0.56
+at 0.095 v489 x 0.04 0.51
+at 0.105 v489 x 0.04 0.52
+at 0.117 v489 x 0.04 0.61
+at 0.194 v489 x 0.04 0.90
+at 0.232 v489 x 0.04 0.93
+at 0.285 v489 x 0.04 0.63
+at 0.287 v489 x 0.04 0.34
+at 0.128 v490 F5 0.07

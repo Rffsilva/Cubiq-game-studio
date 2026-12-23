@@ -1,0 +1,38 @@
+format = 1
+model = "0ee0c2bd584793c9bad406a3a9625b62"
+size = [
+    16,
+    16,
+    2,
+]
+solid = 60
+description = "a iron spade shaped like a leaf"
+source = "written in Clay (assets/clay/i_iron_shovel.clay)"
+created = "2026-12-23T11:39:27Z"
+materials = [
+    [
+    2203,
+    27,
+],
+    [
+    2202,
+    21,
+],
+    [
+    2199,
+    6,
+],
+    [
+    2201,
+    6,
+],
+]
+
+[fine]
+model = "505f42919ee4eb0162919788bb7ea085"
+size = [
+    63,
+    63,
+    8,
+]
+detail = 4

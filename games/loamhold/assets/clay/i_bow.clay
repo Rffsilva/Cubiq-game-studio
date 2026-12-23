@@ -1,0 +1,8 @@
+model i_bow "a hunting bow with curled tips"
+style painted round=0
+color shaft #8a5a32
+color grip #5b7a3a
+color string #efe6cc
+tube 0.947,0.070,0 0.919,0.211,0 0.940,0.544,0 0.777,0.777,0 0.544,0.940,0 0.211,0.919,0 0.070,0.947,0 r=0.03,0.045,0.05,0.045,0.03 color=shaft
+cyl 0.837,0.696,0 0.696,0.837,0 r=0.062 color=grip
+cyl 0.933,0.141,0 0.141,0.933,0 r=0.012 color=string

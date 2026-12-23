@@ -1,0 +1,9 @@
+model a_hide_thigh "hide thigh plate"
+style painted round=0.006
+color a #9a6438 rough=0.95
+color d #5e3a20 rough=0.95
+color l #d9b98a rough=1
+color g #c8962e metal=0.4
+part main at=0,2,0
+  box at=0,-0.17,0 size=0.225,0.31,0.21 round=0.025 color=a
+  box at=0,-0.05,0 size=0.24,0.06,0.215 round=0.015 color=d

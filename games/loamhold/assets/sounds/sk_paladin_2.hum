@@ -1,0 +1,24 @@
+meant hammer of light lands len=0.4-1.8
+gain -3.1
+voice v118
+  noise 1 lp=3410 hp=300
+  amp 0.004 0.19 0 0.095
+  level 0.0
+voice v119
+  osc sine fixed=54
+  osc brown lp=700 level=0.7
+  pitch from=8 time=0.05
+  amp 0.007 0.24 0 0.08
+  drive 0.25
+  level -2.0
+voice v120
+  osc sine fm=2.76:1.6 fmdecay=0.300
+  osc sine oct=1 level=0.18
+  amp 0.002 1.0 0 0.500
+  reverb 0.2 0.6
+  level -1.0
+at 0.000 v118 x 0.190 1
+at 0.000 v119 x 0.240
+at 0.000 v120 G4 1.00 0.8
+at 0.000 v120 D5 1.00 0.8
+at 0.050 v120 G5 1.00 0.7

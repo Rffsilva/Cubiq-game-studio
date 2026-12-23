@@ -1,0 +1,46 @@
+format = 1
+model = "838492c72b71513fc13a81a9d0621773"
+size = [
+    14,
+    12,
+    3,
+]
+solid = 242
+description = "iron boots with a folded cuff"
+source = "written in Clay (assets/clay/i_iron_boots.clay)"
+created = "2026-12-23T11:39:32Z"
+materials = [
+    [
+    2306,
+    50,
+],
+    [
+    2307,
+    50,
+],
+    [
+    2309,
+    48,
+],
+    [
+    2308,
+    40,
+],
+    [
+    2310,
+    35,
+],
+    [
+    2311,
+    19,
+],
+]
+
+[fine]
+model = "28495725ad66706a7fd14a5fc423d1ff"
+size = [
+    56,
+    48,
+    10,
+]
+detail = 4

@@ -1,0 +1,42 @@
+format = 1
+model = "17e4fbdbd98d89eb9564d0cce51293cc"
+size = [
+    9,
+    16,
+    3,
+]
+solid = 304
+description = "a plank door with a round window"
+source = "written in Clay (assets/clay/i_door.clay)"
+created = "2026-12-23T11:39:41Z"
+materials = [
+    [
+    2448,
+    106,
+],
+    [
+    2447,
+    63,
+],
+    [
+    2449,
+    58,
+],
+    [
+    2446,
+    46,
+],
+    [
+    2450,
+    31,
+],
+]
+
+[fine]
+model = "cf5e1777c52209fc36006add482fe7d6"
+size = [
+    36,
+    63,
+    12,
+]
+detail = 4

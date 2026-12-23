@@ -1,0 +1,34 @@
+format = 1
+model = "562448bd1f57da981b9b70a72a5a6258"
+size = [
+    3,
+    3,
+    3,
+]
+solid = 8
+description = "part of the model town_archer"
+source = "part of assets/clay/town_archer.clay"
+created = "2026-12-22T20:39:41Z"
+materials = [
+    [
+    1364,
+    4,
+],
+    [
+    1362,
+    2,
+],
+    [
+    1365,
+    2,
+],
+]
+
+[fine]
+model = "25913ebec6f4257ca1b2caf4efc6a9f2"
+size = [
+    9,
+    9,
+    9,
+]
+detail = 4

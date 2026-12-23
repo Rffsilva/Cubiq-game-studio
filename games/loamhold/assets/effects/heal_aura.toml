@@ -1,0 +1,14 @@
+description = "green lights rising around a character"
+burst = 0
+rate = 40.0
+duration = 2.0
+life = [0.6, 1.2]
+speed = [0.6, 1.2]
+direction = [0.0, 1.0, 0.0]
+spread = 8.0
+radius = 0.5
+gravity = 0.8
+drag = 0.5
+size = [0.06, 0.0]
+materials = ["lib_white", "lib_heal"]
+spin = true

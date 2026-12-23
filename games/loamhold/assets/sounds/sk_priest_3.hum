@@ -1,0 +1,25 @@
+meant ward of light closes len=0.5-2.2
+gain -1.2
+voice v166
+  osc tri
+  osc sine oct=1 level=0.35
+  filter lp cut=2600 env=1 a=0.03 d=0.8
+  amp 0.03 0.480 0.5 0.480
+  reverb 0.3 0.7
+  level -2.0
+voice v167
+  osc sine fm=2.76:1.2 fmdecay=0.270
+  osc sine oct=1 level=0.18
+  amp 0.002 0.9 0 0.450
+  reverb 0.2 0.6
+  level -3.0
+voice v168
+  osc pink
+  filter bp cut=1500 res=0.2 env=1.6 a=0.280 d=0.120
+  amp 0.280 0.120 0 0.08
+  level -6.0
+at 0.000 v166 C5 0.80 0.7
+at 0.000 v166 G5 0.80 0.6
+at 0.000 v167 G5 0.90 0.7
+at 0.090 v167 C6 0.90 0.8
+at 0.000 v168 x 0.400

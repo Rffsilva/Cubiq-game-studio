@@ -1,0 +1,53 @@
+model suit_marshleap "a frog suit with great eyes"
+style painted round=0.012
+color main #5cae48 rough=0.85
+color dark #37802f rough=0.85
+color acc #f0e487 rough=0.6
+color belt #37802f rough=0.7
+color skin #d9a27c
+color headc #5cae48
+color hand #37802f
+color boot #5cae48 rough=0.8
+color sleeve #5cae48 rough=0.85
+color pupil #1c1614
+color frog #5cae48
+color belly #f0e487
+color white #f8f6e6
+color frog2 #37802f
+part hips at=0,0.84,0
+  box at=0,0.05,0 size=0.255,0.24,0.42 round=0.03 color=dark
+  box at=0,0.135,0 size=0.27,0.06,0.435 round=0.015 color=belt
+part spine on hips at=0,0.16,0
+  box at=0,0.09,0 size=0.245,0.24,0.41 round=0.03 color=main
+  ball at=0.09,0.08,0 size=0.14,0.28,0.32 color=belly
+part chest on spine at=0,0.17,0
+  box at=0,0.13,0 size=0.27,0.3,0.45 round=0.04 color=main
+  ball at=0.09,0.06,0 size=0.14,0.36,0.34 color=belly
+  ball at=-0.12,0.22-0.12*i,0.1*(2*(i%2)-1) size=0.07,0.08,0.09 copies=3 color=frog2
+part neck on chest at=0,0.25,0
+  cyl at=0,0.02,0 r=0.075 height=0.08 color=headc
+part head on neck at=0,0.02,0
+  box at=0,0.15,0 size=0.31,0.31,0.31 round=0.045 color=headc
+  ball at=0.03,0.12,0 size=0.42,0.27,0.42 color=frog
+  ball at=0.04,0.3,0.12 size=0.17,0.17,0.16 pair color=frog
+  ball at=0.075,0.31,0.125 size=0.13,0.12,0.12 pair color=white
+  ball at=0.12,0.31,0.13 size=0.05,0.09,0.05 pair color=pupil
+  paint box at=0.2,0.1,0 size=0.2,0.018,0.36 color=pupil
+  ball at=0.1,0.035,0 size=0.26,0.1,0.32 color=belly
+part arm on chest at=0,0.22,0.285 pair
+  box at=0,-0.1,0 size=0.145,0.31,0.135 round=0.03 color=sleeve
+part elbow on arm at=0,-0.25,0
+  box at=0,-0.09,0 size=0.13,0.25,0.125 round=0.025 color=sleeve
+part hand on elbow at=0,-0.202,0
+  box at=0.005,-0.055,0 size=0.13,0.13,0.12 round=0.03 color=hand
+  ball at=0.04,-0.12,-0.05+0.05*i size=0.07,0.05,0.045 copies=3 color=belly
+part leg on hips at=0,-0.01,0.105 pair
+  box at=0,-0.19,0 size=0.19,0.43,0.185 round=0.03 color=dark
+part knee on leg at=0,-0.394,0
+  box at=0,-0.14,0 size=0.175,0.35,0.175 round=0.025 color=dark
+  box at=0,-0.24,0 size=0.195,0.17,0.19 round=0.02 color=boot
+part foot on knee at=0,-0.336,0
+  box at=0.04,-0.035,0 size=0.28,0.13,0.19 round=0.03 color=boot
+  tube 0.08,-0.06,-0.05+0.05*i 0.27,-0.07,-0.1+0.1*i r=0.045,0.035 copies=3 color=frog
+  plate 0.05,-0.05 0.27,-0.12 0.29,0 0.27,0.12 0.05,0.05 plane=top thick=0.03 at=0,-0.075,0 color=frog2
+

@@ -1,0 +1,42 @@
+format = 1
+model = "b476b2b5320739ad34244dd1e7555341"
+size = [
+    4,
+    7,
+    4,
+]
+solid = 58
+description = "part of the model suit_anvilgale"
+source = "part of assets/clay/suit_anvilgale.clay"
+created = "2026-12-22T20:39:51Z"
+materials = [
+    [
+    1437,
+    26,
+],
+    [
+    1436,
+    24,
+],
+    [
+    1447,
+    6,
+],
+    [
+    1441,
+    1,
+],
+    [
+    1443,
+    1,
+],
+]
+
+[fine]
+model = "f16eff3d655b31003cba9f0d78ac2e97"
+size = [
+    16,
+    27,
+    13,
+]
+detail = 4

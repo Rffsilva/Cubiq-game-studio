@@ -1,0 +1,21 @@
+meant rising kick lands len=0.25-1 noise=0.4-1
+gain 6.4
+voice v237
+  osc pink lp=5200
+  filter bp cut=700 res=0.3 env=2.2 a=0.162 d=0.018
+  amp 0.162 0.018 0 0.08
+  level 3.0
+voice v238
+  noise 1 lp=3100 hp=300
+  amp 0.004 0.162 0 0.081
+  level 2.0
+voice v239
+  osc sine fixed=58
+  osc brown lp=700 level=0.7
+  pitch from=12 time=0.05
+  amp 0.007 0.2 0 0.08
+  drive 0.25
+  level 0.0
+at 0.000 v237 x 0.180
+at 0.150 v238 x 0.162 1
+at 0.150 v239 x 0.200

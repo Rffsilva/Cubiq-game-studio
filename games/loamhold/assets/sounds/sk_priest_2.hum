@@ -1,0 +1,20 @@
+meant renewal: gentle healing len=0.6-2.6
+gain -1.6
+voice v164
+  osc tri
+  osc sine oct=1 level=0.35
+  filter lp cut=2600 env=1 a=0.1 d=1.0
+  amp 0.1 0.600 0.5 0.600
+  reverb 0.3 0.7
+  level 0.0
+voice v165
+  osc sine fm=2:0.7 fmdecay=0.210
+  osc sine oct=1 level=0.18
+  amp 0.002 0.7 0 0.350
+  reverb 0.2 0.6
+  level -9.0
+at 0.000 v164 F4 1.00 0.7
+at 0.160 v164 A4 1.00 0.7
+at 0.320 v164 C5 1.00 0.8
+at 0.160 v165 A5 0.70 0.5
+at 0.400 v165 C6 0.70 0.6

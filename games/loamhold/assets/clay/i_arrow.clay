@@ -1,0 +1,9 @@
+model i_arrow "an arrow with a barbed head"
+style painted round=0
+color shaft #a47a48
+color head #8590a0
+color feather #d8643a
+cyl 0.155,0.155,0 0.777,0.777,0 r=0.024 color=shaft
+plate 0.721,0.721 0.756,0.600 0.933,0.933 0.600,0.756 plane=side thick=0.06 at=0,0,0 color=head
+plate 0.112,0.112 -0.029,0.141 0.098,0.268 0.282,0.282 plane=side thick=0.03 at=0,0,0 color=feather
+plate 0.112,0.112 0.141,-0.029 0.268,0.098 0.282,0.282 plane=side thick=0.03 at=0,0,0 color=feather

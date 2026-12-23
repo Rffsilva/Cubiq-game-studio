@@ -1,0 +1,22 @@
+meant cow lows len=0.6-2.4
+gain 6.8
+voice v322
+  osc saw unison=2 detune=14
+  noise 0.25 color=pink
+  filter bp cut=667 res=0.2
+  filter hp cut=260
+  eq low=-6 mid=2 high=3
+  filter lp cut=1380
+  pitch slide=-3 vib=5/0.25
+  amp 0.15 0.770 0.6 0.275
+  drive 0.2
+  level 0.0
+voice v323
+  osc saw
+  noise 0.25 color=pink
+  filter bp cut=980 res=0.4
+  pitch slide=-3 vib=5/0.25
+  amp 0.15 0.660 0.45 0.220
+  level 0.0
+at 0.000 v322 A2 1.100
+at 0.000 v323 A2 1.100

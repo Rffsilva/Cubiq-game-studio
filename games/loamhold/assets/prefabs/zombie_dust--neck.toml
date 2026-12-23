@@ -1,0 +1,24 @@
+format = 1
+model = "e57a06f5e9efd7f8f82b6d88c4c6aef0"
+size = [
+    3,
+    2,
+    3,
+]
+solid = 1
+description = "part of the model zombie_dust"
+source = "part of assets/clay/zombie_dust.clay"
+created = "2026-12-23T09:25:45Z"
+materials = [[
+    2056,
+    1,
+]]
+
+[fine]
+model = "9e2b74f6c5987f21e611622f6eec44bf"
+size = [
+    10,
+    6,
+    10,
+]
+detail = 4

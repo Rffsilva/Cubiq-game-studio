@@ -1,0 +1,31 @@
+meant landing on dirt len=0.08-0.6
+gain 12.0
+voice v148
+  osc pink
+  filter hp cut=300
+  filter lp cut=1673 res=0.15 env=-0.8 a=0.004 d=0.257
+  amp 0.006 0.274 0 0.068
+  level 1.8
+voice v149
+  noise 1 color=pink lp=1995 hp=500
+  amp 0.004 0.021 0 0.02
+  level -5.2
+voice v150
+  osc sine fixed=73.57963497246575
+  osc brown lp=700 level=0.7
+  pitch from=8 time=0.05
+  amp 0.007 0.14 0 0.08
+  drive 0.25
+  level -14.2
+at 0.000 v148 x 0.274
+at 0.027 v149 x 0.04 0.40
+at 0.030 v149 x 0.04 0.47
+at 0.068 v149 x 0.04 0.95
+at 0.081 v149 x 0.04 0.47
+at 0.095 v149 x 0.04 0.45
+at 0.114 v149 x 0.04 0.45
+at 0.125 v149 x 0.04 0.32
+at 0.182 v149 x 0.04 0.77
+at 0.223 v149 x 0.04 0.72
+at 0.235 v149 x 0.04 0.35
+at 0.000 v150 x 0.140

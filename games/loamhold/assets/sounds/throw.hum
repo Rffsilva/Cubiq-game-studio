@@ -1,0 +1,15 @@
+meant throw something heavy len=0.15-0.7 noise=0.6-1
+gain 6.8
+voice v96
+  osc pink lp=5200
+  filter bp cut=700 res=0.3 env=1.4 a=0.180 d=0.180
+  amp 0.180 0.180 0 0.08
+  level 3.0
+voice v97
+  osc pink
+  filter bp cut=700 res=0.2
+  tremolo 15 0.9
+  amp 0.05 0.3 0 0.05
+  level -3.0
+at 0.000 v96 x 0.360
+at 0.000 v97 x 0.34

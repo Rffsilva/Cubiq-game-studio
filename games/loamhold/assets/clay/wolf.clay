@@ -1,0 +1,41 @@
+model wolf "a lean grey wolf with a pale mask"
+style painted round=0
+color hide #6f7883 rough=0.95
+color belly #d5d3c8 rough=0.95
+color leg #a5aab0 rough=0.9
+color hoof #3a3f47
+color pupil #15100e
+color eyes #ffc93a glow=0.4
+color mane #4b525d rough=1
+part hips at=-0.475,0.520,0
+  ball at=0.095,0.027,0 size=0.589,0.354,0.306 color=hide
+part spine on hips at=0.304,0,0
+  ball at=0.057,0.027,0 size=0.627,0.360,0.324 color=hide
+  ball at=0.057,-0.048,0 size=0.532,0.245,0.258 color=belly
+part chest on spine at=0.323,0,0
+  ball at=0.057,0.041,0 size=0.551,0.381,0.312 color=hide
+  ball at=0.06,0.13,0 size=0.5,0.24,0.33 color=mane
+  ball at=0.18,-0.05,0 size=0.2,0.3,0.24 color=belly
+part neck on chest at=0.247,0.102,0
+  tube -0.096,-0.096,0 0.120,0.120,0 r=0.114,0.081 color=hide
+part head on neck at=0.120,0.120,0
+  ball at=0.08,0.05,0 size=0.3,0.27,0.27 color=hide
+  tube 0.12,0.01,0 0.31,-0.02,0 r=0.1,0.068 color=belly
+  ball at=0.36,0.02,0 size=0.06,0.055,0.07 color=pupil
+  ball at=0.19,0.09,0.075 size=0.045 pair color=eyes
+  hull -0.02,0.14,0.04 -0.02,0.13,0.13 0.06,0.15,0.08 0.0,0.34,0.11 pair color=mane
+part tail on hips at=-0.152,0.119,0
+  tube 0,0,0 -0.16,-0.08,0 -0.36,-0.2,0 r=0.045,0.09,0.02 color=mane
+  ball at=-0.36,-0.2,0 size=0.11 color=belly
+part arm on chest at=0.095,0,0.090 pair
+  tube 0,0.062,0 0,-0.229,0 r=0.085,0.055 color=hide
+part elbow on arm at=0,-0.218,0
+  tube 0,0.01,0 0,-0.208,0 r=0.055,0.042 color=leg
+part hand on elbow at=0,-0.198,0
+  cyl 0,-0.010,0 0.01,-0.101,0 r=0.045,0.062 color=hoof
+part leg on hips at=0,0,0.090 pair
+  tube 0.02,0.062,0 0,-0.229,0 r=0.105,0.055 color=hide
+part knee on leg at=0,-0.218,0
+  tube 0,0.01,0 0,-0.208,0 r=0.055,0.042 color=leg
+part foot on knee at=0,-0.198,0
+  cyl 0,-0.010,0 0.01,-0.101,0 r=0.045,0.062 color=hoof

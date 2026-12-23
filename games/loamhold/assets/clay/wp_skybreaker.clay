@@ -1,0 +1,17 @@
+model wp_skybreaker "a totem mace: carved stone, bone and a shard of storm"
+style painted round=0
+color wood #8a5230
+color stone #8b97a4
+color stone2 #5c6876
+color storm #7fe0ff glow=1
+color bone #efe6cf
+color red #c8402e
+cyl 0,-0.24,0 0,0.42,0 r=0.027 color=wood
+cyl 0,0.3,0 0,0.36,0 r=0.04 color=red
+box at=0,0.58,0 size=0.22,0.36,0.22 round=0.02 color=stone
+box at=0.1,0.62,0 size=0.05,0.05,0.14 color=stone2
+box at=0.115,0.67,0.05 size=0.03,0.04,0.045 pair color=storm
+box at=0.115,0.53,0 size=0.03,0.05,0.13 color=stone2
+hull 0.07,0.74,0.07 -0.07,0.74,0.07 0.07,0.74,-0.07 -0.07,0.74,-0.07 0.02,1.02,0 color=storm
+cyl 0,0.6,0.1 0.02,0.72,0.24 r=0.03,0.005 pair color=bone
+cyl -0.1,0.5,0 -0.22,0.6,0 r=0.03,0.005 color=bone

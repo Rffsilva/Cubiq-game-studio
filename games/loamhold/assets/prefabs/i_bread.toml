@@ -1,0 +1,46 @@
+format = 1
+model = "6d3069cb908f35ae0d7ee43ff5812a05"
+size = [
+    12,
+    7,
+    12,
+]
+solid = 506
+description = "a round loaf scored with a leaf"
+source = "written in Clay (assets/clay/i_bread.clay)"
+created = "2026-12-23T11:39:40Z"
+materials = [
+    [
+    2434,
+    160,
+],
+    [
+    2436,
+    120,
+],
+    [
+    2435,
+    92,
+],
+    [
+    2438,
+    75,
+],
+    [
+    2437,
+    47,
+],
+    [
+    2439,
+    12,
+],
+]
+
+[fine]
+model = "6db9921e54059048d593e8566945737e"
+size = [
+    48,
+    25,
+    48,
+]
+detail = 4

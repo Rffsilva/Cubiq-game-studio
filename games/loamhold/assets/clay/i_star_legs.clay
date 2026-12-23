@@ -1,0 +1,13 @@
+model i_star_legs "starstone leg guards on a belt"
+style painted round=0
+color main #4f8fe8 glow=0.15
+color dark #2c5cb0
+color trim #e8c25a
+plate 0.200,0.800 0.800,0.800 0.820,0.920 0.180,0.920 plane=side thick=0.16 at=0,0,0 color=dark
+plate 0.430,0.780 0.570,0.780 0.570,0.940 0.430,0.940 plane=side thick=0.19 at=0,0,0 color=trim
+plate 0.200,0.800 0.480,0.800 0.460,0.500 0.400,0.440 0.240,0.440 0.180,0.520 plane=side thick=0.13 at=0,0,0 color=main
+plate 0.800,0.800 0.520,0.800 0.540,0.500 0.600,0.440 0.760,0.440 0.820,0.520 plane=side thick=0.13 at=0,0,0 color=main
+ball at=0.32,0.42,0 size=0.20,0.18,0.18 color=trim
+ball at=0.68,0.42,0 size=0.20,0.18,0.18 color=trim
+plate 0.240,0.380 0.400,0.380 0.390,0.080 0.320,0.030 0.250,0.080 plane=side thick=0.13 at=0,0,0 color=main
+plate 0.760,0.380 0.600,0.380 0.610,0.080 0.680,0.030 0.750,0.080 plane=side thick=0.13 at=0,0,0 color=main

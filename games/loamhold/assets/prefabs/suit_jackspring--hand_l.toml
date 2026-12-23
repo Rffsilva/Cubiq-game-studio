@@ -1,0 +1,30 @@
+format = 1
+model = "f4c4a1953eede42ec87cc457b97e8de3"
+size = [
+    3,
+    3,
+    3,
+]
+solid = 8
+description = "part of the model suit_jackspring"
+source = "part of assets/clay/suit_jackspring.clay"
+created = "2026-12-22T20:40:02Z"
+materials = [
+    [
+    1531,
+    4,
+],
+    [
+    1535,
+    4,
+],
+]
+
+[fine]
+model = "15f9c99d37811444efe745ccd41943c7"
+size = [
+    9,
+    9,
+    9,
+]
+detail = 4

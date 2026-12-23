@@ -1,0 +1,37 @@
+meant footstep on a metal plate len=0.05-0.4
+gain 5.7
+voice v140
+  osc pink
+  filter hp cut=300
+  filter lp cut=1500 res=0.15 env=-0.8 a=0.004 d=0.150
+  amp 0.006 0.160 0 0.040
+  level 2.0
+voice v141
+  noise 1 color=pink lp=1736 hp=500
+  amp 0.004 0.171 0 0.086
+  level 0.0
+voice v142
+  osc sine fixed=600
+  osc sine fixed=1393 level=0.5
+  osc sine fixed=2325 level=0.25
+  amp 0.001 0.12 0 0.060
+  level -9.0
+voice v143
+  osc pink
+  filter hp cut=300
+  filter lp cut=1300 res=0.15 env=-0.8 a=0.004 d=0.120
+  amp 0.006 0.128 0 0.032
+  level -3.0
+voice v144
+  noise 1 color=pink lp=1575 hp=700
+  amp 0.004 0.021 0 0.02
+  level -9.0
+at 0.000 v140 x 0.160
+at 0.000 v141 x 0.171 1
+at 0.000 v142 x 0.120
+at 0.080 v143 x 0.128
+at 0.064 v144 x 0.04 0.73
+at 0.077 v144 x 0.04 0.99
+at 0.121 v144 x 0.04 0.87
+at 0.138 v144 x 0.04 0.35
+at 0.140 v144 x 0.04 0.61

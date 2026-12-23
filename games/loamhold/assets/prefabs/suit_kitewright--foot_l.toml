@@ -1,0 +1,30 @@
+format = 1
+model = "5a933657e03995035049bb01c22fc078"
+size = [
+    5,
+    3,
+    4,
+]
+solid = 30
+description = "part of the model suit_kitewright"
+source = "part of assets/clay/suit_kitewright.clay"
+created = "2026-12-22T20:40:01Z"
+materials = [
+    [
+    1512,
+    27,
+],
+    [
+    1513,
+    3,
+],
+]
+
+[fine]
+model = "9d26019f22167a6e11b084cf3d015c01"
+size = [
+    19,
+    10,
+    13,
+]
+detail = 4

@@ -1,0 +1,46 @@
+format = 1
+model = "0dab9285b02c319d0b671d539a2b937e"
+size = [
+    14,
+    20,
+    2,
+]
+solid = 100
+description = "a bearded starstone axe"
+source = "written in Clay (assets/clay/i_star_axe.clay)"
+created = "2026-12-23T11:39:28Z"
+materials = [
+    [
+    2518,
+    54,
+],
+    [
+    2516,
+    22,
+],
+    [
+    2520,
+    14,
+],
+    [
+    2517,
+    4,
+],
+    [
+    2519,
+    4,
+],
+    [
+    2521,
+    2,
+],
+]
+
+[fine]
+model = "559bb12d671150d897539ef8839d18fd"
+size = [
+    56,
+    77,
+    8,
+]
+detail = 4

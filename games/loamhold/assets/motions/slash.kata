@@ -1,0 +1,11 @@
+body human height=1.75
+meant slash
+hold sword hand_r length=0.8 butt=0.12 blade
+lag 0.02
+in_place
+at 0 : spine bend=3 twist=18; chest twist=18; neck twist=-30; hand_r at=0.12,1.45,0.42; sword to=-0.3,1,0.5 edge=right; arm_l swing=40 spread=8; elbow_l bend=70; hips turn=20; foot_r at=0.12,0,0.13; foot_l at=-0.16,0,-0.13
+at 0.15 same linear: spine bend=11 twist=-4; chest twist=-6; neck twist=8; hand_r at=0.58,1.2,0.05; sword to=1,0.05,0.2 edge=left+down; arm_l swing=-10 spread=28; elbow_l bend=55; hips turn=0 fwd=0.08; foot_r at=0.30,0,0.13; foot_l at=-0.26,0,-0.13
+at 0.27 same out: spine bend=11 twist=-14; chest twist=-16; neck twist=26; hand_r at=0.38,1.0,-0.2; sword to=0.5,-0.3,-1; arm_l swing=-24 spread=32; elbow_l bend=45; hips turn=-12 fwd=0.1; foot_r at=0.30,0,0.13; foot_l at=-0.26,0,-0.13
+at 0.55 same stop: spine bend=5 twist=6; chest twist=6; neck twist=-10; hand_r at=0.36,1.08,0.2; sword to=1,0.7,0 edge=down; arm_l swing=14 spread=16; elbow_l bend=60; hips turn=10 fwd=0.04; foot_r at=0.12,0,0.13; foot_l at=-0.16,0,-0.13
+length 0.55
+event 0.15 hit

@@ -1,0 +1,38 @@
+format = 1
+model = "e236817b575850943fc3bbb74282b80d"
+size = [
+    16,
+    16,
+    2,
+]
+solid = 60
+description = "a starstone spade shaped like a leaf"
+source = "written in Clay (assets/clay/i_star_shovel.clay)"
+created = "2026-12-23T11:39:28Z"
+materials = [
+    [
+    2525,
+    37,
+],
+    [
+    2522,
+    12,
+],
+    [
+    2526,
+    6,
+],
+    [
+    2524,
+    5,
+],
+]
+
+[fine]
+model = "40785ad53f3bbb3415cf8bc5ed031e11"
+size = [
+    63,
+    63,
+    8,
+]
+detail = 4

@@ -1,0 +1,33 @@
+meant bones lock into a ward len=0.15-1.2
+gain 0.0
+voice v286
+  noise 1 lp=2604 hp=800
+  amp 0.004 0.095 0 0.048
+  level 1.0
+voice v287
+  osc tri
+  amp 0.004 0.12 0 0.05
+  level 2.0
+voice v288
+  osc sine fixed=68
+  osc brown lp=700 level=0.7
+  pitch from=8 time=0.05
+  amp 0.007 0.12 0 0.08
+  drive 0.25
+  level -6.0
+voice v289
+  osc sine fm=1.41:1.5 fmdecay=0.250 hp=900
+  osc sine semi=7 cents=30 level=0.4 fm=1.41:2 fmdecay=0.150
+  amp 0.004 0.5 0 0.200
+  reverb 0.15 0.4
+  level 0.0
+at 0.000 v286 x 0.095 1
+at 0.070 v286 x 0.095 1
+at 0.140 v286 x 0.095 1
+at 0.210 v286 x 0.095 1
+at 0.000 v287 D5 0.05
+at 0.070 v287 F5 0.05
+at 0.140 v287 A5 0.05
+at 0.210 v287 D6 0.06
+at 0.210 v288 x 0.120
+at 0.210 v289 D5 0.50

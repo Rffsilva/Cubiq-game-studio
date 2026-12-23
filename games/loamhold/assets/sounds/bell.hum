@@ -1,0 +1,24 @@
+meant great bronze bell len=1-4
+gain 3.1
+voice v55
+  osc sine fm=2.76:1.6 fmdecay=0.9
+  osc sine semi=3 level=0.35
+  osc sine oct=1 level=0.4 decay=0.8
+  osc sine oct=-1 level=0.35
+  amp 0.002 2.2 0 0.9
+  reverb 0.25 0.7
+  level 0.0
+voice v56
+  osc sine fm=3.5:2.2 fmdecay=0.480
+  osc sine oct=1 level=0.18
+  amp 0.002 1.6 0 0.800
+  reverb 0.2 0.6
+  level -8.0
+voice v57
+  noise 1 lp=3100 hp=700
+  amp 0.004 0.095 0 0.048
+  level -6.0
+at 0.000 v55 C5 2.4
+at 0.000 v56 G5 1.60 0.4
+at 0.010 v56 E6 1.60 0.3
+at 0.000 v57 x 0.095 1

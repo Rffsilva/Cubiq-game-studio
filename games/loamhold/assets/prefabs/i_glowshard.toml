@@ -1,0 +1,46 @@
+format = 1
+model = "cd7d5a50ccf6f6f1e28e900365850636"
+size = [
+    9,
+    14,
+    8,
+]
+solid = 161
+description = "a cluster of glowing shards"
+source = "written in Clay (assets/clay/i_glowshard.clay)"
+created = "2026-12-23T11:39:36Z"
+materials = [
+    [
+    2375,
+    66,
+],
+    [
+    2380,
+    45,
+],
+    [
+    2377,
+    23,
+],
+    [
+    2378,
+    13,
+],
+    [
+    2379,
+    10,
+],
+    [
+    2376,
+    4,
+],
+]
+
+[fine]
+model = "20337ffd9adf8bda517d194b2f00ed4a"
+size = [
+    36,
+    56,
+    32,
+]
+detail = 4

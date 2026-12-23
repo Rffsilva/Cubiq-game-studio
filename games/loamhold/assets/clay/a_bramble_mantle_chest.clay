@@ -1,0 +1,14 @@
+model a_bramble_mantle_chest "living bark and leaves"
+style painted round=0.006
+color bark #6b4a2e rough=0.95
+color leaf #4c9a3f
+color leaf2 #78bb48
+color bloom #ec6a9c
+color sap #b6ff6a glow=1
+part main at=0,2,0
+  box at=0,0.12,0 size=0.31,0.32,0.49 round=0.05 color=bark
+  tube 0.16,-0.02,0.02 0.17,0.12,0.08 0.13,0.25,0.18 r=0.025 pair color=leaf
+  ball at=0.16,0.14,0 size=0.05,0.13,0.06 color=sap
+  ball at=0.15*cos(i*36),0.27,0.25*sin(i*36) size=0.15,0.1,0.15 copies=10 color=leaf
+  ball at=0.13,0.29,0.14 size=0.08 color=bloom
+  ball at=-0.1,0.31,-0.16 size=0.08 color=leaf2

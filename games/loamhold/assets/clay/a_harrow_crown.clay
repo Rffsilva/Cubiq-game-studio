@@ -1,0 +1,8 @@
+model a_harrow_crown "the Harrow King's crown"
+style painted round=0.006
+color rust #b05a30 rough=0.6 metal=0.4
+color ember #ff9a2e glow=1
+part main at=0,2,0
+  ring r=0.185 thick=0.035,0.09 at=0,0.27,0 color=rust
+  cyl 0.185*cos(i*45),0.28,0.185*sin(i*45) 0.225*cos(i*45),0.43+0.06*(i%2),0.225*sin(i*45) r=0.05,0.006 sides=4 copies=8 color=rust
+  ball at=0.2,0.27,0 size=0.05,0.07,0.06 color=ember

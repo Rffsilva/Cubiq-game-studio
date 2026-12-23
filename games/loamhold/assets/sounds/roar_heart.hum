@@ -1,0 +1,69 @@
+meant heart of the land: many voices and a heartbeat len=1.2-4
+gain 9.5
+reverb 0.2
+voice v377
+  osc saw unison=2 detune=14
+  noise 0.8 color=pink
+  filter bp cut=609 res=0.2
+  filter hp cut=260
+  eq low=-6 mid=2 high=3
+  filter lp cut=1260
+  pitch slide=-2 vib=5/0.25
+  amp 0.15 1.400 0.6 0.500
+  drive 0.45
+  tremolo 9 0.6
+  level 2.0
+voice v378
+  osc saw
+  noise 0.8 color=pink
+  filter bp cut=1050 res=0.4
+  pitch slide=-2 vib=5/0.25
+  amp 0.15 1.200 0.45 0.400
+  tremolo 9 0.6
+  level 2.0
+voice v379
+  osc saw unison=2 detune=14
+  noise 0.6 color=pink
+  filter bp cut=1160 res=0.2
+  filter hp cut=260
+  eq low=-6 mid=2 high=3
+  filter lp cut=2400
+  pitch slide=-6 vib=5/0.25
+  amp 0.2 1.260 0.6 0.450
+  drive 0.2
+  tremolo 16 0.6
+  level -6.0
+voice v380
+  osc saw
+  noise 0.6 color=pink
+  filter bp cut=1900 res=0.4
+  pitch slide=-6 vib=5/0.25
+  amp 0.2 1.080 0.45 0.360
+  tremolo 16 0.6
+  level -6.0
+voice v381
+  osc sine fixed=46
+  osc brown lp=700 level=0.7
+  pitch from=8 time=0.05
+  amp 0.007 0.25 0 0.08
+  drive 0.25
+  level -4.0
+voice v382
+  osc tri fm=1.41:3 fmdecay=1.8
+  osc sine level=0.5
+  osc pink level=0.3
+  filter lp cut=1500 env=1 a=0.540 d=1.260
+  pitch slide=-6
+  amp 0.04 1.440 0.4 0.720
+  tremolo 11 0.3
+  reverb 0.3 0.7
+  level -8.0
+at 0.000 v377 C2 2.000
+at 0.000 v378 C2 2.000
+at 0.050 v379 D4 1.800
+at 0.050 v380 D4 1.800
+at 0.000 v381 x 0.250
+at 0.220 v381 x 0.250
+at 1.000 v381 x 0.250
+at 1.220 v381 x 0.250
+at 0.000 v382 C4 1.80

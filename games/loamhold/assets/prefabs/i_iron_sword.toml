@@ -1,0 +1,42 @@
+format = 1
+model = "4cc78cb51479469351e30bd9e7ce5f36"
+size = [
+    16,
+    16,
+    2,
+]
+solid = 42
+description = "a iron sword with a leaf-shaped blade"
+source = "written in Clay (assets/clay/i_iron_sword.clay)"
+created = "2026-12-23T11:39:27Z"
+materials = [
+    [
+    2207,
+    14,
+],
+    [
+    2205,
+    12,
+],
+    [
+    2208,
+    7,
+],
+    [
+    2206,
+    5,
+],
+    [
+    2209,
+    4,
+],
+]
+
+[fine]
+model = "694e3f5def47e9637b2305eb4a11a64d"
+size = [
+    61,
+    61,
+    8,
+]
+detail = 4

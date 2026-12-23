@@ -1,0 +1,6 @@
+# Engine builds, videos and other things that stay on this computer
+/workshop/
+# Per game: engine state and packaged apps (apps go to Releases)
+.voxel/
+dist/
+.DS_Store

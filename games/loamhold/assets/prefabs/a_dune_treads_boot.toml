@@ -1,0 +1,42 @@
+format = 1
+model = "9d6ebfc38938cbafd667619d0af84a4e"
+size = [
+    7,
+    5,
+    4,
+]
+solid = 72
+description = "scorpion shell boots"
+source = "written in Clay (assets/clay/a_dune_treads_boot.clay)"
+created = "2026-12-22T20:40:43Z"
+materials = [
+    [
+    1828,
+    30,
+],
+    [
+    1827,
+    20,
+],
+    [
+    1826,
+    12,
+],
+    [
+    1825,
+    9,
+],
+    [
+    1830,
+    1,
+],
+]
+
+[fine]
+model = "817c6e4813e35f75e202949298fb140e"
+size = [
+    27,
+    20,
+    16,
+]
+detail = 4

@@ -1,0 +1,14 @@
+meant rush of air len=0.2-0.9 noise=0.6-1 low=30
+gain 4.0
+voice v89
+  osc pink lp=5200
+  filter bp cut=800.0 res=0.25 env=1.6 a=0.189 d=0.231
+  amp 0.189 0.231 0 0.08
+  level 5.0
+voice v90
+  osc pink
+  filter bp cut=500 res=0.2 env=0.8 a=0.210 d=0.210
+  amp 0.210 0.210 0 0.08
+  level -6.0
+at 0.000 v89 x 0.420
+at 0.000 v90 x 0.420

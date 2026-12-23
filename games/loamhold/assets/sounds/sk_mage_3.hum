@@ -1,0 +1,23 @@
+meant blink: space folds len=0.25-1.1
+gain 7.1
+voice v196
+  osc tri
+  osc pink level=0.25
+  filter lp cut=6000
+  pitch slide=14
+  amp 0.005 0.16 0.3 0.06
+  level -6.0
+voice v197
+  osc pink lp=5200
+  filter bp cut=900 res=0.35 env=2.4 a=0.180 d=0.120
+  amp 0.180 0.120 0 0.08
+  level 3.0
+voice v198
+  osc sine fm=2.76:1.6 fmdecay=0.135
+  osc sine oct=1 level=0.18
+  amp 0.002 0.45 0 0.225
+  reverb 0.2 0.6
+  level -8.0
+at 0.000 v196 D5 0.160
+at 0.000 v197 x 0.300
+at 0.160 v198 A6 0.45 0.6

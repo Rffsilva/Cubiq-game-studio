@@ -1,0 +1,41 @@
+meant fireball bursts explosion
+gain 10.2
+voice v316
+  noise 1 lp=3410 hp=900
+  amp 0.004 0.19 0 0.095
+  level 1.0
+voice v317
+  osc pink
+  osc brown level=0.7
+  filter lp cut=1400 res=0.1 env=2 a=0.020 d=0.490
+  amp 0.020 0.680 0.15 0.245
+  tremolo 17 0.35
+  level 2.0
+voice v318
+  osc sine fixed=56
+  osc brown lp=700 level=0.7
+  pitch from=12 time=0.05
+  amp 0.007 0.28 0 0.08
+  drive 0.25
+  level -2.0
+voice v319
+  noise 1 lp=3150 hp=1200
+  amp 0.004 0.045 0 0.02
+  level -8.0
+at 0.000 v316 x 0.190 1
+at 0.000 v317 x 0.700
+at 0.000 v318 x 0.280
+at 0.097 v319 x 0.04 0.86
+at 0.102 v319 x 0.04 0.76
+at 0.195 v319 x 0.04 0.89
+at 0.231 v319 x 0.04 0.48
+at 0.255 v319 x 0.04 0.35
+at 0.366 v319 x 0.04 0.75
+at 0.465 v319 x 0.04 0.35
+at 0.468 v319 x 0.04 0.50
+at 0.487 v319 x 0.04 0.77
+at 0.512 v319 x 0.04 0.94
+at 0.564 v319 x 0.04 0.83
+at 0.780 v319 x 0.04 0.76
+at 0.792 v319 x 0.04 0.62
+at 0.795 v319 x 0.04 0.99

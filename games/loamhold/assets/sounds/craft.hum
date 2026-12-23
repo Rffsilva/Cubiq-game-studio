@@ -1,0 +1,30 @@
+meant crafting wood and metal len=0.25-0.9 noise=0.25-1
+gain 0.0
+voice v7
+  noise 1 color=pink lp=2356 hp=350
+  amp 0.004 0.152 0 0.076
+  level 5.0
+voice v8
+  osc sine fixed=70
+  osc brown lp=700 level=0.7
+  pitch from=8 time=0.05
+  amp 0.007 0.08 0 0.08
+  drive 0.25
+  level -6.0
+voice v9
+  osc sine fm=2.76:3 fmdecay=0.200 hp=900
+  osc sine semi=7 cents=30 level=0.4 fm=1.41:2 fmdecay=0.120
+  amp 0.004 0.4 0 0.160
+  reverb 0.15 0.4
+  level 1.0
+voice v10
+  noise 1 lp=3410 hp=1500
+  amp 0.004 0.095 0 0.048
+  level -4.0
+at 0.000 v7 x 0.152 1
+at 0.130 v7 x 0.152 1
+at 0.250 v7 x 0.152 1
+at 0.000 v8 x 0.080
+at 0.130 v8 x 0.080
+at 0.250 v9 E5 0.40
+at 0.270 v10 x 0.095 1

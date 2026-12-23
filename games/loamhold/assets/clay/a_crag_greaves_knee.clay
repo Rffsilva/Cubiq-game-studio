@@ -1,0 +1,9 @@
+model a_crag_greaves_knee "a rock knee"
+style painted round=0.006
+color rock #878b94 rough=0.95
+color rock2 #5b5f69 rough=0.95
+color moss #8fae4a
+color magma #ff7a22 glow=1
+part main at=0,2,0
+  hull 0.1,0.09,-0.09 0.1,0.09,0.09 0.17,0.0,0 0.12,-0.13,0.08 0.12,-0.13,-0.08 -0.1,0.0,-0.1 -0.1,0.0,0.1 -0.1,-0.13,0.09 -0.1,-0.13,-0.09 color=rock2
+  ball at=0.13,0.01,0 size=0.07 color=magma

@@ -1,0 +1,74 @@
+model boss_heart "the Loam Heart: the land itself standing up, a burning heart caged in roots and crystal"
+style painted round=0.01
+color loam #6a4a34 to=#38261a along=down rough=1
+color loam2 #8a6446 rough=1
+color root #a5805a to=#6d5036 along=down rough=0.95
+color grass #5fae45 rough=0.95
+color grass2 #8fd05a
+color stone #8b8f98 rough=0.9
+color crystal #c9a6ff to=#8a5cf0 along=down rough=0.15 glow=0.5
+color heart #ff4668 glow=1
+color heart2 #ffb0a0 glow=1
+color eye #ffd8f0 glow=1
+color dark #1a100c
+color bloom #ffd24a
+meant head=1 arm=2 leg=2 heart=1
+part hips at=0,2.35,0
+  ball at=0,0.05,0 size=1.15,0.95,1.5 color=loam
+  tube 0.45*cos(i*45),0.2,0.62*sin(i*45) 0.62*cos(i*45),-0.4,0.78*sin(i*45) 0.6*cos(i*45),-0.95-0.2*(i%2),0.76*sin(i*45) r=0.13,0.1,0.02 copies=8 color=root
+part spine on hips at=0,0.4,0
+  ball at=0,0.25,0 size=0.95,0.9,1.2 color=loam
+  tube 0.42*cos(i*60),-0.15,0.55*sin(i*60) 0.5*cos(i*60+40),0.6,0.62*sin(i*60+40) r=0.1 copies=6 color=root
+part chest on spine at=0,0.55,0
+  ball at=-0.1,0.65,0 size=1.5,1.6,2.3 color=loam
+  cut ball at=0.65,0.6,0 size=1.1,1.1,1.15 color=dark
+  tube 0.45,-0.1,0.5+0.24*i 0.95,0.5,0.46+0.26*i 0.45,1.3,0.45+0.2*i r=0.09,0.06,0.09 copies=2 pair color=root
+  tube 0.55,-0.1,0.2 0.98,0.05,0.3 0.9,0.3,0.42 r=0.08,0.06,0.03 pair color=root
+  ball at=-0.15,1.2,0.95 size=1.1,0.7,1.0 pair color=loam2
+  ball at=-0.18,1.42,0.9 size=1.15,0.42,1.05 pair color=grass
+  ball at=-0.4,1.42,0 size=1.0,0.45,1.3 color=grass
+  ball at=0.1,1.56,0.75+0.3*i size=0.26,0.24,0.26 copies=2 pair color=grass2
+  ball at=0.12,1.62,-0.95 size=0.18,0.18,0.18 color=bloom
+  hull -0.3,1.3,1.0 0.1,1.3,1.05 -0.1,1.3,1.4 -0.15,2.25,1.35 -0.1,1.2,1.15 pair color=crystal
+  hull -0.55,1.3,0.55 -0.25,1.3,0.55 -0.4,1.3,0.9 -0.62,2.5,0.8 -0.4,1.2,0.65 pair color=crystal
+  hull -0.8,0.8,-0.2 -0.8,0.8,0.2 -0.6,1.2,0 -1.45,1.6,0 -0.6,0.8,0 color=crystal
+  hull -0.8,0.2,-0.2 -0.8,0.2,0.2 -0.65,0.6,0 -1.4,0.85,0 -0.65,0.2,0 color=crystal
+part heart on chest at=0.35,0.6,0
+  ball at=0,0.06,0.14 size=0.62,0.66,0.52 pair color=heart
+  ball at=0,-0.1,0 size=0.6,0.78,0.6 blend=0.06 color=heart
+  ball at=0.26,0.12,0 size=0.2,0.36,0.26 color=heart2
+  tube 0,0.25,0.1 0.02,0.5,0.24 -0.1,0.7,0.4 r=0.08,0.06,0.04 pair color=heart
+part neck on chest at=0.15,1.3,0
+  ball at=0,0.1,0 size=0.65,0.5,0.75 color=loam
+part head on neck at=0.08,0.2,0
+  ball at=0.05,0.4,0 size=0.95,0.95,0.95 color=loam2
+  box at=0.2,0.1,0 size=0.62,0.34,0.7 round=0.1 blend=0.06 color=loam2
+  hull 0.2,0.66,-0.48 0.2,0.66,0.48 0.6,0.62,-0.3 0.6,0.62,0.3 0.5,0.78,0 0.2,0.86,0 0.58,0.5,0 color=stone
+  paint ball at=0.48,0.42,0.22 size=0.32,0.24,0.28 pair color=dark
+  ball at=0.44,0.42,0.22 size=0.12,0.13,0.18 pair color=eye
+  paint box at=0.5,0.13,0 size=0.3,0.07,0.5 color=heart
+  tube 0.4,0.0,-0.24+0.12*i 0.44,-0.14,-0.24+0.12*i 0.4,-0.28-0.05*(i%2),-0.2+0.1*i r=0.08,0.06,0.012 copies=5 color=root
+  ball at=-0.05,0.82,0 size=0.9,0.4,0.95 color=grass
+  ball at=0.2,0.98,0.2 size=0.24,0.22,0.24 color=grass2
+  hull -0.15,0.8,0.22 0.15,0.8,0.25 0,0.8,0.48 0,1.55,0.6 0,0.7,0.35 pair color=crystal
+  hull -0.2,0.85,-0.12 0.12,0.85,-0.12 -0.05,0.85,0.16 -0.1,1.75,0 0,0.7,0 color=crystal
+part arm on chest at=0,1.05,1.2 pair
+  ball at=0,-0.05,0.02 size=0.78,0.8,0.7 color=loam2
+  tube 0,0,0 0,-0.95,0 r=0.27,0.22 color=loam
+  tube 0.22,-0.1,0.1 0.1,-0.5,0.26 0.2,-0.95,0.05 r=0.08 color=root
+part elbow on arm at=0,-1.0,0
+  tube 0,0.05,0 0,-0.85,0 r=0.24,0.34 color=loam
+  tube 0.26*cos(i*90),0,0.26*sin(i*90) 0.36*cos(i*90+50),-0.8,0.36*sin(i*90+50) r=0.08 copies=4 color=root
+  hull -0.15,-0.2,0.2 0.15,-0.2,0.2 0,-0.6,0.24 0,-0.15,0.7 0,-0.3,0.15 color=crystal
+part hand on elbow at=0,-0.92,0
+  ball at=0,-0.15,0 size=0.75,0.62,0.62 color=loam2
+  tube 0.26-0.17*i,-0.25,0 0.36-0.22*i,-0.55,0.03 0.3-0.18*i,-0.85,-0.08 r=0.12,0.1,0.02 copies=4 color=stone
+part leg on hips at=0,-0.05,0.42 pair
+  tube 0,0,0 0,-1.05,0 r=0.36,0.28 color=loam
+  tube 0.28,-0.05,0 0.2,-0.5,0.2 0.26,-1.0,0 r=0.08 color=root
+part knee on leg at=0,-1.05,0
+  ball at=0.06,0,0 size=0.68,0.55,0.62 color=stone
+  tube 0,0,0 0,-0.95,0 r=0.29,0.36 color=loam
+part foot on knee at=0,-1.05,0
+  ball at=0.12,0,0 size=1.0,0.42,0.8 color=loam2
+  tube 0.2,0,-0.24+0.24*i 0.6,-0.04,-0.28+0.28*i 0.78,-0.12,-0.3+0.3*i r=0.14,0.11,0.03 copies=3 color=stone

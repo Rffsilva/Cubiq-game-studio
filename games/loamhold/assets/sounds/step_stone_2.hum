@@ -1,0 +1,39 @@
+meant footstep on stone len=0.05-0.4
+gain 5.9
+voice v100
+  osc pink
+  filter hp cut=300
+  filter lp cut=2742 res=0.15 env=-0.8 a=0.004 d=0.149
+  amp 0.006 0.159 0 0.040
+  level 0.0
+voice v101
+  noise 1 color=pink lp=2100 hp=900
+  amp 0.004 0.021 0 0.02
+  level -7.0
+voice v102
+  osc tri fixed=354
+  osc sine fixed=959 level=0.45
+  osc pink level=0.5 lp=2600
+  pitch from=3 time=0.02
+  amp 0.002 0.05 0 0.03
+  level -8.0
+voice v103
+  noise 1 lp=3100 hp=900
+  amp 0.004 0.076 0 0.038
+  level -2.0
+voice v104
+  osc pink
+  filter hp cut=300
+  filter lp cut=3565 res=0.15 env=-0.8 a=0.004 d=0.115
+  amp 0.006 0.122 0 0.031
+  level -6.0
+at 0.000 v100 x 0.159
+at 0.019 v101 x 0.04 0.89
+at 0.044 v101 x 0.04 0.56
+at 0.090 v101 x 0.04 0.63
+at 0.091 v101 x 0.04 0.38
+at 0.092 v101 x 0.04 0.59
+at 0.124 v101 x 0.04 0.73
+at 0.000 v102 x 0.050
+at 0.000 v103 x 0.076 1
+at 0.075 v104 x 0.122

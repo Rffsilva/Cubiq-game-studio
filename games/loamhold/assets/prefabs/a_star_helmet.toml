@@ -1,0 +1,42 @@
+format = 1
+model = "c1ecbba6d6e14c203ca60ae1dc54fc13"
+size = [
+    7,
+    6,
+    8,
+]
+solid = 92
+description = "star helmet"
+source = "written in Clay (assets/clay/a_star_helmet.clay)"
+created = "2026-12-22T20:40:31Z"
+materials = [
+    [
+    1732,
+    29,
+],
+    [
+    1731,
+    25,
+],
+    [
+    1735,
+    23,
+],
+    [
+    1730,
+    10,
+],
+    [
+    1733,
+    5,
+],
+]
+
+[fine]
+model = "d26635d575f42e5025d13b9f54dd7112"
+size = [
+    25,
+    24,
+    32,
+]
+detail = 4

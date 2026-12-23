@@ -1,0 +1,11 @@
+model i_tonic "a squat flask of glowing tonic"
+style painted round=0
+color g #9fd8cf rough=0.2
+color t #35d6b4 glow=0.6
+color k #8c6537
+color r #c9a24a
+lathe 0,0 0.26,0.02 0.31,0.16 0.22,0.34 0.09,0.42 0.09,0.56 0,0.56 smooth color=t
+ring r=0.1 thick=0.05 at=0,0.46,0 color=r
+lathe 0.1,0.5 0.12,0.56 0,0.56 color=g
+cyl at=0,0.62,0 r=0.075 height=0.14 color=k
+ball at=0.24,0.2,0.1 size=0.1,0.16,0.1 color=g

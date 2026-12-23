@@ -1,0 +1,48 @@
+meant explosion
+gain 10.5
+reverb 0.12
+voice v61
+  noise 1 lp=3410 hp=1000
+  amp 0.004 0.162 0 0.081
+  level 2.0
+voice v62
+  noise 1 color=pink lp=1612 hp=150
+  amp 0.004 0.54 0 0.270
+  level 2.0
+voice v63
+  osc brown lp=500
+  osc sine fixed=46 level=0.35
+  amp 0.005 0.720 0.25 0.3
+  tremolo 9 0.35
+  level 3.0
+voice v64
+  osc sine fixed=50
+  osc brown lp=700 level=0.7
+  pitch from=12 time=0.05
+  amp 0.007 0.5 0 0.08
+  drive 0.25
+  level 0.0
+voice v65
+  noise 1 color=pink lp=2362 hp=700
+  amp 0.004 0.045 0 0.02
+  level -10.0
+at 0.000 v61 x 0.162 1
+at 0.000 v62 x 0.540 1
+at 0.000 v63 x 0.900
+at 0.000 v64 x 0.500
+at 0.121 v65 x 0.04 0.91
+at 0.130 v65 x 0.04 0.45
+at 0.143 v65 x 0.04 0.63
+at 0.283 v65 x 0.04 0.45
+at 0.338 v65 x 0.04 0.94
+at 0.486 v65 x 0.04 0.47
+at 0.544 v65 x 0.04 0.70
+at 0.602 v65 x 0.04 0.39
+at 0.606 v65 x 0.04 0.82
+at 0.697 v65 x 0.04 0.95
+at 0.717 v65 x 0.04 0.41
+at 0.740 v65 x 0.04 0.96
+at 0.742 v65 x 0.04 0.40
+at 0.823 v65 x 0.04 0.38
+at 0.856 v65 x 0.04 0.75
+at 0.886 v65 x 0.04 0.91

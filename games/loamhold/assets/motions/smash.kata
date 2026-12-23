@@ -1,0 +1,13 @@
+body human height=1.75
+meant strike
+hold sword hand_r length=0.9 butt=0.35
+grip hand_l sword at=-0.22
+lag 0.02
+in_place
+at 0 : spine bend=-6; chest bend=-6; neck bend=10; hand_r at=0.12,1.8,0.08; sword to=-0.7,1,0; hips up=-0.01; foot_r at=0.12,0,0.13; foot_l at=-0.16,0,-0.13
+at 0.08 same 
+at 0.24 same linear: spine bend=20; chest bend=10; neck bend=-14; hand_r at=0.6,0.9,0.05; sword to=1,-0.25,0; hips fwd=0.12 bend=14 up=-0.1; foot_r at=0.30,0,0.13; foot_l at=-0.26,0,-0.13
+at 0.36 same : hips fwd=0.12 bend=14 up=-0.11
+at 0.75 same stop: spine bend=6; hand_r at=0.36,1.1,0.16; sword to=1,0.8,0; hips fwd=0.04 up=0; foot_r at=0.12,0,0.13; foot_l at=-0.16,0,-0.13
+length 0.75
+event 0.24 hit

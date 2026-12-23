@@ -1,0 +1,9 @@
+model a_iron_knee "iron knee"
+style painted round=0.006
+color a #c9d0da rough=0.35 metal=0.6
+color d #7d8794 rough=0.4 metal=0.6
+color l #f2f5f8 rough=0.3 metal=0.5
+color g #b8863a metal=0.5
+part main at=0,2,0
+  ball at=0.06,-0.01,0 size=0.17,0.17,0.2 color=l
+  box at=0,-0.1,0 size=0.21,0.13,0.2 round=0.02 color=a

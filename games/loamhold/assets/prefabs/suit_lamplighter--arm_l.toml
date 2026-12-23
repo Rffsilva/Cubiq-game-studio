@@ -1,0 +1,38 @@
+format = 1
+model = "cc91ca19ca4ddbb201df5c09debc56be"
+size = [
+    3,
+    6,
+    3,
+]
+solid = 26
+description = "part of the model suit_lamplighter"
+source = "part of assets/clay/suit_lamplighter.clay"
+created = "2026-12-22T20:39:56Z"
+materials = [
+    [
+    1477,
+    14,
+],
+    [
+    1479,
+    7,
+],
+    [
+    1480,
+    3,
+],
+    [
+    1476,
+    2,
+],
+]
+
+[fine]
+model = "dd2fc505d3dc7523c14a9174f235a60d"
+size = [
+    10,
+    23,
+    9,
+]
+detail = 4

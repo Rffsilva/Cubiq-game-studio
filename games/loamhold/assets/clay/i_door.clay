@@ -1,0 +1,13 @@
+model i_door "a plank door with a round window"
+style painted round=0
+color a #8f6238
+color b #5e3b1f
+color g #e8c98a glow=0.2
+color m #c9a24a
+plate 0.220,0.000 0.780,0.000 0.780,0.760 0.680,0.920 0.500,0.980 0.320,0.920 0.220,0.760 plane=side thick=0.1 at=0,0,0 color=b
+plate 0.270,0.040 0.730,0.040 0.730,0.740 0.650,0.870 0.500,0.920 0.350,0.870 0.270,0.740 plane=side thick=0.13 at=0,0,0 color=a
+plate 0.420,0.000 0.440,0.000 0.440,0.900 0.420,0.900 plane=side thick=0.14 at=0,0,0 color=b
+plate 0.560,0.000 0.580,0.000 0.580,0.900 0.560,0.900 plane=side thick=0.14 at=0,0,0 color=b
+cyl at=0.5,0.7,0 r=0.11 height=0.16 aim=0,0,1 color=b
+cyl at=0.5,0.7,0 r=0.08 height=0.18 aim=0,0,1 color=g
+ball at=0.67,0.4,0 size=0.08,0.08,0.2 color=m

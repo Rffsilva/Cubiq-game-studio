@@ -1,0 +1,11 @@
+model i_seeds "a handful of striped seeds"
+style painted round=0
+color a #d8c98a
+color b #6b5a34
+ball at=0,0.08,0 size=0.24,0.13,0.15 turn=0,10,20 color=a
+ball at=0.22,0.08,0.12 size=0.24,0.13,0.15 turn=0,-25,-50 color=b
+ball at=-0.2,0.08,0.14 size=0.24,0.13,0.15 turn=0,40,80 color=a
+ball at=0.1,0.08,-0.2 size=0.24,0.13,0.15 turn=0,70,140 color=b
+ball at=-0.18,0.08,-0.14 size=0.24,0.13,0.15 turn=0,-50,-100 color=a
+ball at=0.03,0.2,0.03 size=0.24,0.13,0.15 turn=0,30,60 color=b
+ball at=0.22,0.09,-0.1 size=0.24,0.13,0.15 turn=0,15,30 color=a

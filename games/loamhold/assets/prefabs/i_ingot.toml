@@ -1,0 +1,46 @@
+format = 1
+model = "d9cb4ece0c5f111a5f4f9ce4dac2aab9"
+size = [
+    6,
+    4,
+    14,
+]
+solid = 206
+description = "a stamped bar of iron"
+source = "written in Clay (assets/clay/i_ingot.clay)"
+created = "2026-12-23T11:39:36Z"
+materials = [
+    [
+    2290,
+    71,
+],
+    [
+    2372,
+    58,
+],
+    [
+    2373,
+    30,
+],
+    [
+    2371,
+    24,
+],
+    [
+    2370,
+    19,
+],
+    [
+    2374,
+    4,
+],
+]
+
+[fine]
+model = "ae8936f013d3b079750cb53adf68ac37"
+size = [
+    24,
+    15,
+    54,
+]
+detail = 4

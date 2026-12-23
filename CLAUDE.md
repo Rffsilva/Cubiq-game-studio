@@ -1,0 +1,28 @@
+# Cubiq Game Studio: notes for Claude
+
+This repository holds the studio's games, all made with
+[Cubiq](https://github.com/Rffsilva/Cubiq-Engine). It is also where players
+get them: the README is the catalogue, GitHub Releases hold the downloads.
+
+- One folder per game in `games/`. Each is a complete Cubiq project with its
+  own `README.md` (how to play) and, if needed, `CLAUDE.md`.
+- `tools/cubiq` runs the engine for any game. `workshop/` is this computer's own
+  (engine builds, videos) and is never committed.
+- We make games, not the engine. An engine problem becomes an issue on
+  Rffsilva/Cubiq-Engine with what happened and how to check it.
+- Art and sound are our own, made with Clay, Kata and Hum. Anything borrowed
+  needs a licence that allows it and a credit in the game.
+- This repository is public: no private names, addresses or paths.
+
+## Adding a game
+
+1. Put the project in `games/<name>/` with `icon.png`, `package.toml`, `README.md`.
+2. `tools/cubiq check games/<name>` must pass its play tests.
+3. Add a picture to `media/` and an entry to the README.
+
+## Releasing a game
+
+1. Raise `version` in its `package.toml`, then commit and push.
+2. `tools/cubiq package games/<name> --platform mac,windows`
+3. `tools/release <name> "What is new"` makes the tag `<name>-v<version>` and
+   uploads the builds. Update the version in the README's download links.

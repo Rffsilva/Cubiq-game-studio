@@ -1,0 +1,12 @@
+model wp_loamsong "a sword grown from root and crystal"
+style painted round=0
+color root #8a6440
+color crystal #d8b8ff to=#8a5cf0 along=down rough=0.15 glow=0.5
+color heart #ff4a6a glow=1
+color leaf #7fc84a
+tube 0,-0.2,0 0.015,-0.05,0.01 0,0.12,0 r=0.02,0.028,0.03 color=root
+tube 0,0.1,0 0.1,0.12,0.02 0.2,0.22,0 r=0.035,0.028,0.006 color=root
+tube 0,0.1,0 -0.1,0.12,-0.02 -0.2,0.22,0 r=0.035,0.028,0.006 color=root
+ball at=0,0.14,0 size=0.09,0.1,0.1 color=heart
+hull 0.08,0.16,0 -0.08,0.16,0 0,0.16,0.03 0,0.16,-0.03 0.095,0.85,0 -0.095,0.8,0 0,0.8,0.026 0,0.8,-0.026 0,1.14,0 color=crystal
+ball at=0.13,0.17,0.02 size=0.08,0.05,0.04 color=leaf

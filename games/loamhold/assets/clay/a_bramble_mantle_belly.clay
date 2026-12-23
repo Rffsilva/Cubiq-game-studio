@@ -1,0 +1,10 @@
+model a_bramble_mantle_belly "bark plates"
+style painted round=0.006
+color bark #6b4a2e rough=0.95
+color leaf #4c9a3f
+color leaf2 #78bb48
+color bloom #ec6a9c
+color sap #b6ff6a glow=1
+part main at=0,2,0
+  box at=0,0.09,0 size=0.29,0.17,0.465 round=0.03 color=bark
+  ball at=0.13*cos(i*45),0.02,0.21*sin(i*45) size=0.11,0.09,0.13 copies=8 color=leaf2

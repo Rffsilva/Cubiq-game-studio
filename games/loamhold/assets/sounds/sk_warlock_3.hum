@@ -1,0 +1,20 @@
+meant life drained away len=0.8-3.2
+gain 3.6
+voice v211
+  osc tri fm=1.5:3 fmdecay=1.8
+  osc sine level=0.5
+  osc pink level=0.3
+  filter lp cut=3400 env=1 a=0.540 d=1.260
+  pitch slide=-7
+  amp 0.04 1.440 0.4 0.720
+  tremolo 11 0.3
+  reverb 0.3 0.7
+  level -1.0
+voice v212
+  osc pink
+  filter bp cut=900 res=0.45 env=1.2 a=0.9 d=0.9
+  tremolo 6 0.7
+  amp 0.2 1.4 0.4 0.3
+  level 2.0
+at 0.000 v211 E5 1.80
+at 0.000 v212 x 1.9

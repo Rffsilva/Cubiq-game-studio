@@ -1,0 +1,52 @@
+model wayfarer "a wayfarer in a mossy hood, quilted tunic and rust scarf"
+style painted round=0.01
+color tunic #5f7a5a rough=0.95
+color trim #d9b45a
+color hood #3f5a48 rough=0.95
+color trouser #5b4a3c rough=0.95
+color boot #6b4428 rough=0.85
+color skin #d29a78
+color scarf #c0583a rough=0.95
+color hair #2e2a3a
+color eyes #1c1614
+part hips at=0,0.82,0
+  box at=0,0.07,0 size=0.23,0.2,0.39 round=0.05 color=trouser
+  box at=0,0.12,0 size=0.26,0.09,0.42 round=0.03 color=boot
+  box at=0.02,0.02,0 size=0.25,0.16,0.41 top=0.96 round=0.03 color=tunic
+  ball at=0.13,0.12,0.02 size=0.05,0.08,0.09 color=trim
+  ball at=0.03,0.04,-0.22 size=0.15,0.17,0.1 color=boot
+part belly on hips at=0,0.16,0
+  box at=0,0.09,0 size=0.23,0.24,0.39 round=0.06 color=tunic
+  box at=0.112,0.09,0 size=0.02,0.24,0.05 round=0 color=trim
+part torso on belly at=0,0.17,0
+  box at=0,0.12,0 size=0.26,0.3,0.44 round=0.08 color=tunic
+  box at=0.125,0.08,0 size=0.02,0.2,0.05 round=0 color=trim
+  tube 0.12,0.22,-0.14 0.15,0.16,0 0.12,0.22,0.14 r=0.05 color=scarf
+  tube -0.1,0.24,0.15 -0.14,0.22,0 -0.1,0.24,-0.15 r=0.055 color=scarf
+  hull 0.11,0.17,0.08 0.15,0.17,0.12 0.12,-0.02,0.09 0.15,-0.02,0.15 0.13,0.16,0.14 color=scarf
+part head on torso at=0,0.258,0
+  box at=0,0.14,0 size=0.25,0.27,0.255 round=0.07 color=hood
+  box at=0.03,0.125,0 size=0.205,0.205,0.2 round=0.04 color=skin
+  box at=0.07,0.205,0 size=0.16,0.05,0.21 round=0 color=hair
+  box at=0.12,0.185,-0.07 size=0.06,0.05,0.07 round=0 color=hair
+  tube -0.09,0.2,0 -0.17,0.16,0 -0.2,0.07,0 r=0.08,0.05,0.02 color=hood
+  box at=0.128,0.135,0.05 size=0.034,0.05,0.034 round=0 pair color=eyes
+part arm on torso at=0,0.22,0.28 pair
+  tube 0,0.02,-0.02 0,-0.24,0 r=0.082,0.066 color=tunic
+  ball at=0,0.01,-0.01 size=0.18,0.15,0.17 color=hood
+part elbow on arm at=0,-0.25,0
+  tube 0,0.01,0 0,-0.18,0 r=0.066,0.056 color=tunic
+  cyl at=0,-0.13,0 r=0.068 height=0.1 color=boot
+  cyl at=0,-0.085,0 r=0.071 height=0.02 color=trim
+part hand on elbow at=0,-0.202,0
+  ball at=0.005,-0.055,0 size=0.11,0.14,0.09 color=skin
+  tube 0.03,-0.02,-0.02 0.055,-0.07,-0.03 r=0.02 color=skin
+part leg on hips at=0,0,0.1 pair
+  tube 0,0.02,0 0,-0.4,0 r=0.098,0.075 color=trouser
+part knee on leg at=0,-0.394,0
+  tube 0,0.01,0 0,-0.32,0 r=0.076,0.062 color=trouser
+  tube 0,-0.15,0 0,-0.33,0 r=0.085,0.075 color=boot
+  cyl at=0,-0.14,0 r=0.096 height=0.05 color=trim
+part foot on knee at=0,-0.326,0
+  ball at=0.045,-0.03,0 size=0.29,0.15,0.17 color=boot
+  box at=0.04,-0.083,0 size=0.28,0.026,0.165 round=0 color=hair

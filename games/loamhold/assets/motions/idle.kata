@@ -1,0 +1,13 @@
+body dog height=0.55
+loop
+in_place
+length 4
+pose a: neck bend=-4; head bend=4 twist=-6
+pose b: neck bend=4; head bend=0 twist=10
+at 0 a
+at 1.6 a: head twist=-10
+at 2.3 b
+at 3.4 b: head twist=14
+wave chest bend=1.5 every=2
+wave spine bend=1 every=2 phase=0.2
+wave tail twist=16 every=1

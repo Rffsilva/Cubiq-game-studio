@@ -1,0 +1,14 @@
+description = "a small puff of nature"
+burst = 9
+rate = 0.0
+duration = 0.0
+life = [0.2, 0.45]
+speed = [0.8, 2.6]
+direction = [0.0, 1.0, 0.0]
+spread = 180.0
+radius = 0.0
+gravity = 0.5
+drag = 2.0
+size = [0.085, 0.01]
+materials = ["fx_nature_a", "fx_nature_b", "fx_nature_c"]
+spin = true

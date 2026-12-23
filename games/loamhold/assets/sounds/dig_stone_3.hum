@@ -1,0 +1,45 @@
+meant pickaxe chips stone len=0.05-0.5 noise=0.4-1
+gain 4.8
+voice v325
+  noise 1 lp=2852 hp=700
+  amp 0.004 0.171 0 0.086
+  level 0.0
+voice v326
+  osc tri fixed=609
+  osc sine fixed=1652 level=0.45
+  osc pink level=0.5 lp=2600
+  pitch from=3 time=0.02
+  amp 0.002 0.11 0 0.03
+  level -3.0
+voice v327
+  osc sine fixed=1600
+  osc sine fixed=3713 level=0.5
+  osc sine fixed=6195 level=0.25
+  amp 0.001 0.1 0 0.050
+  level -17.0
+voice v328
+  noise 1 color=pink lp=2205 hp=900
+  amp 0.004 0.021 0 0.02
+  level -3.0
+voice v329
+  osc pink
+  filter hp cut=300
+  filter lp cut=1900 res=0.15 env=-0.8 a=0.004 d=0.195
+  amp 0.006 0.208 0 0.052
+  level 1.0
+at 0.000 v325 x 0.171 1
+at 0.000 v326 x 0.110
+at 0.000 v327 x 0.100
+at 0.065 v328 x 0.04 0.50
+at 0.091 v328 x 0.04 0.56
+at 0.123 v328 x 0.04 0.78
+at 0.140 v328 x 0.04 0.79
+at 0.142 v328 x 0.04 0.88
+at 0.156 v328 x 0.04 0.59
+at 0.178 v328 x 0.04 0.58
+at 0.204 v328 x 0.04 0.78
+at 0.207 v328 x 0.04 0.74
+at 0.208 v328 x 0.04 0.63
+at 0.219 v328 x 0.04 0.37
+at 0.223 v328 x 0.04 0.42
+at 0.000 v329 x 0.208

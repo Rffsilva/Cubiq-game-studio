@@ -1,0 +1,13 @@
+model wp_vesper "a priest's staff with a golden star wheel"
+style painted round=0
+color wood #f0e2c0
+color gold #f4bf45 rough=0.35 metal=0.5
+color star #fff2a8 glow=1
+tube 0,-0.7,0 0.01,-0.3,0.008 -0.008,0.2,-0.006 0,0.72,0 r=0.022,0.026 color=wood
+
+cyl 0,-0.08,0 0,0.08,0 r=0.033 color=gold
+ring r=0.19 thick=0.04 at=0,0.92,0 turn=90,0,90 color=gold
+hull 0,1.12,0 0,0.72,0 0.045,0.92,0 -0.045,0.92,0 0,0.92,0.03 0,0.92,-0.03 color=star
+hull 0.2,0.92,0 -0.2,0.92,0 0,0.965,0 0,0.875,0 0,0.92,0.03 0,0.92,-0.03 color=star
+ball at=0,0.92,0 size=0.1 color=star
+ball at=0,-0.71,0 size=0.07 color=gold

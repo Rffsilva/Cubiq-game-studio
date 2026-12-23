@@ -1,0 +1,90 @@
+meant crows caw len=0.4-2
+gain 11.3
+voice v383
+  osc saw
+  noise 0.9 color=pink
+  filter bp cut=1812 res=0.2
+  filter hp cut=260
+  eq low=-6 mid=2 high=3
+  filter lp cut=3750
+  pitch slide=-7 vib=5/0.25
+  amp 0.015 0.140 0.6 0.060
+  drive 0.2
+  tremolo 37 0.7
+  level 0.0
+voice v384
+  osc saw
+  noise 0.9 color=pink
+  filter bp cut=2600 res=0.4
+  pitch slide=-7 vib=5/0.25
+  amp 0.015 0.120 0.45 0.060
+  tremolo 37 0.7
+  level 0.0
+voice v385
+  osc saw
+  noise 0.9 color=pink
+  filter bp cut=1812 res=0.2
+  filter hp cut=260
+  eq low=-6 mid=2 high=3
+  filter lp cut=3750
+  pitch slide=-7 vib=5/0.25
+  amp 0.015 0.140 0.6 0.060
+  drive 0.2
+  tremolo 37 0.7
+  level 0.0
+voice v386
+  osc saw
+  noise 0.9 color=pink
+  filter bp cut=2600 res=0.4
+  pitch slide=-7 vib=5/0.25
+  amp 0.015 0.120 0.45 0.060
+  tremolo 37 0.7
+  level 0.0
+voice v387
+  osc saw
+  noise 0.9 color=pink
+  filter bp cut=1812 res=0.2
+  filter hp cut=260
+  eq low=-6 mid=2 high=3
+  filter lp cut=3750
+  pitch slide=-7 vib=5/0.25
+  amp 0.015 0.140 0.6 0.060
+  drive 0.2
+  tremolo 37 0.7
+  level 0.0
+voice v388
+  osc saw
+  noise 0.9 color=pink
+  filter bp cut=2600 res=0.4
+  pitch slide=-7 vib=5/0.25
+  amp 0.015 0.120 0.45 0.060
+  tremolo 37 0.7
+  level 0.0
+voice v389
+  osc saw
+  noise 0.9 color=pink
+  filter bp cut=1812 res=0.2
+  filter hp cut=260
+  eq low=-6 mid=2 high=3
+  filter lp cut=3750
+  pitch slide=-7 vib=5/0.25
+  amp 0.015 0.140 0.6 0.060
+  drive 0.2
+  tremolo 37 0.7
+  level 0.0
+voice v390
+  osc saw
+  noise 0.9 color=pink
+  filter bp cut=2600 res=0.4
+  pitch slide=-7 vib=5/0.25
+  amp 0.015 0.120 0.45 0.060
+  tremolo 37 0.7
+  level 0.0
+at 0.000 v383 A4 0.200
+at 0.000 v384 A4 0.200
+at 0.300 v385 G4 0.200
+at 0.300 v386 G4 0.200
+at 0.550 v387 B4 0.200
+at 0.550 v388 B4 0.200
+at 0.900 v389 G#4 0.200
+at 0.900 v390 G#4 0.200

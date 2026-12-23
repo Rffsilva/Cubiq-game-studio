@@ -1,0 +1,22 @@
+meant wooden chest lid door shuts len=0.12-0.6
+gain 5.7
+voice v43
+  noise 1 color=pink lp=1860 hp=280
+  amp 0.004 0.171 0 0.086
+  level 3.0
+voice v44
+  osc sine fixed=72
+  osc brown lp=700 level=0.7
+  pitch from=8 time=0.05
+  amp 0.007 0.12 0 0.08
+  drive 0.25
+  level -9.0
+voice v45
+  osc sine fm=2.76:3 fmdecay=0.060 hp=900
+  osc sine semi=7 cents=30 level=0.4 fm=1.41:2 fmdecay=0.036
+  amp 0.004 0.12 0 0.048
+  level -14.0
+at 0.000 v43 x 0.171 1
+at 0.090 v43 x 0.171 1
+at 0.000 v44 x 0.120
+at 0.060 v45 D5 0.12

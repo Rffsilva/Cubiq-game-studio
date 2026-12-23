@@ -1,0 +1,10 @@
+model a_star_arm "star shoulder"
+style painted round=0.006
+color a #5f9fe0 rough=0.3 metal=0.4
+color d #2f4f94 rough=0.4 metal=0.4
+color l #a8ecff glow=0.8
+color g #f0d070 metal=0.5 rough=0.3
+part main at=0,2,0
+  ball at=0,0.0,0 size=0.25,0.18,0.23 color=a
+  ring r=0.105 thick=0.03 at=0,-0.05,0 color=g
+  cyl 0,0.06,0 0,0.2,0 r=0.045,0.004 sides=5 color=l

@@ -1,0 +1,29 @@
+meant lance of starfire laser len=0.4-1.8
+gain -0.8
+voice v172
+  noise 1 lp=3410 hp=2000
+  amp 0.004 0.114 0 0.057
+  level -2.0
+voice v173
+  osc tri
+  osc pink level=0.25
+  filter lp cut=7000
+  pitch slide=-19
+  amp 0.005 0.5 0.3 0.06
+  level -6.0
+voice v174
+  osc sine fm=2:1.4 fmdecay=0.270
+  osc sine oct=1 level=0.18
+  amp 0.002 0.9 0 0.450
+  reverb 0.2 0.6
+  level -3.0
+voice v175
+  osc pink lp=5200
+  filter bp cut=2500 res=0.2 env=-0.8 a=0.050 d=0.450
+  amp 0.050 0.450 0 0.08
+  level -1.0
+at 0.000 v172 x 0.114 1
+at 0.000 v173 A6 0.500
+at 0.000 v174 A5 0.90 0.8
+at 0.050 v174 E6 0.90 0.7
+at 0.000 v175 x 0.500

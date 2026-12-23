@@ -1,0 +1,11 @@
+model a_bramble_mantle_arm "a leafy shoulder"
+style painted round=0.006
+color bark #6b4a2e rough=0.95
+color leaf #4c9a3f
+color leaf2 #78bb48
+color bloom #ec6a9c
+color sap #b6ff6a glow=1
+part main at=0,2,0
+  ball at=0,0,0 size=0.25,0.17,0.23 color=leaf
+  ball at=0.03,0.06,0.03 size=0.12,0.09,0.12 color=leaf2
+  cyl 0,0.03,0.05 0,0.16,0.14 r=0.03,0.004 color=#d9c79a

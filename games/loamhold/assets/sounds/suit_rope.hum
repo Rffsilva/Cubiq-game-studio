@@ -1,0 +1,21 @@
+meant rope thrown, catches len=0.2-0.8 noise=0.4-1
+gain 5.2
+voice v560
+  noise 1 color=pink lp=2232 hp=500
+  amp 0.004 0.114 0 0.057
+  level 1.0
+voice v561
+  osc pink lp=5200
+  filter bp cut=800 res=0.35 env=1.4 a=0.168 d=0.072
+  amp 0.168 0.072 0 0.08
+  level 4.0
+voice v562
+  osc tri
+  osc pink level=0.3
+  pitch slide=9
+  amp 0.002 0.12 0 0.05
+  level -5.0
+at 0.000 v560 x 0.114 1
+at 0.200 v560 x 0.114 1
+at 0.010 v561 x 0.240
+at 0.200 v562 A4 0.14

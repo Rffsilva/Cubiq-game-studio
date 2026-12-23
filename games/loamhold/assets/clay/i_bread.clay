@@ -1,0 +1,12 @@
+model i_bread "a round loaf scored with a leaf"
+style painted round=0
+color a #c4843a
+color b #f0d29a
+color c #93591f
+ball at=0,0.17,0 size=0.76,0.42,0.76 color=a
+cut box at=0,-0.2,0 size=1,0.4,1 color=c
+raise tube -0.26,0.32,0 0,0.4,0 0.26,0.32,0 r=0.04 by=0.02 color=b
+raise tube -0.12,0.38,0 -0.01999999999999999,0.34,0.2 r=0.03 by=0.02 color=b
+raise tube -0.12,0.38,0 -0.01999999999999999,0.34,-0.2 r=0.03 by=0.02 color=b
+raise tube 0.04,0.38,0 0.14,0.34,0.2 r=0.03 by=0.02 color=b
+raise tube 0.04,0.38,0 0.14,0.34,-0.2 r=0.03 by=0.02 color=b

@@ -1,0 +1,163 @@
+{
+  "description": "With the greatsword, break through a wall of the dead town Harrowgate",
+  "world": "main",
+  "bots": [
+    "ana"
+  ],
+  "steps": [
+    {
+      "ticks": 150
+    },
+    {
+      "ticks": 10,
+      "inputs": [
+        {
+          "bot": "ana",
+          "cheat": {
+            "teleport": [
+              10.6,
+              8.1,
+              20.4
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "ticks": 14,
+      "inputs": [
+        {
+          "bot": "ana",
+          "aim_at": [
+            9.5,
+            9.75,
+            21.5
+          ]
+        }
+      ]
+    },
+    {
+      "ticks": 10,
+      "inputs": [
+        {
+          "bot": "ana",
+          "act": "secondary",
+          "aim_at": [
+            9.5,
+            9.75,
+            21.5
+          ]
+        }
+      ]
+    },
+    {
+      "ticks": 10,
+      "inputs": [
+        {
+          "bot": "ana",
+          "cheat": {
+            "teleport": [
+              114,
+              14.2,
+              -283.6
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "ticks": 40,
+      "inputs": [
+        {
+          "bot": "ana",
+          "act": "key5",
+          "aim_at": [
+            114.0,
+            15.6,
+            -286.0
+          ]
+        }
+      ]
+    },
+    {
+      "ticks": 60,
+      "inputs": [
+        {
+          "bot": "ana",
+          "hold_primary": true,
+          "aim_at": [
+            114.0,
+            15.6,
+            -286.0
+          ]
+        }
+      ]
+    },
+    {
+      "ticks": 60,
+      "inputs": [
+        {
+          "bot": "ana",
+          "hold_primary": true,
+          "aim_at": [
+            114.0,
+            15.6,
+            -286.0
+          ]
+        }
+      ]
+    },
+    {
+      "ticks": 60,
+      "inputs": [
+        {
+          "bot": "ana",
+          "hold_primary": true,
+          "aim_at": [
+            114.0,
+            15.6,
+            -286.0
+          ]
+        }
+      ]
+    },
+    {
+      "ticks": 60,
+      "inputs": [
+        {
+          "bot": "ana",
+          "hold_primary": true,
+          "aim_at": [
+            114.0,
+            15.6,
+            -286.0
+          ]
+        }
+      ]
+    },
+    {
+      "ticks": 60,
+      "inputs": [
+        {
+          "bot": "ana",
+          "hold_primary": true,
+          "aim_at": [
+            114.0,
+            15.6,
+            -286.0
+          ]
+        }
+      ]
+    }
+  ],
+  "expect": [
+    {
+      "expect": "no_errors"
+    },
+    {
+      "expect": "event",
+      "event": "track",
+      "trigger": "city_broke"
+    }
+  ]
+}

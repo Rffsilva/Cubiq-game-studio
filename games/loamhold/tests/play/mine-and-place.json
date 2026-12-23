@@ -1,0 +1,141 @@
+{
+  "description": "Mine a block by holding, place what it dropped, open and close the inventory, and no script error",
+  "world": "main",
+  "bots": [
+    "ana"
+  ],
+  "steps": [
+    {
+      "ticks": 150
+    },
+    {
+      "ticks": 60,
+      "inputs": [
+        {
+          "bot": "ana",
+          "hold_primary": true,
+          "aim_at": [
+            36.5,
+            4.97,
+            20.5
+          ]
+        }
+      ]
+    },
+    {
+      "ticks": 30,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            36.5,
+            4.0,
+            20.5
+          ]
+        }
+      ]
+    },
+    {
+      "ticks": 4,
+      "inputs": [
+        {
+          "bot": "ana",
+          "act": "key2"
+        }
+      ]
+    },
+    {
+      "ticks": 8,
+      "inputs": [
+        {
+          "bot": "ana",
+          "act": "secondary",
+          "aim_at": [
+            34.5,
+            4.97,
+            19.5
+          ]
+        }
+      ]
+    },
+    {
+      "ticks": 4,
+      "inputs": [
+        {
+          "bot": "ana",
+          "act": "key3"
+        }
+      ]
+    },
+    {
+      "ticks": 8,
+      "inputs": [
+        {
+          "bot": "ana",
+          "act": "secondary",
+          "aim_at": [
+            34.5,
+            4.97,
+            21.5
+          ]
+        }
+      ]
+    },
+    {
+      "ticks": 4,
+      "inputs": [
+        {
+          "bot": "ana",
+          "act": "interact",
+          "aim": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "ticks": 4,
+      "inputs": [
+        {
+          "bot": "ana",
+          "click": "s1"
+        }
+      ]
+    },
+    {
+      "ticks": 4,
+      "inputs": [
+        {
+          "bot": "ana",
+          "click": "s10"
+        }
+      ]
+    },
+    {
+      "ticks": 10,
+      "inputs": [
+        {
+          "bot": "ana",
+          "click": "close"
+        }
+      ]
+    }
+  ],
+  "expect": [
+    {
+      "expect": "no_errors"
+    },
+    {
+      "expect": "heard",
+      "sound": "dig",
+      "bot": "ana"
+    },
+    {
+      "expect": "heard",
+      "sound": "build",
+      "bot": "ana"
+    }
+  ]
+}

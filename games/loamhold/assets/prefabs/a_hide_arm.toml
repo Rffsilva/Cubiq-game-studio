@@ -1,0 +1,46 @@
+format = 1
+model = "6c4379ea7e0e6ed57e7bc2cdb6d1cfb3"
+size = [
+    4,
+    4,
+    4,
+]
+solid = 24
+description = "hide shoulder"
+source = "written in Clay (assets/clay/a_hide_arm.clay)"
+created = "2026-12-22T20:40:19Z"
+materials = [
+    [
+    1656,
+    8,
+],
+    [
+    1654,
+    5,
+],
+    [
+    1658,
+    4,
+],
+    [
+    1638,
+    3,
+],
+    [
+    1657,
+    3,
+],
+    [
+    1659,
+    1,
+],
+]
+
+[fine]
+model = "12d521d46c672924de78800c36c724d9"
+size = [
+    14,
+    14,
+    14,
+]
+detail = 4

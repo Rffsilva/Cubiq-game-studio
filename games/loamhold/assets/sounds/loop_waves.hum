@@ -1,0 +1,21 @@
+meant waves on a shore
+gain 0.0
+voice v443
+  noise 1 color=pink hp=250
+  filter lp cut=900 env=2 a=1.4 d=2.2
+  amp 1.4 2.4 0 0.8
+  level 0.0
+voice v444
+  noise 1 hp=2500 lp=9000
+  amp 1.6 1.8 0 0.5
+  level -9.0
+loop
+length 14.4
+at 0.000 v443 x 3.8
+at 3.400 v443 x 3.8 0.8
+at 0.200 v444 x 3.4
+at 3.600 v444 x 3.4 0.8
+at 7.200 v443 x 3.8
+at 10.600 v443 x 3.8 0.8
+at 7.400 v444 x 3.4
+at 10.800 v444 x 3.4 0.8

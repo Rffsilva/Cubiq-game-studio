@@ -1,0 +1,9 @@
+model a_hide_knee "hide knee"
+style painted round=0.006
+color a #9a6438 rough=0.95
+color d #5e3a20 rough=0.95
+color l #d9b98a rough=1
+color g #c8962e metal=0.4
+part main at=0,2,0
+  ball at=0.06,-0.01,0 size=0.17,0.17,0.2 color=l
+  box at=0,-0.1,0 size=0.21,0.13,0.2 round=0.02 color=a

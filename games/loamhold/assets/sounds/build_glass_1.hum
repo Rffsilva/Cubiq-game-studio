@@ -1,0 +1,21 @@
+meant glass set down, clink len=0.05-0.5
+gain 4.5
+voice v435
+  noise 1 lp=3100 hp=1000
+  amp 0.004 0.067 0 0.034
+  level -4.0
+voice v436
+  osc sine fixed=1815
+  osc sine fixed=4211 level=0.5
+  osc sine fixed=7024 level=0.25
+  amp 0.001 0.13 0 0.065
+  level 0.0
+voice v437
+  osc sine fixed=2225
+  osc sine fixed=5163 level=0.5
+  osc sine fixed=8613 level=0.25
+  amp 0.001 0.1 0 0.050
+  level -6.0
+at 0.000 v435 x 0.067 1
+at 0.000 v436 x 0.130
+at 0.045 v437 x 0.100

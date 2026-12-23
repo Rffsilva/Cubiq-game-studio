@@ -1,0 +1,19 @@
+meant slime gurgles len=0.25-1.4
+gain 8.7
+voice v330
+  osc sine
+  osc tri level=0.3
+  osc pink level=0.3
+  pitch slide=9
+  amp 0.01 0.1 0 0.04
+  level 0.0
+voice v331
+  noise 1 color=pink lp=1054 hp=300
+  amp 0.004 0.133 0 0.067
+  level -9.0
+at 0.000 v330 D5 0.12
+at 0.130 v330 G4 0.12
+at 0.270 v330 F5 0.14
+at 0.000 v331 x 0.133 1
+at 0.130 v331 x 0.133 1
+at 0.270 v331 x 0.133 1

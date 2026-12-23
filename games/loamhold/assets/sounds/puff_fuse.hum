@@ -1,0 +1,17 @@
+meant it swells, about to burst len=0.3-0.8 noise=0.4-1
+gain 9.3
+length 0.5
+voice v342
+  osc pink lp=5200
+  filter bp cut=700 res=0.4 env=2.2 a=0.437 d=0.023
+  amp 0.437 0.023 0 0.08
+  level 4.0
+voice v343
+  osc tri
+  osc pink level=0.25
+  filter lp cut=4000
+  pitch slide=14
+  amp 0.05 0.44 0.3 0.06
+  level -12.0
+at 0.000 v342 x 0.460
+at 0.000 v343 A4 0.440

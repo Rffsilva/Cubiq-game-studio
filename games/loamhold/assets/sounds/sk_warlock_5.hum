@@ -1,0 +1,27 @@
+meant dark gate opens len=0.7-2.6
+gain 4.4
+voice v223
+  osc tri fm=1.41:3 fmdecay=1.2
+  osc sine level=0.5
+  osc pink level=0.3
+  filter lp cut=2600 env=1 a=0.360 d=0.840
+  pitch slide=5
+  amp 0.04 0.960 0.4 0.480
+  tremolo 11 0.3
+  reverb 0.3 0.7
+  level -2.0
+voice v224
+  osc pink
+  filter bp cut=500 res=0.35 env=1.9 a=0.770 d=0.330
+  amp 0.770 0.330 0 0.08
+  level 1.0
+voice v225
+  osc sine fm=1.41:3 fmdecay=0.210
+  osc sine oct=1 level=0.18
+  amp 0.002 0.7 0 0.350
+  reverb 0.2 0.6
+  level -12.0
+at 0.000 v223 G4 1.20
+at 0.000 v224 x 1.100
+at 0.800 v225 G5 0.70 0.5
+at 0.800 v225 D6 0.70 0.5

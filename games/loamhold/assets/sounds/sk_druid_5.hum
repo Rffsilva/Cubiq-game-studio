@@ -1,0 +1,30 @@
+meant cat snarl and spring len=0.3-1.3
+gain 4.4
+voice v252
+  osc saw
+  noise 0.9 color=pink
+  filter bp cut=1595 res=0.2
+  filter hp cut=260
+  eq low=-6 mid=2 high=3
+  filter lp cut=3300
+  pitch slide=-7 vib=5/0.25
+  amp 0.03 0.350 0.6 0.125
+  drive 0.2
+  tremolo 33 0.6
+  level 0.0
+voice v253
+  osc saw
+  noise 0.9 color=pink
+  filter bp cut=2600 res=0.4
+  pitch slide=-7 vib=5/0.25
+  amp 0.03 0.300 0.45 0.100
+  tremolo 33 0.6
+  level 0.0
+voice v254
+  osc pink lp=5200
+  filter bp cut=800 res=0.25 env=1.6 a=0.120 d=0.280
+  amp 0.120 0.280 0 0.08
+  level 1.0
+at 0.000 v252 E4 0.500
+at 0.000 v253 E4 0.500
+at 0.180 v254 x 0.400

@@ -1,0 +1,44 @@
+model cow "a shaggy russet cow with wide horns"
+style painted round=0
+color hide #a4572a rough=0.95
+color belly #7c3f1f rough=0.95
+color leg #8a4823 rough=0.9
+color hoof #3a2a20
+color pupil #15100e
+color muzzle #e0b79a
+color horn #eadfc4
+color fringe #c9783c rough=1
+part hips at=-0.650,0.720,0
+  ball at=0.130,0.048,0 size=0.806,0.624,0.571 color=hide
+part spine on hips at=0.416,0,0
+  ball at=0.078,0.048,0 size=0.858,0.636,0.605 color=hide
+  ball at=0.078,-0.084,0 size=0.728,0.432,0.482 color=belly
+part chest on spine at=0.442,0,0
+  ball at=0.078,0.072,0 size=0.754,0.672,0.582 color=hide
+  tube -0.2+0.13*i,-0.2,0.2 -0.2+0.13*i,-0.36,0.18 r=0.05,0.02 copies=4 pair color=fringe
+  ball at=0.12,0.32,0 size=0.36,0.2,0.36 color=fringe
+part neck on chest at=0.338,0.180,0
+  tube -0.112,-0.080,0 0.140,0.100,0 r=0.213,0.151 color=hide
+part head on neck at=0.140,0.100,0
+  ball at=0.14,0.02,0 size=0.42,0.34,0.32 color=hide
+  ball at=0.33,-0.05,0 size=0.2,0.2,0.24 color=muzzle
+  ball at=0.42,-0.02,0.05 size=0.04 pair color=pupil
+  ball at=0.24,0.08,0.13 size=0.07 pair color=pupil
+  tube 0,0.13,0.1 0.02,0.18,0.3 0.1,0.36,0.42 r=0.045,0.035,0.012 pair color=horn
+  ball at=0,0.05,0.2 size=0.09,0.08,0.18 pair color=fringe
+  tube 0.02,0.18,-0.09+0.06*i 0.2,0.17,-0.1+0.066*i 0.27,0.02,-0.11+0.073*i r=0.04,0.035,0.015 copies=4 color=fringe
+part tail on hips at=-0.208,0.210,0
+  tube 0,0,0 -0.1,-0.2,0 -0.08,-0.42,0 r=0.025 color=hide
+  ball at=-0.08,-0.46,0 size=0.11,0.2,0.11 color=fringe
+part arm on chest at=0.130,0,0.168 pair
+  tube 0,0.086,0 0,-0.317,0 r=0.136,0.088 color=hide
+part elbow on arm at=0,-0.302,0
+  tube 0,0.01,0 0,-0.288,0 r=0.088,0.067 color=leg
+part hand on elbow at=0,-0.274,0
+  cyl 0,-0.014,0 0.01,-0.140,0 r=0.072,0.099 color=hoof
+part leg on hips at=0,0,0.168 pair
+  tube 0.02,0.086,0 0,-0.317,0 r=0.168,0.088 color=hide
+part knee on leg at=0,-0.302,0
+  tube 0,0.01,0 0,-0.288,0 r=0.088,0.067 color=leg
+part foot on knee at=0,-0.274,0
+  cyl 0,-0.014,0 0.01,-0.140,0 r=0.072,0.099 color=hoof

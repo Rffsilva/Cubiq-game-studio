@@ -1,0 +1,32 @@
+meant bear roar len=0.6-2.2 noise=0.15-1
+gain 5.2
+voice v249
+  osc saw unison=2 detune=14
+  noise 0.9 color=pink
+  filter bp cut=754 res=0.2
+  filter hp cut=260
+  eq low=-6 mid=2 high=3
+  filter lp cut=1560
+  pitch slide=-4 vib=5/0.25
+  amp 0.08 0.770 0.6 0.275
+  drive 0.4
+  tremolo 26 0.6
+  level 2.0
+voice v250
+  osc saw
+  noise 0.9 color=pink
+  filter bp cut=1300 res=0.4
+  pitch slide=-4 vib=5/0.25
+  amp 0.08 0.660 0.45 0.220
+  tremolo 26 0.6
+  level 2.0
+voice v251
+  osc pink
+  osc brown level=0.7
+  filter lp cut=900 res=0.1 env=2 a=0.150 d=0.700
+  amp 0.150 0.850 0.15 0.350
+  tremolo 17 0.35
+  level -8.0
+at 0.000 v249 A2 1.100
+at 0.000 v250 A2 1.100
+at 0.000 v251 x 1.000

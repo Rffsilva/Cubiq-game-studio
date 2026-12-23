@@ -1,0 +1,13 @@
+model wp_oathcleaver "a greatsword with a golden guard and a red-wrapped grip"
+style painted round=0
+color steel #dfe6ee to=#aab6c4 along=up rough=0.3 metal=0.6
+color edge #ffffff
+color gold #f0b83a rough=0.35 metal=0.5
+color grip #a83224
+color gem #ff5a3a glow=0.7
+cyl 0,-0.2,0 0,0.12,0 r=0.026 color=grip
+ball at=0,-0.23,0 size=0.09,0.09,0.09 color=gold
+hull 0,0.1,0.03 0,0.1,-0.03 0.24,0.17,0 -0.24,0.17,0 0,0.2,0.04 0,0.2,-0.04 color=gold
+ball at=0,0.15,0 size=0.08,0.08,0.11 color=gem
+hull 0.085,0.18,0 -0.085,0.18,0 0,0.18,0.024 0,0.18,-0.024 0.1,0.95,0 -0.1,0.95,0 0,0.9,0.02 0,0.9,-0.02 0,1.16,0 color=steel
+box at=0,0.52,0 size=0.035,0.62,0.056 color=gold

@@ -1,0 +1,46 @@
+format = 1
+model = "bdbf26cc1af2aab1336b5d26968059b5"
+size = [
+    15,
+    13,
+    3,
+]
+solid = 245
+description = "a iron breastplate with round shoulders"
+source = "written in Clay (assets/clay/i_iron_plate.clay)"
+created = "2026-12-23T11:39:31Z"
+materials = [
+    [
+    2297,
+    97,
+],
+    [
+    2298,
+    55,
+],
+    [
+    2294,
+    44,
+],
+    [
+    2295,
+    23,
+],
+    [
+    2296,
+    14,
+],
+    [
+    2299,
+    12,
+],
+]
+
+[fine]
+model = "8b5e731316ca85313b4fdd33df73ae5e"
+size = [
+    58,
+    51,
+    12,
+]
+detail = 4

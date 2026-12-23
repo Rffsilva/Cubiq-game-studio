@@ -1,0 +1,14 @@
+description = "rain falling over an area; place it about 8 m up"
+burst = 0
+rate = 24.0
+duration = 15.0
+life = [0.8, 1.0]
+speed = [8.0, 10.0]
+direction = [0.0, -1.0, 0.0]
+spread = 3.0
+radius = 6.0
+gravity = -9.8
+drag = 0.0
+size = [0.03, 0.03]
+materials = ["lib_glass", "lib_water_blue"]
+spin = false

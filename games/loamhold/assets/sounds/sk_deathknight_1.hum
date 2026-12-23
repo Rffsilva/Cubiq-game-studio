@@ -1,0 +1,51 @@
+meant cold blade bites len=0.3-1.4 noise=0.3-1
+gain 0.6
+voice v271
+  noise 1 lp=3410 hp=400
+  amp 0.004 0.19 0 0.095
+  level 2.0
+voice v272
+  osc sine fixed=60
+  osc brown lp=700 level=0.7
+  pitch from=8 time=0.05
+  amp 0.007 0.15 0 0.08
+  drive 0.25
+  level -4.0
+voice v273
+  osc sine fm=2.76:3 fmdecay=0.350 hp=900
+  osc sine semi=7 cents=30 level=0.4 fm=1.41:2 fmdecay=0.210
+  amp 0.004 0.7 0 0.280
+  reverb 0.15 0.4
+  level 1.0
+voice v274
+  osc tri fm=1.5:2.5 fmdecay=0.6
+  osc sine level=0.5
+  osc pink level=0.3
+  filter lp cut=2500 env=1 a=0.180 d=0.420
+  pitch slide=-7
+  amp 0.04 0.480 0.4 0.240
+  tremolo 11 0.3
+  reverb 0.3 0.7
+  level -2.0
+voice v275
+  noise 1 lp=3150 hp=1300
+  amp 0.004 0.026999999999999996 0 0.02
+  level -10.0
+at 0.000 v271 x 0.190 1
+at 0.000 v272 x 0.150
+at 0.000 v273 D5 0.70
+at 0.000 v274 D5 0.60
+at 0.034 v275 x 0.04 0.97
+at 0.054 v275 x 0.04 0.98
+at 0.061 v275 x 0.04 0.78
+at 0.104 v275 x 0.04 0.51
+at 0.138 v275 x 0.04 0.63
+at 0.144 v275 x 0.04 0.95
+at 0.160 v275 x 0.04 0.71
+at 0.212 v275 x 0.04 0.59
+at 0.230 v275 x 0.04 0.37
+at 0.282 v275 x 0.04 0.74
+at 0.292 v275 x 0.04 0.43
+at 0.295 v275 x 0.04 0.66
+at 0.298 v275 x 0.04 0.45
+at 0.308 v275 x 0.04 0.75

@@ -1,0 +1,20 @@
+meant heavy bow shot len=0.15-0.9
+gain 7.9
+voice v129
+  noise 1 lp=3410 hp=700
+  amp 0.004 0.095 0 0.048
+  level 1.0
+voice v130
+  osc tri
+  osc pink level=0.3
+  pitch slide=-9
+  amp 0.004 0.14 0 0.04
+  level -4.0
+voice v131
+  osc pink lp=5200
+  filter bp cut=1000 res=0.3 env=1.2 a=0.068 d=0.272
+  amp 0.068 0.272 0 0.08
+  level 3.0
+at 0.000 v129 x 0.095 1
+at 0.000 v130 A4 0.14
+at 0.020 v131 x 0.340

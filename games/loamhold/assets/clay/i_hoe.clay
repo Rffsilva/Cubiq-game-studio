@@ -1,0 +1,12 @@
+model i_hoe "a long-necked hoe"
+style painted round=0
+color metal #a9aea6 rough=0.9
+color edge #6f766f
+color grip #6f8f4a rough=0.95
+color shaft #7b4f2e
+color band #3a2a22
+tube 0.070,0.070,0 0.406,0.371,0 0.777,0.777,0 r=0.036 color=shaft
+cyl 0.108,0.103,0 0.310,0.282,0 r=0.047 color=grip
+ball at=0.070,0.070,0 size=0.11 color=band
+tube 0.763,0.763,0 0.805,0.890,0 0.706,0.961,0 r=0.035 color=edge
+plate 0.777,0.975 0.692,0.890 0.424,0.904 0.508,1.074 0.622,1.102 plane=side thick=0.07 at=0,0,0 color=metal

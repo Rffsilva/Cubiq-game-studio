@@ -1,0 +1,15 @@
+meant goal reached chime len=0.3-1.5
+gain -2.8
+voice v591
+  osc sine fm=2:1.0 fmdecay=0.150
+  osc sine oct=1 level=0.18
+  amp 0.002 0.5 0 0.250
+  reverb 0.15 0.6
+  level 0.0
+voice v592
+  noise 1 color=pink lp=2480 hp=900
+  amp 0.004 0.076 0 0.038
+  level -14.0
+at 0.000 v591 G5 0.50 0.7
+at 0.130 v591 D6 0.50 0.9
+at 0.000 v592 x 0.076 1

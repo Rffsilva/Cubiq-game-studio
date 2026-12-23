@@ -1,0 +1,59 @@
+model zombie_dust "a dried-out dead of the dunes in windings and gold"
+style painted round=0.012
+color main #cbb27e rough=0.85
+color dark #a88f5e rough=0.85
+color acc #c8992e rough=0.6
+color belt #c8992e rough=0.7
+color skin #a8875a
+color headc #a8875a
+color hand #a8875a
+color boot #a88f5e rough=0.8
+color sleeve #cbb27e rough=0.85
+color pupil #1c1614
+color glow #d8ff6a glow=0.9
+color gore #6d2424 rough=0.7
+color bone #ddd3b4
+color wrap #e2cf9c rough=1
+color gold #d9a534 metal=0.6 rough=0.35
+color teal #2f9c96
+part hips at=0,0.84,0
+  box at=0,0.05,0 size=0.255,0.24,0.42 round=0.03 color=dark
+  box at=0,0.135,0 size=0.27,0.06,0.435 round=0.015 color=belt
+  box at=0.13,-0.1,0 size=0.03,0.3,0.16 round=0 color=wrap
+part spine on hips at=0,0.16,0
+  box at=0,0.09,0 size=0.245,0.24,0.41 round=0.03 color=main
+part chest on spine at=0,0.17,0
+  box at=0,0.13,0 size=0.27,0.3,0.45 round=0.04 color=main
+  box at=0.13,0.08,0.1 size=0.03,0.16,0.12 round=0 color=gore
+  box at=0.14,0.05+0.05*i,0.1 size=0.03,0.018,0.11 copies=3 color=bone
+  box at=0.02,0.27,0 size=0.31,0.05,0.46 round=0.02 color=gold
+  box at=0.15,0.22,0 size=0.03,0.07,0.08 round=0.01 color=teal
+  box at=0,0.0,0 size=0.28,0.04,0.46 round=0 turn=8,0,0 color=wrap
+part neck on chest at=0,0.25,0
+  cyl at=0,0.02,0 r=0.075 height=0.08 color=headc
+part head on neck at=0,0.02,0
+  box at=0,0.15,0 size=0.31,0.31,0.31 round=0.045 color=headc
+  paint box at=0.16,0.17,0.075 size=0.06,0.06,0.055 pair color=glow
+  box at=0.15,0.045,0 size=0.03,0.05,0.17 round=0 color=gore
+  box at=0.165,0.06,0.03*(i-1) size=0.015,0.03,0.016 copies=3 color=bone
+  
+  box at=0,0.27,0 size=0.325,0.05,0.325 round=0.01 color=wrap
+  box at=0,0.1,0 size=0.322,0.035,0.322 round=0 turn=0,0,6 color=wrap
+  box at=-0.08,0.02,0 size=0.17,0.1,0.33 round=0.02 color=wrap
+part arm on chest at=0,0.22,0.285 pair
+  box at=0,-0.1,0 size=0.145,0.31,0.135 round=0.03 color=sleeve
+  box at=0,-0.16,0 size=0.155,0.05,0.145 round=0 color=wrap
+part elbow on arm at=0,-0.25,0
+  box at=0,-0.09,0 size=0.13,0.25,0.125 round=0.025 color=sleeve
+  box at=0,-0.04-0.08*i,0 size=0.14,0.035,0.135 round=0 copies=3 color=wrap
+part hand on elbow at=0,-0.202,0
+  box at=0.005,-0.055,0 size=0.13,0.13,0.12 round=0.03 color=hand
+part leg on hips at=0,-0.01,0.105 pair
+  box at=0,-0.19,0 size=0.19,0.43,0.185 round=0.03 color=dark
+part knee on leg at=0,-0.394,0
+  box at=0,-0.14,0 size=0.175,0.35,0.175 round=0.025 color=dark
+  box at=0,-0.24,0 size=0.195,0.17,0.19 round=0.02 color=boot
+  box at=0,-0.04-0.09*i,0 size=0.185,0.035,0.185 round=0 copies=3 color=wrap
+part foot on knee at=0,-0.336,0
+  box at=0.04,-0.035,0 size=0.28,0.13,0.19 round=0.03 color=boot
+

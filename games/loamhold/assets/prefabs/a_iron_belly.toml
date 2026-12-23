@@ -1,0 +1,24 @@
+format = 1
+model = "9bab3e2a90aa762b9108695b2cfc2823"
+size = [
+    6,
+    4,
+    8,
+]
+solid = 120
+description = "iron belt plates"
+source = "written in Clay (assets/clay/a_iron_belly.clay)"
+created = "2026-12-22T20:40:25Z"
+materials = [[
+    1698,
+    120,
+]]
+
+[fine]
+model = "837d425d1a780f1eb8c9bb42c1abd9f0"
+size = [
+    21,
+    13,
+    32,
+]
+detail = 4

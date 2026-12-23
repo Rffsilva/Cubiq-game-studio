@@ -1,0 +1,21 @@
+meant jets catch fire and push len=0.4-1.4 noise=0.6-1
+gain 3.1
+voice v555
+  noise 1 color=pink lp=2170 hp=300
+  amp 0.004 0.171 0 0.086
+  level 1.0
+voice v556
+  osc pink
+  osc brown level=0.7
+  filter lp cut=1500 res=0.1 env=2 a=0.042 d=0.490
+  amp 0.042 0.658 0.15 0.245
+  tremolo 17 0.35
+  level 2.0
+voice v557
+  osc pink lp=5200
+  filter bp cut=900 res=0.2 env=1.4 a=0.210 d=0.490
+  amp 0.210 0.490 0 0.08
+  level 3.0
+at 0.000 v555 x 0.171 1
+at 0.000 v556 x 0.700
+at 0.000 v557 x 0.700

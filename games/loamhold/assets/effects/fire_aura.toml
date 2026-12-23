@@ -1,0 +1,14 @@
+description = "fire rising around someone"
+burst = 10
+rate = 30.0
+duration = 0.9
+life = [0.5, 1.0]
+speed = [0.6, 1.4]
+direction = [0.0, 1.0, 0.0]
+spread = 15.0
+radius = 0.6
+gravity = 1.0
+drag = 0.5
+size = [0.075, 0.01]
+materials = ["fx_fire_a", "fx_fire_b", "fx_fire_c"]
+spin = true

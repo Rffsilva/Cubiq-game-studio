@@ -1,0 +1,256 @@
+description = "a creeping cap of gloom with a lantern eye"
+
+[[parts]]
+name = "body"
+model = "gloomling--body"
+pivot = [
+    0.0,
+    0.019999999552965164,
+    0.0,
+]
+offset = [
+    0.0,
+    0.35500000044703484,
+    0.0,
+]
+
+[[parts]]
+name = "eye"
+model = "gloomling--eye"
+parent = "body"
+pivot = [
+    0.23999999463558197,
+    0.2199999988079071,
+    0.0,
+]
+offset = [
+    0.00218750536441803,
+    -0.00562499463558197,
+    0.0,
+]
+
+[clips.attack]
+length = 0.6
+looping = false
+
+[[clips.attack.tracks.body]]
+t = 0.0
+rot = [
+    0.0,
+    0.0,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.attack.tracks.body]]
+t = 0.15
+rot = [
+    0.0,
+    0.0,
+    10.0,
+]
+pos = [
+    -0.05,
+    -0.02,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.attack.tracks.body]]
+t = 0.35
+rot = [
+    0.0,
+    0.0,
+    -15.0,
+]
+pos = [
+    0.3,
+    0.25,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.attack.tracks.body]]
+t = 0.6
+rot = [
+    0.0,
+    0.0,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.attack.events]]
+t = 0.35
+name = "hit"
+
+[clips.idle]
+length = 1.6
+looping = true
+
+[[clips.idle.tracks.body]]
+t = 0.0
+rot = [
+    0.0,
+    0.0,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.idle.tracks.body]]
+t = 0.8
+rot = [
+    3.0,
+    0.0,
+    0.0,
+]
+pos = [
+    0.0,
+    0.02,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.idle.tracks.body]]
+t = 1.6
+rot = [
+    0.0,
+    0.0,
+    0.0,
+]
+ease = "smooth"
+
+[clips.run]
+length = 0.5
+looping = true
+
+[[clips.run.tracks.body]]
+t = 0.0
+rot = [
+    0.0,
+    0.0,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.run.tracks.body]]
+t = 0.125
+rot = [
+    0.0,
+    0.0,
+    -6.0,
+]
+pos = [
+    0.0,
+    0.3,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.run.tracks.body]]
+t = 0.25
+rot = [
+    0.0,
+    0.0,
+    0.0,
+]
+pos = [
+    0.0,
+    0.36,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.run.tracks.body]]
+t = 0.4
+rot = [
+    0.0,
+    0.0,
+    4.0,
+]
+pos = [
+    0.0,
+    0.09,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.run.tracks.body]]
+t = 0.5
+rot = [
+    0.0,
+    0.0,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.run.events]]
+t = 0.45
+name = "land"
+
+[clips.walk]
+length = 0.7
+looping = true
+
+[[clips.walk.tracks.body]]
+t = 0.0
+rot = [
+    0.0,
+    0.0,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.walk.tracks.body]]
+t = 0.175
+rot = [
+    0.0,
+    0.0,
+    -6.0,
+]
+pos = [
+    0.0,
+    0.15,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.walk.tracks.body]]
+t = 0.35
+rot = [
+    0.0,
+    0.0,
+    0.0,
+]
+pos = [
+    0.0,
+    0.18,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.walk.tracks.body]]
+t = 0.56
+rot = [
+    0.0,
+    0.0,
+    4.0,
+]
+pos = [
+    0.0,
+    0.045,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.walk.tracks.body]]
+t = 0.7
+rot = [
+    0.0,
+    0.0,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.walk.events]]
+t = 0.65
+name = "land"

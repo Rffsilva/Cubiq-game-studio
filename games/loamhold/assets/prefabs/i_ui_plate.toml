@@ -1,0 +1,42 @@
+format = 1
+model = "b706d9c2c63a7bd581cef191782ce833"
+size = [
+    15,
+    13,
+    3,
+]
+solid = 245
+description = "a ui breastplate with round shoulders"
+source = "written in Clay (assets/clay/i_ui_plate.clay)"
+created = "2026-12-23T11:39:34Z"
+materials = [
+    [
+    2344,
+    113,
+],
+    [
+    2345,
+    89,
+],
+    [
+    2343,
+    20,
+],
+    [
+    2346,
+    12,
+],
+    [
+    2342,
+    11,
+],
+]
+
+[fine]
+model = "e2ddc6721b72fc22d3594539d6b16a91"
+size = [
+    58,
+    51,
+    12,
+]
+detail = 4

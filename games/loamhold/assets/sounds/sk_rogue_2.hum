@@ -1,0 +1,25 @@
+meant step through shadow len=0.3-1.2 noise=0.4-1
+gain 8.7
+voice v146
+  osc pink
+  filter bp cut=2600 res=0.3 env=-2 a=0.028 d=0.252
+  amp 0.028 0.252 0 0.08
+  level 0.0
+voice v147
+  osc pink
+  filter bp cut=700 res=0.3 env=2 a=0.240 d=0.060
+  amp 0.240 0.060 0 0.08
+  level 1.0
+voice v148
+  osc tri fm=1.5:2.5 fmdecay=0.4
+  osc sine level=0.5
+  osc pink level=0.3
+  filter lp cut=1200 env=1 a=0.120 d=0.280
+  pitch slide=-10
+  amp 0.04 0.320 0.4 0.160
+  tremolo 11 0.3
+  reverb 0.3 0.7
+  level -9.0
+at 0.000 v146 x 0.280
+at 0.220 v147 x 0.300
+at 0.000 v148 D4 0.40

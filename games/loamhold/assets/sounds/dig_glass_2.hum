@@ -1,0 +1,67 @@
+meant glass cracks len=0.05-0.6
+gain 4.5
+voice v416
+  noise 1 color=pink lp=2418 hp=900
+  amp 0.004 0.171 0 0.086
+  level 1.0
+voice v417
+  osc pink
+  filter hp cut=300
+  filter lp cut=2200 res=0.15 env=-0.8 a=0.004 d=0.180
+  amp 0.006 0.192 0 0.048
+  level -1.0
+voice v418
+  osc sine fixed=1861
+  osc sine fixed=4317 level=0.5
+  osc sine fixed=7202 level=0.25
+  amp 0.001 0.1093236452085995 0 0.055
+  level -8.0
+voice v419
+  osc sine fixed=1502
+  osc sine fixed=3486 level=0.5
+  osc sine fixed=5815 level=0.25
+  amp 0.001 0.06321083532524444 0 0.032
+  level -9.6
+voice v420
+  osc sine fixed=1868
+  osc sine fixed=4334 level=0.5
+  osc sine fixed=7230 level=0.25
+  amp 0.001 0.08665835192188379 0 0.043
+  level -7.9
+voice v421
+  osc sine fixed=1442
+  osc sine fixed=3345 level=0.5
+  osc sine fixed=5581 level=0.25
+  amp 0.001 0.06651838739761592 0 0.033
+  level -9.9
+voice v422
+  osc sine fixed=1821
+  osc sine fixed=4225 level=0.5
+  osc sine fixed=7047 level=0.25
+  amp 0.001 0.09654959709309341 0 0.048
+  level -7.3
+voice v423
+  noise 1 color=pink lp=2100 hp=1000
+  amp 0.004 0.021 0 0.02
+  level -3.0
+at 0.000 v416 x 0.171 1
+at 0.000 v417 x 0.192
+at 0.081 v418 x 0.109
+at 0.129 v419 x 0.063
+at 0.106 v420 x 0.087
+at 0.026 v421 x 0.067
+at 0.087 v422 x 0.097
+at 0.015 v423 x 0.04 0.71
+at 0.030 v423 x 0.04 0.37
+at 0.046 v423 x 0.04 0.52
+at 0.061 v423 x 0.04 0.62
+at 0.069 v423 x 0.04 0.91
+at 0.074 v423 x 0.04 0.45
+at 0.082 v423 x 0.04 0.67
+at 0.094 v423 x 0.04 0.59
+at 0.097 v423 x 0.04 0.58
+at 0.125 v423 x 0.04 0.75
+at 0.169 v423 x 0.04 0.35
+at 0.197 v423 x 0.04 0.52
+at 0.220 v423 x 0.04 0.41
+at 0.241 v423 x 0.04 0.36

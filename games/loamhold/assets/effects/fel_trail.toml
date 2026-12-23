@@ -1,0 +1,14 @@
+description = "a streak of fel"
+burst = 3
+rate = 0.0
+duration = 0.0
+life = [0.15, 0.35]
+speed = [0.1, 0.5]
+direction = [0.0, 1.0, 0.0]
+spread = 180.0
+radius = 0.05
+gravity = 0.0
+drag = 2.0
+size = [0.1, 0.02]
+materials = ["fx_fel_a", "fx_fel_b", "fx_fel_c"]
+spin = true

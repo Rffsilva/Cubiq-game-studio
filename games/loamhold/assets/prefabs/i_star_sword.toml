@@ -1,0 +1,42 @@
+format = 1
+model = "12b2204b7dbc99e63ba8c03c07b680f9"
+size = [
+    16,
+    16,
+    2,
+]
+solid = 42
+description = "a starstone sword with a leaf-shaped blade"
+source = "written in Clay (assets/clay/i_star_sword.clay)"
+created = "2026-12-23T11:39:28Z"
+materials = [
+    [
+    2532,
+    20,
+],
+    [
+    2528,
+    8,
+],
+    [
+    2530,
+    7,
+],
+    [
+    2531,
+    5,
+],
+    [
+    2529,
+    2,
+],
+]
+
+[fine]
+model = "04ce85be2063bbbb3028418ecd762581"
+size = [
+    61,
+    61,
+    8,
+]
+detail = 4

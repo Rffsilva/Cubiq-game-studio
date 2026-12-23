@@ -1,0 +1,38 @@
+format = 1
+model = "0a418a190bf48162f93e3cc42e7cae5b"
+size = [
+    2,
+    4,
+    2,
+]
+solid = 9
+description = "part of the model pig"
+source = "part of assets/clay/pig.clay"
+created = "2026-12-23T11:39:43Z"
+materials = [
+    [
+    2472,
+    3,
+],
+    [
+    2473,
+    3,
+],
+    [
+    2474,
+    2,
+],
+    [
+    2475,
+    1,
+],
+]
+
+[fine]
+model = "bd3da58ba5cac9c5417fc9f08fe1f1cf"
+size = [
+    8,
+    16,
+    8,
+]
+detail = 4

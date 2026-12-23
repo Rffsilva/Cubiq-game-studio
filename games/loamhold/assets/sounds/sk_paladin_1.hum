@@ -1,0 +1,23 @@
+meant holy hammer blow len=0.3-1.6
+gain -0.6
+voice v115
+  noise 1 lp=2790 hp=350
+  amp 0.004 0.171 0 0.086
+  level 0.0
+voice v116
+  osc sine fixed=60
+  osc brown lp=700 level=0.7
+  pitch from=8 time=0.05
+  amp 0.007 0.18 0 0.08
+  drive 0.25
+  level -3.0
+voice v117
+  osc sine fm=2:1.2 fmdecay=0.240
+  osc sine oct=1 level=0.18
+  amp 0.002 0.8 0 0.400
+  reverb 0.2 0.6
+  level -2.0
+at 0.000 v115 x 0.171 1
+at 0.000 v116 x 0.180
+at 0.020 v117 D5 0.80 0.8
+at 0.020 v117 A5 0.80 0.7

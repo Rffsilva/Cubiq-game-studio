@@ -1,0 +1,25 @@
+meant footstep on dirt len=0.05-0.4
+gain 12.0
+voice v7
+  osc pink
+  filter hp cut=300
+  filter lp cut=1523 res=0.15 env=-0.8 a=0.004 d=0.156
+  amp 0.006 0.167 0 0.042
+  level 0.8
+voice v8
+  noise 1 color=pink lp=1995 hp=500
+  amp 0.004 0.021 0 0.02
+  level -6.2
+voice v9
+  osc pink
+  filter hp cut=300
+  filter lp cut=1980 res=0.15 env=-0.8 a=0.004 d=0.115
+  amp 0.006 0.122 0 0.031
+  level -5.2
+at 0.000 v7 x 0.167
+at 0.039 v8 x 0.04 0.46
+at 0.039 v8 x 0.04 0.39
+at 0.080 v8 x 0.04 0.92
+at 0.110 v8 x 0.04 0.45
+at 0.150 v8 x 0.04 0.51
+at 0.082 v9 x 0.122

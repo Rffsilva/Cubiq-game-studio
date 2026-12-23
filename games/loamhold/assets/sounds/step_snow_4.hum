@@ -1,0 +1,45 @@
+meant footstep on snow len=0.05-0.4
+gain 6.2
+voice v86
+  osc pink
+  filter hp cut=300
+  filter lp cut=2189 res=0.15 env=-0.8 a=0.004 d=0.158
+  amp 0.006 0.169 0 0.042
+  level 0.0
+voice v87
+  noise 1 color=pink lp=1890 hp=700
+  amp 0.004 0.021 0 0.02
+  level -3.0
+voice v88
+  osc pink
+  filter bp cut=910 res=0.35 env=0.8 a=0.05 d=0.08
+  tremolo 37 0.7
+  amp 0.02 0.136 0 0.04
+  level 2.0
+voice v89
+  osc pink
+  filter hp cut=300
+  filter lp cut=2846 res=0.15 env=-0.8 a=0.004 d=0.115
+  amp 0.006 0.122 0 0.031
+  level -6.0
+at 0.000 v86 x 0.169
+at 0.014 v87 x 0.04 0.49
+at 0.025 v87 x 0.04 0.35
+at 0.048 v87 x 0.04 0.85
+at 0.061 v87 x 0.04 0.32
+at 0.076 v87 x 0.04 0.47
+at 0.077 v87 x 0.04 0.50
+at 0.087 v87 x 0.04 0.69
+at 0.097 v87 x 0.04 0.96
+at 0.102 v87 x 0.04 0.74
+at 0.112 v87 x 0.04 0.71
+at 0.125 v87 x 0.04 0.94
+at 0.150 v87 x 0.04 0.71
+at 0.152 v87 x 0.04 0.59
+at 0.154 v87 x 0.04 0.98
+at 0.158 v87 x 0.04 0.98
+at 0.161 v87 x 0.04 0.64
+at 0.163 v87 x 0.04 0.72
+at 0.169 v87 x 0.04 0.79
+at 0.020 v88 x 0.136
+at 0.083 v89 x 0.122

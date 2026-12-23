@@ -1,0 +1,46 @@
+format = 1
+model = "83407290abb48437c96eff7f2a66d777"
+size = [
+    14,
+    12,
+    3,
+]
+solid = 242
+description = "hide boots with a folded cuff"
+source = "written in Clay (assets/clay/i_hide_boots.clay)"
+created = "2026-12-23T11:39:30Z"
+materials = [
+    [
+    2285,
+    73,
+],
+    [
+    2282,
+    64,
+],
+    [
+    2283,
+    59,
+],
+    [
+    2287,
+    27,
+],
+    [
+    2286,
+    14,
+],
+    [
+    2284,
+    5,
+],
+]
+
+[fine]
+model = "c298089fea1e829b2fc7801430ae33f0"
+size = [
+    56,
+    48,
+    10,
+]
+detail = 4

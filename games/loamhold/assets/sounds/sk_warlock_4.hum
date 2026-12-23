@@ -1,0 +1,95 @@
+meant imp called: pop and cackle len=0.4-1.6
+gain 1.9
+voice v213
+  noise 1 lp=3100 hp=500
+  amp 0.004 0.152 0 0.076
+  level 0.0
+voice v214
+  osc pink
+  osc brown level=0.7
+  filter lp cut=1100 res=0.1 env=2 a=0.020 d=0.245
+  amp 0.020 0.330 0.15 0.122
+  tremolo 17 0.35
+  level -3.0
+voice v215
+  osc saw
+  noise 0.4 color=pink
+  filter bp cut=1885 res=0.2
+  filter hp cut=260
+  eq low=-6 mid=2 high=3
+  filter lp cut=3900
+  pitch slide=-7 vib=5/0.25
+  amp 0.01 0.077 0.6 0.060
+  drive 0.2
+  level -1.0
+voice v216
+  osc saw
+  noise 0.4 color=pink
+  filter bp cut=2700 res=0.4
+  pitch slide=-7 vib=5/0.25
+  amp 0.01 0.066 0.45 0.060
+  level -1.0
+voice v217
+  osc saw
+  noise 0.4 color=pink
+  filter bp cut=1885 res=0.2
+  filter hp cut=260
+  eq low=-6 mid=2 high=3
+  filter lp cut=3900
+  pitch slide=-7 vib=5/0.25
+  amp 0.01 0.077 0.6 0.060
+  drive 0.2
+  level -1.0
+voice v218
+  osc saw
+  noise 0.4 color=pink
+  filter bp cut=2700 res=0.4
+  pitch slide=-7 vib=5/0.25
+  amp 0.01 0.066 0.45 0.060
+  level -1.0
+voice v219
+  osc saw
+  noise 0.4 color=pink
+  filter bp cut=1885 res=0.2
+  filter hp cut=260
+  eq low=-6 mid=2 high=3
+  filter lp cut=3900
+  pitch slide=-7 vib=5/0.25
+  amp 0.01 0.077 0.6 0.060
+  drive 0.2
+  level -1.0
+voice v220
+  osc saw
+  noise 0.4 color=pink
+  filter bp cut=2700 res=0.4
+  pitch slide=-7 vib=5/0.25
+  amp 0.01 0.066 0.45 0.060
+  level -1.0
+voice v221
+  osc saw
+  noise 0.4 color=pink
+  filter bp cut=1885 res=0.2
+  filter hp cut=260
+  eq low=-6 mid=2 high=3
+  filter lp cut=3900
+  pitch slide=-7 vib=5/0.25
+  amp 0.01 0.077 0.6 0.060
+  drive 0.2
+  level -1.0
+voice v222
+  osc saw
+  noise 0.4 color=pink
+  filter bp cut=2700 res=0.4
+  pitch slide=-7 vib=5/0.25
+  amp 0.01 0.066 0.45 0.060
+  level -1.0
+at 0.000 v213 x 0.152 1
+at 0.000 v214 x 0.350
+at 0.220 v215 B4 0.110
+at 0.220 v216 B4 0.110
+at 0.350 v217 A4 0.110
+at 0.350 v218 A4 0.110
+at 0.480 v219 G#4 0.110
+at 0.480 v220 G#4 0.110
+at 0.610 v221 F#4 0.110
+at 0.610 v222 F#4 0.110

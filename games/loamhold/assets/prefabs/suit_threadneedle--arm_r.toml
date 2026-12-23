@@ -1,0 +1,42 @@
+format = 1
+model = "a6765431b7cb546065be4928f76d2453"
+size = [
+    3,
+    6,
+    3,
+]
+solid = 30
+description = "part of the model suit_threadneedle"
+source = "part of assets/clay/suit_threadneedle.clay"
+created = "2026-12-22T20:39:44Z"
+materials = [
+    [
+    1391,
+    12,
+],
+    [
+    1387,
+    7,
+],
+    [
+    1388,
+    5,
+],
+    [
+    1392,
+    4,
+],
+    [
+    1393,
+    2,
+],
+]
+
+[fine]
+model = "6c049ccabdf6d5d567288c92f44c6c6f"
+size = [
+    12,
+    23,
+    10,
+]
+detail = 4

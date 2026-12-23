@@ -1,0 +1,44 @@
+model sheep "a hill ram with curled horns and a grey fleece"
+style painted round=0
+color hide #d9d2c0 rough=0.95
+color belly #c4bba6 rough=0.95
+color leg #5a4a3e rough=0.9
+color hoof #2a2320
+color pupil #15100e
+color face #5a4a3e
+color nose #8f7a66
+color eyes #e8b23a
+color horn #b39a6b
+color curl #ece6d6 rough=1
+part hips at=-0.475,0.500,0
+  ball at=0.095,0.040,0 size=0.589,0.520,0.490 color=hide
+  ball at=0.02,0.1,0 size=0.09 copies=60 over=0.5,0.44,0.42 round shell vary=0.3 color=curl
+part spine on hips at=0.304,0,0
+  ball at=0.057,0.040,0 size=0.627,0.530,0.518 color=hide
+  ball at=0.057,-0.070,0 size=0.532,0.360,0.413 color=belly
+part chest on spine at=0.323,0,0
+  ball at=0.057,0.060,0 size=0.551,0.560,0.499 color=hide
+  ball at=0.02,0.12,0 size=0.09 copies=60 over=0.5,0.46,0.44 round shell vary=0.3 color=curl
+  ball at=0.2,-0.12,0 size=0.24,0.3,0.26 color=curl
+part neck on chest at=0.247,0.150,0
+  tube -0.096,-0.080,0 0.120,0.100,0 r=0.182,0.130 color=hide
+part head on neck at=0.120,0.100,0
+  ball at=0.12,-0.02,0 size=0.32,0.24,0.2 color=face
+  ball at=0.26,-0.07,0 size=0.12,0.13,0.14 color=nose
+  ball at=0.19,0.04,0.085 size=0.045 pair color=eyes
+  ball at=0,0.09,0 size=0.24,0.2,0.24 color=hide
+  tube 0.02,0.1,0.08 -0.1,0.16,0.16 -0.16,0.0,0.21 -0.04,-0.1,0.24 0.08,-0.04,0.26 r=0.055,0.05,0.045,0.032,0.012 pair color=horn
+part tail on hips at=-0.152,0.175,0
+  ball at=-0.02,-0.05,0 size=0.12,0.18,0.13 color=curl
+part arm on chest at=0.095,0,0.144 pair
+  tube 0,0.060,0 0,-0.220,0 r=0.085,0.055 color=hide
+part elbow on arm at=0,-0.210,0
+  tube 0,0.01,0 0,-0.200,0 r=0.055,0.042 color=leg
+part hand on elbow at=0,-0.190,0
+  cyl 0,-0.010,0 0.01,-0.098,0 r=0.045,0.062 color=hoof
+part leg on hips at=0,0,0.144 pair
+  tube 0.02,0.060,0 0,-0.220,0 r=0.105,0.055 color=hide
+part knee on leg at=0,-0.210,0
+  tube 0,0.01,0 0,-0.200,0 r=0.055,0.042 color=leg
+part foot on knee at=0,-0.190,0
+  cyl 0,-0.010,0 0.01,-0.098,0 r=0.045,0.062 color=hoof

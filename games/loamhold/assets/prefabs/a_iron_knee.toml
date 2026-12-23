@@ -1,0 +1,38 @@
+format = 1
+model = "7739edf58588f5cf8ee287cac38783dc"
+size = [
+    4,
+    4,
+    3,
+]
+solid = 32
+description = "iron knee"
+source = "written in Clay (assets/clay/a_iron_knee.clay)"
+created = "2026-12-22T20:40:29Z"
+materials = [
+    [
+    1721,
+    19,
+],
+    [
+    1716,
+    6,
+],
+    [
+    1718,
+    4,
+],
+    [
+    1715,
+    3,
+],
+]
+
+[fine]
+model = "3b31cb0e25302cc144eaf16c61b37f08"
+size = [
+    16,
+    16,
+    12,
+]
+detail = 4

@@ -1,0 +1,7 @@
+model i_ingot "a stamped bar of iron"
+style painted round=0
+color a #cbd3dc metal=0.5 rough=0.35
+color b #7f8a99
+box base at=0,0,0 size=0.34,0.22,0.8 top=0.75 color=a
+box base at=0,0,0 size=0.38,0.05,0.84 color=b
+cyl at=0,0.22,0 r=0.08 height=0.03 color=b

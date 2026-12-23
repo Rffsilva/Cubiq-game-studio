@@ -1,0 +1,46 @@
+format = 1
+model = "b9a388eb8ed43df030a94276c5e2198c"
+size = [
+    18,
+    16,
+    2,
+]
+solid = 70
+description = "a wooden pick with one long beak and an adze"
+source = "written in Clay (assets/clay/i_wood_pick.clay)"
+created = "2026-12-23T11:39:25Z"
+materials = [
+    [
+    2142,
+    29,
+],
+    [
+    2140,
+    17,
+],
+    [
+    2139,
+    10,
+],
+    [
+    2144,
+    8,
+],
+    [
+    2141,
+    3,
+],
+    [
+    2143,
+    3,
+],
+]
+
+[fine]
+model = "73a61eb6c9777079632080f25c3a4202"
+size = [
+    71,
+    64,
+    8,
+]
+detail = 4

@@ -1,0 +1,33 @@
+meant level up chime len=0.6-3
+gain -4.7
+voice v26
+  osc sine fm=2:1.2 fmdecay=0.330
+  osc sine oct=1 level=0.18
+  amp 0.002 1.1 0 0.550
+  reverb 0.25 0.6
+  level 0.0
+voice v27
+  osc tri
+  osc sine oct=1 level=0.35
+  filter lp cut=2600 env=1 a=0.12 d=0.9
+  amp 0.12 0.540 0.5 0.540
+  reverb 0.3 0.7
+  level -6.0
+voice v28
+  noise 1 lp=3150 hp=1300
+  amp 0.004 0.026999999999999996 0 0.02
+  level -18.0
+at 0.000 v26 C5 1.10 0.7
+at 0.110 v26 E5 1.10 0.75
+at 0.220 v26 G5 1.10 0.8
+at 0.360 v26 C6 1.10 1
+at 0.360 v27 C4 0.90 0.6
+at 0.360 v27 G4 0.90 0.5
+at 0.396 v28 x 0.04 0.58
+at 0.453 v28 x 0.04 0.37
+at 0.476 v28 x 0.04 0.95
+at 0.487 v28 x 0.04 0.37
+at 0.574 v28 x 0.04 0.41
+at 0.650 v28 x 0.04 0.49
+at 0.773 v28 x 0.04 0.46
+at 0.856 v28 x 0.04 0.86

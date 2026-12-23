@@ -1,0 +1,41 @@
+meant block set down len=0.05-0.5
+gain 11.6
+voice v468
+  noise 1 color=pink lp=1736 hp=500
+  amp 0.004 0.171 0 0.086
+  level -1.0
+voice v469
+  osc pink
+  filter hp cut=300
+  filter lp cut=1337 res=0.15 env=-0.8 a=0.004 d=0.225
+  amp 0.006 0.240 0 0.060
+  level 1.0
+voice v470
+  osc tri fixed=300
+  osc sine fixed=813 level=0.45
+  osc pink level=0.5 lp=2600
+  pitch from=3 time=0.02
+  amp 0.002 0.1 0 0.03
+  level -4.0
+voice v471
+  osc sine fixed=85.13212444350114
+  osc brown lp=700 level=0.7
+  pitch from=8 time=0.05
+  amp 0.007 0.09 0 0.08
+  drive 0.25
+  level -20.0
+voice v472
+  noise 1 color=pink lp=1575 hp=700
+  amp 0.004 0.021 0 0.02
+  level -7.0
+at 0.000 v468 x 0.171 1
+at 0.000 v469 x 0.240
+at 0.000 v470 x 0.100
+at 0.000 v471 x 0.090
+at 0.039 v472 x 0.04 0.79
+at 0.040 v472 x 0.04 0.62
+at 0.046 v472 x 0.04 0.58
+at 0.057 v472 x 0.04 0.36
+at 0.085 v472 x 0.04 0.63
+at 0.144 v472 x 0.04 0.82
+at 0.155 v472 x 0.04 0.80

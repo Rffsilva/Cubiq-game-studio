@@ -1,0 +1,35 @@
+meant footstep on grass len=0.05-0.4
+gain 10.0
+voice v36
+  osc pink
+  filter hp cut=300
+  filter lp cut=1400 res=0.15 env=-0.8 a=0.004 d=0.170
+  amp 0.006 0.181 0 0.045
+  level 0.0
+voice v37
+  noise 1 color=pink lp=2205 hp=1300
+  amp 0.004 0.021 0 0.02
+  level -7.0
+voice v38
+  osc pink
+  filter bp cut=1523.7420624479319 res=0.1 env=0.6 a=0.054 d=0.099
+  amp 0.054 0.099 0 0.08
+  level -6.0
+voice v39
+  osc pink
+  filter hp cut=300
+  filter lp cut=1821 res=0.15 env=-0.8 a=0.004 d=0.115
+  amp 0.006 0.122 0 0.031
+  level -6.0
+at 0.000 v36 x 0.181
+at 0.031 v37 x 0.04 0.78
+at 0.040 v37 x 0.04 0.44
+at 0.041 v37 x 0.04 0.56
+at 0.049 v37 x 0.04 0.70
+at 0.056 v37 x 0.04 0.68
+at 0.073 v37 x 0.04 0.46
+at 0.082 v37 x 0.04 0.63
+at 0.127 v37 x 0.04 0.31
+at 0.147 v37 x 0.04 0.54
+at 0.000 v38 x 0.153
+at 0.083 v39 x 0.122

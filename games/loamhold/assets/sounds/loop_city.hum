@@ -1,0 +1,30 @@
+meant a dead city: hollow wind in empty streets, a shutter creaking far off
+gain 7
+reverb 0.3
+loop
+length 18
+voice w
+  noise 1 color=pink
+  filter bp cut=360 res=0.45 env=0.8 a=2.6 d=3.4
+  tremolo 0.3 0.4
+  amp 2.6 3.4 0.3 1.6
+voice h
+  noise 1 color=pink
+  filter bp cut=820 res=0.55 env=0.6 a=3 d=3
+  amp 3 3 0.2 1.2
+  level -8
+voice c
+  osc tri
+  noise 0.4 color=pink
+  filter bp cut=900 res=0.5
+  pitch slide=3 vib=9/0.6
+  amp 0.05 0.4 0.3 0.25
+  tremolo 21 0.7
+  level -20
+at 0 w x 7
+at 6 w x 7
+at 12 w x 6
+at 3 h x 6
+at 11 h x 6
+at 4.4 c A4 0.6
+at 13.1 c G4 0.7

@@ -1,0 +1,7 @@
+model i_stick "a forked twig"
+style painted round=0
+color shaft #7b4f2e
+color leaf #6f9a3e
+tube 0.141,0.141,0 0.395,0.452,0 0.657,0.614,0 0.848,0.876,0 r=0.045,0.03 color=shaft
+tube 0.494,0.523,0 0.537,0.706,0 0.523,0.834,0 r=0.03,0.015 color=shaft
+plate 0.523,0.805 0.586,0.883 0.558,1.025 0.494,0.919 plane=side thick=0.04 at=0,0,0 color=leaf

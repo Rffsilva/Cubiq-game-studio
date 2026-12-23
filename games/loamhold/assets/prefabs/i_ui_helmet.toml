@@ -1,0 +1,46 @@
+format = 1
+model = "b12c930af98398aa774f724e001ba975"
+size = [
+    12,
+    14,
+    3,
+]
+solid = 278
+description = "a ui helmet with a crest and cheek guards"
+source = "written in Clay (assets/clay/i_ui_helmet.clay)"
+created = "2026-12-23T11:39:34Z"
+materials = [
+    [
+    2339,
+    122,
+],
+    [
+    2338,
+    66,
+],
+    [
+    2336,
+    45,
+],
+    [
+    2337,
+    36,
+],
+    [
+    2341,
+    6,
+],
+    [
+    2340,
+    3,
+],
+]
+
+[fine]
+model = "84694ed05831bf9d1faa499a19ecdb94"
+size = [
+    48,
+    55,
+    12,
+]
+detail = 4

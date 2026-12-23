@@ -1,0 +1,11 @@
+model wp_quiet_twins "a slim dark dagger"
+style painted round=0
+color steel #e6e4f0 rough=0.3 metal=0.6
+color dark #4a2a5c
+color gold #e0a83a
+color venom #9cff6a glow=0.7
+cyl 0,-0.1,0 0,0.07,0 r=0.022 color=dark
+ball at=0,-0.12,0 size=0.06 color=gold
+hull 0.1,0.1,0 -0.1,0.1,0 0,0.06,0.025 0,0.06,-0.025 0,0.11,0.02 0,0.11,-0.02 color=gold
+hull 0.045,0.1,0 -0.045,0.1,0 0,0.1,0.016 0,0.1,-0.016 0.055,0.3,0 -0.03,0.34,0 0.02,0.52,0 0,0.3,0.014 0,0.3,-0.014 color=steel
+box at=0,0.24,0 size=0.012,0.22,0.036 color=venom

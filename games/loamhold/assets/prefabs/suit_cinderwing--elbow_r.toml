@@ -1,0 +1,38 @@
+format = 1
+model = "e2807c2537b2efbe50f3c619c71f0099"
+size = [
+    3,
+    5,
+    3,
+]
+solid = 17
+description = "part of the model suit_cinderwing"
+source = "part of assets/clay/suit_cinderwing.clay"
+created = "2026-12-22T20:39:43Z"
+materials = [
+    [
+    1372,
+    6,
+],
+    [
+    1375,
+    6,
+],
+    [
+    1373,
+    4,
+],
+    [
+    1374,
+    1,
+],
+]
+
+[fine]
+model = "f4d34b7e94d64907b6c03e6349234d68"
+size = [
+    10,
+    17,
+    10,
+]
+detail = 4

@@ -1,0 +1,42 @@
+format = 1
+model = "9a8fc6874d140e81dd4c4e6067557ec6"
+size = [
+    14,
+    20,
+    2,
+]
+solid = 100
+description = "a bearded stone axe"
+source = "written in Clay (assets/clay/i_stone_axe.clay)"
+created = "2026-12-23T11:39:26Z"
+materials = [
+    [
+    2172,
+    53,
+],
+    [
+    2169,
+    30,
+],
+    [
+    2173,
+    9,
+],
+    [
+    2174,
+    7,
+],
+    [
+    2170,
+    1,
+],
+]
+
+[fine]
+model = "1a0fb81848bc476cb3da55a6e22415e6"
+size = [
+    56,
+    77,
+    8,
+]
+detail = 4

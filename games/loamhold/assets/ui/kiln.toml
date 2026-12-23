@@ -1,0 +1,713 @@
+description = "kiln and inventory"
+
+[[elements]]
+id = "shade"
+kind = "panel"
+anchor = "center"
+offset = [0.0, 0.0]
+size = [4000.0, 1080.0]
+font = 32.0
+color = "#FFFFFF"
+background = "#00000088"
+max = "100"
+
+[[elements]]
+id = "edge"
+kind = "panel"
+anchor = "center"
+offset = [0.0, 0.0]
+size = [650.0, 630.0]
+font = 32.0
+color = "#FFFFFF"
+background = "#1A110BF0"
+max = "100"
+
+[[elements]]
+id = "panel"
+kind = "panel"
+anchor = "center"
+offset = [0.0, 0.0]
+size = [640.0, 620.0]
+font = 32.0
+color = "#FFFFFF"
+background = "#33241AFA"
+max = "100"
+
+[[elements]]
+id = "title"
+kind = "text"
+anchor = "center"
+offset = [0.0, -284.0]
+size = [400.0, 32.0]
+text = "Kiln"
+font = 26.0
+color = "#F0DDB8"
+max = "100"
+
+[[elements]]
+id = "kin"
+kind = "slot"
+anchor = "center"
+offset = [-110.0, -196.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "kin"
+max = "100"
+click = true
+
+[[elements]]
+id = "kfuel"
+kind = "slot"
+anchor = "center"
+offset = [-110.0, -84.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "kfuel"
+max = "100"
+click = true
+
+[[elements]]
+id = "flame"
+kind = "bar"
+anchor = "center"
+offset = [-110.0, -140.0]
+size = [62.0, 14.0]
+font = 32.0
+color = "#FF8A2A"
+background = "#24180FFF"
+value = "kburn"
+max = "100"
+
+[[elements]]
+id = "done"
+kind = "bar"
+anchor = "center"
+offset = [10.0, -140.0]
+size = [120.0, 22.0]
+font = 32.0
+color = "#FFFFFF"
+background = "#24180FFF"
+value = "kdone"
+max = "100"
+
+[[elements]]
+id = "kout"
+kind = "slot"
+anchor = "center"
+offset = [130.0, -140.0]
+size = [84.0, 84.0]
+font = 24.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "kout"
+max = "100"
+click = true
+
+[[elements]]
+id = "k1"
+kind = "text"
+anchor = "center"
+offset = [-230.0, -196.0]
+size = [160.0, 32.0]
+text = "To smelt"
+font = 20.0
+color = "#F0DDB8"
+max = "100"
+
+[[elements]]
+id = "k2"
+kind = "text"
+anchor = "center"
+offset = [-230.0, -84.0]
+size = [160.0, 32.0]
+text = "Fuel"
+font = 20.0
+color = "#F0DDB8"
+max = "100"
+
+[[elements]]
+id = "k3"
+kind = "text"
+anchor = "center"
+offset = [0.0, -30.0]
+size = [600.0, 32.0]
+text = "Coal, logs and planks burn. Iron, sand, stone, logs and meat go in."
+font = 17.0
+color = "#F0DDB8"
+max = "100"
+
+[[elements]]
+id = "s10"
+kind = "slot"
+anchor = "center"
+offset = [-264.0, 36.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s10"
+max = "100"
+click = true
+
+[[elements]]
+id = "s11"
+kind = "slot"
+anchor = "center"
+offset = [-198.0, 36.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s11"
+max = "100"
+click = true
+
+[[elements]]
+id = "s12"
+kind = "slot"
+anchor = "center"
+offset = [-132.0, 36.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s12"
+max = "100"
+click = true
+
+[[elements]]
+id = "s13"
+kind = "slot"
+anchor = "center"
+offset = [-66.0, 36.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s13"
+max = "100"
+click = true
+
+[[elements]]
+id = "s14"
+kind = "slot"
+anchor = "center"
+offset = [0.0, 36.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s14"
+max = "100"
+click = true
+
+[[elements]]
+id = "s15"
+kind = "slot"
+anchor = "center"
+offset = [66.0, 36.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s15"
+max = "100"
+click = true
+
+[[elements]]
+id = "s16"
+kind = "slot"
+anchor = "center"
+offset = [132.0, 36.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s16"
+max = "100"
+click = true
+
+[[elements]]
+id = "s17"
+kind = "slot"
+anchor = "center"
+offset = [198.0, 36.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s17"
+max = "100"
+click = true
+
+[[elements]]
+id = "s18"
+kind = "slot"
+anchor = "center"
+offset = [264.0, 36.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s18"
+max = "100"
+click = true
+
+[[elements]]
+id = "s19"
+kind = "slot"
+anchor = "center"
+offset = [-264.0, 102.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s19"
+max = "100"
+click = true
+
+[[elements]]
+id = "s20"
+kind = "slot"
+anchor = "center"
+offset = [-198.0, 102.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s20"
+max = "100"
+click = true
+
+[[elements]]
+id = "s21"
+kind = "slot"
+anchor = "center"
+offset = [-132.0, 102.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s21"
+max = "100"
+click = true
+
+[[elements]]
+id = "s22"
+kind = "slot"
+anchor = "center"
+offset = [-66.0, 102.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s22"
+max = "100"
+click = true
+
+[[elements]]
+id = "s23"
+kind = "slot"
+anchor = "center"
+offset = [0.0, 102.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s23"
+max = "100"
+click = true
+
+[[elements]]
+id = "s24"
+kind = "slot"
+anchor = "center"
+offset = [66.0, 102.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s24"
+max = "100"
+click = true
+
+[[elements]]
+id = "s25"
+kind = "slot"
+anchor = "center"
+offset = [132.0, 102.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s25"
+max = "100"
+click = true
+
+[[elements]]
+id = "s26"
+kind = "slot"
+anchor = "center"
+offset = [198.0, 102.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s26"
+max = "100"
+click = true
+
+[[elements]]
+id = "s27"
+kind = "slot"
+anchor = "center"
+offset = [264.0, 102.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s27"
+max = "100"
+click = true
+
+[[elements]]
+id = "s28"
+kind = "slot"
+anchor = "center"
+offset = [-264.0, 168.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s28"
+max = "100"
+click = true
+
+[[elements]]
+id = "s29"
+kind = "slot"
+anchor = "center"
+offset = [-198.0, 168.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s29"
+max = "100"
+click = true
+
+[[elements]]
+id = "s30"
+kind = "slot"
+anchor = "center"
+offset = [-132.0, 168.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s30"
+max = "100"
+click = true
+
+[[elements]]
+id = "s31"
+kind = "slot"
+anchor = "center"
+offset = [-66.0, 168.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s31"
+max = "100"
+click = true
+
+[[elements]]
+id = "s32"
+kind = "slot"
+anchor = "center"
+offset = [0.0, 168.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s32"
+max = "100"
+click = true
+
+[[elements]]
+id = "s33"
+kind = "slot"
+anchor = "center"
+offset = [66.0, 168.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s33"
+max = "100"
+click = true
+
+[[elements]]
+id = "s34"
+kind = "slot"
+anchor = "center"
+offset = [132.0, 168.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s34"
+max = "100"
+click = true
+
+[[elements]]
+id = "s35"
+kind = "slot"
+anchor = "center"
+offset = [198.0, 168.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s35"
+max = "100"
+click = true
+
+[[elements]]
+id = "s36"
+kind = "slot"
+anchor = "center"
+offset = [264.0, 168.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s36"
+max = "100"
+click = true
+
+[[elements]]
+id = "s1"
+kind = "slot"
+anchor = "center"
+offset = [-264.0, 248.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s1"
+max = "100"
+click = true
+
+[[elements]]
+id = "s2"
+kind = "slot"
+anchor = "center"
+offset = [-198.0, 248.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s2"
+max = "100"
+click = true
+
+[[elements]]
+id = "s3"
+kind = "slot"
+anchor = "center"
+offset = [-132.0, 248.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s3"
+max = "100"
+click = true
+
+[[elements]]
+id = "s4"
+kind = "slot"
+anchor = "center"
+offset = [-66.0, 248.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s4"
+max = "100"
+click = true
+
+[[elements]]
+id = "s5"
+kind = "slot"
+anchor = "center"
+offset = [0.0, 248.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s5"
+max = "100"
+click = true
+
+[[elements]]
+id = "s6"
+kind = "slot"
+anchor = "center"
+offset = [66.0, 248.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s6"
+max = "100"
+click = true
+
+[[elements]]
+id = "s7"
+kind = "slot"
+anchor = "center"
+offset = [132.0, 248.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s7"
+max = "100"
+click = true
+
+[[elements]]
+id = "s8"
+kind = "slot"
+anchor = "center"
+offset = [198.0, 248.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s8"
+max = "100"
+click = true
+
+[[elements]]
+id = "s9"
+kind = "slot"
+anchor = "center"
+offset = [264.0, 248.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s9"
+max = "100"
+click = true
+
+[[elements]]
+id = "close"
+kind = "button"
+anchor = "center"
+offset = [294.0, -284.0]
+size = [44.0, 40.0]
+text = "X"
+font = 24.0
+color = "#FFFFFF"
+background = "#A34A3CFF"
+max = "100"
+
+[[elements]]
+id = "cur"
+kind = "slot"
+anchor = "center"
+offset = [0.0, 0.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+value = "cur"
+max = "100"
+follow = true
+
+[preview]
+kburn = 60
+kdone = 40
+pow_c = "#3D7DF0"
+
+[preview.kfuel]
+icon = "i_coal"
+count = 3
+
+[preview.kin]
+icon = "i_raw_iron"
+count = 5
+
+[preview.kout]
+icon = "i_ingot"
+count = 2
+
+[preview.s1]
+icon = "i_iron_pick"
+left = 0.6
+on = true
+
+[preview.s10]
+icon = "i_log"
+count = 12
+
+[preview.s11]
+icon = "i_coal"
+count = 30
+
+[preview.s12]
+icon = "i_raw_iron"
+count = 7
+
+[preview.s13]
+icon = "i_glass"
+count = 20
+
+[preview.s14]
+icon = "i_wool"
+count = 4
+
+[preview.s15]
+icon = "i_stairs"
+count = 16
+
+[preview.s16]
+icon = "i_chest"
+count = 1
+
+[preview.s2]
+icon = "i_stone_axe"
+left = 0.3
+
+[preview.s3]
+icon = "i_iron_sword"
+
+[preview.s4]
+icon = "i_dirt"
+count = 64
+
+[preview.s5]
+icon = "i_stone"
+count = 42
+
+[preview.s6]
+icon = "i_planks"
+count = 17
+
+[preview.s7]
+icon = "i_lantern"
+count = 9
+
+[preview.s8]
+icon = "i_bread"
+count = 5
+
+[preview.s9]
+icon = "i_bow"

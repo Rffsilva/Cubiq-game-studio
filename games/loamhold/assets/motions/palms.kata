@@ -1,0 +1,13 @@
+body human height=1.75
+meant punch
+lag 0.02
+in_place
+at 0 : spine bend=8 twist=12; chest twist=12; neck twist=-20; hand_r at=0.2,1.25,0.22; hand_l at=0.34,1.25,-0.14; hips turn=8; foot_r at=0.12,0,0.13; foot_l at=-0.16,0,-0.13
+at 0.1 same linear: spine bend=10 twist=-14; chest twist=-12; neck twist=22; hand_r at=0.68,1.28,0.06; hand_l at=0.18,1.25,-0.2; hips turn=-4 fwd=0.06; foot_r at=0.30,0,0.13; foot_l at=-0.26,0,-0.13
+at 0.24000000000000002 same linear: spine bend=10 twist=14; chest twist=12; neck twist=-22; hand_l at=0.68,1.28,-0.06; hand_r at=0.18,1.25,0.2; hips turn=6 fwd=0.06; foot_r at=0.30,0,0.13; foot_l at=-0.26,0,-0.13
+at 0.38 same linear: spine bend=10 twist=-14; chest twist=-12; neck twist=22; hand_r at=0.68,1.28,0.06; hand_l at=0.18,1.25,-0.2; hips turn=-4 fwd=0.06; foot_r at=0.30,0,0.13; foot_l at=-0.26,0,-0.13
+at 0.52 same linear: spine bend=10 twist=14; chest twist=12; neck twist=-22; hand_l at=0.68,1.28,-0.06; hand_r at=0.18,1.25,0.2; hips turn=6 fwd=0.06; foot_r at=0.30,0,0.13; foot_l at=-0.26,0,-0.13
+at 0.66 same linear: spine bend=10 twist=-14; chest twist=-12; neck twist=22; hand_r at=0.68,1.28,0.06; hand_l at=0.18,1.25,-0.2; hips turn=-4 fwd=0.06; foot_r at=0.30,0,0.13; foot_l at=-0.26,0,-0.13
+at 0.8 same stop: spine bend=5; hand_r at=0.34,1.15,0.18; hand_l at=0.38,1.15,-0.14; hips turn=4 fwd=0.02; foot_r at=0.12,0,0.13; foot_l at=-0.16,0,-0.13
+length 0.8
+event 0.1 hit

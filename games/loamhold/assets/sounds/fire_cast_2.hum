@@ -1,0 +1,49 @@
+meant fireball leaves the hand whoosh len=0.4-1.6 noise=0.6-1
+gain 2.2
+voice v577
+  osc pink
+  osc brown level=0.7
+  filter lp cut=914.7138862423092 res=0.1 env=2 a=0.190 d=0.665
+  amp 0.190 0.760 0.15 0.332
+  tremolo 17 0.35
+  level 2.0
+voice v578
+  osc pink
+  filter bp cut=720.2100890792942 res=0.15 env=1.4 a=0.150 d=0.450
+  amp 0.150 0.450 0 0.08
+  level 1.0
+voice v579
+  noise 1 color=pink lp=1612 hp=200
+  amp 0.004 0.19 0 0.095
+  level 0.0
+voice v580
+  osc sine fixed=58
+  osc brown lp=700 level=0.7
+  pitch from=8 time=0.05
+  amp 0.007 0.25 0 0.08
+  drive 0.25
+  level -3.0
+voice v581
+  noise 1 color=pink lp=2205 hp=900
+  amp 0.004 0.026999999999999996 0 0.02
+  level -10.0
+at 0.000 v577 x 0.950
+at 0.000 v578 x 0.600
+at 0.000 v579 x 0.190 1
+at 0.000 v580 x 0.250
+at 0.295 v581 x 0.04 0.86
+at 0.296 v581 x 0.04 0.70
+at 0.316 v581 x 0.04 0.73
+at 0.321 v581 x 0.04 0.64
+at 0.380 v581 x 0.04 0.89
+at 0.400 v581 x 0.04 0.89
+at 0.403 v581 x 0.04 0.60
+at 0.534 v581 x 0.04 0.37
+at 0.680 v581 x 0.04 0.37
+at 0.697 v581 x 0.04 0.73
+at 0.733 v581 x 0.04 0.40
+at 0.756 v581 x 0.04 0.40
+at 0.894 v581 x 0.04 0.40
+at 0.894 v581 x 0.04 0.50
+at 0.903 v581 x 0.04 0.58
+at 0.942 v581 x 0.04 0.45

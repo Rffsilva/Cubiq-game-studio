@@ -1,0 +1,14 @@
+description = "a burst of earth"
+burst = 30
+rate = 0.0
+duration = 0.0
+life = [0.3, 0.75]
+speed = [1.8, 5.0]
+direction = [0.0, 1.0, 0.0]
+spread = 180.0
+radius = 0.15
+gravity = -5.0
+drag = 3.0
+size = [0.13, 0.01]
+materials = ["fx_earth_light", "fx_earth"]
+spin = true

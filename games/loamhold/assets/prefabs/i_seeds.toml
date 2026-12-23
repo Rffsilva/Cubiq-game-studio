@@ -1,0 +1,42 @@
+format = 1
+model = "5e28d18c9a8552f6c36b57938b383adb"
+size = [
+    10,
+    5,
+    9,
+]
+solid = 58
+description = "a handful of striped seeds"
+source = "written in Clay (assets/clay/i_seeds.clay)"
+created = "2026-12-23T11:39:38Z"
+materials = [
+    [
+    2404,
+    23,
+],
+    [
+    2407,
+    11,
+],
+    [
+    2405,
+    9,
+],
+    [
+    2408,
+    9,
+],
+    [
+    2406,
+    6,
+],
+]
+
+[fine]
+model = "25f86914de486d53c50b84802f7f8cea"
+size = [
+    38,
+    17,
+    35,
+]
+detail = 4

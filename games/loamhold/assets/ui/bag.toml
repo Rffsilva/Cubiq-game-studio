@@ -1,0 +1,2042 @@
+description = "inventory, armour, 2x2 crafting"
+
+[[elements]]
+id = "shade"
+kind = "panel"
+anchor = "center"
+offset = [0.0, 0.0]
+size = [4000.0, 1080.0]
+font = 32.0
+color = "#FFFFFF"
+background = "#00000088"
+max = "100"
+
+[[elements]]
+id = "edge"
+kind = "panel"
+anchor = "center"
+offset = [0.0, 0.0]
+size = [1040.0, 590.0]
+font = 32.0
+color = "#FFFFFF"
+background = "#1A110BF0"
+max = "100"
+
+[[elements]]
+id = "panel"
+kind = "panel"
+anchor = "center"
+offset = [0.0, 0.0]
+size = [1030.0, 580.0]
+font = 32.0
+color = "#FFFFFF"
+background = "#33241AFA"
+max = "100"
+
+[[elements]]
+id = "t_book"
+kind = "text"
+anchor = "center"
+offset = [-330.0, -262.0]
+size = [330.0, 32.0]
+text = "Recipes: click to make"
+font = 22.0
+color = "#F0DDB8"
+max = "100"
+
+[[elements]]
+id = "b1"
+kind = "slot"
+anchor = "center"
+offset = [-476.0, -218.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b1"
+max = "100"
+show_if = "b1"
+click = true
+
+[[elements]]
+id = "b2"
+kind = "slot"
+anchor = "center"
+offset = [-420.0, -218.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b2"
+max = "100"
+show_if = "b2"
+click = true
+
+[[elements]]
+id = "b3"
+kind = "slot"
+anchor = "center"
+offset = [-364.0, -218.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b3"
+max = "100"
+show_if = "b3"
+click = true
+
+[[elements]]
+id = "b4"
+kind = "slot"
+anchor = "center"
+offset = [-308.0, -218.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b4"
+max = "100"
+show_if = "b4"
+click = true
+
+[[elements]]
+id = "b5"
+kind = "slot"
+anchor = "center"
+offset = [-252.0, -218.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b5"
+max = "100"
+show_if = "b5"
+click = true
+
+[[elements]]
+id = "b6"
+kind = "slot"
+anchor = "center"
+offset = [-196.0, -218.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b6"
+max = "100"
+show_if = "b6"
+click = true
+
+[[elements]]
+id = "b7"
+kind = "slot"
+anchor = "center"
+offset = [-476.0, -162.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b7"
+max = "100"
+show_if = "b7"
+click = true
+
+[[elements]]
+id = "b8"
+kind = "slot"
+anchor = "center"
+offset = [-420.0, -162.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b8"
+max = "100"
+show_if = "b8"
+click = true
+
+[[elements]]
+id = "b9"
+kind = "slot"
+anchor = "center"
+offset = [-364.0, -162.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b9"
+max = "100"
+show_if = "b9"
+click = true
+
+[[elements]]
+id = "b10"
+kind = "slot"
+anchor = "center"
+offset = [-308.0, -162.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b10"
+max = "100"
+show_if = "b10"
+click = true
+
+[[elements]]
+id = "b11"
+kind = "slot"
+anchor = "center"
+offset = [-252.0, -162.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b11"
+max = "100"
+show_if = "b11"
+click = true
+
+[[elements]]
+id = "b12"
+kind = "slot"
+anchor = "center"
+offset = [-196.0, -162.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b12"
+max = "100"
+show_if = "b12"
+click = true
+
+[[elements]]
+id = "b13"
+kind = "slot"
+anchor = "center"
+offset = [-476.0, -106.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b13"
+max = "100"
+show_if = "b13"
+click = true
+
+[[elements]]
+id = "b14"
+kind = "slot"
+anchor = "center"
+offset = [-420.0, -106.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b14"
+max = "100"
+show_if = "b14"
+click = true
+
+[[elements]]
+id = "b15"
+kind = "slot"
+anchor = "center"
+offset = [-364.0, -106.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b15"
+max = "100"
+show_if = "b15"
+click = true
+
+[[elements]]
+id = "b16"
+kind = "slot"
+anchor = "center"
+offset = [-308.0, -106.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b16"
+max = "100"
+show_if = "b16"
+click = true
+
+[[elements]]
+id = "b17"
+kind = "slot"
+anchor = "center"
+offset = [-252.0, -106.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b17"
+max = "100"
+show_if = "b17"
+click = true
+
+[[elements]]
+id = "b18"
+kind = "slot"
+anchor = "center"
+offset = [-196.0, -106.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b18"
+max = "100"
+show_if = "b18"
+click = true
+
+[[elements]]
+id = "b19"
+kind = "slot"
+anchor = "center"
+offset = [-476.0, -50.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b19"
+max = "100"
+show_if = "b19"
+click = true
+
+[[elements]]
+id = "b20"
+kind = "slot"
+anchor = "center"
+offset = [-420.0, -50.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b20"
+max = "100"
+show_if = "b20"
+click = true
+
+[[elements]]
+id = "b21"
+kind = "slot"
+anchor = "center"
+offset = [-364.0, -50.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b21"
+max = "100"
+show_if = "b21"
+click = true
+
+[[elements]]
+id = "b22"
+kind = "slot"
+anchor = "center"
+offset = [-308.0, -50.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b22"
+max = "100"
+show_if = "b22"
+click = true
+
+[[elements]]
+id = "b23"
+kind = "slot"
+anchor = "center"
+offset = [-252.0, -50.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b23"
+max = "100"
+show_if = "b23"
+click = true
+
+[[elements]]
+id = "b24"
+kind = "slot"
+anchor = "center"
+offset = [-196.0, -50.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b24"
+max = "100"
+show_if = "b24"
+click = true
+
+[[elements]]
+id = "b25"
+kind = "slot"
+anchor = "center"
+offset = [-476.0, 6.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b25"
+max = "100"
+show_if = "b25"
+click = true
+
+[[elements]]
+id = "b26"
+kind = "slot"
+anchor = "center"
+offset = [-420.0, 6.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b26"
+max = "100"
+show_if = "b26"
+click = true
+
+[[elements]]
+id = "b27"
+kind = "slot"
+anchor = "center"
+offset = [-364.0, 6.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b27"
+max = "100"
+show_if = "b27"
+click = true
+
+[[elements]]
+id = "b28"
+kind = "slot"
+anchor = "center"
+offset = [-308.0, 6.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b28"
+max = "100"
+show_if = "b28"
+click = true
+
+[[elements]]
+id = "b29"
+kind = "slot"
+anchor = "center"
+offset = [-252.0, 6.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b29"
+max = "100"
+show_if = "b29"
+click = true
+
+[[elements]]
+id = "b30"
+kind = "slot"
+anchor = "center"
+offset = [-196.0, 6.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b30"
+max = "100"
+show_if = "b30"
+click = true
+
+[[elements]]
+id = "b31"
+kind = "slot"
+anchor = "center"
+offset = [-476.0, 62.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b31"
+max = "100"
+show_if = "b31"
+click = true
+
+[[elements]]
+id = "b32"
+kind = "slot"
+anchor = "center"
+offset = [-420.0, 62.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b32"
+max = "100"
+show_if = "b32"
+click = true
+
+[[elements]]
+id = "b33"
+kind = "slot"
+anchor = "center"
+offset = [-364.0, 62.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b33"
+max = "100"
+show_if = "b33"
+click = true
+
+[[elements]]
+id = "b34"
+kind = "slot"
+anchor = "center"
+offset = [-308.0, 62.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b34"
+max = "100"
+show_if = "b34"
+click = true
+
+[[elements]]
+id = "b35"
+kind = "slot"
+anchor = "center"
+offset = [-252.0, 62.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b35"
+max = "100"
+show_if = "b35"
+click = true
+
+[[elements]]
+id = "b36"
+kind = "slot"
+anchor = "center"
+offset = [-196.0, 62.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b36"
+max = "100"
+show_if = "b36"
+click = true
+
+[[elements]]
+id = "b37"
+kind = "slot"
+anchor = "center"
+offset = [-476.0, 118.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b37"
+max = "100"
+show_if = "b37"
+click = true
+
+[[elements]]
+id = "b38"
+kind = "slot"
+anchor = "center"
+offset = [-420.0, 118.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b38"
+max = "100"
+show_if = "b38"
+click = true
+
+[[elements]]
+id = "b39"
+kind = "slot"
+anchor = "center"
+offset = [-364.0, 118.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b39"
+max = "100"
+show_if = "b39"
+click = true
+
+[[elements]]
+id = "b40"
+kind = "slot"
+anchor = "center"
+offset = [-308.0, 118.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b40"
+max = "100"
+show_if = "b40"
+click = true
+
+[[elements]]
+id = "b41"
+kind = "slot"
+anchor = "center"
+offset = [-252.0, 118.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b41"
+max = "100"
+show_if = "b41"
+click = true
+
+[[elements]]
+id = "b42"
+kind = "slot"
+anchor = "center"
+offset = [-196.0, 118.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b42"
+max = "100"
+show_if = "b42"
+click = true
+
+[[elements]]
+id = "b43"
+kind = "slot"
+anchor = "center"
+offset = [-476.0, 174.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b43"
+max = "100"
+show_if = "b43"
+click = true
+
+[[elements]]
+id = "b44"
+kind = "slot"
+anchor = "center"
+offset = [-420.0, 174.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b44"
+max = "100"
+show_if = "b44"
+click = true
+
+[[elements]]
+id = "b45"
+kind = "slot"
+anchor = "center"
+offset = [-364.0, 174.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b45"
+max = "100"
+show_if = "b45"
+click = true
+
+[[elements]]
+id = "b46"
+kind = "slot"
+anchor = "center"
+offset = [-308.0, 174.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b46"
+max = "100"
+show_if = "b46"
+click = true
+
+[[elements]]
+id = "b47"
+kind = "slot"
+anchor = "center"
+offset = [-252.0, 174.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b47"
+max = "100"
+show_if = "b47"
+click = true
+
+[[elements]]
+id = "b48"
+kind = "slot"
+anchor = "center"
+offset = [-196.0, 174.0]
+size = [52.0, 52.0]
+font = 16.0
+color = "#FFFFFF"
+background = "#463426FF"
+value = "b48"
+max = "100"
+show_if = "b48"
+click = true
+
+[[elements]]
+id = "title"
+kind = "text"
+anchor = "center"
+offset = [190.0, -262.0]
+size = [600.0, 32.0]
+text = "Crafting"
+font = 26.0
+color = "#F0DDB8"
+max = "100"
+
+[[elements]]
+id = "a1"
+kind = "slot"
+anchor = "center"
+offset = [-86.0, -196.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "a1"
+max = "100"
+click = true
+
+[[elements]]
+id = "a2"
+kind = "slot"
+anchor = "center"
+offset = [-20.0, -196.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "a2"
+max = "100"
+click = true
+
+[[elements]]
+id = "a3"
+kind = "slot"
+anchor = "center"
+offset = [-86.0, -130.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "a3"
+max = "100"
+click = true
+
+[[elements]]
+id = "a4"
+kind = "slot"
+anchor = "center"
+offset = [-20.0, -130.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "a4"
+max = "100"
+click = true
+
+[[elements]]
+id = "gd"
+kind = "text"
+anchor = "center"
+offset = [-16.0, -76.0]
+size = [300.0, 32.0]
+text = "{guard}"
+font = 18.0
+color = "#F0DDB8"
+max = "100"
+
+[[elements]]
+id = "g1"
+kind = "slot"
+anchor = "center"
+offset = [190.0, -196.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "g1"
+max = "100"
+click = true
+
+[[elements]]
+id = "g2"
+kind = "slot"
+anchor = "center"
+offset = [256.0, -196.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "g2"
+max = "100"
+click = true
+
+[[elements]]
+id = "g4"
+kind = "slot"
+anchor = "center"
+offset = [190.0, -130.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "g4"
+max = "100"
+click = true
+
+[[elements]]
+id = "g5"
+kind = "slot"
+anchor = "center"
+offset = [256.0, -130.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "g5"
+max = "100"
+click = true
+
+[[elements]]
+id = "arrow"
+kind = "text"
+anchor = "center"
+offset = [318.0, -163.0]
+size = [50.0, 50.0]
+text = ">"
+font = 44.0
+color = "#F0DDB8"
+max = "100"
+
+[[elements]]
+id = "res"
+kind = "slot"
+anchor = "center"
+offset = [390.0, -163.0]
+size = [76.0, 76.0]
+font = 24.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "res"
+max = "100"
+click = true
+
+[[elements]]
+id = "s10"
+kind = "slot"
+anchor = "center"
+offset = [-80.0, 2.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s10"
+max = "100"
+click = true
+
+[[elements]]
+id = "s11"
+kind = "slot"
+anchor = "center"
+offset = [-14.0, 2.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s11"
+max = "100"
+click = true
+
+[[elements]]
+id = "s12"
+kind = "slot"
+anchor = "center"
+offset = [52.0, 2.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s12"
+max = "100"
+click = true
+
+[[elements]]
+id = "s13"
+kind = "slot"
+anchor = "center"
+offset = [118.0, 2.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s13"
+max = "100"
+click = true
+
+[[elements]]
+id = "s14"
+kind = "slot"
+anchor = "center"
+offset = [184.0, 2.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s14"
+max = "100"
+click = true
+
+[[elements]]
+id = "s15"
+kind = "slot"
+anchor = "center"
+offset = [250.0, 2.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s15"
+max = "100"
+click = true
+
+[[elements]]
+id = "s16"
+kind = "slot"
+anchor = "center"
+offset = [316.0, 2.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s16"
+max = "100"
+click = true
+
+[[elements]]
+id = "s17"
+kind = "slot"
+anchor = "center"
+offset = [382.0, 2.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s17"
+max = "100"
+click = true
+
+[[elements]]
+id = "s18"
+kind = "slot"
+anchor = "center"
+offset = [448.0, 2.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s18"
+max = "100"
+click = true
+
+[[elements]]
+id = "s19"
+kind = "slot"
+anchor = "center"
+offset = [-80.0, 68.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s19"
+max = "100"
+click = true
+
+[[elements]]
+id = "s20"
+kind = "slot"
+anchor = "center"
+offset = [-14.0, 68.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s20"
+max = "100"
+click = true
+
+[[elements]]
+id = "s21"
+kind = "slot"
+anchor = "center"
+offset = [52.0, 68.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s21"
+max = "100"
+click = true
+
+[[elements]]
+id = "s22"
+kind = "slot"
+anchor = "center"
+offset = [118.0, 68.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s22"
+max = "100"
+click = true
+
+[[elements]]
+id = "s23"
+kind = "slot"
+anchor = "center"
+offset = [184.0, 68.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s23"
+max = "100"
+click = true
+
+[[elements]]
+id = "s24"
+kind = "slot"
+anchor = "center"
+offset = [250.0, 68.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s24"
+max = "100"
+click = true
+
+[[elements]]
+id = "s25"
+kind = "slot"
+anchor = "center"
+offset = [316.0, 68.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s25"
+max = "100"
+click = true
+
+[[elements]]
+id = "s26"
+kind = "slot"
+anchor = "center"
+offset = [382.0, 68.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s26"
+max = "100"
+click = true
+
+[[elements]]
+id = "s27"
+kind = "slot"
+anchor = "center"
+offset = [448.0, 68.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s27"
+max = "100"
+click = true
+
+[[elements]]
+id = "s28"
+kind = "slot"
+anchor = "center"
+offset = [-80.0, 134.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s28"
+max = "100"
+click = true
+
+[[elements]]
+id = "s29"
+kind = "slot"
+anchor = "center"
+offset = [-14.0, 134.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s29"
+max = "100"
+click = true
+
+[[elements]]
+id = "s30"
+kind = "slot"
+anchor = "center"
+offset = [52.0, 134.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s30"
+max = "100"
+click = true
+
+[[elements]]
+id = "s31"
+kind = "slot"
+anchor = "center"
+offset = [118.0, 134.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s31"
+max = "100"
+click = true
+
+[[elements]]
+id = "s32"
+kind = "slot"
+anchor = "center"
+offset = [184.0, 134.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s32"
+max = "100"
+click = true
+
+[[elements]]
+id = "s33"
+kind = "slot"
+anchor = "center"
+offset = [250.0, 134.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s33"
+max = "100"
+click = true
+
+[[elements]]
+id = "s34"
+kind = "slot"
+anchor = "center"
+offset = [316.0, 134.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s34"
+max = "100"
+click = true
+
+[[elements]]
+id = "s35"
+kind = "slot"
+anchor = "center"
+offset = [382.0, 134.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s35"
+max = "100"
+click = true
+
+[[elements]]
+id = "s36"
+kind = "slot"
+anchor = "center"
+offset = [448.0, 134.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s36"
+max = "100"
+click = true
+
+[[elements]]
+id = "s1"
+kind = "slot"
+anchor = "center"
+offset = [-80.0, 214.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s1"
+max = "100"
+click = true
+
+[[elements]]
+id = "s2"
+kind = "slot"
+anchor = "center"
+offset = [-14.0, 214.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s2"
+max = "100"
+click = true
+
+[[elements]]
+id = "s3"
+kind = "slot"
+anchor = "center"
+offset = [52.0, 214.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s3"
+max = "100"
+click = true
+
+[[elements]]
+id = "s4"
+kind = "slot"
+anchor = "center"
+offset = [118.0, 214.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s4"
+max = "100"
+click = true
+
+[[elements]]
+id = "s5"
+kind = "slot"
+anchor = "center"
+offset = [184.0, 214.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s5"
+max = "100"
+click = true
+
+[[elements]]
+id = "s6"
+kind = "slot"
+anchor = "center"
+offset = [250.0, 214.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s6"
+max = "100"
+click = true
+
+[[elements]]
+id = "s7"
+kind = "slot"
+anchor = "center"
+offset = [316.0, 214.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s7"
+max = "100"
+click = true
+
+[[elements]]
+id = "s8"
+kind = "slot"
+anchor = "center"
+offset = [382.0, 214.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s8"
+max = "100"
+click = true
+
+[[elements]]
+id = "s9"
+kind = "slot"
+anchor = "center"
+offset = [448.0, 214.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "s9"
+max = "100"
+click = true
+
+[[elements]]
+id = "up"
+kind = "panel"
+anchor = "center"
+offset = [0.0, -352.0]
+size = [1030.0, 92.0]
+font = 32.0
+color = "#FFFFFF"
+background = "#33241AFA"
+max = "100"
+
+[[elements]]
+id = "ut"
+kind = "text"
+anchor = "center"
+offset = [-446.0, -352.0]
+size = [120.0, 32.0]
+text = "Suits"
+font = 24.0
+color = "#F0DDB8"
+max = "100"
+
+[[elements]]
+id = "u1"
+kind = "slot"
+anchor = "center"
+offset = [-344.0, -352.0]
+size = [66.0, 66.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "u1"
+max = "100"
+click = true
+
+[[elements]]
+id = "u2"
+kind = "slot"
+anchor = "center"
+offset = [-274.0, -352.0]
+size = [66.0, 66.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "u2"
+max = "100"
+click = true
+
+[[elements]]
+id = "u3"
+kind = "slot"
+anchor = "center"
+offset = [-204.0, -352.0]
+size = [66.0, 66.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "u3"
+max = "100"
+click = true
+
+[[elements]]
+id = "u4"
+kind = "slot"
+anchor = "center"
+offset = [-134.0, -352.0]
+size = [66.0, 66.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "u4"
+max = "100"
+click = true
+
+[[elements]]
+id = "u5"
+kind = "slot"
+anchor = "center"
+offset = [-64.0, -352.0]
+size = [66.0, 66.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "u5"
+max = "100"
+click = true
+
+[[elements]]
+id = "u6"
+kind = "slot"
+anchor = "center"
+offset = [6.0, -352.0]
+size = [66.0, 66.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "u6"
+max = "100"
+click = true
+
+[[elements]]
+id = "u7"
+kind = "slot"
+anchor = "center"
+offset = [76.0, -352.0]
+size = [66.0, 66.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "u7"
+max = "100"
+click = true
+
+[[elements]]
+id = "u8"
+kind = "slot"
+anchor = "center"
+offset = [146.0, -352.0]
+size = [66.0, 66.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "u8"
+max = "100"
+click = true
+
+[[elements]]
+id = "u9"
+kind = "slot"
+anchor = "center"
+offset = [216.0, -352.0]
+size = [66.0, 66.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "u9"
+max = "100"
+click = true
+
+[[elements]]
+id = "u10"
+kind = "slot"
+anchor = "center"
+offset = [286.0, -352.0]
+size = [66.0, 66.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "u10"
+max = "100"
+click = true
+
+[[elements]]
+id = "u11"
+kind = "slot"
+anchor = "center"
+offset = [356.0, -352.0]
+size = [66.0, 66.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "u11"
+max = "100"
+click = true
+
+[[elements]]
+id = "u12"
+kind = "slot"
+anchor = "center"
+offset = [426.0, -352.0]
+size = [66.0, 66.0]
+font = 20.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "u12"
+max = "100"
+click = true
+
+[[elements]]
+id = "kp"
+kind = "panel"
+anchor = "center"
+offset = [0.0, 352.0]
+size = [640.0, 92.0]
+font = 32.0
+color = "#FFFFFF"
+background = "#33241AFA"
+max = "100"
+show_if = "cls"
+
+[[elements]]
+id = "kt"
+kind = "text"
+anchor = "center"
+offset = [-200.0, 352.0]
+size = [220.0, 70.0]
+text = "{cls}: point to read"
+font = 20.0
+color = "#F0DDB8"
+max = "100"
+show_if = "cls"
+
+[[elements]]
+id = "k1"
+kind = "slot"
+anchor = "center"
+offset = [-48.0, 352.0]
+size = [70.0, 70.0]
+font = 24.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "k1"
+max = "100"
+show_if = "cls"
+click = true
+
+[[elements]]
+id = "k2"
+kind = "slot"
+anchor = "center"
+offset = [28.0, 352.0]
+size = [70.0, 70.0]
+font = 24.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "k2"
+max = "100"
+show_if = "cls"
+click = true
+
+[[elements]]
+id = "k3"
+kind = "slot"
+anchor = "center"
+offset = [104.0, 352.0]
+size = [70.0, 70.0]
+font = 24.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "k3"
+max = "100"
+show_if = "cls"
+click = true
+
+[[elements]]
+id = "k4"
+kind = "slot"
+anchor = "center"
+offset = [180.0, 352.0]
+size = [70.0, 70.0]
+font = 24.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "k4"
+max = "100"
+show_if = "cls"
+click = true
+
+[[elements]]
+id = "k5"
+kind = "slot"
+anchor = "center"
+offset = [256.0, 352.0]
+size = [70.0, 70.0]
+font = 24.0
+color = "#FFFFFF"
+background = "#574231FF"
+value = "k5"
+max = "100"
+show_if = "cls"
+click = true
+
+[[elements]]
+id = "note"
+kind = "text"
+anchor = "center"
+offset = [190.0, 268.0]
+size = [620.0, 32.0]
+text = "{note}"
+font = 19.0
+color = "#F0DDB8"
+max = "100"
+show_if = "note"
+
+[[elements]]
+id = "close"
+kind = "button"
+anchor = "center"
+offset = [488.0, -264.0]
+size = [44.0, 40.0]
+text = "X"
+font = 24.0
+color = "#FFFFFF"
+background = "#A34A3CFF"
+max = "100"
+
+[[elements]]
+id = "cur"
+kind = "slot"
+anchor = "center"
+offset = [0.0, 0.0]
+size = [62.0, 62.0]
+font = 20.0
+color = "#FFFFFF"
+value = "cur"
+max = "100"
+follow = true
+
+[preview]
+cls = "Mage"
+guard = "Armour turns away 45%"
+note = "Made 4 planks"
+pow_c = "#3D7DF0"
+
+[preview.a1]
+icon = "i_iron_helmet"
+
+[preview.a2]
+icon = "i_iron_plate"
+left = 0.5
+
+[preview.a3]
+icon = "i_ui_legs"
+
+[preview.a4]
+icon = "i_ui_boots"
+
+[preview.b1]
+icon = "i_planks"
+count = 4
+dim = true
+
+[preview.b10]
+icon = "i_wood_sword"
+count = 1
+dim = true
+
+[preview.b11]
+icon = "i_stone_pick"
+count = 1
+dim = false
+
+[preview.b12]
+icon = "i_stone_axe"
+count = 1
+dim = false
+
+[preview.b13]
+icon = "i_stone_shovel"
+count = 1
+dim = true
+
+[preview.b14]
+icon = "i_stone_sword"
+count = 1
+dim = false
+
+[preview.b15]
+icon = "i_iron_pick"
+count = 1
+dim = false
+
+[preview.b16]
+icon = "i_iron_axe"
+count = 1
+dim = true
+
+[preview.b17]
+icon = "i_iron_shovel"
+count = 1
+dim = false
+
+[preview.b18]
+icon = "i_iron_sword"
+count = 1
+dim = false
+
+[preview.b19]
+icon = "i_star_pick"
+count = 1
+dim = true
+
+[preview.b2]
+icon = "i_stick"
+count = 4
+dim = false
+
+[preview.b20]
+icon = "i_star_axe"
+count = 1
+dim = false
+
+[preview.b21]
+icon = "i_star_shovel"
+count = 1
+dim = false
+
+[preview.b22]
+icon = "i_star_sword"
+count = 1
+dim = true
+
+[preview.b23]
+icon = "i_hide_helmet"
+count = 1
+dim = false
+
+[preview.b24]
+icon = "i_hide_plate"
+count = 1
+dim = false
+
+[preview.b25]
+icon = "i_hide_legs"
+count = 1
+dim = true
+
+[preview.b26]
+icon = "i_hide_boots"
+count = 1
+dim = false
+
+[preview.b27]
+icon = "i_iron_helmet"
+count = 1
+dim = false
+
+[preview.b28]
+icon = "i_iron_plate"
+count = 1
+dim = true
+
+[preview.b29]
+icon = "i_iron_legs"
+count = 1
+dim = false
+
+[preview.b3]
+icon = "i_workbench"
+count = 1
+dim = false
+
+[preview.b30]
+icon = "i_iron_boots"
+count = 1
+dim = false
+
+[preview.b31]
+icon = "i_star_helmet"
+count = 1
+dim = true
+
+[preview.b32]
+icon = "i_star_plate"
+count = 1
+dim = false
+
+[preview.b33]
+icon = "i_star_legs"
+count = 1
+dim = false
+
+[preview.b34]
+icon = "i_star_boots"
+count = 1
+dim = true
+
+[preview.b35]
+icon = "i_kiln"
+count = 1
+dim = false
+
+[preview.b36]
+icon = "i_chest"
+count = 1
+dim = false
+
+[preview.b37]
+icon = "i_door"
+count = 3
+dim = true
+
+[preview.b38]
+icon = "i_bed"
+count = 1
+dim = false
+
+[preview.b39]
+icon = "i_slab"
+count = 6
+dim = false
+
+[preview.b4]
+icon = "i_lantern"
+count = 4
+dim = true
+
+[preview.b40]
+icon = "i_stairs"
+count = 4
+dim = true
+
+[preview.b41]
+icon = "i_bread"
+count = 1
+dim = false
+
+[preview.b42]
+icon = "i_hoe"
+count = 1
+dim = false
+
+[preview.b43]
+icon = "i_bow"
+count = 1
+dim = true
+
+[preview.b44]
+icon = "i_arrow"
+count = 4
+dim = false
+
+[preview.b45]
+icon = "i_keg"
+count = 1
+dim = false
+
+[preview.b46]
+icon = "i_heartstone"
+count = 1
+dim = true
+
+[preview.b47]
+icon = "i_town_center"
+count = 1
+dim = false
+
+[preview.b5]
+icon = "i_stone_brick"
+count = 4
+dim = false
+
+[preview.b6]
+icon = "i_tonic"
+count = 1
+dim = false
+
+[preview.b7]
+icon = "i_wood_pick"
+count = 1
+dim = true
+
+[preview.b8]
+icon = "i_wood_axe"
+count = 1
+dim = false
+
+[preview.b9]
+icon = "i_wood_shovel"
+count = 1
+dim = false
+
+[preview.g1]
+icon = "i_planks"
+count = 2
+
+[preview.g2]
+icon = "i_planks"
+count = 2
+
+[preview.k1]
+icon = "i_k_mage_1"
+tip = "Fireball"
+
+[preview.k2]
+icon = "i_k_mage_2"
+tip = "Fireball"
+
+[preview.k3]
+icon = "i_k_mage_3"
+count = 9
+left = 0.4
+dim = true
+tip = "Fireball"
+
+[preview.k4]
+icon = "i_k_mage_4"
+tip = "Fireball"
+
+[preview.k5]
+icon = "i_k_mage_5"
+tip = "Fireball"
+
+[preview.res]
+icon = "i_iron_pick"
+
+[preview.s1]
+icon = "i_iron_pick"
+left = 0.6
+on = true
+
+[preview.s10]
+icon = "i_log"
+count = 12
+
+[preview.s11]
+icon = "i_coal"
+count = 30
+
+[preview.s12]
+icon = "i_raw_iron"
+count = 7
+
+[preview.s13]
+icon = "i_glass"
+count = 20
+
+[preview.s14]
+icon = "i_wool"
+count = 4
+
+[preview.s15]
+icon = "i_stairs"
+count = 16
+
+[preview.s16]
+icon = "i_chest"
+count = 1
+
+[preview.s2]
+icon = "i_stone_axe"
+left = 0.3
+
+[preview.s3]
+icon = "i_iron_sword"
+
+[preview.s4]
+icon = "i_dirt"
+count = 64
+
+[preview.s5]
+icon = "i_stone"
+count = 42
+
+[preview.s6]
+icon = "i_planks"
+count = 17
+
+[preview.s7]
+icon = "i_lantern"
+count = 9
+
+[preview.s8]
+icon = "i_bread"
+count = 5
+
+[preview.s9]
+icon = "i_bow"
+
+[preview.u1]
+icon = "i_su_cinderwing"
+on = false
+
+[preview.u10]
+icon = "i_su_kitewright"
+on = false
+
+[preview.u11]
+icon = "i_su_jackspring"
+on = false
+
+[preview.u12]
+icon = "i_su_linesman"
+on = false
+
+[preview.u2]
+icon = "i_su_threadneedle"
+on = false
+
+[preview.u3]
+icon = "i_su_morel"
+on = false
+
+[preview.u4]
+icon = "i_su_anvilgale"
+on = true
+
+[preview.u5]
+icon = "i_su_marshleap"
+on = false
+
+[preview.u6]
+icon = "i_su_harebell"
+on = false
+
+[preview.u7]
+icon = "i_su_lamplighter"
+on = false
+
+[preview.u8]
+icon = "i_su_rimewalker"
+on = false
+
+[preview.u9]
+icon = "i_su_moldwarp"
+on = false

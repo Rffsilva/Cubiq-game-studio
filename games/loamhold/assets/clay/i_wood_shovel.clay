@@ -1,0 +1,13 @@
+model i_wood_shovel "a wooden spade shaped like a leaf"
+style painted round=0
+color metal #b98d55 rough=0.9
+color edge #7d5631
+color grip #5b7a3a rough=0.95
+color shaft #7b4f2e
+color band #3a2a22
+tube 0.070,0.070,0 0.342,0.307,0 0.636,0.636,0 r=0.036 color=shaft
+cyl 0.108,0.103,0 0.310,0.282,0 r=0.047 color=grip
+ball at=0.070,0.070,0 size=0.11 color=band
+plate 0.600,0.530 0.728,0.487 0.841,0.572 0.911,0.728 0.933,0.933 0.728,0.911 0.572,0.841 0.487,0.728 0.530,0.600 plane=side thick=0.06 at=0,0,0 color=metal
+cyl 0.537,0.537,0 0.848,0.848,0 r=0.036 color=edge
+cyl 0.134,-0.022,0 -0.022,0.134,0 r=0.036 color=band

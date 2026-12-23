@@ -1,0 +1,35 @@
+meant spring totem: well of healing len=0.6-2.4
+gain -1.2
+voice v183
+  noise 1 color=pink lp=1612 hp=260
+  amp 0.004 0.133 0 0.067
+  level -4.0
+voice v184
+  osc sine fixed=72
+  osc brown lp=700 level=0.7
+  pitch from=8 time=0.05
+  amp 0.007 0.1 0 0.08
+  drive 0.25
+  level -5.0
+voice v185
+  osc sine
+  osc pink level=0.12
+  pitch slide=8
+  amp 0.006 0.07 0 0.03
+  level 0.0
+voice v186
+  osc tri
+  osc sine oct=1 level=0.35
+  filter lp cut=2600 env=1 a=0.15 d=0.9
+  amp 0.15 0.540 0.5 0.540
+  reverb 0.3 0.7
+  level 2.0
+at 0.000 v183 x 0.133 1
+at 0.000 v184 x 0.100
+at 0.150 v185 C5 0.08
+at 0.270 v185 F5 0.08
+at 0.360 v185 D5 0.08
+at 0.500 v185 A5 0.08
+at 0.630 v185 F5 0.08
+at 0.120 v186 F5 0.90 0.6
+at 0.120 v186 C5 0.90 0.6

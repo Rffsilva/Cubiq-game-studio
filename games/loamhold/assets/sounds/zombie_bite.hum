@@ -1,0 +1,15 @@
+meant a snarl and a snap of teeth
+gain 8
+voice s
+  osc tri
+  noise 0.45 color=pink
+  filter bp cut=1100 res=0.3
+  pitch slide=-4
+  amp 0.012 0.14 0.2 0.06
+  tremolo 24 0.6
+voice k
+  noise 1 color=pink lp=2600 hp=500
+  amp 0.002 0.04 0 0.03
+at 0 s D4 0.24
+at 0.23 k x 0.05
+at 0.25 k x 0.05 0.6

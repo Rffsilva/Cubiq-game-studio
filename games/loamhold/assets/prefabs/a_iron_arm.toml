@@ -1,0 +1,42 @@
+format = 1
+model = "bc8f65707dee5b913b333b68bd9e8e10"
+size = [
+    4,
+    4,
+    4,
+]
+solid = 32
+description = "iron shoulder"
+source = "written in Clay (assets/clay/a_iron_arm.clay)"
+created = "2026-12-22T20:40:26Z"
+materials = [
+    [
+    1699,
+    10,
+],
+    [
+    1701,
+    10,
+],
+    [
+    1704,
+    8,
+],
+    [
+    1703,
+    3,
+],
+    [
+    1705,
+    1,
+],
+]
+
+[fine]
+model = "d5812c39718832093a404f5beed17c17"
+size = [
+    16,
+    15,
+    14,
+]
+detail = 4

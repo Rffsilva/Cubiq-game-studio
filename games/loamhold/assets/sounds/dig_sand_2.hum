@@ -1,0 +1,49 @@
+meant shovel digs sand len=0.06-0.5 noise=0.5-1
+gain 8.8
+voice v258
+  osc pink
+  filter hp cut=300
+  filter lp cut=3638 res=0.15 env=-0.8 a=0.004 d=0.206
+  amp 0.006 0.220 0 0.055
+  level 0.0
+voice v259
+  noise 1 color=pink lp=2729 hp=1300
+  amp 0.004 0.021 0 0.02
+  level -3.0
+voice v260
+  osc sine fixed=60.02575038760483
+  osc brown lp=700 level=0.7
+  pitch from=8 time=0.05
+  amp 0.007 0.11 0 0.08
+  drive 0.25
+  level -18.4
+voice v261
+  osc pink
+  filter bp cut=1483.653761536521 res=0.15 env=0.9 a=0.048 d=0.112
+  amp 0.048 0.112 0 0.08
+  level -4.0
+at 0.000 v258 x 0.220
+at 0.014 v259 x 0.04 0.46
+at 0.031 v259 x 0.04 0.85
+at 0.031 v259 x 0.04 0.63
+at 0.037 v259 x 0.04 0.94
+at 0.043 v259 x 0.04 0.78
+at 0.085 v259 x 0.04 0.95
+at 0.099 v259 x 0.04 0.88
+at 0.131 v259 x 0.04 0.38
+at 0.131 v259 x 0.04 0.59
+at 0.139 v259 x 0.04 0.70
+at 0.148 v259 x 0.04 0.39
+at 0.151 v259 x 0.04 0.59
+at 0.155 v259 x 0.04 0.51
+at 0.166 v259 x 0.04 0.66
+at 0.171 v259 x 0.04 0.97
+at 0.174 v259 x 0.04 0.33
+at 0.179 v259 x 0.04 0.58
+at 0.180 v259 x 0.04 0.92
+at 0.207 v259 x 0.04 0.99
+at 0.207 v259 x 0.04 0.39
+at 0.209 v259 x 0.04 0.38
+at 0.217 v259 x 0.04 0.38
+at 0.000 v260 x 0.110
+at 0.000 v261 x 0.160

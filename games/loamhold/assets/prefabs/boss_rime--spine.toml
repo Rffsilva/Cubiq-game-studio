@@ -1,0 +1,46 @@
+format = 1
+model = "50aaeff45194dd138814d22b60d8a0f3"
+size = [
+    17,
+    17,
+    20,
+]
+solid = 2580
+description = "part of the model boss_rime"
+source = "part of assets/clay/boss_rime.clay"
+created = "2026-12-22T20:39:30Z"
+materials = [
+    [
+    1283,
+    1042,
+],
+    [
+    1285,
+    541,
+],
+    [
+    1284,
+    530,
+],
+    [
+    1282,
+    351,
+],
+    [
+    1288,
+    81,
+],
+    [
+    1289,
+    35,
+],
+]
+
+[fine]
+model = "c88396045f95b9da2247b5f0b0fd2a64"
+size = [
+    34,
+    33,
+    40,
+]
+detail = 2
