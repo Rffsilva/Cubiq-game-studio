@@ -1,0 +1,25 @@
+#!/usr/bin/env python3
+"""tools/smooth GAME OUT: a copy of games/GAME that can also show smooth characters.
+
+Every rig in sources/GAME/smooth that names a smooth figure goes in next to the voxel one, as
+"<rig>_smooth", and the game's menu (Esc) then offers the choice. It needs an engine newer than
+0.7.0: 0.7.0 draws both the same."""
+import glob, os, re, shutil, sys
+
+if len(sys.argv) != 3 or os.path.exists(sys.argv[2]): sys.exit("usage: tools/smooth GAME NEW_FOLDER")
+root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+game, out = sys.argv[1], os.path.abspath(sys.argv[2])
+src = f"{root}/sources/{game}/smooth/assets"
+if not os.path.isdir(src): sys.exit(f"{game} has no smooth characters (sources/{game}/smooth)")
+shutil.copytree(f"{root}/games/{game}", out, ignore=shutil.ignore_patterns(".voxel", "dist", ".DS_Store"))
+twins = []
+for f in sorted(glob.glob(src + "/rigs/*.toml")):
+    text, name = open(f).read(), os.path.basename(f)[:-5]
+    if not re.search(r"^smooth = ", text, re.M): continue
+    open(f"{out}/assets/rigs/{name}_smooth.toml", "w").write(re.sub(r'^name = .*', f'name = "{name}_smooth"', text, count=1) if text.startswith("name = ") else text)
+    twins.append(name)
+for f in glob.glob(src + "/people/*") + glob.glob(src + "/clay/*.glb"):
+    to = f"{out}/assets/{os.path.basename(os.path.dirname(f))}"; os.makedirs(to, exist_ok=True); shutil.copy(f, to)
+with open(out + "/scripts/smooth_rigs.luau", "w") as f:
+    f.write("-- Which rigs have a smooth twin: written by tools/smooth.\n-- world: none\nreturn {" + ", ".join(t + " = true" for t in twins) + "}\n")
+print(f"made {out}: {len(twins)} characters with a smooth twin")

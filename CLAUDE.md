@@ -16,6 +16,10 @@ get them: the README is the catalogue, GitHub Releases hold the downloads.
   needs a licence that allows it and a credit in the game.
 - Other sessions push here too: fetch first and look at every branch, never
   force-push.
+- Every game has its own menu on Esc: `own_menu = true` in **every** `game.set_keys` call,
+  `assets/ui/menu.toml` with a button called `close`, and `game.quit`.
+- Smooth characters: `tools/smooth GAME OUT` makes a copy whose menu switches between voxel
+  and smooth. It needs an engine newer than 0.7.0; the plain game hides the choice.
 - This repository is public: no private names, addresses or paths.
 
 ## Adding a game

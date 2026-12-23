@@ -3,6 +3,7 @@
 -- Four styles, each with a three-cut combination and a special move; guard and
 -- parry; dodge; bamboo and straw to cut; the bell calls opponents.
 local moves = require("moves")
+local Look = require("look")
 
 local STYLES = {
     {key = "water", name = "WATER", what = "round, flowing cuts", special = "Moonlit Lunge", color = "#7fd4ff",
@@ -79,7 +80,7 @@ local function stop_acting(f) f.act = nil f.queued = nil end
 
 local function hurt(id, amount, by, from, shove, heavy)
     local f = fighters[id]
-    if not f or f.dead or now() < (f.safe or 0) then return false end
+    if not f or f.dead or f.menu or now() < (f.safe or 0) then return false end
     local e = game.entity(id)
     if not e then return false end
     -- guard: hold the right button, facing them; just in time is a parry
@@ -460,7 +461,7 @@ local function set_style(p, i, quiet)
     stop_acting(f)
     f.combo, f.busy = 0, 0
     game.end_movement_effect(p, "act")
-    game.rig(p, "samurai_" .. f.style.key)
+    game.rig(p, Look.rig("samurai_" .. f.style.key))
     play(p, nil)
     hud(p, f)
     if not quiet then
@@ -531,7 +532,8 @@ local ring_bell
 game.on("join", function(p)
     fighters[p] = {hp = 100, max = 100, combo = 0, busy = 0, style = STYLES[1], n = 1, ready = {}, help = true}
     game.set_inventory(p, false)
-    game.set_keys({drop = false, inventory = false, controls = {dodge = "Q", help = "H", again = "R"}}, p)
+    game.set_keys({drop = false, inventory = false, own_menu = true, controls = {dodge = "Q", help = "H", again = "R"}}, p)
+    Look.join(p)
     camera(p)
     game.ui(p, "hud")
     game.ui_set(p, "help", true)
@@ -541,7 +543,7 @@ game.on("join", function(p)
 end)
 game.on("leave", function(p) fighters[p] = nil end)
 game.on("control", function(p, name, down)
-    if not down or not fighters[p] then return end
+    if not down or not fighters[p] or fighters[p].menu then return end
     if name == "dodge" then dodge(p)
     elseif name == "help" then
         fighters[p].help = not fighters[p].help
@@ -550,9 +552,34 @@ game.on("control", function(p, name, down)
         game.move(p, HOME, 180)
     end
 end)
+local function shut(p)
+    local f = fighters[p]
+    if not f or not f.menu then return end
+    f.menu, f.shut = nil, now()
+    game.ui(p, "hud")
+    game.sound_to(p, "click", 0.6)
+end
+game.on("ui_click", function(p, id)
+    if id == "close" then shut(p)
+    elseif id == "m_start" then shut(p) if not fighters[p].dead then game.move(p, HOME, 180) end
+    elseif id == "m_look" then Look.set(not Look.smooth) game.sound_to(p, "click", 0.6)
+    elseif id == "m_quit" then game.quit(p) end
+end)
 game.on("action", function(p, which)
     local f = fighters[p]
     if not f or f.foe then return end
+    if which == "menu" then
+        -- Esc also presses the "close" button, before or after this: once shut, it stays shut for a moment
+        if f.menu then shut(p) elseif now() - (f.shut or -9) > 0.3 then
+            f.menu, f.queued = true, nil
+            Look.show(p)
+            game.ui_set(p, "m_note", "The shadows wait while this is open.")
+            game.sound_to(p, "click", 0.6)
+            game.ui(p, "menu")
+        end
+        return
+    end
+    if f.menu then return end
     if which == "primary" then attack(p)
     elseif which == "interact" then
         if dist(game.entity(p).pos, BELL) < 3.4 then ring_bell(p) else special(p) end
@@ -572,7 +599,7 @@ local function spawn_foe(kind, x, z, delay)
         local master = kind == "master"
         local st = master and STYLES[4] or STYLES[game.random(1, 4)]
         local y = game.ground(x, z) or 0
-        local id = game.spawn{kind = "opponent", name = master and "The Moon Oni" or "Shadow", pos = {x = x, y = y + 0.05, z = z}, yaw = yaw_to({x = x, z = z}, HOME), rig = (master and "master_" or "ronin_") .. st.key}
+        local id = game.spawn{kind = "opponent", name = master and "The Moon Oni" or "Shadow", pos = {x = x, y = y + 0.05, z = z}, yaw = yaw_to({x = x, z = z}, HOME), rig = Look.rig((master and "master_" or "ronin_") .. st.key)}
         game.set_movement({walk = 2.3, run = 4.6, height = 1.7, width = 0.55, scale = master and 1.22 or 1}, id)
         local hp = master and 420 or 62 + wave * 8
         fighters[id] = {foe = true, hp = hp, max = hp, style = st, name = master and "THE MOON ONI" or "SHADOW", state = "arrive", till = now() + 1.1, master = master, poise = master}
@@ -670,7 +697,7 @@ local function think(id, f, e)
     local target, d
     for _, p in game.players() do
         local g = fighters[p]
-        if g and not g.dead then
+        if g and not g.dead and not g.menu then     -- they wait while the menu is open
             local q = game.entity(p)
             local k = dist(q.pos, e.pos)
             if not d or k < d then target, d = q, k end

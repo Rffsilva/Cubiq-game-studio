@@ -1,0 +1,308 @@
+description = "the menu: Esc"
+
+[[elements]]
+id = "shade"
+kind = "panel"
+anchor = "center"
+offset = [0.0, 0.0]
+size = [4000.0, 1080.0]
+background = "#0410188C"
+max = "100"
+
+[[elements]]
+id = "edge"
+kind = "panel"
+anchor = "center"
+offset = [0.0, 0.0]
+size = [1170.0, 656]
+background = "#FFB76566"
+max = "100"
+
+[[elements]]
+id = "panel"
+kind = "panel"
+anchor = "center"
+offset = [0.0, 0.0]
+size = [1160.0, 646]
+background = "#101824F6"
+max = "100"
+
+[[elements]]
+id = "title"
+kind = "text"
+anchor = "center"
+offset = [0.0, -271.0]
+size = [1100.0, 56.0]
+text = "EMBERWICK"
+font = 48.0
+color = "#FFB765"
+max = "100"
+
+[[elements]]
+id = "close"
+kind = "button"
+anchor = "center"
+offset = [-390.0, -183.0]
+size = [330.0, 60.0]
+text = "Back to the game"
+font = 27.0
+color = "#F4E9D0"
+background = "#7A4630E6"
+max = "100"
+
+[[elements]]
+id = "m_journal"
+kind = "button"
+anchor = "center"
+offset = [-390.0, -107.0]
+size = [330.0, 60.0]
+text = "Journal"
+font = 27.0
+color = "#F4E9D0"
+background = "#2C4A5EE6"
+max = "100"
+
+[[elements]]
+id = "m_lamp"
+kind = "button"
+anchor = "center"
+offset = [-390.0, -31.0]
+size = [330.0, 60.0]
+text = "To the last lamp"
+font = 27.0
+color = "#F4E9D0"
+background = "#2C4A5EE6"
+max = "100"
+
+[[elements]]
+id = "m_quit"
+kind = "button"
+anchor = "center"
+offset = [-390.0, 45.0]
+size = [330.0, 60.0]
+text = "Save and quit"
+font = 27.0
+color = "#F4E9D0"
+background = "#5A2430E6"
+max = "100"
+
+[[elements]]
+id = "m_look"
+kind = "button"
+anchor = "center"
+offset = [-390.0, 121.0]
+size = [330.0, 60.0]
+text = "Characters: {look}"
+font = 27.0
+color = "#F4E9D0"
+background = "#2C4A5EE6"
+show_if = "look_on"
+max = "100"
+
+[[elements]]
+id = "ka0"
+kind = "text"
+anchor = "center"
+offset = [-75.0, -193.0]
+size = [240.0, 30.0]
+text = "W A S D"
+font = 24.0
+color = "#FFE2A0"
+align = "left"
+max = "100"
+
+[[elements]]
+id = "kb0"
+kind = "text"
+anchor = "center"
+offset = [300.0, -193.0]
+size = [500.0, 30.0]
+text = "Walk, Shift runs, Space jumps"
+font = 24.0
+color = "#F4E9D0"
+align = "left"
+max = "100"
+
+[[elements]]
+id = "ka1"
+kind = "text"
+anchor = "center"
+offset = [-75.0, -151.0]
+size = [240.0, 30.0]
+text = "Left mouse"
+font = 24.0
+color = "#FFE2A0"
+align = "left"
+max = "100"
+
+[[elements]]
+id = "kb1"
+kind = "text"
+anchor = "center"
+offset = [300.0, -151.0]
+size = [500.0, 30.0]
+text = "Swing the pole"
+font = 24.0
+color = "#F4E9D0"
+align = "left"
+max = "100"
+
+[[elements]]
+id = "ka2"
+kind = "text"
+anchor = "center"
+offset = [-75.0, -109.0]
+size = [240.0, 30.0]
+text = "Right mouse"
+font = 24.0
+color = "#FFE2A0"
+align = "left"
+max = "100"
+
+[[elements]]
+id = "kb2"
+kind = "text"
+anchor = "center"
+offset = [300.0, -109.0]
+size = [500.0, 30.0]
+text = "Fire the lantern flame"
+font = 24.0
+color = "#F4E9D0"
+align = "left"
+max = "100"
+
+[[elements]]
+id = "ka3"
+kind = "text"
+anchor = "center"
+offset = [-75.0, -67.0]
+size = [240.0, 30.0]
+text = "1 2 3 4"
+font = 24.0
+color = "#FFE2A0"
+align = "left"
+max = "100"
+
+[[elements]]
+id = "kb3"
+kind = "text"
+anchor = "center"
+offset = [300.0, -67.0]
+size = [500.0, 30.0]
+text = "Ember, tide, blast, gale"
+font = 24.0
+color = "#F4E9D0"
+align = "left"
+max = "100"
+
+[[elements]]
+id = "ka4"
+kind = "text"
+anchor = "center"
+offset = [-75.0, -25.0]
+size = [240.0, 30.0]
+text = "5"
+font = 24.0
+color = "#FFE2A0"
+align = "left"
+max = "100"
+
+[[elements]]
+id = "kb4"
+kind = "text"
+anchor = "center"
+offset = [300.0, -25.0]
+size = [500.0, 30.0]
+text = "Eat a bun"
+font = 24.0
+color = "#F4E9D0"
+align = "left"
+max = "100"
+
+[[elements]]
+id = "ka5"
+kind = "text"
+anchor = "center"
+offset = [-75.0, 17.0]
+size = [240.0, 30.0]
+text = "Q"
+font = 24.0
+color = "#FFE2A0"
+align = "left"
+max = "100"
+
+[[elements]]
+id = "kb5"
+kind = "text"
+anchor = "center"
+offset = [300.0, 17.0]
+size = [500.0, 30.0]
+text = "Dodge"
+font = 24.0
+color = "#F4E9D0"
+align = "left"
+max = "100"
+
+[[elements]]
+id = "ka6"
+kind = "text"
+anchor = "center"
+offset = [-75.0, 59.0]
+size = [240.0, 30.0]
+text = "E"
+font = 24.0
+color = "#FFE2A0"
+align = "left"
+max = "100"
+
+[[elements]]
+id = "kb6"
+kind = "text"
+anchor = "center"
+offset = [300.0, 59.0]
+size = [500.0, 30.0]
+text = "Use, talk, light a lamp"
+font = 24.0
+color = "#F4E9D0"
+align = "left"
+max = "100"
+
+[[elements]]
+id = "ka7"
+kind = "text"
+anchor = "center"
+offset = [-75.0, 101.0]
+size = [240.0, 30.0]
+text = "I"
+font = 24.0
+color = "#FFE2A0"
+align = "left"
+max = "100"
+
+[[elements]]
+id = "kb7"
+kind = "text"
+anchor = "center"
+offset = [300.0, 101.0]
+size = [500.0, 30.0]
+text = "Journal"
+font = 24.0
+color = "#F4E9D0"
+align = "left"
+max = "100"
+
+[[elements]]
+id = "note"
+kind = "text"
+anchor = "center"
+offset = [0.0, 291.0]
+size = [1100.0, 30.0]
+text = "{m_note}"
+font = 22.0
+color = "#FFE2A0"
+max = "100"
+
+[preview]
+look = "Voxel"
+look_on = "1"
+m_note = "Nothing can hurt you while this is open."

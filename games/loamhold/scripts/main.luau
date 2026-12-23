@@ -802,7 +802,7 @@ local function close_menu(p)
     end
     if s.menu == "town" then
         overview.close(p)
-        game.set_keys({ key0 = { "R", "0" } }, p)
+        game.set_keys({ key0 = { "R", "0" }, own_menu = true }, p)
         game.block_cursor(p, 1, REACH)
         s.in_hand = nil
         s.last_y = nil
@@ -818,6 +818,7 @@ local function close_menu(p)
         game.sound("chest_shut", game.entity(p).pos, 0.2)
     end
     s.menu, s.chest, s.kiln = nil, nil, nil
+    s.shut = game.time()
     game.ui(p, "hud")
     game.ui_set(p, "cur", nil)
     for _, stack in back do
@@ -1017,7 +1018,14 @@ local function click_slot(p, id, right, shift)
     refresh(p)
 end
 
+local save
 game.on("ui_click", function(p, id, _, button, shift)
+    if id == "m_quit" and st(p).menu == "menu" then
+        close_menu(p)
+        save(p)
+        game.quit(p)
+        return
+    end
     click_slot(p, id, button == "right", shift)
 end)
 
@@ -2292,6 +2300,18 @@ end
 
 game.on("action", function(p, which, aim, eye)
     local s = st(p)
+    if which == "menu" then
+        -- Esc shuts what is open, or opens the menu. It also presses a "close" button, before
+        -- or after this: once shut, it stays shut for a moment.
+        if s.menu then
+            close_menu(p)
+        elseif not s.restoring and game.time() - (s.shut or -9) > 0.3 then
+            open_menu(p, "menu")
+            game.ui_set(p, "m_note", if #game.players() == 1 then "Nothing can hurt you while this is open. The day goes on." else "The others play on.")
+            game.sound_to(p, "ui_click", 0.1)
+        end
+        return
+    end
     if health.is_dead(p) or s.restoring then
         return
     end
@@ -2385,6 +2405,9 @@ end)
 -- Armour turns away blows (not hunger or falls), and wears.
 health.filter(function(id, amount, by)
     -- a boss's warned blows go through armour: dodge them instead
+    if state[id] and state[id].menu == "menu" and #game.players() == 1 then
+        return 0
+    end
     local cut = if by and by ~= id and state[id] and not bosses.piercing then armour_cut(id) else 0
     if cut > 0 then
         for i = BAG + 1, SLOTS do
@@ -2692,7 +2715,7 @@ game.on("join", function(p)
     local s = st(p)
     s.restoring = true
     game.set_inventory(p, false)
-    game.set_keys({ key0 = { "R", "0" } }, p)
+    game.set_keys({ key0 = { "R", "0" }, own_menu = true }, p)
     game.block_cursor(p, 1, REACH)
     s.food = game.data(p, "food") or 100
     if game.data(p, "bag1") or game.data(p, "started") == 3 then
@@ -2798,7 +2821,7 @@ game.on("join", function(p)
     begin()
 end)
 
-local function save(p)
+function save(p)
     local s, e = state[p], game.entity(p)
     if not s or s.restoring then
         return

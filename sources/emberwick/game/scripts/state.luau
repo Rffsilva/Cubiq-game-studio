@@ -4,6 +4,7 @@
 local S = {flames = {ember = true}, lamps = {}, done = {}, glimmers = 0, hearts = 0, pole = 0, oil = 0, pages = 0, buns = 0, bun_max = 0}
 S.busy = false     -- a story scene is running: nobody fights
 S.started = false
+S.paused = false   -- everybody has the menu or the journal open: nothing attacks
 S.dirty = false
 S.FLAMES = {"ember", "tide", "blast", "gale"}
 local NUMBERS = {"glimmers", "hearts", "pole", "oil", "pages", "buns", "bun_max"}

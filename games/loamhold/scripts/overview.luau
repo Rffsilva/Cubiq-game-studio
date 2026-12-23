@@ -28,7 +28,7 @@ local UP = { 16, 22, 28, 36, 46 } -- heights the wheel goes through
 local KEYS = {
     key1 = { "MouseLeft", "1" }, key2 = { "MouseRight", "2" }, key3 = { "W", "Up" }, key4 = { "S", "Down" }, key5 = { "A", "Left" }, key6 = { "D", "Right" },
     key7 = "Space", key8 = "Q", key9 = { "Tab", "Period" }, key0 = "F", drop = { "X", "Delete" }, inventory = "R", interact = "E",
-    forward = false, back = false, left = false, right = false, jump = false, run = false, primary = false, secondary = false,
+    forward = false, back = false, left = false, right = false, jump = false, run = false, primary = false, secondary = false, own_menu = true,
 }
 
 -- (W, S, A, D: how far forward, how far right)

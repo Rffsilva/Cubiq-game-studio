@@ -1,6 +1,7 @@
 -- The player: walking, the pole, the lantern's four flames, dodging, gliding, falling in the water.
 -- world: none
 local U = require("util")
+local Look = require("look")
 local S = require("state")
 local C = require("cast")
 local F = require("foes")
@@ -58,7 +59,9 @@ function H.set_max()
 end
 function H.join(p)
     H.list[p] = {fuel = H.max_fuel(), flame = "ember", combo = 0, combo_at = 0, busy = 0, cast_at = 0, dodge_at = 0, dry = game.entity(p).pos, dry_t = 0, wet = 0, air = 0}
-    game.rig(p, C.hero.rig)
+    game.set_keys({own_menu = true}, p)
+    Look.join(p)
+    game.rig(p, Look.rig(C.hero.rig))
     lantern(p, "ember")
     camera(p)
     game.set_inventory(p, false)
@@ -66,12 +69,21 @@ function H.join(p)
     H.numbers(p)
     game.set_prop(p, "max_hp", H.max_hp())
 end
-function H.leave(p) H.list[p] = nil end
+function H.leave(p) H.list[p] = nil H.menu() end
+-- a player's open menu ("menu", "journal") or nil; the world waits when everybody has one open
+function H.menu(p, what)
+    if p and H.list[p] then
+        H.list[p].menu = what
+        if not what then H.list[p].shut = U.now() end
+    end
+    S.paused = next(H.list) ~= nil
+    for _, h in H.list do if not h.menu then S.paused = false end end
+end
 
 -- ------------------------------------------------------------------ getting hurt
 function H.hurt(p, amount, by, how)
     local h, e = H.list[p], game.entity(p)
-    if not h or not e or e.props.dead or S.busy or U.now() < (h.safe or 0) then return false end
+    if not h or not e or e.props.dead or S.busy or S.paused or U.now() < (h.safe or 0) then return false end
     how = how or {}
     h.safe = U.now() + 0.55
     h.hurt_at = U.now()

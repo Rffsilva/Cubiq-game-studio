@@ -5,6 +5,7 @@
 --   The Moth King: light the four mirrors, and the light brings him down.
 -- world: none
 local U = require("util")
+local Look = require("look")
 local S = require("state")
 local C = require("cast")
 local F = require("foes")
@@ -407,7 +408,7 @@ function B.start(q, name)
     local at = q.spawn and U.v(q.spawn) or U.v(q.pos)
     if def.flies then at = U.up(at, 6) end
     local p = U.nearest(U.v(q.pos))
-    b.id = game.spawn{kind = "boss", name = c.name, pos = at, yaw = p and U.yaw_to(at, game.entity(p).pos) or 0, rig = c.rig, props = {hp = def.hp, max_hp = def.hp, keep = true}}
+    b.id = game.spawn{kind = "boss", name = c.name, pos = at, yaw = p and U.yaw_to(at, game.entity(p).pos) or 0, rig = Look.rig(c.rig), props = {hp = def.hp, max_hp = def.hp, keep = true}}
     game.set_movement({walk = c.walk, run = c.run, height = math.min(c.height, 3.6), width = c.width, jump = 0, step = 0.6, gravity = 18}, b.id)
     U.wake(b.id)
     game.light(b.id, 12, {color = c.glow or "#b4e4da", strength = 0.8, flicker = 0.3, height = c.height * 0.55, ahead = 0.6})
@@ -501,6 +502,7 @@ game.every(0.1, function()
         return
     end
     b.alone = 0
+    if S.paused and b.state == "chase" then if game.walking(b.id) then game.stop(b.id) end return end
     -- a boss is solid: whoever stands in its body is pushed out of it
     local body = b.c.width * 0.5 + 0.35
     for _, p in game.players() do

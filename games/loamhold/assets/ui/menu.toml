@@ -1,0 +1,247 @@
+description = "the menu: Esc"
+
+[[elements]]
+id = "shade"
+kind = "panel"
+anchor = "center"
+offset = [0.0, 0.0]
+size = [4000.0, 1080.0]
+background = "#00000088"
+max = "100"
+
+[[elements]]
+id = "edge"
+kind = "panel"
+anchor = "center"
+offset = [0.0, 0.0]
+size = [1170.0, 544]
+background = "#1A110BF0"
+max = "100"
+
+[[elements]]
+id = "panel"
+kind = "panel"
+anchor = "center"
+offset = [0.0, 0.0]
+size = [1160.0, 534]
+background = "#33241AFA"
+max = "100"
+
+[[elements]]
+id = "title"
+kind = "text"
+anchor = "center"
+offset = [0.0, -215.0]
+size = [1100.0, 56.0]
+text = "LOAMHOLD"
+font = 48.0
+color = "#F0DDB8"
+max = "100"
+
+[[elements]]
+id = "close"
+kind = "button"
+anchor = "center"
+offset = [-390.0, -127.0]
+size = [330.0, 60.0]
+text = "Back to the game"
+font = 27.0
+color = "#FFFFFF"
+background = "#5E7A3AFF"
+max = "100"
+
+[[elements]]
+id = "m_quit"
+kind = "button"
+anchor = "center"
+offset = [-390.0, -51.0]
+size = [330.0, 60.0]
+text = "Save and quit"
+font = 27.0
+color = "#FFFFFF"
+background = "#A34A3CFF"
+max = "100"
+
+[[elements]]
+id = "ka0"
+kind = "text"
+anchor = "center"
+offset = [-75.0, -137.0]
+size = [240.0, 30.0]
+text = "W A S D"
+font = 24.0
+color = "#E2B878"
+align = "left"
+max = "100"
+
+[[elements]]
+id = "kb0"
+kind = "text"
+anchor = "center"
+offset = [300.0, -137.0]
+size = [500.0, 30.0]
+text = "Walk, Shift runs, Space jumps"
+font = 24.0
+color = "#FFFFFF"
+align = "left"
+max = "100"
+
+[[elements]]
+id = "ka1"
+kind = "text"
+anchor = "center"
+offset = [-75.0, -95.0]
+size = [240.0, 30.0]
+text = "Left click"
+font = 24.0
+color = "#E2B878"
+align = "left"
+max = "100"
+
+[[elements]]
+id = "kb1"
+kind = "text"
+anchor = "center"
+offset = [300.0, -95.0]
+size = [500.0, 30.0]
+text = "Mine (hold), or hit"
+font = 24.0
+color = "#FFFFFF"
+align = "left"
+max = "100"
+
+[[elements]]
+id = "ka2"
+kind = "text"
+anchor = "center"
+offset = [-75.0, -53.0]
+size = [240.0, 30.0]
+text = "Right click"
+font = 24.0
+color = "#E2B878"
+align = "left"
+max = "100"
+
+[[elements]]
+id = "kb2"
+kind = "text"
+anchor = "center"
+offset = [300.0, -53.0]
+size = [500.0, 30.0]
+text = "Place, open, eat, draw the bow"
+font = 24.0
+color = "#FFFFFF"
+align = "left"
+max = "100"
+
+[[elements]]
+id = "ka3"
+kind = "text"
+anchor = "center"
+offset = [-75.0, -11.0]
+size = [240.0, 30.0]
+text = "E"
+font = 24.0
+color = "#E2B878"
+align = "left"
+max = "100"
+
+[[elements]]
+id = "kb3"
+kind = "text"
+anchor = "center"
+offset = [300.0, -11.0]
+size = [500.0, 30.0]
+text = "Inventory and crafting"
+font = 24.0
+color = "#FFFFFF"
+align = "left"
+max = "100"
+
+[[elements]]
+id = "ka4"
+kind = "text"
+anchor = "center"
+offset = [-75.0, 31.0]
+size = [240.0, 30.0]
+text = "1 to 9, wheel"
+font = 24.0
+color = "#E2B878"
+align = "left"
+max = "100"
+
+[[elements]]
+id = "kb4"
+kind = "text"
+anchor = "center"
+offset = [300.0, 31.0]
+size = [500.0, 30.0]
+text = "Pick what to hold"
+font = 24.0
+color = "#FFFFFF"
+align = "left"
+max = "100"
+
+[[elements]]
+id = "ka5"
+kind = "text"
+anchor = "center"
+offset = [-75.0, 73.0]
+size = [240.0, 30.0]
+text = "Q"
+font = 24.0
+color = "#E2B878"
+align = "left"
+max = "100"
+
+[[elements]]
+id = "kb5"
+kind = "text"
+anchor = "center"
+offset = [300.0, 73.0]
+size = [500.0, 30.0]
+text = "Drop one"
+font = 24.0
+color = "#FFFFFF"
+align = "left"
+max = "100"
+
+[[elements]]
+id = "ka6"
+kind = "text"
+anchor = "center"
+offset = [-75.0, 115.0]
+size = [240.0, 30.0]
+text = "R"
+font = 24.0
+color = "#E2B878"
+align = "left"
+max = "100"
+
+[[elements]]
+id = "kb6"
+kind = "text"
+anchor = "center"
+offset = [300.0, 115.0]
+size = [500.0, 30.0]
+text = "Special move of your suit"
+font = 24.0
+color = "#FFFFFF"
+align = "left"
+max = "100"
+
+[[elements]]
+id = "note"
+kind = "text"
+anchor = "center"
+offset = [0.0, 235.0]
+size = [1100.0, 30.0]
+text = "{m_note}"
+font = 22.0
+color = "#E2B878"
+max = "100"
+
+[preview]
+look = "Voxel"
+look_on = "1"
+m_note = "Nothing can hurt you while this is open."

@@ -14,6 +14,7 @@ styles, one sword.
 | 1 2 3 4 | Water, Lightning, Wind, Mountain |
 | R | Back to the start |
 | H | Show or hide the help |
+| Esc | The menu: the keys, back to the start, quit |
 
 Bamboo and straw can be cut too.
 

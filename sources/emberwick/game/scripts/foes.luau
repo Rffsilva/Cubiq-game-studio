@@ -1,6 +1,7 @@
 -- The creatures of the dark: gloomlings, spitters, husks and moths.
 -- world: none
 local U = require("util")
+local Look = require("look")
 local S = require("state")
 local C = require("cast")
 local health = require("kit/health")
@@ -18,7 +19,7 @@ end
 function F.make(what, pos, yaw, opts)
     opts = opts or {}
     local d = C.foes[what]
-    local id = game.spawn{kind = what, name = opts.name or d.name, pos = pos, yaw = yaw or game.random(360), rig = d.rig, props = {hp = d.hp, max_hp = d.hp, keep = true}}
+    local id = game.spawn{kind = what, name = opts.name or d.name, pos = pos, yaw = yaw or game.random(360), rig = Look.rig(d.rig), props = {hp = d.hp, max_hp = d.hp, keep = true}}
     game.set_movement({walk = d.walk, run = d.run, height = d.height, width = d.width, jump = d.heavy and 0 or 1.1, step = 0.55, gravity = 18}, id)
     U.wake(id)
     F.list[id] = {id = id, what = what, d = d, group = opts.group, state = "spawn", till = U.now() + d.spawn, home = U.v(pos), ready = U.now() + d.spawn + U.rand(0.2, 1), awake = opts.awake, voice = 0, slot = id % 3}
@@ -175,7 +176,7 @@ local function think(id, f)
         if now < f.till then return end
         F.thaw(id)
     end
-    if S.busy then if game.walking(id) then game.stop(id) end return end
+    if S.busy or S.paused then if game.walking(id) then game.stop(id) end return end
     local d = f.d
     local target, far = U.nearest(e.pos, f.awake and 34 or d.sight)
     if not target then

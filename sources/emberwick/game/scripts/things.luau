@@ -2,6 +2,7 @@
 -- rock, updrafts, people, sounds. Built from places.luau, which the map makers wrote.
 -- world: none
 local U = require("util")
+local Look = require("look")
 local S = require("state")
 local C = require("cast")
 local F = require("foes")
@@ -287,7 +288,7 @@ local people = {}
 T.people = people
 function T.person(q)
     local c = C.people[q.who]
-    local id = game.spawn{kind = q.who == "soot" and "cat" or "npc", name = c.name, pos = q.pos, yaw = q.yaw or 0, rig = c.rig, script = "thing"}
+    local id = game.spawn{kind = q.who == "soot" and "cat" or "npc", name = c.name, pos = q.pos, yaw = q.yaw or 0, rig = Look.rig(c.rig), script = "thing"}
     people[q.who] = {id = id, q = q, c = c, yaw = q.yaw or 0}
     if c.idle then game.play(id, c.idle) end
     uses[id] = function(p) if T.on_talk then T.on_talk(p, q.who, id) end end

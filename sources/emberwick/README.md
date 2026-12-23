@@ -49,6 +49,8 @@ python3 -c "import sys; sys.path[:0]=['cast','lib']; import monsters; from mcp i
 
 ## The smooth version
 
+`../../tools/smooth emberwick OUT` makes a copy that holds both looks, with the choice in the Esc menu. (The menu's screen is `games/emberwick/assets/ui/menu.toml`; `build.py` leaves it alone.)
+
 `./make-smooth.sh /tmp/emberwick-smooth` copies the game and lays `smooth/` over it: smooth people and monsters, everything else the same. It needs an engine with [Cubiq-Engine PR 113](https://github.com/Rffsilva/Cubiq-Engine/pull/113), which was not merged on 2026-12-23, so 0.7.0 cannot draw it.
 
 ## Test

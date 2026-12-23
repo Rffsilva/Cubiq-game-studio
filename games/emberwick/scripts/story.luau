@@ -1,6 +1,7 @@
 -- The story: who says what when, winning the flames, the keepers' gate, the ending.
 -- world: none
 local U = require("util")
+local Look = require("look")
 local S = require("state")
 local C = require("cast")
 local F = require("foes")
@@ -221,39 +222,62 @@ function Y.ending(p)
         end)
     end)
 end
+-- the journal (I) and the menu (Esc)
+local function shut(p)
+    local h = H.list[p]
+    if not h or not h.menu then return end
+    if h.menu == "menu" then game.ui(p, "hud") end
+    H.menu(p, nil)
+    game.ui_set(p, "journal", nil)
+    game.sound_to(p, "ui_ok", 0.6)
+end
+local function journal(p)
+    H.menu(p, "journal")
+    game.sound_to(p, "ui_move", 0.6)
+    local lit, all = T.lamp_count()
+    local text = {}
+    for i = 1, S.pages do table.insert(text, i .. ".  " .. T.PAGES[(i - 1) % #T.PAGES + 1]) end
+    game.ui_set(p, "j_pages", #text > 0 and table.concat(text, "\n") or "No pages of Maren's log yet.")
+    game.ui_set(p, "j_lamps", "Lamps lit   " .. lit .. " / " .. all)
+    game.ui_set(p, "j_hearts", "Lamp hearts   " .. S.hearts .. "      Lamp oil   " .. S.oil .. "      Pole   " .. ({"ash wood", "shod in iron", "lamp steel"})[S.pole + 1])
+    local got = {}
+    for _, f in S.FLAMES do if S.flames[f] then table.insert(got, H.NAMES[f] .. ": " .. H.WHAT[f]) end end
+    game.ui_set(p, "j_flames", table.concat(got, "\n"))
+    game.ui_set(p, "journal", true)
+end
+game.on("action", function(p, which)
+    local h = H.list[p]
+    if not h then return end
+    if which == "inventory" and not S.busy then
+        if h.menu then shut(p) else journal(p) end
+    elseif which == "menu" then
+        -- Esc also presses a "close" button, before or after this: once shut, it stays shut for a moment
+        if h.menu then shut(p) return end
+        if U.now() - (h.shut or -9) < 0.3 or game.end_talk(p) then return end
+        H.menu(p, "menu")
+        Look.show(p)
+        game.ui_set(p, "m_note", if B.now then "No way back to the lamp in the middle of a fight." elseif S.paused then "Nothing can hurt you while this is open." else "The others play on.")
+        game.sound_to(p, "ui_move", 0.6)
+        game.ui(p, "menu")
+    end
+end)
 game.on("ui_click", function(p, id)
     if id == "end_close" then game.ui_set(p, "ended", nil) game.sound_to(p, "ui_ok", 0.6) U.note(p, "The island is yours to walk. Everyone would like a word.", 6)
-    elseif id == "close" then game.ui_set(p, "journal", nil) if H.list[p] then H.list[p].menu = nil end game.sound_to(p, "ui_ok", 0.6)
-    elseif id == "to_lamp" and not S.busy and not B.now and H.list[p] then      -- for anyone who is stuck: nothing is lost, only the way
+    elseif id == "close" then shut(p)
+    elseif id == "m_journal" then shut(p) journal(p)
+    elseif id == "m_look" then Look.set(not Look.smooth) game.sound_to(p, "ui_ok", 0.6)
+    elseif id == "m_quit" then S.flush() game.quit(p)
+    elseif (id == "to_lamp" or id == "m_lamp") and not S.busy and not B.now and H.list[p] then      -- for anyone who is stuck: nothing is lost, only the way
+        shut(p)
         local e = game.entity(p)
         local at = e and e.props.checkpoint
-        game.ui_set(p, "journal", nil)
-        H.list[p].menu, H.list[p].gliding = nil, nil
+        H.list[p].gliding = nil
         if not at then return end
         game.set_motion(p, nil)
         game.move(p, U.up(at, 0.1))
         game.sound_to(p, "checkpoint", 0.7)
         U.note(p, "You follow the light back to the last lamp.", 3)
     end
-end)
--- the journal: I
-game.on("action", function(p, which)
-    if which ~= "inventory" or S.busy or not H.list[p] then return end
-    local on = not H.list[p].menu
-    H.list[p].menu = on or nil
-    game.sound_to(p, "ui_move", 0.6)
-    if on then
-        local lit, all = T.lamp_count()
-        local text = {}
-        for i = 1, S.pages do table.insert(text, i .. ".  " .. T.PAGES[(i - 1) % #T.PAGES + 1]) end
-        game.ui_set(p, "j_pages", #text > 0 and table.concat(text, "\n") or "No pages of Maren's log yet.")
-        game.ui_set(p, "j_lamps", "Lamps lit   " .. lit .. " / " .. all)
-        game.ui_set(p, "j_hearts", "Lamp hearts   " .. S.hearts .. "      Lamp oil   " .. S.oil .. "      Pole   " .. ({"ash wood", "shod in iron", "lamp steel"})[S.pole + 1])
-        local got = {}
-        for _, f in S.FLAMES do if S.flames[f] then table.insert(got, H.NAMES[f] .. ": " .. H.WHAT[f]) end end
-        game.ui_set(p, "j_flames", table.concat(got, "\n"))
-    end
-    game.ui_set(p, "journal", on or nil)
 end)
 T.on_crack.pass_2 = function() S.flag("pass") U.note(nil, "The cliff road is open.", 4) end
 T.on_crack.pass_1 = T.on_crack.pass_2

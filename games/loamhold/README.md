@@ -14,6 +14,7 @@ down for ore, and get home before dark.
 | 1 to 9, wheel | Pick what to hold |
 | Q | Drop one |
 | R | The special move of the suit you wear |
+| Esc | The menu: the keys, save and quit |
 
 ## Your own town
 

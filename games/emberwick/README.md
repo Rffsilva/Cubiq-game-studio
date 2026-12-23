@@ -15,6 +15,7 @@ and somebody has to go up and light it. One player, 30 to 45 minutes. The game s
 | Q | dodge |
 | E | use, talk, light a lamp |
 | I | journal, and the way back to the last lamp if you are stuck |
+| Esc | the menu: keys, journal, the way back to the last lamp, save and quit |
 
 It needs engine 0.7.0 or newer; the release after 0.7.0 draws the towns in full detail.
 
