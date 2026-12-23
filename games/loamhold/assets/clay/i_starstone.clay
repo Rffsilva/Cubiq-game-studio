@@ -1,0 +1,11 @@
+model i_starstone "a five-pointed star sleeping in stone"
+style painted round=0
+color a #b48cff glow=0.5
+color b #6a46d8 glow=0.2
+color r #544e66
+ball at=0,0.3,0 size=0.5,0.5,0.5 sides=7 color=r
+cyl 0,0.36,0 0.000,0.780,0.000 r=0.15,0.01 sides=5 color=a
+cyl 0,0.36,0 -0.399,0.490,0.000 r=0.15,0.01 sides=5 color=b
+cyl 0,0.36,0 -0.247,0.020,0.000 r=0.15,0.01 sides=5 color=a
+cyl 0,0.36,0 0.247,0.020,0.000 r=0.15,0.01 sides=5 color=b
+cyl 0,0.36,0 0.399,0.490,0.000 r=0.15,0.01 sides=5 color=a

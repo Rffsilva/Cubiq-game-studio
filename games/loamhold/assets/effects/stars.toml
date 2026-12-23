@@ -1,0 +1,14 @@
+description = "little stars round the head: stunned"
+burst = 7
+rate = 0.0
+duration = 0.0
+life = [0.45, 0.7]
+speed = [0.7, 1.1]
+direction = [0.0, 0.2, 0.0]
+spread = 180.0
+radius = 0.25
+gravity = 0.0
+drag = 1.0
+size = [0.07, 0.04]
+materials = ["fx_holy_a", "fx_holy_b"]
+spin = true

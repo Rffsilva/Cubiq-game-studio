@@ -1,0 +1,53 @@
+meant cold chain drags a foe len=0.4-1.6
+gain 4.8
+voice v276
+  noise 1 lp=3150 hp=1300
+  amp 0.004 0.045 0 0.02
+  level -1.0
+voice v277
+  osc sine fm=2.76:3 fmdecay=0.060 hp=900
+  osc sine semi=7 cents=30 level=0.4 fm=1.41:2 fmdecay=0.036
+  amp 0.004 0.12 0 0.048
+  level -4.0
+voice v278
+  osc pink
+  filter bp cut=1500 res=0.35 env=-1 a=0.195 d=0.455
+  amp 0.195 0.455 0 0.08
+  level 0.0
+voice v279
+  osc tri fm=1.5:2.5 fmdecay=0.6
+  osc sine level=0.5
+  osc pink level=0.3
+  filter lp cut=2300 env=1 a=0.180 d=0.420
+  pitch slide=7
+  amp 0.04 0.480 0.4 0.240
+  tremolo 11 0.3
+  reverb 0.3 0.7
+  level -6.0
+at 0.005 v276 x 0.04 0.72
+at 0.018 v276 x 0.04 0.98
+at 0.034 v276 x 0.04 0.84
+at 0.075 v276 x 0.04 0.33
+at 0.078 v276 x 0.04 0.72
+at 0.123 v276 x 0.04 0.72
+at 0.176 v276 x 0.04 0.68
+at 0.219 v276 x 0.04 0.88
+at 0.337 v276 x 0.04 0.87
+at 0.381 v276 x 0.04 0.97
+at 0.410 v276 x 0.04 0.65
+at 0.448 v276 x 0.04 0.44
+at 0.459 v276 x 0.04 0.33
+at 0.503 v276 x 0.04 0.97
+at 0.506 v276 x 0.04 0.85
+at 0.508 v276 x 0.04 0.44
+at 0.511 v276 x 0.04 0.60
+at 0.563 v276 x 0.04 0.46
+at 0.583 v276 x 0.04 0.32
+at 0.592 v276 x 0.04 0.59
+at 0.050 v277 G5 0.12
+at 0.170 v277 G5 0.12
+at 0.280 v277 G5 0.12
+at 0.390 v277 G5 0.12
+at 0.500 v277 G5 0.12
+at 0.000 v278 x 0.650
+at 0.000 v279 G4 0.60

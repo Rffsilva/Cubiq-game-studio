@@ -1,0 +1,11 @@
+model i_hide_helmet "a hide helmet with a crest and cheek guards"
+style painted round=0
+color main #a8713f
+color dark #6f4525
+color trim #d9b98a
+plate 0.160,0.420 0.180,0.620 0.300,0.800 0.500,0.870 0.700,0.800 0.820,0.620 0.840,0.420 plane=side thick=0.16 at=0,0,0 color=main
+plate 0.160,0.440 0.360,0.440 0.330,0.240 0.240,0.120 0.160,0.240 plane=side thick=0.15 at=0,0,0 color=main
+plate 0.840,0.440 0.640,0.440 0.670,0.240 0.760,0.120 0.840,0.240 plane=side thick=0.15 at=0,0,0 color=main
+plate 0.130,0.400 0.870,0.400 0.870,0.480 0.130,0.480 plane=side thick=0.18 at=0,0,0 color=dark
+plate 0.460,0.460 0.540,0.460 0.530,0.240 0.500,0.190 0.470,0.240 plane=side thick=0.18 at=0,0,0 color=dark
+plate 0.450,0.500 0.550,0.500 0.560,0.950 0.500,0.990 0.440,0.950 plane=side thick=0.2 at=0,0,0 color=trim

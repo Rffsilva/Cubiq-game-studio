@@ -1,0 +1,40 @@
+meant pickaxe on metal ore len=0.05-0.6 noise=0.2-1
+gain 9.2
+voice v385
+  noise 1 color=pink lp=2108 hp=600
+  amp 0.004 0.171 0 0.086
+  level 2.0
+voice v386
+  osc pink
+  filter hp cut=300
+  filter lp cut=1600 res=0.15 env=-0.8 a=0.004 d=0.180
+  amp 0.006 0.192 0 0.048
+  level 0.0
+voice v387
+  osc tri fixed=646
+  osc sine fixed=1750 level=0.45
+  osc pink level=0.5 lp=2600
+  pitch from=3 time=0.02
+  amp 0.002 0.06 0 0.03
+  level -3.0
+voice v388
+  osc sine fixed=1015
+  osc sine fixed=2355 level=0.5
+  osc sine fixed=3929 level=0.25
+  amp 0.001 0.18 0 0.090
+  level -9.0
+voice v389
+  noise 1 color=pink lp=1785 hp=800
+  amp 0.004 0.021 0 0.02
+  level -6.0
+at 0.000 v385 x 0.171 1
+at 0.000 v386 x 0.192
+at 0.000 v387 x 0.060
+at 0.000 v388 x 0.180
+at 0.045 v389 x 0.04 0.44
+at 0.057 v389 x 0.04 0.37
+at 0.096 v389 x 0.04 0.65
+at 0.108 v389 x 0.04 0.57
+at 0.174 v389 x 0.04 0.82
+at 0.176 v389 x 0.04 0.60
+at 0.218 v389 x 0.04 0.70

@@ -1,0 +1,13 @@
+model wp_duskfangs "a crescent war blade with a violet eye"
+style painted round=0
+color steel #c9ffb0 rough=0.3
+color dark #3a2456
+color eye #b04cff glow=1
+color bone #e6ecd8
+cyl -0.02,-0.12,0 -0.02,0.12,0 r=0.024 color=dark
+tube -0.02,-0.12,0 0.08,-0.3,0 0.02,-0.52,0 r=0.05x0.03,0.09x0.026,0.008 wide=front color=dark
+tube -0.02,0.12,0 0.08,0.3,0 0.02,0.56,0 r=0.05x0.03,0.09x0.026,0.008 wide=front color=dark
+tube 0.06,-0.14,0 0.155,-0.3,0 0.07,-0.56,0 r=0.02x0.018,0.03x0.016,0.005 wide=front color=steel
+tube 0.06,0.14,0 0.155,0.3,0 0.07,0.6,0 r=0.02x0.018,0.03x0.016,0.005 wide=front color=steel
+ball at=0.05,0.2,0 size=0.07,0.09,0.07 color=eye
+ball at=0.05,-0.2,0 size=0.07,0.09,0.07 color=eye

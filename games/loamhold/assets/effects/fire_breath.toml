@@ -1,0 +1,14 @@
+description = "a jet of fire"
+burst = 26
+rate = 60.0
+duration = 0.18
+life = [0.35, 0.6]
+speed = [9.0, 16.0]
+direction = [1.0, 0.0, 0.0]
+spread = 13.0
+radius = 0.0
+gravity = 1.5
+drag = 1.2
+size = [0.1, 0.3]
+materials = ["fx_fire_a", "fx_fire_b", "fx_fire_c", "fx_fire_c"]
+spin = true

@@ -1,0 +1,21 @@
+meant wooden door opens len=0.35-1.2
+gain 2.8
+voice v49
+  osc saw fixed=330
+  noise 0.6 color=pink
+  filter bp cut=1300 res=0.5 env=0.7 a=0.3 d=0.2
+  pitch slide=6
+  tremolo 23 0.85
+  amp 0.05 0.4 0.6 0.08
+  level 7.0
+voice v50
+  noise 1 color=pink lp=2480 hp=900
+  amp 0.004 0.114 0 0.057
+  level -3.0
+voice v51
+  noise 1 color=pink lp=1550 hp=300
+  amp 0.004 0.114 0 0.057
+  level -6.0
+at 0.000 v49 x 0.5
+at 0.000 v50 x 0.114 1
+at 0.520 v51 x 0.114 1

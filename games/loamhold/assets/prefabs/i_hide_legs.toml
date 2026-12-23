@@ -1,0 +1,46 @@
+format = 1
+model = "e72b96b387b0c5fbf259c1ba95f2ffba"
+size = [
+    10,
+    15,
+    3,
+]
+solid = 266
+description = "hide leg guards on a belt"
+source = "written in Clay (assets/clay/i_hide_legs.clay)"
+created = "2026-12-23T11:39:30Z"
+materials = [
+    [
+    2277,
+    100,
+],
+    [
+    2279,
+    72,
+],
+    [
+    2276,
+    66,
+],
+    [
+    2280,
+    22,
+],
+    [
+    2281,
+    5,
+],
+    [
+    2278,
+    1,
+],
+]
+
+[fine]
+model = "4563f8116a56eedadb9358c9541bdc1c"
+size = [
+    40,
+    58,
+    12,
+]
+detail = 4

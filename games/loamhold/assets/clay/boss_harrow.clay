@@ -1,0 +1,63 @@
+model boss_harrow "the Harrow King: a gaunt scarecrow king in a ragged coat, sickle in hand"
+style painted round=0.02
+color burlap #c9a96e to=#a58449 along=down rough=0.95
+color coat #4b3a5c to=#2a1f33 along=down rough=0.95
+color coat2 #6a4a78
+color rust #b05a30 rough=0.6 metal=0.4
+color straw #e8c65e rough=0.95
+color straw2 #c79a36
+color dark #1b1420
+color ember #ff9a2e glow=1
+color wood #7a5230
+color steel #cfd8e2 rough=0.35 metal=0.7
+meant head=1 arm=2 leg=2 crown=1 sickle=1
+part hips at=0,2.2,0
+  box at=0,0.1,0 size=0.6,0.5,0.95 round=0.08 color=coat
+  tube 0,0.12,0.5 0.1,-0.5,0.62 0.05,-1.35,0.72 r=0.24x0.07,0.26x0.06,0.1x0.04 pair color=coat
+  tube -0.3,0.12,0.2 -0.42,-0.6,0.26 -0.5,-1.6,0.28 r=0.24x0.07,0.28x0.06,0.1x0.04 pair wide=right color=coat
+  tube 0.3,0.1,0.2 0.36,-0.5,0.26 0.36,-1.2,0.3 r=0.2x0.06,0.22x0.05,0.08x0.04 pair wide=right color=coat2
+  ring r=0.44 thick=0.09 at=0,0.28,0 color=wood
+part spine on hips at=0,0.3,0
+  box at=0,0.24,0 size=0.42,0.6,0.7 round=0.1 color=coat
+  tube 0.22,0.0,0 0.24,0.3,0 r=0.05 color=straw
+part chest on spine at=0,0.48,0
+  hull -0.25,0,-0.35 -0.25,0,0.35 0.25,0,-0.35 0.25,0,0.35 -0.42,0.75,-0.72 -0.42,0.75,0.72 0.3,0.7,-0.68 0.3,0.7,0.68 0,0.95,-0.3 0,0.95,0.3 round=0.05 color=coat
+  ball at=0.26,0.42,0 size=0.3,0.5,0.34 color=dark
+  ball at=0.3,0.42,0 size=0.22,0.3,0.2 color=ember
+  tube 0.33,0.2+0.16*i,-0.24 0.4,0.17+0.16*i,0 0.33,0.2+0.16*i,0.24 r=0.03 copies=4 color=straw2
+  tube 0.02-0.12*i,0.86,0.55+0.05*i 0.05-0.2*i,1.12,0.85+0.1*i r=0.05,0.015 copies=4 pair color=straw
+  ball at=-0.02,0.76,0.72 size=0.5,0.34,0.44 blend=0.05 pair color=rust
+part neck on chest at=0,0.9,0
+  cyl at=0,0.1,0 r=0.13 height=0.34 color=burlap
+  tube 0.2*cos(i*45),0.12,0.24*sin(i*45) 0.44*cos(i*45),-0.02,0.5*sin(i*45) r=0.05,0.012 copies=8 color=straw
+part head on neck at=0,0.2,0
+  ball at=0.02,0.42,0 size=0.8,0.94,0.8 color=burlap
+  ball at=0.1,0.14,0 size=0.56,0.36,0.5 blend=0.12 color=burlap
+  dent ball at=0.38,0.48,0.18 size=0.2,0.24,0.24 by=0.05 pair
+  paint ball at=0.42,0.48,0.18 size=0.3,0.22,0.24 pair color=dark
+  ball at=0.35,0.48,0.18 size=0.1,0.1,0.12 pair color=ember
+  tube 0.33,0.24,-0.28 0.44,0.14,-0.1 0.44,0.14,0.1 0.33,0.24,0.28 r=0.045 color=dark
+  cyl 0.4,0.1,-0.2+0.1*i 0.4,0.26,-0.2+0.1*i r=0.014 copies=5 color=straw2
+part crown on head at=0,0.78,0
+  ring r=0.42 thick=0.07,0.16 color=rust
+  cyl 0.42*cos(i*45),0.0,0.42*sin(i*45) 0.52*cos(i*45),0.42+0.16*(i%2),0.52*sin(i*45) r=0.12,0.015 sides=4 copies=8 color=rust
+  ball at=0.46,0.02,0 size=0.12,0.16,0.14 color=ember
+part arm on chest at=0,0.74,0.74 pair
+  tube 0,0.02,0 0,-0.72,0 r=0.17,0.13 color=coat
+part elbow on arm at=0,-0.74,0
+  tube 0,0.05,0 0,-0.5,0 r=0.13,0.2 color=coat
+  tube 0.1*cos(i*60),-0.4,0.1*sin(i*60) 0.2*cos(i*60),-0.74,0.2*sin(i*60) r=0.04,0.012 copies=6 color=straw
+part hand on elbow at=0,-0.68,0
+  ball at=0,-0.08,0 size=0.22,0.26,0.16 color=burlap
+  tube 0.1-0.07*i,-0.12,0 0.16-0.09*i,-0.32,0.02 0.2-0.09*i,-0.46,-0.02 r=0.035,0.03,0.012 copies=4 color=straw2
+part sickle on hand_r at=0.05,-0.2,0 aim=1,0.1,0
+  cyl 0,-0.5,0 0,1.5,0 r=0.055 color=wood
+  ring r=0.07 thick=0.05,0.12 at=0,1.35,0 color=rust
+  tube 0,1.45,0 -0.42,1.85,0 -1.0,1.7,0 -1.3,1.15,0 r=0.05x0.13,0.05x0.17,0.04x0.13,0.02 wide=up color=steel
+part leg on hips at=0,-0.02,0.27 pair
+  tube 0,0,0 0,-0.98,0 r=0.17,0.13 color=dark
+part knee on leg at=0,-1.0,0
+  tube 0,0.04,0 0,-0.85,0 r=0.13,0.11 color=dark
+  tube 0.09*cos(i*60),-0.62,0.09*sin(i*60) 0.2*cos(i*60),-1.05,0.2*sin(i*60) r=0.05,0.015 copies=6 color=straw
+part foot on knee at=0,-1.0,0
+  ball at=0.12,-0.08,0 size=0.56,0.22,0.3 color=wood

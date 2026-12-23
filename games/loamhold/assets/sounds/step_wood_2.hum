@@ -1,0 +1,18 @@
+meant footstep
+gain 7.5
+voice v471
+  noise 1 color=pink lp=1934 hp=240
+  amp 0.004 0.095 0 0.048
+  level 0.0
+voice v472
+  osc brown lp=900
+  filter bp cut=660 res=0.45
+  amp 0.002 0.13 0 0.05
+  level 5.0
+voice v473
+  noise 1 color=pink lp=1612 hp=500
+  amp 0.004 0.095 0 0.048
+  level -3.0
+at 0.000 v471 x 0.095 1
+at 0.000 v472 x 0.14
+at 0.075 v473 x 0.095 1

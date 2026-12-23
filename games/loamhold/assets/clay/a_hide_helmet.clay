@@ -1,0 +1,13 @@
+model a_hide_helmet "hide helmet"
+style painted round=0.006
+color a #9a6438 rough=0.95
+color d #5e3a20 rough=0.95
+color l #d9b98a rough=1
+color g #c8962e metal=0.4
+part main at=0,2,0
+  box at=0,0.17,0 size=0.35,0.3,0.35 round=0.05 color=a
+  cut box at=0.1,0.09,0 size=0.3,0.2,0.24 round=0.02 color=d
+  cut box at=0,0.14,0 size=0.292,0.292,0.292 color=d
+  ball at=0,0.31,0 size=0.3,0.14,0.3 blend=0.02 color=a
+  ring r=0.2 thick=0.05,0.06 at=0,0.21,0 color=l
+  ball at=0.0,0.33,0.13 size=0.09,0.12,0.07 pair color=d

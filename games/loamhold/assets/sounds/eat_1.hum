@@ -1,0 +1,27 @@
+meant munch len=0.08-0.4 noise=0.5-1
+gain 10.5
+voice v18
+  noise 1 color=pink lp=1612 hp=420
+  amp 0.004 0.133 0 0.067
+  level 0.0
+voice v19
+  osc brown lp=1200
+  filter bp cut=790 res=0.35 env=0.7 a=0.05 d=0.1
+  amp 0.02 0.16 0 0.05
+  tremolo 24 0.6
+  level 6.0
+voice v20
+  noise 1 color=pink lp=2100 hp=700
+  amp 0.004 0.03 0 0.02
+  level -8.0
+at 0.000 v18 x 0.133 1
+at 0.082 v18 x 0.133 1
+at 0.000 v19 x 0.2
+at 0.021 v20 x 0.04 0.56
+at 0.046 v20 x 0.04 0.78
+at 0.055 v20 x 0.04 0.85
+at 0.101 v20 x 0.04 0.47
+at 0.114 v20 x 0.04 0.35
+at 0.122 v20 x 0.04 0.64
+at 0.147 v20 x 0.04 0.46
+at 0.149 v20 x 0.04 0.66

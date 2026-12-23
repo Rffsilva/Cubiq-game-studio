@@ -1,0 +1,14 @@
+description = "a burst of fire, sparks and smoke"
+burst = 160
+rate = 40.0
+duration = 0.6
+life = [0.4, 1.8]
+speed = [3.0, 9.0]
+direction = [0.0, 1.0, 0.0]
+spread = 180.0
+radius = 0.3
+gravity = -2.0
+drag = 2.2
+size = [0.35, 0.08]
+materials = ["lib_spark", "lib_flame", "lib_ember", "lib_smoke"]
+spin = true

@@ -1,0 +1,38 @@
+format = 1
+model = "b0ff3fb966337faf2db79214db21106c"
+size = [
+    4,
+    5,
+    4,
+]
+solid = 20
+description = "star shoulder"
+source = "written in Clay (assets/clay/a_star_arm.clay)"
+created = "2026-12-22T20:40:34Z"
+materials = [
+    [
+    1754,
+    12,
+],
+    [
+    1752,
+    4,
+],
+    [
+    1753,
+    3,
+],
+    [
+    1755,
+    1,
+],
+]
+
+[fine]
+model = "032ffc860450a182da3bb74dac23f9d8"
+size = [
+    16,
+    17,
+    16,
+]
+detail = 4

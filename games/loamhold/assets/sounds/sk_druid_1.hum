@@ -1,0 +1,26 @@
+meant moonbeam falls len=0.6-2.4
+gain -4.4
+voice v240
+  osc sine fm=2:1 fmdecay=0.270
+  osc sine oct=1 level=0.18
+  amp 0.002 0.9 0 0.450
+  reverb 0.2 0.6
+  level 0.0
+voice v241
+  osc tri
+  osc sine oct=1 level=0.35
+  filter lp cut=2600 env=1 a=0.06 d=0.9
+  amp 0.06 0.540 0.5 0.540
+  reverb 0.3 0.7
+  level -5.0
+voice v242
+  noise 1 lp=3410 hp=900
+  amp 0.004 0.133 0 0.067
+  level -10.0
+at 0.000 v240 B6 0.90 0.5
+at 0.080 v240 F#6 0.90 0.6
+at 0.160 v240 D6 0.90 0.7
+at 0.240 v240 B5 0.90 0.9
+at 0.240 v241 B4 0.90 0.6
+at 0.240 v241 F#5 0.90 0.5
+at 0.240 v242 x 0.133 1

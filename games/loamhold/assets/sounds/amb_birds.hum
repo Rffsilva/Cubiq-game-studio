@@ -1,0 +1,35 @@
+meant birdsong far off len=0.2-6
+gain -4.5
+voice v422
+  osc sine
+  osc sine oct=1 level=0.08
+  pitch slide=-5
+  amp 0.012 0.08 0.6 0.04
+  delay 0.17 0.25 0.12
+  level 0.0
+voice v423
+  osc sine
+  osc sine oct=1 level=0.08
+  pitch slide=7
+  amp 0.012 0.08 0.6 0.04
+  delay 0.17 0.25 0.12
+  level 0.0
+voice v424
+  osc sine
+  osc sine oct=1 level=0.08
+  pitch slide=7
+  amp 0.012 0.08 0.6 0.04
+  delay 0.17 0.25 0.12
+  level 0.0
+at 0.050 v422 A6 0.108 0.77
+at 0.208 v422 A6 0.108 0.77
+at 0.366 v422 A6 0.108 0.77
+at 0.524 v422 A6 0.108 0.77
+at 1.430 v422 D7 0.139 0.75
+at 1.618 v422 D7 0.139 0.75
+at 1.807 v422 D7 0.139 0.75
+at 0.997 v423 B6 0.097 0.84
+at 2.521 v423 B6 0.158 0.64
+at 3.146 v423 B6 0.114 0.77
+at 3.311 v423 B6 0.114 0.77
+at 2.226 v424 A6 0.092 0.71

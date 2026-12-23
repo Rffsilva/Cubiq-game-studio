@@ -1,0 +1,46 @@
+format = 1
+model = "0c8ed2f02378a304276cc7498028d5d0"
+size = [
+    12,
+    14,
+    3,
+]
+solid = 278
+description = "a starstone helmet with a crest and cheek guards"
+source = "written in Clay (assets/clay/i_star_helmet.clay)"
+created = "2026-12-23T11:39:32Z"
+materials = [
+    [
+    2535,
+    70,
+],
+    [
+    2534,
+    67,
+],
+    [
+    2533,
+    61,
+],
+    [
+    2536,
+    58,
+],
+    [
+    2538,
+    14,
+],
+    [
+    2537,
+    8,
+],
+]
+
+[fine]
+model = "05071d5577d4cc91a8f1c7c823f84978"
+size = [
+    48,
+    55,
+    12,
+]
+detail = 4

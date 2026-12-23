@@ -1,0 +1,10 @@
+model a_star_chest "star breastplate"
+style painted round=0.006
+color a #5f9fe0 rough=0.3 metal=0.4
+color d #2f4f94 rough=0.4 metal=0.4
+color l #a8ecff glow=0.8
+color g #f0d070 metal=0.5 rough=0.3
+part main at=0,2,0
+  box at=0,0.12,0 size=0.31,0.32,0.49 round=0.04 color=a
+  hull 0.15,0.24,0 0.15,0.04,0 0.15,0.14,0.08 0.15,0.14,-0.08 0.18,0.14,0 color=l
+  box at=0.15,0.25,0 size=0.03,0.04,0.42 round=0.01 color=g

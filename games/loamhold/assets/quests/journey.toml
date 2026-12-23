@@ -1,0 +1,89 @@
+title = "The journey"
+description = "From bare hands to the Warden."
+
+[[steps]]
+id = "logs"
+text = "Hold left click on a tree trunk to chop a log"
+goal = "flag"
+target = "got_log"
+
+[[steps]]
+id = "planks"
+text = "Press E: click the planks to make some"
+goal = "flag"
+target = "made_planks"
+
+[[steps]]
+id = "bench"
+text = "Make a workbench, put it in your hand (1-9) and right click to place it"
+goal = "flag"
+target = "placed_workbench"
+
+[[steps]]
+id = "pick"
+text = "Right click the workbench: make a pick (needs sticks too)"
+goal = "flag"
+target = "made_pick"
+
+[[steps]]
+id = "stone"
+text = "Mine stone with the pick in your hand"
+goal = "flag"
+target = "got_stone"
+
+[[steps]]
+id = "kiln"
+text = "Make a kiln from eight stone and place it"
+goal = "flag"
+target = "placed_kiln"
+
+[[steps]]
+id = "light"
+text = "Find coal, make lanterns and place one"
+goal = "flag"
+target = "placed_lantern"
+
+[[steps]]
+id = "bed"
+text = "Wool comes from sheep: make a bed, place it, right click it"
+goal = "flag"
+target = "slept"
+
+[[steps]]
+id = "crop"
+text = "Till grass with a hoe, plant seeds, harvest wheat"
+goal = "flag"
+target = "harvested"
+
+[[steps]]
+id = "smelt"
+text = "Dig deeper for iron (stone pick) and smelt an ingot"
+goal = "flag"
+target = "smelted"
+
+[[steps]]
+id = "ironpick"
+text = "Make an iron pick"
+goal = "flag"
+target = "iron_pick"
+
+[[steps]]
+id = "ruin"
+text = "Follow the top-right sign to a ruin and loot its chest"
+goal = "flag"
+target = "looted"
+
+[[steps]]
+id = "star"
+text = "Dig very deep for starstone (iron pick)"
+goal = "flag"
+target = "got_starstone"
+
+[[steps]]
+id = "warden"
+text = "Make a heartstone, place it and beat the Warden"
+goal = "flag"
+target = "champion"
+
+[rewards]
+score = 1.0

@@ -1,0 +1,34 @@
+format = 1
+model = "f6fdff92157f6cc0088b4257b51fb81b"
+size = [
+    4,
+    4,
+    4,
+]
+solid = 36
+description = "part of the model zombie_brute"
+source = "part of assets/clay/zombie_brute.clay"
+created = "2026-12-23T09:25:47Z"
+materials = [
+    [
+    2079,
+    20,
+],
+    [
+    2077,
+    10,
+],
+    [
+    2080,
+    6,
+],
+]
+
+[fine]
+model = "7657e4cee984d8117c3c6e4494a6b54f"
+size = [
+    16,
+    16,
+    14,
+]
+detail = 4

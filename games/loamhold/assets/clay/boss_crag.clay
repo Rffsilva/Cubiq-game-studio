@@ -1,0 +1,60 @@
+model boss_crag "Cragmaw: a hunched mountain of rock with a furnace for a mouth and fists like boulders"
+style painted round=0
+color rock #878b94 to=#5b5f69 along=down rough=0.95
+color rock2 #a4a8ae rough=0.95
+color rock3 #4a4e58 rough=0.95
+color moss #8fae4a rough=0.95
+color magma #ff7a22 glow=1
+color hot #ffd24a glow=1
+color dark #1c1614
+color tooth #e6dcc2
+meant head=1 arm=2 leg=2
+def slab "a rough boulder" a=1 b=1 c=1 k=0 col=rock
+  hull -a*0.5,-b*0.3,-c*0.36 -a*0.38,-b*0.42,c*0.4 a*0.42,-b*0.4,-c*0.4 a*0.46,-b*0.26,c*0.42 -a*0.42,b*0.28,-c*0.46 -a*0.46,b*0.3,c*0.3 a*0.44,b*0.24,-c*0.32 a*0.36,b*0.36,c*0.44 0,b*0.5,-c*0.12 0,-b*0.5,c*0.1 0,b*0.05,c*0.55 0,-b*0.05,-c*0.55 a*0.56,0,0.05*c color=col
+end
+part hips at=0,1.75,0
+  use slab a=1.1 b=0.9 c=1.4 col=rock3
+  use slab at=0.3,-0.25,0 a=0.5 b=0.7 c=0.8 col=rock
+part spine on hips at=0,0.35,0
+  use slab at=0,0.25,0 a=1.2 b=0.85 c=1.5 col=rock
+  ball at=0.5,0.2,0 size=0.25,0.2,0.5 color=magma
+part chest on spine at=0.05,0.55,0
+  use slab at=-0.05,0.6,0 a=1.9 b=1.6 c=2.6 col=rock
+  use slab at=-0.6,1.1,0 a=1.3 b=1.1 c=1.7 col=rock3
+  use slab at=-0.05,1.15,0.95 turn=0,14,20 pair a=1.2 b=0.8 c=1.0 col=rock2
+  hull -0.5,1.3,-0.3 -0.8,1.3,0.1 -0.3,1.3,0.2 -0.7,2.15,-0.05 -0.5,1.35,0 color=rock2
+  hull -0.6,1.2,0.35 -0.9,1.2,0.8 -0.3,1.2,0.8 -0.8,1.9,0.66 -0.5,1.25,0.6 color=rock
+  hull -0.6,1.2,-0.35 -0.9,1.2,-0.8 -0.3,1.2,-0.8 -0.8,1.75,-0.7 -0.5,1.25,-0.6 color=rock2
+  tube 0.88,0.2,0.1 0.93,0.45,0.35 0.8,0.7,0.5 0.72,0.75,0.9 r=0.05 color=magma
+  tube 0.88,0.1,-0.2 0.9,0.35,-0.5 0.72,0.55,-0.85 r=0.045 color=magma
+  ball at=-0.1,1.5,0.95 size=0.9,0.24,0.75 pair color=moss
+  ball at=-0.7,1.62,0 size=0.8,0.25,1.0 color=moss
+part neck on chest at=0.55,0.85,0
+  use slab a=0.7 b=0.6 c=0.9 col=rock3
+part head on neck at=0.25,0.05,0
+  use slab at=0.15,0.35,0 a=1.0 b=0.7 c=1.15 col=rock2
+  use slab at=0.5,0.6,0 a=0.5 b=0.26 c=1.05 col=rock3
+  ball at=0.62,0.42,0.28 size=0.16,0.13,0.24 pair color=hot
+  ball at=0.3,0.02,0 size=0.75,0.45,0.85 color=magma
+  ball at=0.5,0.02,0 size=0.5,0.26,0.6 color=hot
+  cyl 0.6,0.2,-0.36+0.18*i 0.63,-0.04,-0.36+0.18*i r=0.08,0.012 sides=4 copies=5 color=tooth
+  ball at=-0.05,0.68,0 size=0.6,0.2,0.8 color=moss
+part jaw on head at=0,-0.12,0
+  use slab at=0.3,-0.16,0 a=0.95 b=0.36 c=1.05 col=rock3
+  cyl 0.66,-0.06,-0.3+0.2*i 0.7,0.2,-0.3+0.2*i r=0.09,0.012 sides=4 copies=4 color=tooth
+part arm on chest at=0.05,0.95,1.35 pair
+  use slab at=0,-0.1,0.05 a=0.95 b=0.95 c=0.85 col=rock2
+  use slab at=0,-0.6,0 a=0.6 b=0.9 c=0.6 col=rock3
+part elbow on arm at=0,-1.0,0
+  use slab at=0,-0.4,0 a=0.85 b=1.05 c=0.8 col=rock
+  tube 0.4,-0.1,0.1 0.44,-0.4,0 0.4,-0.75,0.12 r=0.045 color=magma
+  ball at=0,-0.02,0.2 size=0.6,0.2,0.4 color=moss
+part hand on elbow at=0,-0.95,0
+  use slab at=0,-0.25,0 a=1.05 b=0.8 c=1.0 col=rock2
+  use slab at=0.42,-0.42,-0.3+0.3*i copies=3 a=0.4 b=0.42 c=0.28 col=rock3
+part leg on hips at=0,-0.1,0.45 pair
+  use slab at=0,-0.4,0 a=0.75 b=1.0 c=0.7 col=rock
+part knee on leg at=0,-0.8,0
+  use slab at=0,-0.32,0 a=0.85 b=0.85 c=0.8 col=rock3
+part foot on knee at=0,-0.65,0
+  use slab at=0.15,-0.02,0 a=1.15 b=0.4 c=0.9 col=rock2

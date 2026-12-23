@@ -1,0 +1,22 @@
+meant coins len=0.15-0.9
+gain 0.8
+voice v35
+  osc sine fm=1.5:1.5 fmdecay=0.150 hp=900
+  osc sine semi=7 cents=30 level=0.4 fm=1.41:2 fmdecay=0.090
+  amp 0.004 0.3 0 0.120
+  reverb 0.15 0.4
+  level 0.0
+voice v36
+  osc sine fm=1.5:1.5 fmdecay=0.200 hp=900
+  osc sine semi=7 cents=30 level=0.4 fm=1.41:2 fmdecay=0.120
+  amp 0.004 0.4 0 0.160
+  reverb 0.15 0.4
+  level 0.0
+voice v37
+  noise 1 lp=3410 hp=2500
+  amp 0.004 0.095 0 0.048
+  level -8.0
+at 0.000 v35 E6 0.30
+at 0.070 v36 B6 0.40
+at 0.000 v37 x 0.095 1
+at 0.070 v37 x 0.095 1

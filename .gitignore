@@ -1,7 +1,11 @@
-__pycache__/
-.DS_Store
+# Engine builds, videos and other things that stay on this computer
+/workshop/
+# Per game: engine state and packaged apps (apps go to Releases)
 .voxel/
 dist/
-emberwick/source/out/*.pkl
-emberwick/source/sound/parts/
-emberwick/project/.island.json
+.DS_Store
+# Python caches, and what sources/ builds on the way to a game
+__pycache__/
+/sources/*/out/*.pkl
+/sources/*/sound/parts/
+/games/*/.island.json

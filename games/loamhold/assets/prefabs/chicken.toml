@@ -1,0 +1,50 @@
+format = 1
+model = "dc42b341102ab13e8b29924a33b0a0ad"
+size = [
+    11,
+    12,
+    6,
+]
+solid = 130
+description = "a speckled loam hen with a fan tail"
+source = "written in Clay (assets/clay/chicken.clay)"
+created = "2026-12-23T11:39:46Z"
+materials = [
+    [
+    2497,
+    64,
+],
+    [
+    2495,
+    26,
+],
+    [
+    2498,
+    18,
+],
+    [
+    2496,
+    8,
+],
+    [
+    2499,
+    5,
+],
+    [
+    2502,
+    5,
+],
+    [
+    2500,
+    4,
+],
+]
+
+[fine]
+model = "0ca66347a3cfe4665ac568d0838a4c38"
+size = [
+    43,
+    45,
+    24,
+]
+detail = 4

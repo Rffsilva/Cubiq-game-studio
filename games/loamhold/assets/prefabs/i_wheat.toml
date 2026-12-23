@@ -1,0 +1,46 @@
+format = 1
+model = "bc9a6f63e0e34452cce9c2cec39c4834"
+size = [
+    10,
+    14,
+    10,
+]
+solid = 98
+description = "a sheaf of wheat"
+source = "written in Clay (assets/clay/i_wheat.clay)"
+created = "2026-12-23T11:39:39Z"
+materials = [
+    [
+    2411,
+    29,
+],
+    [
+    2414,
+    22,
+],
+    [
+    2413,
+    19,
+],
+    [
+    2412,
+    12,
+],
+    [
+    2410,
+    11,
+],
+    [
+    2415,
+    5,
+],
+]
+
+[fine]
+model = "3419db01fa26a346747bc9730204134c"
+size = [
+    38,
+    56,
+    37,
+]
+detail = 4

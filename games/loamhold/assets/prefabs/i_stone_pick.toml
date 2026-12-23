@@ -1,0 +1,42 @@
+format = 1
+model = "46b9f35ef2d765c5fa63b52ad3705e10"
+size = [
+    18,
+    16,
+    2,
+]
+solid = 70
+description = "a stone pick with one long beak and an adze"
+source = "written in Clay (assets/clay/i_stone_pick.clay)"
+created = "2026-12-23T11:39:26Z"
+materials = [
+    [
+    2164,
+    29,
+],
+    [
+    2163,
+    18,
+],
+    [
+    2166,
+    9,
+],
+    [
+    2168,
+    9,
+],
+    [
+    2167,
+    5,
+],
+]
+
+[fine]
+model = "ee0738998bc30a2079b191d9981bbd56"
+size = [
+    71,
+    64,
+    8,
+]
+detail = 4

@@ -1,0 +1,14 @@
+meant sword swing through air len=0.08-0.4 noise=0.6-1 low=20
+gain 6.2
+voice v85
+  osc pink lp=5200
+  filter bp cut=850 res=0.35 env=1.7 a=0.095 d=0.115
+  amp 0.095 0.115 0 0.08
+  level 5.0
+voice v86
+  osc pink lp=5200
+  filter bp cut=2210.0 res=0.2 env=0.8 a=0.105 d=0.105
+  amp 0.105 0.105 0 0.08
+  level -6.0
+at 0.000 v85 x 0.210
+at 0.000 v86 x 0.210

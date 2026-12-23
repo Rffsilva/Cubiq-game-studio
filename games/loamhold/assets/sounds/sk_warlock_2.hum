@@ -1,0 +1,26 @@
+meant bolt of ruin thrown len=0.5-1.8 noise=0.3-1
+gain 5.6
+voice v208
+  osc pink
+  osc brown level=0.7
+  filter lp cut=1000 res=0.1 env=2 a=0.084 d=0.490
+  amp 0.084 0.616 0.15 0.245
+  tremolo 17 0.35
+  level 1.0
+voice v209
+  osc tri fm=1.41:4 fmdecay=0.7
+  osc sine level=0.5
+  osc pink level=0.3
+  filter lp cut=1800 env=1 a=0.210 d=0.490
+  pitch slide=-14
+  amp 0.04 0.560 0.4 0.280
+  tremolo 11 0.3
+  reverb 0.3 0.7
+  level -2.0
+voice v210
+  noise 1 lp=3100 hp=500
+  amp 0.004 0.152 0 0.076
+  level -3.0
+at 0.000 v208 x 0.700
+at 0.000 v209 E4 0.70
+at 0.000 v210 x 0.152 1

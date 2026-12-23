@@ -1,0 +1,11 @@
+#!/bin/sh
+# Runs the Cubiq engine for any game here: tools/cubiq play games/loamhold
+# Looks for it in $CUBIQ, this studio's own workshop, the installed copy, then PATH.
+here=$(cd "$(dirname "$0")/.." && pwd)
+for c in "$CUBIQ" "$here/workshop/engine/target/release/cubiq" "$HOME/.voxel/bin/cubiq"; do
+  [ -n "$c" ] && [ -x "$c" ] && exec "$c" "$@"
+done
+command -v cubiq >/dev/null 2>&1 && exec cubiq "$@"
+echo "The Cubiq engine is not installed. Install it with:" >&2
+echo "  curl -fsSL https://github.com/Rffsilva/Cubiq-Engine/releases/latest/download/install.sh | sh" >&2
+exit 1

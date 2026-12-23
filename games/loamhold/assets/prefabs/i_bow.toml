@@ -1,0 +1,42 @@
+format = 1
+model = "38516c161a4e317b60f46b374be80325"
+size = [
+    15,
+    15,
+    2,
+]
+solid = 38
+description = "a hunting bow with curled tips"
+source = "written in Clay (assets/clay/i_bow.clay)"
+created = "2026-12-23T11:39:29Z"
+materials = [
+    [
+    2248,
+    12,
+],
+    [
+    2246,
+    8,
+],
+    [
+    2250,
+    8,
+],
+    [
+    2249,
+    6,
+],
+    [
+    2247,
+    4,
+],
+]
+
+[fine]
+model = "d3cad514ca198cb43e8978df6de91540"
+size = [
+    60,
+    60,
+    8,
+]
+detail = 4

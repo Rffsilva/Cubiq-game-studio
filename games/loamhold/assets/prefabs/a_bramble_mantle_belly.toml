@@ -1,0 +1,46 @@
+format = 1
+model = "a8c92509c8f43b0f5f09d3157d5ff6f1"
+size = [
+    6,
+    4,
+    9,
+]
+solid = 88
+description = "bark plates"
+source = "written in Clay (assets/clay/a_bramble_mantle_belly.clay)"
+created = "2026-12-22T20:40:40Z"
+materials = [
+    [
+    1798,
+    33,
+],
+    [
+    1795,
+    20,
+],
+    [
+    1800,
+    16,
+],
+    [
+    1797,
+    15,
+],
+    [
+    1796,
+    2,
+],
+    [
+    1799,
+    2,
+],
+]
+
+[fine]
+model = "d3ade9dec9ff7ece6d40cd87df134353"
+size = [
+    24,
+    13,
+    36,
+]
+detail = 4

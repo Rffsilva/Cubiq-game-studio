@@ -1,0 +1,41 @@
+model bear "a great brown bear"
+style painted round=0.012
+color hide #7a5234 rough=0.95
+color belly #a87b52 rough=0.95
+color dark #3d2716 rough=0.9
+color leg #6a452b rough=0.9
+color hoof #3d2716
+color white #f6f2ea
+color pupil #15100e
+
+part hips at=-0.675,0.720,0
+  box at=0.189,0.079,0 size=0.675,0.660,0.620 round=0.05 color=hide
+part spine on hips at=0.432,0,0
+  box at=0.108,0.079,0 size=0.594,0.647,0.608 round=0.05 color=hide
+  box at=0.108,-0.238,0 size=0.567,0.079,0.496 round=0.02 color=belly
+part chest on spine at=0.459,0,0
+  box at=0.162,0.092,0 size=0.675,0.700,0.645 round=0.05 color=hide
+  ball at=0.02,0.32,0 size=0.6,0.34,0.5 color=hide
+part neck on chest at=0.432,0.251,0
+  tube -0.080,-0.030,0 0.160,0.060,0 r=0.223,0.205 color=hide
+part head on neck at=0.160,0.060,0
+  box at=0.14,0.05,0 size=0.42,0.4,0.46 round=0.08 color=hide
+  box at=0.4,-0.03,0 size=0.2,0.2,0.24 round=0.05 color=belly
+  box at=0.5,0.04,0 size=0.05,0.06,0.09 round=0.015 color=pupil
+  box at=0.345,0.11,0.12 size=0.04,0.055,0.05 pair color=pupil
+  ball at=0.06,0.27,0.17 size=0.1,0.16,0.16 pair color=hide
+  ball at=0.1,0.27,0.17 size=0.05,0.09,0.09 pair color=belly
+part tail on hips at=-0.135,0.297,0
+  ball at=-0.04,-0.05,0 size=0.16 color=hide
+part arm on chest at=0.189,0.000,0.198 pair
+  box at=0,-0.144,0 size=0.241,0.360,0.231 round=0.025 color=hide
+part elbow on arm at=0,-0.302,0
+  box at=0,-0.122,0 size=0.210,0.288,0.210 round=0.02 color=leg
+part hand on elbow at=0,-0.274,0
+  box at=0.015,-0.072,0 size=0.273,0.144,0.231 round=0.02 color=hoof
+part leg on hips at=0,0.000,0.198 pair
+  box at=0,-0.137,0 size=0.304,0.374,0.241 round=0.03 color=hide
+part knee on leg at=0,-0.302,0
+  box at=0,-0.122,0 size=0.210,0.288,0.210 round=0.02 color=leg
+part foot on knee at=0,-0.274,0
+  box at=0.015,-0.072,0 size=0.273,0.144,0.231 round=0.02 color=hoof

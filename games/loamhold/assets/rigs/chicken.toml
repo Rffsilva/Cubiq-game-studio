@@ -1,0 +1,566 @@
+description = "a speckled loam hen with a fan tail"
+
+[[parts]]
+name = "body"
+model = "chicken--body"
+pivot = [
+    0.0,
+    0.30000001192092896,
+    0.0,
+]
+offset = [
+    -0.0625,
+    0.06718748807907104,
+    0.0,
+]
+
+[[parts]]
+name = "head"
+model = "chicken--head"
+parent = "body"
+pivot = [
+    0.12999999523162842,
+    0.09999999403953552,
+    0.0,
+]
+offset = [
+    0.05750000476837158,
+    0.11562499403953552,
+    0.0,
+]
+
+[[parts]]
+name = "wing_r"
+model = "chicken--wing_r"
+parent = "body"
+pivot = [
+    0.05000000074505806,
+    0.050000011920928955,
+    0.12999999523162842,
+]
+offset = [
+    -0.08125000074505806,
+    -0.04531252384185791,
+    0.026250004768371582,
+]
+
+[[parts]]
+name = "wing_l"
+model = "chicken--wing_l"
+parent = "body"
+pivot = [
+    0.05000000074505806,
+    0.050000011920928955,
+    -0.12999999523162842,
+]
+offset = [
+    -0.08125000074505806,
+    -0.04531252384185791,
+    -0.026250004768371582,
+]
+
+[[parts]]
+name = "leg_r"
+model = "chicken--leg_r"
+parent = "body"
+pivot = [
+    0.0,
+    -0.09999999403953552,
+    0.07000000029802322,
+]
+offset = [
+    0.015625,
+    -0.08281251788139343,
+    0.0003124997019767761,
+]
+
+[[parts]]
+name = "leg_l"
+model = "chicken--leg_l"
+parent = "body"
+pivot = [
+    0.0,
+    -0.09999999403953552,
+    -0.07000000029802322,
+]
+offset = [
+    0.015625,
+    -0.08281251788139343,
+    -0.0003124997019767761,
+]
+
+[clips.eat]
+length = 1.2
+looping = false
+
+[[clips.eat.tracks.body]]
+t = 0.0
+rot = [
+    0.0,
+    0.0,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.eat.tracks.body]]
+t = 0.2
+rot = [
+    0.0,
+    0.0,
+    -35.0,
+]
+ease = "smooth"
+
+[[clips.eat.tracks.body]]
+t = 1.0
+rot = [
+    0.0,
+    0.0,
+    -35.0,
+]
+ease = "smooth"
+
+[[clips.eat.tracks.body]]
+t = 1.2
+rot = [
+    0.0,
+    0.0,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.eat.tracks.head]]
+t = 0.0
+rot = [
+    0.0,
+    0.0,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.eat.tracks.head]]
+t = 0.3
+rot = [
+    0.0,
+    0.0,
+    -30.0,
+]
+ease = "smooth"
+
+[[clips.eat.tracks.head]]
+t = 0.45
+rot = [
+    0.0,
+    0.0,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.eat.tracks.head]]
+t = 0.6
+rot = [
+    0.0,
+    0.0,
+    -30.0,
+]
+ease = "smooth"
+
+[[clips.eat.tracks.head]]
+t = 0.75
+rot = [
+    0.0,
+    0.0,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.eat.tracks.head]]
+t = 1.2
+rot = [
+    0.0,
+    0.0,
+    0.0,
+]
+ease = "smooth"
+
+[clips.idle]
+length = 2.0
+looping = true
+
+[[clips.idle.tracks.head]]
+t = 0.0
+rot = [
+    0.0,
+    0.0,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.idle.tracks.head]]
+t = 0.5
+rot = [
+    0.0,
+    25.0,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.idle.tracks.head]]
+t = 1.2
+rot = [
+    0.0,
+    -25.0,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.idle.tracks.head]]
+t = 2.0
+rot = [
+    0.0,
+    0.0,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.idle.tracks.wing_l]]
+t = 0.0
+rot = [
+    0.0,
+    0.0,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.idle.tracks.wing_l]]
+t = 1.0
+rot = [
+    8.0,
+    0.0,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.idle.tracks.wing_l]]
+t = 2.0
+rot = [
+    0.0,
+    0.0,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.idle.tracks.wing_r]]
+t = 0.0
+rot = [
+    0.0,
+    0.0,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.idle.tracks.wing_r]]
+t = 1.0
+rot = [
+    -8.0,
+    0.0,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.idle.tracks.wing_r]]
+t = 2.0
+rot = [
+    0.0,
+    0.0,
+    0.0,
+]
+ease = "smooth"
+
+[clips.run]
+length = 0.26
+looping = true
+
+[[clips.run.tracks.head]]
+t = 0.0
+rot = [
+    0.0,
+    0.0,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.run.tracks.head]]
+t = 0.13
+rot = [
+    0.0,
+    0.0,
+    0.0,
+]
+pos = [
+    0.062,
+    0.0,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.run.tracks.head]]
+t = 0.26
+rot = [
+    0.0,
+    0.0,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.run.tracks.leg_l]]
+t = 0.0
+rot = [
+    0.0,
+    0.0,
+    50.0,
+]
+ease = "smooth"
+
+[[clips.run.tracks.leg_l]]
+t = 0.13
+rot = [
+    0.0,
+    0.0,
+    -50.0,
+]
+ease = "smooth"
+
+[[clips.run.tracks.leg_l]]
+t = 0.26
+rot = [
+    0.0,
+    0.0,
+    50.0,
+]
+ease = "smooth"
+
+[[clips.run.tracks.leg_r]]
+t = 0.0
+rot = [
+    0.0,
+    0.0,
+    -50.0,
+]
+ease = "smooth"
+
+[[clips.run.tracks.leg_r]]
+t = 0.13
+rot = [
+    0.0,
+    0.0,
+    50.0,
+]
+ease = "smooth"
+
+[[clips.run.tracks.leg_r]]
+t = 0.26
+rot = [
+    0.0,
+    0.0,
+    -50.0,
+]
+ease = "smooth"
+
+[[clips.run.tracks.wing_l]]
+t = 0.0
+rot = [
+    0.0,
+    0.0,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.run.tracks.wing_l]]
+t = 0.13
+rot = [
+    40.0,
+    0.0,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.run.tracks.wing_l]]
+t = 0.26
+rot = [
+    0.0,
+    0.0,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.run.tracks.wing_r]]
+t = 0.0
+rot = [
+    0.0,
+    0.0,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.run.tracks.wing_r]]
+t = 0.13
+rot = [
+    -40.0,
+    0.0,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.run.tracks.wing_r]]
+t = 0.26
+rot = [
+    0.0,
+    0.0,
+    0.0,
+]
+ease = "smooth"
+
+[clips.walk]
+length = 0.4
+looping = true
+
+[[clips.walk.tracks.head]]
+t = 0.0
+rot = [
+    0.0,
+    0.0,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.walk.tracks.head]]
+t = 0.2
+rot = [
+    0.0,
+    0.0,
+    0.0,
+]
+pos = [
+    0.062,
+    0.0,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.walk.tracks.head]]
+t = 0.4
+rot = [
+    0.0,
+    0.0,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.walk.tracks.leg_l]]
+t = 0.0
+rot = [
+    0.0,
+    0.0,
+    35.0,
+]
+ease = "smooth"
+
+[[clips.walk.tracks.leg_l]]
+t = 0.2
+rot = [
+    0.0,
+    0.0,
+    -35.0,
+]
+ease = "smooth"
+
+[[clips.walk.tracks.leg_l]]
+t = 0.4
+rot = [
+    0.0,
+    0.0,
+    35.0,
+]
+ease = "smooth"
+
+[[clips.walk.tracks.leg_r]]
+t = 0.0
+rot = [
+    0.0,
+    0.0,
+    -35.0,
+]
+ease = "smooth"
+
+[[clips.walk.tracks.leg_r]]
+t = 0.2
+rot = [
+    0.0,
+    0.0,
+    35.0,
+]
+ease = "smooth"
+
+[[clips.walk.tracks.leg_r]]
+t = 0.4
+rot = [
+    0.0,
+    0.0,
+    -35.0,
+]
+ease = "smooth"
+
+[[clips.walk.tracks.wing_l]]
+t = 0.0
+rot = [
+    0.0,
+    0.0,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.walk.tracks.wing_l]]
+t = 0.2
+rot = [
+    5.0,
+    0.0,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.walk.tracks.wing_l]]
+t = 0.4
+rot = [
+    0.0,
+    0.0,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.walk.tracks.wing_r]]
+t = 0.0
+rot = [
+    0.0,
+    0.0,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.walk.tracks.wing_r]]
+t = 0.2
+rot = [
+    -5.0,
+    0.0,
+    0.0,
+]
+ease = "smooth"
+
+[[clips.walk.tracks.wing_r]]
+t = 0.4
+rot = [
+    0.0,
+    0.0,
+    0.0,
+]
+ease = "smooth"

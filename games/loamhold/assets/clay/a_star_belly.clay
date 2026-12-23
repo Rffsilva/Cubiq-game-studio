@@ -1,0 +1,10 @@
+model a_star_belly "star belt plates"
+style painted round=0.006
+color a #5f9fe0 rough=0.3 metal=0.4
+color d #2f4f94 rough=0.4 metal=0.4
+color l #a8ecff glow=0.8
+color g #f0d070 metal=0.5 rough=0.3
+part main at=0,2,0
+  box at=0,0.095,0 size=0.29,0.17,0.465 round=0.02 color=d
+  box at=0,0.02,0 size=0.31,0.05,0.485 round=0.012 color=a
+  box at=0.155,0.02,0 size=0.03,0.07,0.09 round=0.01 color=g

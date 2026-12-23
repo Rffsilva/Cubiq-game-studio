@@ -1,0 +1,88 @@
+{
+  "description": "Put Moldwarp on, dive underground and swim",
+  "world": "main",
+  "bots": [
+    "ana"
+  ],
+  "steps": [
+    {
+      "ticks": 150
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "act": "interact"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "click": "u9"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "act": "interact"
+        }
+      ]
+    },
+    {
+      "ticks": 8,
+      "inputs": [
+        {
+          "bot": "ana",
+          "cheat": {
+            "teleport": [
+              36.0,
+              5.1,
+              18.0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "ticks": 20,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 60,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 180.0,
+          "pitch": -20.0,
+          "act": "key0"
+        }
+      ]
+    }
+  ],
+  "expect": [
+    {
+      "expect": "no_errors"
+    },
+    {
+      "expect": "far",
+      "bot": "ana",
+      "at": [
+        36.0,
+        5.0,
+        18.0
+      ],
+      "beyond": 10.0
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+body human height=1.75
+lag 0.02
+in_place
+wave head twist=5 every=0.16 on=0.55-1.25
+wave chest twist=2 every=0.13 on=0.55-1.25
+at 0 : arms swing=10 spread=14; elbows bend=30; spine bend=8; legs spread=6
+at 0.28 same : spine bend=20; chest bend=10; neck bend=14; arms swing=10 spread=12; elbows bend=80; hips up=-0.07 bend=5; legs swing=16 spread=10; knees bend=26; feet point=-6
+at 0.55 same out: spine bend=-10; chest bend=-10; neck bend=-16; head bend=-14; arms swing=20 spread=70; elbows bend=55; hips up=-0.03 bend=0; legs swing=4 spread=12; knees bend=12
+at 1.25 same : spine bend=-12; chest bend=-11; neck bend=-18; head bend=-15; arms swing=16 spread=76; elbows bend=50; hips up=-0.03; legs swing=4 spread=12; knees bend=12
+at 1.7 same stop: arms swing=10 spread=14; elbows bend=30; spine bend=4; hips up=0; legs spread=4
+length 1.7
+event 0.55 hit

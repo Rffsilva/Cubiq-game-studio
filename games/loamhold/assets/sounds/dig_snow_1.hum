@@ -1,0 +1,59 @@
+meant shovel digs snow len=0.06-0.5 noise=0.5-1
+gain 10.7
+voice v290
+  osc pink
+  filter hp cut=300
+  filter lp cut=2276 res=0.15 env=-0.8 a=0.004 d=0.178
+  amp 0.006 0.190 0 0.048
+  level 0.0
+voice v291
+  noise 1 color=pink lp=1890 hp=700
+  amp 0.004 0.021 0 0.02
+  level -3.0
+voice v292
+  osc pink
+  filter bp cut=890 res=0.35 env=0.8 a=0.05 d=0.08
+  tremolo 30 0.7
+  amp 0.02 0.176 0 0.04
+  level 2.0
+voice v293
+  osc sine fixed=70.7635548844656
+  osc brown lp=700 level=0.7
+  pitch from=8 time=0.05
+  amp 0.007 0.11 0 0.08
+  drive 0.25
+  level -18.4
+voice v294
+  osc pink
+  filter bp cut=1531.0987280551465 res=0.15 env=0.9 a=0.048 d=0.112
+  amp 0.048 0.112 0 0.08
+  level -4.0
+at 0.000 v290 x 0.190
+at 0.019 v291 x 0.04 0.36
+at 0.026 v291 x 0.04 0.82
+at 0.037 v291 x 0.04 0.51
+at 0.040 v291 x 0.04 0.79
+at 0.041 v291 x 0.04 0.64
+at 0.053 v291 x 0.04 0.64
+at 0.063 v291 x 0.04 0.84
+at 0.078 v291 x 0.04 0.51
+at 0.087 v291 x 0.04 0.77
+at 0.097 v291 x 0.04 0.56
+at 0.101 v291 x 0.04 0.90
+at 0.103 v291 x 0.04 0.34
+at 0.123 v291 x 0.04 0.46
+at 0.135 v291 x 0.04 0.40
+at 0.144 v291 x 0.04 0.82
+at 0.145 v291 x 0.04 0.78
+at 0.183 v291 x 0.04 0.75
+at 0.185 v291 x 0.04 0.72
+at 0.191 v291 x 0.04 0.54
+at 0.200 v291 x 0.04 0.97
+at 0.203 v291 x 0.04 0.51
+at 0.208 v291 x 0.04 0.34
+at 0.208 v291 x 0.04 0.33
+at 0.210 v291 x 0.04 0.79
+at 0.217 v291 x 0.04 0.56
+at 0.020 v292 x 0.176
+at 0.000 v293 x 0.110
+at 0.000 v294 x 0.160

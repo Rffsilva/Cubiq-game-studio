@@ -1,0 +1,17 @@
+meant body changes size len=0.3-1.1
+gain 2.5
+voice v563
+  osc tri
+  osc sine oct=1 level=0.3
+  osc pink level=0.2
+  filter lp cut=2500 env=1 a=0.2 d=0.2
+  pitch slide=12
+  amp 0.02 0.4 0.3 0.1
+  level 0.0
+voice v564
+  osc pink
+  filter bp cut=700 res=0.3 env=1.8 a=0.270 d=0.180
+  amp 0.270 0.180 0 0.08
+  level -2.0
+at 0.000 v563 D5 0.42
+at 0.000 v564 x 0.450

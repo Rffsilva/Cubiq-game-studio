@@ -1,0 +1,38 @@
+format = 1
+model = "8e8a99cd30fe2de398099e6dfc46566f"
+size = [
+    5,
+    5,
+    4,
+]
+solid = 60
+description = "rock slabs"
+source = "written in Clay (assets/clay/a_crag_greaves_thigh.clay)"
+created = "2026-12-22T20:40:41Z"
+materials = [
+    [
+    1812,
+    22,
+],
+    [
+    1811,
+    19,
+],
+    [
+    1814,
+    14,
+],
+    [
+    1813,
+    5,
+],
+]
+
+[fine]
+model = "f21f9df710efffdf72c496c0a5046a1c"
+size = [
+    17,
+    20,
+    13,
+]
+detail = 4

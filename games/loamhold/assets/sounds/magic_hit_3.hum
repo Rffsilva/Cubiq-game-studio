@@ -1,0 +1,28 @@
+meant magic bolt bursts len=0.12-0.7 noise=0.4-1
+gain 11.0
+voice v595
+  noise 1 color=pink lp=2418 hp=630
+  amp 0.004 0.216 0 0.108
+  level 3.0
+voice v596
+  osc pink
+  filter bp cut=1130 res=0.2 env=-0.6 a=0.025 d=0.225
+  amp 0.025 0.225 0 0.08
+  level 2.0
+voice v597
+  osc sine fixed=72
+  osc brown lp=700 level=0.7
+  pitch from=8 time=0.05
+  amp 0.007 0.12 0 0.08
+  drive 0.25
+  level -9.0
+voice v598
+  osc sine fm=2.76:2 fmdecay=0.090
+  osc sine oct=1 level=0.18
+  amp 0.002 0.3 0 0.150
+  reverb 0.2 0.6
+  level -12.0
+at 0.000 v595 x 0.216 1
+at 0.020 v596 x 0.250
+at 0.000 v597 x 0.120
+at 0.000 v598 G5 0.30 0.5

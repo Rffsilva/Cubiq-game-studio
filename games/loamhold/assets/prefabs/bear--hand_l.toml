@@ -1,0 +1,30 @@
+format = 1
+model = "169f75d5bbde462696a3110a2245a162"
+size = [
+    5,
+    3,
+    4,
+]
+solid = 51
+description = "part of the model bear"
+source = "part of assets/clay/bear.clay"
+created = "2026-12-22T20:40:08Z"
+materials = [
+    [
+    1575,
+    39,
+],
+    [
+    1576,
+    12,
+],
+]
+
+[fine]
+model = "50597e86a159db3fffcab6bc41758e8c"
+size = [
+    18,
+    11,
+    16,
+]
+detail = 4

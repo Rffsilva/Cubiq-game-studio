@@ -1,0 +1,13 @@
+model wp_everprism "a mage's staff with a floating prism of fire and frost"
+style painted round=0
+color wood #4a5fae to=#7f93d8 along=up
+color silver #d8e2f0 rough=0.3 metal=0.6
+color frost #8af0ff glow=1
+color fire #ffb0e0 glow=1
+tube 0,-0.7,0 0.01,-0.3,0.008 -0.008,0.2,-0.006 0,0.72,0 r=0.022,0.026 color=wood
+
+tube 0,0.68,0 0.1*cos(i*120),0.76,0.1*sin(i*120) 0.12*cos(i*120),0.9,0.12*sin(i*120) 0.07*cos(i*120),1.0,0.07*sin(i*120) r=0.02,0.018,0.014,0.004 copies=3 color=silver
+hull 0,1.14,0 0,0.74,0 0.07,0.92,0.04 -0.07,0.92,0.04 0.07,0.92,-0.04 -0.07,0.92,-0.04 0,0.92,0.08 0,0.92,-0.08 color=frost
+hull 0.0,1.05,0.02 0,0.85,0.02 0.05,0.94,0.075 -0.05,0.94,0.075 0,0.94,0.09 color=fire
+cyl 0,-0.08,0 0,0.08,0 r=0.032 color=silver
+ball at=0,-0.71,0 size=0.07 color=silver

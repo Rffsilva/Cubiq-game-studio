@@ -1,0 +1,46 @@
+format = 1
+model = "625a7ff9ecd4409f043dff273b89df80"
+size = [
+    6,
+    4,
+    8,
+]
+solid = 120
+description = "star belt plates"
+source = "written in Clay (assets/clay/a_star_belly.clay)"
+created = "2026-12-22T20:40:33Z"
+materials = [
+    [
+    1744,
+    55,
+],
+    [
+    1746,
+    20,
+],
+    [
+    1747,
+    19,
+],
+    [
+    1749,
+    16,
+],
+    [
+    1745,
+    7,
+],
+    [
+    1751,
+    3,
+],
+]
+
+[fine]
+model = "d74feb872c1cc69672579068e8ed146b"
+size = [
+    21,
+    13,
+    32,
+]
+detail = 4

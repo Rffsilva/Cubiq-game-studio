@@ -1,0 +1,46 @@
+format = 1
+model = "e63c39f37c16780f29ac155575da3afc"
+size = [
+    6,
+    7,
+    13,
+]
+solid = 181
+description = "part of the model town_warrior"
+source = "part of assets/clay/town_warrior.clay"
+created = "2026-12-22T20:39:39Z"
+materials = [
+    [
+    1350,
+    83,
+],
+    [
+    1349,
+    44,
+],
+    [
+    1355,
+    33,
+],
+    [
+    1348,
+    13,
+],
+    [
+    1347,
+    4,
+],
+    [
+    1352,
+    4,
+],
+]
+
+[fine]
+model = "e7988c7017761217e19ad7814bc42629"
+size = [
+    21,
+    27,
+    50,
+]
+detail = 4

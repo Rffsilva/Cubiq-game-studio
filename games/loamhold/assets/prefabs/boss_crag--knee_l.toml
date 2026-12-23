@@ -1,0 +1,42 @@
+format = 1
+model = "d9c44f5312e3fdc4fc19dcae05a596a5"
+size = [
+    15,
+    14,
+    14,
+]
+solid = 1459
+description = "part of the model boss_crag"
+source = "part of assets/clay/boss_crag.clay"
+created = "2026-12-22T20:39:26Z"
+materials = [
+    [
+    1257,
+    823,
+],
+    [
+    1258,
+    351,
+],
+    [
+    1259,
+    166,
+],
+    [
+    1260,
+    108,
+],
+    [
+    1261,
+    11,
+],
+]
+
+[fine]
+model = "d771150af13a6d16c11c0b39de0fd041"
+size = [
+    29,
+    28,
+    28,
+]
+detail = 2

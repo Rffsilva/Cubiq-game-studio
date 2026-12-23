@@ -1,0 +1,46 @@
+format = 1
+model = "e0c41ed5a4cf3a86848f23330a0694e4"
+size = [
+    11,
+    9,
+    9,
+]
+solid = 232
+description = "a lump of split coal"
+source = "written in Clay (assets/clay/i_coal.clay)"
+created = "2026-12-23T11:39:35Z"
+materials = [
+    [
+    2360,
+    117,
+],
+    [
+    2358,
+    51,
+],
+    [
+    2361,
+    26,
+],
+    [
+    2359,
+    18,
+],
+    [
+    2362,
+    15,
+],
+    [
+    2363,
+    5,
+],
+]
+
+[fine]
+model = "a66b2cad18ed0d4542e638f7c490db29"
+size = [
+    41,
+    35,
+    33,
+]
+detail = 4

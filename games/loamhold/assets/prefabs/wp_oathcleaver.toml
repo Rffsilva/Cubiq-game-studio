@@ -1,0 +1,30 @@
+format = 1
+model = "836cb663469bf787541fdeb40a5b674d"
+size = [
+    6,
+    22,
+    2,
+]
+solid = 26
+description = "a greatsword with a golden guard and a red-wrapped grip"
+source = "written in Clay (assets/clay/wp_oathcleaver.clay)"
+created = "2026-12-22T20:40:44Z"
+materials = [
+    [
+    1841,
+    22,
+],
+    [
+    1834,
+    4,
+],
+]
+
+[fine]
+model = "57ff91b11ca83427b00497375cd7a339"
+size = [
+    24,
+    85,
+    6,
+]
+detail = 4

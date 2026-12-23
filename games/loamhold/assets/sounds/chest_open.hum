@@ -1,0 +1,25 @@
+meant wooden chest lid door len=0.3-1.2
+gain 3.1
+voice v40
+  osc saw fixed=300
+  noise 0.6 color=pink
+  filter bp cut=900 res=0.5 env=0.6 a=0.25 d=0.1
+  pitch slide=5
+  tremolo 31 0.8
+  amp 0.03 0.3 0.6 0.05
+  level 6.0
+voice v41
+  noise 1 color=pink lp=1736 hp=280
+  amp 0.004 0.133 0 0.067
+  level 0.0
+voice v42
+  osc sine fixed=75
+  osc brown lp=700 level=0.7
+  pitch from=8 time=0.05
+  amp 0.007 0.1 0 0.08
+  drive 0.25
+  level -5.0
+at 0.000 v40 x 0.34
+at 0.000 v41 x 0.133 1
+at 0.380 v41 x 0.133 1
+at 0.380 v42 x 0.100

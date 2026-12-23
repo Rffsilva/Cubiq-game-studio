@@ -1,0 +1,14 @@
+model i_star_pick "a starstone pick with one long beak and an adze"
+style painted round=0
+color metal #8fc4ff glow=0.25
+color edge #3a6fd0
+color grip #e8c25a rough=0.95
+color shaft #7b4f2e
+color band #3a2a22
+tube 0.070,0.070,0 0.406,0.371,0 0.777,0.777,0 r=0.036 color=shaft
+cyl 0.108,0.103,0 0.310,0.282,0 r=0.047 color=grip
+ball at=0.070,0.070,0 size=0.11 color=band
+plate 0.692,0.763 0.770,0.855 0.629,0.968 0.445,1.010 0.240,0.975 0.424,0.933 0.551,0.862 plane=side thick=0.09 at=0,0,0 color=metal
+plate 0.756,0.685 0.855,0.784 0.996,0.685 1.102,0.622 0.968,0.445 0.876,0.565 plane=side thick=0.09 at=0,0,0 color=metal
+plate 1.053,0.643 1.131,0.607 0.975,0.409 0.933,0.480 plane=side thick=0.11 at=0,0,0 color=edge
+plate 0.756,0.657 0.897,0.798 0.798,0.897 0.657,0.756 plane=side thick=0.14 at=0,0,0 color=edge

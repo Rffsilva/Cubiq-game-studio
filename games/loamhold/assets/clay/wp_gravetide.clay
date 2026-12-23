@@ -1,0 +1,12 @@
+model wp_gravetide "a broad cold sword with glowing runes"
+style painted round=0
+color steel #6f8a9c to=#43586a along=up rough=0.4 metal=0.5
+color dark #2a3442
+color rune #6ff0ff glow=1
+color bone #d8e2e4
+cyl 0,-0.2,0 0,0.12,0 r=0.026 color=dark
+ball at=0,-0.22,0 size=0.1,0.1,0.09 color=bone
+hull 0,0.08,0.035 0,0.08,-0.035 0.2,0.22,0 -0.2,0.22,0 0,0.18,0.045 0,0.18,-0.045 color=bone
+hull 0.1,0.16,0 -0.1,0.16,0 0,0.16,0.026 0,0.16,-0.026 0.13,0.9,0 -0.1,0.98,0 0,0.9,0.02 0,0.9,-0.02 0.09,1.16,0 color=steel
+hull 0.1,0.42+0.2*i,0 0.1,0.52+0.2*i,0 0.17,0.44+0.2*i,0 0.1,0.47+0.2*i,0.012 0.1,0.47+0.2*i,-0.012 copies=3 color=steel
+box at=0.01,0.34+0.15*i,0 size=0.05-0.02*(i%2),0.07,0.062 copies=5 color=rune

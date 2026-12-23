@@ -1,0 +1,14 @@
+description = "a quick flash of chips"
+burst = 20
+rate = 0.0
+duration = 0.0
+life = [0.12, 0.3]
+speed = [2.0, 5.0]
+direction = [0.0, 1.0, 0.0]
+spread = 70.0
+radius = 0.0
+gravity = -6.0
+drag = 3.0
+size = [0.06, 0.01]
+materials = ["lib_white", "lib_spark", "surface"]
+spin = true

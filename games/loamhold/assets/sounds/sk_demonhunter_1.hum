@@ -1,0 +1,16 @@
+meant glaive thrown, spins len=0.2-0.9 noise=0.4-1
+gain 9.0
+voice v255
+  noise 1
+  filter bp cut=750 res=0.3 env=0.7 a=0.1 d=0.3
+  tremolo 19 0.7
+  amp 0.02 0.4 0.4 0.1
+  level 4.0
+voice v256
+  osc sine fm=2.76:3 fmdecay=0.150 hp=900
+  osc sine semi=7 cents=30 level=0.4 fm=1.41:2 fmdecay=0.090
+  amp 0.004 0.3 0 0.120
+  reverb 0.15 0.4
+  level -13.0
+at 0.000 v255 x 0.42
+at 0.000 v256 G5 0.30

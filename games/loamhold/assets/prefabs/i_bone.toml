@@ -1,0 +1,46 @@
+format = 1
+model = "17b525412c69390ea70cc245c208617a"
+size = [
+    15,
+    11,
+    5,
+]
+solid = 105
+description = "a pair of crossed ribs"
+source = "written in Clay (assets/clay/i_bone.clay)"
+created = "2026-12-23T11:39:38Z"
+materials = [
+    [
+    2398,
+    44,
+],
+    [
+    2400,
+    40,
+],
+    [
+    2399,
+    8,
+],
+    [
+    2402,
+    7,
+],
+    [
+    2401,
+    3,
+],
+    [
+    2403,
+    3,
+],
+]
+
+[fine]
+model = "d4feb070b17c14c55177c6f424ae0579"
+size = [
+    58,
+    43,
+    17,
+]
+detail = 4

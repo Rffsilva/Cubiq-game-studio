@@ -1,0 +1,27 @@
+meant land
+gain 7.2
+voice v493
+  noise 1 color=pink lp=1934 hp=230
+  amp 0.004 0.152 0 0.076
+  level 2.0
+voice v494
+  osc sine fixed=68
+  osc brown lp=700 level=0.7
+  pitch from=8 time=0.05
+  amp 0.007 0.09 0 0.08
+  drive 0.25
+  level -13.0
+voice v495
+  noise 1 color=pink lp=1364 hp=450
+  amp 0.004 0.045 0 0.02
+  level -2.0
+at 0.000 v493 x 0.152 1
+at 0.000 v494 x 0.090
+at 0.065 v495 x 0.04 0.36
+at 0.076 v495 x 0.04 0.35
+at 0.107 v495 x 0.04 0.92
+at 0.138 v495 x 0.04 0.55
+at 0.142 v495 x 0.04 0.71
+at 0.145 v495 x 0.04 0.97
+at 0.154 v495 x 0.04 0.33
+at 0.169 v495 x 0.04 0.49

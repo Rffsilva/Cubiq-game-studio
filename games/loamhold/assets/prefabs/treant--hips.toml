@@ -1,0 +1,54 @@
+format = 1
+model = "fe91c7ac0c3646566a2c81309cd4fc6a"
+size = [
+    9,
+    15,
+    10,
+]
+solid = 304
+description = "part of the model treant"
+source = "part of assets/clay/treant.clay"
+created = "2026-12-22T20:39:35Z"
+materials = [
+    [
+    1312,
+    90,
+],
+    [
+    1308,
+    73,
+],
+    [
+    1310,
+    51,
+],
+    [
+    1307,
+    32,
+],
+    [
+    1313,
+    23,
+],
+    [
+    1306,
+    13,
+],
+    [
+    1314,
+    12,
+],
+    [
+    1309,
+    10,
+],
+]
+
+[fine]
+model = "e743969da94ccc18aad6facc0d5115aa"
+size = [
+    17,
+    29,
+    20,
+]
+detail = 2

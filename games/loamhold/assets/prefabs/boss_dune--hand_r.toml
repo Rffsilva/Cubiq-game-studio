@@ -1,0 +1,50 @@
+format = 1
+model = "c9d28e810ace3c64c5b1bfa78dd813c1"
+size = [
+    17,
+    24,
+    9,
+]
+solid = 1050
+description = "part of the model boss_dune"
+source = "part of assets/clay/boss_dune.clay"
+created = "2026-12-22T20:39:28Z"
+materials = [
+    [
+    1269,
+    351,
+],
+    [
+    1272,
+    246,
+],
+    [
+    1278,
+    180,
+],
+    [
+    1275,
+    170,
+],
+    [
+    1271,
+    73,
+],
+    [
+    1273,
+    29,
+],
+    [
+    1274,
+    1,
+],
+]
+
+[fine]
+model = "276285ebe8a6644d7c5088ee39299847"
+size = [
+    34,
+    47,
+    17,
+]
+detail = 2

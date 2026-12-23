@@ -1,0 +1,10 @@
+model a_hide_chest "hide breastplate"
+style painted round=0.006
+color a #9a6438 rough=0.95
+color d #5e3a20 rough=0.95
+color l #d9b98a rough=1
+color g #c8962e metal=0.4
+part main at=0,2,0
+  box at=0,0.12,0 size=0.31,0.32,0.49 round=0.04 color=a
+  tube 0.16,-0.02,-0.12 0.17,0.1,0.0 0.15,0.24,0.14 r=0.03x0.014 color=d
+  ball at=0,0.27,0.0 size=0.3,0.08,0.46 color=l

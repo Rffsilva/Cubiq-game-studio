@@ -1,0 +1,22 @@
+meant venom sprays len=0.3-1.4 noise=0.6-1
+gain 12.0
+voice v408
+  noise 1 color=pink hp=900 lp=4200
+  amp 0.02 0.6 0.5 0.2
+  tremolo 21 0.4
+  level 0.8
+voice v409
+  noise 1 color=pink lp=1312 hp=600
+  amp 0.004 0.06 0 0.02
+  level -3.2
+at 0.000 v408 x 0.6
+at 0.097 v409 x 0.04 0.52
+at 0.134 v409 x 0.04 0.88
+at 0.154 v409 x 0.04 0.98
+at 0.231 v409 x 0.04 0.72
+at 0.310 v409 x 0.04 0.98
+at 0.324 v409 x 0.04 0.49
+at 0.384 v409 x 0.04 0.74
+at 0.401 v409 x 0.04 0.47
+at 0.422 v409 x 0.04 0.36
+at 0.589 v409 x 0.04 0.52

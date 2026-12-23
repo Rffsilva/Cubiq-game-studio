@@ -1,0 +1,15 @@
+meant metal spring lets go len=0.15-0.9
+gain 4.5
+voice v565
+  osc tri fm=2.76:1.2 fmdecay=0.15
+  osc pink level=0.2 decay=0.04
+  pitch slide=12
+  tremolo 22 0.5
+  amp 0.002 0.5 0.2 0.1
+  level 0.0
+voice v566
+  noise 1 color=pink lp=2356 hp=500
+  amp 0.004 0.114 0 0.057
+  level -1.0
+at 0.000 v565 B4 0.36
+at 0.000 v566 x 0.114 1

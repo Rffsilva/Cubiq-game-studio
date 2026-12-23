@@ -1,0 +1,30 @@
+format = 1
+model = "0e2132eba38f52ce7a74a2cf7d9e0080"
+size = [
+    3,
+    3,
+    3,
+]
+solid = 8
+description = "part of the model zombie_farmer"
+source = "part of assets/clay/zombie_farmer.clay"
+created = "2026-12-23T09:25:42Z"
+materials = [
+    [
+    2020,
+    5,
+],
+    [
+    2017,
+    3,
+],
+]
+
+[fine]
+model = "01d684e3a56fbe4766dd5fb63ed9741b"
+size = [
+    9,
+    10,
+    9,
+]
+detail = 4

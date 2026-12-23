@@ -1,0 +1,11 @@
+model i_iron_boots "iron boots with a folded cuff"
+style painted round=0
+color main #c4ccd6 metal=0.4 rough=0.4
+color dark #76808f
+color trim #3f7f86
+plate 0.420,0.800 0.200,0.800 0.220,0.420 0.120,0.340 0.080,0.180 0.450,0.180 0.440,0.400 plane=side thick=0.14 at=0,0,0 color=main
+plate 0.580,0.800 0.800,0.800 0.780,0.420 0.880,0.340 0.920,0.180 0.550,0.180 0.560,0.400 plane=side thick=0.14 at=0,0,0 color=main
+plate 0.180,0.740 0.440,0.740 0.460,0.880 0.160,0.880 plane=side thick=0.17 at=0,0,0 color=trim
+plate 0.560,0.740 0.820,0.740 0.840,0.880 0.540,0.880 plane=side thick=0.17 at=0,0,0 color=trim
+plate 0.060,0.120 0.470,0.120 0.470,0.210 0.060,0.210 plane=side thick=0.17 at=0,0,0 color=dark
+plate 0.530,0.120 0.940,0.120 0.940,0.210 0.530,0.210 plane=side thick=0.17 at=0,0,0 color=dark

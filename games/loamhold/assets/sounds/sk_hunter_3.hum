@@ -1,0 +1,23 @@
+meant trap set: click of a spring len=0.12-0.8
+gain 5.3
+voice v135
+  noise 1 lp=3410 hp=900
+  amp 0.004 0.095 0 0.048
+  level 0.0
+voice v136
+  osc sine fm=2.3:2 fmdecay=0.200 hp=900
+  osc sine semi=7 cents=30 level=0.4 fm=1.41:2 fmdecay=0.120
+  amp 0.004 0.4 0 0.160
+  reverb 0.15 0.4
+  level 2.0
+voice v137
+  osc sine fixed=74
+  osc brown lp=700 level=0.7
+  pitch from=8 time=0.05
+  amp 0.007 0.07 0 0.08
+  drive 0.25
+  level -8.0
+at 0.000 v135 x 0.095 1
+at 0.090 v135 x 0.095 1
+at 0.090 v136 F#5 0.40
+at 0.090 v137 x 0.070

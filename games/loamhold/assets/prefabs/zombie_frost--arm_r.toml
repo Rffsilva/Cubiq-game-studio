@@ -1,0 +1,38 @@
+format = 1
+model = "108083d8f27eb2e681a6a8182cf65a9a"
+size = [
+    3,
+    6,
+    3,
+]
+solid = 23
+description = "part of the model zombie_frost"
+source = "part of assets/clay/zombie_frost.clay"
+created = "2026-12-23T09:25:46Z"
+materials = [
+    [
+    2071,
+    11,
+],
+    [
+    2070,
+    8,
+],
+    [
+    2064,
+    2,
+],
+    [
+    2066,
+    2,
+],
+]
+
+[fine]
+model = "abe2f3f645153fe041eb9f9fa4fc4471"
+size = [
+    10,
+    23,
+    9,
+]
+detail = 4

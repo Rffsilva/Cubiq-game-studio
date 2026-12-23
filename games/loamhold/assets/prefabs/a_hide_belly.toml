@@ -1,0 +1,42 @@
+format = 1
+model = "7c914a3e62d1efffed68845d26d44bf9"
+size = [
+    6,
+    4,
+    8,
+]
+solid = 120
+description = "hide belt plates"
+source = "written in Clay (assets/clay/a_hide_belly.clay)"
+created = "2026-12-22T20:40:18Z"
+materials = [
+    [
+    1648,
+    42,
+],
+    [
+    1646,
+    36,
+],
+    [
+    1647,
+    18,
+],
+    [
+    1649,
+    16,
+],
+    [
+    1650,
+    8,
+],
+]
+
+[fine]
+model = "3a49998762e835995e848955b9f8de16"
+size = [
+    21,
+    13,
+    32,
+]
+detail = 4

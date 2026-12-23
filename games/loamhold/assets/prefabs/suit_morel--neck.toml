@@ -1,0 +1,24 @@
+format = 1
+model = "0a31a9e699961dcb4abc823c409a2310"
+size = [
+    3,
+    2,
+    3,
+]
+solid = 1
+description = "part of the model suit_morel"
+source = "part of assets/clay/suit_morel.clay"
+created = "2026-12-22T20:39:46Z"
+materials = [[
+    1400,
+    1,
+]]
+
+[fine]
+model = "ab7c74a2bffa03c57477491f1e3f4458"
+size = [
+    10,
+    7,
+    10,
+]
+detail = 4

@@ -1,0 +1,69 @@
+model boss_bramble "Mother Bramblehart: a huge walking tree-woman of bark, thorns and blossom"
+style painted round=0.02
+color bark #6b4a2e to=#3f2a1a along=down rough=0.95 surface=bark size=0.2 depth=0.02
+color bark2 #8a6540 rough=0.95
+color leaf #4c9a3f to=#2c6a30 along=down rough=0.9
+color leaf2 #78bb48 rough=0.9
+color bloom #ec6a9c rough=0.7
+color bloom2 #ffd1e0
+color sap #b6ff6a glow=1
+color dark #1d130c
+color thorn #d9c79a
+meant head=1 arm=2 leg=2 antler=2
+part hips at=0,2.25,0
+  ball at=0,0.1,0 size=0.9,0.8,1.1 color=bark
+  tube 0.35*cos(i*36),0.15,0.45*sin(i*36) 0.5*cos(i*36),-0.45,0.6*sin(i*36) 0.55*cos(i*36),-1.0-0.2*(i%3),0.66*sin(i*36) r=0.12,0.1,0.02 copies=10 color=bark2
+  ball at=0.42*cos(i*40),0.12,0.52*sin(i*40) size=0.4,0.3,0.4 copies=9 color=leaf
+part spine on hips at=0,0.4,0
+  tube 0,-0.1,0 0.03,0.55,0 r=0.36,0.33 color=bark
+  tube 0.34*cos(i*60),-0.1,0.36*sin(i*60) 0.36*cos(i*60+50),0.5,0.38*sin(i*60+50) r=0.06 copies=6 color=bark2
+part chest on spine at=0,0.5,0
+  ball at=0,0.42,0 size=0.95,1.1,1.5 color=bark
+  tube 0.1,0.0,0.1 0.46,0.35,0.18 0.3,0.78,0.5 r=0.07,0.09,0.05 pair blend=0.04 color=bark2
+  dent ball at=0.45,0.42,0 size=0.36,0.5,0.24 by=0.1
+  ball at=0.4,0.42,0 size=0.2,0.36,0.16 color=sap
+  ball at=-0.1,0.8,0.62 size=0.75,0.5,0.7 pair color=leaf
+  ball at=0.1,0.92,0.5 size=0.4,0.3,0.4 pair color=leaf2
+  cyl -0.35,0.2+0.25*i,0.1 -0.85,0.45+0.25*i,0.18 r=0.09,0.01 sides=5 copies=3 pair color=thorn
+  ball at=0.24,0.98,0.66 size=0.3,0.24,0.3 pair color=bloom
+  ball at=0.36,1.02,0.66 size=0.12,0.12,0.12 pair color=bloom2
+part neck on chest at=0,0.85,0
+  tube 0,0,0 0.08,0.4,0 r=0.2,0.16 color=bark
+part head on neck at=0.06,0.32,0
+  ball at=0.02,0.42,0 size=0.72,0.95,0.7 color=bark2
+  ball at=0.22,0.12,0 size=0.36,0.36,0.36 blend=0.1 color=bark2
+  tube 0.3,0.62,0.04 0.38,0.6,0.2 0.24,0.66,0.34 r=0.05,0.06,0.03 pair blend=0.03 color=bark
+  paint ball at=0.36,0.48,0.17 size=0.26,0.2,0.2 pair color=dark
+  ball at=0.32,0.48,0.17 size=0.1,0.09,0.15 pair color=sap
+  tube 0.36,0.4,0 0.42,0.32,0 r=0.04 blend=0.03 color=bark2
+  paint ball at=0.4,0.17,0 size=0.2,0.1,0.28 color=dark
+  ball at=-0.12,0.78,0 size=0.75,0.5,0.85 color=leaf
+  ball at=-0.3,0.4,0 size=0.5,0.95,0.85 color=leaf
+  tube -0.2,0.5,0.32 -0.25,0.0,0.42 -0.2,-0.5,0.4 r=0.18,0.15,0.03 pair color=leaf2
+  ball at=0.22,0.82,0.1 size=0.26,0.22,0.26 color=bloom
+  ball at=0.12,0.86,-0.24 size=0.2,0.18,0.2 color=bloom2
+part antler on head at=0,0.85,0.18 pair
+  tube 0,0,0 0.05,0.35,0.28 -0.05,0.7,0.42 0.0,1.1,0.62 r=0.08,0.07,0.05,0.012 color=bark
+  tube 0.04,0.3,0.24 0.3,0.55,0.36 0.42,0.8,0.4 r=0.055,0.04,0.01 color=bark
+  tube -0.02,0.55,0.38 0.1,0.75,0.75 0.1,0.95,0.9 r=0.05,0.035,0.01 color=bark
+  ball at=0,1.05,0.6 size=0.34,0.26,0.34 color=leaf2
+  ball at=0.1,0.92,0.88 size=0.28,0.22,0.28 color=leaf
+  ball at=0.42,0.78,0.4 size=0.24,0.2,0.24 color=bloom
+part arm on chest at=0,0.72,0.8 pair
+  tube 0,0.05,0 0.02,-0.8,0.04 r=0.22,0.16 color=bark
+  tube 0.16,-0.05,0.08 0.14,-0.5,0.16 0,-0.8,0.18 r=0.05 color=leaf
+part elbow on arm at=0,-0.85,0
+  ball size=0.36 color=bark2
+  tube 0,0,0 0,-0.7,0 r=0.17,0.24 color=bark
+  cyl 0,-0.2-0.2*i,0.1 -0.05,-0.12-0.2*i,0.5 r=0.07,0.008 sides=5 copies=3 color=thorn
+part hand on elbow at=0,-0.78,0
+  ball size=0.42,0.4,0.36 color=bark2
+  tube 0.14-0.1*i,-0.1,0 0.26-0.15*i,-0.4,0.02 0.34-0.18*i,-0.75,-0.04 r=0.07,0.06,0.012 copies=4 color=bark
+part leg on hips at=0,-0.02,0.32 pair
+  tube 0,0,0 0,-1.0,0 r=0.27,0.21 color=bark
+part knee on leg at=0,-1.02,0
+  ball size=0.46 color=bark2
+  tube 0,0,0 0,-0.95,0 r=0.2,0.27 color=bark
+part foot on knee at=0,-1.05,0
+  ball at=0.05,-0.02,0 size=0.6,0.34,0.55 color=bark2
+  tube 0.1*cos(i*60),0,0.1*sin(i*60) 0.42*cos(i*60),-0.06,0.36*sin(i*60) 0.62*cos(i*60),-0.13,0.5*sin(i*60) r=0.12,0.08,0.02 copies=6 color=bark

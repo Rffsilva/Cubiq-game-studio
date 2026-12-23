@@ -1,0 +1,41 @@
+meant creeping rot curse len=0.5-2
+gain 4.8
+voice v205
+  osc tri fm=1.41:4 fmdecay=0.9
+  osc sine level=0.5
+  osc pink level=0.3
+  filter lp cut=1700 env=1 a=0.270 d=0.630
+  pitch slide=-5
+  amp 0.04 0.720 0.4 0.360
+  tremolo 11 0.3
+  reverb 0.3 0.7
+  level 0.0
+voice v206
+  noise 1 color=pink lp=1837 hp=500
+  amp 0.004 0.06 0 0.02
+  level -7.0
+voice v207
+  osc pink
+  filter bp cut=1300 res=0.35 env=0.9 a=0.400 d=0.400
+  amp 0.400 0.400 0 0.08
+  level -3.0
+at 0.000 v205 A3 0.90
+at 0.056 v206 x 0.04 0.98
+at 0.204 v206 x 0.04 0.76
+at 0.222 v206 x 0.04 0.77
+at 0.234 v206 x 0.04 0.51
+at 0.237 v206 x 0.04 0.81
+at 0.249 v206 x 0.04 0.47
+at 0.275 v206 x 0.04 0.48
+at 0.334 v206 x 0.04 0.44
+at 0.458 v206 x 0.04 0.62
+at 0.466 v206 x 0.04 0.65
+at 0.498 v206 x 0.04 0.88
+at 0.507 v206 x 0.04 0.72
+at 0.560 v206 x 0.04 0.51
+at 0.624 v206 x 0.04 0.85
+at 0.638 v206 x 0.04 0.53
+at 0.675 v206 x 0.04 0.70
+at 0.786 v206 x 0.04 0.96
+at 0.792 v206 x 0.04 0.89
+at 0.000 v207 x 0.800

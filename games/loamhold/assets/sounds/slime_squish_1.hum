@@ -1,0 +1,22 @@
+meant wet squish of a creature len=0.08-0.6 noise=0.3-1
+gain 9.4
+voice v555
+  osc pink
+  filter bp cut=791 res=0.4 env=1.1 a=0.05 d=0.12
+  tremolo 28 0.6
+  amp 0.02 0.2 0 0.05
+  level 4.0
+voice v556
+  noise 1 color=pink lp=1488 hp=250
+  amp 0.004 0.114 0 0.057
+  level -1.0
+voice v557
+  osc sine
+  pitch slide=5
+  amp 0.012 0.09 0 0.04
+  level -15.0
+at 0.000 v555 x 0.22
+at 0.000 v556 x 0.114 1
+at 0.083 v556 x 0.114 1
+at 0.053 v557 E5 0.09
+at 0.125 v557 G5 0.08

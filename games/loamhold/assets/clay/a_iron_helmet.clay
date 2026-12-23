@@ -1,0 +1,13 @@
+model a_iron_helmet "iron helmet"
+style painted round=0.006
+color a #c9d0da rough=0.35 metal=0.6
+color d #7d8794 rough=0.4 metal=0.6
+color l #f2f5f8 rough=0.3 metal=0.5
+color g #b8863a metal=0.5
+part main at=0,2,0
+  box at=0,0.17,0 size=0.35,0.3,0.35 round=0.05 color=a
+  cut box at=0.1,0.09,0 size=0.3,0.2,0.24 round=0.02 color=d
+  cut box at=0,0.14,0 size=0.292,0.292,0.292 color=d
+  box at=0,0.225,0 size=0.37,0.045,0.37 round=0.01 color=d
+  box at=0.175,0.13,0 size=0.03,0.18,0.04 round=0.01 color=d
+  plate -0.2,0.28 -0.14,0.4 0.04,0.42 0.18,0.3 plane=side thick=0.045 color=g

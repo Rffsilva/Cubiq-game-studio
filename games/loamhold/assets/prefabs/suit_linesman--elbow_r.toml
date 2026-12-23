@@ -1,0 +1,30 @@
+format = 1
+model = "cef471d65d026012a65406af19849b98"
+size = [
+    3,
+    5,
+    3,
+]
+solid = 14
+description = "part of the model suit_linesman"
+source = "part of assets/clay/suit_linesman.clay"
+created = "2026-12-22T20:40:04Z"
+materials = [
+    [
+    1542,
+    9,
+],
+    [
+    1546,
+    5,
+],
+]
+
+[fine]
+model = "7a80ba11034f6fd7f2304e9c16703f12"
+size = [
+    10,
+    17,
+    9,
+]
+detail = 4

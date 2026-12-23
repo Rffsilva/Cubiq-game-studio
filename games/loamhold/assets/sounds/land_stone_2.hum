@@ -1,0 +1,46 @@
+meant landing on stone len=0.08-0.6
+gain 9.3
+voice v185
+  osc pink
+  filter hp cut=300
+  filter lp cut=2425 res=0.15 env=-0.8 a=0.004 d=0.215
+  amp 0.006 0.230 0 0.057
+  level 0.0
+voice v186
+  noise 1 color=pink lp=2100 hp=900
+  amp 0.004 0.021 0 0.02
+  level -7.0
+voice v187
+  osc tri fixed=355
+  osc sine fixed=964 level=0.45
+  osc pink level=0.5 lp=2600
+  pitch from=3 time=0.02
+  amp 0.002 0.05 0 0.03
+  level -8.0
+voice v188
+  noise 1 lp=3100 hp=900
+  amp 0.004 0.076 0 0.038
+  level -2.0
+voice v189
+  osc sine fixed=64.75431014198915
+  osc brown lp=700 level=0.7
+  pitch from=8 time=0.05
+  amp 0.007 0.14 0 0.08
+  drive 0.25
+  level -16.0
+at 0.000 v185 x 0.230
+at 0.017 v186 x 0.04 0.86
+at 0.034 v186 x 0.04 0.87
+at 0.041 v186 x 0.04 0.76
+at 0.102 v186 x 0.04 0.31
+at 0.154 v186 x 0.04 0.96
+at 0.167 v186 x 0.04 0.36
+at 0.195 v186 x 0.04 0.45
+at 0.197 v186 x 0.04 0.86
+at 0.225 v186 x 0.04 0.80
+at 0.239 v186 x 0.04 0.30
+at 0.244 v186 x 0.04 0.98
+at 0.253 v186 x 0.04 0.69
+at 0.000 v187 x 0.050
+at 0.000 v188 x 0.076 1
+at 0.000 v189 x 0.140

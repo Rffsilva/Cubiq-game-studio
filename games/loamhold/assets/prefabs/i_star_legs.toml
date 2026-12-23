@@ -1,0 +1,46 @@
+format = 1
+model = "ce552ba8a3290c62c7dee920a809507b"
+size = [
+    10,
+    15,
+    3,
+]
+solid = 266
+description = "starstone leg guards on a belt"
+source = "written in Clay (assets/clay/i_star_legs.clay)"
+created = "2026-12-23T11:39:33Z"
+materials = [
+    [
+    2546,
+    107,
+],
+    [
+    2548,
+    47,
+],
+    [
+    2545,
+    43,
+],
+    [
+    2550,
+    31,
+],
+    [
+    2547,
+    30,
+],
+    [
+    2549,
+    8,
+],
+]
+
+[fine]
+model = "6c6c7020be7afcf3bc069246b7c67a47"
+size = [
+    40,
+    58,
+    12,
+]
+detail = 4

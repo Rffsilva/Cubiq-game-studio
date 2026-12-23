@@ -1,0 +1,46 @@
+format = 1
+model = "898feaebc036644c1165812bf87625b7"
+size = [
+    18,
+    16,
+    2,
+]
+solid = 70
+description = "a iron pick with one long beak and an adze"
+source = "written in Clay (assets/clay/i_iron_pick.clay)"
+created = "2026-12-23T11:39:26Z"
+materials = [
+    [
+    2191,
+    21,
+],
+    [
+    2190,
+    18,
+],
+    [
+    2186,
+    13,
+],
+    [
+    2187,
+    12,
+],
+    [
+    2189,
+    5,
+],
+    [
+    2188,
+    1,
+],
+]
+
+[fine]
+model = "c64601ff1c346e0e1b89248d58777f46"
+size = [
+    71,
+    64,
+    8,
+]
+detail = 4

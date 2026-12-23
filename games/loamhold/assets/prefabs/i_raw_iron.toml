@@ -1,0 +1,46 @@
+format = 1
+model = "8e6c5ec797726bb45e05cf062de59634"
+size = [
+    9,
+    8,
+    8,
+]
+solid = 218
+description = "a nugget of ore veined with rust"
+source = "written in Clay (assets/clay/i_raw_iron.clay)"
+created = "2026-12-23T11:39:36Z"
+materials = [
+    [
+    2365,
+    71,
+],
+    [
+    2364,
+    67,
+],
+    [
+    2367,
+    57,
+],
+    [
+    2366,
+    11,
+],
+    [
+    2369,
+    7,
+],
+    [
+    2368,
+    5,
+],
+]
+
+[fine]
+model = "e5f95cb3ed34055976b4e40dd35b5511"
+size = [
+    36,
+    32,
+    31,
+]
+detail = 4

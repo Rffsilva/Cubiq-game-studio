@@ -1,0 +1,46 @@
+format = 1
+model = "4c0da2476c37a7f44af6eac9b2959b7e"
+size = [
+    15,
+    13,
+    3,
+]
+solid = 245
+description = "a starstone breastplate with round shoulders"
+source = "written in Clay (assets/clay/i_star_plate.clay)"
+created = "2026-12-23T11:39:33Z"
+materials = [
+    [
+    2540,
+    70,
+],
+    [
+    2543,
+    54,
+],
+    [
+    2539,
+    51,
+],
+    [
+    2542,
+    31,
+],
+    [
+    2541,
+    30,
+],
+    [
+    2544,
+    9,
+],
+]
+
+[fine]
+model = "42f0d8f57c11fbf8bae921f3d211f4fb"
+size = [
+    58,
+    51,
+    12,
+]
+detail = 4

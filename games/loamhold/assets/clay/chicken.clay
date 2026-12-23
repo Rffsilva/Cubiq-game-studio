@@ -1,0 +1,30 @@
+model chicken "a speckled loam hen with a fan tail"
+style painted round=0
+color hide #8a5a36 rough=0.95
+color pale #d9b98a rough=0.95
+color dark #3f2a1e rough=0.95
+color comb #c8452f
+color beak #d9a441
+color legs #b98a3a
+color pupil #15100e
+part body at=0,0.3,0
+  ball at=0,0,0 size=0.42,0.32,0.3 color=hide
+  ball at=0.1,-0.03,0 size=0.26,0.26,0.25 color=pale
+  paint ball at=0.02+0.15*cos(i*47),0.02+0.09*sin(i*77),0.13 size=0.045 copies=8 pair color=dark
+  plate -0.12,0.02 -0.2,0.26 -0.3,0.3 -0.36,0.22 -0.36,0.1 -0.28,0 plane=side thick=0.05 color=dark
+  plate -0.12,0.02 -0.24,0.2 -0.3,0.2 -0.3,0.08 plane=side thick=0.09 color=hide
+part head on body at=0.13,0.1,0
+  tube -0.02,-0.04,0 0.05,0.13,0 r=0.085,0.06 color=pale
+  ball at=0.06,0.16,0 size=0.15,0.14,0.13 color=hide
+  cyl 0.11,0.15,0 0.2,0.135,0 r=0.032,0.005 color=beak
+  tube 0.09,0.22,0 0.03,0.27,0 -0.05,0.22,0 r=0.02,0.03,0.012 color=comb
+  ball at=0.115,0.09,0.02 size=0.04,0.07,0.03 pair color=comb
+  ball at=0.105,0.18,0.055 size=0.028 pair color=pupil
+part wing on body at=0.05,0.05,0.13 pair
+  ball at=-0.08,-0.05,0.01 size=0.26,0.18,0.06 color=dark
+  ball at=-0.05,-0.04,0.025 size=0.18,0.11,0.05 color=hide
+part leg on body at=0,-0.1,0.07 pair
+  cyl 0,0.02,0 0,-0.18,0 r=0.022 color=legs
+  tube -0.05,-0.19,0 0.08,-0.19,0 r=0.016 color=legs
+  tube 0,-0.19,0 0.06,-0.19,0.04 r=0.014 color=legs
+  tube 0,-0.19,0 0.06,-0.19,-0.04 r=0.014 color=legs

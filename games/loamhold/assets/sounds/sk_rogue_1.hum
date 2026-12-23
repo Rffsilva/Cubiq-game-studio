@@ -1,0 +1,19 @@
+meant quick dagger stab len=0.08-0.45 noise=0.4-1
+gain 11.3
+voice v143
+  osc pink lp=5200
+  filter bp cut=900 res=0.3 env=1 a=0.055 d=0.055
+  amp 0.055 0.055 0 0.08
+  level 3.0
+voice v144
+  noise 1 color=pink lp=2480 hp=600
+  amp 0.004 0.152 0 0.076
+  level 1.0
+voice v145
+  osc sine fm=2.76:3 fmdecay=0.080 hp=900
+  osc sine semi=7 cents=30 level=0.4 fm=1.41:2 fmdecay=0.048
+  amp 0.004 0.16 0 0.064
+  level -13.0
+at 0.000 v143 x 0.110
+at 0.060 v144 x 0.152 1
+at 0.060 v145 C6 0.16

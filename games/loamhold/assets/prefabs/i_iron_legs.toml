@@ -1,0 +1,46 @@
+format = 1
+model = "e2ff23d3a7738a75efb965590e45efed"
+size = [
+    10,
+    15,
+    3,
+]
+solid = 266
+description = "iron leg guards on a belt"
+source = "written in Clay (assets/clay/i_iron_legs.clay)"
+created = "2026-12-23T11:39:32Z"
+materials = [
+    [
+    2302,
+    57,
+],
+    [
+    2300,
+    56,
+],
+    [
+    2301,
+    42,
+],
+    [
+    2303,
+    40,
+],
+    [
+    2305,
+    36,
+],
+    [
+    2304,
+    35,
+],
+]
+
+[fine]
+model = "322a8c8c7ccc51f6fdb9436f1d77874d"
+size = [
+    40,
+    58,
+    12,
+]
+detail = 4

@@ -1,0 +1,29 @@
+meant finishing blow len=0.3-1.8 noise=0.4-1
+gain 2.1
+reverb 0.12
+voice v111
+  osc pink lp=5200
+  filter bp cut=600 res=0.3 env=2 a=0.187 d=0.033
+  amp 0.187 0.033 0 0.08
+  level 3.0
+voice v112
+  noise 1 lp=3410 hp=250
+  amp 0.004 0.216 0 0.108
+  level 3.0
+voice v113
+  osc sine fixed=52
+  osc brown lp=700 level=0.7
+  pitch from=12 time=0.05
+  amp 0.007 0.3 0 0.08
+  drive 0.25
+  level -6.0
+voice v114
+  osc sine fm=2.76:3 fmdecay=0.400 hp=900
+  osc sine semi=7 cents=30 level=0.4 fm=1.41:2 fmdecay=0.240
+  amp 0.004 0.8 0 0.320
+  reverb 0.15 0.4
+  level -2.0
+at 0.000 v111 x 0.220
+at 0.200 v112 x 0.216 1
+at 0.200 v113 x 0.300
+at 0.200 v114 D5 0.80

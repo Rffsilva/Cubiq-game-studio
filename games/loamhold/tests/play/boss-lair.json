@@ -1,0 +1,78 @@
+{
+  "description": "Walk to the Harrow King's lair, ring the altar, and fight for 10 s without errors",
+  "world": "main",
+  "bots": [
+    "ana"
+  ],
+  "steps": [
+    {
+      "ticks": 150,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "cheat": {
+            "teleport": [
+              185.5,
+              6.1,
+              -223.5
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "ticks": 4,
+      "inputs": [
+        {
+          "bot": "ana",
+          "act": "secondary",
+          "aim_at": [
+            185.5,
+            7.0,
+            -226.5
+          ]
+        }
+      ]
+    },
+    {
+      "ticks": 120,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 180,
+      "inputs": [
+        {
+          "bot": "ana",
+          "act": "primary",
+          "aim_at": [
+            185.5,
+            9.0,
+            -215.0
+          ]
+        }
+      ]
+    }
+  ],
+  "expect": [
+    {
+      "expect": "no_errors"
+    },
+    {
+      "expect": "event",
+      "event": "track",
+      "trigger": "boss_wake"
+    }
+  ]
+}

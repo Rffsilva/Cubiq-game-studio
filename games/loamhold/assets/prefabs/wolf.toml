@@ -1,0 +1,46 @@
+format = 1
+model = "f0c765cb387a815e3c91777cd4a5a492"
+size = [
+    32,
+    17,
+    6,
+]
+solid = 516
+description = "a lean grey wolf with a pale mask"
+source = "written in Clay (assets/clay/wolf.clay)"
+created = "2026-12-23T11:39:45Z"
+materials = [
+    [
+    2490,
+    152,
+],
+    [
+    2491,
+    151,
+],
+    [
+    2488,
+    94,
+],
+    [
+    2489,
+    93,
+],
+    [
+    2492,
+    20,
+],
+    [
+    2493,
+    6,
+],
+]
+
+[fine]
+model = "e307642700eb72f5e81b7a7519c28f3a"
+size = [
+    125,
+    67,
+    24,
+]
+detail = 4

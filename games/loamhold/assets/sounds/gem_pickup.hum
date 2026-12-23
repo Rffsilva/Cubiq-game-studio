@@ -1,0 +1,15 @@
+meant gem pickup len=0.2-1.2
+gain -4.1
+voice v33
+  osc sine fm=2:0.9 fmdecay=0.150
+  osc sine oct=1 level=0.18
+  amp 0.002 0.5 0 0.250
+  reverb 0.12 0.6
+  level 0.0
+voice v34
+  noise 1 lp=3410 hp=3000
+  amp 0.004 0.095 0 0.048
+  level -12.0
+at 0.000 v33 E6 0.50 0.7
+at 0.070 v33 B6 0.50 0.9
+at 0.000 v34 x 0.095 1

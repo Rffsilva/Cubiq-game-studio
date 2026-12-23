@@ -1,0 +1,54 @@
+model suit_lamplighter "a night watchman whose top hat holds a lamp"
+style painted round=0.012
+color main #2c3860 rough=0.85
+color dark #1c2440 rough=0.85
+color acc #ffe08a rough=0.6
+color belt #9c3550 rough=0.7
+color skin #d9a27c
+color headc #d9a27c
+color hand #9c3550
+color boot #33302f rough=0.8
+color sleeve #2c3860 rough=0.85
+color pupil #1c1614
+color night #2c3860
+color night2 #1c2440
+color wine #9c3550
+color lamp #ffe08a glow=1
+color brass #c9a240 metal=0.5
+part hips at=0,0.84,0
+  box at=0,0.05,0 size=0.255,0.24,0.42 round=0.03 color=dark
+  box at=0,0.135,0 size=0.27,0.06,0.435 round=0.015 color=belt
+  tube 0,0.1,0.21 -0.02,-0.3,0.25 r=0.13x0.02,0.15x0.015 wide=front pair color=night2
+part spine on hips at=0,0.16,0
+  box at=0,0.09,0 size=0.245,0.24,0.41 round=0.03 color=main
+part chest on spine at=0,0.17,0
+  box at=0,0.13,0 size=0.27,0.3,0.45 round=0.04 color=main
+  tube -0.14,0.3,0.0 -0.2,-0.05,0.0 -0.26,-0.65,0.0 r=0.27x0.02,0.29x0.02,0.34x0.015 color=night2
+  ball at=0.14,0.18-0.11*i,0.05 size=0.03 copies=3 pair color=lamp
+  box at=0,0.28,0 size=0.31,0.07,0.36 round=0.03 color=wine
+part neck on chest at=0,0.25,0
+  cyl at=0,0.02,0 r=0.075 height=0.08 color=headc
+part head on neck at=0,0.02,0
+  box at=0,0.15,0 size=0.31,0.31,0.31 round=0.045 color=headc
+  paint box at=0.16,0.17,0.07 size=0.06,0.05,0.045 pair color=pupil
+  lathe 0,0.29 0.27,0.28 0.28,0.265 0,0.26 color=night2
+  cyl at=0,0.45,0 r=0.17,0.19 height=0.34 color=night
+  ring r=0.175 thick=0.02,0.05 at=0,0.32,0 color=wine
+  box at=0.15,0.46,0 size=0.1,0.17,0.15 round=0.02 color=brass
+  box at=0.175,0.46,0 size=0.07,0.13,0.11 round=0.02 color=lamp
+  box at=0.12,0.05,0 size=0.12,0.12,0.33 round=0.03 color=wine
+part arm on chest at=0,0.22,0.285 pair
+  box at=0,-0.1,0 size=0.145,0.31,0.135 round=0.03 color=sleeve
+part elbow on arm at=0,-0.25,0
+  box at=0,-0.09,0 size=0.13,0.25,0.125 round=0.025 color=sleeve
+  box at=0,-0.16,0 size=0.15,0.05,0.145 round=0.015 color=wine
+part hand on elbow at=0,-0.202,0
+  box at=0.005,-0.055,0 size=0.13,0.13,0.12 round=0.03 color=hand
+part leg on hips at=0,-0.01,0.105 pair
+  box at=0,-0.19,0 size=0.19,0.43,0.185 round=0.03 color=dark
+part knee on leg at=0,-0.394,0
+  box at=0,-0.14,0 size=0.175,0.35,0.175 round=0.025 color=dark
+  box at=0,-0.24,0 size=0.195,0.17,0.19 round=0.02 color=boot
+part foot on knee at=0,-0.336,0
+  box at=0.04,-0.035,0 size=0.28,0.13,0.19 round=0.03 color=boot
+

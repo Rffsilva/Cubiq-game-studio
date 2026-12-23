@@ -1,0 +1,38 @@
+format = 1
+model = "bdb2f12e4a568491ace0c3f7344d564f"
+size = [
+    8,
+    5,
+    3,
+]
+solid = 23
+description = "part of the model wolf"
+source = "part of assets/clay/wolf.clay"
+created = "2026-12-23T11:39:46Z"
+materials = [
+    [
+    2489,
+    14,
+],
+    [
+    2488,
+    6,
+],
+    [
+    2490,
+    2,
+],
+    [
+    2493,
+    1,
+],
+]
+
+[fine]
+model = "d115f01b9ddfa88bd50ea6181ead186d"
+size = [
+    30,
+    19,
+    12,
+]
+detail = 4

@@ -1,0 +1,10 @@
+model wp_rimefang "a sword that is one long tooth of ice"
+style painted round=0
+color ice #e4fbff to=#7fd8f8 along=down rough=0.15 glow=0.4
+color dark #2c4a78
+color silver #c8d4e0 metal=0.5
+cyl 0,-0.18,0 0,0.1,0 r=0.025 color=dark
+ball at=0,-0.2,0 size=0.08 color=silver
+hull 0.15,0.14,0 -0.15,0.14,0 0,0.08,0.035 0,0.08,-0.035 0,0.16,0.03 0,0.16,-0.03 color=silver
+hull 0.075,0.12,0 -0.075,0.12,0 0,0.12,0.03 0,0.12,-0.03 0.09,0.5,0 -0.05,0.55,0 0.1,1.02,0 0.02,0.5,0.024 0.02,0.5,-0.024 color=ice
+hull -0.04,0.3,0 -0.04,0.46,0 -0.15,0.56,0 -0.04,0.38,0.012 -0.04,0.38,-0.012 color=ice

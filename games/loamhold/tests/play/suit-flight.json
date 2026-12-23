@@ -1,0 +1,130 @@
+{
+  "description": "Put Cinderwing on in the inventory, take off and fly out over the lake",
+  "world": "main",
+  "bots": [
+    "ana"
+  ],
+  "steps": [
+    {
+      "ticks": 150
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "act": "interact"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "click": "u1"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "act": "interact"
+        }
+      ]
+    },
+    {
+      "ticks": 8,
+      "inputs": [
+        {
+          "bot": "ana",
+          "cheat": {
+            "teleport": [
+              36.0,
+              5.1,
+              18.0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "ticks": 20,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 2,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 0.0,
+          "jump": true
+        }
+      ]
+    },
+    {
+      "ticks": 7,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 0.0
+        }
+      ]
+    },
+    {
+      "ticks": 40,
+      "inputs": [
+        {
+          "bot": "ana",
+          "move": [
+            1.0,
+            0.0
+          ],
+          "yaw": 0.0,
+          "jump": true
+        }
+      ]
+    },
+    {
+      "ticks": 90,
+      "inputs": [
+        {
+          "bot": "ana",
+          "move": [
+            1.0,
+            0.0
+          ],
+          "yaw": 0.0,
+          "pitch": 0.0,
+          "run": true
+        }
+      ]
+    }
+  ],
+  "expect": [
+    {
+      "expect": "no_errors"
+    },
+    {
+      "expect": "above",
+      "bot": "ana",
+      "y": 10.0
+    },
+    {
+      "expect": "far",
+      "bot": "ana",
+      "at": [
+        36.0,
+        5.0,
+        18.0
+      ],
+      "beyond": 50.0
+    }
+  ]
+}

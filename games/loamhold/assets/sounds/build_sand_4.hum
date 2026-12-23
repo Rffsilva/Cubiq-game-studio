@@ -1,0 +1,37 @@
+meant block of sand set down len=0.06-0.5 noise=0.5-1
+gain 11.6
+voice v282
+  osc pink
+  filter hp cut=300
+  filter lp cut=3695 res=0.15 env=-0.8 a=0.004 d=0.225
+  amp 0.006 0.240 0 0.060
+  level 2.0
+voice v283
+  osc sine fixed=81.78002690577922
+  osc brown lp=700 level=0.7
+  pitch from=8 time=0.05
+  amp 0.007 0.1 0 0.08
+  drive 0.25
+  level -19.0
+voice v284
+  noise 1 color=pink lp=2729 hp=1300
+  amp 0.004 0.021 0 0.02
+  level -7.0
+at 0.000 v282 x 0.240
+at 0.000 v283 x 0.100
+at 0.045 v284 x 0.04 0.89
+at 0.046 v284 x 0.04 0.51
+at 0.063 v284 x 0.04 0.45
+at 0.064 v284 x 0.04 0.48
+at 0.081 v284 x 0.04 0.88
+at 0.100 v284 x 0.04 0.77
+at 0.102 v284 x 0.04 0.63
+at 0.112 v284 x 0.04 0.45
+at 0.119 v284 x 0.04 1.00
+at 0.120 v284 x 0.04 0.71
+at 0.120 v284 x 0.04 0.63
+at 0.125 v284 x 0.04 0.36
+at 0.135 v284 x 0.04 0.66
+at 0.136 v284 x 0.04 0.80
+at 0.159 v284 x 0.04 0.54
+at 0.166 v284 x 0.04 0.38

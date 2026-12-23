@@ -1,0 +1,21 @@
+meant mending light len=0.6-2.5
+gain 0.0
+voice v124
+  osc tri
+  osc sine oct=1 level=0.35
+  filter lp cut=2600 env=1 a=0.08 d=0.9
+  amp 0.08 0.540 0.5 0.540
+  reverb 0.3 0.7
+  level 0.0
+voice v125
+  osc sine fm=2:0.8 fmdecay=0.240
+  osc sine oct=1 level=0.18
+  amp 0.002 0.8 0 0.400
+  reverb 0.2 0.6
+  level -6.0
+at 0.000 v124 G4 0.90 0.7
+at 0.140 v124 B4 0.90 0.7
+at 0.280 v124 D5 0.90 0.8
+at 0.280 v125 G5 0.80 0.6
+at 0.420 v125 B5 0.80 0.6
+at 0.560 v125 D6 0.80 0.7

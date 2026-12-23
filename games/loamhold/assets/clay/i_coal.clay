@@ -1,0 +1,7 @@
+model i_coal "a lump of split coal"
+style painted round=0
+color a #2b2b32 rough=0.5
+color b #4a4a58 rough=0.3
+ball at=0,0.24,0 size=0.62,0.46,0.5 sides=6 color=a
+ball at=0.16,0.42,0.1 size=0.34,0.3,0.3 sides=5 color=b
+ball at=-0.2,0.18,0.18 size=0.3,0.28,0.26 sides=5 color=b

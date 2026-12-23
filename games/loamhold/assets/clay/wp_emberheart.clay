@@ -1,0 +1,14 @@
+model wp_emberheart "a dragon's claw closed round its burning heart"
+style painted round=0
+color wood #7a2a20
+color claw #2f8f8a
+color claw2 #1c5a5c
+color ember #ff9a2e glow=1
+color gold #f0b83a metal=0.5
+tube 0,-0.5,0 0.01,-0.3,0.008 -0.008,0.2,-0.006 0,0.55,0 r=0.022,0.026 color=wood
+
+ring r=0.05 thick=0.035 at=0,0.5,0 color=gold
+ball at=0,0.72,0 size=0.22,0.28,0.22 color=ember
+tube 0.03*cos(i*90+45),0.5,0.03*sin(i*90+45) 0.17*cos(i*90+45),0.64,0.17*sin(i*90+45) 0.16*cos(i*90+45),0.82,0.16*sin(i*90+45) 0.04*cos(i*90+45),0.99,0.04*sin(i*90+45) r=0.035,0.036,0.028,0.006 copies=4 color=claw
+ball at=0.17*cos(i*90+45),0.64,0.17*sin(i*90+45) size=0.08 copies=4 color=claw2
+cyl 0,-0.08,0 0,0.08,0 r=0.032 color=gold

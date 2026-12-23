@@ -1,0 +1,46 @@
+format = 1
+model = "f41d0105212b60b4d5999f40cd29f334"
+size = [
+    3,
+    6,
+    3,
+]
+solid = 26
+description = "part of the model suit_marshleap"
+source = "part of assets/clay/suit_marshleap.clay"
+created = "2026-12-22T20:39:53Z"
+materials = [
+    [
+    1455,
+    13,
+],
+    [
+    1454,
+    5,
+],
+    [
+    1458,
+    3,
+],
+    [
+    1452,
+    2,
+],
+    [
+    1456,
+    2,
+],
+    [
+    1457,
+    1,
+],
+]
+
+[fine]
+model = "545d6a22a103c2f1b0062015440ed61d"
+size = [
+    10,
+    23,
+    9,
+]
+detail = 4

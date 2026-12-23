@@ -1,0 +1,46 @@
+format = 1
+model = "45c9ea42a4a6b47746d5196ba328dc0b"
+size = [
+    10,
+    15,
+    3,
+]
+solid = 266
+description = "ui leg guards on a belt"
+source = "written in Clay (assets/clay/i_ui_legs.clay)"
+created = "2026-12-23T11:39:34Z"
+materials = [
+    [
+    2351,
+    96,
+],
+    [
+    2348,
+    49,
+],
+    [
+    2352,
+    48,
+],
+    [
+    2349,
+    40,
+],
+    [
+    2350,
+    28,
+],
+    [
+    2353,
+    5,
+],
+]
+
+[fine]
+model = "11a7aa26c30d49feebac1cc31bf5ec54"
+size = [
+    40,
+    58,
+    12,
+]
+detail = 4

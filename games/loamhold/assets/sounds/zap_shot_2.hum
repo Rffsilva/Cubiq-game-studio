@@ -1,0 +1,21 @@
+meant staff bolt len=0.15-0.7
+gain 9.2
+voice v585
+  osc tri
+  osc pink level=0.25
+  filter lp cut=4500
+  pitch slide=-9
+  amp 0.005 0.18 0.3 0.06
+  level -6.0
+voice v586
+  osc pink lp=5200
+  filter bp cut=1650 res=0.35 env=1 a=0.056 d=0.224
+  amp 0.056 0.224 0 0.08
+  level 3.0
+voice v587
+  noise 1 color=pink lp=2418 hp=1100
+  amp 0.004 0.095 0 0.048
+  level -6.0
+at 0.000 v585 F5 0.180
+at 0.000 v586 x 0.280
+at 0.000 v587 x 0.095 1

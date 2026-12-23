@@ -1,0 +1,18 @@
+meant swallow a drink len=0.2-0.9
+gain 4.9
+voice v24
+  osc sine
+  osc pink level=0.12
+  pitch slide=9
+  amp 0.01 0.09 0 0.03
+  level 0.0
+voice v25
+  noise 1 color=pink lp=1116 hp=350
+  amp 0.004 0.095 0 0.048
+  level -3.0
+at 0.000 v24 E5 0.10
+at 0.200 v24 D5 0.10
+at 0.400 v24 F5 0.11
+at 0.000 v25 x 0.095 1
+at 0.200 v25 x 0.095 1
+at 0.400 v25 x 0.095 1

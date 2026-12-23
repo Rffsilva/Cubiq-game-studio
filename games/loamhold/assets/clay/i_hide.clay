@@ -1,0 +1,10 @@
+model i_hide "a rolled hide tied with cord"
+style painted round=0
+color a #a8713f
+color b #d9b98a
+color c #4f3320
+cyl at=0,0.2,0 r=0.19 height=0.8 aim=0,0,1 color=a
+cyl at=0,0.2,0 r=0.14 height=0.82 aim=0,0,1 color=b
+cyl at=0,0.2,0 r=0.07 height=0.83 aim=0,0,1 color=a
+cyl at=0,0.2,0.2 r=0.205 height=0.05 aim=0,0,1 color=c
+cyl at=0,0.2,-0.2 r=0.205 height=0.05 aim=0,0,1 color=c

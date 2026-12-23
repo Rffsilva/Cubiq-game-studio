@@ -1,0 +1,25 @@
+meant a big wet thing bursts and pours out
+gain 10
+reverb 0.12
+voice t
+  osc sine fixed=62
+  osc brown lp=600 level=0.7
+  pitch from=9 time=0.06
+  amp 0.004 0.3 0 0.15
+voice w
+  noise 1 color=pink lp=1500 hp=250
+  amp 0.004 0.35 0 0.3
+voice g
+  osc sine
+  osc pink level=0.4
+  pitch slide=8
+  amp 0.01 0.1 0 0.05
+  level -5
+at 0 t x 0.4
+at 0.01 w x 0.5
+at 0.20 g D5 0.1
+at 0.33 g C5 0.1
+at 0.46 g F5 0.1
+at 0.59 g C5 0.1
+at 0.72 g E5 0.1
+at 0.85 g C5 0.1

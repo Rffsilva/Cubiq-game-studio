@@ -1,0 +1,38 @@
+format = 1
+model = "a329089c4d46c9c62780084b19452b5f"
+size = [
+    3,
+    6,
+    3,
+]
+solid = 26
+description = "part of the model suit_harebell"
+source = "part of assets/clay/suit_harebell.clay"
+created = "2026-12-22T20:39:54Z"
+materials = [
+    [
+    1469,
+    19,
+],
+    [
+    1468,
+    4,
+],
+    [
+    1467,
+    2,
+],
+    [
+    1473,
+    1,
+],
+]
+
+[fine]
+model = "b28c7ef1d6803cf32561f3917ca6cb75"
+size = [
+    10,
+    23,
+    9,
+]
+detail = 4

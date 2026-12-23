@@ -1,0 +1,38 @@
+format = 1
+model = "4cad7c860df8491c2b0d183f73036393"
+size = [
+    16,
+    16,
+    1,
+]
+solid = 20
+description = "an arrow with a barbed head"
+source = "written in Clay (assets/clay/i_arrow.clay)"
+created = "2026-12-23T11:39:29Z"
+materials = [
+    [
+    2253,
+    9,
+],
+    [
+    2254,
+    5,
+],
+    [
+    2252,
+    4,
+],
+    [
+    2257,
+    2,
+],
+]
+
+[fine]
+model = "b1fbae8b548e0a53ff9bac3011263e53"
+size = [
+    61,
+    61,
+    4,
+]
+detail = 4

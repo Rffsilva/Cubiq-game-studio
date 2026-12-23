@@ -1,0 +1,30 @@
+format = 1
+model = "8302345a456c462544e5b2e67a1f68e2"
+size = [
+    4,
+    8,
+    4,
+]
+solid = 59
+description = "part of the model zombie_spitter"
+source = "part of assets/clay/zombie_spitter.clay"
+created = "2026-12-23T09:25:48Z"
+materials = [
+    [
+    2086,
+    45,
+],
+    [
+    2085,
+    14,
+],
+]
+
+[fine]
+model = "e1275f2e9d67fb51be00587371cb0dbd"
+size = [
+    14,
+    32,
+    13,
+]
+detail = 4

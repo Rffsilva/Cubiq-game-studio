@@ -1,0 +1,46 @@
+format = 1
+model = "61046fc55e643a7b561c5131ed28a9d4"
+size = [
+    7,
+    6,
+    7,
+]
+solid = 51
+description = "hide helmet"
+source = "written in Clay (assets/clay/a_hide_helmet.clay)"
+created = "2026-12-22T20:40:16Z"
+materials = [
+    [
+    1631,
+    16,
+],
+    [
+    1630,
+    11,
+],
+    [
+    1634,
+    10,
+],
+    [
+    1635,
+    8,
+],
+    [
+    1633,
+    5,
+],
+    [
+    1632,
+    1,
+],
+]
+
+[fine]
+model = "ae611185011c677ca1926f11837b815d"
+size = [
+    28,
+    23,
+    28,
+]
+detail = 4

@@ -1,0 +1,13 @@
+meant leap away in a gust len=0.25-1 noise=0.6-1
+gain 6.0
+voice v141
+  noise 1 color=pink lp=1550 hp=250
+  amp 0.004 0.133 0 0.067
+  level -1.0
+voice v142
+  osc pink lp=5200
+  filter bp cut=600 res=0.25 env=2.0 a=0.150 d=0.350
+  amp 0.150 0.350 0 0.08
+  level 5.0
+at 0.000 v141 x 0.133 1
+at 0.000 v142 x 0.500

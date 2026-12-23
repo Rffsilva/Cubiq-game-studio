@@ -1,0 +1,52 @@
+model suit_morel_giant "Morel, as tall as a house"
+style painted round=0.012
+color main #6f8f4a rough=0.85
+color dark #4a6a34 rough=0.85
+color acc #8d6fa8 rough=0.6
+color belt #5d4226 rough=0.7
+color skin #d9a27c
+color headc #eadfc2
+color hand #eadfc2
+color boot #5d4226 rough=0.8
+color sleeve #6f8f4a rough=0.85
+color pupil #1c1614
+color cap #8d6fa8 rough=0.95
+color cap2 #4c3566
+color stalk #eadfc2
+color moss2 #9ab85e
+part hips at=0,2.5200,0 scale=3.0
+  box at=0,0.05,0 size=0.255,0.24,0.42 round=0.03 color=dark
+  box at=0,0.135,0 size=0.27,0.06,0.435 round=0.015 color=belt
+  tube 0.13*cos(i*45),0.1,0.2*sin(i*45) 0.16*cos(i*45),-0.12,0.24*sin(i*45) r=0.05x0.02,0.02x0.01 copies=8 color=moss2
+part spine on hips at=0,0.16,0
+  box at=0,0.09,0 size=0.245,0.24,0.41 round=0.03 color=main
+part chest on spine at=0,0.17,0
+  box at=0,0.13,0 size=0.27,0.3,0.45 round=0.04 color=main
+  box at=0,0.25,0 size=0.33,0.08,0.52 round=0.035 color=cap
+  ball at=0.13,0.1,0 size=0.08,0.2,0.24 color=stalk
+  ball at=0.05*(i%2),0.29,-0.22+0.11*i size=0.09,0.06,0.09 copies=5 color=moss2
+part neck on chest at=0,0.25,0
+  cyl at=0,0.02,0 r=0.075 height=0.08 color=headc
+part head on neck at=0,0.02,0
+  box at=0,0.15,0 size=0.31,0.31,0.31 round=0.045 color=headc
+  paint box at=0.16,0.17,0.07 size=0.06,0.05,0.045 pair color=pupil
+  lathe 0,0.6 0.12,0.57 0.22,0.46 0.29,0.3 0.31,0.22 0.24,0.2 0,0.22 smooth color=cap
+  ball at=0.285*cos(i*45),0.29,0.285*sin(i*45) size=0.1 copies=8 color=cap2
+  ball at=0.24*cos(i*60+20),0.42,0.24*sin(i*60+20) size=0.1 copies=6 color=cap2
+  ball at=0.13*cos(i*90),0.54,0.13*sin(i*90) size=0.09 copies=4 color=cap2
+  ball at=0.16,0.09,0.09 size=0.05,0.05,0.06 pair color=#e8a08a
+part arm on chest at=0,0.22,0.285 pair
+  box at=0,-0.1,0 size=0.145,0.31,0.135 round=0.03 color=sleeve
+  ball at=0,0.02,0.03 size=0.19,0.13,0.17 color=cap
+part elbow on arm at=0,-0.25,0
+  box at=0,-0.09,0 size=0.13,0.25,0.125 round=0.025 color=sleeve
+part hand on elbow at=0,-0.202,0
+  box at=0.005,-0.055,0 size=0.13,0.13,0.12 round=0.03 color=hand
+part leg on hips at=0,-0.01,0.105 pair
+  box at=0,-0.19,0 size=0.19,0.43,0.185 round=0.03 color=dark
+part knee on leg at=0,-0.394,0
+  box at=0,-0.14,0 size=0.175,0.35,0.175 round=0.025 color=dark
+  box at=0,-0.24,0 size=0.195,0.17,0.19 round=0.02 color=boot
+part foot on knee at=0,-0.336,0
+  box at=0.04,-0.035,0 size=0.28,0.13,0.19 round=0.03 color=boot
+

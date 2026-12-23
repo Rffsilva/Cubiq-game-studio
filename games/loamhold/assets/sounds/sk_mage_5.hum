@@ -1,0 +1,25 @@
+meant meteor falls, roar grows len=0.7-1.6 noise=0.5-1
+gain 2.8
+length 1.05
+voice v202
+  osc pink
+  filter bp cut=450 res=0.2 env=2.2 a=0.883 d=0.067
+  amp 0.883 0.067 0 0.08
+  level 2.0
+voice v203
+  osc pink
+  osc brown level=0.7
+  filter lp cut=900 res=0.1 env=2 a=0.855 d=0.665
+  amp 0.855 0.095 0.15 0.332
+  tremolo 17 0.35
+  level -2.0
+voice v204
+  osc tri
+  osc pink level=0.25
+  filter lp cut=3000
+  pitch slide=-14
+  amp 0.2 0.9 0.3 0.06
+  level -16.0
+at 0.000 v202 x 0.950
+at 0.000 v203 x 0.950
+at 0.000 v204 A5 0.900

@@ -1,0 +1,713 @@
+description = "hotbar, health, food"
+
+[[elements]]
+id = "hb"
+kind = "panel"
+anchor = "bottom"
+offset = [0.0, -14.0]
+size = [696.0, 84.0]
+font = 32.0
+color = "#FFFFFF"
+background = "#14141ACC"
+max = "100"
+
+[[elements]]
+id = "s1"
+kind = "slot"
+anchor = "bottom"
+offset = [-304.0, -19.0]
+size = [74.0, 74.0]
+font = 24.0
+color = "#FFFFFF"
+background = "#3A3A44B0"
+value = "s1"
+max = "100"
+
+[[elements]]
+id = "s2"
+kind = "slot"
+anchor = "bottom"
+offset = [-228.0, -19.0]
+size = [74.0, 74.0]
+font = 24.0
+color = "#FFFFFF"
+background = "#3A3A44B0"
+value = "s2"
+max = "100"
+
+[[elements]]
+id = "s3"
+kind = "slot"
+anchor = "bottom"
+offset = [-152.0, -19.0]
+size = [74.0, 74.0]
+font = 24.0
+color = "#FFFFFF"
+background = "#3A3A44B0"
+value = "s3"
+max = "100"
+
+[[elements]]
+id = "s4"
+kind = "slot"
+anchor = "bottom"
+offset = [-76.0, -19.0]
+size = [74.0, 74.0]
+font = 24.0
+color = "#FFFFFF"
+background = "#3A3A44B0"
+value = "s4"
+max = "100"
+
+[[elements]]
+id = "s5"
+kind = "slot"
+anchor = "bottom"
+offset = [0.0, -19.0]
+size = [74.0, 74.0]
+font = 24.0
+color = "#FFFFFF"
+background = "#3A3A44B0"
+value = "s5"
+max = "100"
+
+[[elements]]
+id = "s6"
+kind = "slot"
+anchor = "bottom"
+offset = [76.0, -19.0]
+size = [74.0, 74.0]
+font = 24.0
+color = "#FFFFFF"
+background = "#3A3A44B0"
+value = "s6"
+max = "100"
+
+[[elements]]
+id = "s7"
+kind = "slot"
+anchor = "bottom"
+offset = [152.0, -19.0]
+size = [74.0, 74.0]
+font = 24.0
+color = "#FFFFFF"
+background = "#3A3A44B0"
+value = "s7"
+max = "100"
+
+[[elements]]
+id = "s8"
+kind = "slot"
+anchor = "bottom"
+offset = [228.0, -19.0]
+size = [74.0, 74.0]
+font = 24.0
+color = "#FFFFFF"
+background = "#3A3A44B0"
+value = "s8"
+max = "100"
+
+[[elements]]
+id = "s9"
+kind = "slot"
+anchor = "bottom"
+offset = [304.0, -19.0]
+size = [74.0, 74.0]
+font = 24.0
+color = "#FFFFFF"
+background = "#3A3A44B0"
+value = "s9"
+max = "100"
+
+[[elements]]
+id = "xpbar"
+kind = "bar"
+anchor = "bottom"
+offset = [0.0, -102.0]
+size = [696.0, 10.0]
+font = 32.0
+color = "#8FE04A"
+background = "#14141ACC"
+value = "xp"
+max = "100"
+
+[[elements]]
+id = "lvl"
+kind = "text"
+anchor = "bottom"
+offset = [0.0, -108.0]
+size = [120.0, 30.0]
+text = "{level}"
+font = 26.0
+color = "#B6FF7A"
+max = "100"
+show_if = "level"
+
+[[elements]]
+id = "life_i"
+kind = "icon"
+anchor = "bottom"
+offset = [-330.0, -114.0]
+size = [38.0, 38.0]
+text = "i_ui_heart"
+font = 32.0
+color = "#FFFFFF"
+max = "100"
+
+[[elements]]
+id = "life_b"
+kind = "bar"
+anchor = "bottom"
+offset = [-180.0, -122.0]
+size = [252.0, 20.0]
+font = 20.0
+color = "#E0533A"
+background = "#14141ACC"
+value = "life"
+max = "100"
+
+[[elements]]
+id = "fed_i"
+kind = "icon"
+anchor = "bottom"
+offset = [330.0, -114.0]
+size = [38.0, 38.0]
+text = "i_ui_food"
+font = 32.0
+color = "#FFFFFF"
+max = "100"
+
+[[elements]]
+id = "fed_b"
+kind = "bar"
+anchor = "bottom"
+offset = [180.0, -122.0]
+size = [252.0, 20.0]
+font = 20.0
+color = "#D9973F"
+background = "#14141ACC"
+value = "fed"
+max = "100"
+
+[[elements]]
+id = "life_n"
+kind = "text"
+anchor = "bottom"
+offset = [-180.0, -121.0]
+size = [252.0, 22.0]
+text = "{life_t}"
+font = 18.0
+color = "#FFFFFF"
+max = "100"
+
+[[elements]]
+id = "arm"
+kind = "bar"
+anchor = "bottom"
+offset = [-203.0, -156.0]
+size = [290.0, 12.0]
+font = 32.0
+color = "#C9D2DE"
+background = "#14141AA0"
+value = "armor"
+max = "100"
+show_if = "armor"
+
+[[elements]]
+id = "airb"
+kind = "bar"
+anchor = "bottom"
+offset = [203.0, -156.0]
+size = [290.0, 12.0]
+font = 32.0
+color = "#58B6F0"
+background = "#14141AA0"
+value = "air"
+max = "100"
+show_if = "air"
+
+[[elements]]
+id = "name"
+kind = "text"
+anchor = "bottom"
+offset = [0.0, -352.0]
+size = [600.0, 36.0]
+text = "{sel_name}"
+font = 28.0
+color = "#FFFFFF"
+max = "100"
+show_if = "sel_name"
+
+[[elements]]
+id = "kbg"
+kind = "panel"
+anchor = "bottom"
+offset = [0.0, -176.0]
+size = [430.0, 118.0]
+font = 32.0
+color = "#FFFFFF"
+background = "#14141AB0"
+max = "100"
+show_if = "cls"
+
+[[elements]]
+id = "powb"
+kind = "bar"
+anchor = "bottom"
+offset = [0.0, -182.0]
+size = [414.0, 18.0]
+text = "{pow_t}"
+font = 15.0
+color = "{pow_c}"
+background = "#26262EFF"
+value = "pow"
+max = "100"
+show_if = "cls"
+
+[[elements]]
+id = "k1"
+kind = "slot"
+anchor = "bottom"
+offset = [-166.0, -206.0]
+size = [78.0, 78.0]
+font = 30.0
+color = "#FFFFFF"
+background = "#3A3A44B0"
+value = "k1"
+max = "100"
+show_if = "cls"
+
+[[elements]]
+id = "kn1"
+kind = "text"
+anchor = "bottom"
+offset = [-194.0, -264.0]
+size = [22.0, 22.0]
+text = "1"
+font = 18.0
+color = "#FFFFFF"
+background = "#14141AD0"
+max = "100"
+show_if = "cls"
+
+[[elements]]
+id = "k2"
+kind = "slot"
+anchor = "bottom"
+offset = [-83.0, -206.0]
+size = [78.0, 78.0]
+font = 30.0
+color = "#FFFFFF"
+background = "#3A3A44B0"
+value = "k2"
+max = "100"
+show_if = "cls"
+
+[[elements]]
+id = "kn2"
+kind = "text"
+anchor = "bottom"
+offset = [-111.0, -264.0]
+size = [22.0, 22.0]
+text = "2"
+font = 18.0
+color = "#FFFFFF"
+background = "#14141AD0"
+max = "100"
+show_if = "cls"
+
+[[elements]]
+id = "k3"
+kind = "slot"
+anchor = "bottom"
+offset = [0.0, -206.0]
+size = [78.0, 78.0]
+font = 30.0
+color = "#FFFFFF"
+background = "#3A3A44B0"
+value = "k3"
+max = "100"
+show_if = "cls"
+
+[[elements]]
+id = "kn3"
+kind = "text"
+anchor = "bottom"
+offset = [-28.0, -264.0]
+size = [22.0, 22.0]
+text = "3"
+font = 18.0
+color = "#FFFFFF"
+background = "#14141AD0"
+max = "100"
+show_if = "cls"
+
+[[elements]]
+id = "k4"
+kind = "slot"
+anchor = "bottom"
+offset = [83.0, -206.0]
+size = [78.0, 78.0]
+font = 30.0
+color = "#FFFFFF"
+background = "#3A3A44B0"
+value = "k4"
+max = "100"
+show_if = "cls"
+
+[[elements]]
+id = "kn4"
+kind = "text"
+anchor = "bottom"
+offset = [55.0, -264.0]
+size = [22.0, 22.0]
+text = "4"
+font = 18.0
+color = "#FFFFFF"
+background = "#14141AD0"
+max = "100"
+show_if = "cls"
+
+[[elements]]
+id = "k5"
+kind = "slot"
+anchor = "bottom"
+offset = [166.0, -206.0]
+size = [78.0, 78.0]
+font = 30.0
+color = "#FFFFFF"
+background = "#3A3A44B0"
+value = "k5"
+max = "100"
+show_if = "cls"
+
+[[elements]]
+id = "kn5"
+kind = "text"
+anchor = "bottom"
+offset = [138.0, -264.0]
+size = [22.0, 22.0]
+text = "5"
+font = 18.0
+color = "#FFFFFF"
+background = "#14141AD0"
+max = "100"
+show_if = "cls"
+
+[[elements]]
+id = "clsn"
+kind = "text"
+anchor = "bottom"
+offset = [0.0, -296.0]
+size = [420.0, 28.0]
+text = "{cls}"
+font = 20.0
+color = "#FFFFFF"
+max = "100"
+show_if = "cls"
+
+[[elements]]
+id = "buf"
+kind = "text"
+anchor = "bottom"
+offset = [0.0, -324.0]
+size = [1200.0, 30.0]
+text = "{buffs}"
+font = 22.0
+color = "#BFF0FF"
+max = "100"
+show_if = "buffs"
+
+[[elements]]
+id = "foen"
+kind = "text"
+anchor = "top"
+offset = [0.0, 46.0]
+size = [560.0, 30.0]
+text = "{foe}"
+font = 23.0
+color = "#FFFFFF"
+max = "100"
+show_if = "foe"
+
+[[elements]]
+id = "foeb"
+kind = "bar"
+anchor = "top"
+offset = [0.0, 78.0]
+size = [420.0, 16.0]
+font = 32.0
+color = "#D8432F"
+background = "#14141AC0"
+value = "foe_hp"
+max = "100"
+show_if = "foe"
+
+[[elements]]
+id = "drawb"
+kind = "bar"
+anchor = "center"
+offset = [0.0, 34.0]
+size = [90.0, 9.0]
+font = 32.0
+color = "#F2D06B"
+background = "#14141AB0"
+value = "draw"
+max = "100"
+show_if = "draw"
+
+[[elements]]
+id = "clk"
+kind = "text"
+anchor = "top_right"
+offset = [-24.0, 18.0]
+size = [460.0, 32.0]
+text = "{clock}"
+font = 24.0
+color = "#FFFFFF"
+max = "100"
+
+[[elements]]
+id = "whr"
+kind = "text"
+anchor = "top_right"
+offset = [-24.0, 50.0]
+size = [640.0, 28.0]
+text = "{where}"
+font = 20.0
+color = "#E8E4D8"
+max = "100"
+
+[[elements]]
+id = "qt"
+kind = "text"
+anchor = "top_left"
+offset = [24.0, 18.0]
+size = [900.0, 34.0]
+text = "{quest}"
+font = 24.0
+color = "#FFE9A8"
+max = "100"
+show_if = "quest"
+
+[[elements]]
+id = "sub"
+kind = "panel"
+anchor = "bottom_left"
+offset = [16.0, -16.0]
+size = [500.0, 118.0]
+font = 32.0
+color = "#FFFFFF"
+background = "#14141AB0"
+max = "100"
+show_if = "suit"
+
+[[elements]]
+id = "sui"
+kind = "slot"
+anchor = "bottom_left"
+offset = [24.0, -27.0]
+size = [96.0, 96.0]
+font = 30.0
+color = "#FFFFFF"
+background = "#3A3A44B0"
+value = "suit_i"
+max = "100"
+show_if = "suit"
+
+[[elements]]
+id = "sun"
+kind = "text"
+anchor = "bottom_left"
+offset = [126.0, -100.0]
+size = [384.0, 28.0]
+text = "{suit}"
+font = 22.0
+color = "#FFE9A8"
+max = "100"
+show_if = "suit"
+
+[[elements]]
+id = "su1"
+kind = "text"
+anchor = "bottom_left"
+offset = [126.0, -74.0]
+size = [384.0, 24.0]
+text = "{suit_1}"
+font = 18.0
+color = "#FFFFFF"
+max = "100"
+show_if = "suit"
+
+[[elements]]
+id = "su2"
+kind = "text"
+anchor = "bottom_left"
+offset = [126.0, -48.0]
+size = [384.0, 24.0]
+text = "{suit_2}"
+font = 18.0
+color = "#FFFFFF"
+max = "100"
+show_if = "suit"
+
+[[elements]]
+id = "su3"
+kind = "text"
+anchor = "bottom_left"
+offset = [126.0, -22.0]
+size = [384.0, 24.0]
+text = "{suit_3}"
+font = 18.0
+color = "#FFFFFF"
+max = "100"
+show_if = "suit"
+
+[[elements]]
+id = "hint"
+kind = "text"
+anchor = "top"
+offset = [0.0, 120.0]
+size = [1500.0, 40.0]
+text = "{hint}"
+font = 27.0
+color = "#FFFFFF"
+max = "100"
+show_if = "hint"
+
+[[elements]]
+id = "msg"
+kind = "text"
+anchor = "center"
+offset = [0.0, -170.0]
+size = [1400.0, 60.0]
+text = "{message}"
+font = 40.0
+color = "#FFFFFF"
+max = "100"
+show_if = "message"
+
+[preview]
+air = 70
+fed = 70
+life = 76
+life_t = "84 / 110"
+armor = 45
+buffs = "Frost Barrier 40"
+clock = "Day 2  Morning"
+cls = "Mage"
+draw = 50
+foe = "Rattler  (held)"
+foe_hp = 60
+hint = "Hold left click: mine"
+level = 3
+message = "Night falls"
+pow = 70
+pow_c = "#3D7DF0"
+pow_t = "Mana 70"
+quest = "Make a pick (0/1)"
+sel_name = "Iron pick"
+suit = "Marshleap"
+suit_1 = "Space in the air: jump again, 3 times"
+suit_2 = "Hold Space at a wall: cling"
+suit_3 = "R in the air: belly flop"
+where = "Home 45 m NE"
+xp = 40
+
+[preview.k1]
+icon = "i_k_mage_1"
+tip = "Fireball"
+
+[preview.k2]
+icon = "i_k_mage_2"
+tip = "Fireball"
+
+[preview.k3]
+icon = "i_k_mage_3"
+count = 9
+left = 0.4
+dim = true
+tip = "Fireball"
+
+[preview.k4]
+icon = "i_k_mage_4"
+tip = "Fireball"
+
+[preview.k5]
+icon = "i_k_mage_5"
+tip = "Fireball"
+
+[preview.s1]
+icon = "i_iron_pick"
+left = 0.6
+on = true
+
+[preview.s2]
+icon = "i_stone_axe"
+left = 0.3
+
+[preview.s3]
+icon = "i_iron_sword"
+
+[preview.s4]
+icon = "i_dirt"
+count = 64
+
+[preview.s5]
+icon = "i_stone"
+count = 42
+
+[preview.s6]
+icon = "i_planks"
+count = 17
+
+[preview.s7]
+icon = "i_lantern"
+count = 9
+
+[preview.s8]
+icon = "i_bread"
+count = 5
+
+[preview.s9]
+icon = "i_bow"
+
+[preview.suit_i]
+icon = "i_su_marshleap"
+
+[[elements]]
+id = "bossn"
+kind = "text"
+anchor = "top"
+offset = [0.0, 108.0]
+size = [700.0, 32.0]
+text = "{boss}"
+font = 26.0
+color = "#FFB04A"
+max = "100"
+show_if = "boss"
+
+[[elements]]
+id = "bossb"
+kind = "bar"
+anchor = "top"
+offset = [0.0, 142.0]
+size = [620.0, 20.0]
+font = 32.0
+color = "#C8302A"
+background = "#14141AD0"
+value = "boss_hp"
+max = "100"
+show_if = "boss"
+
+[[elements]]
+id = "bosst"
+kind = "text"
+anchor = "top"
+offset = [0.0, 168.0]
+size = [700.0, 28.0]
+text = "{boss_tip}"
+font = 22.0
+color = "#B8F0FF"
+max = "100"
+show_if = "boss_tip"

@@ -1,0 +1,46 @@
+format = 1
+model = "0112bc1fcd03440cc93e52a544215cda"
+size = [
+    8,
+    13,
+    7,
+]
+solid = 337
+description = "part of the model boss_bramble"
+source = "part of assets/clay/boss_bramble.clay"
+created = "2026-12-22T20:39:24Z"
+materials = [
+    [
+    1251,
+    150,
+],
+    [
+    1247,
+    68,
+],
+    [
+    1249,
+    54,
+],
+    [
+    1246,
+    35,
+],
+    [
+    1245,
+    20,
+],
+    [
+    1252,
+    10,
+],
+]
+
+[fine]
+model = "190e4e3248e78e3c6357636be4aa7584"
+size = [
+    16,
+    25,
+    14,
+]
+detail = 2

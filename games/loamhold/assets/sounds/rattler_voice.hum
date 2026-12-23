@@ -1,0 +1,22 @@
+meant bones rattle len=0.25-1.2 noise=0.3-1
+gain 2.9
+voice v336
+  noise 1 lp=3100 hp=1000
+  amp 0.004 0.095 0 0.048
+  level 0.0
+voice v337
+  osc tri
+  amp 0.004 0.08 0 0.04
+  level 0.0
+at 0.000 v336 x 0.095 1
+at 0.050 v336 x 0.095 1
+at 0.110 v336 x 0.095 1
+at 0.150 v336 x 0.095 1
+at 0.220 v336 x 0.095 1
+at 0.300 v336 x 0.095 1
+at 0.000 v337 A5 0.05
+at 0.050 v337 E5 0.05
+at 0.110 v337 B5 0.05
+at 0.150 v337 F5 0.05
+at 0.220 v337 C6 0.05
+at 0.300 v337 G5 0.05

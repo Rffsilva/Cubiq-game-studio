@@ -1,0 +1,15 @@
+meant deep cave air len=3-9
+gain -0.7
+voice v445
+  noise 1 color=brown lp=900
+  filter bp cut=320 res=0.35 env=0.6 a=2.5 d=3
+  amp 2 3 0.3 1.2
+  level -4.0
+voice v446
+  noise 1 color=pink
+  filter bp cut=850 res=0.3
+  amp 2.2 3 0.2 1.2
+  tremolo 0.4 0.4
+  level 0.0
+at 0.000 v445 x 5.6
+at 0.000 v446 x 5.6

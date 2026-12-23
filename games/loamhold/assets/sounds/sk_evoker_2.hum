@@ -1,0 +1,56 @@
+meant dragon's breath len=0.8-2.4 noise=0.6-1
+gain 1.9
+voice v292
+  osc pink
+  osc brown level=0.7
+  filter lp cut=1700 res=0.1 env=2 a=0.480 d=1.120
+  amp 0.480 1.120 0.15 0.560
+  tremolo 17 0.35
+  level 5.0
+voice v293
+  osc saw
+  noise 1 color=pink
+  filter bp cut=870 res=0.2
+  filter hp cut=260
+  eq low=-6 mid=2 high=3
+  filter lp cut=1800
+  pitch slide=-4 vib=5/0.25
+  amp 0.05 0.630 0.6 0.225
+  drive 0.2
+  tremolo 25 0.6
+  level -8.0
+voice v294
+  osc saw
+  noise 1 color=pink
+  filter bp cut=1300 res=0.4
+  pitch slide=-4 vib=5/0.25
+  amp 0.05 0.540 0.45 0.180
+  tremolo 25 0.6
+  level -8.0
+voice v295
+  noise 1 lp=3150 hp=1200
+  amp 0.004 0.045 0 0.02
+  level -9.0
+at 0.000 v292 x 1.600
+at 0.000 v293 G2 0.900
+at 0.000 v294 G2 0.900
+at 0.131 v295 x 0.04 0.47
+at 0.136 v295 x 0.04 0.83
+at 0.204 v295 x 0.04 0.99
+at 0.224 v295 x 0.04 0.39
+at 0.236 v295 x 0.04 0.59
+at 0.242 v295 x 0.04 0.93
+at 0.244 v295 x 0.04 0.43
+at 0.245 v295 x 0.04 0.31
+at 0.246 v295 x 0.04 0.62
+at 0.284 v295 x 0.04 0.56
+at 0.356 v295 x 0.04 0.78
+at 0.386 v295 x 0.04 0.66
+at 0.446 v295 x 0.04 0.99
+at 0.531 v295 x 0.04 0.89
+at 0.559 v295 x 0.04 0.45
+at 0.657 v295 x 0.04 0.78
+at 0.757 v295 x 0.04 0.42
+at 0.828 v295 x 0.04 0.49
+at 0.948 v295 x 0.04 0.74
+at 1.101 v295 x 0.04 0.50

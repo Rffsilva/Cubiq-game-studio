@@ -1,0 +1,13 @@
+model wp_maul "a wrecking maul with an iron block for a head"
+style painted round=0
+color iron #6f7a84 metal=0.5 rough=0.45
+color dark #3f464e metal=0.4
+color wood #7a4a28
+color wrap #b8433a rough=0.95
+color warn #e0b13a
+cyl 0,-0.35,0 0,0.72,0 r=0.03 color=wood
+cyl 0,-0.12,0 0,0.12,0 r=0.036 color=wrap
+box at=0,0.74,0 size=0.42,0.27,0.27 round=0.01 color=iron
+box at=0.23,0.74,0 size=0.07,0.32,0.32 round=0.01 color=dark
+box at=-0.23,0.74,0 size=0.07,0.32,0.32 round=0.01 color=dark
+box at=0,0.74,0 size=0.1,0.285,0.285 round=0 color=warn

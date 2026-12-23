@@ -1,0 +1,14 @@
+description = "violet sparkles swirling outwards"
+burst = 50
+rate = 20.0
+duration = 1.0
+life = [0.5, 1.2]
+speed = [0.8, 2.5]
+direction = [0.0, 1.0, 0.0]
+spread = 180.0
+radius = 0.2
+gravity = 0.3
+drag = 1.6
+size = [0.06, 0.0]
+materials = ["lib_spark", "lib_magic", "lib_crystal"]
+spin = true

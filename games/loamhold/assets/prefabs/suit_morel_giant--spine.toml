@@ -1,0 +1,42 @@
+format = 1
+model = "af19c334ad8b8bbd55a2cab86e56a2ce"
+size = [
+    13,
+    13,
+    21,
+]
+solid = 2693
+description = "part of the model suit_morel_giant"
+source = "part of assets/clay/suit_morel_giant.clay"
+created = "2026-12-22T20:39:49Z"
+materials = [
+    [
+    1427,
+    1551,
+],
+    [
+    1426,
+    553,
+],
+    [
+    1430,
+    310,
+],
+    [
+    1424,
+    227,
+],
+    [
+    1423,
+    52,
+],
+]
+
+[fine]
+model = "d9128630ddf63b0c665886022f7f94a0"
+size = [
+    26,
+    25,
+    42,
+]
+detail = 2

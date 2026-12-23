@@ -1,0 +1,13 @@
+body human height=1.75
+meant strike
+hold staff hand_r length=0.9 butt=0.6
+grip hand_l staff at=-0.4
+lag 0.02
+in_place
+at 0 : spine twist=18 bend=4; chest twist=14; neck twist=-26; hand_r at=0.14,1.4,0.26; staff to=-0.2,1,0.5; hips turn=14; foot_r at=0.12,0,0.13; foot_l at=-0.16,0,-0.13
+at 0.07 same : hand_r at=0.5,1.42,0.2; staff to=0.6,1,0.3; hips turn=6 fwd=0.05; foot_r at=0.12,0,0.13; foot_l at=-0.16,0,-0.13
+at 0.15 same linear: spine twist=-8 bend=8; chest twist=-6; neck twist=10; hand_r at=0.68,1.25,0.06; staff to=1,0.3,-0.05; hips turn=-4 fwd=0.1; foot_r at=0.30,0,0.13; foot_l at=-0.26,0,-0.13
+at 0.24 same : hips fwd=0.11
+at 0.5 same stop: spine bend=5 twist=4; hand_r at=0.4,1.1,0.12; staff to=1,0.8,0; hips turn=6 fwd=0.04; foot_r at=0.12,0,0.13; foot_l at=-0.16,0,-0.13
+length 0.5
+event 0.15 hit

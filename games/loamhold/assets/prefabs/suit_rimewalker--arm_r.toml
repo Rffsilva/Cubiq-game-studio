@@ -1,0 +1,38 @@
+format = 1
+model = "eb70a85bc9fd35586aa7503d184bb5c2"
+size = [
+    3,
+    6,
+    3,
+]
+solid = 24
+description = "part of the model suit_rimewalker"
+source = "part of assets/clay/suit_rimewalker.clay"
+created = "2026-12-22T20:39:58Z"
+materials = [
+    [
+    1496,
+    9,
+],
+    [
+    1493,
+    6,
+],
+    [
+    1497,
+    5,
+],
+    [
+    1492,
+    4,
+],
+]
+
+[fine]
+model = "aa4c7a6a101d2f88bf3f520aced41c05"
+size = [
+    10,
+    23,
+    9,
+]
+detail = 4

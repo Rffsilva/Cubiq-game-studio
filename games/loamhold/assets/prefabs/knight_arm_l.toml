@@ -1,0 +1,30 @@
+format = 1
+model = "45b7244070d38b0bb70101bda560ffe3"
+size = [
+    2,
+    5,
+    2,
+]
+solid = 20
+description = "part of the 'knight' character (starter library)"
+source = "starter library (made by the engine, free to use)"
+created = "2026-12-22T20:40:14Z"
+materials = [
+    [
+    301,
+    12,
+],
+    [
+    302,
+    8,
+],
+]
+
+[fine]
+model = "3698ccb9b1736bba6b0e1492c77d0c54"
+size = [
+    4,
+    9,
+    4,
+]
+detail = 2

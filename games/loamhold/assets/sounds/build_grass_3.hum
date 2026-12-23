@@ -1,0 +1,30 @@
+meant block of grass set down len=0.06-0.5 noise=0.5-1
+gain 12.0
+voice v247
+  osc pink
+  filter hp cut=300
+  filter lp cut=1094 res=0.15 env=-0.8 a=0.004 d=0.225
+  amp 0.006 0.240 0 0.060
+  level 6.7
+voice v248
+  osc sine fixed=69.19525953040221
+  osc brown lp=700 level=0.7
+  pitch from=8 time=0.05
+  amp 0.007 0.1 0 0.08
+  drive 0.25
+  level -14.3
+voice v249
+  noise 1 color=pink lp=2205 hp=1300
+  amp 0.004 0.021 0 0.02
+  level -2.3
+at 0.000 v247 x 0.240
+at 0.000 v248 x 0.100
+at 0.040 v249 x 0.04 0.86
+at 0.046 v249 x 0.04 0.89
+at 0.058 v249 x 0.04 0.45
+at 0.093 v249 x 0.04 0.82
+at 0.101 v249 x 0.04 0.47
+at 0.110 v249 x 0.04 0.96
+at 0.115 v249 x 0.04 0.83
+at 0.122 v249 x 0.04 0.68
+at 0.159 v249 x 0.04 0.63

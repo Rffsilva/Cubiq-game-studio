@@ -1,0 +1,15 @@
+meant blunt blow lands len=0.08-0.4 noise=0.4-1
+gain 12.0
+voice v574
+  noise 1 color=pink lp=1860 hp=350
+  amp 0.004 0.171 0 0.086
+  level 2.0
+voice v575
+  osc sine fixed=72
+  osc brown lp=700 level=0.7
+  pitch from=8 time=0.05
+  amp 0.007 0.09 0 0.08
+  drive 0.25
+  level -9.0
+at 0.000 v574 x 0.171 1
+at 0.000 v575 x 0.090

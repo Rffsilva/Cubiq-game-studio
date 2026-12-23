@@ -1,0 +1,54 @@
+model town_villager "a farmer in linen with a straw hat"
+style painted round=0.012
+color main #dcc79c rough=0.85
+color dark #6b4a30 rough=0.85
+color acc #e6c45c rough=0.6
+color belt #7a4f2c rough=0.7
+color skin #d9a27c
+color headc #d9a27c
+color hand #d9a27c
+color boot #7a4f2c rough=0.8
+color sleeve #e6d5b0 rough=0.85
+color pupil #1c1614
+color straw #e8c860 rough=1
+color straw2 #b8923a
+color vest #7d8f4a rough=0.95
+color hair #4a2f1e
+color pack #8a5f38
+part hips at=0,0.84,0
+  box at=0,0.05,0 size=0.255,0.24,0.42 round=0.03 color=dark
+  box at=0,0.135,0 size=0.27,0.06,0.435 round=0.015 color=belt
+  box at=0.05,0.03,0.235 size=0.13,0.14,0.07 round=0.02 color=pack
+part spine on hips at=0,0.16,0
+  box at=0,0.09,0 size=0.245,0.24,0.41 round=0.03 color=main
+  box at=0.02,0.09,0.15 size=0.235,0.22,0.12 round=0.02 pair color=vest
+part chest on spine at=0,0.17,0
+  box at=0,0.13,0 size=0.27,0.3,0.45 round=0.04 color=main
+  box at=0.02,0.12,0.15 size=0.25,0.3,0.14 round=0.02 pair color=vest
+  box at=-0.13,0.05,0 size=0.05,0.34,0.44 round=0.02 color=vest
+part neck on chest at=0,0.25,0
+  cyl at=0,0.02,0 r=0.075 height=0.08 color=headc
+part head on neck at=0,0.02,0
+  box at=0,0.15,0 size=0.31,0.31,0.31 round=0.045 color=headc
+  paint box at=0.16,0.17,0.07 size=0.06,0.05,0.045 pair color=pupil
+  box at=-0.06,0.16,0 size=0.22,0.3,0.325 round=0.04 color=hair
+  box at=0.17,0.11,0 size=0.05,0.06,0.05 round=0.015 color=skin
+  lathe 0,0.285 0.31,0.27 0.33,0.255 0.33,0.24 0,0.25 color=straw
+  lathe 0,0.44 0.12,0.43 0.17,0.27 0,0.27 smooth color=straw
+  ring r=0.17 thick=0.02,0.05 at=0,0.3,0 color=straw2
+part arm on chest at=0,0.22,0.285 pair
+  box at=0,-0.1,0 size=0.145,0.31,0.135 round=0.03 color=sleeve
+  box at=0,-0.21,0 size=0.155,0.05,0.145 round=0.015 color=straw2
+part elbow on arm at=0,-0.25,0
+  box at=0,-0.09,0 size=0.13,0.25,0.125 round=0.025 color=sleeve
+  box at=0,-0.12,0 size=0.12,0.2,0.115 round=0.02 color=skin
+part hand on elbow at=0,-0.202,0
+  box at=0.005,-0.055,0 size=0.13,0.13,0.12 round=0.03 color=hand
+part leg on hips at=0,-0.01,0.105 pair
+  box at=0,-0.19,0 size=0.19,0.43,0.185 round=0.03 color=dark
+part knee on leg at=0,-0.394,0
+  box at=0,-0.14,0 size=0.175,0.35,0.175 round=0.025 color=dark
+  box at=0,-0.24,0 size=0.195,0.17,0.19 round=0.02 color=boot
+part foot on knee at=0,-0.336,0
+  box at=0.04,-0.035,0 size=0.28,0.13,0.19 round=0.03 color=boot
+

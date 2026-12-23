@@ -1,0 +1,20 @@
+meant torn wings beat open len=0.35-1.4 noise=0.6-1
+gain 6.4
+voice v263
+  osc pink
+  filter bp cut=450 res=0.2 env=1.5 a=0.140 d=0.260
+  amp 0.140 0.260 0 0.08
+  level 3.0
+voice v264
+  osc pink
+  filter bp cut=420 res=0.2 env=1.7 a=0.158 d=0.292
+  amp 0.158 0.292 0 0.08
+  level 2.0
+voice v265
+  noise 1 color=pink lp=1054 hp=250
+  amp 0.004 0.152 0 0.076
+  level -3.0
+at 0.000 v263 x 0.400
+at 0.300 v264 x 0.450
+at 0.100 v265 x 0.152 1
+at 0.420 v265 x 0.152 1

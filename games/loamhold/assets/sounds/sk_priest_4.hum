@@ -1,0 +1,30 @@
+meant terror: dark shriek len=0.6-2.4
+gain 1.9
+voice v169
+  osc tri fm=1.41:3 fmdecay=1.1
+  osc sine level=0.5
+  osc pink level=0.3
+  filter lp cut=3400 env=1 a=0.330 d=0.770
+  pitch slide=-9
+  amp 0.04 0.880 0.4 0.440
+  tremolo 11 0.3
+  reverb 0.3 0.7
+  level 0.0
+voice v170
+  osc tri fm=1.41:3 fmdecay=1.0
+  osc sine level=0.5
+  osc pink level=0.3
+  filter lp cut=2600 env=1 a=0.300 d=0.700
+  pitch slide=-9
+  amp 0.04 0.800 0.4 0.400
+  tremolo 11 0.3
+  reverb 0.3 0.7
+  level -4.0
+voice v171
+  osc pink
+  filter bp cut=1400 res=0.3 env=1.4 a=0.250 d=0.750
+  amp 0.250 0.750 0 0.08
+  level 0.0
+at 0.000 v169 D5 1.10
+at 0.000 v170 G#5 1.00
+at 0.000 v171 x 1.000

@@ -1,0 +1,34 @@
+meant dragon wings lift off len=0.6-2.4 noise=0.6-1
+gain 8.3
+voice v296
+  osc pink
+  filter bp cut=420 res=0.2 env=1.7 a=0.147 d=0.273
+  amp 0.147 0.273 0 0.08
+  level 2.0
+voice v297
+  osc pink
+  filter bp cut=420 res=0.2 env=1.7 a=0.147 d=0.273
+  amp 0.147 0.273 0 0.08
+  level 1.0
+voice v298
+  osc pink
+  filter bp cut=420 res=0.2 env=1.7 a=0.147 d=0.273
+  amp 0.147 0.273 0 0.08
+  level 0.0
+voice v299
+  osc pink
+  filter bp cut=420 res=0.2 env=1.7 a=0.147 d=0.273
+  amp 0.147 0.273 0 0.08
+  level -1.0
+voice v300
+  noise 1 color=pink lp=930 hp=220
+  amp 0.004 0.152 0 0.076
+  level -6.0
+at 0.000 v296 x 0.420
+at 0.360 v297 x 0.420
+at 0.720 v298 x 0.420
+at 1.080 v299 x 0.420
+at 0.120 v300 x 0.152 1
+at 0.480 v300 x 0.152 1
+at 0.840 v300 x 0.152 1
+at 1.200 v300 x 0.152 1

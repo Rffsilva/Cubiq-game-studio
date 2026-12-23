@@ -1,0 +1,24 @@
+meant pig grunts len=0.15-1.2
+gain 12.0
+voice v328
+  osc saw
+  noise 1.1 color=pink
+  filter bp cut=1044 res=0.2
+  filter hp cut=260
+  eq low=-6 mid=2 high=3
+  filter lp cut=2160
+  pitch slide=7 vib=5/0.25
+  amp 0.02 0.168 0.6 0.060
+  drive 0.2
+  tremolo 36 0.7
+  level 2.6
+voice v329
+  osc saw
+  noise 1.1 color=pink
+  filter bp cut=1750 res=0.4
+  pitch slide=7 vib=5/0.25
+  amp 0.02 0.144 0.45 0.060
+  tremolo 36 0.7
+  level 2.6
+at 0.000 v328 G#2 0.240
+at 0.000 v329 G#2 0.240

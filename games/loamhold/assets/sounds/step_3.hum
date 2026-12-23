@@ -1,0 +1,18 @@
+meant footstep
+gain 7.4
+voice v480
+  noise 1 color=pink lp=1999 hp=260
+  amp 0.004 0.095 0 0.048
+  level 0.0
+voice v481
+  noise 1 color=pink lp=1364 hp=450
+  amp 0.004 0.045 0 0.02
+  level 2.0
+at 0.000 v480 x 0.095 1
+at 0.032 v481 x 0.04 0.48
+at 0.051 v481 x 0.04 0.65
+at 0.059 v481 x 0.04 0.60
+at 0.077 v481 x 0.04 0.44
+at 0.082 v481 x 0.04 0.62
+at 0.085 v481 x 0.04 0.64
+at 0.106 v481 x 0.04 0.32

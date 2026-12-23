@@ -1,0 +1,9 @@
+model a_hide_arm "hide shoulder"
+style painted round=0.006
+color a #9a6438 rough=0.95
+color d #5e3a20 rough=0.95
+color l #d9b98a rough=1
+color g #c8962e metal=0.4
+part main at=0,2,0
+  ball at=0,0,0 size=0.22,0.16,0.21 color=l
+  box at=0,-0.07,0 size=0.18,0.14,0.17 round=0.03 color=a

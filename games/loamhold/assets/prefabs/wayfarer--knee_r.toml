@@ -1,0 +1,38 @@
+format = 1
+model = "bdd1e1aea6690012529d318baaf38149"
+size = [
+    3,
+    8,
+    4,
+]
+solid = 39
+description = "part of the model wayfarer"
+source = "part of assets/clay/wayfarer.clay"
+created = "2026-12-23T11:39:49Z"
+materials = [
+    [
+    2562,
+    15,
+],
+    [
+    2566,
+    10,
+],
+    [
+    2561,
+    8,
+],
+    [
+    2570,
+    6,
+],
+]
+
+[fine]
+model = "b05982cdc0cb49f50b0e8b12cdb6c72d"
+size = [
+    12,
+    31,
+    13,
+]
+detail = 4

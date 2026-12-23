@@ -1,0 +1,30 @@
+format = 1
+model = "51d93356955af8c12b704bdb74e7d5b4"
+size = [
+    14,
+    18,
+    2,
+]
+solid = 24
+description = "a long-necked hoe"
+source = "written in Clay (assets/clay/i_hoe.clay)"
+created = "2026-12-23T11:39:28Z"
+materials = [
+    [
+    2238,
+    14,
+],
+    [
+    2234,
+    10,
+],
+]
+
+[fine]
+model = "f44f4dee639c9820584220c3aa4e3ff7"
+size = [
+    53,
+    69,
+    8,
+]
+detail = 4

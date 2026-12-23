@@ -1,0 +1,24 @@
+format = 1
+model = "b132c24519218a2ab9d29e8ae1ecc5ad"
+size = [
+    6,
+    6,
+    8,
+]
+solid = 200
+description = "iron breastplate"
+source = "written in Clay (assets/clay/a_iron_chest.clay)"
+created = "2026-12-22T20:40:25Z"
+materials = [[
+    1692,
+    200,
+]]
+
+[fine]
+model = "08b5a118779afc374a10d27dca19008d"
+size = [
+    21,
+    21,
+    32,
+]
+detail = 4

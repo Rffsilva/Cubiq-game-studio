@@ -1,0 +1,25 @@
+meant shield of dawn rises len=0.7-2.8
+gain -2.3
+voice v126
+  osc tri
+  osc sine oct=1 level=0.35
+  filter lp cut=2600 env=1 a=0.06 d=1.2
+  amp 0.06 0.720 0.5 0.720
+  reverb 0.3 0.7
+  level 0.0
+voice v127
+  osc sine fm=2.76:1.4 fmdecay=0.420
+  osc sine oct=1 level=0.18
+  amp 0.002 1.4 0 0.700
+  reverb 0.2 0.6
+  level -4.0
+voice v128
+  noise 1 lp=3410 hp=900
+  amp 0.004 0.152 0 0.076
+  level -9.0
+at 0.000 v126 D4 1.20 0.7
+at 0.000 v126 A4 1.20 0.7
+at 0.150 v126 D5 1.20 0.8
+at 0.300 v126 F#5 1.20 0.8
+at 0.000 v127 D5 1.40 0.8
+at 0.000 v128 x 0.152 1

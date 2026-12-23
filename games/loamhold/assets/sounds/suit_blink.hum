@@ -1,0 +1,17 @@
+meant lamp flares and carries you len=0.3-1.2
+gain -2.8
+voice v567
+  osc sine fm=2:1.2 fmdecay=0.180
+  osc sine oct=1 level=0.18
+  amp 0.002 0.6 0 0.300
+  reverb 0.2 0.6
+  level 0.0
+voice v568
+  osc pink lp=5200
+  filter bp cut=900 res=0.3 env=2 a=0.210 d=0.090
+  amp 0.210 0.090 0 0.08
+  level 3.0
+at 0.000 v567 D5 0.60 0.7
+at 0.070 v567 A5 0.60 0.8
+at 0.140 v567 D6 0.60 0.7
+at 0.000 v568 x 0.300

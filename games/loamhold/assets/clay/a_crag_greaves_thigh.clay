@@ -1,0 +1,10 @@
+model a_crag_greaves_thigh "rock slabs"
+style painted round=0.006
+color rock #878b94 rough=0.95
+color rock2 #5b5f69 rough=0.95
+color moss #8fae4a
+color magma #ff7a22 glow=1
+part main at=0,2,0
+  hull 0.12,-0.02,-0.1 0.12,-0.02,0.1 -0.11,-0.03,-0.1 -0.11,-0.03,0.11 0.13,-0.3,-0.09 0.11,-0.31,0.1 -0.1,-0.31,-0.1 -0.11,-0.3,0.09 0.15,-0.15,0 color=rock
+  tube 0.135,-0.06,0.03 0.15,-0.16,-0.02 0.135,-0.27,0.04 r=0.012 color=magma
+  ball at=0,-0.03,0 size=0.2,0.05,0.2 color=moss

@@ -1,0 +1,21 @@
+meant thump of a blow taken len=0.08-0.5 noise=0.4-1
+gain 12.0
+voice v524
+  noise 1 color=pink lp=1798 hp=280
+  amp 0.004 0.171 0 0.086
+  level 5.8
+voice v525
+  osc sine fixed=70
+  osc brown lp=700 level=0.7
+  pitch from=8 time=0.05
+  amp 0.007 0.12 0 0.08
+  drive 0.25
+  level -1.2
+voice v526
+  osc pink
+  filter bp cut=720 res=0.4 env=-0.8 a=0.022 d=0.198
+  amp 0.022 0.198 0 0.08
+  level 3.8
+at 0.000 v524 x 0.171 1
+at 0.000 v525 x 0.120
+at 0.020 v526 x 0.220

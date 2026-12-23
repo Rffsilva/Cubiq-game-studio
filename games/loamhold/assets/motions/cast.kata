@@ -1,0 +1,9 @@
+body human height=1.75
+lag 0.02
+in_place
+at 0 : spine twist=14 bend=-2; chest twist=12; neck twist=-22; hand_r at=0.08,1.4,0.3; hand_l at=0.3,1.15,-0.15; hips turn=12; foot_r at=0.12,0,0.13; foot_l at=-0.16,0,-0.13
+at 0.16 same linear: spine twist=-10 bend=8; chest twist=-10; neck twist=14; hand_r at=0.66,1.4,0.08; arm_l swing=-14 spread=26; elbow_l bend=50; hips turn=-4 fwd=0.07; foot_r at=0.30,0,0.13; foot_l at=-0.26,0,-0.13
+at 0.32 same : hips fwd=0.07
+at 0.6 same stop: spine bend=4; hand_r at=0.34,1.1,0.22; arm_l swing=12 spread=14; elbow_l bend=50; hips turn=4 fwd=0.02; foot_r at=0.12,0,0.13; foot_l at=-0.16,0,-0.13
+length 0.6
+event 0.16 hit

@@ -1,0 +1,15 @@
+model wp_farwind "a longbow of living wood with leaves"
+style painted round=0
+color wood #8a5a30 to=#b88548 along=up
+color leaf #6fbf3f
+color string #f4f0dc
+color wrap #4a7a42
+color horn #e8dcc0
+tube -0.12,-0.72,0 0.02,-0.5,0 0.06,-0.2,0 0.0,0,0 0.06,0.2,0 0.02,0.5,0 -0.12,0.72,0 r=0.012,0.026,0.032,0.03,0.032,0.026,0.012 color=wood
+cyl 0,-0.08,0 0,0.08,0 r=0.038 color=wrap
+cyl -0.12,-0.71,0 -0.12,0.71,0 r=0.005 color=string
+ball at=0.07,0.22,0.02 size=0.09,0.12,0.035 turn=-30,0,0 color=leaf
+ball at=0.07,-0.24,-0.02 size=0.09,0.12,0.035 turn=30,0,0 color=leaf
+ball at=0.02,0.52,0.0 size=0.07,0.1,0.035 turn=-50,0,0 color=leaf
+cyl -0.12,0.7,0 -0.06,0.8,0 r=0.018,0.004 color=horn
+cyl -0.12,-0.7,0 -0.06,-0.8,0 r=0.018,0.004 color=horn

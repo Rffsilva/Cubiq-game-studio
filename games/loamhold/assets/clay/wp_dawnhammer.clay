@@ -1,0 +1,15 @@
+model wp_dawnhammer "a great hammer of gold and morning light"
+style painted round=0
+color gold #f5c04a rough=0.35 metal=0.5
+color white #fff3cf
+color light #ffe27a glow=1
+color wood #7a4a28
+color wrap #d8dde4
+cyl 0,-0.35,0 0,0.72,0 r=0.027 color=wood
+cyl 0,-0.1,0 0,0.1,0 r=0.032 color=wrap
+ball at=0,-0.37,0 size=0.08 color=gold
+box at=0,0.74,0 size=0.46,0.25,0.25 round=0.03 color=gold
+box at=0.23,0.74,0 size=0.08,0.29,0.29 round=0.02 color=white
+box at=-0.23,0.74,0 size=0.08,0.29,0.29 round=0.02 color=white
+ball at=0,0.74,0.11 size=0.15,0.15,0.08 pair color=light
+cyl 0,0.86,0 0,0.98,0 r=0.05,0.005 sides=4 color=light

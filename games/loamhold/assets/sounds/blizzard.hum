@@ -1,0 +1,15 @@
+meant blizzard wind howls len=2.5-6 noise=0.6-1
+gain 4.9
+voice v406
+  noise 1 color=pink
+  filter bp cut=700 res=0.4 env=1.3 a=2.2 d=1.6
+  tremolo 0.7 0.4
+  amp 1.2 2 0.4 0.6
+  level 3.0
+voice v407
+  noise 1 hp=3000 lp=9000
+  tremolo 1.3 0.5
+  amp 1.5 2 0.3 0.6
+  level -10.0
+at 0.000 v406 x 3.8
+at 0.000 v407 x 3.8

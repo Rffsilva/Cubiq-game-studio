@@ -1,0 +1,30 @@
+format = 1
+model = "c7d7587b286332573df8fbcefcda1025"
+size = [
+    3,
+    5,
+    3,
+]
+solid = 17
+description = "part of the model zombie_moss"
+source = "part of assets/clay/zombie_moss.clay"
+created = "2026-12-23T09:25:43Z"
+materials = [
+    [
+    2028,
+    10,
+],
+    [
+    2027,
+    7,
+],
+]
+
+[fine]
+model = "dd94c23281129bcf75ecd1beafc20941"
+size = [
+    10,
+    17,
+    9,
+]
+detail = 4

@@ -1,0 +1,29 @@
+meant tea poured and sipped, calm len=0.5-2.4
+gain 3.9
+voice v234
+  osc sine
+  osc pink level=0.12
+  pitch slide=6
+  amp 0.006 0.06 0 0.03
+  level -5.0
+voice v235
+  osc pink lp=5200
+  filter bp cut=2600 res=0.1 env=0.5 a=0.220 d=0.330
+  amp 0.220 0.330 0 0.08
+  level -4.0
+voice v236
+  osc sine fm=2:0.8 fmdecay=0.270
+  osc sine oct=1 level=0.18
+  amp 0.002 0.9 0 0.450
+  reverb 0.2 0.6
+  level -3.0
+at 0.000 v234 G5 0.07
+at 0.070 v234 A5 0.07
+at 0.140 v234 G5 0.07
+at 0.210 v234 B5 0.07
+at 0.280 v234 A5 0.07
+at 0.350 v234 C6 0.07
+at 0.420 v234 B5 0.07
+at 0.000 v235 x 0.550
+at 0.600 v236 G5 0.90 0.6
+at 0.720 v236 D6 0.90 0.6

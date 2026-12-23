@@ -1,0 +1,17 @@
+model gloomling "a creeping cap of gloom with a lantern eye"
+style painted round=0
+color cap #4a3a68 to=#2c2242 along=down rough=0.9
+color rim #7a62b0
+color flesh #a99cc4 rough=0.8
+color eye #ffd45a glow=0.9
+color pupil #1a1024
+color spot #8f7ad0 glow=0.3
+part body at=0,0.02,0
+  lathe 0,0 0.24,0.0 0.3,0.12 0.24,0.4 0,0.42 smooth color=flesh
+  lathe 0,0.72 0.2,0.66 0.4,0.48 0.47,0.32 0.4,0.32 0,0.38 smooth color=cap
+  ring r=0.44 thick=0.05 at=0,0.33,0 color=rim
+  ball at=0.26*cos(i*72+20),0.6,0.26*sin(i*72+20) size=0.13,0.08,0.13 copies=5 color=spot
+  tube 0.22*cos(i*60),0.06,0.22*sin(i*60) 0.36*cos(i*60),0.0,0.36*sin(i*60) r=0.06,0.02 copies=6 color=flesh
+part eye on body at=0.24,0.22,0
+  ball at=0,0,0 size=0.16,0.2,0.2 color=eye
+  ball at=0.075,0,0 size=0.04,0.14,0.05 color=pupil

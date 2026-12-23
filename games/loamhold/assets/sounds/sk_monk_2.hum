@@ -1,0 +1,14 @@
+meant light tumble len=0.2-0.8 noise=0.6-1
+gain 6.8
+voice v229
+  osc pink lp=5200
+  filter bp cut=800 res=0.25 env=1.5 a=0.152 d=0.228
+  amp 0.152 0.228 0 0.08
+  level 5.0
+voice v230
+  noise 1 color=pink lp=1116 hp=250
+  amp 0.004 0.114 0 0.057
+  level -7.0
+at 0.000 v229 x 0.380
+at 0.120 v230 x 0.114 1
+at 0.260 v230 x 0.114 1

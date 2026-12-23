@@ -1,0 +1,12 @@
+model i_berries "three dark berries under a leaf"
+style painted round=0
+color a #5a3fa0 rough=0.4
+color b #8a6ad0
+color g #5f8f3a
+ball at=0.12,0.16,0.15 size=0.32 color=a
+ball at=0.12,0.16,-0.17 size=0.32 color=a
+ball at=-0.12,0.2,0 size=0.34 color=a
+paint ball at=0.24,0.26,0.17 size=0.12 color=b
+paint ball at=0.24,0.26,-0.15 size=0.12 color=b
+hull -0.1,0.36,0 0.2,0.4,0.1 0.2,0.4,-0.1 0.4,0.32,0 0.1,0.44,0 color=g
+tube 0,0.36,0 -0.04,0.52,0 r=0.02 color=g

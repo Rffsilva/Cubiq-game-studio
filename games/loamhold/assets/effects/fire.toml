@@ -1,0 +1,14 @@
+description = "campfire flames licking upwards"
+burst = 6
+rate = 30.0
+duration = 10.0
+life = [0.35, 0.8]
+speed = [0.6, 1.6]
+direction = [0.0, 1.0, 0.0]
+spread = 18.0
+radius = 0.25
+gravity = 2.5
+drag = 1.5
+size = [0.13, 0.03]
+materials = ["lib_flame", "lib_flame", "lib_ember", "lib_ember"]
+spin = true

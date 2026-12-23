@@ -1,0 +1,46 @@
+format = 1
+model = "708b1b734734f843416fbec191db230b"
+size = [
+    4,
+    5,
+    4,
+]
+solid = 68
+description = "star thigh plate"
+source = "written in Clay (assets/clay/a_star_thigh.clay)"
+created = "2026-12-22T20:40:35Z"
+materials = [
+    [
+    1763,
+    22,
+],
+    [
+    1759,
+    14,
+],
+    [
+    1762,
+    14,
+],
+    [
+    1760,
+    11,
+],
+    [
+    1761,
+    4,
+],
+    [
+    1764,
+    3,
+],
+]
+
+[fine]
+model = "ad072d9cbdb65a8140dce216ab62a04f"
+size = [
+    16,
+    20,
+    14,
+]
+detail = 4

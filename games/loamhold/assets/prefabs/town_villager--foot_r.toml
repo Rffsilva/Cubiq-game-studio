@@ -1,0 +1,38 @@
+format = 1
+model = "7ba87ce087cecd62d11d00036d46c77a"
+size = [
+    5,
+    3,
+    4,
+]
+solid = 30
+description = "part of the model town_villager"
+source = "part of assets/clay/town_villager.clay"
+created = "2026-12-22T20:39:38Z"
+materials = [
+    [
+    1333,
+    10,
+],
+    [
+    1332,
+    9,
+],
+    [
+    1331,
+    8,
+],
+    [
+    1330,
+    3,
+],
+]
+
+[fine]
+model = "449d45c9171eee3def495b8f3ef35640"
+size = [
+    19,
+    10,
+    13,
+]
+detail = 4

@@ -1,0 +1,16 @@
+meant jets die down len=0.2-0.9 noise=0.6-1
+gain 6.7
+voice v558
+  osc pink
+  osc brown level=0.7
+  filter lp cut=1300 res=0.1 env=2 a=0.020 d=0.280
+  amp 0.020 0.380 0.15 0.140
+  tremolo 17 0.35
+  level 1.0
+voice v559
+  osc pink
+  filter bp cut=1500 res=0.2 env=-1.4 a=0.032 d=0.368
+  amp 0.032 0.368 0 0.08
+  level 0.0
+at 0.000 v558 x 0.400
+at 0.000 v559 x 0.400

@@ -1,0 +1,21 @@
+meant bow lets an arrow go whoosh len=0.15-0.7
+gain 5.4
+voice v546
+  noise 1 color=pink lp=2232 hp=500
+  amp 0.004 0.095 0 0.048
+  level 0.0
+voice v547
+  osc tri fixed=156
+  osc saw fixed=142 level=0.3 lp=1400
+  pitch slide=-3
+  tremolo 38 0.5
+  amp 0.002 0.16 0 0.06
+  level -4.0
+voice v548
+  osc pink lp=5200
+  filter bp cut=1525.2428614796183 res=0.25 env=1.1 a=0.085 d=0.255
+  amp 0.085 0.255 0 0.08
+  level 6.0
+at 0.000 v546 x 0.095 1
+at 0.000 v547 x 0.17
+at 0.030 v548 x 0.340

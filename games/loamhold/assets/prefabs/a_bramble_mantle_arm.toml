@@ -1,0 +1,42 @@
+format = 1
+model = "42c37d7f07d48ed6e52b6cb4f188419d"
+size = [
+    4,
+    4,
+    4,
+]
+solid = 22
+description = "a leafy shoulder"
+source = "written in Clay (assets/clay/a_bramble_mantle_arm.clay)"
+created = "2026-12-22T20:40:40Z"
+materials = [
+    [
+    1803,
+    8,
+],
+    [
+    1805,
+    8,
+],
+    [
+    1806,
+    3,
+],
+    [
+    1807,
+    2,
+],
+    [
+    1809,
+    1,
+],
+]
+
+[fine]
+model = "e1501e644632ba0be978a73e4588fdff"
+size = [
+    16,
+    14,
+    15,
+]
+detail = 4

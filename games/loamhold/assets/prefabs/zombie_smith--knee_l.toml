@@ -1,0 +1,30 @@
+format = 1
+model = "5820dd1bcf6746e5709e8b07e8b0a652"
+size = [
+    4,
+    7,
+    4,
+]
+solid = 50
+description = "part of the model zombie_smith"
+source = "part of assets/clay/zombie_smith.clay"
+created = "2026-12-23T09:25:44Z"
+materials = [
+    [
+    2037,
+    32,
+],
+    [
+    2038,
+    18,
+],
+]
+
+[fine]
+model = "3c57954389e9c4402302e3259a3b2c03"
+size = [
+    14,
+    27,
+    13,
+]
+detail = 4

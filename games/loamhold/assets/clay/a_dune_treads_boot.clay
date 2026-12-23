@@ -1,0 +1,12 @@
+model a_dune_treads_boot "scorpion shell boots"
+style painted round=0.006
+color shell #e0a848 rough=0.5
+color shell2 #a86a26
+color claw #2c2028
+color venom #a8ff3e glow=1
+part main at=0,2,0
+  ball at=0.045,-0.02,0 size=0.36,0.18,0.23 color=shell
+  box at=0,0.08,0 size=0.225,0.19,0.215 round=0.03 color=shell2
+  ball at=0,0.17,0 size=0.26,0.08,0.25 color=shell
+  cyl 0.18,-0.05,-0.06+0.06*i 0.29,-0.08,-0.075+0.075*i r=0.025,0.004 copies=3 color=claw
+  ball at=0.11,0.09,0 size=0.04,0.07,0.06 color=venom

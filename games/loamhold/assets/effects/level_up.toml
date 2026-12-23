@@ -1,0 +1,14 @@
+description = "a golden burst shooting upwards"
+burst = 80
+rate = 0.0
+duration = 0.0
+life = [0.6, 1.4]
+speed = [3.0, 7.0]
+direction = [0.0, 1.0, 0.0]
+spread = 30.0
+radius = 0.3
+gravity = -4.0
+drag = 1.0
+size = [0.08, 0.02]
+materials = ["lib_spark", "lib_flame", "lib_gold"]
+spin = true

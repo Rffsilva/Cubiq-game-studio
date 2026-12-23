@@ -1,0 +1,16 @@
+meant refusal len=0.1-0.5
+gain -5.3
+voice v3
+  osc square pw=0.4
+  osc tri level=0.4
+  filter lp cut=2200 env=0.5 d=0.1
+  amp 0.004 0.2 0.3 0.05
+  level 4.0
+voice v4
+  noise 1 color=pink lp=1550 hp=500
+  amp 0.004 0.095 0 0.048
+  level -6.0
+at 0.000 v3 A5 0.10
+at 0.130 v3 D5 0.18
+at 0.000 v4 x 0.095 1
+at 0.120 v4 x 0.095 1

@@ -1,0 +1,27 @@
+meant flower bursts with healing len=0.5-2.4
+gain -3.6
+voice v303
+  osc tri
+  osc sine oct=1 level=0.35
+  filter lp cut=2600 env=1 a=0.03 d=1.0
+  amp 0.03 0.600 0.5 0.600
+  reverb 0.3 0.7
+  level 0.0
+voice v304
+  osc sine fm=2:0.8 fmdecay=0.240
+  osc sine oct=1 level=0.18
+  amp 0.002 0.8 0 0.400
+  reverb 0.2 0.6
+  level -7.0
+voice v305
+  osc pink
+  filter bp cut=2000 res=0.1 env=0.6 a=0.090 d=0.510
+  amp 0.090 0.510 0 0.08
+  level -8.0
+at 0.000 v303 E4 1.00 0.7
+at 0.000 v303 B4 1.00 0.7
+at 0.000 v303 G#5 1.00 0.7
+at 0.000 v304 E6 0.80 0.6
+at 0.100 v304 B6 0.80 0.5
+at 0.200 v304 G#6 0.80 0.4
+at 0.000 v305 x 0.600

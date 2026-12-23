@@ -1,0 +1,27 @@
+meant war horn, raiders come len=1-3.5
+gain 2.1
+voice v58
+  osc saw unison=2 detune=6
+  eq low=-6 mid=0 high=4
+  filter lp cut=1100 env=1.4 a=0.25 d=0.8 key=0.3
+  amp 0.1 0.3 0.85 0.3
+  pitch from=-2 time=0.12 vib=4.5/0.1
+  reverb 0.3 0.8
+  level 0.0
+voice v59
+  osc sine fm=1:1.5 fmdecay=0.270
+  osc sine oct=1 level=0.18
+  amp 0.08 0.9 0 0.450
+  reverb 0.2 0.6
+  level -5.0
+voice v60
+  osc pink
+  filter bp cut=900 res=0.2
+  amp 0.1 0.3 0.6 0.3
+  level -14.0
+at 0.000 v58 G4 0.7
+at 0.800 v58 D5 1.2
+at 0.000 v59 G5 0.90 0.4
+at 0.800 v59 D6 0.90 0.4
+at 0.000 v60 x 0.7
+at 0.800 v60 x 1.2

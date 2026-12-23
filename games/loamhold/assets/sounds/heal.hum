@@ -1,0 +1,27 @@
+meant gentle healing magic len=0.7-2.5
+gain -1.3
+voice v585
+  osc tri
+  osc sine oct=1 level=0.35
+  filter lp cut=2600 env=1 a=0.12 d=1.1
+  amp 0.12 0.660 0.5 0.660
+  reverb 0.3 0.7
+  level 0.0
+voice v586
+  osc sine fm=2:0.8 fmdecay=0.210
+  osc sine oct=1 level=0.18
+  amp 0.002 0.7 0 0.350
+  reverb 0.3 0.6
+  level -6.0
+voice v587
+  osc pink
+  filter bp cut=1600 res=0.1 env=0.8 a=0.360 d=0.540
+  amp 0.360 0.540 0 0.08
+  level -15.0
+at 0.000 v585 C4 1.10 0.6
+at 0.020 v585 G5 1.10 0.5
+at 0.040 v585 C5 1.10 0.6
+at 0.100 v586 E5 0.70 0.5
+at 0.280 v586 G5 0.70 0.55
+at 0.460 v586 C6 0.70 0.6
+at 0.000 v587 x 0.900

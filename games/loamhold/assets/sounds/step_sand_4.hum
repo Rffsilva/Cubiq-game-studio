@@ -1,0 +1,36 @@
+meant footstep on sand len=0.05-0.4
+gain 4.9
+voice v64
+  osc pink
+  filter hp cut=300
+  filter lp cut=3207 res=0.15 env=-0.8 a=0.004 d=0.158
+  amp 0.006 0.169 0 0.042
+  level 0.0
+voice v65
+  noise 1 color=pink lp=2729 hp=1300
+  amp 0.004 0.021 0 0.02
+  level -3.0
+voice v66
+  osc pink
+  filter hp cut=300
+  filter lp cut=4169 res=0.15 env=-0.8 a=0.004 d=0.115
+  amp 0.006 0.122 0 0.031
+  level -6.0
+at 0.000 v64 x 0.169
+at 0.012 v65 x 0.04 0.82
+at 0.013 v65 x 0.04 0.94
+at 0.019 v65 x 0.04 0.67
+at 0.023 v65 x 0.04 0.83
+at 0.028 v65 x 0.04 0.79
+at 0.034 v65 x 0.04 0.38
+at 0.059 v65 x 0.04 0.88
+at 0.065 v65 x 0.04 0.96
+at 0.070 v65 x 0.04 0.47
+at 0.079 v65 x 0.04 0.31
+at 0.095 v65 x 0.04 0.46
+at 0.103 v65 x 0.04 0.70
+at 0.107 v65 x 0.04 0.96
+at 0.139 v65 x 0.04 0.93
+at 0.143 v65 x 0.04 0.65
+at 0.168 v65 x 0.04 0.36
+at 0.067 v66 x 0.122

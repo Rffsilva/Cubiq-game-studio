@@ -1,0 +1,26 @@
+meant holy ground blooms len=0.8-3
+gain -1.0
+voice v121
+  osc tri
+  osc sine oct=1 level=0.35
+  filter lp cut=2600 env=1 a=0.2 d=1.1
+  amp 0.2 0.660 0.5 0.660
+  reverb 0.3 0.7
+  level 0.0
+voice v122
+  osc sine fm=3.5:2.2 fmdecay=0.210
+  osc sine oct=1 level=0.18
+  amp 0.002 0.7 0 0.350
+  reverb 0.2 0.6
+  level -9.0
+voice v123
+  osc pink
+  filter bp cut=1800 res=0.1 env=1 a=0.400 d=0.600
+  amp 0.400 0.600 0 0.08
+  level -9.0
+at 0.000 v121 A4 1.10 0.6
+at 0.060 v121 D5 1.10 0.7
+at 0.120 v121 F#5 1.10 0.7
+at 0.250 v122 D6 0.70 0.5
+at 0.420 v122 A6 0.70 0.4
+at 0.000 v123 x 1.000

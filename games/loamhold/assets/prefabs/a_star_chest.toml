@@ -1,0 +1,38 @@
+format = 1
+model = "e8ca586401a87f646f41d19fb7336e99"
+size = [
+    6,
+    6,
+    8,
+]
+solid = 200
+description = "star breastplate"
+source = "written in Clay (assets/clay/a_star_chest.clay)"
+created = "2026-12-22T20:40:32Z"
+materials = [
+    [
+    1738,
+    88,
+],
+    [
+    1737,
+    72,
+],
+    [
+    1740,
+    30,
+],
+    [
+    1739,
+    10,
+],
+]
+
+[fine]
+model = "2bbc3cbb07e019b30f7cb81dc2dd1e07"
+size = [
+    21,
+    21,
+    32,
+]
+detail = 4
