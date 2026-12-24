@@ -1,6 +1,0 @@
-body dog height=1.0
-loop
-pose curl: hips up=-0.58 lean=10; spine twist=44; chest twist=46; neck twist=42 bend=30; head twist=24 bend=6 lean=14; foot_l at=0.16,0,-0.1; foot_r at=0.2,0,0.2; hand_l at=0.55,0.08,0.4; hand_r at=0.4,0.08,0.42; tail bend=-22 twist=-62; tail2 twist=-64
-at 0 curl
-at 1.8 curl: chest twist=46 bend=2; neck twist=42 bend=32
-at 3.6 curl

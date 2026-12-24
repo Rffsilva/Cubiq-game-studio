@@ -1,8 +1,0 @@
-body dog height=1.0
-loop
-pose loaf: hips up=-0.52 bend=2; spine bend=-3; foot_l at=0.1,0,-0.16; foot_r at=0.1,0,0.16; hand_l at=0.6,0.09,-0.09; hand_r at=0.6,0.09,0.09; neck bend=8; head bend=-6; tail bend=-24 twist=55; tail2 twist=60
-at 0 loaf
-at 2 loaf: neck bend=11; head bend=-4
-at 4 loaf
-wave chest bend=1.6 every=2
-wave tail2 twist=8 every=4
