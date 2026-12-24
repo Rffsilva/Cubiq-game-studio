@@ -23,9 +23,11 @@ Studied frame by frame on 2026-12-24 (clips listed below). We learn the rules; d
 - The blow: wind-up of about 0.4 s in 4 strong poses; the fist grows until it fills the picture; one black frame; three white ones
   with a ragged edge; then cut to a wide view where he is tiny.
 - The room goes away: streaks in two colours stand in for the background. Light is a hard, hot edge on one side, the rest is dark.
+- Strong moments use two or three colours: nearly black figures with a hot edge, white figures on dark red, violet rooms with pink and
+  blue lightning. Explosions are flat shapes in steps of one colour, with a ragged outline.
 - Before and after, the plainest drawing in the show: dots for eyes, flat face, empty sky.
 
 ## Clips
 
-sakugabooru.com, by number: 193721, 152980 (One Punch Man), 267440, 267414 (Kiki's Delivery Service), 256689, 256671 (The Cat
+sakugabooru.com, by number: 193721, 152980, 194937, 214992 (One Punch Man), 267440, 267414 (Kiki's Delivery Service), 256689, 256671 (The Cat
 Returns), 82180, 40550 (Nichijou). Held drawings were counted by comparing each frame with the one before.

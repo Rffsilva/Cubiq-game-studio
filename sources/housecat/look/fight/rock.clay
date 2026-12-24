@@ -1,0 +1,7 @@
+model rock "a broken piece of floor"
+style anime outline=1
+color stone #6d6470 rough=1
+part stone at=0,0,0
+  hull 0.3,0.1,0.1 0.1,0.3,-0.2 -0.3,0.15,0.05 -0.1,-0.25,0.2 0.25,-0.2,-0.15 -0.2,-0.05,-0.3 0.05,0.1,0.35 round=0.01 color=stone
+part bit on stone at=0.2,0.1,0
+  ball at=0,0,0 size=0.1 color=stone
