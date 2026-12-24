@@ -1,17 +1,29 @@
+// Petal Storm: four turns, rising, the blade out like a wing.
 body human height=1.65
-pose a: hips turn=-24 bend=-2; spine bend=-3; chest twist=16; neck twist=8 bend=2; hand_r at=-0.02,1.50,0.42; hand_l at=0.46,1.22,-0.16; arms spread=20; foot_l at=0.20,0,-0.10 point=26; foot_r at=-0.18,0,0.10
-pose sweep: hips bend=8; spine bend=8 twist=8; neck bend=-8; hand_r at=0.12,1.14,0.60; hand_l at=0.06,1.34,-0.56; arms spread=66; foot_r at=0.08,0,0.16; foot_l at=-0.06,0,-0.14 point=30
-pose tip: hips bend=4; spine bend=2 twist=8; neck bend=-4; hand_r at=0.12,1.36,0.58; hand_l at=0.06,1.10,-0.58; arms spread=66; foot_r at=0.06,0,0.08 point=40; foot_l at=0.10,0.30,-0.12
-pose end: hips bend=10; spine bend=10 twist=-10; neck bend=-14 twist=10; hand_r at=0.46,0.86,-0.24; hand_l at=-0.12,1.36,-0.50; arms spread=30; foot_r at=0.40,0,0.16; foot_l at=-0.40,0,-0.16 point=16
-at 0 a: hips turn=-24 up=-0.06
-at 0.18 sweep: hips turn=60 up=-0.20
-at 0.36 tip: hips turn=-160 up=-0.04
-at 0.60 sweep: hips turn=-450 up=-0.20
-at 0.84 tip: hips turn=-740 up=-0.04
-at 1.08 sweep: hips turn=-1030 up=-0.18
-at 1.24 end: hips turn=-1100 up=-0.22
-at 1.60 end stop: hips turn=-1080 up=-0.18
-event 0.30 hit
-event 0.55 hit
-event 0.80 hit
-event 1.05 hit
+style anime
+hold sword hand_r length=0.95 butt=0.25 blade
+pose wound: hips turn=75 bend=14; spine bend=10 twist=20; chest bend=4 twist=20; neck twist=-40; head twist=-60 bend=-10; arm_l swing=60 twist=10; elbow_l bend=60; arm_r swing=-10 spread=20 twist=77; elbow_r bend=50; hand_r at=0.02,0.91,0.43; sword to=-0.9,0.05,0.6 ; foot_l on=0.46,0,-0.06; foot_r at=-0.06,0,0.62
+pose done: hips turn=-345 bend=16; spine bend=12 twist=-22; chest bend=4 twist=-24; neck bend=-4 twist=18; head twist=16 bend=-14; arm_r swing=78 spread=-8 twist=0.00; elbow_r bend=6; sword to=0.68,0.12,-0.75 edge=left; arm_l swing=-35 spread=60; elbow_l bend=20; foot_l on=0.46,0,-0.06; foot_r at=0.54,0,0
+pose sweep: hips turn=0 bend=10 lean=-8; spine bend=6 twist=-10; chest bend=2 twist=-12; neck twist=12; head twist=20 bend=-8; arm_r swing=70 spread=60; elbow_r bend=5; hand_r by=0.42,0.40,0.58; sword to=0.6,0.05,0.85 edge=left; arm_l swing=-20 spread=85; elbow_l bend=15; leg_l swing=18 spread=8; knee_l bend=30; leg_r swing=-22 spread=10; knee_r bend=70; feet point=40
+pose high = sweep: hips lean=10; leg_l swing=45; knee_l bend=90; hand_r by=0.40,0.62,0.56; sword to=0.6,0.3,0.85 edge=left
+at 0 wound: hips up=-0.27
+at 0.15 wound stop: hips up=-0.33
+at 0.2200 high linear: hips turn=0 up=-0.10
+at 0.3033 sweep linear: hips turn=-120 up=-0.02
+at 0.3866 sweep linear: hips turn=-240 up=0.04
+at 0.4700 high linear: hips turn=-360 up=-0.05
+at 0.5533 sweep linear: hips turn=-480 up=0.03
+at 0.6366 sweep linear: hips turn=-600 up=0.09
+at 0.7200 high linear: hips turn=-720 up=0.00
+at 0.8033 sweep linear: hips turn=-840 up=0.08
+at 0.8866 sweep linear: hips turn=-960 up=0.14
+at 0.9700 high linear: hips turn=-1080 up=0.05
+at 1.0533 sweep linear: hips turn=-1200 up=0.13
+at 1.1366 sweep linear: hips turn=-1320 up=0.19
+at 1.24 done linear: hips up=-0.31 turn=-1460
+at 1.60 done stop: hips up=-0.32 turn=-1460
+event 0.16-1.22 trail sword
+event 0.30 hit sword
+event 0.55 hit sword
+event 0.80 hit sword
+event 1.05 hit sword
