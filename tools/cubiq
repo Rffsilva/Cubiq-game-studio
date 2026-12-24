@@ -3,6 +3,7 @@
 # Looks for it in $CUBIQ, this studio's own workshop, the installed copy, then PATH.
 # After "package", the zips of the game's other versions leave its dist folder: they are big,
 # and published ones stay on GitHub Releases.
+# The Windows zip also loses the hidden "._" files a Mac adds beside every file.
 run() {
   [ "$2" = package ] || exec "$@"
   "$@" || exit $?
@@ -14,6 +15,8 @@ old_zips() {
   name=$(sed -n 's/^name = "\(.*\)"/\1/p' "$1/package.toml" | head -1)
   version=$(sed -n 's/^version = "\(.*\)"/\1/p' "$1/package.toml" | head -1)
   [ -n "$name" ] && [ -n "$version" ] || return 0
+  z="$1/dist/$name-$version-windows.zip"
+  if [ -f "$z" ] && unzip -Z1 "$z" | grep -q '/\._'; then zip -q -d "$z" '*/._*' && echo "removed hidden Mac files: $z"; fi
   for z in "$1/dist/$name-"[0-9]*-mac.zip "$1/dist/$name-"[0-9]*-windows.zip; do
     case $z in "$1/dist/$name-$version-"*) ;; *) [ -f "$z" ] && rm -- "$z" && echo "removed old build: $z";; esac
   done
