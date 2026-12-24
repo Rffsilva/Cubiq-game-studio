@@ -19,6 +19,8 @@ def title(i,cache={}):
     if i>=8:
         k=min(1,(i-8)/4); z=1.5-.5*k; q=cache['t']; w,h=int(W/z),int(H/z); q=q.crop((int((W-w)/2),int(H*.80-h*.80),int((W-w)/2)+w,int(H*.80-h*.80)+h)).resize((W,H),Image.BILINEAR) if z>1 else q; im.paste(q,(0,0),q)
     return im
+CURVE=[min(255,int(255*(v/255)**1.12*k)) for k in (1.0,.85,.68) for v in range(256)]
+def EVENING(im): return im.point(CURVE)
 def pictures(pipe):
     for n,d,a,z0,z1,c in SEQ:
         N=round(d*FPS); fr=shots(n) if n!='title' else {}; last=None; ks=sorted(fr)
@@ -32,6 +34,7 @@ def pictures(pipe):
             if n=='f8' and i>=N-9: im=Image.blend(im,Image.new('RGB',(W,H),'white'),(i-N+10)/9)
             if n=='h8' and i<14: im=Image.blend(im,Image.new('RGB',(W,H),'white'),1-(i+1)/15)
             if n=='h1' and i<8: im=Image.blend(Image.new('RGB',(W,H),'#fff6e2'),im,(i+1)/9)
+            if n=='h5': im=EVENING(im)
             if n=='h5' and i<6: im=Image.blend(Image.new('RGB',(W,H),'#2a1a1c'),im,(i+1)/7)
             if n=='title' and i>N-10: im=Image.blend(im,Image.new('RGB',(W,H),'#120c10'),(i-N+10)/10)
             pipe.write(im.tobytes())
@@ -52,6 +55,8 @@ exec(open(os.path.join(HERE,'sounds.py')).read())
 def limit(m,drive):
     m=m*drive; pk=np.abs(m).max(1); w=int(.004*SR); q=np.pad(pk,(w,w)); f=np.lib.stride_tricks.sliding_window_view(q,2*w+1)[:,::1].max(1); red=np.minimum(1,.89/np.maximum(f,1e-6)); c=np.convolve(np.pad(red,(w//2,w//2),'edge'),np.ones(w//2*2+1)/(w//2*2+1),'valid')[:len(m)]; print('limited',round(float((red<.99).mean()),3)); return np.clip(m*c[:,None],-.95,.95)
 lv=np.full(N,HOMEUP,np.float32); lv[int((G['f1']-.03)*SR):int((G['h8']+.05)*SR)]=1; lv=np.convolve(np.pad(lv,(480,479),'edge'),np.ones(960)/960,'valid')[:N]; mix*=lv[:,None].astype(np.float32)
+# the fight: less rumble, more bite, so that it does not go muddy
+i,j=int((G['f1']-.03)*SR),int((G['h8']+.5)*SR); q=np.fft.rfft(mix[i:j],axis=0); f=np.fft.rfftfreq(j-i,1/SR); g=np.interp(np.log2(np.maximum(f,20)),np.log2([20,60,110,220,1200,2500,7000,14000,24000]),[.3,.5,.55,.8,1.1,1.5,1.5,1.2,1.0]); mix[i:j]=np.fft.irfft(q*g[:,None],j-i,axis=0)
 mix=limit(mix,DRIVE); w=wave.open('trailer.wav','w'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((mix*32767).astype(np.int16).tobytes()); w.close()
 for n in G: a=mix[int(G[n]*SR):int((G[n]+D[n])*SR)]; print(n,round(20*math.log10(np.sqrt((a**2).mean())+1e-9),1),end='  ')
 print()

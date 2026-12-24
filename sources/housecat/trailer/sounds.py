@@ -1,4 +1,4 @@
-DRIVE=1.1; HOMEUP=2.1
+DRIVE=1.25; HOMEUP=1.9
 h,e=G['h1'],G['h4']+D['h4']
 bed('birds',0,e,.30,.4,.3); bed('music_day',.15,smash,.62,.05,.03)
 for i in range(6): put('step_shoe'+['','_1','_2','_3'][i%4],h+.25+i*.5,.45,.45)

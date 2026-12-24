@@ -48,7 +48,7 @@ s.add('mark',(0,0,0),0,None,1,path=still(3.2,11.9,-.4)); s.add('wasp',(0,0,0),0,
 cx=seg((0,[-6.5,10,0,0]),(.22,[-6.2,10,0,0]),(.72,[-.75,10.75,0,0],'inn'),(.86,[-.45,10.85,0,0]),(1.2,[1.8,11.0,.4,10],'out'))
 wx=seg((0,[7.2,11.6,-.3,180]),(.72,[1.6,10.3,-.2,185],'inn'),(.86,[1.75,10.35,-.2,190]),(1.2,[4.6,12.0,-1.0,215],'out'))
 HIT=lambda a:(lambda t:0 if t<a else 2 if t<a+.05 else 1 if t<a+.1 else 2 if t<a+.14 else 0)
-s=shot('f3',1.2,shake(lambda t:([max(cx(t)[0]+1.6,-9) if t<.72 else .85+.5*(t-.72),10.1,4.0-.3*t],[cx(t)[0]+.9 if t<.72 else .6+1.6*(t-.72),11.05+.25*t+(.5*(t-.86) if t>.86 else 0),0],64),.12,lambda t:1 if t>.72 else .25),HIT(.72),1)
+s=shot('f3',1.2,shake(lambda t:([max(cx(t)[0]+1.6,-9) if t<.72 else .85+.5*(t-.72),10.1,4.0-.3*t],[cx(t)[0]+.9 if t<.72 else .6+1.6*(t-.72),11.05+.25*t+(2.4*(t-.86) if t>.86 else 0),0],64),.12,lambda t:1 if t>.72 else .25),HIT(.72),1)
 s.add('mark',(0,0,0),0,None,1,path=still(.75,11.4,-.1)); s.add('cat',(0,0,0),0,clip(1.2,[(0,coil),(.22,add(coil,at=[-.12,-.05,0])),(.34,leap,'out'),(.6,wind),(.72,st,'snap'),(.86,st),(1.2,add(st,hips=30,arm_r=-60))]),path=cx)
 s.add('wasp',(0,0,0),0,W_(1.2,[(0,hov),(.4,div),(.72,hurt,'snap'),(1.2,limp)]),1.15,path=wx); s.add('slash',(0,0,0),0,None,1.15,on=(.7,.93),path=still(.55,9.75,.1,8)); rocks(s,(.8,11.2,-1.2),.74,9,6,5,3,(.3,1.0))
 # f4: stings, and a cat that is not there
