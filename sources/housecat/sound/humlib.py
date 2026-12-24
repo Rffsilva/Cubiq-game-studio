@@ -5,12 +5,12 @@ import numpy as np
 
 
 class Sound:
-    def __init__(self, meant, length, loop=False, gain=0.0, reverb=0.0, seed=1, lift=0.0):
+    def __init__(self, meant, length, loop=False, gain=0.0, reverb=0.0, seed=1, lift=0.0, eq=""):
         self.lift = lift  # dB on every line: Hum's own gain stops at 12
         self.length, self.loop = length, loop
         self.rng = np.random.default_rng(seed)
         self.head = [f"meant {meant}", f"length {length:g}"] + (["loop"] if loop else [])
-        self.head += ([f"gain {gain:g}"] if gain else []) + ([f"reverb {reverb:g}"] if reverb else [])
+        self.head += ([f"gain {gain:g}"] if gain else []) + ([f"reverb {reverb:g}"] if reverb else []) + ([f"eq {eq}"] if eq else [])
         self.body, self.rings = [], []
 
     # ---- struck modes

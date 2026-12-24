@@ -11,7 +11,7 @@ from humlib import Sound, path, bump, mix
 HERE = os.path.dirname(os.path.abspath(__file__))
 MADE = {}
 # Chance decides how these drift; the seeds were picked by ear.py, a listener that names what it hears.
-PURR_SEED, FLY_SEED, WASP_SEED = 6, 4, 1
+PURR_SEED, FLY_SEED, WASP_SEED = 17, 18, 2
 
 
 def made(*names):
@@ -55,13 +55,13 @@ def meow(i):
 def purr(i):
     """The voice box opens and closes 25 times a second while air goes out, then in: a throat like
     any other, only so slow that its pulses are heard one by one."""
-    length, out = 4.84, 1.36
-    s = Sound("cat purr", length, loop=True, seed=PURR_SEED)
-    for start, n, rate, db in ((0, out, 26.0, 0), (out, 1.06, 28.3, -1.5), (2.42, out, 25.6, -0.5), (2.42 + out, 1.06, 28.0, -2)):
+    length, out = 2.42, 1.36
+    s = Sound("cat purr", length, loop=True, seed=PURR_SEED, eq="low=-4 mid=+2 high=+4")
+    for start, n, rate, db in ((0, out, 26.0, 0), (out, 1.06, 28.3, -1.5)):
         loud = path((0, -16.6), (0.1, -4.3), (n * 0.45, 0), (n - 0.1, -4.3), (n, -16.6))
-        s.voice(n - 0.005, lambda t: rate, lambda t: [(350, 300), (450, 390), (1480, 1270)], lambda t: loud(t) + db - 30,
-                at=start, tilt=-3, step=0.02, jitter=0.03, shimmer=1.4, top=1300, corner=60, floor=-90)
-        s.air(n, lambda t, hz: bump(hz, 1330, 1.6, loud(t) + db - 39 + 7 * np.cos(2 * np.pi * rate * t)), at=start,
+        s.voice(n - 0.005, lambda t: rate, lambda t: [(441, 335), (537, 408), (2217, 1685)], lambda t: loud(t) + db - 30,
+                at=start, tilt=-3.8, step=0.02, jitter=0.03, shimmer=1.4, top=1735, corner=75, floor=-90)
+        s.air(n, lambda t, hz: bump(hz, 1560, 1.6, loud(t) + db - 32.5 + 7 * np.cos(2 * np.pi * rate * t)), at=start,
               hop=0.008, lo=90, hi=7000, bands=18)
     return s
 
@@ -80,14 +80,14 @@ def hiss(i):
 def paw(s, t, db, body, tick, soft=0.012):
     """A cat's paw: a soft pad pressing down, the floor answering, now and then a claw."""
     press = path((0, -25), (soft, 0), (soft * 3, -12), (0.06, -30), (0.1, -60))
-    s.air(0.11, lambda x, hz: mix(bump(hz, 620, 1.4, db - 24 + press(x)), bump(hz, 3300, 1.2, db - 36 + press(x))),
+    s.air(0.11, lambda x, hz: mix(bump(hz, 850, 1.3, db - 25 + press(x)), bump(hz, 3300, 1.2, db - 32 + press(x))),
           at=t, hop=0.004, lo=90, hi=8000, bands=18)
     s.strike(t + soft * 0.5, body, db, deg=60)
     if tick:
         s.strike(t + soft + 0.002, tick, db, spread=0.12, deg=30)
 
 
-WOOD = [(168, -16, 63), (281, -17.5, 46), (454, -19, 35), (690, -21, 27), (1090, -24, 20)]
+WOOD = [(168, -21, 44), (281, -19, 36), (454, -19, 29), (690, -20, 23), (1090, -22, 17), (1750, -26, 11)]
 TILE = [(230, -21, 34), (560, -21, 26), (1180, -24, 18), (2300, -29, 12)]
 CLAW = [(2900, -37, 6), (4700, -38, 5), (7100, -43, 4)]
 
@@ -134,10 +134,10 @@ def jump(i):
 @made(*takes("land", 3))
 def land(i):
     s = Sound("landing", 0.32, seed=110 + i)
-    deep = [(82, -9, 85), (118, -8, 80), (204, -12, 62), (330, -17, 46), (560, -24, 30), (900, -31, 18)]
+    deep = [(118, -17, 55), (204, -15, 48), (330, -16, 38), (560, -18, 27), (900, -21, 18), (1500, -25, 12)]
     paw(s, 0.002, -4, deep, None, soft=0.01)
     paw(s, 0.05 + 0.012 * i, 0, deep, CLAW, soft=0.01)
-    s.air(0.2, lambda t, hz: bump(hz, 700, 1.3, -48 - 90 * abs(t - 0.05)), at=0.03, hop=0.005, lo=150, hi=6000, bands=16)
+    s.air(0.2, lambda t, hz: bump(hz, 1500, 1.4, -40 - 90 * abs(t - 0.05)), at=0.03, hop=0.005, lo=150, hi=6000, bands=16)
     return s
 
 
@@ -184,9 +184,9 @@ def eat(i):
 def catch(i):
     """Both front paws come down on something small."""
     s = Sound("pounce lands", 0.4, seed=150 + i)
-    paw(s, 0.004, 0, [(96, -8, 80), (170, -11, 60), (300, -16, 44), (520, -23, 28)], CLAW)
+    paw(s, 0.004, 0, [(130, -17, 50), (225, -16, 42), (380, -17, 32), (640, -19, 22), (1080, -22, 15)], CLAW)
     paw(s, 0.035, -4, WOOD, CLAW)
-    s.air(0.22, lambda t, hz: bump(hz, 1900, 1.2, -44 - 130 * abs(t - 0.05)) + s.rng.normal(0, 3), at=0.03, hop=0.006, lo=300, hi=9000)
+    s.air(0.22, lambda t, hz: bump(hz, 2400, 1.2, -36 - 130 * abs(t - 0.05)) + s.rng.normal(0, 3), at=0.03, hop=0.006, lo=300, hi=9000)
     return s
 
 
@@ -205,14 +205,14 @@ def wings(s, beat, body, tilt, drift, slow, near, rough, rasp, hiss_at, hiss_db)
 
 @made("fly_buzz")
 def fly_buzz(i):
-    s = Sound("fly buzzing", 4.2, loop=True, seed=FLY_SEED)
-    return wings(s, 217, [(835, 760), (3600, 3280)], -7.1, 0.064, 5, 5, 0.04, 2.3, 2160, -61)
+    s = Sound("fly buzzing", 3.0, loop=True, seed=FLY_SEED)
+    return wings(s, 230, [(827, 422), (3000, 2700)], -3.9, 0.064, 5, 5, 0.04, 2.3, 4085, -51.7)
 
 
 @made("wasp_buzz")
 def wasp_buzz(i):
-    s = Sound("angry wasp buzzing", 3.6, loop=True, seed=WASP_SEED)
-    return wings(s, 246, [(575, 640), (4800, 5300)], -4.1, 0.08, 21, 4.4, 0.049, 3.0, 1690, -55)
+    s = Sound("angry wasp buzzing", 3.0, loop=True, seed=WASP_SEED)
+    return wings(s, 232, [(938, 647), (3136, 2822)], -5.7, 0.08, 21, 4.4, 0.049, 3.0, 4171, -47.8)
 
 
 @made(*takes("squeak", 4))
@@ -369,7 +369,7 @@ def door_creak(i):
 def knock(i):
     s = Sound("knuckles knock on a door", 0.95, reverb=0.1, seed=270)
     for t, db in ((0.005, -1), (0.21, 0), (0.41, -2)):
-        s.strike(t, [(100, -10, 70), (190, -10, 60), (310, -11, 46), (500, -12, 34), (830, -13, 25), (1400, -15, 17)], db, spread=0.012, deg=60)
+        s.strike(t, [(100, -17, 55), (190, -13, 50), (310, -11, 42), (500, -12, 34), (830, -13, 25), (1400, -15, 17)], db, spread=0.012, deg=60)
         s.air(0.03, lambda x, hz: bump(hz, 2580, 1.4, -19 - 700 * x), at=t, hop=0.004, lo=300, hi=8000, bands=14)
     return s
 
@@ -386,12 +386,12 @@ def crate_hum(i):
     """A machine asleep in a wooden box: mains hum with its overtones, a slow beat, a coil that whispers."""
     s = Sound("machine humming inside a crate ambience noise=0-1", 8.0, loop=True, seed=290)
     slow = s.wander(401, 24, True)
-    for hz, db in [(50, -22), (100, -17), (150, -30), (200, -25), (300, -31), (400, -36), (500, -41), (700, -46)]:
+    for hz, db in [(50, -34), (100, -24), (150, -33), (200, -25), (300, -28), (400, -31), (500, -34), (600, -35), (800, -38), (1100, -42)]:
         s.tone([(t, hz, db + 1.6 * slow[int(t / 0.02) % 401] + 1.5 * np.cos(2 * np.pi * (t / 4 + hz / 170)))
                 for t in np.arange(0, 8.001, 0.25)] + [(8.0085, hz, db + 1.6 * slow[0] + 1.5 * np.cos(2 * np.pi * hz / 170))])
     whisper = [(t, 1187 + 24 * np.sin(2 * np.pi * t / 8) + 9 * np.sin(2 * np.pi * t / 2), -47 + 7 * np.sin(2 * np.pi * t / 4)) for t in np.arange(0, 8.001, 0.1)]
     s.tone(whisper + [(8.0085, whisper[0][1], whisper[0][2])])
-    s.air(8.0, lambda t, hz: mix(bump(hz, 180, 1.4, -38 + slow[int(t / 0.02)]), bump(hz, 1190, 0.25, -64 + 5 * np.sin(2 * np.pi * t / 4))),
+    s.air(8.0, lambda t, hz: mix(bump(hz, 420, 1.3, -47 + slow[int(t / 0.02)]), bump(hz, 1190, 0.25, -64 + 5 * np.sin(2 * np.pi * t / 4))),
           hop=0.04, lo=60, hi=5000, bands=18)
     return s
 
@@ -416,7 +416,7 @@ def him_talk(i):
         marks.append((t, float(n), v, float(db) if db != ".0" else 0.0, float(st)))
         t += float(n)
     end = t
-    s = Sound("man mumbling", end + 0.15, reverb=0.09, seed=300 + i)
+    s = Sound("man mumbling", end + 0.15, reverb=0.025, seed=300 + i)
     sung = [m for m in marks if m[2] not in "s_"]
     f0 = path((0, 104 * 2 ** (sung[0][4] / 12)), *((a + n * 0.5, (104 - 7 * a) * 2 ** (st / 12)) for a, n, _, _, st in sung), (end, 72))
     tracks = [path(*((a + n * w, VOWELS[v][k]) for a, n, v, _, _ in sung for w in (0.3, 0.7))) for k in range(3)]
@@ -428,36 +428,36 @@ def him_talk(i):
             pts += [(a + 0.004, max(pts[-1][1], -60) if pts[-1][1] < -30 else -13), (a + n * 0.4, db), (a + n * 0.75, db - 2)]
     level = path(*pts, (end, -58))
     s.voice(end, f0, lambda t: [(tracks[0](t), 90), (tracks[1](t), 130), (tracks[2](t), 190), (3500, 300)],
-            lambda t: level(t) - 20, tilt=-11, step=0.01, jitter=0.011, shimmer=1.3, top=4200, corner=180)
-    s.air(end, lambda t, hz: mix(bump(hz, tracks[1](t), 0.5, level(t) - 57), bump(hz, 2500, 0.6, level(t) - 62)), hop=0.01, lo=300, hi=7000, bands=18)
+            lambda t: level(t) - 20, tilt=-7, step=0.01, jitter=0.011, shimmer=1.3, top=6500, corner=260)
+    s.air(end, lambda t, hz: mix(bump(hz, tracks[1](t), 0.5, level(t) - 55), bump(hz, 3000, 0.7, level(t) - 56)), hop=0.01, lo=300, hi=7000, bands=18)
     for a, n, v, db, _ in marks:
         if v == "s":
-            s.air(n + 0.04, lambda x, hz, n=n: bump(hz, 4600, 0.55, -47 - 14 * (2 * x / (n + 0.04) - 1) ** 2), at=a - 0.02, hop=0.006, lo=1500, hi=11000, bands=14)
+            s.air(n + 0.04, lambda x, hz, n=n: bump(hz, 5200, 0.6, -40 - 14 * (2 * x / (n + 0.04) - 1) ** 2), at=a - 0.02, hop=0.006, lo=1500, hi=11000, bands=14)
     return s
 
 
 # ---------------------------------------------------------------- focus and story
 
 def heart(s, t, db):
-    for hz, level, ms in [(43, 0, 190), (61, -2, 150), (88, -7, 105), (131, -15, 70), (190, -24, 45)]:
+    for hz, level, ms in [(52, -3, 110), (78, -2, 95), (118, -5, 70), (176, -10, 50), (270, -17, 32), (420, -25, 20)]:
         s.ring(t, hz * (1 + s.rng.normal(0, 0.01)), db + level, ms, 90)
 
 
 @made("focus_in")
 def focus_in(i):
     """The room is pulled away: air rushes down in pitch, the ears close, one heartbeat."""
-    s = Sound("rush of air sucked away", 1.3, reverb=0.18, seed=310)
+    s = Sound("rush of air sucked away", 1.3, reverb=0.06, seed=310, lift=6)
     s.air(1.1, lambda t, hz: mix(bump(hz, 3400 * 2 ** (-5.2 * min(t / 0.6, 1)) + 90, 0.8, -29 - 18 * max(0, t - 0.25)),
-                                 bump(hz, 120, 0.9, -34 - 20 * abs(t - 0.4))) - 25 * max(0, 0.05 - t) / 0.05 - 45 * max(0, t - 0.7),
+                                 bump(hz, 170, 0.8, -42 - 20 * abs(t - 0.4))) - 25 * max(0, 0.05 - t) / 0.05 - 45 * max(0, t - 0.7),
           hop=0.006, lo=50, hi=12000, bands=36)
-    heart(s, 0.52, -9)
-    heart(s, 0.80, -14)
+    heart(s, 0.52, -20)
+    heart(s, 0.80, -25)
     return s
 
 
 @made("focus_out")
 def focus_out(i):
-    s = Sound("rush of air comes back", 0.75, reverb=0.12, seed=311, lift=12)
+    s = Sound("rush of air comes back", 0.75, reverb=0.05, seed=311, lift=12)
     s.air(0.62, lambda t, hz: bump(hz, 160 * 2 ** (4.6 * min(t / 0.42, 1) ** 1.4), 0.9, -48 + 21 * min(t / 0.4, 1) - 170 * max(0, t - 0.42)),
           hop=0.005, lo=70, hi=12000, bands=36)
     return s
@@ -471,7 +471,7 @@ def focus_loop(i):
         heart(s, 0.06 + 1.1 * k, -10)
         heart(s, 0.06 + 1.1 * k + 0.3, -14.5)
     drift = s.wander(111, 8, True)
-    s.air(4.4, lambda t, hz: mix(bump(hz, 150, 0.9, -46 + 1.5 * drift[int(t / 0.04)]), bump(hz, 520 + 60 * drift[int(t / 0.04)], 0.25, -62)),
+    s.air(4.4, lambda t, hz: mix(bump(hz, 300, 0.8, -58 + 1.5 * drift[int(t / 0.04)]), bump(hz, 900 + 100 * drift[int(t / 0.04)], 0.25, -62)),
           hop=0.04, lo=50, hi=3000, bands=20)
     return s
 
@@ -490,9 +490,9 @@ def done_chime(i):
 @made("odd_chord")
 def odd_chord(i):
     """Something under the house that is not a pipe: bowed metal, far away."""
-    s = Sound("suspense drone", 6.0, reverb=0.4, seed=330)
+    s = Sound("suspense drone", 6.0, reverb=0.2, seed=330)
     swell = path((0, -60), (1.4, -8), (2.6, 0), (4.2, -12), (5.8, -60))
-    for hz, db in [(73.4, -19), (110, -25), (146.8, -24), (155.6, -27), (233.1, -31), (311.1, -34), (415.3, -39), (622.3, -44), (987, -50)]:
+    for hz, db in [(73.4, -30), (110, -29), (146.8, -25), (155.6, -27), (233.1, -31), (311.1, -29), (415.3, -32), (622.3, -35), (987, -39), (1480, -45)]:
         w1, w2 = s.wander(61, 3), s.wander(61, 4)
         s.tone([(t, hz * (1 + 0.0025 * w1[k]), db + swell(t) + 2.5 * w2[k] - 8 * max(0, hz / 1000 - t / 5)) for k, t in enumerate(np.arange(0, 6.01, 0.1))])
     s.air(6.0, lambda t, hz: mix(bump(hz, 146, 0.5, swell(t) - 47), bump(hz, 1500, 0.8, swell(t) - 64)), hop=0.04, lo=60, hi=6000, bands=18)
@@ -512,35 +512,36 @@ def hertz(name):
 def guitar(s, t, hz, vel):
     """A nylon string: it holds each overtone by where it was pulled, high ones die first, the wooden
     body answers and the fingertip scrapes. Each overtone swings two ways, a hair apart."""
-    pull = 0.224 + s.rng.normal(0, 0.01)
+    pull = 0.17 + s.rng.normal(0, 0.01)
     for k in range(1, 28):
         f = hz * k * np.sqrt(1 + 3e-5 * k * k)
         if f > 7000:
             break
-        body = 1 + 0.6 * (np.exp(-((f - 105) / 22) ** 2) + np.exp(-((f - 205) / 35) ** 2) + 0.5 * np.exp(-((f - 410) / 70) ** 2))
-        db = 20 * np.log10(abs(np.sin(np.pi * k * pull)) / k ** 1.4 * body + 1e-6) + 20 * np.log10(vel)
+        body = 1 + 0.25 * (np.exp(-((f - 105) / 22) ** 2) + np.exp(-((f - 205) / 35) ** 2) + 0.5 * np.exp(-((f - 410) / 70) ** 2))
+        db = 20 * np.log10(abs(np.sin(np.pi * k * pull)) / k ** 0.95 * body + 1e-6) + 20 * np.log10(vel)
+        db -= 5 * max(0, np.log2(196 / f))  # a small guitar has little to say down low
         if db < -52:
             continue
-        ms = 3300 / (1 + (f / 1820) ** 1.39)
+        ms = 2300 / (1 + (f / 2600) ** 1.3)
         s.ring(t, f, db - 19, ms, 90)
         s.ring(t, f * (1 + 0.0009 / k ** 0.5), db - 27, ms * 1.7, 90)
-    s.strike(t, [(98, -36, 120), (207, -37, 80), (395, -41, 50)], 14 * (vel - 0.7), deg=50)
-    s.air(0.03, lambda x, h: bump(h, 3070, 1.2, -42 - 900 * x + 14 * (vel - 0.7)), at=t, hop=0.004, lo=400, hi=9000, bands=12)
+    s.strike(t, [(207, -43, 60), (395, -43, 40), (1250, -44, 14)], 14 * (vel - 0.7), deg=50)
+    s.air(0.03, lambda x, h: bump(h, 3400, 1.2, -40 - 900 * x + 14 * (vel - 0.7)), at=t, hop=0.004, lo=400, hi=9000, bands=12)
 
 
 def piano(s, t, hz, vel):
     """An old piano with felt on the hammers: two strings a note, a dull knock, the sound falls fast, then lingers."""
     for k in range(1, 18):
         f = hz * k * np.sqrt(1 + 3.2e-4 * k * k)
-        if f > 4200:
+        if f > 6000:
             break
-        db = -5.2 * np.log2(k) - (f / 1000) ** 1.1 * (9 - 4 * vel) + 20 * np.log10(vel) + 2 * np.cos(k * 2.4 + hz)
-        ms = 6200 / (1 + (f / 480) ** 0.95)
+        db = -3.4 * np.log2(k) - (f / 1000) ** 1.1 * (5.5 - 3 * vel) - 4.5 * max(0, np.log2(220 / f)) + 20 * np.log10(vel) + 2 * np.cos(k * 2.4 + hz)
+        ms = 4000 / (1 + (f / 900) ** 0.95)
         if db < -52:
             continue
         s.ring(t, f, db - 18, ms * 0.42, 90)
         s.ring(t, f * 1.0005, db - 27, ms * 1.25, 90)
-    s.strike(t, [(72, -36, 90), (155, -38, 70), (320, -44, 40), (900, -52, 14)], 10 * (vel - 0.6), deg=70)
+    s.strike(t, [(155, -46, 50), (320, -47, 34), (1100, -49, 12)], 10 * (vel - 0.6), deg=70)
 
 
 def play(s, voice, bars, bar, beats, late=0.006):
@@ -555,7 +556,7 @@ def play(s, voice, bars, bar, beats, late=0.006):
 @made("music_day")
 def music_day(i):
     """A lazy waltz on one guitar."""
-    s = Sound("calm lazy morning at home", 19.2, loop=True, reverb=0.16, seed=400)
+    s = Sound("calm lazy morning at home", 19.2, loop=True, reverb=0.05, seed=400, eq="low=-4 high=+4")
     play(s, guitar, [
         "0:F2:.75 1:A3:.4 1:C4:.4 2:A3:.34 2:C4:.34 0:A4:.8 1.5:G4:.55 2:F4:.6",
         "0:C3:.7 1:G3:.4 1:E4:.4 2:G3:.34 0:G4:.75 2:C4:.5",
@@ -571,7 +572,7 @@ def music_day(i):
 @made("music_night")
 def music_night(i):
     """The same house at night, on a felt piano."""
-    s = Sound("lullaby at night", 19.6, loop=True, reverb=0.22, seed=410)
+    s = Sound("lullaby at night", 19.6, loop=True, reverb=0.08, seed=410, eq="low=-4 high=+4")
     play(s, piano, [
         "0:D3:.6 0.5:A3:.35 1:F4:.4 2:A4:.62 3:E4:.4",
         "0:Bb2:.6 0.5:F3:.35 1:D4:.4 2:F4:.55",
