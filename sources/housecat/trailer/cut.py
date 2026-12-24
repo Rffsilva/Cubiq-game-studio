@@ -61,4 +61,4 @@ mix=limit(mix,DRIVE); w=wave.open('trailer.wav','w'); w.setnchannels(2); w.setsa
 for n in G: a=mix[int(G[n]*SR):int((G[n]+D[n])*SR)]; print(n,round(20*math.log10(np.sqrt((a**2).mean())+1e-9),1),end='  ')
 print()
 if 'sound' not in sys.argv:
-    p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-i','trailer.wav','-c:v','libx264','-crf','19','-preset','medium','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart',sys.argv[1]],stdin=subprocess.PIPE); pictures(p.stdin); p.stdin.close(); p.wait()
+    p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-i','trailer.wav','-c:v','libx264','-crf','19','-preset','medium','-pix_fmt','yuv420p','-af','aresample=192000,alimiter=limit=0.7:level=false:attack=2:release=40,aresample=48000','-c:a','aac','-b:a','320k','-shortest','-movflags','+faststart',sys.argv[1]],stdin=subprocess.PIPE); pictures(p.stdin); p.stdin.close(); p.wait()
