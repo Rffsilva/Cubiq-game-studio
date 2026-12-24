@@ -31,7 +31,7 @@ Good to know:
 - There are 18 favourite spots to find. Napping makes the day go faster; at night, curl up to sleep until morning.
 - What is in the crate in his study?
 
-It needs engine 0.9.0 or newer.
+It needs engine 0.10.0 or newer.
 
 ## Working on it
 

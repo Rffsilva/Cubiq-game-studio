@@ -1,5 +1,5 @@
 format = 1
-model = "7d99482049bbe0f2fd15a84cd881728f"
+model = "ff5b74bfa20414d78410ac2144059c5d"
 size = [
     4,
     2,
@@ -8,27 +8,31 @@ size = [
 solid = 6
 description = "part of the model mouse"
 source = "part of assets/clay/mouse.clay"
-created = "2026-12-24T08:46:30Z"
+created = "2026-12-24T14:09:39Z"
 materials = [
     [
-    406,
-    3,
-],
-    [
-    701,
+    403,
     2,
 ],
     [
-    403,
+    717,
+    2,
+],
+    [
+    701,
+    1,
+],
+    [
+    825,
     1,
 ],
 ]
 
 [fine]
-model = "821be2bf4bc1fc2a7c333e579b5267b5"
+model = "d5daf2d9272bc38e61ec016cc0ec9270"
 size = [
-    32,
-    14,
+    29,
+    13,
     7,
 ]
 detail = 8

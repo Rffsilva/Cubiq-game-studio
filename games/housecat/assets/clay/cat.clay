@@ -49,22 +49,22 @@ part head on neck at=0.17,0.2,0 melt=0.05 scale=1.2
   paint ball at=0.24,-0.03,0 size=0.3,0.16,0.3 blend=0.03 color=white
   paint tube 0.33,0.1,0 0.3,0.17,0 0.26,0.24,0 r=0.022,0.014,0.004 blend=0.01 color=white
   hull 0.375,0.095,0.032 0.375,0.095,-0.032 0.37,0.062,0 0.33,0.1,0.035 0.33,0.1,-0.035 0.33,0.06,0 round=0.006 color=pink
-  paint tube 0.38,0.062,0 0.375,0.03,0 r=0.007 color=line
-  paint tube 0.38,0.03,0 0.35,0.012,0.035 0.3,0.02,0.075 r=0.007 pair color=line
+  paint tube 0.38,0.062,0 0.375,0.03,0 r=0.0045 color=line
+  paint tube 0.38,0.03,0 0.35,0.012,0.035 0.3,0.02,0.075 r=0.0045 pair color=line
   // the M on the brow, cheeks
-  paint tube 0.2,0.34,0.02 0.26,0.27,0.045 0.24,0.29,0.09 0.15,0.34,0.11 r=0.016 pair color=stripe
+  paint tube 0.2,0.34,0.02 0.26,0.27,0.045 0.24,0.29,0.09 0.15,0.34,0.11 r=0.022 pair color=stripe
   paint tube -0.12,0.32,0.0 0.16,0.36,0.0 r=0.02 color=stripe
   paint tube -0.12,0.28,0.12 0.14,0.35,0.07 r=0.018 pair color=stripe
   paint tube 0.17,0.13,0.23 0.02,0.1,0.3 r=0.017,0.012 pair color=stripe
   paint tube 0.17,0.06,0.24 0.02,0.01,0.28 r=0.015,0.01 pair color=stripe
 part eyeball on head at=0.225,0.15,0.115 pair
-  ball at=0.006,0.004,-0.004 size=0.12,0.15,0.14 color=line
-  ball at=0.03,0,0.014 size=0.13,0.128,0.126 color=eye
-  paint ball at=0.095,0,0.034 size=0.07,0.112,0.066 color=pupil
-  ball at=0.085,0.032,0.05 size=0.026 color=glint
-part ear on head at=0.05,0.3,0.15 turn=-6,14,8 pair melt=0.02
-  hull 0.03,-0.03,-0.095 0.03,-0.05,0.085 -0.05,-0.03,-0.08 -0.05,-0.05,0.075 0.0,0.21,0.045 round=0.014 color=fur
-  cut hull 0.09,0.0,-0.055 0.09,-0.02,0.055 0.01,0.0,-0.045 0.01,-0.02,0.05 0.03,0.155,0.034 color=inner
+  ball at=0.0,0.003,-0.006 size=0.106,0.152,0.144 color=line
+  ball at=0.012,0,0.006 size=0.108,0.13,0.124 color=eye
+  paint ball at=0.064,-0.002,0.02 size=0.075,0.108,0.056 color=pupil
+  paint ball at=0.066,0.03,0.034 size=0.05,0.034,0.03 color=glint
+part ear on head at=0.05,0.3,0.15 turn=-6,14,8 pair melt=0.05
+  hull 0.03,-0.1,-0.1 0.03,-0.13,0.085 -0.055,-0.1,-0.085 -0.055,-0.13,0.07 0.03,0.0,-0.1 0.03,-0.02,0.09 -0.03,0.0,-0.085 -0.03,-0.02,0.08 -0.01,0.27,0.04 0.005,0.265,0.052 round=0.012 color=fur
+  cut hull 0.09,0.0,-0.06 0.09,-0.02,0.056 0.022,0.0,-0.05 0.022,-0.02,0.05 0.022,0.195,0.04 round=0.008 color=inner
 part whiskers on head at=0.31,0.045,0.07 pair
   tube 0,0.015*i-0.012,0 -0.02,0.03*i-0.02,0.16 -0.07,0.05*i-0.06,0.29 r=0.005,0.005,0.004 copies=3 color=whisker
 
@@ -92,10 +92,10 @@ part foot on knee at=-0.17,-0.27,0 melt=0.03
   ball at=0.175,-0.216,0.046*(i-1) size=0.075,0.075,0.05 copies=3 blend=0.012 color=white
 part tail on hips at=-0.28,0.14,0 melt=0.05
   tube 0.05,-0.02,0 -0.1,0.05,0 -0.26,0.1,0 r=0.085,0.07,0.064 color=fur
-  ring r=0.06 thick=0.045,0.05 at=-0.12,0.055,0 aim=-0.9,0.35,0 color=stripe
+  paint cyl r=0.11 height=0.05 at=-0.12,0.055,0 aim=-0.9,0.35,0 color=stripe
 part tail2 on tail at=-0.26,0.1,0 melt=0.04
   tube 0.02,0,0 -0.14,0.06,0 -0.3,0.14,0 r=0.064,0.061,0.058 color=fur
-  ring r=0.05 thick=0.036,0.05 at=-0.06-0.15*i,0.02+0.07*i,0 aim=-0.9,0.4,0 copies=2 color=stripe
+  paint cyl r=0.1 height=0.05 at=-0.06-0.15*i,0.02+0.07*i,0 aim=-0.9,0.4,0 copies=2 color=stripe
 part tail3 on tail2 at=-0.3,0.14,0 melt=0.04
   tube 0.02,-0.01,0 -0.12,0.08,0 -0.22,0.2,0 r=0.058,0.058,0.05 color=fur
   ball at=-0.23,0.21,0 size=0.12,0.15,0.115 blend=0.03 color=stripe

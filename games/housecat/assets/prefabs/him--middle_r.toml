@@ -1,24 +1,30 @@
 format = 1
-model = "37d96030816313050f1be237a9ae625d"
+model = "390eed93377f0dca91fcaf5eca0fd5e2"
 size = [
     1,
-    1,
+    2,
     1,
 ]
-solid = 1
+solid = 2
 description = "part of the model him"
 source = "part of assets/clay/him.clay"
-created = "2026-12-24T09:14:33Z"
-materials = [[
+created = "2026-12-24T14:09:57Z"
+materials = [
+    [
+    373,
+    1,
+],
+    [
     377,
     1,
-]]
+],
+]
 
 [fine]
-model = "fcdafcf3d5c3a64e0142ee3de03b07d9"
+model = "48802ef8860807b99e96df4621e0175f"
 size = [
     11,
+    25,
     13,
-    9,
 ]
 detail = 16

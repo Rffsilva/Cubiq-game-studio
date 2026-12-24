@@ -177,7 +177,7 @@ function M.free() return M.still and M.standing and not busy end
 function M.lap_at()
     if not (M.still and seat and M.clip ~= "sleep") then return end
     local a = U.ahead(pos, yaw, -0.75)
-    return U.v(a.x, 2.55, a.z), yaw
+    return U.v(a.x, 2.58, a.z), yaw
 end
 
 function M.pet()

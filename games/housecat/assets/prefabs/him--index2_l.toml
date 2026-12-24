@@ -1,0 +1,24 @@
+format = 1
+model = "11e75d1ffa70cddf9605407d4f2e2e61"
+size = [
+    1,
+    1,
+    1,
+]
+solid = 1
+description = "part of the model him"
+source = "part of assets/clay/him.clay"
+created = "2026-12-24T14:09:57Z"
+materials = [[
+    828,
+    1,
+]]
+
+[fine]
+model = "fea6d19038bcad2ac43fc86fbcec37ae"
+size = [
+    8,
+    15,
+    11,
+]
+detail = 16

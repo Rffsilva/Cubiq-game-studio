@@ -6,10 +6,10 @@ skin #dda37e brows=0.8 stubble=0.8
 eyes #4a6b7a
 hair swept #4e3426 length=0.12
 wear socks #d9c9a0
-wear shoes #a5523f legs=0.12 loose=0.012
-wear trousers #4c5468 legs=0.97 loose=0.052
+wear shoes #a5523f legs=0.12 loose=0.02
+wear trousers #4c5468 legs=0.97 loose=0.036
 wear top #efe6d4 arms=0.02 neck=round low=-0.12
-wear top #66795c arms=0.95 neck=vee low=0.1 loose=0.052
+wear top #66795c arms=0.95 neck=vee low=0.1 loose=0.034
 color hairc #4e3426 rough=0.8
 color frame #26221f rough=0.3
 color strap #2f9f8c rough=0.6
@@ -26,22 +26,6 @@ part glasses on head at=eye_front+0.042,eye_up,0
   tube 0,0.003,-0.01 0.003,0.008,0 0,0.003,0.01 r=0.004 color=frame
   tube -0.002,0.004,eye_side+0.025 -0.05,0.004,0.078 -0.11,0,0.08 r=0.004 pair color=frame
 part lanyard on chest
-  tube chest_front+0.024,-0.1,0.0 chest_front+0.02,0.02,0.045 chest_front*0.6,chest_up*0.86,0.075 r=0.008 pair color=strap
-  box size=0.012,0.09,0.062 at=chest_front+0.03,-0.14,0 color=cardw
-  box size=0.014,0.03,0.046 at=chest_front+0.032,-0.125,0 color=cardg
-part gaze on head at=eye_front+0.013,eye_up,eye_side pair
-  ball size=0.02,0.024,0.032 color=white_
-  ball at=0.007,0,0 size=0.016,0.018,0.018 color=iris
-// Cloth at the joints: when he bends, the skin under his clothes must not show
-color trous #4c5468 rough=0.9
-color cardi #66795c rough=0.9
-part seat on hips
-  ball at=-0.02,-0.01,0 size=0.27,0.3,0.36 color=trous
-part back on spine
-  ball at=-0.015,0.04,0 size=0.235,0.34,0.33 color=cardi
-part knee_pad on knee pair
-  ball at=0.012,0.01,0 size=0.205,0.23,0.18 color=trous
-part shoulder_pad on arm pair
-  ball at=0,-0.02,0 size=0.17,0.185,0.165 color=cardi
-part elbow_pad on elbow pair
-  ball at=0,0,0 size=0.115,0.12,0.11 color=cardi
+  tube chest_front+0.05,-0.1,0.0 chest_front+0.062,0.0,0.03 chest_front+0.05,0.09,0.062 chest_front*0.75,chest_up*0.95,0.085 r=0.008 pair color=strap
+  box size=0.012,0.09,0.062 at=chest_front+0.055,-0.14,0 color=cardw
+  box size=0.014,0.03,0.046 at=chest_front+0.057,-0.125,0 color=cardg

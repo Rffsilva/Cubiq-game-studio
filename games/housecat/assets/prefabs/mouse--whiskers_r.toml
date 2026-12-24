@@ -1,0 +1,30 @@
+format = 1
+model = "eeb4cadc422e0782e6883ff9b65789eb"
+size = [
+    1,
+    1,
+    2,
+]
+solid = 2
+description = "part of the model mouse"
+source = "part of assets/clay/mouse.clay"
+created = "2026-12-24T14:09:39Z"
+materials = [
+    [
+    396,
+    1,
+],
+    [
+    405,
+    1,
+],
+]
+
+[fine]
+model = "1f7655a2e5aa59c40d044c06f514ed5f"
+size = [
+    11,
+    9,
+    22,
+]
+detail = 16

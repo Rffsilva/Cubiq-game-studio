@@ -1,4 +1,5 @@
 description = "an orange tabby house cat, white chest and socks"
+smooth = "clay/cat"
 
 [[parts]]
 name = "hips"
@@ -11,14 +12,14 @@ name = "spine"
 model = "cat--spine"
 parent = "hips"
 pivot = [0.3400000035762787, 0.019999980926513672, 0.0]
-offset = [0.1639062464237213, -0.014218747615814209, 0.0]
+offset = [0.1678124964237213, -0.01812499761581421, 0.0]
 
 [[parts]]
 name = "chest"
 model = "cat--chest"
 parent = "spine"
 pivot = [0.3400000035762787, 0.0, 0.0]
-offset = [0.12468749284744263, -0.010312497615814209, 0.0]
+offset = [0.12859374284744263, -0.010312497615814209, 0.0]
 
 [[parts]]
 name = "neck"
@@ -39,35 +40,35 @@ name = "head"
 model = "cat--head"
 parent = "neck"
 pivot = [0.16999998688697815, 0.20000004768371582, 0.0]
-offset = [0.13367187976837158, 0.11890625953674316, 0.0]
+offset = [0.13171875476837158, 0.12085938453674316, 0.0]
 
 [[parts]]
 name = "eyeball_r"
 model = "cat--eyeball_r"
 parent = "head"
 pivot = [0.26999998092651367, 0.18000006675720215, 0.1380000114440918]
-offset = [0.02382814884185791, 0.0033593177795410156, 0.002624988555908203]
+offset = [0.00039064884185791016, 0.0014061927795410156, -0.003234386444091797]
 
 [[parts]]
 name = "eyeball_l"
 model = "cat--eyeball_l"
 parent = "head"
 pivot = [0.26999998092651367, 0.18000006675720215, -0.1380000114440918]
-offset = [0.02382814884185791, 0.0033593177795410156, -0.002624988555908203]
+offset = [0.00039064884185791016, 0.0014061927795410156, 0.003234386444091797]
 
 [[parts]]
 name = "ear_r"
 model = "cat--ear_r"
 parent = "head"
 pivot = [0.06000000238418579, 0.36000001430511475, 0.18000000715255737]
-offset = [-0.000546872615814209, -0.03210937976837158, -0.05109375715255737]
+offset = [-0.002499997615814209, 0.022578120231628418, -0.03937500715255737]
 
 [[parts]]
 name = "ear_l"
 model = "cat--ear_l"
 parent = "head"
 pivot = [0.06000000238418579, 0.36000001430511475, -0.18000000715255737]
-offset = [-0.000546872615814209, -0.03210937976837158, 0.03742188215255737]
+offset = [-0.002499997615814209, 0.022578120231628418, 0.027656257152557373]
 
 [[parts]]
 name = "whiskers_r"
@@ -88,28 +89,28 @@ name = "arm_r"
 model = "cat--arm_r"
 parent = "chest"
 pivot = [0.13999998569488525, -0.13999998569488525, 0.12999999523162842]
-offset = [-0.003593742847442627, -0.10859376192092896, 0.010625004768371582]
+offset = [-0.003593742847442627, -0.11250001192092896, 0.014531254768371582]
 
 [[parts]]
 name = "arm_l"
 model = "cat--arm_l"
 parent = "chest"
 pivot = [0.13999998569488525, -0.13999998569488525, -0.12999999523162842]
-offset = [-0.003593742847442627, -0.10859376192092896, -0.010625004768371582]
+offset = [-0.003593742847442627, -0.11250001192092896, -0.014531254768371582]
 
 [[parts]]
 name = "elbow_r"
 model = "cat--elbow_r"
 parent = "arm_r"
 pivot = [-0.050000011920928955, -0.3100000023841858, 0.0]
-offset = [-0.0004687309265136719, -0.16578125953674316, 0.002812504768371582]
+offset = [0.003437519073486328, -0.16578125953674316, -0.001093745231628418]
 
 [[parts]]
 name = "elbow_l"
 model = "cat--elbow_l"
 parent = "arm_l"
 pivot = [-0.050000011920928955, -0.3100000023841858, 0.0]
-offset = [-0.0004687309265136719, -0.16578125953674316, -0.002812504768371582]
+offset = [0.003437519073486328, -0.16578125953674316, 0.001093745231628418]
 
 [[parts]]
 name = "hand_r"
@@ -144,42 +145,42 @@ name = "knee_r"
 model = "cat--knee_r"
 parent = "leg_r"
 pivot = [0.09000000357627869, -0.2900000214576721, 0.0]
-offset = [-0.04609373211860657, -0.11593747138977051, -0.004999995231628418]
+offset = [-0.04218748211860657, -0.11593747138977051, -0.004999995231628418]
 
 [[parts]]
 name = "knee_l"
 model = "cat--knee_l"
 parent = "leg_l"
 pivot = [0.09000000357627869, -0.2900000214576721, 0.0]
-offset = [-0.04609373211860657, -0.11593747138977051, 0.004999995231628418]
+offset = [-0.04218748211860657, -0.11593747138977051, 0.008906245231628418]
 
 [[parts]]
 name = "foot_r"
 model = "cat--foot_r"
 parent = "knee_r"
 pivot = [-0.16999998688697815, -0.27000001072883606, 0.0]
-offset = [0.07703125476837158, -0.08812496066093445, 0.002812504768371582]
+offset = [0.07703125476837158, -0.08812496066093445, -0.001093745231628418]
 
 [[parts]]
 name = "foot_l"
 model = "cat--foot_l"
 parent = "knee_l"
 pivot = [-0.16999998688697815, -0.27000001072883606, 0.0]
-offset = [0.07703125476837158, -0.08812496066093445, -0.002812504768371582]
+offset = [0.07703125476837158, -0.08812496066093445, 0.001093745231628418]
 
 [[parts]]
 name = "tail"
 model = "cat--tail"
 parent = "hips"
 pivot = [-0.2799999713897705, 0.14000004529953003, 0.0]
-offset = [-0.1262500286102295, 0.041562438011169434, 0.0]
+offset = [-0.12234377861022949, 0.041562438011169434, 0.0]
 
 [[parts]]
 name = "tail2"
 model = "cat--tail2"
 parent = "tail"
 pivot = [-0.25999999046325684, 0.10000002384185791, 0.0]
-offset = [-0.14359378814697266, 0.06656241416931152, 0.0]
+offset = [-0.14750003814697266, 0.06656241416931152, 0.0]
 
 [[parts]]
 name = "tail3"
@@ -2297,12 +2298,12 @@ looping = true
 
 [[clips.loaf.tracks.arm_l]]
 t = 0.0
-rot = [4.3, -8.7, -112.6]
+rot = [2.2, -5.3, -123.3]
 ease = "flow"
 
 [[clips.loaf.tracks.arm_r]]
 t = 0.0
-rot = [-4.3, 8.7, -112.6]
+rot = [-2.2, 5.3, -123.3]
 ease = "flow"
 
 [[clips.loaf.tracks.chest]]
@@ -2311,8 +2312,8 @@ rot = [0.0, -0.0, 0.0]
 ease = "flow"
 
 [[clips.loaf.tracks.chest]]
-t = 0.6167
-rot = [0.0, 0.0, -1.5]
+t = 0.5
+rot = [0.0, 0.0, -1.6]
 ease = "flow"
 
 [[clips.loaf.tracks.chest]]
@@ -2332,32 +2333,72 @@ ease = "flow"
 
 [[clips.loaf.tracks.elbow_l]]
 t = 0.0
-rot = [-0.0, 0.0, 121.2]
+rot = [-0.0, -0.0, 111.7]
 ease = "flow"
 
 [[clips.loaf.tracks.elbow_r]]
 t = 0.0
-rot = [0.0, -0.0, 121.2]
+rot = [0.0, 0.0, 111.7]
 ease = "flow"
 
 [[clips.loaf.tracks.foot_l]]
 t = 0.0
-rot = [-35.9, 1.4, -20.2]
+rot = [-29.0, -5.2, -45.1]
+ease = "flow"
+
+[[clips.loaf.tracks.foot_l]]
+t = 0.5
+rot = [-29.2, -5.7, -45.9]
+ease = "flow"
+
+[[clips.loaf.tracks.foot_l]]
+t = 1.5
+rot = [-28.9, -4.7, -44.3]
+ease = "flow"
+
+[[clips.loaf.tracks.foot_l]]
+t = 2.45
+rot = [-29.2, -5.7, -45.9]
+ease = "flow"
+
+[[clips.loaf.tracks.foot_l]]
+t = 3.7167
+rot = [-28.9, -4.8, -44.4]
 ease = "flow"
 
 [[clips.loaf.tracks.foot_r]]
 t = 0.0
-rot = [35.9, -1.4, -20.2]
+rot = [29.0, 5.2, -45.1]
+ease = "flow"
+
+[[clips.loaf.tracks.foot_r]]
+t = 0.5
+rot = [29.2, 5.7, -45.9]
+ease = "flow"
+
+[[clips.loaf.tracks.foot_r]]
+t = 1.5
+rot = [28.9, 4.7, -44.3]
+ease = "flow"
+
+[[clips.loaf.tracks.foot_r]]
+t = 2.45
+rot = [29.2, 5.7, -45.9]
+ease = "flow"
+
+[[clips.loaf.tracks.foot_r]]
+t = 3.7167
+rot = [28.9, 4.8, -44.4]
 ease = "flow"
 
 [[clips.loaf.tracks.hand_l]]
 t = 0.0
-rot = [-1.1, 0.7, -22.2]
+rot = [-0.3, 0.2, -18.2]
 ease = "flow"
 
 [[clips.loaf.tracks.hand_r]]
 t = 0.0
-rot = [1.1, -0.7, -22.2]
+rot = [0.3, -0.2, -18.2]
 ease = "flow"
 
 [[clips.loaf.tracks.head]]
@@ -2373,27 +2414,91 @@ ease = "flow"
 [[clips.loaf.tracks.hips]]
 t = 0.0
 rot = [0.0, 0.0, -2.0]
-pos = [0.0, -0.4702, 0.0]
+pos = [0.0, -0.4965, 0.0]
+ease = "flow"
+
+[[clips.loaf.tracks.hips]]
+t = 0.5
+rot = [0.0, 0.0, -2.0]
+pos = [0.0, -0.5007, 0.0]
+ease = "flow"
+
+[[clips.loaf.tracks.hips]]
+t = 1.5
+rot = [0.0, 0.0, -2.0]
+pos = [0.0, -0.4927, 0.0]
+ease = "flow"
+
+[[clips.loaf.tracks.hips]]
+t = 2.45
+rot = [0.0, 0.0, -2.0]
+pos = [0.0, -0.5006, 0.0]
+ease = "flow"
+
+[[clips.loaf.tracks.hips]]
+t = 3.3667
+rot = [0.0, 0.0, -2.0]
+pos = [0.0, -0.493, 0.0]
 ease = "flow"
 
 [[clips.loaf.tracks.knee_l]]
 t = 0.0
-rot = [-0.0, 0.0, -100.2]
+rot = [-0.0, 0.0, -88.9]
 ease = "flow"
 
 [[clips.loaf.tracks.knee_r]]
 t = 0.0
-rot = [0.0, -0.0, -100.2]
+rot = [0.0, -0.0, -88.9]
 ease = "flow"
 
 [[clips.loaf.tracks.leg_l]]
 t = 0.0
-rot = [-21.2, -29.8, 127.6]
+rot = [-17.8, -23.9, 141.1]
+ease = "flow"
+
+[[clips.loaf.tracks.leg_l]]
+t = 0.5
+rot = [-18.0, -24.0, 142.3]
+ease = "flow"
+
+[[clips.loaf.tracks.leg_l]]
+t = 1.5
+rot = [-17.6, -23.7, 140.0]
+ease = "flow"
+
+[[clips.loaf.tracks.leg_l]]
+t = 2.45
+rot = [-18.0, -24.0, 142.3]
+ease = "flow"
+
+[[clips.loaf.tracks.leg_l]]
+t = 3.7
+rot = [-17.7, -23.8, 140.2]
 ease = "flow"
 
 [[clips.loaf.tracks.leg_r]]
 t = 0.0
-rot = [21.2, 29.8, 127.6]
+rot = [17.8, 23.9, 141.1]
+ease = "flow"
+
+[[clips.loaf.tracks.leg_r]]
+t = 0.5
+rot = [18.0, 24.0, 142.3]
+ease = "flow"
+
+[[clips.loaf.tracks.leg_r]]
+t = 1.5
+rot = [17.6, 23.7, 140.0]
+ease = "flow"
+
+[[clips.loaf.tracks.leg_r]]
+t = 2.45
+rot = [18.0, 24.0, 142.3]
+ease = "flow"
+
+[[clips.loaf.tracks.leg_r]]
+t = 3.7
+rot = [17.7, 23.8, 140.2]
 ease = "flow"
 
 [[clips.loaf.tracks.neck]]
@@ -2408,7 +2513,7 @@ ease = "flow"
 
 [[clips.loaf.tracks.spine]]
 t = 0.0
-rot = [0.0, -0.0, 3.0]
+rot = [0.0, -0.0, 2.0]
 ease = "flow"
 
 [[clips.loaf.tracks.tail]]
