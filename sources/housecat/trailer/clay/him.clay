@@ -25,7 +25,8 @@ part chest on spine at=0,0.148,0 melt=0.05
   tube 0,0.2,0 0,0.265,0 r=0.085,0.07 blend=0.03 color=sweater
   ring r=0.066 thick=0.028,0.05 at=0.005,0.268,0 aim=0.18,1,0 color=sweater2
 part lanyard on chest
-  tube 0.172,-0.05,0 0.176,0.03,0.022 0.15,0.13,0.05 0.05,0.245,0.075 r=0.009 pair color=strap
+  tube 0.176,-0.05,0 0.18,0.03,0.02 0.166,0.13,0.045 r=0.013 pair color=strap
+  tube 0.166,0.13,0.045 0.135,0.2,0.062 0.06,0.262,0.066 r=0.013 pair color=strap
   box size=0.014,0.1,0.075 at=0.178,-0.1,0 round=0.006 color=cardw
   box size=0.016,0.034,0.052 at=0.18,-0.086,0 color=cardg
 part neck on chest at=0,0.265,0

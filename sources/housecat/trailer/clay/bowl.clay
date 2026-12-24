@@ -1,0 +1,12 @@
+model bowl "his food bowl, full"
+style anime outline=1
+color red #d9584f rough=1
+color deep #b8413c rough=1
+color kib #9a6236 rough=1
+color kib2 #7d4b28 rough=1
+part main at=0,0,0
+  lathe 0,0 0.68,0.0 0.7,0.04 0.6,0.34 0.57,0.37 0.53,0.34 0.5,0.2 0,0.2 color=red
+  ball at=0,0.2,0 size=0.96,0.22,0.96 color=kib2
+  ball size=0.13,0.09,0.12 copies=60 over=0.8,0.3,0.8 round land vary=0.3 wild=40 at=0,0.24,0 color=kib
+part bit on main at=0,0.1,0
+  ball at=0,0,0 size=0.02 color=red

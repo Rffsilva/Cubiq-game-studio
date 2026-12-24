@@ -50,7 +50,7 @@ def put(n,t,v=1,pan=0,rate=1):
 def bed(n,a,b,v,fi=.05,fo=.05,start=0):
     """a sound that goes on from a to b"""
     s=load(n); i,j=int(a*SR),min(N,int(b*SR)); k=(np.arange(j-i)+int(start*SR))%len(s); e=np.minimum(1,np.minimum(np.arange(j-i)/max(1,fi*SR),(j-i-np.arange(j-i))/max(1,fo*SR)))[:,None].astype(np.float32); vv=v if not isinstance(v,tuple) else np.linspace(v[0],v[1],j-i,dtype=np.float32)[:,None]; mix[i:j]+=s[k]*e*vv
-G=T0; D=dict((n,d) for n,d,*_ in SEQ); smash=G['h4']+2.42
+G=T0; D=dict((n,d) for n,d,*_ in SEQ); smash=G['h4']+2.98
 exec(open(os.path.join(HERE,'sounds.py')).read())
 def limit(m,drive):
     m=m*drive; pk=np.abs(m).max(1); w=int(.004*SR); q=np.pad(pk,(w,w)); f=np.lib.stride_tricks.sliding_window_view(q,2*w+1)[:,::1].max(1); red=np.minimum(1,.89/np.maximum(f,1e-6)); c=np.convolve(np.pad(red,(w//2,w//2),'edge'),np.ones(w//2*2+1)/(w//2*2+1),'valid')[:len(m)]; print('limited',round(float((red<.99).mean()),3)); return np.clip(m*c[:,None],-.95,.95)

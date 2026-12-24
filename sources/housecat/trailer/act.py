@@ -87,3 +87,21 @@ def K(rig,name,t=0,proj=None):
         if j=='hips' and 'pos' in a: q['at']=[x+(y-x)*u for x,y in zip(a['pos'],b.get('pos',a['pos']))]
     return q
 HOME=dict(sun_heading=0,sun_height=44,fog_m=100000,vignette=0,room_light=1,wind=0,fog_sun=0,sun_strength=1.1,ambient=2.2,exposure=1.55,bloom=.35,saturation=1,contrast=.95,warmth=.12)
+def _L(rig,name): K(rig,name); return _R[WORK+'/tr',rig][name]['length']
+def sig(s,t):
+    """what a picture of this moment shows, so that a moment that shows nothing new is not drawn again"""
+    o=[s.mode(t),[round(x,3) for x in (*s.cam(t)[0],*s.cam(t)[1])]]
+    for c in s.cast:
+        if not c[7]-1e-3<=t<c[8]: continue
+        o.append([round(float(x),3) for x in s.paths[c[10]-1](t)] if c[10] else 0)
+        for r,n,q in s.clips:
+            if n==c[6]: k=min(int(round(t*FPS)),len(next(iter(q['tracks'].values())))-1); o.append([[round(x,1) for x in tr[min(k,len(tr)-1)]['rot']] for tr in q['tracks'].values()])
+        if c[9]==99: o.append(round(t,3))
+    return repr(o)
+def frames(s,hold):
+    """which pictures to draw: one every `hold` thirtieths, without repeats, nor a moment drawn before (loops)"""
+    N=int(round(s.T*30)); out=[]; last=None
+    for i in range(0,N,hold):
+        g=sig(s,i/30)
+        if g!=last: out.append((i,i/30)); last=g
+    return out
