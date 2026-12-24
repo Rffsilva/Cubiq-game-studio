@@ -7,7 +7,8 @@ from mcp import Mcp
 LOUD = dict(meow=-14, purr=-14, hiss=-14, step_wood=-21, step_stone=-21, step_shoe=-17, jump=-20, land=-16, swipe=-17, whoosh=-14,
             eat=-15, catch=-16, fly_buzz=-19, wasp_buzz=-16, squeak=-20, birds=-20, crickets=-23, pour=-16, smash=-13,
             door_creak=-18, knock=-15, ui_click=-19, crate_hum=-18, him_talk=-16, focus_in=-13, focus_out=-16,
-            focus_loop=-13, done_chime=-18, odd_chord=-16, music_day=-14, music_night=-14)
+            focus_loop=-13, done_chime=-18, odd_chord=-16, music_day=-14, music_night=-14,
+            roar=-9, wasp_roar=-10, claw=-13, blow=-8, blast=-9, charge=-13, music_fight=-11)
 PEAK = 0.88
 
 
