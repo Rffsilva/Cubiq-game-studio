@@ -90,6 +90,7 @@ end
 function M.skip(hour)
     cur = slot_at(hour)
     M.doing, route, busy = cur[2], nil, nil
+    M.rise, M.turning, M.errand, M.back = nil, nil, nil, nil                  -- he may have been on his way
     game.detach(id)
     local s, n = cur.seat, P.nodes[cur[3]]
     if s then pos, yaw = U.v(s[1], s.y or 0, s[2]), s.yaw else pos, yaw = U.v(n[1], 0, n[2]), cur.yaw end
