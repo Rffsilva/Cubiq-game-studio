@@ -159,7 +159,7 @@ function M.tick(dt, hour, day)
             yaw = U.turn(yaw, U.yaw(dx, dz), 300 * dt)
             pos = U.v(pos.x + dx / d * SPEED * dt, 0, pos.z + dz / d * SPEED * dt)
             M.steps = (M.steps or 0) + dt
-            if M.steps > 0.5 then M.steps = 0 game.sound("step_wood", pos, 0.8) end
+            if M.steps > 0.5 then M.steps = 0 game.sound("step_shoe", pos, 0.8) end
         end
         put()
     elseif M.turning then
