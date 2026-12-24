@@ -22,8 +22,8 @@ bosses; and break five dead cities down to the ground. Alone or together.
 
 | Download | |
 |---|---|
-| **Mac** | [Loamhold 0.13.0 for Mac](https://github.com/Rffsilva/Cubiq-game-studio/releases/download/loamhold-v0.13.0/Loamhold-0.13.0-mac.zip): open the zip, then open Loamhold |
-| **Windows** | [Loamhold 0.13.0 for Windows](https://github.com/Rffsilva/Cubiq-game-studio/releases/download/loamhold-v0.13.0/Loamhold-0.13.0-windows.zip): unpack the zip, then run Loamhold |
+| **Mac** | [Loamhold 0.14.0 for Mac](https://github.com/Rffsilva/Cubiq-game-studio/releases/download/loamhold-v0.14.0/Loamhold-0.14.0-mac.zip): open the zip, then open Loamhold |
+| **Windows** | [Loamhold 0.14.0 for Windows](https://github.com/Rffsilva/Cubiq-game-studio/releases/download/loamhold-v0.14.0/Loamhold-0.14.0-windows.zip): unpack the zip, then run Loamhold |
 
 [How to play](games/loamhold/README.md)
 
@@ -39,8 +39,8 @@ tower and light it again.
 
 | Download | |
 |---|---|
-| **Mac** | [Emberwick 0.2.0 for Mac](https://github.com/Rffsilva/Cubiq-game-studio/releases/download/emberwick-v0.2.0/Emberwick-0.2.0-mac.zip): open the zip, then open Emberwick |
-| **Windows** | [Emberwick 0.2.0 for Windows](https://github.com/Rffsilva/Cubiq-game-studio/releases/download/emberwick-v0.2.0/Emberwick-0.2.0-windows.zip): unpack the zip, then run Emberwick |
+| **Mac** | [Emberwick 0.3.0 for Mac](https://github.com/Rffsilva/Cubiq-game-studio/releases/download/emberwick-v0.3.0/Emberwick-0.3.0-mac.zip): open the zip, then open Emberwick |
+| **Windows** | [Emberwick 0.3.0 for Windows](https://github.com/Rffsilva/Cubiq-game-studio/releases/download/emberwick-v0.3.0/Emberwick-0.3.0-windows.zip): unpack the zip, then run Emberwick |
 
 [How to play](games/emberwick/README.md)
 
@@ -53,8 +53,8 @@ to the instant, and the Moon Oni at the end of the night.
 
 | Download | |
 |---|---|
-| **Mac** | [Moonlit Blade 0.2.0 for Mac](https://github.com/Rffsilva/Cubiq-game-studio/releases/download/moonlit-blade-v0.2.0/Moonlit.Blade-0.2.0-mac.zip): open the zip, then open Moonlit Blade |
-| **Windows** | [Moonlit Blade 0.2.0 for Windows](https://github.com/Rffsilva/Cubiq-game-studio/releases/download/moonlit-blade-v0.2.0/Moonlit.Blade-0.2.0-windows.zip): unpack the zip, then run Moonlit Blade |
+| **Mac** | [Moonlit Blade 0.3.0 for Mac](https://github.com/Rffsilva/Cubiq-game-studio/releases/download/moonlit-blade-v0.3.0/Moonlit.Blade-0.3.0-mac.zip): open the zip, then open Moonlit Blade |
+| **Windows** | [Moonlit Blade 0.3.0 for Windows](https://github.com/Rffsilva/Cubiq-game-studio/releases/download/moonlit-blade-v0.3.0/Moonlit.Blade-0.3.0-windows.zip): unpack the zip, then run Moonlit Blade |
 
 [How to play](games/moonlit-blade/README.md)
 
