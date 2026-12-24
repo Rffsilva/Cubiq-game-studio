@@ -3,13 +3,13 @@ loop
 length 2.0
 gain 2
 voice h: osc sine; pitch from=10 time=0.06; amp 0.004 0.2 0 0.1; filter lp cut=300; level 4
-voice w: noise 1 color=brown lp=260; amp 0.4 0.3 0.6 0.4; level -12
+voice w: noise 1 color=brown lp=260; amp 0.4 0.3 0.6 0.4; level -20
 at 0 h D2 0.2
 at 0.28 h C2 0.2 0.7
 at 1.0 h D2 0.2 0.9
 at 1.28 h C2 0.2 0.6
 at 0 w x 1.6
-voice k: noise 1 color=pink hp=700 lp=3500; amp 0.003 0.05 0 0.03; level 2
+voice k: noise 1 color=pink hp=600 lp=2600; amp 0.003 0.07 0 0.04; level 12
 at 0 k x 0.05
 at 0.28 k x 0.05 0.7
 at 1.0 k x 0.05 0.9

@@ -2,11 +2,11 @@ meant lullaby at night
 tempo 97
 key D minor
 loop
-gain -2
-reverb 0.22
-voice pd = pad
-voice ha = harp
-voice be = bell
-pd vol=-9: | {Dm} | {Bb} | {F} | {C} | {Dm} | {Bb} | {Fmaj7} | {C} |
-ha vol=-3: | D3 A3 F4 A3 | Bb2 F3 D4 F3 | F3 C4 A4 C4 | C3 G3 E4 G3 | D3 A3 D4 F4 | Bb2 F3 Bb3 D4 | F3 A3 C4 E4 | C3 G3 C4 E4 |
+gain 4
+reverb 0.14
+voice ha = pluck
+voice be = flute
+ha vol=-6: | D4 A4 F5 A4 | Bb3 F4 D5 F4 | F4 C5 A5 C5 | C4 G4 E5 G4 | D4 A4 D5 F5 | Bb3 F4 Bb4 D5 | F4 A4 C5 E5 | C4 G4 C5 E5 |
 be vol=-8: | . . A5 - | - . F5 - | . . C5 F5 | E5 - - . | F5 - - A5 | F5 - . D5 | . C5 - A4 | G4 - - . |
+voice ba = bass
+ba vol=-14: | D3 - - - | Bb2 - - - | F2 - - - | C3 - - - | D3 - - - | Bb2 - - - | F2 - - - | C3 - - - |

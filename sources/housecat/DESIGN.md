@@ -36,7 +36,7 @@ Decided by the studio owner, 2026-12-24; a pillar of the whole game: go around, 
 - Two bars: **health** and **food**.
 - **Focus**: a cat's reflexes. Everything around slows down, so you react faster.
 - Focus and every special attack use food. Empty: none of them works until you find something to eat.
-- Numbers and details (P): the world goes at a quarter; focus 5 food a second, zoomies 12 a dash; bowl up to 13 a second, sausage 20,
+- Numbers and details (P): the world goes at a quarter; focus 5 food a second, zoomies 12 a dash; the dash, the wasp and the sausage are kept by the owner (2026-12-24); bowl up to 13 a second, sausage 20,
   mouse 30, wasp 12, fly 5; plain hunger 0.08 a second. No health left: you wake up in your bed with half.
 - (P) The first special attack is **zoomies**, a dash. Later ones follow the same rule, up to the blast that levels a city.
 

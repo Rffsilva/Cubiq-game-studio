@@ -3,6 +3,7 @@ length 1.6
 gain 9
 voice k: noise 1 hp=1200 lp=6500; amp 0.001 0.03 0 0.09; level 2
 voice r: osc tri fixed=1450; amp 0.001 0.06 0 0.15; level -10
+voice b: noise 1 color=pink hp=900 lp=5200; filter lp cut=4200; amp 0.12 0.3 0.7 0.35; tremolo 19 0.5; level -6
 at 0.020 k x 0.04 0.50
 at 0.020 r x 0.03 0.50
 at 0.044 k x 0.04 0.39
@@ -53,3 +54,4 @@ at 1.133 r x 0.03 0.33
 at 1.153 k x 0.04 0.46
 at 1.177 k x 0.04 0.38
 at 1.177 r x 0.03 0.42
+at 0 b x 1.4
