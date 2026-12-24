@@ -18,6 +18,10 @@ The RPG chapters are not to be built before the owner has refined them.
 | `house` | lamps, screens, the bowl, things that fall, the crate, the light over the garden |
 | `places` | where everything is; his timetable; the favourite spots |
 
+Slow motion: the engine has none, so the game keeps its own. `U.rate` is 0.25 while a cat focuses. Everything that is not the cat
+must count time with `U.now()` (never `game.time()`) and use the `dt` it is given; clips need a `_slow` copy (`cast/build.py`);
+bodies that fall are held back in `house.luau` (`H.pace`). New powers cost food: put the cost in `C.COST` and refuse with `too_hungry`.
+
 Traps:
 
 - Everything is 4 times real size: the cat is 1 m at the shoulder, he is 7.1 m. He is modelled at 1.78 m and drawn with `scale = 4`.

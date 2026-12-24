@@ -1,0 +1,8 @@
+meant rush of air len=0.3-1.4 noise=0.4-1
+length 1.2
+gain 2
+reverb 0.3
+voice a: osc pink; filter bp cut=1600 res=0.35 env=-2.5 a=0.01 d=0.7; amp 0.02 0.7 0 0.3; level 4
+voice b: osc sine; pitch from=14 time=0.45; amp 0.01 0.8 0 0.3; level 0
+at 0 a x 0.8
+at 0 b D2 0.8

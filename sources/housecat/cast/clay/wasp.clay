@@ -1,0 +1,19 @@
+model wasp "a wasp, narrow in the middle and cross"
+style painted grain=0 light=0.2 shade=0.1 edges=0
+color yellow #f0b81f rough=0.35
+color dark #241d1c rough=0.4
+color eye #7a1f16 rough=0.25
+color wing #e3d3a8 rough=0.2
+part body at=0,0.12,0
+  ball at=-0.15,-0.02,0 size=0.26,0.14,0.14 color=yellow
+  tube -0.26,-0.03,0 -0.38,-0.07,0 r=0.016 color=dark
+  ball at=0.03,0.01,0 size=0.14,0.12,0.12 color=dark
+  ball at=0.13,0,0 size=0.09,0.1,0.11 color=yellow
+  ball at=0.145,0.012,0.04 size=0.055,0.07,0.045 pair color=eye
+  tube 0.16,0.04,0.02 0.22,0.09,0.05 r=0.008 pair color=dark
+  tube 0.04-0.05*i,-0.04,0.03 0.02-0.06*i,-0.06,0.09 -0.0-0.07*i,-0.13,0.1 r=0.008 copies=3 pair color=dark
+  paint box at=-0.09,-0.02,0 size=0.035,0.3,0.3 color=dark
+  paint box at=-0.16,-0.02,0 size=0.035,0.3,0.3 color=dark
+  paint box at=-0.23,-0.02,0 size=0.035,0.3,0.3 color=dark
+part wing on body at=0.03,0.06,0.025 pair
+  plate 0.02,0 0.0,0.08 -0.1,0.2 -0.25,0.2 -0.2,0.06 -0.05,-0.01 plane=top smooth thick=0.01 color=wing

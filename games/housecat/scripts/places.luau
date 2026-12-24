@@ -50,6 +50,12 @@ P.props = {
 }
 P.toys = { { "prop_yarn", 17.6, 0.4, 31.2 }, { "prop_ball", 30, 0.4, 25.5 } }
 
+-- Where something to eat may lie in the morning (the first floor or furniture below each point)
+P.treats = {
+    { 8.6, 3, 27.4 }, { 36.4, 4, 29.4 }, { 54.4, 5, 30.5 }, { 42.2, 1, 6.4 }, { 3, 1, 10.4 }, { 53.6, 1, 12.6 }, { 3.2, 1, 15.6 }, { 24.4, 1, 9 },
+    { 16.6, 1, 36.4 }, { 30, 1, 36.6 }, { 5.5, 1, 37 }, { 14.6, 4, 24.4 },
+}
+
 -- Where he walks: points, and which are joined
 P.nodes = {
     BW = { 16.2, 8 }, BD = { 15.9, 11.5 }, H1 = { 15.9, 15.3 }, H2 = { 20.6, 15.3 }, L1 = { 21.6, 19.6 }, L2 = { 19.4, 22.2 }, L3 = { 12, 21.4 }, L4 = { 11.9, 27.5 },

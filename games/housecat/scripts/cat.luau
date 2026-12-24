@@ -9,13 +9,13 @@ local MOVE = { walk = 3.4, run = 8.6, jump = 4.5, gravity = 30, height = 1, widt
 function C.join(p)
     game.set_movement(MOVE, p)
     game.hide(p)
-    game.set_keys({ own_menu = true, controls = { settle = "R", meow = { "Q", "MouseMiddle" } }, drop = false }, p)
+    game.set_keys({ own_menu = true, controls = { settle = "R", meow = { "Q", "MouseMiddle" }, focus = "F", zoomies = "C" }, primary = "MouseLeft", drop = false }, p)
     game.set_inventory(p, false)
     local e = game.entity(p)
     -- The cat one sees is a figure of its own that goes with the player: the engine turns a player's figure
     -- with the camera, and a cat should face where it goes, and stay curled up while you look around.
     local body = game.spawn { kind = "cat", name = "you", pos = e.pos, rig = "cat", model = "cat", yaw = 180 }
-    C.cats[p] = { id = p, body = body, pos = e.pos, yaw = 180, face = 180, speed = 0, belly = 60, content = 40, till = 0, last = e.pos }
+    C.cats[p] = { id = p, body = body, pos = e.pos, yaw = 180, face = 180, speed = 0, food = 60, health = 100, till = 0, last = e.pos }
     return C.cats[p]
 end
 
@@ -27,6 +27,48 @@ local function act(c, clip, seconds, o)
     game.play(c.body, clip, o or { once = true, fade = 0.1 })
 end
 local function stay(c, on) game.set_movement(on and { walk = 0, run = 0, jump = 0 } or MOVE, c.id) c.stay = on end
+
+-- What a cat can do that a cat cannot. All of it runs on food: with an empty belly you are only a cat.
+C.COST = { focus = 5, focus_least = 4, zoomies = 12 }                       -- focus: food a second; zoomies: a go
+C.SLOW = 0.25                                                               -- how fast the world goes while you focus
+local ZOOM = { speed = 21, seconds = 0.42 }
+
+function C.focus(c, on)
+    if (c.focus or false) == on then return end
+    if on and (c.rest or c.out) then return end
+    if on and c.food < C.COST.focus_least then return C.on(c.id, "too_hungry") end
+    c.focus = on or nil
+    game.sound_to(c.id, on and "focus_in" or "focus_out", 0.9)
+    game.loop_to(c.id, "focus", on and "focus_loop" or nil, { volume = 0.9, fade = 0.3 })
+    if not on then game.set_lighting(nil, c.id) end                           -- main.luau sets the pale look, by the hour
+    C.on(c.id, "focus", on)
+end
+
+-- A dash that catches or knocks over whatever is in the way
+function C.zoomies(c)
+    if c.rest or c.stay or c.zoom or c.out or game.time() < c.till then return end
+    if c.food < C.COST.zoomies then return C.on(c.id, "too_hungry") end
+    c.food = c.food - C.COST.zoomies
+    local dir = dir_of(c.id)
+    c.zoom, c.swept, c.yaw, c.leap = { till = game.time() + ZOOM.seconds, dir = dir }, 0, U.yaw(dir.x, dir.z), nil
+    c.clip = nil
+    game.play(c.body, nil)
+    game.set_motion(c.id, { velocity = { x = dir.x * ZOOM.speed, y = 0, z = dir.z * ZOOM.speed }, seconds = ZOOM.seconds })
+    game.sound("whoosh", c.pos, 1)
+    C.on(c.id, "zoomies")
+end
+
+function C.hurt(c, much, from)
+    if c.out or c.zoom or c.rest then return end
+    c.health = math.max(0, c.health - much)
+    local dx, dz = c.pos.x - from.x, c.pos.z - from.z
+    local d = math.max(math.sqrt(dx * dx + dz * dz), 0.01)
+    if c.doing then c.doing.stop() end
+    game.launch(c.id, { x = dx / d * 5, y = 5, z = dz / d * 5 })
+    c.leap = nil
+    game.sound("hiss", c.pos, 1)
+    C.on(c.id, c.health <= 0 and "out" or "hurt")
+end
 
 -- Resting -----------------------------------------------------------------
 function C.spot(pos)
@@ -46,7 +88,8 @@ function C.in_sun(pos, hour)
 end
 
 function C.settle(c, lap)
-    if c.rest then return end
+    if c.rest or c.zoom then return end
+    C.focus(c, false)
     local m = game.motion(c.id)
     if not lap and (not m or not m.on_ground) then return end
     c.rest = { since = game.time(), lap = lap }
@@ -88,8 +131,8 @@ local function grab(c, reach)
     local kind, where = Y.caught(at, reach)
     if not kind then return false end
     game.sound("catch", where, 1.2)
-    if kind == "fly" then
-        c.belly, c.content = math.min(100, c.belly + 5), math.min(100, c.content + 4)
+    if kind ~= "mouse" then
+        c.food = math.min(100, c.food + (kind == "fly" and 5 or 12))
         game.sound("eat", c.pos, 0.7)
     else
         c.mouse = true
@@ -102,7 +145,7 @@ local function grab(c, reach)
 end
 
 function C.strike(c)
-    if c.rest or c.stay or game.time() < c.till then return end
+    if c.rest or c.stay or c.zoom or game.time() < c.till then return end
     local m, dir = game.motion(c.id), dir_of(c.id)
     if not m or c.mouse then return end
     local face = U.yaw(dir.x, dir.z)
@@ -111,14 +154,14 @@ function C.strike(c)
     local hand = { x = c.pos.x + dir.x * 0.3, y = c.pos.y + 0.4, z = c.pos.z + dir.z * 0.3 }
     local _, thing = H.near(hand, dir, 1.9)
     if e and thing and U.dist(e.pos, c.pos) > thing + 0.5 then e = nil end
-    if e and m.on_ground and U.dist(e.pos, c.pos) > (kind == "fly" and 0.9 or 1.3) then             -- a leap that lands on it
+    if e and m.on_ground and U.dist(e.pos, c.pos) > (kind == "mouse" and 1.3 or 0.9) then             -- a leap that lands on it
         local dx, dz = e.pos.x - c.pos.x, e.pos.z - c.pos.z
         local d = math.max(math.sqrt(dx * dx + dz * dz), 0.01)
-        local rise = kind == "fly" and math.max(0, e.pos.y - c.pos.y - 0.6) or math.max(0, e.pos.y - c.pos.y)
+        local rise = kind ~= "mouse" and math.max(0, e.pos.y - c.pos.y - 0.6) or math.max(0, e.pos.y - c.pos.y)
         local reach = math.max(0, d - 0.7)
         local time = U.clamp(0.3 + reach * 0.035 + rise * 0.05, 0.3, 0.75)
         -- flies are met at the top of the leap; mice are landed on
-        local vy = kind == "fly" and math.max(5, (rise + 15 * time * time) / time) or 15 * time + rise / time
+        local vy = kind ~= "mouse" and math.max(5, (rise + 15 * time * time) / time) or 15 * time + rise / time
         c.yaw = U.yaw(dx, dz)
         game.launch(c.id, { x = dx / d * reach / time, y = math.min(vy, 17), z = dz / d * reach / time })
         c.leap = game.time() + time + 0.35
@@ -159,8 +202,20 @@ function C.option(c, hour)
             act(c, "eat", 1.6, { fade = 0.15 })
             game.after(1.6, function() if C.cats[c.id] and not c.rest and not c.doing then game.play(c.body, nil) end end)
             game.sound("eat", pos, 1)
-            c.belly = math.min(100, c.belly + 30)
+            c.food = math.min(100, c.food + 30)
             C.on(c.id, "eat_mouse")
+        end
+    end
+    local treat = H.treat_near(pos)
+    if treat then
+        return "Eat the sausage", function()
+            H.treats[treat] = nil
+            game.remove(treat)
+            act(c, "eat", 1.1, { fade = 0.15 })
+            game.after(1.1, function() if C.cats[c.id] and not c.rest and not c.doing then game.play(c.body, nil) end end)
+            game.sound("eat", pos, 1)
+            c.food = math.min(100, c.food + 20)
+            C.on(c.id, "treat")
         end
     end
     if U.flat(pos, P.food) < 2.3 and pos.y < 1 then
@@ -174,13 +229,13 @@ function C.option(c, hour)
         return "Rub against him", function()
             c.yaw = U.yaw(him.x - pos.x, him.z - pos.z) + 60
             act(c, "rub", 1.5)
-            c.content = math.min(100, c.content + 5)
-            if M.pet() then c.content = math.min(100, c.content + 5) end
+            c.health = math.min(100, c.health + 5)
+            if M.pet() then c.health = math.min(100, c.health + 5) end
             C.on(c.id, "rub")
         end
     end
     if U.flat(pos, P.post) < 1.9 and pos.y < 1 then
-        return "Scratch", function() C.hold_on(c, "scratch", P.post, 0.95, function(dt) c.content = math.min(100, c.content + 4 * dt) end, "scratch") end
+        return "Scratch", function() C.hold_on(c, "scratch", P.post, 0.95, function(dt) c.health = math.min(100, c.health + 4 * dt) end, "scratch") end
     end
     if U.flat(pos, P.lanyard) < 2.6 then return "Sniff the badge", function() C.on(c.id, "badge") end end
     if U.flat(pos, P.crate) < 3 and pos.y < 2 then return "Sniff the crate", function() C.on(c.id, "crate") end end
@@ -213,10 +268,10 @@ function C.at_bowl(c, at, food)
         if bite <= 0 then bite = 0.85 game.sound("eat", at, food and 0.9 or 0.35) end
         if food then
             H.eat(dt * 0.22)
-            c.belly = math.min(100, c.belly + 13 * dt)
-            if H.food <= 0 or c.belly >= 100 then c.doing.stop() C.on(c.id, "ate") end
+            c.food = math.min(100, c.food + 13 * dt)
+            if H.food <= 0 or c.food >= 100 then c.doing.stop() C.on(c.id, "ate") end
         else
-            c.content = math.min(100, c.content + 1.5 * dt)
+            c.health = math.min(100, c.health + 1.5 * dt)
             if game.time() - c.doing.since > 4 then c.doing.stop() C.on(c.id, "drank") end
         end
     end, food and "eat" or "drink")
@@ -273,6 +328,16 @@ function C.tick(p, c, dt, hour)
     c.face = U.turn(c.face, c.yaw, (c.leap and 1400 or 620) * dt)
     game.move(c.body, e.pos, c.face)
     watch(c)
+    if c.focus then
+        c.food = math.max(0, c.food - C.COST.focus * dt)
+        if c.food <= 0 then C.focus(c, false) C.on(c.id, "too_hungry") end
+    end
+    if c.zoom then
+        c.yaw = U.yaw(c.zoom.dir.x, c.zoom.dir.z)
+        if not c.mouse then grab(c, 2) end
+        if now > c.swept then c.swept = now + 0.08 if H.push({ x = c.pos.x, y = c.pos.y + 0.4, z = c.pos.z }, c.zoom.dir, 2) then C.on(c.id, "push") end end
+        if now > c.zoom.till then c.zoom = nil end
+    end
     if c.leap then if grab(c, 1.55) or now > c.leap then c.leap = nil end end
     if c.doing then
         if moving and now - c.doing.since > 0.4 then c.doing.stop() else c.doing.each(dt) end
@@ -283,7 +348,7 @@ function C.tick(p, c, dt, hour)
         if r.lap then local at = M.lap_at() if at then if U.dist(at, e.pos) > 0.05 then game.move(p, at) end else return C.rise(c) end end
         if moving and now - r.since > 0.6 then return C.rise(c) end
         if not r.curled and now - r.since > 5 then r.curled = true game.play(c.body, "curl", { fade = 1 }) end
-        c.content = math.min(100, c.content + dt * ((r.lap or c.sun) and 3 or r.key and 2 or 1))
+        c.health = math.min(100, c.health + dt * ((r.lap or c.sun) and 3 or r.key and 2 or 1))
         return
     end
     -- Creeping: hold the right mouse button
@@ -306,8 +371,7 @@ end
 -- Four times a second: the slow things
 function C.slow(p, c, dt, hour, napping)
     c.sun = C.in_sun(c.pos, hour)
-    c.belly = math.max(0, c.belly - dt * (napping and 0.12 or 0.16))
-    if not c.rest then c.content = math.max(0, c.content - dt * (c.belly < 15 and 0.3 or 0.08)) end
+    if not c.focus then c.food = math.max(0, c.food - dt * (napping and 0.06 or 0.08)) end
 end
 
 return C

@@ -1,0 +1,7 @@
+meant a hurt cat hissing len=0.3-0.9 noise=0.5-1
+length 0.7
+gain 3
+voice h: noise 1 color=white hp=1800 lp=9000; amp 0.03 0.3 0.25 0.25; level 2
+voice y: osc saw unison=2 detune=14; filter bp cut=1500 res=0.35 env=0.8 a=0.05 d=0.25; pitch from=5 time=0.2; amp 0.02 0.22 0 0.1; level -5
+at 0 y A4 0.25
+at 0.03 h x 0.4

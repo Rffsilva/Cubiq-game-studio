@@ -1,0 +1,30 @@
+format = 1
+model = "32f5aeeb1e7ee9345ac5da6315e1a4eb"
+size = [
+    5,
+    1,
+    4,
+]
+solid = 16
+description = "part of the model wasp"
+source = "part of assets/clay/wasp.clay"
+created = "2026-12-24T09:31:07Z"
+materials = [
+    [
+    802,
+    12,
+],
+    [
+    791,
+    4,
+],
+]
+
+[fine]
+model = "58106c51293ce24185fa45becb59622c"
+size = [
+    36,
+    2,
+    30,
+]
+detail = 8

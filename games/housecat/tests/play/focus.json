@@ -1,0 +1,229 @@
+{
+ "description": "Focus until the food bar is empty (it ends by itself), then eat from the bowl: zoomies work again",
+ "world": "house",
+ "bots": [
+  "tom"
+ ],
+ "steps": [
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 1,
+   "inputs": [
+    {
+     "bot": "tom",
+     "controls": {
+      "focus": true
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 1,
+   "inputs": [
+    {
+     "bot": "tom",
+     "controls": {
+      "focus": false
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 260,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 1,
+   "inputs": [
+    {
+     "bot": "tom",
+     "controls": {
+      "zoomies": true
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 1,
+   "inputs": [
+    {
+     "bot": "tom",
+     "controls": {
+      "zoomies": false
+     }
+    }
+   ]
+  },
+  {
+   "ticks": 20,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 450,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 200,
+   "inputs": [
+    {
+     "bot": "tom",
+     "toward": [
+      24.8,
+      0,
+      28
+     ],
+     "run": true
+    }
+   ],
+   "until": {
+    "bot": "tom",
+    "arrived": true
+   }
+  },
+  {
+   "ticks": 200,
+   "inputs": [
+    {
+     "bot": "tom",
+     "toward": [
+      44,
+      0,
+      24
+     ],
+     "run": true
+    }
+   ],
+   "until": {
+    "bot": "tom",
+    "arrived": true
+   }
+  },
+  {
+   "ticks": 240,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 200,
+   "inputs": [
+    {
+     "bot": "tom",
+     "toward": [
+      48.6,
+      0,
+      21
+     ],
+     "run": true
+    }
+   ],
+   "until": {
+    "bot": "tom",
+    "arrived": true
+   }
+  },
+  {
+   "ticks": 2,
+   "inputs": [
+    {
+     "bot": "tom",
+     "act": "interact"
+    }
+   ]
+  },
+  {
+   "ticks": 200,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 200,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 1,
+   "inputs": [
+    {
+     "bot": "tom",
+     "controls": {
+      "zoomies": true
+     },
+     "yaw": 90
+    }
+   ]
+  },
+  {
+   "ticks": 1,
+   "inputs": [
+    {
+     "bot": "tom",
+     "controls": {
+      "zoomies": false
+     },
+     "yaw": 90
+    }
+   ]
+  },
+  {
+   "ticks": 30,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  }
+ ],
+ "expect": [
+  {
+   "expect": "no_errors"
+  },
+  {
+   "expect": "heard",
+   "sound": "focus_in",
+   "bot": "tom"
+  },
+  {
+   "expect": "heard",
+   "sound": "focus_out",
+   "bot": "tom"
+  },
+  {
+   "expect": "heard",
+   "sound": "eat",
+   "bot": "tom"
+  },
+  {
+   "expect": "heard",
+   "sound": "whoosh",
+   "bot": "tom"
+  }
+ ]
+}

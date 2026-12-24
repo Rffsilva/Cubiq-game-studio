@@ -76,8 +76,9 @@ local function begin()
     M.still, M.lap, M.standing = true, cur.lap, not cur.seat
     clip(cur[4])
     if cur.mug then game.attach(id, "hand_r", "prop_mug", { scale = 0.25, offset = { 0.03, -0.09, 0 } }) end
+    if cur[2] == "table" then H.treat({ x = 40.6 + game.random(), y = 0.5, z = 33 }) end                     -- he eats like that
     if LINES[cur[2]] and cur[2] ~= "call" then M.say(cur[2]) end
-    if cur[2] == "breakfast" or cur[2] == "dinner_bowl" then game.after(1.2, H.fill_bowl) busy = game.time() + 3 end
+    if cur[2] == "breakfast" or cur[2] == "dinner_bowl" then game.after(1.2, H.fill_bowl) busy = U.now() + 3 end
     if cur[2] == "door" then game.sound("door_creak", U.v(50.8, 4, 1), 0.8) end
     if cur[2] == "call" then
         local talk = LINES.call[(M.day - 1) % #LINES.call + 1]
@@ -118,7 +119,7 @@ end
 function M.tick(dt, hour, day)
     M.day = day
     local s = slot_at(hour)
-    if busy and game.time() < busy then return end
+    if busy and U.now() < busy then return end
     if busy then busy = nil if cur.once and M.clip == "bowl" then clip("idle") elseif M.clip == "pet" or M.clip == "sigh" then clip(cur[4]) end end
     if M.errand and not route then                                        -- called to an empty bowl
         M.errand = nil
@@ -153,7 +154,7 @@ function M.tick(dt, hour, day)
                 else M.turning = cur.yaw end
             end
         else
-            clip("walk")
+            clip(U.rate < 1 and "walk_slow" or "walk")
             yaw = U.turn(yaw, U.yaw(dx, dz), 300 * dt)
             pos = U.v(pos.x + dx / d * SPEED * dt, 0, pos.z + dz / d * SPEED * dt)
             M.steps = (M.steps or 0) + dt
@@ -181,18 +182,18 @@ end
 function M.pet()
     if not M.free() then return false end
     clip("pet")
-    busy = game.time() + 3.1
+    busy = U.now() + 3.1
     M.say("pet")
     return true
 end
 function M.gift()
-    if M.free() then clip("sigh") busy = game.time() + 2.4 end
+    if M.free() then clip("sigh") busy = U.now() + 2.4 end
     M.say("gift")
 end
 function M.crash(at)
     if M.asleep() then return end
     if U.flat(at, pos) < 30 then
-        if M.free() then clip("sigh") busy = game.time() + 2.4 end
+        if M.free() then clip("sigh") busy = U.now() + 2.4 end
         game.after(0.7, function() M.say("crash") end)
     end
 end

@@ -1,7 +1,7 @@
 -- world: none
 -- The house itself: lamps, screens, bowls, things on edges, toys, the crate and the light over the garden.
 local P, U, LAMPS = require("places"), require("util"), require("lamps")
-local H = { props = {}, toys = {}, lit = {}, on_broken = nil, food = 0 }
+local H = { props = {}, toys = {}, lit = {}, treats = {}, on_broken = nil, food = 0 }
 
 local function box(b, m) game.box({ x = b[1][1], y = b[1][2], z = b[1][3] }, { x = b[2][1], y = b[2][2], z = b[2][3] }, m) end
 
@@ -39,6 +39,27 @@ end
 function H.eat(n)
     H.food = math.max(0, H.food - n)
     if H.food <= 0.01 and H.kibble then game.remove(H.kibble) H.kibble, H.food = nil, 0 end
+end
+
+-- Something to eat, dropped or forgotten: a few new ones every morning
+function H.treat(at)
+    local hit = game.raycast(at, { x = 0, y = -1, z = 0 }, 8)
+    if hit then H.treats[game.spawn { kind = "treat", name = "a piece of sausage", pos = hit.point, yaw = game.random(360), model = "prop_treat" }] = true end
+end
+function H.new_treats()
+    for id in H.treats do game.remove(id) end
+    H.treats = {}
+    local left = table.clone(P.treats)
+    for _ = 1, 4 do
+        local q = table.remove(left, game.random(#left))
+        H.treat({ x = q[1], y = q[2], z = q[3] })
+    end
+end
+function H.treat_near(pos)
+    for id in H.treats do
+        local e = game.entity(id)
+        if e and U.dist(e.pos, pos) < 1.7 then return id end
+    end
 end
 
 local LOOSE = { prop_book = "never", prop_remote = "never" }
@@ -105,6 +126,44 @@ function H.nudge(pos, vel)
             game.impulse(id, { x = vel.x * 0.35 * m, y = 0.3 * m, z = vel.z * 0.35 * m })
         end
     end
+end
+
+-- What falls or flies falls slowly while a cat focuses. The engine moves these bodies, so they are held back by hand:
+-- when it starts they lose speed, every tick most of the pull of the ground is taken off, and at the end they get the speed back.
+local G, held = 14, {}
+local function land(id, pos, fell)                                          -- a slow fall still breaks a glass
+    local b = game.prop(id, "breaks")
+    if b and b.drop and fell > b.drop then game.strike({ pos = pos, radius = 0.4, power = 4, push = 2, world = false }) end
+end
+function H.pace(dt)
+    if U.rate >= 1 and not next(held) then return end
+    local k, seen = U.rate, {}
+    for _, list in { H.props, H.toys, game.entities("debris") } do for _, id in list do
+        local e = game.entity(id)
+        local h = held[id]
+        if e and #list < 60 then
+            seen[id] = true
+            if not h then held[id] = { pos = e.pos }
+            else
+                local v = U.v((e.pos.x - h.pos.x) / dt, (e.pos.y - h.pos.y) / dt, (e.pos.z - h.pos.z) / dt)
+                if U.dist(v, U.v(0, 0, 0)) > 0.15 or h.slow then
+                    local f, up = 0, 0
+                    if k < 1 then
+                        if not h.slow and v.y ~= 0 then f, h.slow, h.wait, h.low = k - 1, true, game.tick() + 3, 0 end
+                        if h.slow and v.y < 0.05 then up = G * (1 - k * k) * dt end
+                        if h.slow and math.abs(v.y) < 0.02 and f == 0 then h.slow, up = nil, 0 end          -- it lies still
+                    elseif h.slow then f = 1 / 0.25 - 1 end
+                    local m = (f ~= 0 or up ~= 0) and game.impulse(id, U.v(0, 0, 0))
+                    if m then game.impulse(id, U.v(v.x * f * m, (v.y * f + up) * m, v.z * f * m)) end
+                end
+                if h.slow and k < 1 and game.tick() > h.wait then                   -- `low`: how fast it fell at most
+                    if h.low < -0.6 and v.y > h.low * 0.4 then land(id, e.pos, -h.low / k) h.low = 0 else h.low = math.min(h.low, v.y) end
+                end
+                h.pos = e.pos
+            end
+        end
+    end end
+    for id in held do if k >= 1 or not seen[id] then held[id] = nil end end
 end
 
 game.on("broken", function(b) if H.on_broken then H.on_broken(b) end end)

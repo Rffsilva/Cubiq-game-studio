@@ -4,7 +4,7 @@ A game made with [Cubiq](https://github.com/Rffsilva/Cubiq-Engine), the voxel en
 
 You are a house cat. You live with your human, who works for somebody odd. Catch flies, creep up on mice,
 eat, push his mug off the table, and sleep where the sun is. This is the first chapter: ordinary days in the house.
-There is nothing here that can hurt you. The days go on for as long as you like, and the game saves by itself.
+A wasp is the worst that can happen to you here. The days go on for as long as you like, and the game saves by itself.
 
 | Key | What it does |
 |---|---|
@@ -12,10 +12,16 @@ There is nothing here that can hurt you. The days go on for as long as you like,
 | Shift, Space | run, jump (a cat gets on nearly everything) |
 | Right mouse, held | creep: a mouse hears a cat that runs |
 | Left mouse | pounce on a fly or a mouse, or push what stands in reach |
+| F | focus: everything but you slows down to a quarter. Uses food; F again ends it |
+| C | zoomies: a dash that catches or knocks over all in its way. Uses food |
 | E | what the game offers at that spot: eat, drink, scratch, rub against him, climb on his lap, sleep |
 | R | settle down anywhere; walk to get up |
 | Q | meow. He knows what it means, most of all by an empty bowl |
 | Esc | the menu: keys, what you have done so far, music, save and quit |
+
+Two bars, health and food. What a cat can do that a cat cannot (F, C) runs on food: with an empty bar it stops until you
+eat. Food is in the bowl, in flies, wasps and mice, and in the pieces of sausage lying about, new ones each morning. Rest heals.
+With no health left you wake up in your own bed.
 
 Good to know:
 

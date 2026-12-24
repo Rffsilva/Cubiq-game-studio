@@ -1,0 +1,89 @@
+description = "a wasp, narrow in the middle and cross"
+
+[[parts]]
+name = "body"
+model = "wasp--body"
+pivot = [0.0, 0.13562500476837158, 0.0]
+offset = [-0.0859375, -0.018437497317790985, 0.0]
+
+[[parts]]
+name = "wing_r"
+model = "wasp--wing_r"
+parent = "body"
+pivot = [0.029999999329447746, 0.059999994933605194, 0.02500000037252903]
+offset = [-0.11593749932944775, -0.0003124922513961792, 0.09999999962747097]
+
+[[parts]]
+name = "wing_l"
+model = "wasp--wing_l"
+parent = "body"
+pivot = [0.029999999329447746, 0.059999994933605194, -0.02500000037252903]
+offset = [-0.11593749932944775, -0.0003124922513961792, -0.09999999962747097]
+
+[clips.fly]
+length = 0.12
+looping = true
+
+[[clips.fly.tracks.wing_l]]
+t = 0.0
+rot = [40.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.fly.tracks.wing_l]]
+t = 0.06
+rot = [-28.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.fly.tracks.wing_l]]
+t = 0.12
+rot = [40.0, 0.0, 0.0]
+ease = "smooth"
+
+[[clips.fly.tracks.wing_r]]
+t = 0.0
+rot = [-40.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.fly.tracks.wing_r]]
+t = 0.06
+rot = [28.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.fly.tracks.wing_r]]
+t = 0.12
+rot = [-40.0, 0.0, 0.0]
+ease = "smooth"
+
+[clips.fly_slow]
+length = 0.48
+looping = true
+
+[[clips.fly_slow.tracks.wing_l]]
+t = 0.0
+rot = [40.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.fly_slow.tracks.wing_l]]
+t = 0.24
+rot = [-28.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.fly_slow.tracks.wing_l]]
+t = 0.48
+rot = [40.0, 0.0, 0.0]
+ease = "smooth"
+
+[[clips.fly_slow.tracks.wing_r]]
+t = 0.0
+rot = [-40.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.fly_slow.tracks.wing_r]]
+t = 0.24
+rot = [28.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.fly_slow.tracks.wing_r]]
+t = 0.48
+rot = [-40.0, 0.0, 0.0]
+ease = "smooth"

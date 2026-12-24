@@ -25,6 +25,9 @@ end
 local function keep(p, key, v) game.set_data(p, key, v) end
 local function count(p, key, n) local v = (game.data(p, key) or 0) + (n or 1) keep(p, key, v) return v end
 
+-- The hour goes by faster in a nap and slower while a cat focuses
+local function set_clock(hour) game.set_time_of_day(hour, DAY_MINUTES / (napping and 3 or 1) / U.rate) end
+
 local function spots(p)
     local n = 0
     for _, s in P.spots do if game.data(p, "spot_" .. s[1]) then n = n + 1 end end
@@ -75,7 +78,7 @@ local function did(p, key)
             show_list(p)
             if t.n == THINGS[key][2] then
                 game.sound_to(p, "done_chime", 0.8)
-                c.content = math.min(100, c.content + 10)
+                c.health = math.min(100, c.health + 10)
                 local all = true
                 for _, o in c.list do if o.n < THINGS[o.key][2] then all = false end end
                 if all then count(p, "good_days") game.after(3, function() if C.cats[p] then note(p, "All three. A good day to be a cat.", 6) end end) end
@@ -84,16 +87,55 @@ local function did(p, key)
     end
 end
 
+local function flash(p)
+    game.ui_set(p, "dark", "#C0281E66")
+    game.after(0.18, function() if not sleeping then game.ui_set(p, "dark", nil) end end)
+end
+
+-- No health left: nobody dies here. You crawl off to your bed and wake up there a little later, half well
+function C.knocked_out(p, c)
+    c.out = true
+    C.focus(c, false)
+    if c.mouse then C.drop(c) end
+    game.after(0.4, function() if C.cats[p] then game.ui_set(p, "dark", "#05060CFF") game.ui_set(p, "asleep", "You crawl off to your bed") end end)
+    game.after(3.2, function()
+        if not C.cats[p] or sleeping then c.out = nil return end
+        game.move(p, P.start, 0)
+        c.health, c.out = 50, nil
+        game.ui_set(p, "dark", nil)
+        game.ui_set(p, "asleep", nil)
+        note(p, "Better. Resting heals, and it heals faster in a good spot.", 5)
+    end)
+end
+Y.on_sting = function(p, from) if C.cats[p] and not sleeping then C.hurt(C.cats[p], 22, from) end end
+
 C.on = function(p, what, x)
     local c = C.cats[p]
     local hour = game.time_of_day() or 8
     if what == "fly" then
         count(p, "flies") did(p, "fly")
         game.float_text(p, "+ crunchy", { color = "#CFE8A0", size = 28, player = p })
+    elseif what == "wasp" then
+        count(p, "wasps")
+        game.float_text(p, "+ spicy", { color = "#FFD060", size = 28, player = p })
+        if not game.data(p, "met_wasp") then keep(p, "met_wasp", true) note(p, "Got it, sting and all.", 4) end
+    elseif what == "focus" then
+        if x and not game.data(p, "focused") then keep(p, "focused", true) note(p, "Everything slows down but you. It uses up food. F again ends it.", 6) end
+    elseif what == "too_hungry" then
+        c.empty_till = game.time() + 1.6
+        note(p, "Too hungry for that. Find something to eat.", 4)
+    elseif what == "treat" then
+        game.float_text(p, "+ sausage", { color = "#F2A93B", size = 28, player = p })
+    elseif what == "hurt" then
+        flash(p)
+        if not game.data(p, "stung") then keep(p, "stung", true) note(p, "A wasp. F slows it down: step aside, or strike. Rest anywhere to heal.", 7) end
+    elseif what == "out" then
+        flash(p)
+        C.knocked_out(p, c)
     elseif what == "mouse" then
         count(p, "mice") did(p, "mouse")
         note(p, "Got it. E eats it. Or carry it to him: he should have it.", 6)
-    elseif what == "gift" then count(p, "gifts") did(p, "gift") c.content = math.min(100, c.content + 20)
+    elseif what == "gift" then count(p, "gifts") did(p, "gift") c.health = math.min(100, c.health + 20)
     elseif what == "ate" or what == "drank" or what == "rub" then did(p, what)
     elseif what == "settle" then
         if c.sun then did(p, "sun") end
@@ -126,6 +168,7 @@ M.on_say = function(text) end
 
 local function morning(hour)
     H.set_table()
+    H.new_treats()
     Y.clear()
     H.food = 0
     if H.kibble then game.remove(H.kibble) H.kibble = nil end
@@ -138,6 +181,7 @@ end
 function C.sleep()
     if sleeping then return end
     sleeping = true
+    for _, c in C.cats do C.focus(c, false) end
     game.ui_set(nil, "dark", "#05060CFF")
     game.ui_set(nil, "asleep", "Day " .. day + 1)
     game.sound("purr", nil, 0.5)
@@ -145,7 +189,7 @@ function C.sleep()
         day = day + 1
         for p, c in C.cats do
             keep(p, "day", day)
-            c.belly, c.content = math.max(15, c.belly - 25), math.min(100, c.content + 15)
+            c.food, c.health = math.max(15, c.food - 25), 100
             new_list(p)
         end
         morning(6.6)
@@ -165,6 +209,7 @@ local HELP = {
     { 1.5, "You are a cat. This is your house. The mouse looks around, W A S D walks.", 7 },
     { 9.5, "He is up, and there is the sound of a bowl in the kitchen, past the hall.", 7 },
     { 18, "Hold the right mouse button to creep, and click to pounce.", 7 },
+    { 27, "F: focus, and the world slows down. C: zoomies. Both use up food.", 7 },
 }
 
 game.on("join", function(p, name)
@@ -178,7 +223,7 @@ game.on("join", function(p, name)
     end
     local c = C.join(p)
     game.move(p, P.start, 0)
-    c.belly, c.content = game.data(p, "belly") or 35, game.data(p, "content") or 40
+    c.food, c.health = game.data(p, "food") or 35, game.data(p, "health") or 100
     game.ui(p, "hud")
     game.ui_set(p, "hud_on", true)
     local saved = game.data(p, "list_day") == day and game.data(p, "list")
@@ -190,7 +235,7 @@ game.on("join", function(p, name)
     keep(p, "list_day", day)
     if day == 1 and not game.data(p, "helped") then
         for _, h in HELP do game.after(h[1], function() if C.cats[p] then note(p, h[2], h[3]) end end) end
-        game.after(20, function() if C.cats[p] then keep(p, "helped", true) end end)
+        game.after(29, function() if C.cats[p] then keep(p, "helped", true) end end)
     end
     game.loop_to(p, "music", "music_day", { volume = 0.32, fade = 4 })
 end)
@@ -203,7 +248,7 @@ local function menu(p, open)
     if open then
         local g = function(k) return game.data(p, k) or 0 end
         game.ui_set(p, "m_days", "Day " .. day .. "   Good days: " .. g("good_days"))
-        game.ui_set(p, "m_hunt", "Flies: " .. g("flies") .. "   Mice: " .. g("mice"))
+        game.ui_set(p, "m_hunt", "Flies: " .. g("flies") .. "   Mice: " .. g("mice") .. "   Wasps: " .. g("wasps"))
         game.ui_set(p, "m_gift", "Presents for him: " .. g("gifts"))
         game.ui_set(p, "m_broke", "Fell all by itself: " .. g("broken"))
         game.ui_set(p, "m_spots", "Favourite spots: " .. spots(p) .. " of " .. (#P.spots + 2))
@@ -227,7 +272,7 @@ game.on("ui_click", function(p, id)
         game.ui_set(p, "m_music", c.quiet_music and "Music: off" or "Music: on")
         music = nil
     elseif id == "quit" then
-        keep(p, "belly", c.belly) keep(p, "content", c.content)
+        keep(p, "food", c.food) keep(p, "health", c.health)
         game.pause(false)
         game.quit(p)
     end
@@ -237,14 +282,16 @@ game.on("action", function(p, which)
     local c = C.cats[p]
     if not c or sleeping then return end
     if which == "menu" then return menu(p, not c.menu) end
-    if c.menu then return end
+    if c.menu or c.out then return end
     if which == "primary" then if c.rest then C.rise(c) else C.strike(c) end
     elseif which == "interact" then C.act(c, game.time_of_day() or 8) end
 end)
 game.on("control", function(p, name, down)
     local c = C.cats[p]
-    if not c or not down or sleeping or c.menu then return end
+    if not c or not down or sleeping or c.menu or c.out then return end
     if name == "meow" then C.meow(c)
+    elseif name == "focus" then C.focus(c, not c.focus)
+    elseif name == "zoomies" then C.zoomies(c)
     elseif name == "settle" then if c.rest then C.rise(c) elseif not c.doing then C.settle(c) end end
 end)
 
@@ -260,29 +307,35 @@ game.on("tick", function(dt)
         game.after(0.1, H.set_table)
     end
     clock = hour
-    for p, c in C.cats do C.tick(p, c, dt, hour) end
-    Y.tick(dt, hour)
-    M.tick(dt, hour, day)
+    local rate = 1
+    for p, c in C.cats do C.tick(p, c, dt, hour) if c.focus then rate = C.SLOW end end
+    if rate ~= U.rate then U.rate = rate Y.pace() if not sleeping then set_clock(hour) end end
+    U.clock = U.clock + dt * rate
+    H.pace(dt)
+    Y.tick(dt * rate, hour)
+    M.tick(dt * rate, hour, day)
     slow = slow + dt
     if slow < 0.25 then return end
     -- While every cat naps by day the hours go faster
     local all, any = true, false
     for _, c in C.cats do any = true if not (c.rest and c.rest.curled) then all = false end end
     local fast = any and all and not C.may_sleep(hour) and hour > 6.9
-    if fast ~= napping and not sleeping then napping = fast game.set_time_of_day(hour, fast and DAY_MINUTES / 3 or DAY_MINUTES) end
+    if fast ~= napping and not sleeping then napping = fast set_clock(hour) end
     for p, c in C.cats do
         C.slow(p, c, slow, hour, napping)
-        game.ui_set(p, "belly", math.floor(c.belly))
-        game.ui_set(p, "content", math.floor(c.content))
+        game.ui_set(p, "food", math.floor(c.food))
+        game.ui_set(p, "health", math.floor(c.health))
         game.ui_set(p, "clock", clock_text(hour))
         game.ui_set(p, "day", "Day " .. day)
         local text = C.option(c, hour)
         game.ui_set(p, "prompt", text and not sleeping and text or nil)
-        game.ui_set(p, "state", c.rest and (c.rest.lap and "On his lap" or c.sun and "Warm in the sun" or napping and "Dozing" or "Resting") or c.belly < 15 and "Hungry" or nil)
+        game.ui_set(p, "state", c.rest and (c.rest.lap and "On his lap" or c.sun and "Warm in the sun" or napping and "Dozing" or "Resting") or c.focus and "Focus" or c.health < 35 and "Hurt: rest somewhere" or c.food < 15 and "Hungry" or nil)
+        game.ui_set(p, "health_c", c.health < 35 and "#FF4038" or "#E0574F")
+        game.ui_set(p, "food_c", (game.time() < (c.empty_till or 0) or c.food < 15) and "#FF7A3C" or c.focus and "#7FD6E8" or "#F2A93B")
         c.saved = (c.saved or 0) + slow
-        if c.saved > 8 then c.saved = 0 keep(p, "belly", c.belly) keep(p, "content", c.content) end
+        if c.saved > 8 then c.saved = 0 keep(p, "food", c.food) keep(p, "health", c.health) end
         local track = (hour > 20 or hour < 6) and "music_night" or "music_day"
-        game.loop_to(p, "music", not c.quiet_music and track or nil, { volume = c.rest and 0.42 or 0.3, fade = 4 })
+        game.loop_to(p, "music", not c.quiet_music and track or nil, { volume = c.focus and 0.08 or c.rest and 0.42 or 0.3, fade = c.focus and 0.4 or 2 })
     end
     slow = 0
     H.evening(hour, M.doing)
@@ -291,4 +344,5 @@ game.on("tick", function(dt)
     -- Dusk is lifted a little, night stays blue but readable: a cat sees well in the dark
     local dark = U.clamp(math.max(hour - 16.6, 6.9 - hour) / 1.6, 0, 1)
     game.set_lighting({ exposure = 1.12 + 0.5 * dark, ambient = 1.15 + 1.35 * dark })
+    for p, c in C.cats do if c.focus then game.set_lighting({ saturation = 0.45, vignette = 0.5, warmth = -0.25, exposure = 1.5 + 0.5 * dark, ambient = 1.5 + 1.3 * dark }, p) end end
 end)

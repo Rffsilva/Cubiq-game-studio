@@ -53,3 +53,37 @@ ease = "linear"
 t = 0.12
 rot = [-40.0, 0.0, 0.0]
 ease = "smooth"
+
+[clips.fly_slow]
+length = 0.48
+looping = true
+
+[[clips.fly_slow.tracks.wing_l]]
+t = 0.0
+rot = [40.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.fly_slow.tracks.wing_l]]
+t = 0.24
+rot = [-28.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.fly_slow.tracks.wing_l]]
+t = 0.48
+rot = [40.0, 0.0, 0.0]
+ease = "smooth"
+
+[[clips.fly_slow.tracks.wing_r]]
+t = 0.0
+rot = [-40.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.fly_slow.tracks.wing_r]]
+t = 0.24
+rot = [28.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.fly_slow.tracks.wing_r]]
+t = 0.48
+rot = [-40.0, 0.0, 0.0]
+ease = "smooth"

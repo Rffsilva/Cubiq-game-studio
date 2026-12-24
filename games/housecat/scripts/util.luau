@@ -12,4 +12,9 @@ function U.between(a, b) return a + (b - a) * game.random() end
 -- Turn from one angle towards another by at most `step` degrees
 function U.turn(a, b, step) local d = (b - a + 540) % 360 - 180 return a + U.clamp(d, -step, step) end
 
+-- The world's own clock. While a cat focuses the world's `rate` is below 1: everything that is not the cat
+-- counts its time with U.now() and gets dt * U.rate, so it slows down and the cat does not.
+U.rate, U.clock = 1, 0
+function U.now() return U.clock end
+
 return U

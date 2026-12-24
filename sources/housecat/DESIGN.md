@@ -22,14 +22,33 @@ It is an RPG. The joke and the heart are the same: whatever you become, you stay
 
 It may move to a repository of its own: `games/housecat` and `sources/housecat` hold everything.
 
+## Style: relaxed life, anime fights
+
+Decided by the studio owner, 2026-12-24, with One Punch Man as the picture: everyday life is very relaxed, and then fights
+are very intense and very animated. The engine is being extended for this; build the big fights on that, not on
+workarounds. What it asks of us (P): the cat stays bored and ordinary until the blow; clear wind-ups, held impact moments, speed
+lines, huge reactions of the world; then back to licking a paw.
+
+## Health, food and powers
+
+Decided by the studio owner, 2026-12-24; a pillar of the whole game: go around, eat, live the cat life.
+
+- Two bars: **health** and **food**.
+- **Focus**: a cat's reflexes. Everything around slows down, so you react faster.
+- Focus and every special attack use food. Empty: none of them works until you find something to eat.
+- Numbers and details (P): the world goes at a quarter; focus 5 food a second, zoomies 12 a dash; bowl up to 13 a second, sausage 20,
+  mouse 30, wasp 12, fly 5; plain hunger 0.08 a second. No health left: you wake up in your bed with half.
+- (P) The first special attack is **zoomies**, a dash. Later ones follow the same rule, up to the blast that levels a city.
+
 ## Chapter 1: the house
 
 - **You**: an orange tabby. Walk, run, leap onto furniture, creep, pounce, meow, curl up.
 - **Him**: "your human". Has a day: wakes, fills your bowl, coffee, works in the study,
   lunch, dinner, television, bed. Can be rubbed against, sat with, woken, and given presents.
 - **Prey**: flies (in the air and on walls: leap) and mice (come out of holes, hear you run: creep, then pounce).
-- **Food**: full at breakfast and dinner. Hunger only makes you slower to settle; nothing in the house can hurt or end you (P).
-- **Chilling**: real sunbeams through the windows, his lap, the box, the cat bed, the sill. Resting fills Contentment.
+- **The wasp** (P): the one thing that hurts, so that health and focus mean something in the house. It stops, buzzes, darts.
+- **Food**: full at breakfast and dinner. Pieces of sausage lie about, and he drops some at the table (P).
+- **Chilling**: real sunbeams through the windows, his lap, the box, the cat bed, the sill. Resting heals.
 - **Mischief**: things on edges can be pushed off and break. He sighs (P).
 - **Today's list**: three small cat things a day, never required (P).
 - **Hints of what comes** (P): the lanyard of the "Bureau of Quiet Skies", a crate in the study that hums at night,
