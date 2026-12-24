@@ -1,0 +1,10 @@
+meant drone ambience noise=0-1
+length 6
+loop
+gain 1
+voice d: osc sine fixed=74; osc tri fixed=111 level=0.4; osc sine fixed=149 level=0.3; amp 0.5 0.5 1 0.5; tremolo 0.5 0.4; level -2
+voice n: noise 1 color=pink hp=300 lp=2400; amp 0.6 0.5 1 0.5; tremolo 1 0.5; level -3
+voice g: osc sine fixed=1190; pitch vib=0.5/0.5; amp 1 0.5 1 1; level -13
+at 0 d x 6
+at 0 n x 6
+at 0 g x 5

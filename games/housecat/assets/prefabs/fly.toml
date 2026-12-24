@@ -1,0 +1,30 @@
+format = 1
+model = "3ef9791fe69d43decc904ba79951d4aa"
+size = [
+    5,
+    3,
+    6,
+]
+solid = 6
+description = "a fat house fly"
+source = "written in Clay (assets/clay/fly.clay)"
+created = "2026-12-24T08:46:09Z"
+materials = [
+    [
+    429,
+    4,
+],
+    [
+    419,
+    2,
+],
+]
+
+[fine]
+model = "536a19f66414757000173dca23386231"
+size = [
+    37,
+    19,
+    48,
+]
+detail = 8

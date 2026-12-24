@@ -1,0 +1,12 @@
+meant happy little catch
+length 0.9
+gain -6
+reverb 0.1
+voice m = marimba
+voice b = bell: level -10
+voice p: noise 1 hp=500 lp=3000; amp 0.002 0.05 0 0.05; level -6
+at 0 p x 0.05
+at 0.02 m G4 0.12
+at 0.10 m C5 0.12
+at 0.18 m E5 0.3
+at 0.18 b G5 0.3

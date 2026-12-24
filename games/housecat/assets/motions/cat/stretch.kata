@@ -1,0 +1,7 @@
+body dog height=1.0
+once
+pose bow: hips up=-0.03 bend=24; spine bend=6; chest bend=-6; neck bend=-20; head bend=-14; hand_l at=1.05,0.09,-0.13; hand_r at=1.05,0.09,0.13; foot_l at=-0.08,0,-0.13; foot_r at=-0.08,0,0.13; tail bend=30; tail2 bend=20
+at 0 stand
+at 0.6 bow stop
+at 1.5 bow: hips bend=27
+at 2.1 stand stop

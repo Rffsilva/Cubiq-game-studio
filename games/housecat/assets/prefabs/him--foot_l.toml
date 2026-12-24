@@ -1,0 +1,42 @@
+format = 1
+model = "2040f47e52740ea7aae458f6c558285d"
+size = [
+    4,
+    3,
+    3,
+]
+solid = 8
+description = "part of the model him"
+source = "part of assets/clay/him.clay"
+created = "2026-12-24T09:14:33Z"
+materials = [
+    [
+    386,
+    3,
+],
+    [
+    365,
+    2,
+],
+    [
+    373,
+    1,
+],
+    [
+    375,
+    1,
+],
+    [
+    377,
+    1,
+],
+]
+
+[fine]
+model = "a0a44d4a3a3df59a86397e88f70c0882"
+size = [
+    31,
+    22,
+    19,
+]
+detail = 8

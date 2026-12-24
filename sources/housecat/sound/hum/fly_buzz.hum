@@ -1,0 +1,7 @@
+meant animal len=0.4-1.4 noise=0-0.9
+length 1.0
+gain 8
+voice b: osc saw fixed=390 unison=2 detune=18; filter hp cut=600; filter bp cut=2100 res=0.2; pitch vib=9/0.6; amp 0.06 0.2 0.8 0.25; tremolo 27 0.35; level -4
+voice n: noise 1 color=pink hp=700 lp=4200; amp 0.08 0.2 0.5 0.2; level 0
+at 0 b x 0.7
+at 0 n x 0.7

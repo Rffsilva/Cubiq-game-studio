@@ -1,0 +1,6 @@
+model prop_yarn "a ball of yarn"
+style painted edges=0
+color wool #c9506b rough=0.95
+color wool2 #dd7088 rough=0.95
+ball at=0,0.25,0 size=0.48 color=wool
+ring at=0,0.25,0 r=0.225 thick=0.045 turn=i*37,i*61,i*23 copies=7 color=wool2

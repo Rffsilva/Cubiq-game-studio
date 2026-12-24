@@ -1,0 +1,5 @@
+loop
+pose sit: hips up=-0.44 fwd=-0.36 bend=-8; spine bend=10; foot_l at=0.42,0,-0.13; foot_r at=0.42,0,0.13; hand_l at=0.3,0.56,-0.2; hand_r at=0.22,0.84,0.04; neck bend=12; head bend=16
+at 0 sit
+at 0.7 sit: hand_r at=0.0,0.82,0.05
+at 1.4 sit

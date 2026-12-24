@@ -1,0 +1,13 @@
+meant jump: cloth and a push of the feet len=0.08-0.4 noise=0.6-1
+gain 2.1
+voice v527
+  noise 1 color=pink lp=1674 hp=300
+  amp 0.004 0.095 0 0.048
+  level 0.0
+voice v528
+  osc pink lp=5200
+  filter bp cut=860 res=0.15 env=1.3 a=0.100 d=0.100
+  amp 0.100 0.100 0 0.08
+  level 4.0
+at 0.000 v527 x 0.095 1
+at 0.010 v528 x 0.200

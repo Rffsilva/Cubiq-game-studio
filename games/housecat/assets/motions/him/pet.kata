@@ -1,0 +1,10 @@
+once
+pose down: hips up=-0.5 fwd=-0.12 bend=30; spine bend=14; chest bend=6; foot_l at=0.14,0,-0.15; foot_r at=-0.2,0,0.15; hand_r at=0.58,0.38,0.04; hand_l at=0.26,0.5,-0.2; head bend=2
+at 0 stand
+at 0.6 down stop
+at 0.95 down: hand_r at=0.4,0.4,0.04
+at 1.3 down: hand_r at=0.6,0.4,0.04
+at 1.65 down: hand_r at=0.4,0.4,0.04
+at 2.0 down: hand_r at=0.6,0.4,0.04
+at 2.35 down: hand_r at=0.4,0.4,0.04
+at 3.1 stand stop

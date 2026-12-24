@@ -1,0 +1,17 @@
+meant calm lazy morning at home
+tempo 100
+key F major
+swing 0.16
+loop
+gain 2
+reverb 0.12
+voice pl = pluck
+voice ma = marimba
+voice ba = bass
+voice fl = flute
+voice sh = shaker
+pl vol=-5: | A3 (C4 F4) . (C4 F4) | A3 (D4 F4) . (C4 F4) | Bb3 (D4 F4) . (F4 A4) | Bb3 (E4 G4) . (E4 Bb4) |
+ba vol=-11: | F2 - . C2 | D2 - . A2 | Bb1 - . F2 | C2 - (. C2) E2 |
+ma vol=-1: | (A4 C5) . (. F5) C5 | (. A4) D5 C5 . | (Bb4 D5) . F5 (D5 C5) | (. G4) Bb4 A4 G4 | . . (A4 C5) . | . . (D5 A4) . | (Bb4 D5) . . (F5 D5) | E5 (C5 G4) . . |
+fl vol=-5: | . . . . | . . . . | . . . . | . . . . | C5 - - A4 | (F5 E5) D5 - . | D5 - (C5 Bb4) - | C5 - - . |
+sh vol=-20: | x*8 |

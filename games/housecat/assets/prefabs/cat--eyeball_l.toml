@@ -1,0 +1,34 @@
+format = 1
+model = "fb1b3e65f3a47385968cd53fed202e69"
+size = [
+    4,
+    4,
+    4,
+]
+solid = 13
+description = "part of the model cat"
+source = "part of assets/clay/cat.clay"
+created = "2026-12-24T08:46:08Z"
+materials = [
+    [
+    718,
+    8,
+],
+    [
+    719,
+    3,
+],
+    [
+    713,
+    2,
+],
+]
+
+[fine]
+model = "110bb878c5f1ebeced12a9205adb4bec"
+size = [
+    49,
+    49,
+    50,
+]
+detail = 16

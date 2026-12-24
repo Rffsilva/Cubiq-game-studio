@@ -1,0 +1,261 @@
+description = "Housecat: today, belly and content, what E does, notes"
+
+[[elements]]
+id = "list"
+kind = "panel"
+anchor = "top_left"
+offset = [28.0, 28.0]
+size = [470.0, 176.0]
+background = "#2B2030B8"
+show_if = "hud_on"
+catch_clicks = false
+
+[[elements]]
+id = "day_t"
+kind = "text"
+anchor = "top_left"
+offset = [48.0, 40.0]
+size = [180.0, 30.0]
+text = "{day}"
+font = 26.0
+color = "#FFC27A"
+align = "left"
+show_if = "hud_on"
+
+[[elements]]
+id = "clock_t"
+kind = "text"
+anchor = "top_left"
+offset = [376.0, 40.0]
+size = [104.0, 30.0]
+text = "{clock}"
+font = 24.0
+color = "#CDBFAE"
+align = "right"
+show_if = "hud_on"
+
+[[elements]]
+id = "list1"
+kind = "text"
+anchor = "top_left"
+offset = [72.0, 82.0]
+size = [410.0, 30.0]
+text = "{t1}"
+font = 26.0
+color = "{t1c}"
+align = "left"
+show_if = "hud_on"
+
+[[elements]]
+id = "dot1"
+kind = "panel"
+anchor = "top_left"
+offset = [50.0, 90.0]
+size = [12.0, 12.0]
+background = "{t1c}"
+show_if = "hud_on"
+catch_clicks = false
+
+[[elements]]
+id = "list2"
+kind = "text"
+anchor = "top_left"
+offset = [72.0, 118.0]
+size = [410.0, 30.0]
+text = "{t2}"
+font = 26.0
+color = "{t2c}"
+align = "left"
+show_if = "hud_on"
+
+[[elements]]
+id = "dot2"
+kind = "panel"
+anchor = "top_left"
+offset = [50.0, 126.0]
+size = [12.0, 12.0]
+background = "{t2c}"
+show_if = "hud_on"
+catch_clicks = false
+
+[[elements]]
+id = "list3"
+kind = "text"
+anchor = "top_left"
+offset = [72.0, 154.0]
+size = [410.0, 30.0]
+text = "{t3}"
+font = 26.0
+color = "{t3c}"
+align = "left"
+show_if = "hud_on"
+
+[[elements]]
+id = "dot3"
+kind = "panel"
+anchor = "top_left"
+offset = [50.0, 162.0]
+size = [12.0, 12.0]
+background = "{t3c}"
+show_if = "hud_on"
+catch_clicks = false
+
+[[elements]]
+id = "belly_t"
+kind = "text"
+anchor = "bottom_left"
+offset = [44.0, -112.0]
+size = [200.0, 26.0]
+text = "Belly"
+font = 24.0
+color = "#CDBFAE"
+align = "left"
+show_if = "hud_on"
+
+[[elements]]
+id = "belly_b"
+kind = "bar"
+anchor = "bottom_left"
+offset = [140.0, -110.0]
+size = [250.0, 20.0]
+color = "#E8895A"
+background = "#2B2030B8"
+value = "belly"
+max = "100"
+show_if = "hud_on"
+
+[[elements]]
+id = "content_t"
+kind = "text"
+anchor = "bottom_left"
+offset = [44.0, -78.0]
+size = [200.0, 26.0]
+text = "Content"
+font = 24.0
+color = "#CDBFAE"
+align = "left"
+show_if = "hud_on"
+
+[[elements]]
+id = "content_b"
+kind = "bar"
+anchor = "bottom_left"
+offset = [140.0, -76.0]
+size = [250.0, 20.0]
+color = "#F2C15A"
+background = "#2B2030B8"
+value = "content"
+max = "100"
+show_if = "hud_on"
+
+[[elements]]
+id = "state_t"
+kind = "text"
+anchor = "bottom_left"
+offset = [44.0, -46.0]
+size = [360.0, 28.0]
+text = "{state}"
+font = 26.0
+color = "#FFC27A"
+align = "left"
+show_if = "state"
+
+[[elements]]
+id = "prompt_p"
+kind = "panel"
+anchor = "bottom"
+offset = [0.0, -64.0]
+size = [470.0, 50.0]
+background = "#2B2030B8"
+show_if = "prompt"
+catch_clicks = false
+
+[[elements]]
+id = "prompt_k"
+kind = "panel"
+anchor = "bottom"
+offset = [-204.0, -70.0]
+size = [38.0, 38.0]
+background = "#FFC27A"
+show_if = "prompt"
+catch_clicks = false
+
+[[elements]]
+id = "prompt_e"
+kind = "text"
+anchor = "bottom"
+offset = [-204.0, -72.0]
+size = [38.0, 34.0]
+text = "E"
+font = 26.0
+color = "#2B2030"
+show_if = "prompt"
+
+[[elements]]
+id = "prompt_t"
+kind = "text"
+anchor = "bottom"
+offset = [22.0, -72.0]
+size = [400.0, 34.0]
+text = "{prompt}"
+font = 26.0
+color = "#F4E9D0"
+show_if = "prompt"
+
+[[elements]]
+id = "note_p"
+kind = "panel"
+anchor = "bottom"
+offset = [0.0, -148.0]
+size = [1100.0, 54.0]
+background = "#2B2030B8"
+show_if = "note"
+catch_clicks = false
+
+[[elements]]
+id = "note_t"
+kind = "text"
+anchor = "bottom"
+offset = [0.0, -156.0]
+size = [1080.0, 36.0]
+text = "{note}"
+font = 26.0
+color = "#F4E9D0"
+show_if = "note"
+
+[[elements]]
+id = "dark_p"
+kind = "panel"
+anchor = "center"
+offset = [0.0, 0.0]
+size = [4000.0, 1200.0]
+background = "{dark}"
+show_if = "dark"
+catch_clicks = false
+
+[[elements]]
+id = "dark_t"
+kind = "text"
+anchor = "center"
+offset = [0.0, 0.0]
+size = [900.0, 80.0]
+text = "{asleep}"
+font = 60.0
+color = "#FFC27A"
+show_if = "asleep"
+
+[preview]
+hud_on = "1"
+day = "Day 1"
+clock = "08:20"
+t1 = "Eat from your bowl"
+t2 = "Settle in a patch of sun"
+t3 = "Catch flies  1/3"
+t1c = "#A9D18E"
+t2c = "#F4E9D0"
+t3c = "#F4E9D0"
+belly = 62
+content = 48
+prompt = "Settle in the sun"
+note = "He is up, and there is the sound of a bowl in the kitchen, past the hall."
+state = "Warm in the sun"

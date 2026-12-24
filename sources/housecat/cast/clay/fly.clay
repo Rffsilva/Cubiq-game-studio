@@ -1,0 +1,15 @@
+model fly "a fat house fly"
+style painted grain=0 light=0.2 shade=0.1 edges=0
+color body #2d3340 rough=0.35
+color sheen #3f7a72 rough=0.25 metal=0.4
+color eye #b5372c rough=0.25
+color wing #cfe3ea rough=0.2
+color leg #1a1a1e
+part body at=0,0.09,0
+  ball at=-0.07,0,0 size=0.16,0.11,0.11 color=sheen
+  ball at=0.03,0.01,0 size=0.11,0.1,0.1 color=body
+  ball at=0.095,0,0 size=0.07,0.075,0.09 color=body
+  ball at=0.105,0.01,0.032 size=0.05,0.06,0.045 pair color=eye
+  tube 0.03-0.04*i,-0.03,0.03 0.04-0.05*i,-0.03,0.08 0.05-0.06*i,-0.085,0.1 r=0.007 copies=3 pair color=leg
+part wing on body at=0.02,0.05,0.025 pair
+  plate 0.02,0 0.0,0.1 -0.08,0.16 -0.17,0.13 -0.14,0.04 -0.04,-0.01 plane=top smooth thick=0.01 color=wing

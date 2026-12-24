@@ -1,0 +1,13 @@
+model prop_vase "a vase with three tulips"
+style painted edges=0
+color china #e7ddc8 rough=0.2
+color band #3d6d8c rough=0.25
+color stem #5f8f45
+color tulip #d8573f
+color tulip2 #e9b542
+lathe 0,0 0.17,0 0.24,0.16 0.22,0.36 0.1,0.56 0.12,0.66 smooth color=china
+paint cyl at=0,0.24,0 r=0.4 height=0.06 color=band
+paint cyl at=0,0.36,0 r=0.4 height=0.03 color=band
+tube 0,0.5,0 0.1*cos(i*120),0.85,0.1*sin(i*120) 0.2*cos(i*120),1.1+0.08*i,0.2*sin(i*120) r=0.016 copies=3 color=stem
+ball at=0.2*cos(i*120),1.17+0.08*i,0.2*sin(i*120) size=0.15,0.22,0.15 copies=3 color=tulip
+tube 0,0.6,0 -0.2,0.8,0.1 -0.32,0.85,0.12 r=0.035x0.01 color=stem

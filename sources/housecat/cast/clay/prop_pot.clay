@@ -1,0 +1,11 @@
+model prop_pot "a small cactus in a pot"
+style painted edges=0
+color clay #c06f49 rough=0.8
+color soil #4a3627
+color green #5c9450
+color flower #e58aa0
+lathe 0,0 0.14,0 0.19,0.24 0.215,0.24 0.215,0.31 color=clay
+cyl at=0,0.3,0 r=0.18 height=0.03 color=soil
+ball at=0,0.44,0 size=0.28,0.36,0.28 color=green
+ball at=0.02,0.42,0.14 size=0.14,0.2,0.14 color=green
+ball at=0,0.64,0 size=0.1,0.07,0.1 color=flower

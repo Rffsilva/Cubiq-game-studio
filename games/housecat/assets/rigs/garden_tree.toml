@@ -1,0 +1,16 @@
+description = "a round garden tree"
+
+[[parts]]
+name = "main"
+model = "garden_tree--main"
+pivot = [0.0, 1.375, 0.0]
+offset = [0.0, 7.6875, 0.0]
+
+[[parts]]
+name = "main_crown"
+model = "garden_tree--main_crown"
+parent = "main"
+pivot = [0.0, 12.920000076293945, 0.0]
+offset = [-0.125, 0.11124992370605469, -0.15625]
+
+[clips]

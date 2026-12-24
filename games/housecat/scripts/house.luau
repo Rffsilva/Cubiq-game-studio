@@ -1,0 +1,143 @@
+-- world: none
+-- The house itself: lamps, screens, bowls, things on edges, toys, the crate and the light over the garden.
+local P, U, LAMPS = require("places"), require("util"), require("lamps")
+local H = { props = {}, toys = {}, lit = {}, on_broken = nil, food = 0 }
+
+local function box(b, m) game.box({ x = b[1][1], y = b[1][2], z = b[1][3] }, { x = b[2][1], y = b[2][2], z = b[2][3] }, m) end
+
+-- A lamp is switched by changing the blocks of its shade; one lamp a call, so an evening never costs a slow tick
+local busy = 0
+-- The light each gives: where, how far, how strong
+local SHINE = {
+    floor_lamp = { 17.6, 5.6, 21.6, 19, 5 }, kitchen = { 36.5, 5.4, 29.3, 20, 5 }, bed_lamp = { 5.2, 4.4, 1.9, 14, 3 }, desk_lamp = { 41.4, 4.4, 2.4, 10, 2.5 },
+    entry = { 51, 7, 9, 14, 3.5 }, hall_w = { 10, 7.4, 15.5, 13, 3 }, hall_e = { 34, 7.4, 15.5, 13, 3 },
+}
+H.shine = {}
+function H.lamp(name, on)
+    if (H.lit[name] or false) == on or busy == game.tick() then return end
+    busy, H.lit[name] = game.tick(), on
+    local list, m = {}, on and "lamp_glow" or "lamp_shade"
+    for i, b in LAMPS[name] do list[i] = { min = { x = b[1], y = b[2], z = b[3] }, max = { x = b[4], y = b[5], z = b[6] }, material = m } end
+    game.edits(list)
+    if on then local q = SHINE[name] H.shine[name] = game.light({ x = q[1], y = q[2], z = q[3] }, q[4], { color = "#ffc27a", strength = q[5] * 0.42 })
+    elseif H.shine[name] then game.unmark(H.shine[name]) H.shine[name] = nil end
+end
+
+function H.screen(name, on)
+    if (H.lit[name] or false) == on then return end
+    H.lit[name] = on
+    box(P.screens[name], on and "screen_on" or "screen_off")
+    if name ~= "tv" then return end
+    if on then H.tv = game.light({ x = 2.6, y = 4.4, z = 27.5 }, 15, { color = "#8fb8ff", strength = 1.6, flicker = 0.25 }) elseif H.tv then game.unmark(H.tv) H.tv = nil end
+end
+
+function H.fill_bowl()
+    H.food = 3
+    if not H.kibble then H.kibble = game.spawn { kind = "kibble", pos = { x = P.food.x, y = 0.16, z = P.food.z }, model = "prop_kibble" } end
+    game.sound("pour", P.food, 1.5)
+end
+function H.eat(n)
+    H.food = math.max(0, H.food - n)
+    if H.food <= 0.01 and H.kibble then game.remove(H.kibble) H.kibble, H.food = nil, 0 end
+end
+
+local LOOSE = { prop_book = "never", prop_remote = "never" }
+function H.set_table()
+    for _, id in H.props do if game.entity(id) then game.remove(id) end end
+    for _, id in game.entities("debris") do game.remove(id) end
+    H.props = {}
+    for _, q in P.props do
+        local id = game.spawn { kind = "prop", name = q[1], pos = { x = q[2], y = q[3], z = q[4] }, yaw = q[5] or 0, model = q[1] }
+        game.set_prop(id, "breaks", { strength = LOOSE[q[1]] or 2, style = q[1] == "prop_glass" and "glass" or "stone", drop = not LOOSE[q[1]] and 5 or nil, pieces = 12 })
+        H.props[#H.props + 1] = id
+    end
+    for _, id in H.toys do if game.entity(id) then game.remove(id) end end
+    H.toys = {}
+    for _, q in P.toys do
+        local id = game.spawn { kind = "toy", name = q[1], pos = { x = q[2], y = q[3], z = q[4] }, model = q[1] }
+        game.set_prop(id, "breaks", { strength = "never", loose = true })
+        H.toys[#H.toys + 1] = id
+    end
+end
+
+-- What stands within a paw's reach, ahead
+function H.near(from, dir, reach)
+    local best, near
+    for _, list in { H.props, H.toys } do for _, id in list do
+        local e = game.entity(id)
+        if e then
+            local dx, dz, d = e.pos.x - from.x, e.pos.z - from.z, U.dist(e.pos, from)
+            if d < reach and dx * dir.x + dz * dir.z > -0.1 and (not near or d < near) then best, near = id, d end
+        end
+    end end
+    return best, near
+end
+
+-- A paw pushes it. Returns true if something moved.
+function H.push(from, dir, reach)
+    local best = H.near(from, dir, reach)
+    if not best then return false end
+    local b, e = game.prop(best, "breaks"), game.entity(best)
+    if not b.loose then                                                     -- what stands is put back loose: only that can be moved
+        b.loose = true
+        local id = game.spawn { kind = "prop", name = e.name, pos = e.pos, yaw = e.yaw, model = e.name }
+        game.set_prop(id, "breaks", b)
+        H.props[table.find(H.props, best)] = id
+        game.remove(best)
+        best = id
+    end
+    game.after(0.05, function()
+        if not game.entity(best) then return end
+        local m = game.impulse(best, { x = 0, y = 0, z = 0 }) or 1
+        game.impulse(best, { x = dir.x * 3.4 * m, y = 1.4 * m, z = dir.z * 3.4 * m })
+    end)
+    return true
+end
+
+-- Toys roll away from a cat that walks into them
+function H.nudge(pos, vel)
+    local sp = math.sqrt(vel.x ^ 2 + vel.z ^ 2)
+    if sp < 1 then return end
+    for _, id in H.toys do
+        local e = game.entity(id)
+        if e and math.abs(e.pos.y - pos.y) < 1 and U.flat(e.pos, pos) < 1.1 then
+            local m = game.impulse(id, { x = 0, y = 0, z = 0 }) or 1
+            game.impulse(id, { x = vel.x * 0.35 * m, y = 0.3 * m, z = vel.z * 0.35 * m })
+        end
+    end
+end
+
+game.on("broken", function(b) if H.on_broken then H.on_broken(b) end end)
+
+-- The lamps follow the hour and where he is
+function H.evening(hour, doing)
+    local dark, late = hour > 17.6 or hour < 6.7, hour > 22.9 or hour < 6.7
+    H.lamp("kitchen", dark and not late)
+    H.lamp("hall_e", dark and not late)
+    H.lamp("hall_w", dark and not late)
+    H.lamp("entry", dark)
+    H.lamp("floor_lamp", dark and not late)
+    H.lamp("bed_lamp", hour > 22 and hour < 22.95)
+    H.lamp("desk_lamp", doing == "work")
+    H.screen("monitor", doing == "work")
+    H.screen("tv", doing == "sofa")
+end
+
+-- What is odd here. The crate hums at night; from the second night something looks down at the garden.
+function H.odd(hour, day)
+    local night = hour >= 22.8 or hour < 5
+    game.loop("crate", night and "crate_hum" or nil, { at = P.crate, volume = 0.9, fade = 6 })
+    if night and not H.crate_light then H.crate_light = game.light({ x = 42, y = 1.2, z = 10.8 }, 6, { color = "#7dffd0", strength = 1.6, flicker = 0.3 })
+    elseif not night and H.crate_light then game.unmark(H.crate_light) H.crate_light = nil end
+    local over = day >= 2 and hour >= 23.4 and hour < 24
+    if over and not H.sky then
+        H.sky = game.spawn { kind = "sky_light", pos = { x = -10, y = 14, z = 54 } }
+        H.sky_mark = game.light(H.sky, 30, { color = "#b9ffe8", strength = 6, height = 0 })
+        game.sound("odd_chord", { x = 16, y = 6, z = 44 }, 1.4)
+    elseif over then
+        local t = (hour - 23.4) / 0.6
+        game.move(H.sky, { x = -10 + 70 * t, y = 14 + 2 * math.sin(t * 9), z = 54 - 6 * math.sin(t * 3) })
+    elseif H.sky then game.unmark(H.sky_mark) game.remove(H.sky) H.sky = nil end
+end
+
+return H

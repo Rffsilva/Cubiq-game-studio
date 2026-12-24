@@ -1,0 +1,38 @@
+format = 1
+model = "69b8e898aee90ac556f64057609cb1b0"
+size = [
+    10,
+    2,
+    3,
+]
+solid = 54
+description = "the television remote"
+source = "written in Clay (assets/clay/prop_remote.clay)"
+created = "2026-12-24T08:46:42Z"
+materials = [
+    [
+    606,
+    30,
+],
+    [
+    611,
+    15,
+],
+    [
+    614,
+    8,
+],
+    [
+    609,
+    1,
+],
+]
+
+[fine]
+model = "094c395b570a8afcb04059f45d51b110"
+size = [
+    40,
+    7,
+    12,
+]
+detail = 4
