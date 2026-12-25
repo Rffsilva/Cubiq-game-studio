@@ -67,8 +67,8 @@ to the instant, and the Moon Oni at the end of the night.
 
 You are a cat and you live with your human. Catch flies, creep up on mice, eat, push his mug off the
 table and sleep where the sun is. A wasp is a fight, and the whole picture changes with it. He works for somebody odd, and there is a crate in his study that hums at
-night. This is the first chapter; there is no download yet, and it needs an engine
-newer than 0.12.0.
+night. This is the first chapter; there is no download yet, and it needs
+engine 0.14.0 or newer.
 
 [How to play](games/housecat/README.md)
 

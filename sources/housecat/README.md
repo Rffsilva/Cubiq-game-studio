@@ -13,7 +13,7 @@
 
 The game's scripts are not here: they are written in `games/housecat/scripts`.
 
-Needs Python 3 with `numpy pillow`, and a `cubiq` newer than 0.12.0 on the PATH (or `CUBIQ=/path/to/cubiq`). From the top of the repository,
+Needs Python 3 with `numpy pillow`, and `cubiq` 0.14.0 or newer on the PATH (or `CUBIQ=/path/to/cubiq`). From the top of the repository,
 one after the other (only one program can write a project at a time):
 
 ```sh

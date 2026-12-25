@@ -34,7 +34,7 @@ Good to know:
 - There are 18 favourite spots to find. Napping makes the day go faster; at night, curl up to sleep until morning.
 - What is in the crate in his study?
 
-It needs an engine newer than 0.12.0: the looks, the backdrops and the paws that reach came after it (Cubiq-Engine pull request 195 is the last piece).
+It needs engine 0.14.0 or newer.
 
 ## Working on it
 

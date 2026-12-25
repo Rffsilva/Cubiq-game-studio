@@ -28,7 +28,7 @@ function H.screen(name, on)
     H.lit[name] = on
     box(P.screens[name], on and "screen_on" or "screen_off")
     if name ~= "tv" then return end
-    if on then H.tv = game.light({ x = 2.6, y = 4.4, z = 27.5 }, 15, { color = "#d6dcff", strength = 0.7, flicker = 0.25 }) elseif H.tv then game.unmark(H.tv) H.tv = nil end
+    if on then H.tv = game.light({ x = 2.6, y = 4.4, z = 27.5 }, 15, { color = "#ffcf9e", strength = 1.6, flicker = 0.25 }) elseif H.tv then game.unmark(H.tv) H.tv = nil end
 end
 
 -- The smooth furniture stands over the blocks one bumps into
