@@ -1,0 +1,28 @@
+// Second: across the yard in a blink, then right, left, right, left.
+// From the battle film.
+body human height=1.75
+style anime
+pose p2_coil: hips turn=60 bend=12; spine bend=6 twist=18; chest twist=22; neck twist=-26; head twist=-60 bend=-12; arm_r swing=-48 spread=42; elbow_r bend=75; arm_l swing=80; elbow_l bend=30
+pose p2_run: hips turn=30 bend=44; spine bend=12 twist=10; chest bend=4 twist=12; neck bend=-16 twist=-14; head twist=-34 bend=-34; arm_r swing=-60 spread=30; elbow_r bend=100; arm_l swing=60 spread=10; elbow_l bend=60; leg_l swing=108; knee_l bend=95; leg_r swing=-8; knee_r bend=8; foot_r point=30
+pose p2_punr: hips turn=-26 bend=18; spine bend=10 twist=-14; chest bend=4 twist=-18; neck twist=16; head twist=38 bend=-20; arm_l swing=-40 spread=35; elbow_l bend=105; arm_r swing=80
+pose p2_punl: hips turn=48 bend=16; spine bend=10 twist=14; chest bend=4 twist=20; neck twist=-24; head twist=-52 bend=-18; arm_r swing=-40 spread=35; elbow_r bend=105; arm_l swing=80
+pose ready: hips turn=35 bend=6; spine bend=10 twist=-8; chest bend=6 twist=-8; neck bend=2; head twist=-16 bend=-10; arms spread=14; hand_l at=0.48,1.26,-0.26; hand_r at=0.16,1.05,0.16; foot_l at=0.40,0,-0.24; foot_r at=-0.42,0,0.20
+at 0.000 p2_coil linear: hips fwd=0.000 up=-0.36 right=0; foot_l on=0.500,0,-0.16; foot_r on=-0.620,0,0.22
+at 0.055 p2_run linear: hips fwd=1.800 up=-0.13 right=0
+at 0.085 p2_punr linear: hips fwd=3.000 up=-0.26 right=0; foot_l on=3.520,0,-0.16; foot_r on=2.400,0,0.2 point=35; hand_r on=3.250,1.14,0.22
+at 0.110 p2_punr linear: hips fwd=3.720 up=-0.28 right=0; foot_l on=4.240,0,-0.16; foot_r on=3.120,0,0.2 point=35; hand_r on=4.650,1.36,0.04
+at 0.180 p2_punr linear: hips fwd=3.740 up=-0.29 right=0; foot_l on=4.240,0,-0.16; foot_r on=3.120,0,0.2 point=35; hand_r on=4.670,1.36,0.04
+at 0.250 p2_punl linear: hips fwd=3.457 up=-0.27 right=0; foot_l on=3.977,0,-0.16; foot_r on=2.857,0,0.2 point=35; hand_l on=4.407,1.357,-0.064
+at 0.310 p2_punl linear: hips fwd=3.483 up=-0.27 right=0; foot_l on=3.977,0,-0.16; foot_r on=2.857,0,0.2 point=35; hand_l on=4.433,1.35,0.053
+at 0.380 p2_punr linear: hips fwd=3.441 up=-0.31 right=0; foot_l on=3.961,0,-0.16; foot_r on=2.841,0,0.2 point=35; hand_r on=4.391,1.092,-0.117
+at 0.440 p2_punr linear: hips fwd=3.484 up=-0.31 right=0; foot_l on=3.961,0,-0.16; foot_r on=2.841,0,0.2 point=35; hand_r on=4.434,1.093,-0.127
+at 0.510 p2_punl linear: hips fwd=4.000 up=-0.28 right=0; foot_l on=4.520,0,-0.16; foot_r on=3.400,0,0.2 point=35; hand_l on=4.920,1.38,-0.06
+at 0.620 p2_coil: hips fwd=3.780 up=-0.27 right=0; foot_l on=4.220,0,-0.14; foot_r on=3.200,0,0.2
+at 0.680 p2_coil: hips fwd=3.760 up=-0.29 right=0; foot_l on=4.220,0,-0.14; foot_r on=3.200,0,0.2
+at 0.940 ready: hips up=-0.21 fwd=3.760
+event 0-0.11 dash hips
+event 0.05-0.11 trail hand_r
+event 0.11 hit hand_r
+event 0.25 hit hand_l
+event 0.38 hit hand_r
+event 0.51 hit hand_l

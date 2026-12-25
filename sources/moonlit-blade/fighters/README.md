@@ -1,7 +1,8 @@
 # Akari and Toru
 
-The two fighters of the engine team's battle film, for a later version of
-Moonlit Blade. Nothing in `games/` uses them yet.
+The two fighters of the engine team's battle film, the two rivals of
+Moonlit Blade since 0.5.0. The game has its own copy of what it needs in
+`games/moonlit-blade/assets/`; the shouting faces stay here.
 
 ![Akari cuts at Toru](pictures/slash-wide.jpg)
 
