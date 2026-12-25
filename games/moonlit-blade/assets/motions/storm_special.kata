@@ -1,0 +1,18 @@
+// Thunder Hammer: springs up and brings both fists down.
+// From the battle film.
+body human height=1.75
+style anime
+pose p2_punr: hips turn=-26 bend=18; spine bend=10 twist=-14; chest bend=4 twist=-18; neck twist=16; head twist=38 bend=-20; arm_l swing=-40 spread=35; elbow_l bend=105; arm_r swing=80
+pose p2_leap: hips turn=10 bend=-14; spine bend=-14; chest bend=-14; neck bend=14; head twist=-8 bend=14; arms swing=158 spread=10; elbows bend=45; leg_l swing=70; knee_l bend=110; leg_r swing=-10; knee_r bend=100; feet point=30
+pose p2_hammer: hips turn=4 bend=32; spine bend=12; chest bend=6; neck bend=-10; head bend=-26; arms swing=110; elbows bend=20
+pose ready: hips turn=35 bend=6; spine bend=10 twist=-8; chest bend=6 twist=-8; neck bend=2; head twist=-16 bend=-10; arms spread=14; hand_l at=0.48,1.26,-0.26; hand_r at=0.16,1.05,0.16; foot_l at=0.40,0,-0.24; foot_r at=-0.42,0,0.20
+at 0.000 p2_punr linear: hips fwd=0.000 up=-0.3 right=0; foot_l on=0.448,0,-0.16; foot_r on=-0.672,0,0.2 point=35; hand_r on=0.950,0.788,-0.131
+at 0.100 p2_leap out: hips fwd=0.303 up=0.42 right=0
+at 0.240 p2_leap: hips fwd=0.363 up=0.48 right=0
+at 0.300 p2_hammer linear: hips fwd=0.585 up=-0.16 right=0; foot_l on=0.945,0,-0.24; foot_r on=0.025,0,0.26 point=30; hand_l on=1.305,1.785,-0.231; hand_r on=1.305,1.785,-0.151
+at 0.360 p2_hammer out: hips fwd=0.546 up=-0.28 right=0; foot_l on=0.926,0,-0.24; foot_r on=-0.054,0,0.26 point=30; hand_l on=1.266,1.804,-0.264; hand_r on=1.266,1.804,-0.184
+at 0.640 p2_hammer linear: hips fwd=0.413 up=-0.3 right=0; foot_l on=0.926,0,-0.24; foot_r on=-0.054,0,0.26 point=30; hand_l on=1.133,2.029,-0.084; hand_r on=1.133,2.029,-0.004
+at 0.900 ready: hips up=-0.21 fwd=0.413
+event 0.01 jump foot_r
+event 0.24-0.30 trail hand_r
+event 0.30 heavy_hit hand_r

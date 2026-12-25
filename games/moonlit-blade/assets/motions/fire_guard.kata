@@ -1,0 +1,9 @@
+// The moment before she cuts: blade up beside the head; a loop.
+body human height=1.75
+style anime
+hold sword hand_r length=0.95 butt=0.25 blade
+pose p2_high: hips turn=45 bend=-4; spine bend=-6 twist=12; chest bend=-6 twist=12; neck twist=-26; head twist=-40 bend=-2; arm_l swing=90 twist=30; elbow_l bend=70; arm_r swing=110 spread=20; elbow_r bend=80; foot_l at=0.40,0,-0.26; foot_r at=-0.46,0,0.22
+loop
+at 0 p2_high: hips up=-0.16; hand_r at=0.04,1.66,0.1; sword to=-0.7,0.6,0.1
+at 0.8 p2_high: hips up=-0.18; hand_r at=0.04,1.66,0.1; sword to=-0.7,0.6,0.1
+at 1.6 p2_high: hips up=-0.16; hand_r at=0.04,1.66,0.1; sword to=-0.7,0.6,0.1

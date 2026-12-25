@@ -1,0 +1,358 @@
+body human height=1.75
+style anime
+hold sword hand_r length=0.95 butt=0.25 blade
+length 44.59
+// part 1
+pose sheathed: hips turn=30 bend=16; spine bend=14 twist=-16; chest bend=8 twist=-18; neck bend=-6 twist=4; head twist=0 bend=-18; arm_r swing=30 twist=30; elbow_r bend=70; hand_r at=0.30,0.86,-0.20; sword to=-1,-0.30,-0.40 edge=0.10,1,-0.20; hand_l at=0.12,0.80,-0.28; foot_l at=-0.58,0,0.20; foot_r at=0.47,0,-0.15
+pose p1_eyes = sheathed: neck bend=6 twist=4; head twist=0 bend=10; foot_l on=-0.602,0,-0.117; foot_r on=0.482,0,0.105
+pose p1_tense = sheathed: hips turn=36 bend=26; spine bend=18 twist=-20; chest bend=10 twist=-20; neck bend=-10 twist=4; head twist=0 bend=-30; hand_r at=0.32,0.78,-0.22; hand_l at=0.12,0.77,-0.28; sword to=-1,-0.16,-0.42 edge=0.10,1,-0.20; foot_l on=-0.602,0,-0.117; foot_r on=0.482,0,0.105
+pose p1_coil = sheathed: hips turn=44 bend=46; spine bend=22 twist=-26; chest bend=10 twist=-24; neck bend=-18; head twist=0 bend=-44; hand_r at=0.34,0.60,-0.34; hand_l at=0.14,0.60,-0.38; sword to=-1,0.0,-0.60 edge=0.10,1,-0.20; foot_l on=-0.90,0,-0.16; foot_l point=30; foot_r on=0.482,0,0.105
+pose p1_fly: hips turn=30 bend=50; spine bend=12 twist=-16; chest bend=6 twist=-16; neck bend=-18; head bend=-36; arm_r swing=30 twist=30; elbow_r bend=70; hand_r at=0.48,0.86,-0.24; sword to=-1,0.10,-0.40 edge=0.10,1,-0.20; hand_l at=0.26,0.84,-0.28; foot_l at=-0.80,0.16,0.05; foot_l point=50; foot_r at=0.42,0.16,-0.05
+pose p1_lock: hips turn=5 bend=20; spine bend=8 twist=-4; chest bend=4 twist=-4; neck bend=-6; head twist=4 bend=-14; hand_r on=6.80,1.02,0.10; sword to_on=0.50,0.70,-0.10 edge=front+down; arm_l swing=-45 spread=45; elbow_l bend=25; foot_l on=5.50,0,-0.22; foot_l point=35; foot_r on=6.75,0,0.10
+pose p1_off: hips turn=20 bend=22; spine bend=20 twist=-4; chest bend=12 twist=-4; neck bend=-6 twist=-8; head bend=-24 twist=-10; hand_r at=0.44,1.02,0.34; sword to=0.30,0.35,0.90 edge=front; arm_l swing=70 spread=45; elbow_l bend=20; foot_l at=0.62,0.14,-0.20; foot_r at=0.10,0.16,0.22; foot_r point=20
+pose p1_skid: hips turn=40 bend=30; spine bend=14 twist=-4; chest bend=8 twist=-4; neck bend=-14 twist=-14; head twist=-20 bend=-30; arm_l swing=40 spread=40; elbow_l bend=40; hand_r at=-0.34,0.80,0.48; sword to=-0.72,-0.20,0.66 edge=down; foot_l at=0.34,0,-0.37; foot_r at=-0.44,0,0.50
+pose swready: hips turn=40 bend=12; spine bend=10 twist=8; chest bend=6 twist=8; neck bend=-4 twist=-20; head twist=-36 bend=-14; arm_l swing=47 spread=5 twist=8; elbow_l bend=60; hand_l at=0.08,0.90,0.17; arm_r swing=-20 twist=56; elbow_r bend=60; hand_r at=-0.10,0.96,0.24; sword to=-1,-0.25,0.11 edge=down; foot_l at=0.34,0,-0.37; foot_r at=-0.44,0,0.50
+at 0 sheathed: hips up=-0.24 fwd=0
+at 0.7 p1_eyes stop: hips up=-0.245 fwd=0
+at 1.56 p1_eyes stop: hips up=-0.24 fwd=0
+at 1.74 sheathed out: hips up=-0.24 fwd=0
+at 2.3 sheathed: hips up=-0.24 fwd=0
+at 2.36 sheathed snap: hips up=-0.24 fwd=0; hand_r at=0.33,0.87,-0.19
+at 2.9 sheathed stop: hips up=-0.22 fwd=0; hand_r at=0.33,0.87,-0.19
+at 3.02 p1_tense snap: hips up=-0.31 fwd=0
+at 3.98 p1_tense stop: hips up=-0.32 fwd=0
+at 4.14 p1_coil out: hips up=-0.44 fwd=-0.16
+at 4.5 p1_coil: hips up=-0.47 fwd=-0.20
+at 4.54 p1_fly linear: hips up=-0.32 fwd=1.4
+at 4.62 p1_fly linear: hips up=-0.28 fwd=5.0
+at 4.66 p1_lock linear: hips up=-0.24 fwd=6.34; sword aim_on=7.126,1.306,-0.086 edge=front+down
+at 4.74 p1_lock: hips up=-0.25 fwd=6.35; sword aim_on=7.129,1.306,-0.082 edge=front+down
+at 4.92 p1_lock: hips up=-0.27 fwd=6.41; sword aim_on=7.137,1.306,-0.054 edge=front+down
+at 5.1 p1_lock: hips up=-0.26 fwd=6.28; sword aim_on=7.020,1.308,-0.070 edge=front+down
+at 5.24 p1_lock snap: hips up=-0.28 fwd=6.36; sword aim_on=7.313,1.440,0.045 edge=front+down
+at 5.29 p1_off linear: hips up=-0.14 fwd=5.9
+at 5.37 p1_off linear: hips up=-0.16 fwd=5.38
+at 5.42 p1_skid linear: hips up=-0.40 fwd=5.15
+at 5.58 p1_skid: hips up=-0.43 fwd=4.74
+at 5.76 p1_skid: hips up=-0.44 fwd=4.49
+at 5.96 p1_skid stop: hips up=-0.43 fwd=4.405
+at 6.24 p1_skid stop: hips up=-0.41 fwd=4.4
+at 6.44 swready: hips up=-0.33 fwd=4.4; hand_r at=-0.28,0.92,0.44; sword to=-0.9,-0.25,0.35 edge=down; hand_l at=0.20,0.86,-0.10
+at 6.62 swready stop: hips up=-0.27 fwd=4.4
+at 6.88 swready stop: hips up=-0.27 fwd=4.4
+grip hand_l sword at=-0.16 4.84-5.26
+grip hand_l sword at=-0.16 6.56-6.88
+wave chest bend=1.5 every=1.5 on=0-3
+wave chest bend=1.5 every=0.5 on=3.1-4
+wave hips lean=0.4 every=0.1 on=4.72-5.24
+event 3 power_up chest
+event 3-6.88 aura chest
+event 4.5-4.66 dash hips
+event 4.62 draw sword
+event 4.62-4.68 trail sword
+event 4.66 block sword
+event 5.4-5.98 skid foot_r
+freeze 4.67 0.12
+// part 2
+pose swready: hips turn=40 bend=12; spine bend=10 twist=8; chest bend=6 twist=8; neck bend=-4 twist=-20; head twist=-36 bend=-14; arm_l swing=47 spread=5 twist=8; elbow_l bend=60; hand_l at=0.08,0.90,0.17; arm_r swing=-20 twist=56; elbow_r bend=60; hand_r at=-0.10,0.96,0.24; sword to=-1,-0.25,0.11 edge=down; foot_l at=0.34,0,-0.37; foot_r at=-0.44,0,0.50
+pose p2_guard: hips turn=18 bend=10; spine bend=8 twist=-4; chest bend=4 twist=-4; neck bend=-4; head twist=-10 bend=-14; arm_l swing=70; elbow_l bend=60; arm_r swing=60; elbow_r bend=60
+pose p2_slip_r: hips turn=20 bend=16 lean=10; spine bend=12 lean=18; chest bend=6 lean=14; neck lean=-10; head lean=-12 twist=-14 bend=-20; arm_l swing=70; elbow_l bend=60; arm_r swing=60; elbow_r bend=60
+pose p2_slip_l: hips turn=10 bend=16 lean=-10; spine bend=12 lean=-18; chest bend=6 lean=-14; neck lean=10; head lean=12 twist=-8 bend=-20; arm_l swing=70; elbow_l bend=60; arm_r swing=60; elbow_r bend=60
+pose p2_wall: hips turn=16 bend=20; spine bend=12; chest bend=6; neck bend=-6; head twist=-14 bend=-22; arm_l swing=70; elbow_l bend=60; arm_r swing=60; elbow_r bend=60
+pose p2_high: hips turn=45 bend=-4; spine bend=-6 twist=12; chest bend=-6 twist=12; neck twist=-26; head twist=-40 bend=-2; arm_l swing=90 twist=30; elbow_l bend=70; arm_r swing=110 spread=20; elbow_r bend=80
+pose p2_side: hips turn=60 bend=4; spine bend=2 twist=14; chest bend=-2 twist=14; neck twist=-34; head twist=-50 bend=-8; arm_l swing=60 spread=20 twist=65; elbow_l bend=60; arm_r swing=60 spread=30; elbow_r bend=90
+pose p2_sweep: hips turn=-20 bend=14; spine bend=8 twist=-14; chest bend=4 twist=-16; neck twist=16; head twist=30 bend=-14; arm_l swing=70; elbow_l bend=60; arm_r swing=60; elbow_r bend=60
+pose p2_chop: hips turn=0 bend=18; spine bend=10 twist=-4; chest bend=8 twist=-6; neck bend=-8; head twist=8 bend=-22; arm_l swing=70; elbow_l bend=60; arm_r swing=60; elbow_r bend=60
+pose p2_under: hips turn=14 bend=10; spine bend=8; chest bend=4; neck bend=-2; head twist=-12 bend=-14; arm_l swing=100; elbow_l bend=80; arm_r swing=80; elbow_r bend=80
+pose p2_coil: hips turn=64 bend=26; spine bend=14 twist=16; chest bend=8 twist=14; neck bend=-8 twist=-34; head twist=-56 bend=-24; arm_l swing=40 twist=50; elbow_l bend=60; arm_r swing=-20 twist=40; elbow_r bend=60
+pose p2_cut: hips turn=5 bend=16; spine bend=8 twist=-4; chest bend=4 twist=-4; neck twist=0; head twist=2 bend=-14; arm_l swing=0 spread=50; elbow_l bend=40; arm_r swing=60; elbow_r bend=60
+pose p2_through: hips turn=-38 bend=-4; spine bend=-4 twist=-18; chest bend=-8 twist=-20; neck twist=26; head twist=46 bend=-4; arm_r swing=110 spread=0; elbow_r bend=20; arm_l swing=-35 spread=50; elbow_l bend=25
+pose p2_fold: hips turn=10 bend=14; spine bend=40; chest bend=26; neck bend=10; head bend=6; arm_l swing=100 spread=18; elbow_l bend=14; arm_r swing=70 spread=60; elbow_r bend=16; leg_l swing=66 spread=6; knee_l bend=14; leg_r swing=46 spread=8; knee_r bend=40; feet point=35
+pose p2_hurt: hips turn=40 bend=16; spine bend=16 twist=-6; chest bend=12 twist=-8; neck bend=-6 twist=-10; head twist=-18 bend=-26; arm_l swing=30 spread=20; elbow_l bend=100; arm_r swing=40 spread=20; elbow_r bend=40
+pose p2_step: hips turn=36 bend=18; spine bend=12 twist=4; chest bend=6 twist=4; neck bend=-4 twist=-16; head twist=-30 bend=-18; arm_l swing=40; elbow_l bend=60; arm_r swing=0 spread=30; elbow_r bend=50
+at 7.18 swready: hips fwd=4.4 up=-0.285 right=0
+at 7.24 p2_step: hips fwd=4.58 up=-0.27 right=0; foot_l on=4.98,0,-0.28; foot_r on=4.12,0,0.36; hand_l on=4.88,1.1,0; hand_r on=4.72,1,0.48; sword to_on=0.15,0.1,1
+at 7.29 p2_slip_r linear: hips fwd=4.86 up=-0.3 right=0.1; foot_l on=5.26,0,-0.22; foot_r on=4.4,0,0.26 point=15; hand_r on=5.16,0.95,0.3; sword to_on=0.35,0.75,0.55 edge=front
+at 7.36 p2_slip_r linear: hips fwd=4.84 up=-0.31 right=0.11; foot_l on=5.26,0,-0.22; foot_r on=4.4,0,0.26 point=15; hand_r on=5.13,0.94,0.3; sword to_on=0.35,0.75,0.55 edge=front
+at 7.43 p2_guard linear: hips fwd=4.74 up=-0.25 right=0; foot_l on=5.14,0,-0.22; foot_r on=4.28,0,0.26 point=15; hand_r on=5.16,1.02,0.12; sword to_on=0.18,1,-0.22 edge=front
+at 7.49 p2_guard linear: hips fwd=4.71 up=-0.26 right=0; foot_l on=5.14,0,-0.22; foot_r on=4.28,0,0.26 point=15; hand_r on=5.12,1.02,0.12; sword to_on=0.16,1,-0.22 edge=front
+at 7.56 p2_guard linear: hips fwd=4.64 up=-0.27 right=0; foot_l on=5.04,0,-0.22; foot_r on=4.18,0,0.26 point=15; hand_r on=5.08,1.42,0.18; sword to_on=0.1,-1,-0.3 edge=front
+at 7.62 p2_guard linear: hips fwd=4.61 up=-0.28 right=0; foot_l on=5.04,0,-0.22; foot_r on=4.18,0,0.26 point=15; hand_r on=5.04,1.42,0.18; sword to_on=0.08,-1,-0.3 edge=front
+at 7.69 p2_slip_l linear: hips fwd=4.56 up=-0.31 right=-0.1; foot_l on=4.96,0,-0.22; foot_r on=4.1,0,0.26 point=15; hand_r on=4.86,0.95,0.2; sword to_on=0.4,0.7,0.5 edge=front
+at 7.78 p2_wall: hips fwd=4.5 up=-0.24 right=0; foot_l on=4.9,0,-0.22; foot_r on=4.04,0,0.26 point=15; hand_r on=4.86,0.98,0.26; sword to_on=0.1,0.8,-0.62 edge=front
+at 7.88 p2_wall: hips fwd=4.5 up=-0.25 right=0; foot_l on=4.9,0,-0.22; foot_r on=4.04,0,0.26 point=15; hand_r on=4.92,0.98,0.26; sword to_on=0.1,0.8,-0.62 edge=front
+at 7.94 p2_wall linear: hips fwd=4.44 up=-0.32 right=0; foot_l on=4.86,0,-0.22; foot_r on=3.84,0,0.28 point=20; hand_r on=4.88,0.96,0.26; sword to_on=0.12,0.8,-0.62 edge=front
+at 8.08 p2_wall out: hips fwd=4.18 up=-0.37 right=0; foot_l on=4.62,0,-0.22; foot_r on=3.56,0,0.28 point=20; hand_r on=4.6,0.92,0.26; sword to_on=0.12,0.8,-0.62 edge=front
+at 8.24 p2_wall linear: hips fwd=4.16 up=-0.38 right=0; foot_l on=4.62,0,-0.22; foot_r on=3.56,0,0.28 point=20; hand_r on=4.58,0.92,0.26; sword to_on=0.12,0.8,-0.62 edge=front
+at 8.32 p2_side: hips fwd=4.4 up=-0.26 right=0; foot_l on=4.84,0,-0.18; foot_r on=3.94,0,0.26; hand_r on=4.54,1.18,0.34; sword to_on=-0.55,0.45,0.75
+at 8.4 p2_sweep linear: hips fwd=4.9 up=-0.27 right=0; foot_l on=5.4,0,-0.18; foot_r on=4.28,0,0.24 point=35; hand_r on=5.42,1.2,0.02; sword to_on=0.95,0.12,-0.2 edge=left
+at 8.45 p2_sweep out: hips fwd=4.94 up=-0.27 right=0; foot_l on=5.4,0,-0.18; foot_r on=4.28,0,0.24 point=35; hand_r on=5.3,1.24,-0.3; sword to_on=0.3,0.25,-1 edge=left
+at 8.55 p2_high: hips fwd=5.16 up=-0.12 right=0; foot_l on=5.56,0,-0.18; foot_r on=4.76,0,0.24; hand_r on=5.22,1.66,0.1; sword to_on=-0.7,0.6,0.1
+at 8.61 p2_high: hips fwd=5.18 up=-0.1 right=0; foot_l on=5.56,0,-0.18; foot_r on=4.76,0,0.24; hand_r on=5.22,1.68,0.1; sword to_on=-0.72,0.6,0.1
+at 8.67 p2_chop linear: hips fwd=5.42 up=-0.3 right=0; foot_l on=5.94,0,-0.18; foot_r on=4.72,0,0.24 point=40; hand_r on=6.028,0.99,0.109; sword to_on=0.72,0.62,-0.42 edge=down
+at 8.78 p2_chop out: hips fwd=5.56 up=-0.33 right=0; foot_l on=6.1,0,-0.18; foot_r on=4.84,0,0.24 point=40; hand_r on=6.077,1.095,0.166; sword to_on=0.72,0.6,-0.42 edge=down
+at 9 p2_chop linear: hips fwd=5.58 up=-0.34 right=0; foot_l on=6.1,0,-0.18; foot_r on=4.84,0,0.24 point=40; hand_r on=6.144,0.827,0.051; sword to_on=0.72,0.6,-0.42 edge=down
+at 9.08 p2_high linear: hips fwd=5.75 up=-0.14 right=0; foot_l on=6.13,0,-0.2; foot_r on=5.29,0,0.26; hand_r on=5.91,1.56,0.16; sword to_on=-0.2,0.95,0.2
+at 9.18 p2_guard linear: hips fwd=5.67 up=-0.25 right=0; foot_l on=6.07,0,-0.22; foot_r on=5.21,0,0.26 point=15; hand_r on=6.09,1.02,0.1; sword to_on=0.18,1,-0.05 edge=front
+at 9.23 p2_guard linear: hips fwd=5.64 up=-0.26 right=0; foot_l on=6.07,0,-0.22; foot_r on=5.21,0,0.26 point=15; hand_r on=6.05,1.02,0.1; sword to_on=0.16,1,-0.05 edge=front
+at 9.3 p2_slip_r linear: hips fwd=5.57 up=-0.32 right=0.1; foot_l on=5.97,0,-0.22; foot_r on=5.11,0,0.26 point=15; hand_r on=5.87,0.95,0.3; sword to_on=0.35,0.75,0.55 edge=front
+at 9.34 p2_slip_r linear: hips fwd=5.56 up=-0.32 right=0.11; foot_l on=5.97,0,-0.22; foot_r on=5.11,0,0.26 point=15; hand_r on=5.86,0.95,0.3; sword to_on=0.35,0.75,0.55 edge=front
+at 9.42 p2_guard linear: hips fwd=5.49 up=-0.27 right=0; foot_l on=5.89,0,-0.22; foot_r on=5.03,0,0.26 point=15; hand_r on=5.93,1.42,0.18; sword to_on=0.1,-1,-0.3 edge=front
+at 9.48 p2_guard linear: hips fwd=5.47 up=-0.27 right=0; foot_l on=5.89,0,-0.22; foot_r on=5.03,0,0.26 point=15; hand_r on=5.9,1.4,0.18; sword to_on=0.08,-1,-0.3 edge=front
+at 9.62 p2_under: hips fwd=5.47 up=-0.16 right=0; foot_l on=5.87,0,-0.22; foot_r on=5.01,0,0.26 point=15; hand_r on=5.45,1.62,0.26; sword to_on=0.92,0.1,-0.36 edge=up
+at 9.72 p2_under: hips fwd=5.47 up=-0.17 right=0; foot_l on=5.87,0,-0.22; foot_r on=5.01,0,0.26 point=15; hand_r on=5.43,1.64,0.26; sword to_on=0.92,0.1,-0.36 edge=up
+at 9.78 p2_under linear: hips fwd=5.47 up=-0.26 right=0; foot_l on=5.87,0,-0.22; foot_r on=5.01,0,0.26 point=15; hand_r on=5.45,1.6,0.26; sword to_on=0.92,0.1,-0.36 edge=up
+at 9.84 p2_under out: hips fwd=5.45 up=-0.44 right=0; foot_l on=5.91,0,-0.26; foot_r on=4.83,0,0.3 point=30; hand_r on=5.45,1.42,0.26; sword to_on=0.92,0.1,-0.36 edge=up
+at 10.12 p2_under linear: hips fwd=5.45 up=-0.46 right=0; foot_l on=5.91,0,-0.26; foot_r on=4.83,0,0.3 point=30; hand_r on=5.45,1.4,0.26; sword to_on=0.92,0.1,-0.36 edge=up
+at 10.18 p2_coil linear: hips fwd=5.39 up=-0.42 right=0; foot_l on=5.85,0,-0.24; foot_r on=4.81,0,0.3; hand_r on=5.33,1.36,0.46; sword to_on=-0.55,0.45,0.7
+at 10.25 p2_coil out: hips fwd=5.33 up=-0.4 right=0; foot_l on=5.79,0,-0.2; foot_r on=4.77,0,0.3; hand_l on=5.67,1.02,-0.1; hand_r on=5.17,0.84,0.34; sword to_on=-0.9,-0.2,0.4
+at 10.31 p2_coil: hips fwd=5.31 up=-0.42 right=0; foot_l on=5.79,0,-0.2; foot_r on=4.77,0,0.3; hand_l on=5.65,1.02,-0.1; hand_r on=5.13,0.84,0.34; sword to_on=-0.9,-0.2,0.4
+at 10.37 p2_cut linear: hips fwd=5.31 up=-0.24 right=0; foot_l on=5.91,0,-0.16; foot_r on=4.61,0,0.24 point=40; hand_r on=5.87,1.08,0.1; sword to_on=0.95,0.16,-0.1 edge=left+up
+at 10.42 p2_through linear: hips fwd=5.55 up=-0.2 right=0; foot_l on=6.15,0,-0.16; foot_r on=4.85,0,0.24 point=40; hand_r on=5.89,1.56,-0.34; sword to_on=0.35,0.8,-0.45 edge=left+up
+at 10.74 p2_through: hips fwd=5.59 up=-0.21 right=0; foot_l on=6.15,0,-0.16; foot_r on=4.85,0,0.24 point=40; hand_r on=5.92,1.57,-0.34; sword to_on=0.32,0.8,-0.45 edge=left+up
+at 10.945 p2_through: hips fwd=5.61 up=-0.21 right=0; foot_l on=6.15,0,-0.16; foot_r on=4.85,0,0.24 point=40; hand_r on=5.94,1.57,-0.34; sword to_on=0.32,0.8,-0.45 edge=left+up
+at 11.015 p2_fold linear: hips fwd=5.47 up=0.24 right=0; hand_r on=5.77,1.4,0.55; sword to_on=-0.6,0.7,0.45
+at 11.2 p2_fold linear: hips fwd=5.39 up=0.28 right=0; hand_r on=5.69,1.42,0.55; sword to_on=-0.6,0.7,0.45
+at 11.3 p2_hurt: hips fwd=5.28 up=-0.25 right=0; foot_l on=5.72,0,-0.26; foot_r on=4.76,0,0.3 point=10; hand_l on=5.6,0.98,0.05; hand_r on=5.68,0.9,0.34; sword to_on=0.35,-0.85,0.2
+at 11.5 p2_hurt out: hips fwd=5.16 up=-0.33 right=0; foot_l on=5.62,0,-0.26; foot_r on=4.6,0,0.3 point=10; hand_l on=5.48,0.9,0.05; hand_r on=5.56,0.9,0.34; sword to_on=0.35,-0.85,0.2
+at 11.83 p2_hurt linear: hips fwd=5.2 up=-0.24 right=0; foot_l on=5.64,0,-0.26; foot_r on=4.68,0,0.3 point=10; hand_l on=5.52,0.98,0.05; hand_r on=5.6,0.9,0.34; sword to_on=0.35,-0.85,0.2
+at 11.97 p2_step: hips fwd=5.7 up=-0.26 right=0; foot_l on=6.14,0,-0.3; foot_r on=5.24,0,0.4; hand_l on=5.95,1,0.05; hand_r on=5.84,0.96,0.46; sword to_on=0.1,-0.25,0.96
+at 12.1 swready out: hips fwd=6.26 up=-0.29 right=0
+at 12.44 swready stop: hips fwd=6.3 up=-0.27 right=0
+event 7.43 block sword
+event 7.56 block sword
+event 9.18 block sword
+event 9.42 block sword
+event 7.94 block sword
+event 8.67 block sword
+event 9.78 block sword
+grip hand_l sword at=-0.16 6.88-7.19
+grip hand_l sword at=-0.16 7.42-7.5
+grip hand_l sword at=0.60 7.78-8.26
+grip hand_l sword at=-0.16 8.36-9.36
+grip hand_l sword at=0.72 9.6-10.14
+grip hand_l sword at=-0.16 12.1-12.44
+event 8.34-8.45 trail sword
+event 8.61-8.67 trail sword
+event 10.31-10.42 trail sword
+event 10.37 hit sword
+event 7.18-7.29 dash hips
+event 7.36-7.88 skid hips
+event 7.94-8.08 skid foot_r
+event 8.32-8.78 dash hips
+event 9-9.48 skid hips
+event 10.12-10.42 dash hips
+event 11.3-11.5 skid hips
+event 11.83-12.1 dash hips
+wave chest bend=2 every=0.7 on=11.48-12.38
+wave chest bend=0.8 twist=0.8 every=0.12 on=7.98-8.24
+wave chest bend=0.8 twist=0.8 every=0.12 on=8.7-9
+wave chest bend=1 twist=0.8 every=0.12 on=9.82-10.12
+freeze 7.95 0.07
+freeze 8.68 0.07
+freeze 9.8 0.08
+freeze 10.371 0.09
+freeze 10.98 0.13
+// part 3
+pose p3_swready: hips turn=40 bend=12; spine bend=10 twist=8; chest bend=6 twist=8; neck bend=-4 twist=-20; head twist=-36 bend=-14; arm_l swing=47 spread=5 twist=8; elbow_l bend=60; hand_l at=0.08,0.90,0.17; arm_r swing=-20 twist=56; elbow_r bend=60; hand_r at=-0.10,0.96,0.24; sword to=-1,-0.25,0.11 edge=down; foot_l at=0.34,0,-0.37; foot_r at=-0.44,0,0.50
+pose p3_coil: hips turn=66 bend=14 lean=0; spine bend=8 twist=14; chest bend=4 twist=16; neck bend=-4 twist=-34; head twist=-52 bend=-12; arm_l swing=60 spread=40; elbow_l bend=50; arm_r twist=20; hand_r at=-0.02,1.22,0.50; sword to=-0.75,0.12,0.60 edge=right; foot_l at=0.42,0,0.02; foot_r at=-0.50,0,0.22
+pose p3_cut: hips turn=-22 bend=8; spine bend=6 twist=-14; chest bend=2 twist=-16; neck twist=16; head twist=34 bend=-4; hand_r at=0.52,1.36,-0.22; sword to=0.86,0.06,-0.50 edge=left; arm_l swing=-45 spread=60; elbow_l bend=25; foot_l at=0.46,0,-0.12; foot_r at=-0.56,0,0.24 point=35
+pose p3_up: hips turn=20 bend=-34; spine bend=-20; chest bend=-22; neck bend=-22; head bend=-34; arm_l swing=-30 spread=48; arm_r swing=-20 spread=70; elbow_l bend=12; elbow_r bend=16; leg_l swing=4 spread=6; leg_r swing=-22 spread=10; knee_l bend=14; knee_r bend=40; feet point=45; sword to=-0.9,0.3,0.5
+pose p3_struck: hips turn=20 bend=-30; spine bend=-18; chest bend=-20; neck bend=-22; head bend=-34; arm_l swing=-30 spread=60; elbow_l bend=12; arm_r swing=130 spread=60; elbow_r bend=16; sword to=-0.5,0.8,0.4; leg_l swing=22 spread=6; leg_r swing=-14 spread=10; knee_l bend=10; knee_r bend=30; feet point=45
+pose p3_float: hips turn=20 bend=-40; spine bend=-12; chest bend=-14; neck bend=-16; head bend=-26; arm_l swing=-20 spread=60; arm_r swing=-20 spread=74; elbows bend=20; leg_l swing=16 spread=6; leg_r swing=-6 spread=10; knee_l bend=30; knee_r bend=60; feet point=40; sword to=-0.7,0.5,0.7
+pose p3_fold: hips turn=20 bend=20; spine bend=30; chest bend=20; neck bend=6; head bend=4; arm_l swing=30 spread=50; arm_r swing=-10 spread=70; elbow_l bend=14; elbow_r bend=14; leg_l swing=34 spread=8; leg_r swing=6 spread=12; knee_l bend=16; knee_r bend=40; feet point=45; sword to=-0.8,-0.3,0.7
+pose p3_jaw: hips turn=46 bend=-30 lean=-6; spine bend=-20 twist=12; chest bend=-20 twist=16; neck bend=-22 twist=20; head bend=-26 twist=36; arm_l swing=20 spread=70; arm_r swing=-40 spread=70; elbows bend=16; leg_l swing=20 spread=6; leg_r swing=-14 spread=12; knee_l bend=40; knee_r bend=60; feet point=40; sword to=-0.8,0.2,0.7
+pose p3_side: hips turn=10 bend=-20; spine bend=30; chest bend=18; neck bend=14; head bend=16; arm_l swing=74 spread=50; arm_r swing=20 spread=84; elbows bend=12; leg_l swing=40 spread=10; leg_r swing=12 spread=16; knee_l bend=10; knee_r bend=34; feet point=40; sword to=-0.6,0.3,0.8
+pose p3_limp: hips turn=20 bend=-86; spine bend=-16; chest bend=-14; neck bend=-20; head bend=-30; arm_l swing=-50 spread=55; arm_r swing=-40 spread=70; elbows bend=18; leg_l swing=-22 spread=8; leg_r swing=-5 spread=12; knee_l bend=35; knee_r bend=60; feet point=35; sword to=-0.9,-0.4,0.5
+pose p3_bent: hips turn=20 bend=-78; spine bend=26; chest bend=24; neck bend=12; head bend=16; arm_l swing=86 spread=50; arm_r swing=60 spread=70; elbow_l bend=10; elbow_r bend=16; leg_l swing=84 spread=18; leg_r swing=60 spread=20; knee_l bend=6; knee_r bend=28; feet point=35; sword to=-0.6,0.7,0.6
+pose p3_crash: hips turn=20 bend=-90; spine bend=2; head bend=-6; arm_l swing=70 spread=60; arm_r swing=30 spread=80; elbows bend=16; leg_l swing=66 spread=16; leg_r swing=44 spread=20; knee_l bend=16; knee_r bend=40; feet point=20; sword to=-0.7,0.5,0.7
+pose p3_lie: hips turn=20 bend=-90; head twist=20 bend=4; arm_l swing=2 spread=118; elbow_l bend=8; arm_r swing=2 spread=48; elbow_r bend=6; leg_l swing=38 spread=8; knee_l bend=75; leg_r swing=2 spread=16; knee_r bend=6; feet point=30; sword to=-0.45,0.02,0.89 edge=front
+freeze 12.96 0.12
+freeze 13.57 0.04
+freeze 13.87 0.04
+freeze 14.19 0.04
+freeze 14.68 0.10
+freeze 14.84 0.16
+at 12.52 p3_coil snap: hips up=-0.30 fwd=6.22
+at 12.66 p3_coil: hips up=-0.31 fwd=6.2
+at 12.69 p3_cut linear: hips up=-0.25 fwd=6.36 turn=14; head twist=6; hand_r at=0.50,1.34,0.20; sword to=0.90,0.05,0.45 edge=left
+at 12.72 p3_cut linear: hips up=-0.22 fwd=6.5
+at 12.88 p3_cut: hips up=-0.22 fwd=6.53
+at 12.91 p3_cut linear: hips up=-0.20 fwd=6.54
+at 12.96 p3_struck linear: hips up=0.12 fwd=6.53
+at 12.99 p3_struck linear: hips up=0.35 fwd=6.54
+at 13.1 p3_up linear: hips up=1.35 fwd=6.64
+at 13.26 p3_up: hips up=2.55 fwd=6.74 bend=-44
+at 13.46 p3_float: hips up=3.02 fwd=6.8
+at 13.55 p3_float: hips up=3.05 fwd=6.8
+at 13.61 p3_fold linear: hips up=3.12 fwd=6.66
+at 13.72 p3_fold: hips up=3.15 fwd=6.62
+at 13.85 p3_float: hips up=3.18 fwd=6.72 bend=-10
+at 13.91 p3_jaw linear: hips up=3.26 fwd=6.68
+at 14.02 p3_jaw: hips up=3.30 fwd=6.64
+at 14.1 p3_jaw: hips up=3.30 fwd=6.56
+at 14.17 p3_float: hips up=3.26 fwd=6.6
+at 14.23 p3_side linear: hips up=3.28 fwd=6.56
+at 14.34 p3_side: hips up=3.30 fwd=6.5
+at 14.48 p3_limp: hips up=3.34 fwd=6.58
+at 14.65 p3_limp: hips up=3.34 fwd=6.62
+at 14.68 p3_bent linear: hips up=3.10 fwd=6.58
+at 14.82 p3_crash linear: hips up=-0.84 fwd=6.28
+at 14.88 p3_crash: hips up=-0.85 fwd=6.27
+at 15 p3_limp: hips up=-0.36 fwd=6.14
+at 15.14 p3_lie linear: hips fwd=6.02
+at 15.94 p3_lie stop: hips fwd=6
+event 12.66-12.74 trail sword
+event 12.72 cut sword
+event 12.96-13.44 trail chest
+event 14.68-14.82 trail chest
+event 14.82 wall_hit chest
+event 14.82 land chest
+event 15.14 land hips
+// part 4
+freeze 19.27 0.2
+pose p4_lie: hips turn=20 bend=-90; head twist=20 bend=4; arm_l swing=2 spread=118; elbow_l bend=8; arm_r swing=2 spread=48; elbow_r bend=6; leg_l swing=38 spread=8; knee_l bend=75; leg_r swing=2 spread=16; knee_r bend=6; feet point=30; sword to=-0.45,0.02,0.89 edge=front
+pose p4_coil: hips turn=20 bend=-142; spine bend=22; chest bend=20; neck bend=22; head bend=14; hand_l at=-0.52,0.05,-0.26; hand_r at=-0.50,0.07,0.30; sword to=-0.75,0.03,0.66; leg_l swing=112 spread=4; leg_r swing=96 spread=6; knee_l bend=22; knee_r bend=44; feet point=25
+pose p4_whip: hips turn=25 bend=-62; spine bend=-24; chest bend=-22; neck bend=-6; head bend=-10; arm_l swing=125 spread=35; arm_r swing=105 spread=60; elbows bend=15; sword to=-0.5,0.5,0.7; legs swing=-16 spread=8; knee_l bend=55; knee_r bend=75; feet point=20
+pose p4_crouch: hips turn=42 bend=32; spine bend=18 twist=-6; chest bend=8 twist=-8; neck bend=-8; head bend=-34 twist=-12; arm_l swing=75 spread=30; elbow_l bend=25; arm_r swing=20 spread=88; elbow_r bend=20; sword to=0.25,0.35,0.9; foot_l on=6.106,0,-0.141 point=20; foot_r on=7.393,0,0.141
+pose p4_to_hip: hips turn=34 bend=24; spine bend=16 twist=-20; chest bend=8 twist=-20; neck bend=-8; head twist=14 bend=-26; arm_r swing=60 spread=10; elbow_r bend=70; hand_r at=0.46,1.12,-0.06; sword to=-0.15,0.75,-0.65; hand_l at=0.12,0.80,-0.28; foot_l on=6.106,0,-0.141; foot_r on=7.393,0,0.141
+pose p4_low: hips turn=45 bend=24; spine bend=16 twist=-22; chest bend=8 twist=-22; neck bend=-8; head twist=0 bend=-24; arm_r swing=29 spread=10 twist=6; elbow_r bend=70; hand_r at=0.24,0.68,-0.25; sword to=-1,-0.14,-0.45 edge=0.10,1,-0.20; hand_l at=0.06,0.70,-0.26; foot_l on=6.106,0,-0.141; foot_r on=7.393,0,0.141
+pose p4_across: hips turn=10 bend=24; spine bend=10 twist=-4; chest bend=4; neck bend=-8; head bend=-16; arm_r swing=58 spread=-2; elbow_r bend=20; hand_r at=0.66,1.10,0.30; sword to=0.70,0.06,0.70 edge=right; arm_l swing=-30 spread=40; elbow_l bend=50; foot_l at=-0.74,0.12,0.05; foot_r at=0.57,0.10,0
+pose p4_past: hips turn=14 bend=20; spine bend=8 twist=14; chest bend=2 twist=16; neck bend=-6 twist=-6; head twist=-24 bend=-12; arm_r swing=70 spread=30; elbow_r bend=6; hand_r at=0.78,1.16,0.22; sword to=0.97,0.24,0.10 edge=right; arm_l swing=-55 spread=30; elbow_l bend=20; foot_l on=18.166,0,-0.083; foot_r on=19.472,0,0.116
+pose p4_click = p4_past: head twist=-24 bend=4; neck bend=2; hand_r at=0.74,0.98,0.24; sword to=0.86,-0.50,0.10 edge=down
+pose p4_calm: hips turn=34 bend=2; spine bend=4 twist=4; chest bend=-2 twist=4; neck bend=2 twist=-8; head twist=-20 bend=8; arm_l swing=4 spread=12; elbow_l bend=18; arm_r swing=26 spread=22; elbow_r bend=14; sword to=0.86,-0.46,0.10 edge=down; foot_l on=18.166,0,-0.083; foot_r on=18.780,0,0.228
+pose p4_glance = p4_calm: hips turn=48; spine twist=16; chest twist=18; neck twist=26; head twist=52 bend=-2
+pose p4_turning: hips turn=125 bend=6; spine bend=6 twist=10; chest bend=2 twist=12; neck twist=22; head twist=40 bend=-6; arm_l swing=10 spread=14; elbow_l bend=24; arm_r swing=10 spread=26; elbow_r bend=16; sword to=0.86,-0.46,0.20 edge=down; foot_l on=18.166,0,-0.083; foot_r on=18.450,0,-0.241
+pose p4_facing: hips turn=220 bend=6; spine bend=6 twist=-6; chest bend=0 twist=-8; neck bend=0 twist=-10; head twist=-16 bend=-6; arm_l swing=14 spread=14; elbow_l bend=30; arm_r swing=34 spread=20; elbow_r bend=16; sword to=0.90,-0.40,0.12 edge=down; foot_l on=18.166,0,-0.083; foot_r on=19.073,0,-0.011
+pose p4_shield: hips turn=220 bend=22; spine bend=16 twist=-4; chest bend=8 twist=-4; neck bend=4 twist=-10; head twist=-14 bend=4; hand_l at=0.44,1.40,-0.06; arm_l spread=30; arm_r swing=-20 spread=50; elbow_r bend=20; sword to=-0.6,-0.35,0.7; foot_l on=18.502,0,0.065; foot_r on=19.825,0,0.013 point=15
+pose p4_swready: hips turn=220 bend=12; spine bend=10 twist=8; chest bend=6 twist=8; neck bend=-4 twist=-20; head twist=-36 bend=-14; arm_l swing=47 spread=5 twist=8; elbow_l bend=60; hand_l at=0.08,0.90,0.17; arm_r swing=-20 twist=56; elbow_r bend=60; hand_r at=-0.10,0.96,0.24; sword to=-1,-0.25,0.11 edge=down; foot_l at=0.34,0,-0.37; foot_r at=-0.44,0,0.50
+at 16.22 p4_lie stop: hips fwd=6.0
+at 16.36 p4_coil snap: hips up=-0.50 fwd=5.80
+at 16.47 p4_coil: hips up=-0.51 fwd=5.77
+at 16.56 p4_whip linear: hips up=-0.05 fwd=6.25
+at 16.68 p4_whip: hips up=0.16 fwd=6.55 bend=-30
+at 16.8 p4_crouch: hips up=-0.40 fwd=6.85
+at 16.94 p4_crouch stop: hips up=-0.43 fwd=6.87
+at 17.06 p4_to_hip: hips up=-0.30 fwd=6.87
+at 17.18 p4_low snap: hips up=-0.36 fwd=6.87
+at 17.74 p4_low: hips up=-0.375 fwd=6.86; chest bend=4; head bend=-22
+at 18.39 p4_low stop: hips up=-0.41 fwd=6.82
+at 18.425 p4_low linear: hips up=-0.41 fwd=6.90 right=-0.06
+at 18.455 p4_across linear: hips up=-0.36 fwd=8.95 right=-0.58; hand_r at=0.72,1.06,0.12; sword to=0.95,0.05,-0.20 edge=right
+at 18.47 p4_across linear: hips up=-0.32 fwd=9.45 right=-0.66
+at 18.52 p4_past linear: hips up=-0.30 fwd=18.3 right=-0.05; foot_l at=-0.72,0.02,0.32; foot_r at=0.51,0.02,-0.16
+at 18.62 p4_past out: hips up=-0.34 fwd=18.9 right=0
+at 19.14 p4_past stop: hips up=-0.35 fwd=18.95 right=0
+at 19.21 p4_click snap: hips up=-0.33 fwd=18.95
+at 20.24 p4_click stop: hips up=-0.32 fwd=18.95
+at 20.56 p4_click: hips up=-0.24 fwd=18.74; foot_r on=19.1,0.06,0.16; head twist=-24 bend=6; hand_r at=0.60,0.98,0.34; sword to=0.82,-0.55,0.14
+at 20.73 p4_calm: hips up=-0.13 fwd=18.62; foot_r on=18.90,0.07,0.17
+at 20.89 p4_calm stop: hips up=-0.07 fwd=18.55
+at 21.19 p4_calm stop: hips up=-0.07 fwd=18.55
+at 21.59 p4_glance stop: hips up=-0.07 fwd=18.55
+at 21.89 p4_glance: hips turn=84 up=-0.07 fwd=18.55; foot_r on=18.72,0.08,0.16
+at 22.14 p4_turning: hips up=-0.07 fwd=18.55
+at 22.36 p4_turning: hips up=-0.07 fwd=18.58 turn=150; foot_r on=18.450,0,-0.241 point=25
+at 22.56 p4_facing: hips up=-0.07 fwd=18.60 turn=195; foot_r on=18.92,0.12,0.08
+at 22.79 p4_facing stop: hips up=-0.09 fwd=18.62
+at 23.74 p4_facing stop: hips up=-0.12 fwd=18.62
+at 23.8 p4_facing linear: hips up=-0.17 fwd=18.74; arm_r swing=20 spread=50; elbow_r bend=16; sword to=0.10,-0.10,1; foot_r on=19.3,0.08,-0.03
+at 23.88 p4_shield: hips up=-0.24 fwd=18.92; foot_r at=-0.4,0.08,0.4
+at 23.96 p4_shield out: hips up=-0.30 fwd=19.0
+at 25.04 p4_shield stop: hips up=-0.32 fwd=19.04
+at 25.26 p4_shield: hips up=-0.31 fwd=19.02; foot_r on=19.726,0.05,-0.056; hand_l at=0.32,1.2,0.04
+at 25.44 p4_swready out: hips up=-0.29 fwd=19
+at 25.74 p4_swready stop: hips up=-0.27 fwd=19
+wave chest bend=1.2 every=1.6 on=19.34-20.74
+wave chest bend=1 every=1.5 on=22.84-23.74
+wave chest twist=1 every=0.12 on=23.94-25.04
+event 16.44 jump hips
+event 16.46-16.6 trail foot_l
+event 16.8 land foot_r
+event 17.18 sheathe sword
+event 18.43 draw sword
+event 18.43-18.64 dash hips
+event 18.43-18.56 trail sword
+event 18.47 cut sword
+event 19.24 heavy_hit sword
+event 23.84-23.99 skid foot_r
+// part 5
+pose p5_swready: hips turn=220 bend=12; spine bend=10 twist=8; chest bend=6 twist=8; neck bend=-4 twist=-20; head twist=-36 bend=-14; arm_l swing=47 spread=5 twist=8; elbow_l bend=60; hand_l at=0.08,0.90,0.17; arm_r swing=-20 twist=56; elbow_r bend=60; hand_r at=-0.10,0.96,0.24; sword to=-1,-0.25,0.11 edge=down; foot_l at=0.34,0,-0.37; foot_r at=-0.44,0,0.50
+pose p5_center: hips turn=204 bend=3; spine bend=3 twist=-4; chest bend=0 twist=-6; neck twist=-4; head twist=-8 bend=4; arm_r twist=10; hand_r on=18.6,1.02,-0.04; sword to_on=-0.75,0.66,0 edge=-0.66,-0.75,0; foot_l on=18.502,0,0.065; foot_r on=19.5,0,-0.2
+pose p5_lift: hips turn=198 bend=0; spine bend=-2 twist=-4; chest bend=-6 twist=-6; neck twist=-2; head twist=-6 bend=-2; hand_r on=18.6,1.5,-0.04; sword to_on=-0.25,1,0 edge=-1,-0.25,0; foot_l on=18.502,0,0.065; foot_r on=19.5,0,-0.2
+pose p5_high: hips turn=196 bend=-2; spine bend=-6 twist=-4; chest bend=-10 twist=-4; neck bend=-2 twist=-2; head twist=-6 bend=-4; hand_r on=18.98,1.9,-0.05; sword to_on=0.1,1,0 edge=-1,0.1,0; foot_l on=18.502,0,0.065; foot_r on=19.5,0,-0.2
+pose p5_wind: hips turn=206 bend=-6; spine bend=-10 twist=4; chest bend=-14 twist=2; neck bend=2 twist=-8; head twist=-16 bend=0; hand_r on=19.16,1.8,-0.06; sword to_on=0.75,0.66,0 edge=-0.66,0.75,0; foot_l on=18.502,0,0.065; foot_r on=19.5,0,-0.2 point=20
+pose p5_draw: hips turn=218 bend=6; spine bend=6 twist=2; chest bend=2 twist=2; neck twist=-14; head twist=-26 bend=-4; arm_l swing=30; elbow_l bend=50; hand_l on=18.78,0.95,-0.02; hand_r on=18.8,0.88,-0.4; sword to_on=-0.35,-0.45,-0.85; foot_l on=18.502,0,0.065; foot_r on=19.659,0,-0.1
+pose p5_cut: hips turn=166 bend=14; spine bend=8 twist=6; chest bend=2 twist=6; neck bend=-4; head twist=2 bend=-16; hand_r on=17.88,1.02,-0.02; sword to_on=-0.72,0.7,0 edge=-0.7,-0.72,0; foot_r on=18.14,0,-0.16; foot_l on=19.32,0,0.2 point=35
+at 26.29 p5_swready: hips up=-0.25 fwd=19; chest bend=2 twist=8
+at 26.89 p5_swready stop: hips up=-0.28 fwd=19
+at 27.12 p5_swready: hips up=-0.27 fwd=19; hand_r on=19.22,0.93,-0.34; sword to_on=0.95,-0.3,-0.05 edge=down
+at 27.29 p5_draw: hips up=-0.26 fwd=19; arm_r swing=-20 twist=50; hand_r on=19.16,0.92,-0.42; sword to_on=0.75,-0.38,-0.55 edge=down
+at 27.44 p5_draw: hips up=-0.24 fwd=19; arm_r swing=-10 twist=35; hand_r on=19,0.9,-0.46; sword to_on=0.15,-0.42,-0.9 edge=down
+at 27.58 p5_draw: hips up=-0.21 fwd=19; arm_r twist=20; hand_r on=18.8,0.9,-0.36; sword to_on=-0.55,-0.2,-0.75 edge=down
+at 27.72 p5_center: hips up=-0.17 fwd=19; hand_r on=18.66,0.97,-0.14; sword to_on=-0.85,0.25,-0.3 edge=down; hand_l on=18.76,0.93,-0.02; foot_r on=19.57,0.06,-0.15
+at 27.92 p5_center stop: hips up=-0.14 fwd=19
+at 28.44 p5_center stop: hips up=-0.15 fwd=19
+at 29.54 p5_lift: hips up=-0.10 fwd=19
+at 30.64 p5_high stop: hips up=-0.10 fwd=19
+at 32.34 p5_high stop: hips up=-0.08 fwd=18.99; hand_r on=18.98,1.93,-0.05
+at 32.84 p5_high: hips up=-0.08 fwd=18.99; hand_r on=18.98,1.93,-0.05
+at 32.94 p5_wind snap: hips up=-0.16 fwd=19.05
+at 33.04 p5_wind: hips up=-0.17 fwd=19.05
+at 33.12 p5_cut snap: hips up=-0.33 fwd=18.58
+at 33.34 p5_cut: hips up=-0.35 fwd=18.56
+at 34.44 p5_cut out: hips up=-0.33 fwd=19.04; hand_r on=18.58,1.06,-0.02; sword to_on=-0.45,0.89,0 edge=-0.89,-0.45,0; foot_r on=18.6,0,-0.16; foot_l on=19.78,0,0.2 point=35; hips bend=2; spine bend=-2; chest bend=-6; neck bend=6; head bend=-4
+at 35.09 p5_cut: hips up=-0.35 fwd=19.08; hand_r on=18.64,1.05,-0.02; sword to_on=-0.42,0.91,0 edge=-0.91,-0.42,0; foot_r on=18.64,0,-0.16; foot_l on=19.82,0,0.2 point=35; hips bend=2; spine bend=-2; chest bend=-6; neck bend=6; head bend=-4
+at 35.24 p5_cut snap: hips up=-0.4 fwd=19.08; hand_r on=18.32,0.98,-0.02; sword to_on=-0.72,0.7,0 edge=-0.7,-0.72,0; foot_r on=18.64,0,-0.16; foot_l on=19.82,0,0.2 point=35; hips bend=22; spine bend=12; chest bend=4; neck bend=-8; head bend=-26
+at 35.84 p5_cut: hips up=-0.41 fwd=19.08; hand_r on=18.32,0.97,-0.02; sword to_on=-0.7,0.72,0 edge=-0.72,-0.7,0; foot_r on=18.64,0,-0.16; foot_l on=19.82,0,0.2 point=35; hips bend=22; spine bend=12; chest bend=4; neck bend=-8; head bend=-26
+at 35.99 p5_cut snap: hips up=-0.33 fwd=19.04; hand_r on=18.32,1.04,-0.02; sword to_on=-0.74,0.68,0 edge=-0.68,-0.74,0; foot_r on=18.6,0,-0.16; foot_l on=19.82,0,0.2 point=35; hips bend=20; spine bend=6; chest bend=-6; neck bend=-12; head bend=-38
+at 36.74 p5_cut: hips up=-0.35 fwd=19.04; hand_r on=18.32,1.02,-0.02; sword to_on=-0.72,0.7,0 edge=-0.7,-0.72,0; foot_r on=18.6,0,-0.16; foot_l on=19.82,0,0.2 point=35; hips bend=20; spine bend=6; chest bend=-6; neck bend=-12; head bend=-38
+at 37.69 p5_cut: hips up=-0.42 fwd=19.08; hand_r on=18.46,0.98,-0.02; sword to_on=-0.5,0.86,0 edge=-0.86,-0.5,0; foot_r on=18.64,0,-0.16; foot_l on=19.82,0,0.2 point=35; hips bend=22; spine bend=12; chest bend=4; neck bend=-8; head bend=-26
+at 37.99 p5_cut snap: hips up=-0.36 fwd=18.8; hand_r on=17.98,0.98,-0.02; sword to_on=-0.8,0.6,0 edge=-0.6,-0.8,0; foot_r on=18.36,0,-0.16; foot_l on=19.54,0,0.2 point=35; hips bend=26; spine bend=12; chest bend=-2; neck bend=-12; head bend=-38
+at 38.59 p5_cut stop: hips up=-0.37 fwd=18.78; hand_r on=17.96,0.97,-0.02; sword to_on=-0.8,0.6,0 edge=-0.6,-0.8,0; foot_r on=18.34,0,-0.16; foot_l on=19.52,0,0.2 point=35; hips bend=26; spine bend=12; chest bend=-2; neck bend=-12; head bend=-38
+grip hand_l sword at=-0.16 27.79-38.59
+wave chest bend=2 every=1.7 on=25.84-32.14
+wave chest bend=0.8 twist=0.6 every=0.13 on=33.34-35.14
+wave spine bend=0.6 every=0.17 on=33.34-35.14
+wave chest bend=1.6 twist=1.4 every=0.11 on=35.24-37.94
+wave hips lean=0.7 every=0.12 on=35.24-37.94
+wave chest bend=2.6 twist=2 every=0.09 on=37.99-38.59
+wave head bend=2 every=0.1 on=35.94-38.59
+event 25.74-38.59 aura chest
+event 28.44-32.84 charge sword
+event 33.02-33.14 dash hips
+event 33.04-33.14 trail sword
+event 33.12 block sword
+event 33.34-34.64 skid foot_r
+event 35.24 land foot_r
+event 37.79-37.99 dash hips
+event 35.99 power_up chest
+freeze 33.14 0.15
+// part 6
+pose p6_cut: hips turn=196 bend=30; spine bend=12 twist=-12; chest bend=4 twist=-14; neck bend=-8 twist=6; head twist=6 bend=-20; arm_r swing=60 spread=15; elbow_r bend=8; hand_r on=5.8,0.52,-0.24; sword to_on=-0.98,-0.02,-0.14 edge=down; arm_l swing=-50 spread=20; elbow_l bend=10; foot_l on=7.45,0,0.14 point=20; foot_r on=6.018,0,-0.105
+pose p6_rise: hips turn=208 bend=10; spine bend=8 twist=2; chest bend=4 twist=2; neck bend=2 twist=-6; head twist=-18 bend=2; arm_r swing=40 spread=20; elbow_r bend=25; hand_r at=0.48,1.0,0.26; sword to=0.80,0.52,0.30 edge=down; arm_l swing=5 spread=16; elbow_l bend=20; foot_l on=7.22,0.05,0.13 point=20; foot_r on=6.018,0,-0.105
+pose p6_flick: hips turn=204 bend=12; spine bend=8 twist=-4; chest bend=4 twist=-4; neck bend=4 twist=-4; head twist=-10 bend=4; arm_r swing=20 spread=45; elbow_r bend=8; hand_r on=6.08,0.76,-0.36; sword to_on=-0.84,-0.36,-0.20 edge=down; arm_l swing=-24 spread=16; elbow_l bend=18; foot_l on=7.102,0,0.117; foot_r on=6.018,0,-0.105
+pose p6_across: hips turn=200 bend=6; spine bend=6 twist=-4; chest bend=4 twist=-6; neck bend=8; head twist=-6 bend=12; arm_r swing=60 twist=25; elbow_r bend=50; hand_r at=0.45,1.12,-0.09; sword to=0.1,0.12,-1 edge=front; hand_l at=0.12,0.92,-0.26; foot_l on=7.102,0,0.117; foot_r on=6.018,0,-0.105
+pose p6_mouth: hips turn=203 bend=8; spine bend=7 twist=-14; chest bend=5 twist=-16; neck bend=6 twist=4; head twist=0 bend=12; arm_r swing=60 spread=20 twist=42; elbow_r bend=60; hand_r at=0.51,1.08,-0.23; sword to=-1,-0.26,-0.34 edge=0.10,1,-0.27; hand_l at=0.12,0.86,-0.26; foot_l on=7.102,0,0.117; foot_r on=6.018,0,-0.105
+pose p6_sheathed: hips turn=30 bend=16; spine bend=14 twist=-16; chest bend=8 twist=-18; neck bend=-6 twist=4; head twist=0 bend=-18; arm_r swing=30 twist=30; elbow_r bend=70; hand_r at=0.30,0.86,-0.20; sword to=-1,-0.30,-0.40 edge=0.10,1,-0.20; hand_l at=0.12,0.80,-0.28; foot_l at=-0.58,0,0.20; foot_r at=0.47,0,-0.15
+pose p6_nearly = p6_sheathed: hips turn=210; hand_r at=0.41,0.89,-0.23; neck bend=2; head bend=-4
+pose p6_bowed = p6_sheathed: neck bend=6; head bend=8
+at 38.6 p6_cut cut: hips up=-0.36 fwd=6.6
+at 40.19 p6_cut stop: hips up=-0.375 fwd=6.58
+at 40.64 p6_cut stop: hips up=-0.38 fwd=6.58
+at 41.05 p6_rise: hips up=-0.21 fwd=6.54
+at 41.15 p6_flick snap: hips up=-0.19 fwd=6.5
+at 41.74 p6_flick stop: hips up=-0.185 fwd=6.5
+at 42.09 p6_across: hips up=-0.19 fwd=6.5
+at 42.44 p6_mouth stop: hips up=-0.18 fwd=6.5
+at 42.79 p6_mouth stop: hips up=-0.185 fwd=6.5
+at 43.69 p6_nearly stop: hips up=-0.21 fwd=6.5
+at 43.95 p6_nearly stop: hips up=-0.215 fwd=6.5
+at 43.99 p6_sheathed snap: hips turn=210 up=-0.24 fwd=6.5
+at 44.11 p6_sheathed: hips turn=210 up=-0.24 fwd=6.5
+at 44.39 p6_bowed stop: hips turn=210 up=-0.24 fwd=6.5
+at 44.59 p6_bowed stop: hips turn=210 up=-0.24 fwd=6.5
+wave chest bend=1.6 every=1.6 on=38.59-40.59
+wave chest bend=1 every=1.2 on=41.59-43.79
+event 41.07-41.16 trail sword
+event 43.99 sheathe sword

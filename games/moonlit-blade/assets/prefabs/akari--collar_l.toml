@@ -1,0 +1,30 @@
+format = 1
+model = "8d8c8971efd96ba8c8297935fc200a62"
+size = [
+    3,
+    3,
+    4,
+]
+solid = 2
+description = "part of the model akari"
+source = "part of assets/clay/akari.clay"
+created = "2026-12-25T22:52:06Z"
+materials = [
+    [
+    641,
+    1,
+],
+    [
+    649,
+    1,
+],
+]
+
+[fine]
+model = "45a7f168ff5f854c130cbe343ecb0490"
+size = [
+    9,
+    9,
+    14,
+]
+detail = 4

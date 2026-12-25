@@ -14,6 +14,13 @@ local STYLES = {
     {key = "stone", name = "MOUNTAIN", what = "slow, wide and heavy", special = "Earth Breaker", color = "#ffc46b",
         damage = {34, 30, 48}, sounds = {"swing_heavy", "swing_heavy", "swing_heavy"}, wait = 8},
 }
+-- the two who come before the Moon Oni; people, not shadows: they bow out when beaten
+local RIVALS = {
+    akari = {key = "fire", name = "AKARI", title = "Akari", what = "the flame", color = "#ff8a3c", hp = 210, damage = 13, reach = 2.7, wait = 0.52,
+        special = "Falling Flame", sounds = {"swing_3", "swing_2", "swing_1"}, burst = "ember_burst", bye = "Akari bows. You are quick."},
+    toru = {key = "storm", name = "TORU", title = "Toru", what = "the storm", color = "#5fc8ff", hp = 240, damage = 12, reach = 3.4, wait = 0.5,
+        special = "Thunder Hammer", sounds = {"swing_wind", "swing_wind", "swing_heavy"}, burst = "storm_burst", bye = "Toru laughs. Good fight."},
+}
 local CUTTABLE = {bamboo = true, bamboo_b = true, bamboo_ring = true, bamboo_leaf = true, bamboo_leaf_b = true, straw = true, straw_b = true, rope = true}
 local HOME = {x = 6, y = 0.1, z = 1.2}
 local BELL = {x = 13, y = 1.2, z = 11.5}
@@ -127,7 +134,7 @@ end
 local function bar(f)
     return f.name .. "   " .. math.ceil(f.hp)
 end
-local fall
+local fall, slip, rival_special
 local function stop_acting(f) f.act = nil f.queued = nil end
 
 local function hurt(id, amount, by, from, shove, heavy, launch)
@@ -183,6 +190,10 @@ local function hurt(id, amount, by, from, shove, heavy, launch)
         f.busy = now() + (heavy and not f.foe and moves.knock.len or 0.36)
         f.reeling = clip == "knock"
         if f.foe and (f.down or f.state ~= "open") then f.state, f.till = f.down and "down" or "hurt", now() + rest end
+    end
+    if f.rival then   -- nobody holds these two in a corner: after a few blows they are gone, and come back angry
+        f.taken = (now() - f.last_hurt < 2.5 and f.taken or 0) + 1
+        if f.taken >= 4 and not f.down and not f.poise and f.hp > amount then f.taken = 0 slip(id, f) end
     end
     f.hp = math.max(0, f.hp - amount)
     f.last_hurt = now()
@@ -348,7 +359,7 @@ local function blade_step(id, f, a, e)
             -- the arc the blade leaves behind: a ribbon of lines along a smooth curve
             local px, py, pz, qx, qy, qz = world(math.max(0, k - 2))
             local nx, ny, nz, ox, oy, oz = world(math.min(m.n, k + 1))
-            local c = f.foe and "#ff4a3a" or f.style.color
+            local c = f.foe and not f.rival and "#ff4a3a" or f.style.color
             local w = math.clamp(v / 14, 0.35, 1)
             local ribs = f.foe and 3 or 5
             local lx, ly, lz, hx, hy, hz = ax, ay, az, bx, by, bz
@@ -727,12 +738,21 @@ local function spawn_foe(kind, x, z, delay)
     alive += 1
     game.after(delay or 0, function()
         local master = kind == "master"
-        local st = master and STYLES[4] or STYLES[game.random(1, 4)]
+        local rival = RIVALS[kind]
+        local st = rival or master and STYLES[4] or STYLES[game.random(1, 4)]
         local y = game.ground(x, z) or 0
-        local id = game.spawn{kind = "opponent", name = master and "The Moon Oni" or "Shadow", pos = {x = x, y = y + 0.05, z = z}, yaw = yaw_to({x = x, z = z}, HOME), rig = (master and "master_" or "ronin_") .. st.key}
-        game.set_movement({walk = 2.3, run = 4.6, height = 1.7, width = 0.55, scale = master and 1.22 or 1}, id)
-        local hp = master and 420 or 62 + wave * 8
-        fighters[id] = {foe = true, hp = hp, max = hp, style = st, name = master and "THE MOON ONI" or "SHADOW", state = "arrive", till = now() + 1.1, master = master, poise = master}
+        local id = game.spawn{kind = "opponent", name = rival and rival.title or master and "The Moon Oni" or "Shadow", pos = {x = x, y = y + 0.05, z = z}, yaw = yaw_to({x = x, z = z}, HOME), rig = (rival and kind .. "_" or master and "master_" or "ronin_") .. st.key}
+        game.set_movement({walk = 2.3, run = rival and 6.4 or 4.6, height = 1.7, width = 0.55, scale = master and 1.22 or 1}, id)
+        local hp = rival and rival.hp or master and 420 or 62 + wave * 8
+        fighters[id] = {foe = true, hp = hp, max = hp, style = st, name = rival and rival.name or master and "THE MOON ONI" or "SHADOW", state = "arrive", till = now() + 1.1, master = master, poise = master, rival = rival, last_hurt = -9}
+        if rival then   -- down from the roofs, in their own light
+            fighters[id].till = now() + 1.6
+            game.after(0.28, function()
+                game.sound("slam", {x = x, y = y, z = z}, 0.7)
+                game.effect(rival.burst, {x = x, y = y + 0.1, z = z})
+                for i = 1, 2 do game.ring({x = x, y = y + 0.06, z = z}, 0.3 * i, {to_radius = 2.5 + i, seconds = 0.35 + i * 0.1, color = rival.color, size = 7 - i * 2}) end
+            end)
+        end
         if master then   -- out of the sky, and then he shows what is in him
             fighters[id].till = now() + 2.6
             game.after(0.28, function()
@@ -743,11 +763,11 @@ local function spawn_foe(kind, x, z, delay)
             end)
             game.after(1.35, function() rage(id, 1.2) end)
         end
-        game.effect("shadow_smoke", {x = x, y = y + 0.9, z = z})
+        if not rival then game.effect("shadow_smoke", {x = x, y = y + 0.9, z = z}) end
         game.sound("arrive", {x = x, y = y + 1, z = z}, 0.9)
         game.label(id, bar(fighters[id]), {color = "#ffb9a8", size = 20, height = 2.05})
         game.walk_to(id, {x = x + 0.3, y = y, z = z}, {later = true})
-        play(id, master and "arrive" or "bow", {fade = 0})
+        play(id, (master or rival) and "arrive" or "bow", {fade = 0})
     end)
 end
 
@@ -755,7 +775,9 @@ local WAVES = {
     {text = "First bell: one shadow", {"ronin", -8, 0}},
     {text = "Second bell: two shadows", {"ronin", -9, 4}, {"ronin", 1, -12}},
     {text = "Third bell: three shadows", {"ronin", -10, 0}, {"ronin", 3, -13}, {"ronin", 3, 13}},
-    {text = "Last bell: the Moon Oni", {"master", -10, 0}},
+    {text = "Fourth bell: Akari, the flame", sub = "a sword as quick as yours", {"akari", -3, 0}},
+    {text = "Fifth bell: Toru, the storm", sub = "bare fists, and he is on you in a blink", {"toru", -2, 1}},
+    {text = "Last bell: the Moon Oni", sub = "it does not flinch: parry it, then strike", {"master", -10, 0}},
 }
 local function say(text, sub, seconds)
     game.ui_set(nil, "title", text)
@@ -771,7 +793,7 @@ local function next_wave()
         game.sound("gong", nil, 0.7)
         return
     end
-    say(w.text, wave == 4 and "it does not flinch: parry it, then strike" or nil)
+    say(w.text, w.sub)
     game.sound("drum", nil, 1)
     game.after(0.45, function() game.sound("drum", nil, 1) end)
     for i, s in ipairs(w) do spawn_foe(s[1], s[2], s[3], 1.2 + i * 0.5) end
@@ -796,9 +818,14 @@ function fall(id, flung)
     stop_acting(f)
     f.guard = nil
     -- a hard last blow throws a shadow into the air; it does not get up again
-    flung = f.foe and not f.master and (flung or f.down)
+    flung = f.foe and not f.master and not f.rival and (flung or f.down)
     local down = FALLS
-    if flung then
+    if f.rival then   -- on one knee, and that is that
+        down = 0.3
+        play(id, "kneel", {fade = 0.12})
+        game.after(0.9, function() if fighters[id] == f then game.ui_set(nil, "title", f.rival.bye) end end)
+        game.after(3.2, function() game.ui_set(nil, "title", nil) end)
+    elseif flung then
         if f.down ~= "slammed" and f.down ~= "launched" then play(id, "launched", {fade = 0.05}) end
         if f.down == "slammed" then down = 0.7 else
             down = ALOFT + 0.35
@@ -811,11 +838,11 @@ function fall(id, flung)
     if f.foe then
         game.stop(id)
         game.label(id, nil)
-        game.after(down + 0.8, function()   -- lies still for a moment, then falls apart
+        game.after(down + (f.rival and 2.4 or 0.8), function()   -- lies still for a moment, then falls apart
             local e = game.entity(id)
             if e then
-                game.sound("fall_shadow", e.pos, 1)
-                game.effect("shadow_smoke", up(e.pos, 0.4))
+                if f.rival then game.sound("whirl", e.pos, 0.6) game.effect(f.rival.burst, up(e.pos, 0.6))
+                else game.sound("fall_shadow", e.pos, 1) game.effect("shadow_smoke", up(e.pos, 0.4)) end
                 game.effect("petal_burst", up(e.pos, 0.4))
                 game.remove(id)
             end
@@ -844,6 +871,47 @@ function fall(id, flung)
             game.sound_to(id, "rise", 0.8)
         end)
     end
+end
+
+-- away from a beating, over the hands and out of reach
+function slip(id, f)
+    game.after(0.12, function()
+        local e = game.entity(id)
+        if not e or fighters[id] ~= f or f.dead or f.down then return end
+        stop_acting(f)
+        f.chain, f.state, f.till, f.safe = nil, "rest", now() + moves.flip.len, now() + moves.flip.len * 0.8
+        play(id, "flip", {fade = 0.05})
+        game.sound("whirl", e.pos, 0.7)
+        -- the next attack goes through whatever hits them: parry it or get away
+        f.poise = true
+        game.after(moves.flip.len, function() if fighters[id] == f and not f.dead then local at = game.entity(id).pos
+            game.ring(up(at, 0.06), 0.3, {to_radius = 2.4, seconds = 0.4, color = f.rival.color, size = 6}) game.effect(f.rival.burst, up(at, 0.2)) end end)
+        game.after(4, function() if fighters[id] == f and f.state ~= "cut" and f.state ~= "wind" then f.poise = nil end end)
+        local dx, dz = turned(e.yaw, -9, 0)
+        if dist(e.pos, {x = 0, y = e.pos.y, z = 0}) > 9 then   -- near the walls: sideways past the player, back into the yard
+            dx, dz = turned(e.yaw, -2, 10)
+            if dx * e.pos.x + dz * e.pos.z > 0 then dx, dz = turned(e.yaw, -2, -10) end
+        end
+        push(id, {velocity = {x = dx, y = 0, z = dz}, seconds = 0.45})
+    end)
+end
+-- Falling Flame and Thunder Hammer: up, and down on the place where the player stood
+function rival_special(id, f)
+    local r, m = f.rival, moves[f.style.key .. "_special"]
+    act(id, "special", {damage = 16, push = 5, heavy = true, no_hits = true})
+    game.float_text(id, r.special, {color = r.color, size = 34, seconds = 1.1, height = 2.3})
+    game.sound("whirl", game.entity(id).pos, 0.7)
+    game.after(m.hit[1], function()
+        local e = game.entity(id)
+        if not e or not f.act or f.act.clip ~= "special" then return end
+        local dx, dz = turned(e.yaw, 0.9, 0)
+        local c = {x = e.pos.x + dx, y = e.pos.y + 0.06, z = e.pos.z + dz}
+        game.sound("slam", c, 0.9)
+        game.effect(r.burst, up(c, 0.1))
+        for i = 1, 3 do game.ring(c, 0.3 * i, {to_radius = 2.6 + i * 0.4, seconds = 0.35 + i * 0.1, color = r.color, size = 8 - i * 2}) end
+        sweep(id, c, 2.9, 20, 5, true)
+        for _, p in game.players() do lean(p, 1.4) end
+    end)
 end
 
 local function think(id, f, e)
@@ -876,39 +944,44 @@ local function think(id, f, e)
     elseif f.state == "walk" then
         local busy = 0
         for _, g in fighters do if g.foe and (g.state == "wind" or g.state == "cut") then busy += 1 end end
-        local near = f.master and 3.0 or 2.5
+        local near = f.rival and f.rival.reach or f.master and 3.0 or 2.5
         if d < near and busy < 2 then
             game.stop(id)
             look()
-            f.state, f.till = "wind", t + (f.raged and 0.38 or f.master and 0.5 or 0.62)
+            f.state, f.till = "wind", t + (f.rival and f.rival.wait or f.raged and 0.38 or f.master and 0.5 or 0.62)
             play(id, "guard")
             game.sound(f.master and "oni_draw" or "foe_draw", up(e.pos, 1.2), 0.8)
             game.ring(up(e.pos, 0.05), 1.6, {to_radius = 0.3, seconds = f.till - t, color = "#ff5040"})
             game.effect("glint", up(e.pos, 1.5))
         elseif t > (f.step or 0) then
             f.step = t + 0.5
-            if d >= near then game.follow(id, target.id, busy >= 2 and 4 or 2.0, {run = d > 6, later = true}) else game.stop(id) look() end
+            if d >= near then game.follow(id, target.id, busy >= 2 and 4 or 2.0, {run = d > (f.rival and 3.5 or 6), later = true}) else game.stop(id) look() end
         end
     elseif f.state == "wind" then
         look()
         if t >= f.till then
-            local n = f.master and (f.chain or game.random(1, 3)) or (game.random() < 0.7 and game.random(1, 2) or 3)
-            if f.master and game.random() < 0.22 and not f.chain then
+            local n = f.rival and (f.chain or game.random(1, 2)) or f.master and (f.chain or game.random(1, 3)) or (game.random() < 0.7 and game.random(1, 2) or 3)
+            if f.rival and game.random() < 0.25 and not f.chain then
+                f.state = "cut"
+                rival_special(id, f)
+                f.till = t + moves[f.style.key .. "_special"].len
+            elseif f.master and game.random() < 0.22 and not f.chain then
                 f.state = "cut"
                 specials.stone(id, f)
                 f.till = t + moves.stone_special.len
             else
                 f.state = "cut"
-                act(id, tostring(n), {damage = (f.master and 20 or 11), sound = f.style.sounds[n], push = 3.5, heavy = f.master})
+                act(id, tostring(n), {damage = f.rival and f.rival.damage or f.master and 20 or 11, sound = f.style.sounds[n], push = 3.5, heavy = f.master or f.rival and n == 3})
                 f.till = t + moves[f.style.key .. "_" .. n].len
             end
-            f.chain = f.master and n < 3 and (n + 1) or nil
+            f.chain = (f.master or f.rival) and n < 3 and (n + 1) or nil
         end
     elseif f.state == "cut" then
         if t >= f.till then
             stop_acting(f)
             if f.chain and d < 4 then f.state, f.till = "wind", t + 0.12 else
                 f.chain = nil
+                if f.rival then f.poise = nil end
                 f.state, f.till = "rest", t + (f.raged and 0.4 or 0.7) + game.random() * 0.8
                 play(id, nil)
                 if d < 1.6 then local dx, dz = turned(e.yaw, -3, 0) push(id, {velocity = {x = dx, y = 0, z = dz}, seconds = 0.35}) end
