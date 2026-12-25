@@ -775,8 +775,8 @@ local WAVES = {
     {text = "First bell: one shadow", {"ronin", -8, 0}},
     {text = "Second bell: two shadows", {"ronin", -9, 4}, {"ronin", 1, -12}},
     {text = "Third bell: three shadows", {"ronin", -10, 0}, {"ronin", 3, -13}, {"ronin", 3, 13}},
-    {text = "Fourth bell: Akari, the flame", sub = "a sword as quick as yours", {"akari", -9, 0}},
-    {text = "Fifth bell: Toru, the storm", sub = "bare fists, and he is on you in a blink", {"toru", -10, 1}},
+    {text = "Fourth bell: Akari, the flame", sub = "a sword as quick as yours", {"akari", -3, 0}},
+    {text = "Fifth bell: Toru, the storm", sub = "bare fists, and he is on you in a blink", {"toru", -2, 1}},
     {text = "Last bell: the Moon Oni", sub = "it does not flinch: parry it, then strike", {"master", -10, 0}},
 }
 local function say(text, sub, seconds)
