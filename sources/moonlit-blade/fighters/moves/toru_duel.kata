@@ -1,0 +1,375 @@
+body human height=1.75
+style anime
+length 44.59
+// part 1
+pose ready: hips turn=35 bend=6; spine bend=10 twist=-8; chest bend=6 twist=-8; neck bend=2; head twist=-16 bend=-10; arms spread=14; hand_l at=0.48,1.26,-0.26; hand_r at=0.16,1.05,0.16; foot_l at=0.40,0,-0.24; foot_r at=-0.42,0,0.20
+pose p1_tall = ready: spine bend=4 twist=-8; chest bend=0 twist=-8; hand_l at=0.30,0.98,-0.36; hand_r at=0.10,0.90,0.30
+pose p1_roll1 = p1_tall: neck bend=0 lean=-16; head twist=-10 lean=-24 bend=0
+pose p1_roll2 = p1_tall: neck bend=-10 lean=0; head twist=-16 lean=0 bend=-24
+pose p1_roll3 = p1_tall: neck bend=0 lean=16; head twist=-20 lean=24 bend=0
+pose p1_open = ready: spine bend=2 twist=4; chest bend=-4 twist=8; head twist=-40 bend=-4; hand_l at=0.44,1.14,-0.20; arm_r swing=-20 spread=60; elbow_r bend=100; hand_r at=-0.02,1.20,0.46
+pose p1_palm = ready: spine bend=12 twist=-8; chest bend=8 twist=-10; neck bend=2; head twist=-14 bend=-18; hand_l at=0.48,1.06,-0.06; hand_r at=0.39,1.06,0.02
+pose p1_heave: hips turn=30 bend=-2; spine bend=-6 twist=-6; chest bend=-14 twist=-6; neck bend=-10; head bend=-20 twist=-12; hand_l at=-0.02,0.84,-0.46; hand_r at=-0.24,0.84,0.40; foot_l on=0.465,0,0.033; foot_r on=-0.459,0,-0.077
+pose p1_low = ready: hips turn=40 bend=16; spine bend=14 twist=-8; chest bend=6 twist=-8; neck bend=-6 twist=-4; head twist=-18 bend=-22; hand_l at=0.44,0.92,-0.46; hand_r at=0.02,0.84,0.46; foot_l on=0.465,0,0.033; foot_r on=-0.459,0,-0.077
+pose p1_coil: hips turn=60 bend=26; spine bend=12 twist=12; chest bend=4 twist=16; neck bend=-6 twist=-34; head twist=-54 bend=-18; hand_l at=0.52,0.98,-0.40; arm_r swing=-55 spread=55; elbow_r bend=90; foot_l on=0.465,0,0.033; foot_r on=-0.95,0,-0.02; foot_r point=25
+pose p1_fly: hips turn=40 bend=46; spine bend=10 twist=8; chest bend=4 twist=14; neck bend=-16 twist=-18; head twist=-36 bend=-34; hand_l at=0.56,1.06,-0.06; arm_r swing=-60 spread=45; elbow_r bend=60; foot_r at=-0.80,0.18,0.10; foot_r point=50; foot_l at=0.40,0.20,-0.18
+pose p1_lock: hips turn=24 bend=18; spine bend=8 twist=8; chest bend=4 twist=8; neck bend=-6 twist=-20 lean=10; head twist=-34 bend=-12 lean=8; hand_l on=6.95,1.42,0.10; arm_l twist=-30; arm_r swing=-55 spread=50; elbow_r bend=95; foot_l on=6.72,0,-0.34; foot_r on=5.50,0,0.24; foot_r point=35
+pose p1_off: hips turn=20 bend=-8; spine bend=-4 twist=-4; chest bend=-8 twist=-4; neck bend=4; head bend=-14 twist=-12; arm_l swing=40 spread=60; elbow_l bend=25; arm_r swing=10 spread=95; elbow_r bend=20; foot_l at=0.66,0.24,-0.20; foot_r at=0.12,0.22,0.26; foot_r point=20
+pose p1_skid: hips turn=35 bend=34; spine bend=20 twist=-14; chest bend=10 twist=-14; neck bend=-16; head bend=-42 twist=-6; hand_r at=0.46,0.06,0.08; hand_l at=-0.44,1.16,-0.36; foot_l at=0.40,0,-0.24; foot_r at=-0.42,0,0.20
+at 0 ready: hips up=-0.20 fwd=0
+at 1.1 ready stop: hips up=-0.21 fwd=0
+at 2.1 ready stop: hips up=-0.20 fwd=0
+at 2.26 p1_roll1 out: hips up=-0.17 fwd=0; foot_l on=0.465,0,0.033; foot_r on=-0.459,0,-0.077
+at 2.36 p1_roll1: hips up=-0.17 fwd=0; foot_l on=0.465,0,0.033; foot_r on=-0.459,0,-0.077
+at 2.48 p1_roll2: hips up=-0.165 fwd=0; foot_l on=0.465,0,0.033; foot_r on=-0.459,0,-0.077
+at 2.6 p1_roll3 stop: hips up=-0.17 fwd=0; foot_l on=0.465,0,0.033; foot_r on=-0.459,0,-0.077
+at 2.72 p1_open out: hips up=-0.17 fwd=0; foot_l on=0.465,0,0.033; foot_r on=-0.459,0,-0.077
+at 2.84 p1_open: hips up=-0.17 fwd=0; foot_l on=0.465,0,0.033; foot_r on=-0.459,0,-0.077
+at 2.89 p1_palm linear: hips up=-0.22 fwd=0; foot_l on=0.465,0,0.033; foot_r on=-0.459,0,-0.077
+at 3.16 p1_palm stop: hips up=-0.23 fwd=0; foot_l on=0.465,0,0.033; foot_r on=-0.459,0,-0.077
+at 3.26 p1_palm: hips up=-0.27 fwd=0; foot_l on=0.465,0,0.033; foot_r on=-0.459,0,-0.077
+at 3.33 p1_heave linear: hips up=-0.20 fwd=0
+at 3.62 p1_heave: hips up=-0.19 fwd=0
+at 3.74 p1_low out: hips up=-0.32 fwd=0
+at 4.02 p1_low stop: hips up=-0.33 fwd=0
+at 4.18 p1_coil out: hips up=-0.38 fwd=-0.18
+at 4.5 p1_coil: hips up=-0.41 fwd=-0.22
+at 4.54 p1_fly linear: hips up=-0.30 fwd=1.4
+at 4.62 p1_fly linear: hips up=-0.26 fwd=5.0
+at 4.66 p1_lock linear: hips up=-0.24 fwd=6.39; hand_l on=6.95,1.42,0.10
+at 4.74 p1_lock: hips up=-0.25 fwd=6.38; hand_l on=6.94,1.42,0.10
+at 4.92 p1_lock: hips up=-0.27 fwd=6.32; hand_l on=6.88,1.42,0.10
+at 5.1 p1_lock: hips up=-0.28 fwd=6.45; hand_l on=7.01,1.42,0.10
+at 5.24 p1_lock snap: hips up=-0.30 fwd=6.37; hand_l on=6.93,1.42,0.10
+at 5.29 p1_off linear: hips up=-0.02 fwd=5.95
+at 5.37 p1_off linear: hips up=-0.04 fwd=5.38
+at 5.42 p1_skid linear: hips up=-0.40 fwd=5.15
+at 5.58 p1_skid: hips up=-0.43 fwd=4.74
+at 5.76 p1_skid: hips up=-0.46 fwd=4.49
+at 5.96 p1_skid stop: hips up=-0.46 fwd=4.405
+at 6.22 p1_skid stop: hips up=-0.42 fwd=4.4
+at 6.56 ready stop: hips up=-0.20 fwd=4.4
+at 6.88 ready stop: hips up=-0.20 fwd=4.4
+wave chest bend=2 every=1.1 on=0-2.1
+wave head lean=1 every=1.7 on=0-2.1
+wave hips lean=0.6 every=0.1 on=3.3-3.66
+wave hips lean=0.4 every=0.11 on=4.72-5.24
+event 3.3 power_up chest
+event 3.3-6.88 aura chest
+event 4.5-4.66 dash hips
+event 4.66 block hand_l
+event 5.4-5.94 skid foot_l
+freeze 4.67 0.12
+// part 2
+pose ready: hips turn=35 bend=6; spine bend=10 twist=-8; chest bend=6 twist=-8; neck bend=2; head twist=-16 bend=-10; arms spread=14; hand_l at=0.48,1.26,-0.26; hand_r at=0.16,1.05,0.16; foot_l at=0.40,0,-0.24; foot_r at=-0.42,0,0.20
+pose p2_coil: hips turn=60 bend=12; spine bend=6 twist=18; chest twist=22; neck twist=-26; head twist=-60 bend=-12; arm_r swing=-48 spread=42; elbow_r bend=75; arm_l swing=80; elbow_l bend=30
+pose p2_run: hips turn=30 bend=44; spine bend=12 twist=10; chest bend=4 twist=12; neck bend=-16 twist=-14; head twist=-34 bend=-34; arm_r swing=-60 spread=30; elbow_r bend=100; arm_l swing=60 spread=10; elbow_l bend=60; leg_l swing=108; knee_l bend=95; leg_r swing=-8; knee_r bend=8; foot_r point=30
+pose p2_punr: hips turn=-26 bend=18; spine bend=10 twist=-14; chest bend=4 twist=-18; neck twist=16; head twist=38 bend=-20; arm_l swing=-40 spread=35; elbow_l bend=105; arm_r swing=80
+pose p2_punl: hips turn=48 bend=16; spine bend=10 twist=14; chest bend=4 twist=20; neck twist=-24; head twist=-52 bend=-18; arm_r swing=-40 spread=35; elbow_r bend=105; arm_l swing=80
+pose p2_sway: hips turn=30 bend=-24; spine bend=-14; chest bend=-12; neck bend=16; head twist=-24 bend=18; arm_l swing=-30 spread=70; elbow_l bend=40; arm_r swing=0 spread=70; elbow_r bend=40
+pose p2_cross: hips turn=6 bend=8; spine bend=6; chest bend=2; neck bend=0 lean=-8; head twist=-6 bend=-22; arms swing=70; elbows bend=90
+pose p2_open: hips turn=20 bend=-6; spine bend=-8; chest bend=-10; neck bend=4; head twist=-18 bend=-4; arms swing=40 spread=100; elbows bend=30
+pose p2_leap: hips turn=10 bend=-14; spine bend=-14; chest bend=-14; neck bend=14; head twist=-8 bend=14; arms swing=158 spread=10; elbows bend=45; leg_l swing=70; knee_l bend=110; leg_r swing=-10; knee_r bend=100; feet point=30
+pose p2_hammer: hips turn=4 bend=32; spine bend=12; chest bend=6; neck bend=-10; head bend=-26; arms swing=110; elbows bend=20
+pose p2_trip: hips turn=12 bend=34; spine bend=18; chest bend=8; neck bend=-6; head twist=-6 bend=-20; arms swing=40 spread=40; elbows bend=30
+pose p2_struck: hips turn=30 bend=-10; spine bend=-12 twist=6; chest bend=-14 twist=8; neck bend=-6; head bend=-16 twist=-10; arm_l swing=30 spread=100; elbow_l bend=25; arm_r swing=-40 spread=70; elbow_r bend=30
+pose p2_catch: hips turn=16 bend=6; spine bend=4; chest bend=-4; neck bend=-2; head twist=-10 bend=-6; arms swing=-25 spread=75; elbows bend=40
+pose p2_gut: hips turn=-40 bend=10; spine bend=4 twist=-16; chest bend=4 twist=-18; neck bend=-6 twist=20; head twist=44 bend=-16; arm_l swing=-45 spread=45; elbow_l bend=100; arm_r swing=60
+pose p2_dizzy: hips turn=38 bend=12; spine bend=16 twist=-6; chest bend=8 twist=-8; neck bend=-2 twist=-10; head twist=-16 bend=-14; arm_r swing=30 spread=30; elbow_r bend=120; arm_l swing=0 spread=50; elbow_l bend=30
+at 7.01 p2_coil snap: hips fwd=4.34 up=-0.33 right=0; foot_l on=4.8,0,-0.16; foot_r on=3.68,0,0.22
+at 7.18 p2_coil linear: hips fwd=4.3 up=-0.36 right=0; foot_l on=4.8,0,-0.16; foot_r on=3.68,0,0.22
+at 7.235 p2_run linear: hips fwd=6.1 up=-0.13 right=0
+at 7.265 p2_punr linear: hips fwd=7.3 up=-0.26 right=0; foot_l on=7.82,0,-0.16; foot_r on=6.7,0,0.2 point=35; hand_r on=7.55,1.14,0.22
+at 7.29 p2_punr linear: hips fwd=8.02 up=-0.28 right=0; foot_l on=8.54,0,-0.16; foot_r on=7.42,0,0.2 point=35; hand_r on=8.95,1.36,0.04
+at 7.36 p2_punr linear: hips fwd=8.04 up=-0.29 right=0; foot_l on=8.54,0,-0.16; foot_r on=7.42,0,0.2 point=35; hand_r on=8.97,1.36,0.04
+at 7.43 p2_punl linear: hips fwd=7.757 up=-0.27 right=0; foot_l on=8.277,0,-0.16; foot_r on=7.157,0,0.2 point=35; hand_l on=8.707,1.357,-0.064
+at 7.49 p2_punl linear: hips fwd=7.783 up=-0.27 right=0; foot_l on=8.277,0,-0.16; foot_r on=7.157,0,0.2 point=35; hand_l on=8.733,1.35,0.053
+at 7.56 p2_punr linear: hips fwd=7.741 up=-0.31 right=0; foot_l on=8.261,0,-0.16; foot_r on=7.141,0,0.2 point=35; hand_r on=8.691,1.092,-0.117
+at 7.62 p2_punr linear: hips fwd=7.784 up=-0.31 right=0; foot_l on=8.261,0,-0.16; foot_r on=7.141,0,0.2 point=35; hand_r on=8.734,1.093,-0.127
+at 7.69 p2_punl linear: hips fwd=8.3 up=-0.28 right=0; foot_l on=8.82,0,-0.16; foot_r on=7.7,0,0.2 point=35; hand_l on=9.22,1.38,-0.06
+at 7.8 p2_coil: hips fwd=8.08 up=-0.27 right=0; foot_l on=8.52,0,-0.14; foot_r on=7.5,0,0.2
+at 7.86 p2_coil: hips fwd=8.06 up=-0.29 right=0; foot_l on=8.52,0,-0.14; foot_r on=7.5,0,0.2
+at 7.9 p2_punr linear: hips fwd=8.1 up=-0.31 right=0; foot_l on=8.52,0,-0.14; foot_r on=7.5,0,0.2; hand_r on=8.4,1.14,0.2
+at 7.94 p2_punr linear: hips fwd=7.991 up=-0.32 right=0; foot_l on=8.591,0,-0.16; foot_r on=7.251,0,0.2 point=40; hand_r on=8.941,1.098,-0.028
+at 8.08 p2_punr out: hips fwd=8.269 up=-0.34 right=0; foot_l on=8.869,0,-0.16; foot_r on=7.509,0,0.2 point=40; hand_r on=9.219,1.281,0.006
+at 8.24 p2_punr linear: hips fwd=8.292 up=-0.345 right=0; foot_l on=8.869,0,-0.16; foot_r on=7.509,0,0.2 point=40; hand_r on=9.242,1.261,0
+at 8.32 ready: hips fwd=8.3 up=-0.22 right=0
+at 8.4 p2_sway linear: hips fwd=7.52 up=-0.3 right=0; foot_l on=8.02,0,-0.2; foot_r on=7.06,0,0.26
+at 8.48 p2_sway: hips fwd=7.46 up=-0.31 right=0; foot_l on=8.02,0,-0.2; foot_r on=7.06,0,0.26
+at 8.56 p2_cross: hips fwd=7.44 up=-0.24 right=0; foot_l on=7.9,0,-0.22; foot_r on=6.92,0,0.26; hand_l on=7.82,1.5,0.1; hand_r on=7.86,1.48,-0.1
+at 8.67 p2_cross linear: hips fwd=7.4 up=-0.32 right=0; foot_l on=7.86,0,-0.22; foot_r on=6.78,0,0.28 point=20; hand_l on=7.8,1.56,0.1; hand_r on=7.84,1.54,-0.1
+at 8.78 p2_cross out: hips fwd=7.26 up=-0.4 right=0; foot_l on=7.72,0,-0.22; foot_r on=6.62,0,0.28 point=20; hand_l on=7.66,1.5,0.1; hand_r on=7.7,1.48,-0.1
+at 9 p2_cross linear: hips fwd=7.25 up=-0.41 right=0; foot_l on=7.72,0,-0.22; foot_r on=6.62,0,0.28 point=20; hand_l on=7.65,1.5,0.1; hand_r on=7.69,1.48,-0.1
+at 9.08 p2_open linear: hips fwd=6.89 up=-0.22 right=0; foot_l on=7.35,0,-0.2; foot_r on=6.39,0,0.24
+at 9.145 p2_punr linear: hips fwd=6.92 up=-0.25 right=0; foot_l on=7.44,0,-0.16; foot_r on=6.32,0,0.2 point=35; hand_r on=7.2,1.14,0.22
+at 9.18 p2_punr linear: hips fwd=6.784 up=-0.28 right=0; foot_l on=7.304,0,-0.16; foot_r on=6.184,0,0.2 point=35; hand_r on=7.734,1.188,-0.151
+at 9.23 p2_punr linear: hips fwd=6.798 up=-0.28 right=0; foot_l on=7.304,0,-0.16; foot_r on=6.184,0,0.2 point=35; hand_r on=7.748,1.143,-0.28
+at 9.3 p2_punl linear: hips fwd=7.29 up=-0.28 right=0; foot_l on=7.81,0,-0.16; foot_r on=6.69,0,0.2 point=35; hand_l on=8.21,1.36,0.04
+at 9.35 p2_punl linear: hips fwd=7.3 up=-0.28 right=0; foot_l on=7.81,0,-0.16; foot_r on=6.69,0,0.2 point=35; hand_l on=8.23,1.36,0.04
+at 9.42 p2_punr linear: hips fwd=6.875 up=-0.31 right=0; foot_l on=7.395,0,-0.16; foot_r on=6.275,0,0.2 point=35; hand_r on=7.825,1.134,-0.141
+at 9.48 p2_punr linear: hips fwd=6.947 up=-0.3 right=0; foot_l on=7.395,0,-0.16; foot_r on=6.275,0,0.2 point=35; hand_r on=7.897,0.788,-0.131
+at 9.58 p2_leap out: hips fwd=7.25 up=0.42 right=0
+at 9.72 p2_leap: hips fwd=7.31 up=0.48 right=0
+at 9.78 p2_hammer linear: hips fwd=7.532 up=-0.16 right=0; foot_l on=7.892,0,-0.24; foot_r on=6.972,0,0.26 point=30; hand_l on=8.252,1.785,-0.231; hand_r on=8.252,1.785,-0.151
+at 9.84 p2_hammer out: hips fwd=7.493 up=-0.28 right=0; foot_l on=7.873,0,-0.24; foot_r on=6.893,0,0.26 point=30; hand_l on=8.213,1.804,-0.264; hand_r on=8.213,1.804,-0.184
+at 10.12 p2_hammer linear: hips fwd=7.36 up=-0.3 right=0; foot_l on=7.873,0,-0.24; foot_r on=6.893,0,0.26 point=30; hand_l on=8.08,2.029,-0.084; hand_r on=8.08,2.029,-0.004
+at 10.21 p2_trip out: hips fwd=7.51 up=-0.24 right=0; foot_l on=7.873,0,-0.24; foot_r on=6.893,0,0.26 point=30
+at 10.31 p2_trip: hips fwd=7.45 up=-0.22 right=0; foot_l on=7.873,0,-0.24; foot_r on=6.893,0,0.26 point=30
+at 10.37 p2_catch linear: hips fwd=7.15 up=-0.2 right=0; foot_l on=7.873,0,-0.24; foot_r on=6.893,0,0.26 point=30
+at 10.43 p2_struck out: hips fwd=7.01 up=-0.18 right=0; foot_l on=7.45,0,-0.2; foot_r on=6.51,0,0.24
+at 10.72 p2_struck: hips fwd=6.95 up=-0.2 right=0; foot_l on=7.45,0,-0.2; foot_r on=6.51,0,0.24
+at 10.82 p2_coil: hips fwd=7.05 up=-0.34 right=0; foot_l on=7.49,0,-0.14; foot_r on=6.49,0,0.2
+at 10.9 p2_coil: hips fwd=7.07 up=-0.36 right=0; foot_l on=7.49,0,-0.14; foot_r on=6.49,0,0.2
+at 10.935 p2_gut linear: hips fwd=7.25 up=-0.4 right=0; foot_l on=7.69,0,-0.18; foot_r on=6.53,0,0.2 point=40; hand_r on=7.47,0.9,0.2
+at 10.96 p2_gut linear: hips fwd=7.289 up=-0.4 right=0; foot_l on=7.729,0,-0.18; foot_r on=6.569,0,0.2 point=40; hand_r on=8.239,1.087,-0.105
+at 11.01 p2_gut out: hips fwd=7.385 up=-0.38 right=0; foot_l on=7.785,0,-0.18; foot_r on=6.685,0,0.2 point=40; hand_r on=8.335,1.205,-0.001
+at 11.2 p2_gut linear: hips fwd=7.477 up=-0.375 right=0; foot_l on=7.837,0,-0.18; foot_r on=6.757,0,0.2 point=40; hand_r on=8.427,1.249,0
+at 11.34 p2_dizzy: hips fwd=7.3 up=-0.24 right=0; foot_l on=7.72,0,-0.24; foot_r on=6.84,0,0.24; hand_r on=7.6,1.04,-0.04
+at 11.48 p2_dizzy out: hips fwd=6.05 up=-0.28 right=0; foot_l on=6.47,0,-0.24; foot_r on=5.55,0,0.24; hand_r on=6.35,1.04,-0.04
+at 11.83 p2_dizzy: hips fwd=6.02 up=-0.3 right=0; foot_l on=6.47,0,-0.24; foot_r on=5.55,0,0.24; hand_r on=6.32,1.04,-0.04
+at 12.1 ready out: hips fwd=6.27 up=-0.22 right=0
+at 12.44 ready stop: hips fwd=6.3 up=-0.2 right=0
+event 7.43 block hand_l
+event 7.56 block hand_r
+event 9.18 block hand_r
+event 9.42 block hand_r
+event 7.94 block hand_r
+event 8.67 block hand_r
+event 9.78 block hand_r
+event 7.23-7.29 trail hand_r
+event 7.37-7.43 trail hand_l
+event 7.5-7.56 trail hand_r
+event 7.63-7.69 trail hand_l
+event 7.88-7.94 trail hand_r
+event 9.12-9.18 trail hand_r
+event 9.24-9.3 trail hand_l
+event 9.36-9.42 trail hand_r
+event 9.72-9.78 trail hand_r
+event 10.9-10.96 trail hand_r
+event 7.18-7.29 dash hips
+event 7.36-8.08 dash hips
+event 8.32-8.56 skid hips
+event 8.67-8.78 skid foot_r
+event 9-9.48 dash hips
+event 10.31-10.48 skid hips
+event 10.72-11.2 dash hips
+event 9.49 jump foot_r
+event 9.8 land foot_l
+event 10.96 hit hand_r
+event 11.34-11.48 skid hips
+event 11.83-12.1 dash hips
+wave chest bend=2 every=0.7 on=11.48-12.38
+wave chest bend=0.8 twist=0.8 every=0.12 on=7.98-8.24
+wave chest bend=0.8 twist=0.8 every=0.12 on=8.7-9
+wave chest bend=1 twist=0.8 every=0.12 on=9.82-10.12
+freeze 7.95 0.07
+freeze 8.68 0.07
+freeze 9.8 0.08
+freeze 10.371 0.09
+freeze 10.98 0.13
+// part 3
+pose p3_ready: hips turn=35 bend=6; spine bend=10 twist=-8; chest bend=6 twist=-8; neck bend=2; head twist=-16 bend=-10; arms spread=14; hand_l at=0.48,1.26,-0.26; hand_r at=0.16,1.05,0.16; foot_l at=0.40,0,-0.24; foot_r at=-0.42,0,0.20
+pose p3_duck: hips turn=50 bend=40; spine bend=26 twist=-10; chest bend=16 twist=-14; neck bend=-16; head twist=-24 bend=-44; hand_l at=0.46,0.06,-0.16; arm_r swing=-65 spread=45; elbow_r bend=15; foot_l at=0.36,0,-0.06; foot_r at=-0.62,0,0.06 point=40
+pose p3_kick: hips turn=-10 bend=-40; spine bend=-6 twist=4; chest bend=-2 twist=4; neck bend=20; head bend=24; arm_l swing=-60 spread=60; arm_r swing=-75 spread=50; elbows bend=15; foot_l at=-0.12,0,-0.06 point=35; leg_r swing=124; foot_r point=20
+pose p3_spring: hips turn=20 bend=44; spine bend=24; chest bend=14; neck bend=-20; head twist=-14 bend=-56; arms swing=-60 spread=24; elbows bend=10; foot_l at=0.12,0,-0.16; foot_r at=-0.26,0,0.16; feet point=20
+pose p3_leap: hips turn=0 bend=8; spine bend=-6; chest bend=-6; neck bend=-10; head bend=-26; arms swing=168 spread=20; elbows bend=14; leg_l swing=60; knee_l bend=100; leg_r swing=-16; knee_r bend=12; feet point=50
+pose p3_k1: hips turn=30 bend=-14; spine bend=-14; chest bend=-10; neck bend=6; head twist=-24 bend=14; arms swing=140 spread=34; elbows bend=36; leg_l swing=-34; knee_l bend=100; leg_r swing=10; knee_r bend=46; feet point=40
+pose p3_knee: hips turn=14 bend=-46; spine bend=4; chest bend=2; neck bend=14; head twist=-12 bend=20; arm_l swing=-30 spread=60; elbow_l bend=20; arm_r swing=-40 spread=64; elbow_r bend=30; leg_l swing=62; knee_l bend=126; leg_r swing=-50; knee_r bend=6; feet point=50
+pose p3_f1: hips turn=54 bend=0 lean=8; spine bend=0 twist=16; chest twist=20; neck twist=-30; head twist=-52 bend=-6; arm_r swing=-55 spread=50; elbow_r bend=100; arm_l swing=70 spread=30; elbow_l bend=20; leg_l swing=70 spread=8; knee_l bend=90; leg_r swing=-10; knee_r bend=70; feet point=35
+pose p3_fist: hips turn=-38 bend=14; spine bend=6 twist=-16; chest bend=2 twist=-20; neck twist=16; head twist=48 bend=-16; arm_l swing=-55 spread=40; elbow_l bend=95; leg_l swing=60; knee_l bend=105; leg_r swing=-22; knee_r bend=6; feet point=45
+pose p3_s1: hips turn=-190 bend=12; spine bend=20 twist=-14; chest bend=10 twist=-14; neck twist=-10; head twist=-40; arms swing=50 spread=10; elbows bend=115; leg_r swing=92; knee_r bend=125; leg_l swing=30; knee_l bend=60; feet point=30
+pose p3_spin: hips turn=-450 lean=-42; spine lean=-12; chest lean=-6; head twist=80 lean=20; leg_r spread=78; knee_r bend=0; foot_r point=-10; leg_l swing=20 spread=-10; knee_l bend=110; arm_r swing=-30 spread=50; elbow_r bend=20; arm_l swing=50 spread=60; elbow_l bend=40
+pose p3_bow: hips turn=-350 bend=-26; spine bend=-20; chest bend=-20; neck bend=6; head bend=42; arms swing=196 spread=-4 twist=20; elbows bend=62; leg_l swing=-8; knee_l bend=95; leg_r swing=-28; knee_r bend=70; feet point=40
+pose p3_slam: hips turn=10 bend=48; spine bend=20; chest bend=16; neck bend=-10; head bend=-16; arms swing=100 spread=-16; elbows bend=2; leg_l swing=20; knee_l bend=95; leg_r swing=-30; knee_r bend=30; feet point=40
+pose p3_tuck: hips turn=10 bend=-190; spine bend=34; chest bend=24; neck bend=14; head bend=20; arms swing=60 spread=12; elbows bend=80; legs swing=110 spread=8; knees bend=120; feet point=25
+pose p3_land: hips turn=25 bend=46; spine bend=22; chest bend=12; neck bend=-14; head bend=-44 twist=-14; hand_l at=0.46,0.05,-0.12; arm_r swing=-50 spread=62; elbow_r bend=20; foot_l at=0.38,0,-0.34; foot_r at=-0.50,0,0.32 point=20
+freeze 12.96 0.12
+freeze 13.57 0.04
+freeze 13.87 0.04
+freeze 14.19 0.04
+freeze 14.68 0.10
+freeze 14.84 0.16
+at 12.57 p3_ready: hips up=-0.24 fwd=6.28
+at 12.66 p3_duck snap: hips up=-0.48 fwd=6.52
+at 12.88 p3_duck: hips up=-0.51 fwd=6.56
+at 12.94 p3_kick linear: hips up=0.05 fwd=6.73; foot_r on=7.080,1.238,0.088
+at 13.12 p3_kick: hips up=0.06 fwd=6.72; leg_r swing=126; knee_r bend=0
+at 13.22 p3_spring snap: hips up=-0.46 fwd=6.58
+at 13.3 p3_spring: hips up=-0.48 fwd=6.56
+at 13.37 p3_leap linear: hips up=1.5 fwd=6.2
+at 13.44 p3_k1 linear: hips up=2.95 fwd=6.36
+at 13.51 p3_k1: hips up=3.00 fwd=6.4
+at 13.56 p3_knee linear: hips up=3.06 fwd=6.7
+at 13.7 p3_knee: hips up=3.10 fwd=6.73
+at 13.77 p3_f1 snap: hips up=3.16 fwd=6.48
+at 13.82 p3_f1: hips up=3.16 fwd=6.46
+at 13.86 p3_fist linear: hips up=3.24 fwd=6.6; hand_r on=7.371,4.626,0.092
+at 14 p3_fist: hips up=3.26 fwd=6.62; hand_r on=7.395,4.535,0.335
+at 14.09 p3_s1 linear: hips up=3.36 fwd=6.4
+at 14.13 p3_s1: hips up=3.38 fwd=6.4 turn=-215
+at 14.18 p3_spin linear: hips up=3.42 fwd=6.4; foot_r on=7.399,4.409,0.097
+at 14.34 p3_spin: hips up=3.44 fwd=6.42; foot_r on=7.144,4.541,-0.007
+at 14.44 p3_bow snap: hips up=4.10 fwd=6.7
+at 14.54 p3_bow linear: hips up=4.14 fwd=6.67 bend=-30
+at 14.542 p3_bow cut: hips turn=10 up=4.14 fwd=6.67 bend=-30
+at 14.6 p3_bow: hips turn=10 up=4.16 fwd=6.66 bend=-32
+at 14.66 p3_slam linear: hips up=3.98 fwd=6.82; hand_r on=7.714,4.199,0.180; hand_l on=7.714,4.199,0.100
+at 14.88 p3_slam: hips up=3.92 fwd=6.78
+at 15.06 p3_tuck: hips up=2.9 fwd=5.4
+at 15.22 p3_land linear: hips up=-0.50 fwd=4.14 bend=-314
+at 15.34 p3_land linear: hips up=-0.53 fwd=4.07 bend=-314
+at 15.342 p3_land cut: hips up=-0.53 fwd=4.07
+at 15.48 p3_land: hips up=-0.54 fwd=4.02
+at 15.8 p3_ready: hips up=-0.21 fwd=4
+at 15.94 p3_ready stop: hips up=-0.20 fwd=4
+event 12.57-12.72 dash hips
+event 12.88-12.96 trail foot_r
+event 12.94 launch foot_r
+event 13.3 jump hips
+event 13.3-13.44 trail chest
+event 13.51-13.57 trail knee_l
+event 13.56 hit knee_l
+event 13.82-13.87 trail hand_r
+event 13.86 hit hand_r
+event 14.13-14.19 trail foot_r
+event 14.18 heavy_hit foot_r
+event 14.44-14.6 charge hand_r
+event 14.6-14.68 trail hand_r
+event 14.66 heavy_hit hand_r
+event 15.22 land foot_l
+event 15.22-15.48 skid foot_l
+// part 4
+freeze 19.27 0.2
+pose p4_ready: hips turn=35 bend=6; spine bend=10 twist=-8; chest bend=6 twist=-8; neck bend=2; head twist=-16 bend=-10; arms spread=14; hand_l at=0.48,1.26,-0.26; hand_r at=0.16,1.05,0.16; foot_l at=0.40,0,-0.24; foot_r at=-0.42,0,0.20
+pose p4_wide: hips turn=35 bend=12; spine bend=12 twist=-8; chest bend=6 twist=-10; neck bend=-4; head twist=-20 bend=-18; arms spread=14; hand_l at=0.56,1.10,-0.34; hand_r at=0.10,0.94,0.34; foot_l at=0.40,0,-0.24; foot_r at=-0.42,0,0.20
+pose p4_look = p4_wide: hips bend=8; spine twist=6; chest twist=8 bend=2; neck twist=22 bend=0; head twist=44 bend=-6; hand_l at=0.40,0.86,-0.38; hand_r at=0.12,0.80,0.40
+pose p4_fold: hips turn=20 bend=20; spine bend=40 lean=6; chest bend=28; neck bend=-10; head bend=-24; arm_l swing=100 spread=26; arm_r swing=72 spread=46; elbow_l bend=8; elbow_r bend=16; foot_l on=4.465,0,0.033; foot_l point=20; foot_r on=3.541,0,-0.077; foot_r point=40
+pose p4_clutch: hips turn=20 bend=14; spine bend=30 lean=4; chest bend=18; neck bend=10; head bend=12; hand_r at=0.24,0.92,-0.08; arm_r spread=24; arm_l swing=30 spread=34; elbow_l bend=30; foot_l on=4.683,0,-0.044; foot_r on=3.541,0,-0.077; foot_r point=30
+pose p4_knee: hips turn=20 bend=14; spine bend=24 lean=4; chest bend=16; neck bend=18; head bend=22; hand_l at=0.44,0.56,-0.20; arm_l spread=26; hand_r at=0.22,0.62,-0.04; arm_r spread=26; foot_l on=4.683,0,-0.044; foot_r on=3.702,0.05,-0.039 point=60
+pose p4_fistup: hips turn=20 bend=16; spine bend=16 twist=14; chest bend=8 twist=16; neck bend=10; head bend=14 twist=-20; hand_l at=0.44,0.56,-0.20; arm_l spread=26; hand_r at=0.22,1.02,0.52; arm_r spread=30; foot_l on=4.683,0,-0.044; foot_r on=3.702,0.05,-0.039 point=60
+pose p4_grind: hips turn=20 bend=26; spine bend=28 twist=-8; chest bend=18 twist=-10; neck bend=4; head bend=4; hand_l at=0.44,0.56,-0.20; arm_l spread=30; hand_r on=4.881,0.05,0.347; foot_l on=4.683,0,-0.044; foot_r on=3.702,0.05,-0.039 point=60
+pose p4_rise: hips turn=20 bend=26; spine bend=26; chest bend=18; neck bend=12; head bend=14; hand_l at=0.46,0.62,-0.20; arm_l spread=26; arm_r swing=45 spread=26; elbow_r bend=30; foot_l on=4.683,0,-0.044; foot_r on=3.682,0,0.017 point=30
+pose p4_hunch: hips turn=20 bend=2; spine bend=12; chest bend=16; neck bend=18; head bend=26; arm_l swing=30 spread=30; elbow_l bend=30; arm_r swing=26 spread=34; elbow_r bend=34; foot_l on=4.683,0,-0.044; foot_r on=3.682,0,0.017
+pose p4_small: hips turn=12 bend=26; spine bend=28 twist=-8; chest bend=20 twist=-10; neck bend=12; head bend=14; hand_l at=0.36,0.74,0.10; arm_l spread=34; hand_r at=0.42,0.66,-0.10; arm_r spread=34; foot_l on=4.683,0,-0.044; foot_r on=3.682,0,0.017
+pose p4_whirl: hips turn=130 bend=10; spine bend=14 twist=10; chest bend=8 twist=10; neck bend=4 twist=10; head bend=0 twist=20; arm_l swing=40 spread=40; elbow_l bend=80; arm_r swing=40 spread=40; elbow_r bend=80; foot_l at=0.30,0.05,-0.26; foot_r at=-0.30,0,0.26
+pose p4_scream: hips turn=215 bend=-8; spine bend=-15; chest bend=-20; neck bend=-10; head bend=-26 twist=-10; arm_l to=0.05,0.42,-1; elbow_l bend=18; arm_r to=0.05,0.42,1; elbow_r bend=18; foot_l at=0.40,0,-0.24; foot_r at=-0.58,0,0.32
+pose p4_turned: hips turn=215 bend=6; spine bend=10 twist=-8; chest bend=6 twist=-8; neck bend=2; head twist=-16 bend=-10; arms spread=14; hand_l at=0.48,1.26,-0.26; hand_r at=0.16,1.05,0.16; foot_l at=0.40,0,-0.24; foot_r at=-0.42,0,0.20
+at 16.44 p4_ready stop: hips up=-0.21 fwd=4.0
+at 16.84 p4_wide out: hips up=-0.27 fwd=4.0
+at 18.47 p4_wide stop: hips up=-0.29 fwd=4.0
+at 18.54 p4_wide out: hips up=-0.28 fwd=4.0; head twist=-14 bend=-10; chest twist=-6
+at 18.76 p4_wide stop: hips up=-0.28 fwd=4.0; head twist=-14 bend=-10; chest twist=-6
+at 18.96 p4_look stop: hips up=-0.17 fwd=4.0
+at 19.22 p4_look stop: hips up=-0.17 fwd=4.0
+at 19.26 p4_fold linear: hips up=-0.16 fwd=4.10
+at 19.4 p4_fold: hips up=-0.18 fwd=4.13
+at 19.52 p4_clutch: hips up=-0.20 fwd=4.18; foot_l on=4.575,0.08,0.085
+at 19.64 p4_clutch out: hips up=-0.24 fwd=4.22
+at 20.1 p4_clutch stop: hips up=-0.27 fwd=4.22
+at 20.3 p4_knee snap: hips up=-0.51 fwd=4.22
+at 20.94 p4_knee stop: hips up=-0.51 fwd=4.22
+at 21.1 p4_fistup out: hips up=-0.48 fwd=4.20
+at 21.14 p4_fistup stop: hips up=-0.48 fwd=4.20
+at 21.24 p4_grind linear: hips up=-0.51 fwd=4.22
+at 22.09 p4_grind stop: hips up=-0.51 fwd=4.23
+at 22.69 p4_rise: hips up=-0.33 fwd=4.22
+at 23.14 p4_hunch: hips up=-0.17 fwd=4.18
+at 23.36 p4_hunch stop: hips up=-0.15 fwd=4.18
+at 23.48 p4_small: hips up=-0.27 fwd=4.18
+at 23.6 p4_small stop: hips up=-0.33 fwd=4.18
+at 23.67 p4_whirl linear: hips up=-0.22 fwd=4.08
+at 23.74 p4_scream snap: hips up=-0.17 fwd=4.0
+at 24.34 p4_scream: hips up=-0.20 fwd=4.0; spine bend=-9; head bend=-20
+at 24.46 p4_scream out: hips up=-0.15 fwd=4.0; spine bend=-17; chest bend=-22
+at 25.09 p4_scream stop: hips up=-0.20 fwd=4.0
+at 25.26 p4_scream: hips up=-0.21 fwd=4.0; foot_r at=-0.50,0.05,0.26; chest bend=-8; head bend=-16
+at 25.44 p4_turned out: hips up=-0.23 fwd=4.0
+at 25.74 p4_turned stop: hips up=-0.20 fwd=4.0
+wave chest bend=1.5 every=1.6 on=16.84-18.44
+wave chest bend=0.8 twist=0.8 every=0.11 on=19.64-21.14
+wave chest bend=1.2 twist=1.6 every=0.10 on=21.24-22.34
+wave hips lean=0.8 every=0.11 on=21.34-22.54
+wave chest bend=1.8 twist=2.4 every=0.09 on=22.34-23.64
+wave hips lean=1.2 every=0.10 on=22.54-23.64
+wave chest twist=2 every=0.08 on=23.74-25.14
+wave head twist=2.5 every=0.09 on=23.74-25.14
+wave arms spread=1.5 every=0.08 on=23.74-25.14
+event 20.3 land knee_r
+event 21.24 land hand_r
+event 22.34-23.6 charge chest
+event 23.74 power_up chest
+event 23.74-25.34 aura chest
+// part 5
+pose p5_ready: hips turn=215 bend=6; spine bend=10 twist=-8; chest bend=6 twist=-8; neck bend=2; head twist=-16 bend=-10; arms spread=14; hand_l at=0.48,1.26,-0.26; hand_r at=0.16,1.05,0.16; foot_l at=0.40,0,-0.24; foot_r at=-0.42,0,0.20
+pose p5_gather: hips turn=210 bend=8; spine bend=4 twist=-6; chest bend=0 twist=-10; neck twist=-6; head twist=-8 bend=-8; hand_l on=3.58,1.5,0.34; arm_l spread=40; hand_r on=3.5,0.86,-0.3; arm_r spread=30; foot_l on=3.535,0,-0.03; foot_r on=4.459,0,0.077
+pose p5_cup: hips turn=238 bend=4 lean=10; spine bend=8 lean=6 twist=16; chest bend=8 lean=4 twist=18; neck twist=-34 bend=-6; head twist=-56 bend=-12; hand_r on=4.52,0.72,-0.3; hand_l on=4.34,0.91,-0.36; arm_l twist=45; foot_l on=3.38,0,0.1; foot_r on=4.62,0,-0.1; leg_r twist=-35
+pose p5_fire: hips turn=180 bend=20; spine bend=8; chest bend=6; neck bend=-6; head bend=-24; arm_r to=10,7,-4; elbow_r bend=0 roll=90; hand_r spread=75; arm_l to=10,7,4; elbow_l bend=0 roll=90; hand_l spread=75; foot_l on=3.14,0,0.12; foot_r on=4.38,0,-0.12 point=35
+at 25.99 p5_ready stop: hips up=-0.22 fwd=4
+at 26.34 p5_gather snap: hips up=-0.20 fwd=4
+at 26.79 p5_gather: hips up=-0.23 fwd=4
+at 26.99 p5_cup snap: hips up=-0.30 fwd=4.1
+at 28.44 p5_cup: hips up=-0.33 fwd=4.12
+at 28.56 p5_cup snap: hips up=-0.38 fwd=4.13
+at 30.14 p5_cup: hips up=-0.41 fwd=4.15
+at 30.26 p5_cup snap: hips up=-0.43 fwd=4.16; chest bend=11 lean=6 twist=20; hand_r on=4.61,0.64,-0.28; hand_l on=4.44,0.83,-0.38; arm_l twist=45
+at 32.24 p5_cup stop: hips up=-0.46 fwd=4.2; chest bend=14 lean=8 twist=22; hand_r on=4.68,0.58,-0.28; hand_l on=4.49,0.79,-0.38; arm_l twist=45
+at 32.74 p5_cup stop: hips up=-0.47 fwd=4.22; chest bend=14 lean=8 twist=22; hand_r on=4.68,0.58,-0.28; hand_l on=4.49,0.79,-0.38; arm_l twist=45
+at 32.81 p5_fire snap: hips up=-0.36 fwd=3.6
+at 33.34 p5_fire: hips up=-0.37 fwd=3.6
+at 33.84 p5_fire: hips up=-0.38 fwd=3.62; foot_l on=3.16,0,0.12; foot_r on=4.4,0,-0.12 point=35
+at 35.14 p5_fire out: hips up=-0.41 fwd=4.1; foot_l on=3.64,0,0.12; foot_r on=4.88,0,-0.12 point=35; hips bend=12; spine bend=4
+at 35.54 p5_fire: hips up=-0.42 fwd=4.12; foot_l on=3.66,0,0.12; foot_r on=4.9,0,-0.12 point=35; hips bend=11; spine bend=3
+at 35.69 p5_fire snap: hips up=-0.4 fwd=4.1; foot_l on=3.64,0,0.12; foot_r on=4.9,0,-0.12 point=35; hips bend=28; spine bend=12; head bend=-34
+at 36.14 p5_fire: hips up=-0.41 fwd=4.1; foot_l on=3.64,0,0.12; foot_r on=4.9,0,-0.12 point=35; hips bend=28; spine bend=12; head bend=-34
+at 36.29 p5_fire snap: hips up=-0.38 fwd=4.04; foot_l on=3.58,0,0.12; foot_r on=4.9,0,-0.12 point=35; hips bend=26; spine bend=8; chest bend=0; neck bend=-12; head bend=-40
+at 37.69 p5_fire: hips up=-0.43 fwd=4.06; foot_l on=3.6,0,0.12; foot_r on=4.9,0,-0.12 point=35; hips bend=30; spine bend=12; head bend=-34
+at 37.99 p5_fire snap: hips up=-0.36 fwd=3.8; foot_l on=3.34,0,0.12; foot_r on=4.58,0,-0.12 point=35; hips bend=32; spine bend=8; chest bend=0; neck bend=-12; head bend=-42
+at 38.59 p5_fire stop: hips up=-0.37 fwd=3.78; foot_l on=3.32,0,0.12; foot_r on=4.56,0,-0.12 point=35; hips bend=32; spine bend=8; chest bend=0; neck bend=-12; head bend=-42
+wave chest twist=0.6 every=0.12 on=27.14-28.54
+wave chest twist=1 bend=0.6 every=0.11 on=28.54-30.24
+wave hips lean=0.7 every=0.13 on=28.54-30.24
+wave chest twist=1.6 bend=1 every=0.1 on=30.24-32.29
+wave hips lean=1.2 every=0.12 on=30.24-32.29
+wave head bend=1.5 every=0.11 on=30.24-32.29
+wave chest bend=1 every=0.09 on=32.94-35.64
+wave chest bend=1.5 twist=0.8 every=0.09 on=35.69-37.94
+wave hips lean=0.8 every=0.11 on=35.69-37.94
+wave chest bend=2.8 twist=2 every=0.08 on=37.99-38.59
+wave head bend=2 every=0.1 on=36.24-38.59
+event 25.74-38.59 aura chest
+event 26.82-27 dash hips
+event 26.99 land foot_r
+event 26.99-32.74 charge hand_r
+event 32.73-32.82 dash hips
+event 32.79-38.59 fire hand_r
+event 33.84-35.14 skid foot_l
+event 35.69 land foot_l
+event 37.79-37.99 dash hips
+event 36.29 power_up chest
+freeze 33.14 0.15
+// part 6
+pose p6_fist: hips turn=148 bend=18; spine bend=10 twist=-14; chest bend=4 twist=-18; neck twist=16; head twist=38 bend=-20; hand_r on=0.6,1.36,-0.04; arm_l swing=-45 spread=30; elbow_l bend=100; foot_l on=0.98,0,0.14; foot_r on=2.24,0,-0.18 point=30
+pose p6_smile: hips turn=165 bend=4; spine bend=8 twist=-2; chest bend=8 twist=-2; neck bend=4 twist=4; head bend=8 twist=12; arm_r swing=12 spread=10; elbow_r bend=16; arm_l swing=-2 spread=12; elbow_l bend=20; foot_l on=1.14,0,0.14; foot_r on=1.9,0,-0.16 point=10
+pose p6_knee: hips turn=168 bend=10; spine bend=16; chest bend=16; neck bend=4; head bend=8 twist=10; arm_r swing=26 spread=8; elbow_r bend=12; arm_l swing=22 spread=14; elbow_l bend=14; foot_l on=1.14,0,0.14; foot_r on=1.96,0.05,-0.16 point=60
+pose p6_sway = p6_knee: hips bend=2; spine bend=2 lean=3; chest bend=2; neck bend=-6; head bend=-14 twist=10; arm_r swing=2 spread=12; arm_l swing=0 spread=16
+pose p6_tip: hips turn=172 bend=46; spine bend=6; chest bend=4; neck bend=6; head bend=8 twist=14; arm_r swing=80 spread=14; elbow_r bend=20; arm_l swing=10 spread=20; elbow_l bend=16; foot_l on=1.14,0,0.14; foot_r on=1.96,0.05,-0.16 point=60
+pose p6_prone: hips turn=176 bend=88; spine bend=2; chest bend=0; neck bend=-4; head bend=-4 twist=62; arm_r swing=175 spread=12; elbow_r bend=8; arm_l swing=3 spread=34; elbow_l bend=10; leg_l swing=3 spread=24; knee_l bend=12; leg_r swing=2 spread=6; knee_r bend=5; feet point=78
+pose p6_drop = p6_prone: hips turn=174 bend=68; head bend=0 twist=30; arm_r swing=130; foot_l on=1.48,0.09,0.36 point=40; foot_r on=1.95,0.07,-0.17 point=65
+at 38.6 p6_fist cut: hips up=-0.28 fwd=1.5
+at 40.19 p6_fist stop: hips up=-0.295 fwd=1.48
+at 40.84 p6_smile stop: hips up=-0.10 fwd=1.5
+at 41.45 p6_smile stop: hips up=-0.11 fwd=1.49
+at 41.59 p6_knee linear: hips up=-0.52 fwd=1.48
+at 41.71 p6_knee out: hips up=-0.50 fwd=1.48
+at 42.09 p6_sway: hips up=-0.49 fwd=1.5
+at 42.27 p6_sway stop: hips up=-0.49 fwd=1.49
+at 42.47 p6_tip linear: hips up=-0.54 fwd=1.36
+at 42.535 p6_drop linear: hips up=-0.70 fwd=1.22
+at 42.59 p6_prone linear: hips up=-0.86 fwd=1.1
+at 42.66 p6_prone: hips up=-0.83 fwd=1.09
+at 42.75 p6_prone stop: hips up=-0.86 fwd=1.08
+at 44.59 p6_prone stop: hips up=-0.86 fwd=1.08
+wave chest bend=2.5 every=1.0 on=38.59-40.79
+wave chest bend=0.8 every=1.5 on=42.99-44.59
+event 41.59 land knee_r
+event 42.59 land chest
