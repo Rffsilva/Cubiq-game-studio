@@ -1,6 +1,10 @@
+// The blade flat before the brow, waiting for the blow; a loop.
 body human height=1.65
+style anime
+hold sword hand_r length=0.95 butt=0.25 blade
+pose raise: hips turn=10 bend=2; spine bend=4; chest bend=0; neck bend=0; head twist=-10 bend=-2; arm_l swing=90 twist=-0.03; elbow_l bend=60; arm_r swing=90 twist=0.01; elbow_r bend=60; hand_r at=0.43,1.44,0.25; sword to=-0.08,0.05,-1.00 edge=front+up; foot_l at=0.41,0,-0.23; foot_r at=-0.52,0,0.25
 loop
-pose p: hips bend=8 turn=18; spine bend=6; neck bend=-10 twist=-14; hand_r at=0.34,1.30,0.30; hand_l at=0.42,1.24,-0.14; arms spread=26; foot_r at=0.40,0,0.16; foot_l at=-0.40,0,-0.16 point=16
-at 0 p: hips up=-0.15
-at 0.8 p: hips up=-0.16
-length 1.6
+at 0 raise: hips up=-0.17
+at 0.8 raise: hips up=-0.185
+at 1.6 raise: hips up=-0.17
+grip hand_l sword at=0.54

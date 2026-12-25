@@ -1,10 +1,14 @@
+// Second cut: up from the left hip, the whole body opening after it.
 body human height=1.65
-pose a: hips bend=6 turn=6; spine bend=4 twist=16; chest twist=16; neck bend=-6 twist=-34; hand_r at=0.24,1.30,0.62; hand_l at=0.00,0.98,-0.27; arms spread=26; foot_r at=0.40,0,0.16; foot_l at=-0.40,0,-0.16 point=16
-pose up: hips bend=-4; spine bend=-6; neck bend=6; hand_r at=0.08,1.78,0.06; hand_l at=0.0,1.70,-0.05; arms spread=30; foot_r at=0.26,0.05,0.12; foot_l at=-0.26,0,-0.12 point=20
-pose hit: hips bend=14; spine bend=12; chest bend=4; neck bend=-18; hand_r at=0.62,0.98,0.02; hand_l at=0.46,0.86,-0.03; arms spread=12; foot_r at=0.40,0,0.16; foot_l at=-0.40,0,-0.16 point=16
-at 0 a: hips up=-0.17
-at 0.15 up: hips fwd=0.12 up=-0.04
-at 0.27 hit snap: hips fwd=0.50 up=-0.20
-at 0.34 hit: hips fwd=0.54 up=-0.22; hand_r at=0.58,0.86,0.02; hand_l at=0.42,0.76,-0.03
-at 0.60 hit stop: hips fwd=0.56 up=-0.20; hand_r at=0.58,0.90,0.02; hand_l at=0.42,0.80,-0.03
-event 0.25 hit
+style anime
+hold sword hand_r length=0.95 butt=0.25 blade
+pose coil: hips turn=-40 bend=24; spine bend=14 twist=-16; chest bend=8 twist=-18; neck bend=-8 twist=26; head twist=40 bend=-14; hand_r at=0.34,0.80,-0.16; sword to=-0.55,-0.45,-0.75 edge=down+front; arm_l swing=30 spread=10; elbow_l bend=80; foot_l on=0.02,0,-0.30; foot_r on=0.52,0,0.10
+pose mid: hips turn=0 bend=8; spine bend=4 twist=0; chest bend=0 twist=0; neck bend=-4; hand_r at=0.68,1.10,0.10; sword to=1,0.05,0.02 edge=right; arm_l swing=-10 spread=40; elbow_l bend=50; foot_l on=0.02,0,-0.30; foot_r on=0.80,0,0.16
+pose high: hips turn=45 bend=-8; spine bend=-8 twist=12; chest bend=-8 twist=14; neck bend=6 twist=-28; head twist=-40 bend=-2; hand_r at=0.22,1.72,0.46; sword to=0.15,1,0.5 edge=back; arm_l swing=-30 spread=60; elbow_l bend=25; foot_l on=0.02,0,-0.30; foot_r on=0.80,0,0.16
+at 0 coil: hips up=-0.24
+at 0.16 coil stop: hips up=-0.29 fwd=0.02
+at 0.21 mid linear: hips up=-0.18 fwd=0.36
+at 0.25 high linear: hips up=-0.05 fwd=0.50
+at 0.60 high stop: hips up=-0.07 fwd=0.54
+event 0.16-0.26 trail sword
+event 0.22 hit sword

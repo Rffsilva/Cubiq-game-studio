@@ -1,10 +1,4 @@
+// Second cut: rolls over the shoulder and comes down the other way.
 body human height=1.65
-pose a: hips bend=14 turn=-26; spine bend=12 twist=-14; chest twist=-14; neck bend=-16 twist=30; hand_r at=0.34,0.80,-0.30; hand_l at=0.22,0.90,-0.36; arms spread=12; foot_r at=0.40,0,0.16; foot_l at=-0.40,0,-0.16 point=16
-pose hit: hips bend=2 turn=10; spine bend=0 twist=8; chest twist=10; neck bend=-2 twist=-16; hand_r at=0.58,1.24,0.16; hand_l at=0.20,1.10,-0.36; arms spread=26; foot_l at=0.42,0,-0.15; foot_r at=-0.42,0,0.17 point=18
-pose end: hips bend=-2 turn=34; spine bend=-4 twist=14; chest twist=14; neck twist=-40; hand_r at=0.14,1.46,0.56; hand_l at=0.18,1.06,-0.46; arms spread=34; foot_l at=0.42,0,-0.15; foot_r at=-0.42,0,0.17 point=18
-at 0 a: hips up=-0.15
-at 0.10 a: hips fwd=0.04 up=-0.17
-at 0.24 hit snap: hips fwd=0.38 up=-0.12
-at 0.33 end: hips fwd=0.50 up=-0.10
-at 0.58 end stop: hips fwd=0.54 up=-0.11
-event 0.23 hit
+style anime
+base sword_cross from=0.62 to=1.28

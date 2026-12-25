@@ -1,0 +1,3521 @@
+{
+  "description": "The whole night with one style (mountain): four bells, and the Moon Oni falls",
+  "world": "temple",
+  "bots": [
+    "ana"
+  ],
+  "steps": [
+    {
+      "ticks": 23,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 1,
+      "inputs": [
+        {
+          "bot": "ana",
+          "act": "key4"
+        }
+      ]
+    },
+    {
+      "ticks": 200,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            12.2,
+            0.0,
+            9.6
+          ],
+          "run": true
+        }
+      ]
+    },
+    {
+      "ticks": 5,
+      "inputs": [
+        {
+          "bot": "ana",
+          "act": "interact"
+        }
+      ]
+    },
+    {
+      "ticks": 20,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 20,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 20,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -8.0,
+            0.0,
+            0.0
+          ],
+          "yaw": -154.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -8.0,
+            0.0,
+            0.0
+          ],
+          "yaw": -154.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -8.0,
+            0.0,
+            0.0
+          ],
+          "yaw": -154.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -8.0,
+            0.0,
+            0.0
+          ],
+          "yaw": -154.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -7.8,
+            0.0,
+            0.2
+          ],
+          "yaw": -155.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -7.1,
+            0.0,
+            0.9
+          ],
+          "yaw": -156.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -6.4,
+            0.0,
+            1.5
+          ],
+          "yaw": -157.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -5.7,
+            0.0,
+            2.1
+          ],
+          "yaw": -158.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -5.0,
+            0.0,
+            2.6
+          ],
+          "yaw": -159.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -4.2,
+            0.0,
+            3.1
+          ],
+          "yaw": -159.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -3.4,
+            0.0,
+            3.5
+          ],
+          "yaw": -160.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -2.5,
+            0.0,
+            3.9
+          ],
+          "yaw": -160.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -1.6,
+            0.0,
+            4.2
+          ],
+          "yaw": -160.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -0.8,
+            0.0,
+            4.5
+          ],
+          "yaw": -160.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            0.1,
+            0.0,
+            4.8
+          ],
+          "yaw": -160.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            0.6,
+            0.0,
+            5.0
+          ],
+          "yaw": -160.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            1.0,
+            0.0,
+            5.2
+          ],
+          "yaw": -160.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -160.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -160.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -160.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -160.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -0.4,
+            0.0,
+            4.6
+          ],
+          "yaw": -160.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -1.5,
+            0.0,
+            4.3
+          ],
+          "yaw": -160.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -1.6,
+            0.0,
+            4.2
+          ],
+          "yaw": -160.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -1.6,
+            0.0,
+            4.2
+          ],
+          "yaw": -160.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -1.6,
+            0.0,
+            4.2
+          ],
+          "yaw": -160.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -1.4,
+            0.0,
+            4.3
+          ],
+          "yaw": -160.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -160.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -160.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -160.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -160.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -161.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -161.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -161.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -161.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -160.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -2.4,
+            0.0,
+            3.9
+          ],
+          "yaw": -160.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -3.5,
+            0.0,
+            3.6
+          ],
+          "yaw": -160.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -4.5,
+            0.0,
+            3.2
+          ],
+          "yaw": -160.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -4.7,
+            0.0,
+            3.1
+          ],
+          "yaw": -160.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -4.7,
+            0.0,
+            3.1
+          ],
+          "yaw": -160.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -4.7,
+            0.0,
+            3.1
+          ],
+          "yaw": -160.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -4.5,
+            0.0,
+            3.2
+          ],
+          "yaw": -160.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -4.0,
+            0.0,
+            3.4
+          ],
+          "yaw": -160.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -160.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -160.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -160.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -160.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -160.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -160.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -160.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -160.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -4.6,
+            0.0,
+            3.2
+          ],
+          "yaw": -160.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -4.6,
+            0.0,
+            3.2
+          ],
+          "yaw": -160.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -4.6,
+            0.0,
+            3.2
+          ],
+          "yaw": -160.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -4.6,
+            0.0,
+            3.2
+          ],
+          "yaw": -160.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -161.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -5.9,
+            0.0,
+            2.7
+          ],
+          "yaw": -161.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -7.0,
+            0.0,
+            2.3
+          ],
+          "yaw": -161.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -7.3,
+            0.0,
+            2.2
+          ],
+          "yaw": -161.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -7.3,
+            0.0,
+            2.2
+          ],
+          "yaw": -161.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -7.3,
+            0.0,
+            2.2
+          ],
+          "yaw": -160.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -7.3,
+            0.0,
+            2.2
+          ],
+          "yaw": -160.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -7.3,
+            0.0,
+            2.2
+          ],
+          "yaw": -160.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -161.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -161.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -161.0,
+          "act": "interact"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -161.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 20,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 20,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 20,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 20,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 20,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 20,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -9.0,
+            0.0,
+            4.0
+          ],
+          "yaw": 139.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 139.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 139.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 139.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 139.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -10.2,
+            0.0,
+            5.1
+          ],
+          "yaw": 139.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -11.1,
+            0.0,
+            5.8
+          ],
+          "yaw": 139.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -11.2,
+            0.0,
+            5.9
+          ],
+          "yaw": 139.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -11.2,
+            0.0,
+            5.9
+          ],
+          "yaw": 139.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -11.2,
+            0.0,
+            5.9
+          ],
+          "yaw": 139.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -11.0,
+            0.0,
+            5.8
+          ],
+          "yaw": 139.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 139.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 139.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 139.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 139.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 139.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -12.1,
+            0.0,
+            6.7
+          ],
+          "yaw": 139.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -13.0,
+            0.0,
+            7.5
+          ],
+          "yaw": 139.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -13.3,
+            0.0,
+            7.8
+          ],
+          "yaw": 139.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -13.3,
+            0.0,
+            7.8
+          ],
+          "yaw": 139.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -13.3,
+            0.0,
+            7.8
+          ],
+          "yaw": 139.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -13.3,
+            0.0,
+            7.8
+          ],
+          "yaw": 139.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -13.3,
+            0.0,
+            7.8
+          ],
+          "yaw": 139.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 140.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 140.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 140.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 140.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -9.1,
+            0.0,
+            2.1
+          ],
+          "yaw": -57.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -9.3,
+            0.0,
+            2.5
+          ],
+          "yaw": -56.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -9.5,
+            0.0,
+            2.9
+          ],
+          "yaw": -53.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -9.7,
+            0.0,
+            3.4
+          ],
+          "yaw": -52.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -10.0,
+            0.0,
+            3.8
+          ],
+          "yaw": -51.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -10.2,
+            0.0,
+            4.2
+          ],
+          "yaw": -50.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -10.4,
+            0.0,
+            4.6
+          ],
+          "yaw": -48.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -48.0,
+          "act": "interact"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -48.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -48.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -48.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -43.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -37.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -28.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 115.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 134.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 134.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 134.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 134.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 134.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 134.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 134.0,
+          "act": "interact"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 134.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 134.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 134.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 20,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 20,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 20,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 20,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 20,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 20,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -10.0,
+            0.0,
+            0.0
+          ],
+          "yaw": -68.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -10.0,
+            0.0,
+            0.0
+          ],
+          "yaw": -68.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -10.0,
+            0.0,
+            0.0
+          ],
+          "yaw": -68.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -10.0,
+            0.0,
+            0.0
+          ],
+          "yaw": -68.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -10.0,
+            0.0,
+            0.0
+          ],
+          "yaw": -69.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -10.0,
+            0.0,
+            0.1
+          ],
+          "yaw": -71.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -10.3,
+            0.0,
+            0.4
+          ],
+          "yaw": -75.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -10.6,
+            0.0,
+            0.8
+          ],
+          "yaw": -79.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -10.7,
+            0.0,
+            1.2
+          ],
+          "yaw": -81.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -10.6,
+            0.0,
+            1.7
+          ],
+          "yaw": -81.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -10.6,
+            0.0,
+            2.1
+          ],
+          "yaw": -80.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -10.5,
+            0.0,
+            2.6
+          ],
+          "yaw": -79.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -10.5,
+            0.0,
+            2.7
+          ],
+          "yaw": -81.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -10.5,
+            0.0,
+            2.7
+          ],
+          "yaw": -83.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -10.5,
+            0.0,
+            2.7
+          ],
+          "yaw": -85.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -10.5,
+            0.0,
+            2.7
+          ],
+          "yaw": -86.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -90.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -90.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -90.0,
+          "act": "interact"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -90.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -90.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -90.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -90.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -90.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -10.6,
+            0.0,
+            2.3
+          ],
+          "yaw": -90.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -10.6,
+            0.0,
+            1.2
+          ],
+          "yaw": -90.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -10.6,
+            0.0,
+            0.1
+          ],
+          "yaw": -90.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -10.6,
+            0.0,
+            -0.1
+          ],
+          "yaw": -90.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -8.4,
+            0.0,
+            0.6
+          ],
+          "yaw": -63.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -8.6,
+            0.0,
+            1.0
+          ],
+          "yaw": -63.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -8.8,
+            0.0,
+            1.4
+          ],
+          "yaw": -63.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -9.0,
+            0.0,
+            1.8
+          ],
+          "yaw": -63.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -9.2,
+            0.0,
+            2.2
+          ],
+          "yaw": -64.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -64.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -64.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -64.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -101.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -101.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -101.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -101.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -101.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -101.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -101.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -97.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 50.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 50.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 50.0,
+          "act": "interact"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 50.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -8.7,
+            0.0,
+            6.0
+          ],
+          "yaw": 50.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -9.0,
+            0.0,
+            1.8
+          ],
+          "yaw": -65.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -9.0,
+            0.0,
+            1.8
+          ],
+          "yaw": -68.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -9.4,
+            0.0,
+            2.5
+          ],
+          "yaw": -86.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -9.5,
+            0.0,
+            2.8
+          ],
+          "yaw": -100.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -7.2,
+            0.0,
+            7.8
+          ],
+          "yaw": 51.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 51.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 51.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 51.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 50.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -9.3,
+            0.0,
+            3.4
+          ],
+          "yaw": -108.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -9.2,
+            0.0,
+            3.8
+          ],
+          "yaw": -108.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -9.2,
+            0.0,
+            3.8
+          ],
+          "yaw": -108.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -108.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -9.6,
+            0.0,
+            2.4
+          ],
+          "yaw": -108.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -10.0,
+            0.0,
+            1.4
+          ],
+          "yaw": -108.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -10.1,
+            0.0,
+            1.0
+          ],
+          "yaw": -108.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -10.1,
+            0.0,
+            1.0
+          ],
+          "yaw": -108.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -10.1,
+            0.0,
+            1.0
+          ],
+          "yaw": -108.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -10.0,
+            0.0,
+            1.1
+          ],
+          "yaw": -108.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -108.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -10.4,
+            0.0,
+            0.0
+          ],
+          "yaw": -108.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -10.8,
+            0.0,
+            -1.1
+          ],
+          "yaw": -108.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -11.0,
+            0.0,
+            -1.9
+          ],
+          "yaw": -108.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -11.0,
+            0.0,
+            -1.9
+          ],
+          "yaw": -108.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -11.0,
+            0.0,
+            -1.9
+          ],
+          "yaw": -108.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -11.0,
+            0.0,
+            -1.9
+          ],
+          "yaw": -108.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -11.0,
+            0.0,
+            -1.9
+          ],
+          "yaw": -108.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -108.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -108.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -108.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -108.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 20,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 20,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 20,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 20,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 20,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 20,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 59.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 59.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 59.0,
+          "act": "interact"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 59.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 59.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 59.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 59.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 59.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 56.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 51.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 51.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 51.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 51.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 51.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 51.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 51.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 51.0,
+          "act": "interact"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 51.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 51.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 51.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 51.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 51.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 51.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 51.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 51.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 51.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 51.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 51.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -8.8,
+            0.0,
+            1.2
+          ],
+          "yaw": 51.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -8.8,
+            0.0,
+            1.2
+          ],
+          "yaw": 51.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -8.8,
+            0.0,
+            1.2
+          ],
+          "yaw": 51.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -8.8,
+            0.0,
+            1.2
+          ],
+          "yaw": 51.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -8.8,
+            0.0,
+            1.2
+          ],
+          "yaw": 51.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -8.8,
+            0.0,
+            1.2
+          ],
+          "yaw": 51.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 52.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 52.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 52.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 52.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 52.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 52.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 51.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 51.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 51.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 51.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 51.0,
+          "act": "interact"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 51.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 51.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 51.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 51.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 51.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 55.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 62.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 62.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 62.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 62.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 62.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 62.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 62.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -8.6,
+            0.0,
+            1.6
+          ],
+          "yaw": 62.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "toward": [
+            -8.6,
+            0.0,
+            1.6
+          ],
+          "yaw": 62.0
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 62.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 62.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 62.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 62.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 62.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 62.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 62.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 62.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 62.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 61.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 61.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 61.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 62.0,
+          "act": "interact"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 62.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 62.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 61.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": 61.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -119.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 6,
+      "inputs": [
+        {
+          "bot": "ana",
+          "yaw": -119.0,
+          "act": "primary"
+        }
+      ]
+    },
+    {
+      "ticks": 20,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 20,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 20,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    },
+    {
+      "ticks": 20,
+      "inputs": [
+        {
+          "bot": "ana"
+        }
+      ]
+    }
+  ],
+  "expect": [
+    {
+      "expect": "hud",
+      "bot": "ana",
+      "contains": "THE NIGHT IS YOURS"
+    },
+    {
+      "expect": "no_errors"
+    }
+  ]
+}

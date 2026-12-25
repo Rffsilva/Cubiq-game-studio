@@ -1,7 +1,4 @@
+// Ahead in a burst, level with the ground.
 body human height=1.65
-pose go: hips bend=34; spine bend=16; neck bend=-40; arm_r swing=-60 spread=24; elbow_r bend=16; arm_l swing=-40 spread=22; elbow_l bend=30; leg_r swing=60; knee_r bend=70; leg_l swing=-10; knee_l bend=30; feet point=16
-pose slide: hips bend=14 turn=14; spine bend=10; neck bend=-18 twist=-10; arm_r swing=-50 spread=30; elbow_r bend=16; arm_l swing=40 spread=30; elbow_l bend=40; foot_r at=0.46,0,0.14; foot_l at=-0.46,0,-0.14 point=26
-at 0 go: hips up=-0.16
-at 0.10 go: hips up=-0.20
-at 0.26 slide: hips up=-0.28
-at 0.46 slide stop: hips up=-0.18
+style anime
+base dash_in

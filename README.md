@@ -53,8 +53,11 @@ to the instant, and the Moon Oni at the end of the night.
 
 | Download | |
 |---|---|
-| **Mac** | [Moonlit Blade 0.3.0 for Mac](https://github.com/Rffsilva/Cubiq-game-studio/releases/download/moonlit-blade-v0.3.0/Moonlit.Blade-0.3.0-mac.zip): open the zip, then open Moonlit Blade |
+| **Mac** | [Moonlit Blade 0.4.0 for Mac](https://github.com/Rffsilva/Cubiq-game-studio/releases/download/moonlit-blade-v0.4.0/Moonlit.Blade-0.4.0-mac.zip): open the zip, then open Moonlit Blade |
 | **Windows** | [Moonlit Blade 0.3.0 for Windows](https://github.com/Rffsilva/Cubiq-game-studio/releases/download/moonlit-blade-v0.3.0/Moonlit.Blade-0.3.0-windows.zip): unpack the zip, then run Moonlit Blade |
+
+Mac has the new version, with smooth, lifelike fighters and anime moves. Windows
+still has the one before it.
 
 [How to play](games/moonlit-blade/README.md)
 

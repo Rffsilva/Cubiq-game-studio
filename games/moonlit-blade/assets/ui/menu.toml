@@ -75,19 +75,6 @@ background = "#5A2430F0"
 max = "100"
 
 [[elements]]
-id = "m_look"
-kind = "button"
-anchor = "center"
-offset = [-390.0, 80.0]
-size = [330.0, 60.0]
-text = "Characters: {look}"
-font = 27.0
-color = "#FFFFFF"
-background = "#26324AF0"
-show_if = "look_on"
-max = "100"
-
-[[elements]]
 id = "ka0"
 kind = "text"
 anchor = "center"
@@ -291,6 +278,4 @@ color = "#ffd58a"
 max = "100"
 
 [preview]
-look = "Voxel"
-look_on = "1"
 m_note = "The shadows wait while this is open."

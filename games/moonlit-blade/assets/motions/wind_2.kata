@@ -1,11 +1,4 @@
+// Second: a full turn into a heel at head height.
 body human height=1.65
-pose a: hips bend=-6; spine bend=-8 twist=8; chest twist=10; neck bend=4 twist=-10; hand_r at=0.44,1.68,0.26; hand_l at=-0.14,1.06,-0.50; arms spread=34; foot_r at=0.28,0,0.12; foot_l at=-0.22,0.03,-0.12 point=40
-pose spin: hips bend=4; spine bend=4; hand_r at=0.10,1.30,0.58; hand_l at=0.06,1.30,-0.56; arms spread=60; foot_r at=0.02,0,0.08 point=35; foot_l at=0.10,0.22,-0.10
-pose kick: hips bend=-10 lean=-14; spine bend=6; neck bend=6; hand_r at=-0.22,1.16,0.46; hand_l at=0.04,1.30,-0.50; arms spread=40; foot_l at=0.72,1.12,-0.06 point=30; foot_r at=0.0,0,0.06 point=20
-pose land: hips bend=6; spine bend=6 twist=10; neck bend=-8 twist=-10; hand_r at=-0.10,1.12,0.52; hand_l at=0.34,1.16,-0.30; arms spread=30; foot_l at=0.42,0,-0.15; foot_r at=-0.42,0,0.17 point=18
-at 0 a: hips turn=24 up=-0.03
-at 0.16 spin: hips turn=170 fwd=0.10 up=-0.03
-at 0.31 kick: hips turn=350 fwd=0.28 up=0
-at 0.39 kick: hips turn=378 fwd=0.32 up=0
-at 0.58 land stop: hips turn=384 fwd=0.52 up=-0.14
-event 0.30 hit
+style anime
+base spin_heel_kick from=0.10 to=0.86

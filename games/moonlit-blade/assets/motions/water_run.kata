@@ -1,3 +1,4 @@
+// Runs far forward with the arms stretched back.
 body human height=1.65
-base run
-at 0: arm_r swing=-26 spread=22; elbow_r bend=34; spine bend=16
+style anime
+base speed_run

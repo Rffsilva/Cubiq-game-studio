@@ -19,7 +19,9 @@ get them: the README is the catalogue, GitHub Releases hold the downloads.
 - Every game has its own menu on Esc: `own_menu = true` in **every** `game.set_keys` call,
   `assets/ui/menu.toml` with a button called `close`, and `game.quit`.
 - Smooth characters: `tools/smooth GAME OUT` makes a copy whose menu switches between voxel
-  and smooth. It needs an engine newer than 0.7.0; the plain game hides the choice.
+  and smooth (Emberwick). Moonlit Blade is smooth only, and needs engine 0.11.0 or newer.
+- Moonlit Blade's moves are baked from Kata by `sources/moonlit-blade/moves.py`: change the
+  `.kata` file and run it, never the clips or `scripts/moves.luau` by hand.
 - This repository is public: no private names, addresses or paths.
 
 ## Adding a game
