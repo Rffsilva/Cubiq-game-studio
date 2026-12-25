@@ -1,0 +1,22 @@
+// Written by hand (the fights): this text is the source.
+meant a huge anime punch lands
+gain 0.0
+length 1.5
+reverb 0.16
+voice body = boom
+voice bite = crack
+voice drum
+  osc sine
+  osc tri oct=1 level=0.4 decay=0.06
+  pitch from=26 time=0.07
+  amp 0.001 0.42 0 0.15
+  drive 0.65
+voice burst
+  noise 1 color=white hp=250 lp=7500
+  amp 0.001 0.2 0 0.15
+  drive 0.6
+  level -4
+at 0 bite x 0.3 1
+at 0 burst C4 0.2 1
+at 0.004 drum A1 0.5 1
+at 0.012 body x 1.0 1

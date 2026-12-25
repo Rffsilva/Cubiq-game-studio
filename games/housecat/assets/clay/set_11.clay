@@ -1,0 +1,18 @@
+model set_11 "a piece of the house"
+output smooth size=512 faces=4000
+style anime outline=1
+color walnut #a87a55 rough=1
+color walnut_dark #8a6044 rough=1
+color paper #f3efe4 rough=1
+color blue_soft #7b9ec2 rough=1
+part main at=0,0,0
+  box at=0.000,1.600,0.000 size=3.290,0.390,5.090 round=0.140 color=walnut
+  cyl -1.200,-0.045,-2.100 -1.200,1.545,-2.100 r=0.175,0.208 round=0.050 color=walnut_dark
+  cyl -1.200,-0.045,2.100 -1.200,1.545,2.100 r=0.175,0.208 round=0.050 color=walnut_dark
+  cyl 1.200,-0.045,-2.100 1.200,1.545,-2.100 r=0.175,0.208 round=0.050 color=walnut_dark
+  cyl 1.200,-0.045,2.100 1.200,1.545,2.100 r=0.175,0.208 round=0.050 color=walnut_dark
+  box at=0.000,0.560,0.000 size=2.490,0.210,4.090 round=0.070 color=walnut
+  box at=-0.100,0.680,-0.700 size=1.490,0.210,1.690 round=0.070 color=paper
+  box at=-0.100,0.820,-0.750 size=1.290,0.250,1.390 round=0.070 color=blue_soft
+part bit on main at=0,0.1,0
+  ball at=0,0,0 size=0.02 color=walnut

@@ -1,0 +1,30 @@
+format = 1
+model = "a41a6d4e57b2ec9f2151aa7bb7c5f805"
+size = [
+    4,
+    9,
+    6,
+]
+solid = 31
+description = "part of the model cat_shut"
+source = "part of assets/clay/cat_shut.clay"
+created = "2026-12-24T23:27:49Z"
+materials = [
+    [
+    325,
+    24,
+],
+    [
+    341,
+    7,
+],
+]
+
+[fine]
+model = "417d6fa7f091546ac2316426152d2873"
+size = [
+    49,
+    130,
+    96,
+]
+detail = 16

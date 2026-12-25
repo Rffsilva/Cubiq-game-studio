@@ -1,0 +1,6 @@
+flare fight_leap "the cat is gone: a few drawn strokes where it stood"
+color main #fff3b8
+color core #fff3b8
+color edge #f6cf2c
+at 0 spark count=7 on=body area=0.9 pos=0.2,0.5,0 dir=up spread=25 speed=5..9 drag=6 life=0.12..0.25 size=0.03..0.06 stretch=14 eaten=0>1 follow=no
+at 0 smoke count=4 points=4 on=body dir=out speed=1.5..3 drag=5 life=0.25..0.4 size=0.2..0.4 color=#c81e12 edge=#57101a core=#c81e12 eaten=0>1 follow=no

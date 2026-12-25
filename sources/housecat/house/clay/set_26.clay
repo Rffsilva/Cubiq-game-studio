@@ -1,0 +1,11 @@
+model set_26 "a piece of the house"
+output smooth size=512 faces=4000
+style anime outline=1
+color plush #ead9bd rough=1
+color sisal #d8c4a4 rough=1
+part main at=0,0,0
+  cyl 0.000,-0.045,0.000 0.000,0.345,0.000 r=1.045,1.045 round=0.050 color=plush
+  cyl 0.000,0.255,0.000 0.000,3.445,0.000 r=0.405,0.405 round=0.050 color=sisal
+  ball at=0.000,3.500,0.000 size=1.090,1.090,1.090 color=plush
+part bit on main at=0,0.1,0
+  ball at=0,0,0 size=0.02 color=plush

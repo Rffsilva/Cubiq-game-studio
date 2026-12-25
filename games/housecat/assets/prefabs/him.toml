@@ -1,98 +1,74 @@
 format = 1
-model = "74a5581a0af6f308e9944c2ad006bcbf"
+model = "02e3b87d9166341bf23b07f5639832bb"
 size = [
-    6,
-    30,
-    10,
+    7,
+    31,
+    9,
 ]
-solid = 492
-description = "your human: a tired, kind man in a cardigan, with a lanyard from work"
+solid = 562
+description = "your human: a tired, kind man in a big green sweater, with a lanyard from work"
 source = "written in Clay (assets/clay/him.clay)"
-created = "2026-12-24T14:09:57Z"
+created = "2026-12-24T23:38:11Z"
 materials = [
     [
-    363,
-    99,
+    883,
+    206,
 ],
     [
-    380,
-    59,
+    884,
+    107,
 ],
     [
-    361,
-    58,
+    867,
+    103,
 ],
     [
-    377,
-    52,
+    856,
+    39,
 ],
     [
-    732,
-    42,
+    866,
+    27,
 ],
     [
-    367,
-    40,
-],
-    [
-    373,
-    24,
-],
-    [
-    378,
-    24,
-],
-    [
-    829,
+    873,
     23,
 ],
     [
-    375,
-    17,
+    890,
+    20,
 ],
     [
-    362,
-    16,
+    878,
+    11,
 ],
     [
-    830,
-    13,
+    885,
+    11,
 ],
     [
-    383,
-    12,
+    874,
+    8,
 ],
     [
-    365,
-    4,
+    879,
+    5,
 ],
     [
-    386,
-    4,
-],
-    [
-    735,
-    2,
-],
-    [
-    364,
+    886,
     1,
 ],
     [
-    366,
-    1,
-],
-    [
-    828,
+    889,
     1,
 ],
 ]
 
 [fine]
-model = "fc0355c8b1de0c5733e9a6ab93825b89"
+model = "b6ce3de9f645c1f3db21faef4dc01b22"
 size = [
-    45,
-    239,
-    74,
+    51,
+    245,
+    70,
 ]
 detail = 8

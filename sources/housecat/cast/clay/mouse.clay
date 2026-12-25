@@ -1,9 +1,10 @@
 model mouse "a small grey house mouse"
-style painted grain=0.05 light=0.2 shade=0.2 edges=0
-color fur #8f8a86 to=#a39c95 along=up rough=0.9
-color belly #d8cfc4 rough=0.9
-color pink #e3a09a rough=0.6
-color eye #0d0c0e rough=0.1
+output smooth size=512 faces=4000
+style anime outline=1
+color fur #8f8a86 to=#a39c95 along=up rough=1
+color belly #d8cfc4 rough=1
+color pink #e3a09a rough=1
+color eye #0d0c0e rough=1
 meant head=1 ear=2 leg=2 arm=2 tail=1
 part hips at=-0.1,0.13,0
   ball at=0.0,0.02,0 size=0.3,0.24,0.24 color=fur

@@ -1,8 +1,9 @@
 model prop_mug "his favourite mug"
-style painted edges=0
-color glaze #4a7fa8 rough=0.25
-color rim #f0ead8 rough=0.3
-color tea #5a3a22 rough=0.2
+output smooth size=512 faces=4000
+style anime outline=1
+color glaze #3f78ad rough=1
+color rim #f0ead8 rough=1
+color tea #5a3a22 rough=1
 lathe 0,0 0.15,0 0.17,0.03 0.17,0.36 0.18,0.4 color=glaze
 cut cyl at=0,0.24,0 r=0.145 height=0.34 color=rim
 cyl at=0,0.27,0 r=0.145 height=0.02 color=tea

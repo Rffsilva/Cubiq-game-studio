@@ -1,34 +1,30 @@
 format = 1
-model = "a68aec043dafb6bf146ed68b1ad7f66a"
+model = "7aac89a423f87d16a51793b82cd60963"
 size = [
     11,
     9,
     8,
 ]
-solid = 280
+solid = 282
 description = "part of the model cat"
 source = "part of assets/clay/cat.clay"
-created = "2026-12-24T14:17:05Z"
+created = "2026-12-24T23:38:06Z"
 materials = [
     [
-    713,
-    128,
+    847,
+    235,
 ],
     [
-    714,
-    124,
-],
-    [
-    712,
-    28,
+    848,
+    47,
 ],
 ]
 
 [fine]
-model = "daaea571e5be8116ab0cdca6c4771229"
+model = "cedab1252d91fce9745691e680bef46f"
 size = [
-    84,
-    68,
+    83,
+    67,
     62,
 ]
 detail = 8

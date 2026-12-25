@@ -1,6 +1,6 @@
 -- world: house
 -- Housecat, chapter 1: the house. Days go by; you are a cat in them.
-local P, U, H, Y, M, C = require("places"), require("util"), require("house"), require("prey"), require("him"), require("cat")
+local P, U, H, Y, M, C, F = require("places"), require("util"), require("house"), require("prey"), require("him"), require("cat"), require("fight")
 
 local DAY_MINUTES = 13
 local day, started, sleeping, napping, clock = 1, false, false, false, 0
@@ -107,7 +107,26 @@ function C.knocked_out(p, c)
         note(p, "Better. Resting heals, and it heals faster in a good spot.", 5)
     end)
 end
-Y.on_sting = function(p, from) if C.cats[p] and not sleeping then C.hurt(C.cats[p], 22, from) end end
+Y.on_wasp = function(p, id) if C.cats[p] and not sleeping then C.duel(C.cats[p], id) end end
+
+-- What a fight has to say
+local CUES = { cue_dodge = "SPACE", cue_strike = "CLICK" }
+F.on = function(p, what)
+    local c = C.cats[p]
+    if not c then return end
+    if CUES[what] then return game.ui_set(p, "cue", CUES[what]) end
+    if what == "too_hungry" then c.empty_till = game.time() + 1.6 return end
+    game.ui_set(p, "cue", nil)
+    if what ~= "won" and what ~= "lost" then return end
+    game.ui_set(p, "list_on", true)
+    C.home(c, what == "won")
+    if what == "lost" then return C.on(p, "out") end
+    game.after(0.12, function() if not sleeping then game.ui_set(p, "dark", nil) end end)
+    count(p, "wasps")
+    c.food = math.min(100, c.food + 12)
+    H.dead_wasp(U.ahead(c.pos, c.yaw, 1.9))
+    if not game.data(p, "met_wasp") then keep(p, "met_wasp", true) game.after(2.4, function() if C.cats[p] then note(p, "A wasp? What wasp.", 4) end end) end
+end
 
 C.on = function(p, what, x)
     local c = C.cats[p]
@@ -115,10 +134,10 @@ C.on = function(p, what, x)
     if what == "fly" then
         count(p, "flies") did(p, "fly")
         game.float_text(p, "+ crunchy", { color = "#CFE8A0", size = 28, player = p })
-    elseif what == "wasp" then
-        count(p, "wasps")
-        game.float_text(p, "+ spicy", { color = "#FFD060", size = 28, player = p })
-        if not game.data(p, "met_wasp") then keep(p, "met_wasp", true) note(p, "Got it, sting and all.", 4) end
+    elseif what == "duel" then
+        game.ui_set(p, "list_on", nil)
+        game.ui_set(p, "note", nil)
+        game.ui_set(p, "prompt", nil)
     elseif what == "focus" then
         if x and not game.data(p, "focused") then keep(p, "focused", true) note(p, "Everything slows down but you. It uses up food. F again ends it.", 6) end
     elseif what == "too_hungry" then
@@ -171,7 +190,7 @@ local function morning(hour)
     H.new_treats()
     Y.clear()
     H.food = 0
-    if H.kibble then game.remove(H.kibble) H.kibble = nil end
+    H.food = 0 H.show_food()
     game.set_time_of_day(hour, DAY_MINUTES)
     clock = hour
     M.day = day
@@ -218,6 +237,7 @@ game.on("join", function(p, name)
         day = game.data(p, "day") or 1
         game.set_digging(false)
         game.set_fall_limit(0)
+        H.furnish()
         M.start(6.5)
         morning(day == 1 and 6.8 or 6.6)
     end
@@ -226,6 +246,7 @@ game.on("join", function(p, name)
     c.food, c.health = game.data(p, "food") or 35, game.data(p, "health") or 100
     game.ui(p, "hud")
     game.ui_set(p, "hud_on", true)
+    game.ui_set(p, "list_on", true)
     local saved = game.data(p, "list_day") == day and game.data(p, "list")
     if saved then
         c.list = {}
@@ -283,12 +304,14 @@ game.on("action", function(p, which)
     if not c or sleeping then return end
     if which == "menu" then return menu(p, not c.menu) end
     if c.menu or c.out then return end
+    if c.duel then return F.press(c.duel, which) end
     if which == "primary" then if c.rest then C.rise(c) else C.strike(c) end
     elseif which == "interact" then C.act(c, game.time_of_day() or 8) end
 end)
 game.on("control", function(p, name, down)
     local c = C.cats[p]
     if not c or not down or sleeping or c.menu or c.out then return end
+    if c.duel then return F.press(c.duel, name) end
     if name == "meow" then C.meow(c)
     elseif name == "focus" then C.focus(c, not c.focus)
     elseif name == "zoomies" then C.zoomies(c)
@@ -310,6 +333,7 @@ game.on("tick", function(dt)
     local rate = 1
     for p, c in C.cats do C.tick(p, c, dt, hour) if c.focus then rate = C.SLOW end end
     if rate ~= U.rate then U.rate = rate Y.pace() if not sleeping then set_clock(hour) end end
+    F.tick(dt)
     U.clock = U.clock + dt * rate
     H.pace(dt)
     Y.tick(dt * rate, hour)
@@ -328,14 +352,14 @@ game.on("tick", function(dt)
         game.ui_set(p, "clock", clock_text(hour))
         game.ui_set(p, "day", "Day " .. day)
         local text = C.option(c, hour)
-        game.ui_set(p, "prompt", text and not sleeping and text or nil)
+        game.ui_set(p, "prompt", text and not sleeping and not c.duel and text or nil)
         game.ui_set(p, "state", c.rest and (c.rest.lap and "On his lap" or c.sun and "Warm in the sun" or napping and "Dozing" or "Resting") or c.focus and "Focus" or c.health < 35 and "Hurt: rest somewhere" or c.food < 15 and "Hungry" or nil)
         game.ui_set(p, "health_c", c.health < 35 and "#FF4038" or "#E0574F")
         game.ui_set(p, "food_c", (game.time() < (c.empty_till or 0) or c.food < 15) and "#FF7A3C" or c.focus and "#7FD6E8" or "#F2A93B")
         c.saved = (c.saved or 0) + slow
         if c.saved > 8 then c.saved = 0 keep(p, "food", c.food) keep(p, "health", c.health) end
         local track = (hour > 20 or hour < 6) and "music_night" or "music_day"
-        game.loop_to(p, "music", not c.quiet_music and track or nil, { volume = c.focus and 0.08 or c.rest and 0.42 or 0.3, fade = c.focus and 0.4 or 2 })
+        game.loop_to(p, "music", not c.quiet_music and not c.duel and track or nil, { volume = c.focus and 0.08 or c.rest and 0.42 or 0.3, fade = c.focus and 0.4 or 2 })
     end
     slow = 0
     H.evening(hour, M.doing)
@@ -343,6 +367,6 @@ game.on("tick", function(dt)
     game.loop("outside", (hour > 6 and hour < 19) and "birds" or "crickets", { volume = 0.22, fade = 6, at = { x = 18, y = 4, z = 46 } })
     -- Dusk is lifted a little, night stays blue but readable: a cat sees well in the dark
     local dark = U.clamp(math.max(hour - 16.6, 6.9 - hour) / 1.6, 0, 1)
-    game.set_lighting({ exposure = 1.12 + 0.5 * dark, ambient = 1.15 + 1.35 * dark })
-    for p, c in C.cats do if c.focus then game.set_lighting({ saturation = 0.45, vignette = 0.5, warmth = -0.25, exposure = 1.5 + 0.5 * dark, ambient = 1.5 + 1.3 * dark }, p) end end
+    game.set_lighting({ exposure = 1.55 + 0.25 * dark, ambient = 2.2 + 0.5 * dark })
+    for p, c in C.cats do if c.focus then game.set_lighting({ saturation = 0.45, vignette = 0.5, warmth = -0.25, exposure = 1.75 + 0.25 * dark, ambient = 2.4 + 0.5 * dark }, p) end end
 end)

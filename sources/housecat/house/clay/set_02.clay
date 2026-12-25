@@ -1,0 +1,28 @@
+model set_02 "a piece of the house"
+output smooth size=512 faces=4000
+style anime outline=1
+color walnut #a87a55 rough=1
+color walnut_dark #8a6044 rough=1
+color steel_soft #ccd2d3 rough=1
+color black_soft #4a4a55 rough=1
+color screen_off #39414c rough=1
+part main at=0,0,0
+  box at=-0.085,1.175,0.000 size=2.040,1.740,10.090 round=0.120 color=walnut
+  cyl -0.710,-0.045,-4.600 -0.710,0.445,-4.600 r=0.165,0.195 round=0.050 color=walnut_dark
+  cyl -0.710,-0.045,4.600 -0.710,0.445,4.600 r=0.165,0.195 round=0.050 color=walnut_dark
+  cyl 0.590,-0.045,-4.600 0.590,0.445,-4.600 r=0.165,0.195 round=0.050 color=walnut_dark
+  cyl 0.590,-0.045,4.600 0.590,0.445,4.600 r=0.165,0.195 round=0.050 color=walnut_dark
+  box at=0.880,1.175,-3.600 size=0.190,1.240,2.290 round=0.070 color=walnut_dark
+  ball at=0.970,1.200,-2.800 size=0.270,0.270,0.270 color=steel_soft
+  box at=0.880,1.175,-1.200 size=0.190,1.240,2.290 round=0.070 color=walnut_dark
+  ball at=0.970,1.200,-0.400 size=0.270,0.270,0.270 color=steel_soft
+  box at=0.880,1.175,1.200 size=0.190,1.240,2.290 round=0.070 color=walnut_dark
+  ball at=0.970,1.200,2.000 size=0.270,0.270,0.270 color=steel_soft
+  box at=0.880,1.175,3.600 size=0.190,1.240,2.290 round=0.070 color=walnut_dark
+  ball at=0.970,1.200,4.400 size=0.270,0.270,0.270 color=steel_soft
+  box at=-0.210,2.075,0.000 size=0.890,0.240,2.690 round=0.070 color=black_soft
+  box at=-0.235,2.350,0.000 size=0.240,0.590,0.690 round=0.070 color=black_soft
+  box at=-0.235,4.500,0.000 size=0.440,4.090,7.490 round=0.100 color=black_soft
+  box at=-0.075,4.500,0.000 size=0.160,3.790,7.190 round=0.070 color=screen_off
+part bit on main at=0,0.1,0
+  ball at=0,0,0 size=0.02 color=walnut

@@ -1,6 +1,6 @@
 -- world: none
 -- You. One table per cat: how it moves, rests, hunts, eats, and what it can do right here with E.
-local P, U, H, Y, M = require("places"), require("util"), require("house"), require("prey"), require("him")
+local P, U, H, Y, M, F = require("places"), require("util"), require("house"), require("prey"), require("him"), require("fight")
 local C = { cats = {}, on = nil }                                           -- `on(p, what, extra)` hears what a cat did
 Y.cats = C.cats
 
@@ -19,13 +19,27 @@ function C.join(p)
     return C.cats[p]
 end
 
-function C.leave(p) local c = C.cats[p] if c then game.remove(c.body) C.cats[p] = nil end end
+function C.leave(p) local c = C.cats[p] if c then if c.ball then game.remove(c.ball) end game.remove(c.body) C.cats[p] = nil end end
 
 local function dir_of(p) local d = game.aim(p) local l = math.max(math.sqrt(d.x ^ 2 + d.z ^ 2), 0.01) return { x = d.x / l, y = 0, z = d.z / l } end
+-- Another body: with its eyes shut. nil: the cat that walks
+local function body(c, model) if c.model ~= model then c.model = model game.set_model(c.body, model) end end
 local function act(c, clip, seconds, o)
     c.clip, c.till = clip, game.time() + seconds
+    body(c, nil)
     game.play(c.body, clip, o or { once = true, fade = 0.1 })
 end
+-- Lying curled up it is a figure of its own: a ball of fur has no legs to bend
+local function curl(c, clip, shut)
+    if not c.ball and clip then
+        c.ball = game.spawn { kind = "cat", name = "you", pos = c.pos, rig = "rest", model = "rest", yaw = c.face }
+        game.hide(c.body)
+    elseif c.ball and not clip then game.remove(c.ball) c.ball = nil game.show(c.body) return end
+    if not clip then return end
+    game.play(c.ball, clip, { fade = 0.8 })
+    game.set_model(c.ball, shut and "rest_shut" or nil)
+end
+function C.wash(c) game.play(c.body, "wash", { fade = 0.35 }) body(c, "cat_shut") end
 local function stay(c, on) game.set_movement(on and { walk = 0, run = 0, jump = 0 } or MOVE, c.id) c.stay = on end
 
 -- What a cat can do that a cat cannot. All of it runs on food: with an empty belly you are only a cat.
@@ -58,16 +72,26 @@ function C.zoomies(c)
     C.on(c.id, "zoomies")
 end
 
-function C.hurt(c, much, from)
-    if c.out or c.zoom or c.rest then return end
-    c.health = math.max(0, c.health - much)
-    local dx, dz = c.pos.x - from.x, c.pos.z - from.z
-    local d = math.max(math.sqrt(dx * dx + dz * dz), 0.01)
+-- A wasp and a cat: from here on it is fight.luau's, until one of them has had enough
+function C.duel(c, wasp, hits)
+    if c.duel or c.out or c.rest then return end
     if c.doing then c.doing.stop() end
-    game.launch(c.id, { x = dx / d * 5, y = 5, z = dz / d * 5 })
-    c.leap = nil
-    game.sound("hiss", c.pos, 1)
-    C.on(c.id, c.health <= 0 and "out" or "hurt")
+    if c.mouse then C.drop(c) end
+    C.focus(c, false)
+    c.leap, c.zoom, c.clip, c.back = nil, nil, nil, c.pos
+    Y.take(wasp)
+    game.play(c.body, nil)
+    C.on(c.id, "duel")
+    F.start(c, not game.data(c.id, "duelled"), hits)
+    game.set_data(c.id, "duelled", true)
+end
+
+-- Back in the room, and nothing has happened: a cat washes a paw
+function C.home(c, won)
+    game.move(c.id, c.back)
+    stay(c, false)
+    c.view, c.pitch, c.idle = nil, nil, nil
+    if won then act(c, "wash", 2.6, { fade = 0 }) body(c, "cat_shut") end
 end
 
 -- Resting -----------------------------------------------------------------
@@ -97,9 +121,10 @@ function C.settle(c, lap)
     if lap then
         game.set_motion(c.id, { gravity = 0, drag = 8 })
         game.move(c.id, lap.at)
-        c.yaw = lap.yaw + 180
-    end
-    game.play(c.body, "loaf", { fade = 0.45 })
+        c.yaw, c.face = lap.yaw + 180, lap.yaw + 180
+        curl(c, "cuddle", true)
+        M.stroke(true)
+    else game.play(c.body, "loaf", { fade = 0.3 }) end
     game.loop_to(c.id, "purr", "purr", { volume = 0.55, fade = 3 })
     local key, name = C.spot(c.pos)
     if lap then key, name = "lap", "his lap" elseif C.sunny then key, name = key or "sun", name or "a patch of sun" end
@@ -110,11 +135,13 @@ end
 function C.rise(c)
     if not c.rest then return end
     local lap = c.rest.lap
+    curl(c, nil)
     c.rest = nil
     stay(c, false)
     game.set_motion(c.id, nil)
     game.loop_to(c.id, "purr", nil, { fade = 0.8 })
     if lap then
+        M.stroke(false)
         game.play(c.body, nil)
         local pos, yaw = M.pos(), 180
         local side = U.ahead(pos, yaw, 1.6)
@@ -131,8 +158,9 @@ local function grab(c, reach)
     local kind, where = Y.caught(at, reach)
     if not kind then return false end
     game.sound("catch", where, 1.2)
+    if kind == "wasp" then c.leap = nil C.duel(c, nil, 1) return true end
     if kind ~= "mouse" then
-        c.food = math.min(100, c.food + (kind == "fly" and 5 or 12))
+        c.food = math.min(100, c.food + 5)
         game.sound("eat", c.pos, 0.7)
     else
         c.mouse = true
@@ -142,6 +170,15 @@ local function grab(c, reach)
     c.leap = nil
     C.on(c.id, kind, where)
     return true
+end
+
+-- Where a paw meets a thing: on the side that is turned to the cat, a little above its middle (how wide, how high)
+local ROUND = { prop_mug = { 0.17, 0.2 }, prop_glass = { 0.12, 0.2 }, prop_vase = { 0.2, 0.3 }, prop_pot = { 0.2, 0.2 } }
+local function side_of(e, from)
+    local r = ROUND[e.name]
+    if not r then return end
+    local p = U.ahead({ x = 0, y = 0, z = 0 }, from - (e.yaw or 0), -r[1])
+    return { x = p.x, y = r[2], z = p.z }
 end
 
 function C.strike(c)
@@ -171,8 +208,22 @@ function C.strike(c)
     end
     act(c, "swat", 0.42)
     c.yaw = face
+    local id = H.near(hand, dir, 1.9)
+    local q = id and game.entity(id)
+    if q then                                                               -- the paw goes to the very thing
+        id = H.loosen(id)
+        c.yaw = U.yaw(q.pos.x - c.pos.x, q.pos.z - c.pos.z)
+        c.face = c.yaw
+        local d = U.flat(q.pos, c.pos)
+        if math.abs(q.pos.y - c.pos.y) < 0.5 and d > 0.86 then              -- half a step nearer, so that the paw gets there
+            local to = U.ahead({ x = q.pos.x, y = c.pos.y, z = q.pos.z }, c.yaw, -0.84)
+            c.step = { x = c.pos.x - to.x, z = c.pos.z - to.z, t = 1 }
+            game.move(c.id, to)
+        end
+        game.reach(c.body, "hand_r", side_of(q, c.yaw) and { entity = id, offset = side_of(q, c.yaw) } or id, { from = 0.04, hit = 0.2, to = 0.3, back = 0.12 })
+    end
     game.sound("swipe", c.pos, 0.7)
-    game.after(0.14, function()
+    game.after(q and 0.2 or 0.14, function()
         if not C.cats[c.id] then return end
         if grab(c, 1.5) then return end
         if H.push(hand, dir, 1.9) then C.on(c.id, "push") end
@@ -251,19 +302,20 @@ function C.may_sleep(hour) return hour >= 21.5 or hour < 5.5 end
 function C.drop(c) c.mouse = nil game.detach(c.body, "head") end
 
 -- Do something to a thing for as long as you like: walk or E ends it
-function C.hold_on(c, clip, at, away, each, what)
-    local a = U.yaw(at.x - c.pos.x, at.z - c.pos.z)
-    local from = U.ahead({ x = at.x, y = c.pos.y, z = at.z }, a, -away)
+-- `side`: from where, if not from here; then the paws stand as high as the thing
+function C.hold_on(c, clip, at, away, each, what, side)
+    local a = side or U.yaw(at.x - c.pos.x, at.z - c.pos.z)
+    local from = U.ahead({ x = at.x, y = side and at.y or c.pos.y, z = at.z }, a, -away)
     game.move(c.id, from)
     c.yaw = a
     stay(c, true)
     game.play(c.body, clip, { fade = 0.25 })
-    c.doing = { each = each, since = game.time(), what = what, stop = function() c.doing = nil stay(c, false) game.play(c.body, nil) end }
+    c.doing = { each = each, since = game.time(), what = what, at = side and from, stop = function() c.doing = nil stay(c, false) game.play(c.body, nil) end }
 end
 
 function C.at_bowl(c, at, food)
     local bite = 0
-    C.hold_on(c, "eat", at, 1.35, function(dt)
+    C.hold_on(c, "dinner", at, 1.25, function(dt)
         bite = bite - dt
         if bite <= 0 then bite = 0.85 game.sound("eat", at, food and 0.9 or 0.35) end
         if food then
@@ -274,7 +326,7 @@ function C.at_bowl(c, at, food)
             c.health = math.min(100, c.health + 1.5 * dt)
             if game.time() - c.doing.since > 4 then c.doing.stop() C.on(c.id, "drank") end
         end
-    end, food and "eat" or "drink")
+    end, food and "eat" or "drink", 0)
 end
 
 function C.act(c, hour)
@@ -321,12 +373,19 @@ end
 function C.tick(p, c, dt, hour)
     local e, m = game.entity(p), game.motion(p)
     if not e or not m then return end
+    if c.duel then return end                                               -- fight.luau has both of them
     local now = game.time()
     c.pos, c.speed, c.pouncing = e.pos, m.ground_speed or 0, c.leap ~= nil
     local moving = m.walking and (math.abs(m.walking.x) + math.abs(m.walking.z) > 0.1) or m.jumping
     if m.velocity and c.speed > 0.6 and not c.stay then c.yaw = U.yaw(m.velocity.x, m.velocity.z) end
     c.face = U.turn(c.face, c.yaw, (c.leap and 1400 or 620) * dt)
-    game.move(c.body, e.pos, c.face)
+    local at = c.doing and c.doing.at or e.pos
+    if c.step then
+        c.step.t = c.step.t - dt / 0.15
+        if c.step.t <= 0 then c.step = nil else at = { x = at.x + c.step.x * c.step.t, y = at.y, z = at.z + c.step.z * c.step.t } end
+    end
+    game.move(c.body, at, c.face)
+    if c.ball then game.move(c.ball, c.rest and c.rest.lap and c.rest.lap.at or e.pos, c.face) end
     watch(c)
     if c.focus then
         c.food = math.max(0, c.food - C.COST.focus * dt)
@@ -347,7 +406,11 @@ function C.tick(p, c, dt, hour)
         local r = c.rest
         if r.lap then local at = M.lap_at() if at then if U.dist(at, e.pos) > 0.05 then game.move(p, at) end else return C.rise(c) end end
         if moving and now - r.since > 0.6 then return C.rise(c) end
-        if not r.curled and now - r.since > 5 then r.curled = true game.play(c.body, "curl", { fade = 1 }) end
+        if not r.lap then
+            if not r.down and now - r.since > 0.35 then r.down = true curl(c, "rest") end
+            if not r.curled and now - r.since > 4 then r.curled = true curl(c, "nap") end
+            if r.curled and not r.shut and now - r.since > 4.5 then r.shut = true game.set_model(c.ball, "rest_shut") end
+        end
         c.health = math.min(100, c.health + dt * ((r.lap or c.sun) and 3 or r.key and 2 or 1))
         return
     end
@@ -363,15 +426,16 @@ function C.tick(p, c, dt, hour)
             c.idle = c.idle or now
             if now - c.idle > 7 then want = (math.floor((now - c.idle) / 7) % 3 == 2) and "groom" or "sit" end
         else c.idle = nil end
-        if want ~= c.clip then c.clip = want game.play(c.body, want, { fade = 0.2 }) end
-    elseif now >= c.till and c.clip and not m.on_ground then c.clip = nil game.play(c.body, nil) end
+        if want ~= c.clip then c.clip = want if want == "groom" then C.wash(c) else game.play(c.body, want, { fade = 0.2 }) end end
+        if want ~= "groom" then body(c, nil) end
+    elseif now >= c.till and c.clip and not m.on_ground then body(c, nil) c.clip = nil game.play(c.body, nil) end
     H.nudge(c.pos, m.velocity)
 end
 
 -- Four times a second: the slow things
 function C.slow(p, c, dt, hour, napping)
     c.sun = C.in_sun(c.pos, hour)
-    if not c.focus then c.food = math.max(0, c.food - dt * (napping and 0.06 or 0.08)) end
+    if not c.focus and not c.duel then c.food = math.max(0, c.food - dt * (napping and 0.06 or 0.08)) end
 end
 
 return C

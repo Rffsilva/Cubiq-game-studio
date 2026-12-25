@@ -1,0 +1,9 @@
+model set_51 "a piece of the house"
+output smooth size=512 faces=4000
+style anime outline=1
+color steel_soft #ccd2d3 rough=1
+color cloth_teal #6fa3a3 rough=1
+part main at=0,0,0
+  box at=-2.865,0.035,0.000 size=4.800,0.160,2.490 round=0.070 color=cloth_teal
+part bit on main at=0,0.1,0
+  ball at=0,0,0 size=0.02 color=steel_soft

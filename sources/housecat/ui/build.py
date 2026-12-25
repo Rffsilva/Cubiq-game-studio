@@ -10,11 +10,11 @@ def save(name, what, els, preview):
 def el(id, kind, anchor, x, y, w, h, **k): return dict(id=id, kind=kind, anchor=anchor, offset=[float(x), float(y)], size=[float(w), float(h)], **k)
 text = lambda id, a, x, y, w, h, t, font=24., **k: el(id, 'text', a, x, y, w, h, text=t, font=float(font), color=k.pop('color', CREAM), **k)
 hud = [
-    el('list', 'panel', 'top_left', 28, 28, 470, 176, background='#2B2030B8', show_if='hud_on', catch_clicks=False),
-    text('day_t', 'top_left', 48, 40, 180, 30, '{day}', 26, color=GOLD, align='left', show_if='hud_on'),
-    text('clock_t', 'top_left', 376, 40, 104, 30, '{clock}', 24, color=SOFT, align='right', show_if='hud_on')]
-for i in (1, 2, 3): hud += [text(f'list{i}', 'top_left', 72, 46+i*36, 410, 30, '{t%d}' % i, 26, color='{t%dc}' % i, align='left', show_if='hud_on'),
-                            el(f'dot{i}', 'panel', 'top_left', 50, 54+i*36, 12, 12, background='{t%dc}' % i, show_if='hud_on', catch_clicks=False)]
+    el('list', 'panel', 'top_left', 28, 28, 470, 176, background='#2B2030B8', show_if='list_on', catch_clicks=False),
+    text('day_t', 'top_left', 48, 40, 180, 30, '{day}', 26, color=GOLD, align='left', show_if='list_on'),
+    text('clock_t', 'top_left', 376, 40, 104, 30, '{clock}', 24, color=SOFT, align='right', show_if='list_on')]
+for i in (1, 2, 3): hud += [text(f'list{i}', 'top_left', 72, 46+i*36, 410, 30, '{t%d}' % i, 26, color='{t%dc}' % i, align='left', show_if='list_on'),
+                            el(f'dot{i}', 'panel', 'top_left', 50, 54+i*36, 12, 12, background='{t%dc}' % i, show_if='list_on', catch_clicks=False)]
 hud += [
     el('bars', 'panel', 'bottom_left', 28, -28, 440, 122, background='#2B2030B8', show_if='hud_on', catch_clicks=False),
     text('health_t', 'bottom_left', 48, -112, 100, 28, 'Health', 26, color=CREAM, align='left', show_if='hud_on'),
@@ -28,9 +28,11 @@ hud += [
     text('prompt_t', 'bottom', 22, -72, 400, 34, '{prompt}', 26, show_if='prompt'),
     el('note_p', 'panel', 'bottom', 0, -148, 1100, 54, background='#2B2030B8', show_if='note', catch_clicks=False),
     text('note_t', 'bottom', 0, -156, 1080, 36, '{note}', 26, color=CREAM, show_if='note'),
+    el('cue_p', 'panel', 'bottom', 0, -218, 560, 84, background='#120610D8', show_if='cue', catch_clicks=False),
+    text('cue_t', 'bottom', 0, -232, 540, 60, '{cue}', 44, color='#FFD34A', show_if='cue'),
     el('dark_p', 'panel', 'center', 0, 0, 4000, 1200, background='{dark}', show_if='dark', catch_clicks=False),
     text('dark_t', 'center', 0, 0, 900, 80, '{asleep}', 60, color=GOLD, show_if='asleep')]
-save('hud', 'Housecat: today, health and food, what E does, notes', hud, dict(hud_on='1', day='Day 1', clock='08:20', t1='Eat from your bowl', t2='Settle in a patch of sun', t3='Catch flies  1/3', t1c='#A9D18E', t2c=CREAM, t3c=CREAM,
+save('hud', 'Housecat: today, health and food, what E does, notes', hud, dict(hud_on='1', list_on='1', day='Day 1', clock='08:20', t1='Eat from your bowl', t2='Settle in a patch of sun', t3='Catch flies  1/3', t1c='#A9D18E', t2c=CREAM, t3c=CREAM,
      health=82, food=48, health_c='#E0574F', food_c='#F2A93B', prompt='Settle in the sun', note='He is up, and there is the sound of a bowl in the kitchen, past the hall.', state='Warm in the sun'))
 m = [el('shade', 'panel', 'center', 0, 0, 4000, 1080, background='#1A101880'), el('edge', 'panel', 'center', 0, 0, 1210, 660, background='#FFC27A66'), el('panel', 'panel', 'center', 0, 0, 1200, 650, background='#2B2030F6'),
      text('title', 'center', 0, -262, 1000, 60, 'HOUSECAT', 48, color=GOLD)]

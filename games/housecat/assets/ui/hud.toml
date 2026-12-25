@@ -7,7 +7,7 @@ anchor = "top_left"
 offset = [28.0, 28.0]
 size = [470.0, 176.0]
 background = "#2B2030B8"
-show_if = "hud_on"
+show_if = "list_on"
 catch_clicks = false
 
 [[elements]]
@@ -20,7 +20,7 @@ text = "{day}"
 font = 26.0
 color = "#FFC27A"
 align = "left"
-show_if = "hud_on"
+show_if = "list_on"
 
 [[elements]]
 id = "clock_t"
@@ -32,7 +32,7 @@ text = "{clock}"
 font = 24.0
 color = "#CDBFAE"
 align = "right"
-show_if = "hud_on"
+show_if = "list_on"
 
 [[elements]]
 id = "list1"
@@ -44,7 +44,7 @@ text = "{t1}"
 font = 26.0
 color = "{t1c}"
 align = "left"
-show_if = "hud_on"
+show_if = "list_on"
 
 [[elements]]
 id = "dot1"
@@ -53,7 +53,7 @@ anchor = "top_left"
 offset = [50.0, 90.0]
 size = [12.0, 12.0]
 background = "{t1c}"
-show_if = "hud_on"
+show_if = "list_on"
 catch_clicks = false
 
 [[elements]]
@@ -66,7 +66,7 @@ text = "{t2}"
 font = 26.0
 color = "{t2c}"
 align = "left"
-show_if = "hud_on"
+show_if = "list_on"
 
 [[elements]]
 id = "dot2"
@@ -75,7 +75,7 @@ anchor = "top_left"
 offset = [50.0, 126.0]
 size = [12.0, 12.0]
 background = "{t2c}"
-show_if = "hud_on"
+show_if = "list_on"
 catch_clicks = false
 
 [[elements]]
@@ -88,7 +88,7 @@ text = "{t3}"
 font = 26.0
 color = "{t3c}"
 align = "left"
-show_if = "hud_on"
+show_if = "list_on"
 
 [[elements]]
 id = "dot3"
@@ -97,7 +97,7 @@ anchor = "top_left"
 offset = [50.0, 162.0]
 size = [12.0, 12.0]
 background = "{t3c}"
-show_if = "hud_on"
+show_if = "list_on"
 catch_clicks = false
 
 [[elements]]
@@ -234,6 +234,27 @@ color = "#F4E9D0"
 show_if = "note"
 
 [[elements]]
+id = "cue_p"
+kind = "panel"
+anchor = "bottom"
+offset = [0.0, -218.0]
+size = [560.0, 84.0]
+background = "#120610D8"
+show_if = "cue"
+catch_clicks = false
+
+[[elements]]
+id = "cue_t"
+kind = "text"
+anchor = "bottom"
+offset = [0.0, -232.0]
+size = [540.0, 60.0]
+text = "{cue}"
+font = 44.0
+color = "#FFD34A"
+show_if = "cue"
+
+[[elements]]
 id = "dark_p"
 kind = "panel"
 anchor = "center"
@@ -256,6 +277,7 @@ show_if = "asleep"
 
 [preview]
 hud_on = "1"
+list_on = "1"
 day = "Day 1"
 clock = "08:20"
 t1 = "Eat from your bowl"

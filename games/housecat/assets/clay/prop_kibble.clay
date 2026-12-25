@@ -1,6 +1,0 @@
-model prop_kibble "dinner"
-style painted edges=0
-color kib #9a6236 rough=0.9
-color kib2 #7d4b28 rough=0.9
-ball at=0,0.03,0 size=0.86,0.16,0.86 color=kib2
-ball size=0.1,0.07,0.09 copies=70 over=0.8,0.5,0.8 round land vary=0.3 wild=40 at=0,0.2,0 color=kib

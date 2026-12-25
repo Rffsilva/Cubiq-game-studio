@@ -46,7 +46,7 @@ Decided by the studio owner, 2026-12-24; a pillar of the whole game: go around, 
 - **Him**: "your human". Has a day: wakes, fills your bowl, coffee, works in the study,
   lunch, dinner, television, bed. Can be rubbed against, sat with, woken, and given presents.
 - **Prey**: flies (in the air and on walls: leap) and mice (come out of holes, hear you run: creep, then pounce).
-- **The wasp** (P): the one thing that hurts, so that health and focus mean something in the house. It stops, buzzes, darts.
+- **The wasp** (P): the one thing that hurts, so that health and focus mean something in the house. It stops, buzzes, and then it is a duel in the fight look: jump out of the way of its dive, strike while it is open, three hits, one last blow. C (12 food) hits at any time, F (5 food a second) slows it to 0.35; a sting costs 14 health.
 - **Food**: full at breakfast and dinner. Pieces of sausage lie about, and he drops some at the table (P).
 - **Chilling**: real sunbeams through the windows, his lap, the box, the cat bed, the sill. Resting heals.
 - **Mischief**: things on edges can be pushed off and break. He sighs (P).

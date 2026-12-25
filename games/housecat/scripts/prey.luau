@@ -1,7 +1,7 @@
 -- world: none
 -- Flies, mice, and now and then a wasp: the one thing in the house that can hurt a cat.
 local P, U = require("places"), require("util")
-local Y = { flies = {}, mice = {}, wasps = {}, cats = nil, on_sting = nil }      -- `on_sting(p, from)`: a wasp got somebody
+local Y = { flies = {}, mice = {}, wasps = {}, cats = nil, on_wasp = nil }      -- `on_wasp(p, id)`: a wasp goes for somebody
 local near_cat
 
 local function wings(id) game.play(id, U.rate < 1 and "fly_slow" or "fly") end
@@ -142,9 +142,13 @@ local function mouse_tick(id, m, dt)
     end
 end
 
--- The wasp drifts about until a cat is near. Then it stops in the air, buzzing (that is the warning), and darts at
--- where the cat stands. Too quick to dodge by looking; slow enough for a cat that focuses.
-local WASP = { sees = 7.5, warn = 0.75, dart = 15, away = 3.5 }
+-- The wasp drifts about until a cat is near. Then it stops in the air, buzzing (that is the warning), and goes for the
+-- cat: from there on it is a fight (fight.luau).
+function Y.take(id)
+    local w = id and Y.wasps[id]
+    if w then game.end_loop(w.slot) Y.wasps[id] = nil game.remove(id) end
+end
+local WASP = { sees = 7.5, warn = 0.75, away = 3.5 }
 function Y.spawn_wasp(at)
     local r = near_cat(P.rooms, function(q) return U.v((q.lo[1] + q.hi[1]) / 2, 0, (q.lo[2] + q.hi[2]) / 2) end, 0)
     if not r then return end
@@ -161,7 +165,7 @@ local function wasp_tick(id, w, dt)
     local now, near, who, prey = U.now(), 99, nil, nil
     for p, c in Y.cats do
         local d = U.dist(c.pos, w.pos)
-        if d < near and not c.rest and not c.out then near, who, prey = d, p, c end
+        if d < near and not c.rest and not c.out and not c.duel then near, who, prey = d, p, c end
     end
     game.loop(w.slot, "wasp_buzz", { at = id, volume = w.state == "drift" and 0.8 or 1.5, fade = 0.15 })
     local speed, to = 2.6, w.to
@@ -170,20 +174,8 @@ local function wasp_tick(id, w, dt)
         w.yaw = U.turn(w.yaw, U.yaw(prey.pos.x - w.pos.x, prey.pos.z - w.pos.z), 720 * dt)
         game.move(id, U.v(w.pos.x + math.sin(now * 60) * 0.04, w.pos.y + math.sin(now * 47) * 0.04, w.pos.z), w.yaw)
         if now > w.till then
-            local d = math.max(near, 0.1)
-            local aim = U.v(prey.pos.x, prey.pos.y + 0.5, prey.pos.z)
-            w.state, w.till = "dart", now + (d + 2) / WASP.dart
-            w.dir = U.v((aim.x - w.pos.x) / d, (aim.y - w.pos.y) / d, (aim.z - w.pos.z) / d)
-        end
-        return
-    elseif w.state == "dart" then
-        local n = U.v(w.pos.x + w.dir.x * WASP.dart * dt, math.max(0.3, w.pos.y + w.dir.y * WASP.dart * dt), w.pos.z + w.dir.z * WASP.dart * dt)
-        if game.voxel(n) or now > w.till then w.state, w.till, w.to = "drift", now + WASP.away, nil return end
-        w.pos = n
-        game.move(id, n, w.yaw)
-        if prey and U.dist(U.v(prey.pos.x, prey.pos.y + 0.5, prey.pos.z), n) < 0.75 then
-            w.state, w.till, w.to = "drift", now + WASP.away, nil
-            Y.on_sting(who, n)
+            w.state, w.till = "drift", now + WASP.away
+            Y.on_wasp(who, id)
         end
         return
     end

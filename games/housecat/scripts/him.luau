@@ -74,11 +74,11 @@ local function put() game.move(id, pos, yaw) end
 
 local function begin()
     M.still, M.lap, M.standing = true, cur.lap, not cur.seat
-    clip(cur[4])
+    clip(cur[4], cur[4] == "feed" and { once = true, fade = 0.3 } or nil)
     if cur.mug then game.attach(id, "hand_r", "prop_mug", { scale = 0.25, offset = { 0.03, -0.09, 0 } }) end
     if cur[2] == "table" then H.treat({ x = 40.6 + game.random(), y = 0.5, z = 33 }) end                     -- he eats like that
     if LINES[cur[2]] and cur[2] ~= "call" then M.say(cur[2]) end
-    if cur[2] == "breakfast" or cur[2] == "dinner_bowl" then game.after(1.2, H.fill_bowl) busy = U.now() + 3 end
+    if cur[4] == "feed" then H.fill_bowl() M.feeding = 0 H.serve(0) busy = U.now() + 3.2 end
     if cur[2] == "door" then game.sound("door_creak", U.v(50.8, 4, 1), 0.8) end
     if cur[2] == "call" then
         local talk = LINES.call[(M.day - 1) % #LINES.call + 1]
@@ -97,8 +97,8 @@ function M.skip(hour)
     seat = s
     put()
     M.still, M.lap, M.standing = true, cur.lap, not s
-    clip(cur[4])
-    if cur.once and H.food <= 0 then H.fill_bowl() end
+    clip(cur[4] == "feed" and "idle" or cur[4])
+    if cur.once then if H.food <= 0 then H.fill_bowl() end M.done, seat = cur, nil pos, yaw = U.v(n[1], 0, n[2]), -90 put() cur = { 0, "idle", cur[3], "idle", yaw = -90 } end
 end
 
 local function leave(to)
@@ -120,15 +120,16 @@ end
 function M.tick(dt, hour, day)
     M.day = day
     local s = slot_at(hour)
+    if M.feeding then M.feeding = M.feeding + dt H.serve(M.feeding) if M.feeding > 1 then M.feeding = nil end end
     if busy and U.now() < busy then return end
-    if busy then busy = nil if cur.once and M.clip == "bowl" then clip("idle") elseif M.clip == "pet" or M.clip == "sigh" then clip(cur[4]) end end
+    if busy then busy = nil if M.clip == "feed" then M.done = cur leave(cur[3]) cur = { 0, "idle", cur[3], "idle", yaw = -90 } elseif M.clip == "pet" or M.clip == "sigh" then clip(cur[4]) end end
     if M.errand and not route then                                        -- called to an empty bowl
         M.errand = nil
-        M.back, cur = true, { 0, "dinner_bowl", "K6", "bowl", yaw = -90, once = true }
         leave("K6")
-    elseif s ~= cur and not (M.back and (route or M.still and M.clip == "bowl")) and not route then
+        M.back, cur = true, { 0, "dinner_bowl", "K6", "feed", seat = { 49.4, 19.4, yaw = 180 }, once = true }
+    elseif s ~= cur and s ~= M.done and not (M.back and route) and not route then
         leave(s[3])
-        cur, M.back = s, nil
+        cur, M.back, M.done = s, nil, nil
     end
     M.doing = route and "walking" or cur[2]
     if M.rise then
@@ -151,7 +152,7 @@ function M.tick(dt, hour, day)
             table.remove(route, 1)
             if #route == 0 then
                 route = nil
-                if cur.seat then M.rise = { from = pos, to = U.v(cur.seat[1], cur.seat.y or 0, cur.seat[2]), t = 0, sit = cur.seat, yaw = cur.seat.yaw, clip = cur[4] }
+                if cur.seat then M.rise = { from = pos, to = U.v(cur.seat[1], cur.seat.y or 0, cur.seat[2]), t = 0, sit = cur.seat, yaw = cur.seat.yaw, clip = cur[4] ~= "feed" and cur[4] or "idle" }
                 else M.turning = cur.yaw end
             end
         else
@@ -175,10 +176,9 @@ function M.asleep() return M.still and M.clip == "sleep" end
 function M.free() return M.still and M.standing and not busy end
 -- Where a cat lies on his lap
 function M.lap_at()
-    if not (M.still and seat and M.clip ~= "sleep") then return end
-    local a = U.ahead(pos, yaw, -0.75)
-    return U.v(a.x, 2.58, a.z), yaw
+    if M.still and cur.lap then return U.v(13.9, 1.9, 25.62), 90 end          -- on the sofa, right under his hand
 end
+function M.stroke(on) if M.still and cur.lap then clip(on and "stroke" or cur[4], { fade = 0.4 }) end end
 
 function M.pet()
     if not M.free() then return false end

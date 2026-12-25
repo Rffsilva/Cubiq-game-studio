@@ -1,6 +1,7 @@
 model prop_book "a paperback: Signals From Nowhere"
-style painted edges=0
-color cover #7a3f5c rough=0.6
+output smooth size=512 faces=4000
+style anime outline=1
+color cover #7a3f5c rough=1
 color page #efe7d2
 color star #f0cf63
 box size=0.62,0.03,0.46 at=0,0.015,0 color=cover

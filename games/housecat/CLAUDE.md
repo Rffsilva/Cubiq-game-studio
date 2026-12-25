@@ -13,7 +13,9 @@ The RPG chapters are not to be built before the owner has refined them.
 |---|---|
 | `main` | the days, the list of three, saving, the menu, the clock, light and music |
 | `cat` | moving, the camera, resting, pouncing, what E does |
-| `prey` | flies and mice |
+| `prey` | flies, mice and the wasp until it finds a cat |
+| `fight` | the wasp duel: its phases, keys, looks and camera, high above the house. `reel` is generated: the trailer's shots, tick by tick |
+| `furniture` | where the smooth furniture stands over the blocks one bumps into (generated) |
 | `him` | the human: his route through the house, his day, what he says |
 | `house` | lamps, screens, the bowl, things that fall, the crate, the light over the garden |
 | `places` | where everything is; his timetable; the favourite spots |
@@ -22,8 +24,12 @@ Slow motion: the engine has none, so the game keeps its own. `U.rate` is 0.25 wh
 must count time with `U.now()` (never `game.time()`) and use the `dt` it is given; clips need a `_slow` copy (`cast/build.py`);
 bodies that fall are held back in `house.luau` (`H.pace`). New powers cost food: put the cost in `C.COST` and refuse with `too_hungry`.
 
-Look: the cast and the small things are smooth models (`look = "smooth"` in `voxel.project.toml`), the house stays voxels. Voxel limbs
-came apart at the joints when they bent. The voxel parts are still there underneath, for hits and for what he carries.
+Look: soft storybook light at home, and in a fight another hand draws: "ember", with "ink" for the big hits (`assets/looks`, `assets/flares`,
+from `sources/housecat/fight`). Everything one sees is a smooth model, the furniture too; its blocks are still there underneath to stand on.
+The trailer is the bar: the owner looks for limbs that clip and paws that do not touch. Look at every new movement from several sides
+with `fight/play.py` before calling it done. A paw meets a thing with `game.reach`; for a fixed meeting (bowl, sofa) the clip and both
+places come from the trailer (`fight/touch.json`), so move neither alone. Curled up, the cat is a second figure (`c.ball`), because that
+body has no legs.
 
 Traps:
 

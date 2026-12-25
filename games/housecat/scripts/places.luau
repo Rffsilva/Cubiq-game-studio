@@ -2,7 +2,7 @@
 -- Where everything in the house is. The numbers come from sources/housecat/house (places.json); metres, x east, z south.
 local P = {}
 
-P.food, P.water = { x = 48, y = 0.2, z = 19.4 }, { x = 49.7, y = 0.3, z = 19.4 }
+P.food, P.water = { x = 46.4, y = 0.117, z = 19.75 }, { x = 51.4, y = 0, z = 20.95 }     -- the food bowl stands on its mat
 P.post, P.crate, P.lanyard = { x = 23.9, y = 0, z = 22.2 }, { x = 44.1, y = 2.7, z = 10.8 }, { x = 55.3, y = 4.3, z = 6 }
 P.start = { x = 22.6, y = 0.4, z = 28.1 }
 
@@ -67,7 +67,7 @@ P.links = "BW BD,BD H1,H1 H2,H2 L1,L1 L2,L2 L3,L3 L4,L2 L5,L5 M,M K0,K0 K1,H2 H3
 -- His day: from this hour he is at a point doing this. `seat` is where he sits or lies, after the walk.
 P.day = {
     { 0, "bed", "BW", "sleep", seat = { 9.5, 5.6, y = 2.3, yaw = 90 } },
-    { 6.9, "breakfast", "K6", "bowl", yaw = -90, once = true },
+    { 6.9, "breakfast", "K6", "feed", seat = { 49.4, 19.4, yaw = 180 }, once = true },
     { 7.7, "coffee", "K5", "cook", yaw = 0 },
     { 8.4, "table", "KT", "sit", seat = { 38.4, 31.4, yaw = -90 }, mug = true },
     { 9.3, "work", "S2", "type", seat = { 38.9, 4.4, yaw = -90 } },
@@ -77,10 +77,10 @@ P.day = {
     { 13.8, "table", "KT", "sit", seat = { 38.4, 31.4, yaw = -90 }, mug = true },
     { 14.7, "work", "S2", "type", seat = { 38.9, 4.4, yaw = -90 } },
     { 16.6, "door", "E1", "idle", yaw = -90 },
-    { 17.3, "dinner_bowl", "K6", "bowl", yaw = -90, once = true },
+    { 17.3, "dinner_bowl", "K6", "feed", seat = { 49.4, 19.4, yaw = 180 }, once = true },
     { 18, "dinner", "K4", "cook", yaw = 0 },
     { 18.8, "table", "KT", "sit", seat = { 38.4, 31.4, yaw = -90 }, mug = true },
-    { 19.7, "sofa", "L4", "sit", seat = { 13.2, 27.5, yaw = 180 }, lap = true },
+    { 19.7, "sofa", "L4", "sit", seat = { 13, 27.75, yaw = 180 }, lap = true },
     { 22.6, "bed", "BW", "sleep", seat = { 9.5, 5.6, y = 2.3, yaw = 90 } },
 }
 

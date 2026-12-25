@@ -1,0 +1,38 @@
+format = 1
+model = "c36450cd30083a9a5ac7df733a87e03a"
+size = [
+    23,
+    6,
+    23,
+]
+solid = 1609
+description = "part of the model bowl_water"
+source = "part of assets/clay/bowl_water.clay"
+created = "2026-12-24T23:26:50Z"
+materials = [
+    [
+    331,
+    795,
+],
+    [
+    329,
+    390,
+],
+    [
+    330,
+    377,
+],
+    [
+    333,
+    47,
+],
+]
+
+[fine]
+model = "516a655f8e667b875bb10290f316cc85"
+size = [
+    180,
+    48,
+    180,
+]
+detail = 8

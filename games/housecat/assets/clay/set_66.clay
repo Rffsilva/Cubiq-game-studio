@@ -1,0 +1,14 @@
+model set_66 "a piece of the house"
+output smooth size=512 faces=4000
+style anime outline=1
+color pine #e6c795 rough=1
+color walnut_dark #8a6044 rough=1
+color red_soft #d47973 rough=1
+color cloth_navy #6b7fa8 rough=1
+part main at=0,0,0
+  box at=0.100,0.850,0.000 size=1.890,1.790,4.590 round=0.100 color=pine
+  box at=-0.150,2.000,-1.450 size=1.790,0.690,0.890 round=0.320 color=walnut_dark
+  box at=-0.150,2.000,-0.350 size=1.790,0.690,0.890 round=0.320 color=red_soft
+  box at=-0.150,2.000,0.750 size=1.790,0.690,0.890 round=0.320 color=cloth_navy
+part bit on main at=0,0.1,0
+  ball at=0,0,0 size=0.02 color=pine

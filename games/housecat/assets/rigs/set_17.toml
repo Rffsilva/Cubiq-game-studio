@@ -1,0 +1,10 @@
+description = "a piece of the house"
+smooth = "clay/set_17"
+
+[[parts]]
+name = "main"
+model = "set_17--main"
+pivot = [0.0, 0.0625, 0.0]
+offset = [0.0, 2.34375, 0.0]
+
+[clips]

@@ -1,5 +1,6 @@
 model prop_ball "a jingly ball"
-style toy
+output smooth size=512 faces=4000
+style anime outline=1
 color a #e9b542
 color b #3d8fa3
 ball at=0,0.16,0 size=0.32 color=a

@@ -31,14 +31,33 @@ function H.screen(name, on)
     if on then H.tv = game.light({ x = 2.6, y = 4.4, z = 27.5 }, 15, { color = "#8fb8ff", strength = 1.6, flicker = 0.25 }) elseif H.tv then game.unmark(H.tv) H.tv = nil end
 end
 
+-- The smooth furniture stands over the blocks one bumps into
+function H.furnish()
+    if H.set then return end
+    H.set = {}
+    for _, q in require("furniture") do
+        H.set[q[1]] = game.spawn { kind = "furniture", name = q[1], pos = { x = q[2], y = q[3], z = q[4] }, rig = q[5] and q[1] or nil, model = q[1] }
+    end
+    H.bowl = game.spawn { kind = "bowl", name = "your bowl", pos = P.food, rig = "bowl", model = "bowl" }
+    H.water = game.spawn { kind = "bowl", name = "your water", pos = P.water, rig = "bowl_water", model = "bowl_water" }
+    for _, id in { H.bowl, H.water } do game.set_movement({ scale = 0.75 }, id) end
+    H.show_food()
+end
+
+function H.show_food() if H.bowl then game.set_model(H.bowl, H.food <= 0 and "bowl_empty" or nil) end end
 function H.fill_bowl()
     H.food = 3
-    if not H.kibble then H.kibble = game.spawn { kind = "kibble", pos = { x = P.food.x, y = 0.16, z = P.food.z }, model = "prop_kibble" } end
+    H.show_food()
     game.sound("pour", P.food, 1.5)
+end
+-- He sets it down a little away and pushes it to you: `t` seconds into his clip "feed", as far as his hand has it
+function H.serve(t)
+    local u = U.clamp((t - 0.25) / 0.6, 0, 1)
+    game.move(H.bowl, { x = P.food.x + 0.38 * (1 - u * u * (3 - 2 * u)), y = P.food.y, z = P.food.z })
 end
 function H.eat(n)
     H.food = math.max(0, H.food - n)
-    if H.food <= 0.01 and H.kibble then game.remove(H.kibble) H.kibble, H.food = nil, 0 end
+    if H.food <= 0.01 then H.food = 0 H.show_food() end
 end
 
 -- Something to eat, dropped or forgotten: a few new ones every morning
@@ -54,6 +73,15 @@ function H.new_treats()
         local q = table.remove(left, game.random(#left))
         H.treat({ x = q[1], y = q[2], z = q[3] })
     end
+end
+-- What is left of a wasp. A cat may eat it
+function H.dead_wasp(at)
+    at.y = at.y + 0.8
+    local hit = game.raycast(at, { x = 0, y = -1, z = 0 }, 3)
+    at.y = hit and hit.point.y + 0.22 or at.y - 0.6
+    local id = game.spawn { kind = "treat", name = "a wasp", pos = at, yaw = 165, rig = "wasp", model = "wasp" }
+    game.play(id, "dead")
+    H.treats[id] = true
 end
 function H.treat_near(pos)
     for id in H.treats do
@@ -94,24 +122,30 @@ function H.near(from, dir, reach)
     return best, near
 end
 
+-- What stands is put back loose: only that can be moved. Returns the thing as it is now
+function H.loosen(id)
+    local b, e = game.prop(id, "breaks"), game.entity(id)
+    if b.loose then return id end
+    b.loose = true
+    local new = game.spawn { kind = "prop", name = e.name, pos = e.pos, yaw = e.yaw, model = e.name }
+    game.set_prop(new, "breaks", b)
+    H.props[table.find(H.props, id)] = new
+    game.remove(id)
+    return new
+end
+
 -- A paw pushes it. Returns true if something moved.
 function H.push(from, dir, reach)
     local best = H.near(from, dir, reach)
     if not best then return false end
-    local b, e = game.prop(best, "breaks"), game.entity(best)
-    if not b.loose then                                                     -- what stands is put back loose: only that can be moved
-        b.loose = true
-        local id = game.spawn { kind = "prop", name = e.name, pos = e.pos, yaw = e.yaw, model = e.name }
-        game.set_prop(id, "breaks", b)
-        H.props[table.find(H.props, best)] = id
-        game.remove(best)
-        best = id
-    end
-    game.after(0.05, function()
+    local was = best
+    best = H.loosen(best)
+    local function shove()
         if not game.entity(best) then return end
         local m = game.impulse(best, { x = 0, y = 0, z = 0 }) or 1
         game.impulse(best, { x = dir.x * 3.4 * m, y = 1.4 * m, z = dir.z * 3.4 * m })
-    end)
+    end
+    if best == was then shove() else game.after(0.05, shove) end             -- a new thing can be pushed from its second tick
     return true
 end
 

@@ -1,0 +1,12 @@
+model set_90 "a round cushion bed for a cat"
+output smooth size=512 faces=4000
+style anime outline=1
+color navy #3f63b8 rough=1
+color light #6f93dc rough=1
+color cream #f4ead2 rough=1
+part main at=0,0,0
+  lathe 0,0.0 1.9,0.0 2.14,0.12 2.18,0.36 2.02,0.68 1.68,0.86 1.32,0.70 1.0,0.42 0.8,0.38 0,0.38 smooth color=navy
+  paint cyl at=0,0.4,0 r=1.05 height=0.3 color=cream
+  ring at=0,0.85,0 r=1.68 thick=0.07 color=light
+part bit on main at=0,0.1,0
+  ball at=0,0,0 size=0.02 color=navy

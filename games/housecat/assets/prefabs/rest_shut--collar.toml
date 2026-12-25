@@ -1,0 +1,42 @@
+format = 1
+model = "226d82dca911c5fe35a9b92599157337"
+size = [
+    7,
+    7,
+    7,
+]
+solid = 105
+description = "part of the model rest_shut"
+source = "part of assets/clay/rest_shut.clay"
+created = "2026-12-24T23:26:34Z"
+materials = [
+    [
+    300,
+    51,
+],
+    [
+    295,
+    29,
+],
+    [
+    297,
+    23,
+],
+    [
+    286,
+    1,
+],
+    [
+    309,
+    1,
+],
+]
+
+[fine]
+model = "92ee5b9123d6271a2e5c7f889e71ca05"
+size = [
+    51,
+    51,
+    52,
+]
+detail = 8

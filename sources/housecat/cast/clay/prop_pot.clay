@@ -1,6 +1,7 @@
 model prop_pot "a small cactus in a pot"
-style painted edges=0
-color clay #c06f49 rough=0.8
+output smooth size=512 faces=4000
+style anime outline=1
+color clay #c06f49 rough=1
 color soil #4a3627
 color green #5c9450
 color flower #e58aa0

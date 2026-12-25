@@ -1,34 +1,30 @@
 format = 1
-model = "c6c81da84e1ea4ae1cb8644c77996160"
+model = "5c8bf2b72cbe8c46d8ab5b2cba62bc10"
 size = [
-    4,
-    7,
     3,
+    7,
+    4,
 ]
-solid = 5
+solid = 24
 description = "part of the model him"
 source = "part of assets/clay/him.clay"
-created = "2026-12-24T14:09:57Z"
+created = "2026-12-24T23:38:11Z"
 materials = [
     [
-    363,
-    2,
+    883,
+    16,
 ],
     [
-    377,
-    2,
-],
-    [
-    373,
-    1,
+    884,
+    8,
 ],
 ]
 
 [fine]
-model = "5e9b48ed865dacd4d62a4803519b107f"
+model = "6c63377317f9af66f9d2e9e34a853db8"
 size = [
-    27,
-    50,
-    19,
+    24,
+    56,
+    25,
 ]
 detail = 8

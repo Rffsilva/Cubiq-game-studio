@@ -1,7 +1,8 @@
 model prop_vase "a vase with three tulips"
-style painted edges=0
-color china #e7ddc8 rough=0.2
-color band #3d6d8c rough=0.25
+output smooth size=512 faces=4000
+style anime outline=1
+color china #e7ddc8 rough=1
+color band #3d6d8c rough=1
 color stem #5f8f45
 color tulip #d8573f
 color tulip2 #e9b542

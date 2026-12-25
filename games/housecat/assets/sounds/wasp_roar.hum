@@ -1,0 +1,21 @@
+// Written by hand (the fights): this text is the source.
+meant the wasp as a monster screams
+gain 1.9
+length 1.5
+reverb 0.12
+voice scream
+  osc square fm=1.41:3 unison=2 detune=30
+  noise 0.4 color=white hp=1800
+  filter bp cut=2600 res=0.5 env=1 a=0.1 d=0.8
+  amp 0.03 0.4 0.7 0.35
+  pitch from=-7 time=0.18 slide=5 vib=46/1.6
+  drive 0.5
+voice wings
+  osc saw unison=3 detune=35
+  filter lp cut=1500 res=0.2
+  amp 0.08 0.3 0.8 0.3
+  tremolo 38 0.8
+  drive 0.4
+  level -4
+at 0 scream A4 0.95 0.9
+at 0 wings A2 1.1 1
