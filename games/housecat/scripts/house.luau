@@ -19,7 +19,7 @@ function H.lamp(name, on)
     local list, m = {}, on and "lamp_glow" or "lamp_shade"
     for i, b in LAMPS[name] do list[i] = { min = { x = b[1], y = b[2], z = b[3] }, max = { x = b[4], y = b[5], z = b[6] }, material = m } end
     game.edits(list)
-    if on then local q = SHINE[name] H.shine[name] = game.light({ x = q[1], y = q[2], z = q[3] }, q[4], { color = "#ffc27a", strength = q[5] * 0.42 })
+    if on then local q = SHINE[name] H.shine[name] = game.light({ x = q[1], y = q[2], z = q[3] }, q[4], { color = "#ffc27a", strength = q[5] * 0.36 })
     elseif H.shine[name] then game.unmark(H.shine[name]) H.shine[name] = nil end
 end
 
