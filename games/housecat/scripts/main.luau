@@ -367,6 +367,6 @@ game.on("tick", function(dt)
     game.loop("outside", (hour > 6 and hour < 19) and "birds" or "crickets", { volume = 0.22, fade = 6, at = { x = 18, y = 4, z = 46 } })
     -- Dusk is lifted a little, night stays blue but readable: a cat sees well in the dark
     local dark = U.clamp(math.max(hour - 16.6, 6.9 - hour) / 1.6, 0, 1)
-    game.set_lighting({ exposure = 1.55 + 0.25 * dark, ambient = 2.2 + 0.5 * dark })
+    game.set_lighting({ exposure = 1.55 + 0.25 * dark, ambient = 2.2 + 0.5 * dark, warmth = 0.12 + 0.2 * dark })
     for p, c in C.cats do if c.focus then game.set_lighting({ saturation = 0.45, vignette = 0.5, warmth = -0.25, exposure = 1.3 + 0.1 * dark, ambient = 1.8 + 0.4 * dark }, p) end end
 end)
