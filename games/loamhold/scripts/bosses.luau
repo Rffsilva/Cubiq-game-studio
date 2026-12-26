@@ -9,6 +9,7 @@ local saves = require("saves")
 local health = require("kit/health")
 local combat = require("combat")
 local moves = require("moves")
+local flair = require("flair")
 local land = require("land")
 
 local M = {}
@@ -116,6 +117,7 @@ local function hurt(f, p, amount, pierce)
 end
 
 local function warn(at, radius, seconds, color)
+    flair.warn(at, radius, seconds, color or "#FF5A3A")
     return game.ring(at, radius, { color = color or "#FF5A3A", seconds = seconds, size = 5 })
 end
 
@@ -211,7 +213,7 @@ function MOVES.furrow(f)
         end
         for _, d in lines do
             for s = 2, 24, 4 do
-                game.effect("fire_burst", { x = from.x + d.x * s, y = from.y + 0.3, z = from.z + d.z * s })
+                flair.effect("fire_burst", { x = from.x + d.x * s, y = from.y + 0.3, z = from.z + d.z * s })
             end
             for _, p in fighters(f) do
                 local e = game.entity(p)
@@ -248,7 +250,7 @@ function MOVES.crows(f)
         if not e then
             return
         end
-        game.effect("blood_burst", { x = e.pos.x, y = e.pos.y + 1, z = e.pos.z })
+        flair.effect("blood_burst", { x = e.pos.x, y = e.pos.y + 1, z = e.pos.z })
         game.sound("crows", e.pos, 0.35)
         game.sound("sword_swing", e.pos, 0.35)
         for _, q in inside(f, e.pos, 3.5) do
@@ -296,7 +298,7 @@ function MOVES.saplings(f)
             if fights[f.id] == f and id and game.entity(id) then
                 game.remove(id)
                 f.adds[id] = nil
-                game.effect("nature_burst", at)
+                flair.effect("nature_burst", at)
                 game.sound("sk_druid_2", at, 0.3)
                 local t = enemy(f, "treant", at, "treant", nil, 14, 500, { run = false, reach = 2.2 })
                 if t then
@@ -322,7 +324,7 @@ function MOVES.thorns(f)
         if fights[f.id] ~= f then
             return
         end
-        game.effect("nature_burst", at)
+        flair.effect("nature_burst", at)
         game.sound("sk_druid_2", at, 0.4)
         for _, p in inside(f, at, 8) do
             hurt(f, p, 45, true)
@@ -348,7 +350,7 @@ local function put_boulder(f, at)
             table.remove(f.boulders, k)
             land.box(rock, { x = rock.x + 3, y = rock.y + 4, z = rock.z + 3 }, nil)
             local mid = { x = rock.x + 1.5, y = rock.y + 1, z = rock.z + 1.5 }
-            game.effect("earth_burst", mid)
+            flair.effect("earth_burst", mid)
             game.sound("rock_break", mid, 0.25)
         end
     end)
@@ -385,7 +387,7 @@ function MOVES.boulder(f)
         if fights[f.id] ~= f then
             return
         end
-        game.effect("earth_burst", at)
+        flair.effect("earth_burst", at)
         game.sound("boss_slam", at, 0.38)
         for _, q in inside(f, at, 3) do
             hurt(f, q, 45, true)
@@ -410,7 +412,7 @@ function MOVES.quake(f)
             local d = combat.flat({ x = spot.x - f.center.x, z = spot.z - f.center.z })
             spot = { x = f.center.x + d.x * (R - 3), y = f.center.y, z = f.center.z + d.z * (R - 3) }
         end
-        game.effect("earth_burst", spot)
+        flair.effect("earth_burst", spot)
         game.sound("rock_break", spot, 0.25)
         put_boulder(f, spot)
     end
@@ -423,7 +425,7 @@ function MOVES.quake(f)
             return
         end
         moves.foe(f.boss, "slam")
-        game.effect("earth_burst", b)
+        flair.effect("earth_burst", b)
         game.sound("boss_slam", b, 0.45)
         game.sound("quake", b, 0.35)
         local eye = { x = b.x, y = b.y + 2.2, z = b.z }
@@ -445,7 +447,7 @@ function MOVES.avalanche(f)
         warn(at, 2.5, 2, "#C8A060")
         game.after(2, function()
             if fights[f.id] == f then
-                game.effect("earth_burst", at)
+                flair.effect("earth_burst", at)
                 game.sound("rock_break", at, 0.3)
                 for _, q in inside(f, at, 2.5) do
                     hurt(f, q, 35, true)
@@ -465,7 +467,7 @@ function MOVES.burrow(f)
     end
     -- the same boss all along: out of sight, and blows pass through it
     local boss = f.boss
-    game.effect("earth_burst", b)
+    flair.effect("earth_burst", b)
     game.sound("burrow_down", b, 0.4)
     game.stop(boss)
     game.hide(boss, nil, { untouchable = true })
@@ -487,7 +489,7 @@ function MOVES.burrow(f)
             return
         end
         for _, at in spots do
-            game.effect("earth_burst", at)
+            flair.effect("earth_burst", at)
             for _, p in inside(f, at, 3.2) do
                 hurt(f, p, 50, true)
                 game.launch(p, { x = 0, y = 9, z = 0 })
@@ -506,7 +508,7 @@ end
 function MOVES.scarabs(f)
     for k = 1, 4 do
         local at = spot_in(f, 10)
-        game.effect("earth_burst", at)
+        flair.effect("earth_burst", at)
         enemy(f, "scarab", at, nil, "scarab", 8, 120, { run = true, reach = 1.4 })
     end
     game.sound("burrow_up", f.center, 0.25)
@@ -530,7 +532,7 @@ function MOVES.spikes(f)
             game.sound("spikes", spots[1], 0.35)
         end
         for _, at in spots do
-            game.effect("frost_burst", at)
+            flair.effect("frost_burst", at)
             for _, p in inside(f, at, 2.2) do
                 hurt(f, p, 28, true)
             end
@@ -557,7 +559,7 @@ function MOVES.blizzard(f)
         for _, p in who do
             local e = game.entity(p)
             local n = #inside(f, e.pos, 5) -- 5 m: room around a giant
-            game.effect("frost_burst", e.pos)
+            flair.effect("frost_burst", e.pos)
             hurt(f, p, 100 / math.max(1, n), true)
         end
     end)
@@ -871,7 +873,7 @@ function M.summon(p, id, force)
     end
     fights[id] = f
     local at = { x = lair.pos.x, y = lair.pos.y + 0.3, z = lair.pos.z + 3 }
-    game.effect("explosion", at)
+    flair.effect("explosion", at)
     game.sound("boom", at, 0.35)
     M.raise(f, at)
     roar(f)
@@ -908,7 +910,7 @@ kit.on("death", function(id)
             roar(f)
             game.after(1.5, function()
                 if game.entity(id) then
-                    game.effect("explosion", game.entity(id).pos)
+                    flair.effect("explosion", game.entity(id).pos)
                     game.remove(id)
                 end
             end)

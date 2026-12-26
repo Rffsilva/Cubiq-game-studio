@@ -25,6 +25,8 @@ local function unit(x, y, z)
 end
 C.unit = unit
 
+local flair = require("flair")
+
 local function flat(v)
     return unit(v.x, 0, v.z)
 end
@@ -38,14 +40,20 @@ C.foe = foe
 
 ---------------------------------------------------------------- pictures
 
-function C.ring(name, pos, radius, n)
+local function cubes(name, pos, radius, n)
     for k = 1, n or 10 do
         local a = k / (n or 10) * math.pi * 2
         game.effect(name, { x = pos.x + math.cos(a) * radius, y = pos.y + 0.15, z = pos.z + math.sin(a) * radius })
     end
 end
 
+function C.ring(name, pos, radius, n)
+    cubes(name, pos, radius, n)
+    flair.wave(name, pos, radius)
+end
+
 function C.beam(name, from, to, step)
+    flair.beam(name, from, to)
     local d = kit.dist(from, to)
     local n = math.clamp(math.ceil(d / (step or 0.8)), 1, 24)
     for k = 1, n do
@@ -270,7 +278,7 @@ function C.hurt(p, id, amount, fx)
     end
     m.target, m.seen = id, game.time()
     if fx then
-        game.effect(fx, at(e))
+        flair.effect(fx, at(e))
     end
     if leech > 0 then
         health.heal(p, amount * leech)
@@ -285,7 +293,7 @@ function C.heal(p, amount, fx)
             C.on_heal(p)
         end
         health.heal(p, amount * (1 + (C.power(p) - 1) * 0.6))
-        game.effect(fx or "heal_aura", e.pos)
+        flair.effect(fx or "heal_aura", e.pos)
     end
 end
 
@@ -731,7 +739,7 @@ game.on("tick", function(dt)
         else
             if now >= z.show then
                 z.show = now + 0.5
-                C.ring(z.fx, z.pos, z.radius, math.ceil(z.radius * 2.5))
+                cubes(z.fx, z.pos, z.radius, math.ceil(z.radius * 2.5))
                 for _ = 1, 3 do
                     local a, r = game.random() * 6.28, game.random() * z.radius
                     game.effect(z.fx, { x = z.pos.x + math.cos(a) * r, y = z.pos.y + 0.1, z = z.pos.z + math.sin(a) * r })

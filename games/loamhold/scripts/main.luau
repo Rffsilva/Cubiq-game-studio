@@ -739,6 +739,9 @@ local function mine(p, s, dt)
     m.t += dt
     if struck then
         game.effect("dust", hit.point, hit.normal, hit.material)
+        if m.keeps and B[m.name].tier then
+            require("flair").spark(hit.point, hit.normal)
+        end
         game.sound("dig", hit.point, 0.26, hit.material)
     end
     if m.t < m.time then
@@ -1561,7 +1564,7 @@ kit.on("enemy_hit", function(id)
         if not e then
             return
         end
-        game.effect("explosion", e.pos)
+        require("flair").effect("explosion", e.pos)
         game.sound("boom", e.pos, 0.35)
         for _, hit in game.hit_sphere({ x = e.pos.x, y = e.pos.y + 0.6, z = e.pos.z }, 2.8, id) do
             game.damage(hit, 26, id)
@@ -1680,7 +1683,7 @@ local function feed(p, id)
     if e.props.species == "wolf" then
         game.sound("wolf_happy", e.pos, 0.35)
         if game.random() < 0.5 then
-            game.effect("heal_aura", e.pos)
+            require("flair").effect("heal_aura", e.pos)
             game.remove(id)
             flag(p, "wolf")
             call_wolf(p)
@@ -1691,7 +1694,7 @@ local function feed(p, id)
         return true
     end
     game.set_prop(id, "fed", true)
-    game.effect("heal_aura", e.pos)
+    require("flair").effect("heal_aura", e.pos)
     game.after(0.5, function()
         local v, now = VOICES[e.props.species], game.entity(id)
         if v and now then
@@ -1987,7 +1990,7 @@ function use_hall(p, id)
         refresh(p)
         flag(p, "oath")
         game.sound_to(p, "sk_paladin_5", 0.3)
-        game.effect("holy_aura", game.entity(p).pos)
+        require("flair").effect("holy_aura", game.entity(p).pos)
         kit.message(p, c.name .. ": " .. c.label, 3)
         hint(p, "1 to 5: skills     Left click: strike     Wheel or 6 to 9: hold something else     Point at them in the inventory (E) to read them", 9)
         return true
@@ -2027,11 +2030,11 @@ function wake_warden(p, at)
         if not spot then
             return
         end
-        game.effect("explosion", spot)
+        require("flair").effect("explosion", spot)
         game.sound("boom", spot, 0.2)
         game.sound("warden_voice", spot, 0.4)
         local id = game.spawn({
-            kind = "warden", name = "The Warden", pos = spot, rig = "knight", script = "kit/enemy",
+            kind = "warden", name = "The Warden", pos = spot, rig = "warden", script = "kit/enemy",
             props = enemy_props(26, 1100, { stomp = false, sight = 60, run = false, reach = 1.9 }),
         })
         kit.message(nil, "The Warden is awake. Keep moving!", 4)
@@ -2081,7 +2084,7 @@ local function light_keg(p, t)
         end
         land.remove(p, t.x, t.y, t.z)
         city.hit(c, 4.5, 420, p)
-        game.effect("explosion", c)
+        require("flair").effect("explosion", c)
         game.sound("boom", c, 0.4)
         for _, id in game.hit_sphere(c, 4.5, nil, true) do
             game.damage(id, 45, p)
@@ -2255,7 +2258,7 @@ game.on("projectile_hit", function(hit)
         if stuck then
             game.remove(stuck)
         end
-        game.effect("explosion", at)
+        require("flair").effect("explosion", at)
         game.light(at, 14, { color = "#ffb060", strength = 12, seconds = 0.5, to_radius = 3 })
         game.sound("boom", at, 0.4)
         city.hit(at, 3.6, 330, p)
@@ -2369,7 +2372,7 @@ local function hold_use(p, s, dt)
             if d.heals then
                 health.heal(p, d.heals)
                 game.sound_to(p, "heal", 0.3)
-                game.effect("heal_aura", game.entity(p).pos)
+                require("flair").effect("heal_aura", game.entity(p).pos)
             end
             use_held(p)
             flag(p, "ate")

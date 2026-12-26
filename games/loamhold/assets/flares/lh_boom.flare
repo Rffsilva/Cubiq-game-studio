@@ -1,0 +1,13 @@
+flare lh_boom "a keg or a charge goes off: a ball of fire that turns to rolling smoke, a ring over the ground"
+color main #ff9420
+color core #fff4b8
+color edge #c8280a
+color dust #57504c
+at 0 star size=2.4>4.5:out width=0.3 points=13 life=0.12 behind=0.5
+at 0 disc size=1.6>3.6:out rough=0.8 cells=5 life=0.34 eaten=0>0.1>1 behind=0.7
+at 0 flame count=16 dir=out face=stand area=0.6 within=shell size=0.8..1.4>0.6 stretch=1.4>2.2 rough=0.7 life=0.3..0.55 eaten=0>0.15>1 flow=2.5 behind=0.5
+at 0 ring on=ground pos=0,0.06,0 face=ground size=1>9:out width=0.2>0.03 life=0.4
+at 0 spark count=30 speed=8..20 rise=-10 size=0.1>0.03 life=0.4..0.8 color=core>main>edge
+at 0.1 smoke count=14 area=1.2 dir=up spread=70 speed=2..6 drag=3 rise=0.8 size=0.7>1.8:out life=0.9..1.7 color=dust core=#8a7f78 edge=#241f1d
+at 0 shake amount=0.03>0 life=0.35
+at 0 light size=14 amount=4>0 life=0.6

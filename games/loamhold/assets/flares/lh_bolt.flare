@@ -1,0 +1,8 @@
+flare lh_bolt "lightning from the hand to the foe, nothing big near the hand"
+color main #58b4ff
+color core #ffffff
+at 0 bolt to=target size=0.4>0.25 fade=1 points=4 jag=0.12 width=0.12 life=0.3 reach=0>1@0.12>1
+at 0 bolt count=2 to=target size=0.2 points=3 jag=0.18 life=0.24 fade=1
+at 0.04 star on=target size=0.6>1.1:out width=0.18 points=9 life=0.12
+at 0.04 spark count=12 on=target speed=4..9 size=0.06>0.02 life=0.2..0.4 color=core>main
+at 0.04 light on=target size=7 amount=2.5>0 life=0.4

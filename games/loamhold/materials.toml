@@ -35595,3 +35595,282 @@ variation = 0.06
 texture = "leather"
 relief = 1.0
 round = 1.0
+
+[[material]]
+id = 4000
+name = "warden_0"
+description = "a colour of the model warden"
+color = "#2b0a08"
+roughness = 0.90633357
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 4001
+name = "warden_1"
+description = "a colour of the model warden"
+color = "#370d0a"
+roughness = 0.90633357
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 4002
+name = "warden_2"
+description = "a colour of the model warden"
+color = "#430f0e"
+roughness = 0.90633357
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 4003
+name = "warden_3"
+description = "a colour of the model warden"
+color = "#45485d"
+roughness = 0.90633357
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 4004
+name = "warden_4"
+description = "a colour of the model warden"
+color = "#51140f"
+roughness = 0.90633357
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 4005
+name = "warden_5"
+description = "a colour of the model warden"
+color = "#674e40"
+roughness = 0.90633357
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 4006
+name = "warden_6"
+description = "a colour of the model warden"
+color = "#671a13"
+roughness = 0.90633357
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 4007
+name = "warden_7"
+description = "a colour of the model warden"
+color = "#755738"
+roughness = 0.90633357
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 4008
+name = "warden_8"
+description = "a colour of the model warden"
+color = "#89653c"
+roughness = 0.90633357
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 4009
+name = "warden_9"
+description = "a colour of the model warden"
+color = "#8d704f"
+roughness = 0.90633357
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 4010
+name = "warden_10"
+description = "a colour of the model warden"
+color = "#a6845a"
+roughness = 0.90633357
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 4011
+name = "warden_11"
+description = "a metal colour of the model warden"
+color = "#292a39"
+roughness = 0.43058676
+emission = 0.0
+metal = true
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 4012
+name = "warden_12"
+description = "a metal colour of the model warden"
+color = "#595f73"
+roughness = 0.43058676
+emission = 0.0
+metal = true
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 4013
+name = "warden_13"
+description = "a metal colour of the model warden"
+color = "#6f4617"
+roughness = 0.43058676
+emission = 0.0
+metal = true
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 4014
+name = "warden_14"
+description = "a metal colour of the model warden"
+color = "#b98026"
+roughness = 0.43058676
+emission = 0.0
+metal = true
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 4015
+name = "warden_15"
+description = "a glowing colour of the model warden"
+color = "#994d07"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 4016
+name = "warden_16"
+description = "a glowing colour of the model warden"
+color = "#bc630a"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 4017
+name = "warden_17"
+description = "a glowing colour of the model warden"
+color = "#fb940d"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 4018
+name = "warden_18"
+description = "a glowing colour of the model warden"
+color = "#ffaf0f"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 4019
+name = "warden_19"
+description = "a colour of the model warden"
+color = "#35441b"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 4020
+name = "warden_20"
+description = "a colour of the model warden"
+color = "#5d802d"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
