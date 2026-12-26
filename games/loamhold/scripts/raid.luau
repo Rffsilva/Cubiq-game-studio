@@ -166,6 +166,15 @@ function R.raid(t, n)
     return made
 end
 
+-- One raider at a place (the developer menu).
+function R.one(t, kind, pos)
+    local id = host.spawn_foe(kind, pos, false, 1, { raid = true, busy_until = ASLEEP * 2 })
+    if id then
+        all[id] = { id = id, t = t, next = 0 }
+    end
+    return id
+end
+
 -- Called when night falls.
 function R.nightfall(day)
     for p, t in town.towns do

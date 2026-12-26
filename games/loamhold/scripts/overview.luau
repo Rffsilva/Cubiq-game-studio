@@ -56,7 +56,7 @@ for i, key in HOTKEYS do
     table.insert(OTHER, { "slot" .. i, { key } })
 end
 
-local KEYS = { forward = false, back = false, left = false, right = false, jump = false, run = false, menu = false, interact = "E", own_menu = true, key0 = {}, controls = {} }
+local KEYS = { forward = false, back = false, left = false, right = false, jump = false, run = false, menu = false, interact = "E", own_menu = true, key0 = {}, controls = { dev = "F3" } }
 local CODE = {} -- two numbers (tens and ones) -> what the key does
 local MOVES = {}
 for control, m in PAN do

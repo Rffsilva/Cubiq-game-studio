@@ -213,7 +213,7 @@ local function refresh(p)
                 table.insert(names, n .. " " .. lower(id))
             end
             table.sort(names)
-            local here = b.hand or s.menu == "bench"
+            local here = b.hand or s.menu == "bench" or dev.free(p)
             local can = here and affords(p, b.cost)
             game.ui_set(p, "b" .. i, {
                 icon = "i_" .. b.out, count = b.n, dim = not can,
@@ -323,6 +323,9 @@ local function use_held(p)
 end
 
 function affords(p, cost)
+    if dev.free(p) then
+        return true
+    end
     for id, n in cost do
         if count(p, id) < n then
             return false
@@ -678,6 +681,9 @@ end
 
 -- Seconds to break a block with what is in the hand, and whether it drops.
 local function mining_time(p, b)
+    if dev.quick(p) then
+        return 0.05, true
+    end
     local it = held(p)
     local d = it and I[it.id]
     local right = d and d.tool and d.tool == b.tool
@@ -957,7 +963,8 @@ local function click_slot(p, id, right, shift)
     elseif kind == "b" and items.RECIPES[n] then
         -- the recipe book: make it straight from what is carried
         local r = items.RECIPES[n]
-        if not r.hand and s.menu ~= "bench" then
+        local free = dev.free(p)
+        if not r.hand and s.menu ~= "bench" and not free then
             game.ui_set(p, "note", "That needs a workbench (four planks)")
             game.sound_to(p, "ui_error", 0.2)
         elseif not affords(p, r.cost) then
@@ -966,8 +973,10 @@ local function click_slot(p, id, right, shift)
         else
             local k = 0
             repeat
-                for item, c in r.cost do
-                    bag.take(s.inv, 1, BAG, item, c)
+                if not free then
+                    for item, c in r.cost do
+                        bag.take(s.inv, 1, BAG, item, c)
+                    end
                 end
                 give(p, r.out, r.n)
                 k += 1
@@ -2558,7 +2567,7 @@ end)
 -- Armour turns away blows (not hunger or falls), and wears.
 health.filter(function(id, amount, by)
     -- a boss's warned blows go through armour: dodge them instead
-    if state[id] and (state[id].restoring or dev.god(id) or (state[id].menu == "menu" and #game.players() == 1)) then
+    if state[id] and (state[id].restoring or (state[id].menu == "menu" and #game.players() == 1)) then
         return 0
     elseif state[id] and by and by ~= id and not kit.is_player(by) then
         amount *= worlds.hard().harm
@@ -2605,9 +2614,7 @@ game.every(1, function()
             local moved = if s.walk_from then kit.dist(s.walk_from, q.pos) else 0
             s.walk_from = q.pos
             local least = if worlds.hard().calm then 20 else 0
-            if not dev.god(p) then
-                s.food = math.max(math.min(s.food, least), s.food - (0.05 + (if moved > 5.5 then 0.12 elseif moved > 2 then 0.04 else 0)) * (worlds.hard().hunger or 1))
-            end
+            s.food = math.max(math.min(s.food, least), s.food - (0.05 + (if moved > 5.5 then 0.12 elseif moved > 2 then 0.04 else 0)) * (worlds.hard().hunger or 1))
             local hp, max = health.get(p), health.max(p)
             if s.food <= 0 then
                 game.damage(p, 2)
@@ -2831,6 +2838,24 @@ overview.setup({
     end,
 })
 
+dev.setup({
+    data = saves.data, set_data = saves.set_data,
+    give = give, hint = hint, refresh = refresh, st = st, spawn_foe = spawn_foe, spawn_animal = spawn_animal, ground = ground_at, xp = xp,
+    rain = set_rain, close = close_menu, wear_suit = wear_suit, day_minutes = DAY_MINUTES,
+    day = function()
+        return day
+    end,
+    set_day = function(n)
+        day = n
+    end,
+    hall = function()
+        return hall
+    end,
+    ruins = function()
+        return ruins
+    end,
+})
+
 ---------------------------------------------------------------- joining, leaving and saving
 
 local function vec_of(text)
@@ -3030,7 +3055,7 @@ function leave_world(p)
             health.respawn(p)
         end
         close_menu(p)
-        dev.close(p)
+        dev.forget(p)
         stop_mining(p)
         spells.reset(p)
         save(p)
@@ -3130,25 +3155,3 @@ title.setup({
         dev.toggle(p)
     end,
 })
-dev.setup({
-    give = give, hint = hint, refresh = refresh, st = st, spawn_foe = spawn_foe, spawn_animal = spawn_animal, ground = ground_at, xp = xp, rain = set_rain,
-    day = function()
-        return day
-    end,
-    set_day = function(n)
-        day = n
-    end,
-    save = save,
-    hall = function()
-        return hall
-    end,
-    ruins = function()
-        return ruins
-    end,
-    close = close_menu, raid = raid.nightfall,
-})
-game.on("control", function(p, name, down)
-    if name == "dev" and down and worlds.inside(p) and not st(p).restoring then
-        dev.toggle(p)
-    end
-end)

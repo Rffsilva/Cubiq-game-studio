@@ -715,6 +715,10 @@ local function step(f, now)
         return
     end
     f.empty = nil
+    if M.still then
+        game.stop(f.boss) -- the developer menu holds everything
+        return
+    end
     if not b then
         return -- under the ground
     end
@@ -831,7 +835,8 @@ function M.cleanse(p)
     end
 end
 
-function M.summon(p, id)
+-- force: for the developer menu, at once and without the five before the last.
+function M.summon(p, id, force)
     local d = M.BY[id]
     local lair = lairs[id]
     if not d or not lair then
@@ -841,11 +846,11 @@ function M.summon(p, id)
         host.note(p, d.name .. " is awake already!", 3)
         return
     end
-    if game.time() < (resting[id] or 0) then
+    if not force and game.time() < (resting[id] or 0) then
         host.note(p, d.name .. " still sleeps off the last fight (" .. math.ceil(resting[id] - game.time()) .. " s).", 3)
         return
     end
-    if d.final then
+    if d.final and not force then
         local left = {}
         for _, k in NORMAL do
             if not saves.data(p, "won_" .. k) then
@@ -1100,6 +1105,13 @@ function M.clear()
     table.clear(fights)
     table.clear(lairs)
     table.clear(resting)
+end
+
+-- Send one back to sleep (the developer menu).
+function M.stop(id)
+    if fights[id] then
+        finish(fights[id], false)
+    end
 end
 
 function M.lair(id)

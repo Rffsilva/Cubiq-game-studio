@@ -919,6 +919,8 @@ local function book(p)
     return b
 end
 
+M.book = book -- for the developer menu: no cooldowns
+
 function M.class_of(p)
     return books[p] and books[p].class
 end

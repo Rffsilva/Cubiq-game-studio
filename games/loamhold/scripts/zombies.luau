@@ -877,6 +877,15 @@ function M.count()
     return count
 end
 
+-- One of the dead at a place in a city (the developer menu); nil if there is no room.
+function M.put(c, kind, pos)
+    local x, y, z = math.floor(pos.x) - c.ox, math.floor(pos.y + 0.5) - c.oy, math.floor(pos.z) - c.oz
+    if y < 0 or c:get(x, y, z) ~= AIR or c:get(x, y + 1, z) ~= AIR then
+        return nil
+    end
+    return spawn(active[c.id] or open_city(c), kind, x, y, z, "hunt")
+end
+
 -- For load tests: this many awake in the streets at once.
 function M.crowd(c, n, kind)
     local a = active[c.id] or open_city(c)
