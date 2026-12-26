@@ -1,0 +1,7 @@
+once
+pose hold: arm_r swing=34; elbow_r bend=96
+at 0 hold
+at 0.6 hold: hand_r at=0.2,1.5,0.05; head bend=-10
+at 1.4 hold: hand_r at=0.2,1.52,0.05; head bend=-14
+at 2.1 hold
+at 3 hold

@@ -1,0 +1,8 @@
+model set_53 "a piece of the house"
+output smooth size=512 faces=4000
+style anime outline=1
+color cardboard_dark #be9a6b rough=1
+part main at=0,0,0
+  box at=0.000,0.062,0.000 size=3.690,0.215,2.290 round=0.070 color=cardboard_dark
+part bit on main at=0,0.1,0
+  ball at=0,0,0 size=0.02 color=cardboard_dark

@@ -1,0 +1,24 @@
+format = 1
+model = "f591e76dc48741a98355274b5f332b29"
+size = [
+    6,
+    7,
+    4,
+]
+solid = 28
+description = "part of the model cat"
+source = "part of assets/clay/cat.clay"
+created = "2026-12-24T23:38:06Z"
+materials = [[
+    847,
+    28,
+]]
+
+[fine]
+model = "51ae64a4782c2e35f9a9e4352646f710"
+size = [
+    43,
+    52,
+    28,
+]
+detail = 8

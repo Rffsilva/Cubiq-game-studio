@@ -1,0 +1,203 @@
+{
+ "description": "Jump on the coffee table and push his mug off: it breaks, and he hears it",
+ "world": "house",
+ "bots": [
+  "tom"
+ ],
+ "steps": [
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 200,
+   "inputs": [
+    {
+     "bot": "tom",
+     "toward": [
+      19.4,
+      0,
+      26
+     ],
+     "run": true
+    }
+   ],
+   "until": {
+    "bot": "tom",
+    "arrived": true
+   }
+  },
+  {
+   "ticks": 200,
+   "inputs": [
+    {
+     "bot": "tom",
+     "toward": [
+      19.4,
+      0,
+      21.6
+     ],
+     "run": true
+    }
+   ],
+   "until": {
+    "bot": "tom",
+    "arrived": true
+   }
+  },
+  {
+   "ticks": 200,
+   "inputs": [
+    {
+     "bot": "tom",
+     "toward": [
+      12,
+      0,
+      21.4
+     ],
+     "run": true
+    }
+   ],
+   "until": {
+    "bot": "tom",
+    "arrived": true
+   }
+  },
+  {
+   "ticks": 200,
+   "inputs": [
+    {
+     "bot": "tom",
+     "toward": [
+      11.6,
+      0,
+      26
+     ],
+     "run": false
+    }
+   ],
+   "until": {
+    "bot": "tom",
+    "arrived": true
+   }
+  },
+  {
+   "ticks": 12,
+   "inputs": [
+    {
+     "bot": "tom",
+     "move": [
+      -1,
+      0
+     ],
+     "jump": true
+    }
+   ]
+  },
+  {
+   "ticks": 20,
+   "inputs": [
+    {
+     "bot": "tom",
+     "move": [
+      -0.5,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "ticks": 10,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 3,
+   "inputs": [
+    {
+     "bot": "tom",
+     "act": "primary",
+     "aim": [
+      -1,
+      -0.1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "ticks": 30,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 3,
+   "inputs": [
+    {
+     "bot": "tom",
+     "act": "primary",
+     "aim": [
+      -1,
+      -0.1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "ticks": 30,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 3,
+   "inputs": [
+    {
+     "bot": "tom",
+     "act": "primary",
+     "aim": [
+      -1,
+      -0.1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "ticks": 90,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  }
+ ],
+ "expect": [
+  {
+   "expect": "no_errors"
+  },
+  {
+   "expect": "heard",
+   "sound": "swipe",
+   "bot": "tom"
+  },
+  {
+   "expect": "heard",
+   "sound": "smash",
+   "bot": "tom"
+  }
+ ]
+}

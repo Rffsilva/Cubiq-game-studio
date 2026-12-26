@@ -1,0 +1,38 @@
+format = 1
+model = "d6d40905693dbe4afbf4a6a8429dabc4"
+size = [
+    10,
+    3,
+    8,
+]
+solid = 143
+description = "a paperback: Signals From Nowhere"
+source = "written in Clay (assets/clay/prop_book.clay)"
+created = "2026-12-24T23:27:14Z"
+materials = [
+    [
+    448,
+    60,
+],
+    [
+    441,
+    48,
+],
+    [
+    442,
+    32,
+],
+    [
+    444,
+    3,
+],
+]
+
+[fine]
+model = "228a8adf179473009c4d1aedc5dc8301"
+size = [
+    40,
+    10,
+    30,
+]
+detail = 4

@@ -1,0 +1,8 @@
+once
+pose down: hips up=-0.52 fwd=-0.12 bend=34; spine bend=16; chest bend=8; foot_l at=0.14,0,-0.15; foot_r at=-0.2,0,0.15; hand_r at=0.52,0.22,0.06; hand_l at=0.3,0.45,-0.2; head bend=-10
+at 0 stand
+at 0.7 down stop
+at 1.0 down: hand_r at=0.52,0.27,0.02; arm_r twist=20
+at 1.4 down: hand_r at=0.52,0.22,0.08
+at 2.0 down
+at 2.8 stand stop

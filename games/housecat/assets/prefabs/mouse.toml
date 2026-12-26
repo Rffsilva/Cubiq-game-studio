@@ -1,0 +1,34 @@
+format = 1
+model = "02932fb14335f7523e7bcc77bb863a01"
+size = [
+    17,
+    6,
+    4,
+]
+solid = 62
+description = "a small grey house mouse"
+source = "written in Clay (assets/clay/mouse.clay)"
+created = "2026-12-24T23:38:14Z"
+materials = [
+    [
+    399,
+    28,
+],
+    [
+    411,
+    18,
+],
+    [
+    820,
+    16,
+],
+]
+
+[fine]
+model = "5ee8aeb473d8e0483e75d4cb4637ad72"
+size = [
+    133,
+    43,
+    32,
+]
+detail = 8

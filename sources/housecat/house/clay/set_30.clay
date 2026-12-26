@@ -1,0 +1,12 @@
+model set_30 "a piece of the house"
+output smooth size=512 faces=4000
+style anime outline=1
+color trim_white #f8f1e2 rough=1
+color tile_white #eae9e3 rough=1
+part main at=0,0,0
+  cyl 0.000,-0.045,0.425 0.000,1.445,0.425 r=0.595,0.845 round=0.050 color=trim_white
+  cyl 0.000,1.355,0.425 0.000,1.795,0.425 r=0.995,0.995 round=0.050 color=trim_white
+  cyl 0.000,1.655,0.425 0.000,1.895,0.425 r=0.995,0.995 round=0.050 color=tile_white
+  box at=0.000,2.450,-0.950 size=2.090,2.390,0.940 round=0.220 color=trim_white
+part bit on main at=0,0.1,0
+  ball at=0,0,0 size=0.02 color=trim_white

@@ -1,0 +1,5 @@
+model garden_tree "a round garden tree"
+style painted
+color bark #6b4c35
+color leaves #6f9a45 to=#8fb457 along=up
+part main is=tree height=19 crown=1.1 trunk=bark leaves=leaves

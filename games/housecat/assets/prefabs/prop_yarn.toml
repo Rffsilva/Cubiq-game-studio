@@ -1,0 +1,42 @@
+format = 1
+model = "3248d1b13ee65e01e4588e6637bbd802"
+size = [
+    8,
+    8,
+    8,
+]
+solid = 264
+description = "a ball of yarn"
+source = "written in Clay (assets/clay/prop_yarn.clay)"
+created = "2026-12-24T23:27:37Z"
+materials = [
+    [
+    517,
+    104,
+],
+    [
+    516,
+    69,
+],
+    [
+    519,
+    69,
+],
+    [
+    515,
+    11,
+],
+    [
+    521,
+    11,
+],
+]
+
+[fine]
+model = "ae84cb0657fd9f1ce2e2b86a96c786e7"
+size = [
+    32,
+    32,
+    32,
+]
+detail = 4

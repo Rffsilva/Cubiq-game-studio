@@ -1,0 +1,17 @@
+model set_52 "a piece of the house"
+output smooth size=512 faces=4000
+style anime outline=1
+color trim_white #f8f1e2 rough=1
+color bottle_green #63a87e rough=1
+color walnut_dark #8a6044 rough=1
+color yellow_soft #ebce7f rough=1
+part main at=0,0,0
+  box at=0.000,4.300,-0.200 size=4.290,8.690,1.090 round=0.070 color=trim_white
+  box at=0.000,4.150,-0.090 size=3.690,8.390,0.910 round=0.070 color=bottle_green
+  box at=-0.750,2.100,0.325 size=1.390,2.690,0.240 round=0.070 color=walnut_dark
+  box at=-0.750,6.000,0.325 size=1.390,3.290,0.240 round=0.070 color=walnut_dark
+  box at=0.900,2.100,0.325 size=1.390,2.690,0.240 round=0.070 color=walnut_dark
+  box at=0.900,6.000,0.325 size=1.390,3.290,0.240 round=0.070 color=walnut_dark
+  ball at=1.300,3.900,0.500 size=0.490,0.490,0.490 color=yellow_soft
+part bit on main at=0,0.1,0
+  ball at=0,0,0 size=0.02 color=trim_white

@@ -1,0 +1,15 @@
+model set_19 "a piece of the house"
+output smooth size=512 faces=4000
+style anime outline=1
+color cardboard #caac8a rough=1
+color cardboard_dark #be9a6b rough=1
+color tape #e3d2ab rough=1
+part main at=0,0,0
+  box at=0.600,0.850,0.650 size=3.490,1.790,3.290 round=0.070 color=cardboard
+  cut box at=0.600,0.975,0.650 size=3.010,1.560,2.810 round=0.000
+  box at=0.600,0.163,0.650 size=3.190,0.165,2.990 round=0.070 color=cardboard_dark
+  box at=0.600,0.850,-0.950 size=0.490,1.790,0.190 round=0.070 color=tape
+  box at=0.600,1.600,-1.600 size=3.490,0.190,1.390 round=0.070 color=cardboard
+  box at=-1.700,1.600,0.650 size=1.290,0.190,3.290 round=0.070 color=cardboard
+part bit on main at=0,0.1,0
+  ball at=0,0,0 size=0.02 color=cardboard

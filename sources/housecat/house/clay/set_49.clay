@@ -1,0 +1,13 @@
+model set_49 "a piece of the house"
+output smooth size=512 faces=4000
+style anime outline=1
+color steel_soft #ccd2d3 rough=1
+color crate_dark #6c7685 rough=1
+part main at=0,0,0
+  box at=0.040,2.500,0.000 size=1.990,5.090,2.390 round=0.080 color=steel_soft
+  box at=-0.940,0.825,0.000 size=0.190,1.140,2.090 round=0.070 color=crate_dark
+  box at=-0.940,2.025,0.000 size=0.190,1.140,2.090 round=0.070 color=crate_dark
+  box at=-0.940,3.225,0.000 size=0.190,1.140,2.090 round=0.070 color=crate_dark
+  box at=-0.940,4.425,0.000 size=0.190,1.140,2.090 round=0.070 color=crate_dark
+part bit on main at=0,0.1,0
+  ball at=0,0,0 size=0.02 color=steel_soft

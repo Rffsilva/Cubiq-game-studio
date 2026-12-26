@@ -8,6 +8,7 @@ engine. Pick one, download it, play.
 | [Loamhold](#loamhold) | survive, build and break a world of blocks | one or more |
 | [Emberwick](#emberwick) | a lighthouse adventure, 30 to 45 minutes | one |
 | [Moonlit Blade](#moonlit-blade) | sword duels in a temple at night | one |
+| [Housecat](#housecat) | be a house cat; the first chapter, not released yet | one |
 
 Windows may warn about an unknown publisher: choose More info, then Run anyway.
 
@@ -62,6 +63,19 @@ still has the one before it.
 [How to play](games/moonlit-blade/README.md)
 
 ![A duel](media/moonlit-blade-duel.jpg)
+
+## Housecat
+
+![Breakfast](media/housecat-breakfast.jpg)
+
+You are a cat and you live with your human. Catch flies, creep up on mice, eat, push his mug off the
+table and sleep where the sun is. A wasp is a fight, and the whole picture changes with it. He works for somebody odd, and there is a crate in his study that hums at
+night. This is the first chapter; there is no download yet, and it needs
+engine 0.14.0 or newer.
+
+[How to play](games/housecat/README.md)
+
+![A wasp found the cat](media/housecat-wasp.jpg)
 
 ## All downloads
 

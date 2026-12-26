@@ -1,0 +1,42 @@
+format = 1
+model = "adc31b599585be7595d3d44b01dc7954"
+size = [
+    24,
+    10,
+    16,
+]
+solid = 1525
+description = "part of the model rest"
+source = "part of assets/clay/rest.clay"
+created = "2026-12-24T23:28:03Z"
+materials = [
+    [
+    324,
+    825,
+],
+    [
+    340,
+    519,
+],
+    [
+    325,
+    159,
+],
+    [
+    320,
+    16,
+],
+    [
+    301,
+    6,
+],
+]
+
+[fine]
+model = "ca61ff0c27c001f9f0ab654eb68fe5f5"
+size = [
+    190,
+    80,
+    125,
+]
+detail = 8

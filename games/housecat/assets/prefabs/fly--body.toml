@@ -1,0 +1,30 @@
+format = 1
+model = "d4df4d55080464c9908ee4207e38c93d"
+size = [
+    5,
+    3,
+    4,
+]
+solid = 5
+description = "part of the model fly"
+source = "part of assets/clay/fly.clay"
+created = "2026-12-24T23:38:17Z"
+materials = [
+    [
+    920,
+    4,
+],
+    [
+    915,
+    1,
+],
+]
+
+[fine]
+model = "1778ef6edd562fdc057a1858e6282e93"
+size = [
+    36,
+    19,
+    28,
+]
+detail = 8

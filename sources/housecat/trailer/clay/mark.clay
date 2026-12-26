@@ -1,0 +1,7 @@
+model mark "where the blow lands"
+style anime outline=0
+color hot #ffffff rough=1 glow=1
+part a at=0,0,0
+  ball at=0,0,0 size=0.02 color=hot
+part b on a at=0,0,0
+  ball at=0.01,0,0 size=0.01 color=hot

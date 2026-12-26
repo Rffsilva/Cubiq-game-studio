@@ -1,0 +1,334 @@
+description = "Housecat: the menu on Esc"
+
+[[elements]]
+id = "shade"
+kind = "panel"
+anchor = "center"
+offset = [0.0, 0.0]
+size = [4000.0, 1080.0]
+background = "#1A101880"
+
+[[elements]]
+id = "edge"
+kind = "panel"
+anchor = "center"
+offset = [0.0, 0.0]
+size = [1210.0, 660.0]
+background = "#FFC27A66"
+
+[[elements]]
+id = "panel"
+kind = "panel"
+anchor = "center"
+offset = [0.0, 0.0]
+size = [1200.0, 650.0]
+background = "#2B2030F6"
+
+[[elements]]
+id = "title"
+kind = "text"
+anchor = "center"
+offset = [0.0, -262.0]
+size = [1000.0, 60.0]
+text = "HOUSECAT"
+font = 48.0
+color = "#FFC27A"
+
+[[elements]]
+id = "close"
+kind = "button"
+anchor = "center"
+offset = [-400.0, -170.0]
+size = [330.0, 62.0]
+text = "Back to being a cat"
+font = 26.0
+color = "#F4E9D0"
+background = "#8A5A3CE6"
+
+[[elements]]
+id = "music"
+kind = "button"
+anchor = "center"
+offset = [-400.0, -92.0]
+size = [330.0, 62.0]
+text = "{m_music}"
+font = 26.0
+color = "#F4E9D0"
+background = "#4B4560E6"
+
+[[elements]]
+id = "quit"
+kind = "button"
+anchor = "center"
+offset = [-400.0, -14.0]
+size = [330.0, 62.0]
+text = "Save and quit"
+font = 26.0
+color = "#F4E9D0"
+background = "#5A2A34E6"
+
+[[elements]]
+id = "m_days"
+kind = "text"
+anchor = "center"
+offset = [-400.0, 86.0]
+size = [340.0, 32.0]
+text = "{m_days}"
+font = 25.0
+color = "#CDBFAE"
+
+[[elements]]
+id = "m_hunt"
+kind = "text"
+anchor = "center"
+offset = [-400.0, 124.0]
+size = [340.0, 32.0]
+text = "{m_hunt}"
+font = 25.0
+color = "#CDBFAE"
+
+[[elements]]
+id = "m_gift"
+kind = "text"
+anchor = "center"
+offset = [-400.0, 162.0]
+size = [340.0, 32.0]
+text = "{m_gift}"
+font = 25.0
+color = "#CDBFAE"
+
+[[elements]]
+id = "m_broke"
+kind = "text"
+anchor = "center"
+offset = [-400.0, 200.0]
+size = [340.0, 32.0]
+text = "{m_broke}"
+font = 25.0
+color = "#CDBFAE"
+
+[[elements]]
+id = "m_spots"
+kind = "text"
+anchor = "center"
+offset = [-400.0, 238.0]
+size = [340.0, 32.0]
+text = "{m_spots}"
+font = 25.0
+color = "#CDBFAE"
+
+[[elements]]
+id = "ka0"
+kind = "text"
+anchor = "center"
+offset = [-125.0, -200.0]
+size = [170.0, 32.0]
+text = "W A S D"
+font = 26.0
+color = "#FFC27A"
+align = "left"
+
+[[elements]]
+id = "kb0"
+kind = "text"
+anchor = "center"
+offset = [275.0, -200.0]
+size = [610.0, 32.0]
+text = "Walk, Shift runs, Space jumps"
+font = 26.0
+color = "#F4E9D0"
+align = "left"
+
+[[elements]]
+id = "ka1"
+kind = "text"
+anchor = "center"
+offset = [-125.0, -152.0]
+size = [170.0, 32.0]
+text = "Right mouse"
+font = 26.0
+color = "#FFC27A"
+align = "left"
+
+[[elements]]
+id = "kb1"
+kind = "text"
+anchor = "center"
+offset = [275.0, -152.0]
+size = [610.0, 32.0]
+text = "Hold it to creep: mice hear a cat that runs"
+font = 26.0
+color = "#F4E9D0"
+align = "left"
+
+[[elements]]
+id = "ka2"
+kind = "text"
+anchor = "center"
+offset = [-125.0, -104.0]
+size = [170.0, 32.0]
+text = "Left mouse"
+font = 26.0
+color = "#FFC27A"
+align = "left"
+
+[[elements]]
+id = "kb2"
+kind = "text"
+anchor = "center"
+offset = [275.0, -104.0]
+size = [610.0, 32.0]
+text = "Pounce, or push what stands on an edge"
+font = 26.0
+color = "#F4E9D0"
+align = "left"
+
+[[elements]]
+id = "ka3"
+kind = "text"
+anchor = "center"
+offset = [-125.0, -56.0]
+size = [170.0, 32.0]
+text = "F"
+font = 26.0
+color = "#FFC27A"
+align = "left"
+
+[[elements]]
+id = "kb3"
+kind = "text"
+anchor = "center"
+offset = [275.0, -56.0]
+size = [610.0, 32.0]
+text = "Focus: everything slows down. Uses food"
+font = 26.0
+color = "#F4E9D0"
+align = "left"
+
+[[elements]]
+id = "ka4"
+kind = "text"
+anchor = "center"
+offset = [-125.0, -8.0]
+size = [170.0, 32.0]
+text = "C"
+font = 26.0
+color = "#FFC27A"
+align = "left"
+
+[[elements]]
+id = "kb4"
+kind = "text"
+anchor = "center"
+offset = [275.0, -8.0]
+size = [610.0, 32.0]
+text = "Zoomies: a dash that sweeps all away. Uses food"
+font = 26.0
+color = "#F4E9D0"
+align = "left"
+
+[[elements]]
+id = "ka5"
+kind = "text"
+anchor = "center"
+offset = [-125.0, 40.0]
+size = [170.0, 32.0]
+text = "E"
+font = 26.0
+color = "#FFC27A"
+align = "left"
+
+[[elements]]
+id = "kb5"
+kind = "text"
+anchor = "center"
+offset = [275.0, 40.0]
+size = [610.0, 32.0]
+text = "Eat, drink, rub, climb on a lap, sleep"
+font = 26.0
+color = "#F4E9D0"
+align = "left"
+
+[[elements]]
+id = "ka6"
+kind = "text"
+anchor = "center"
+offset = [-125.0, 88.0]
+size = [170.0, 32.0]
+text = "R"
+font = 26.0
+color = "#FFC27A"
+align = "left"
+
+[[elements]]
+id = "kb6"
+kind = "text"
+anchor = "center"
+offset = [275.0, 88.0]
+size = [610.0, 32.0]
+text = "Settle down anywhere. Walk to get up"
+font = 26.0
+color = "#F4E9D0"
+align = "left"
+
+[[elements]]
+id = "ka7"
+kind = "text"
+anchor = "center"
+offset = [-125.0, 136.0]
+size = [170.0, 32.0]
+text = "Q"
+font = 26.0
+color = "#FFC27A"
+align = "left"
+
+[[elements]]
+id = "kb7"
+kind = "text"
+anchor = "center"
+offset = [275.0, 136.0]
+size = [610.0, 32.0]
+text = "Meow. He knows what it means"
+font = 26.0
+color = "#F4E9D0"
+align = "left"
+
+[[elements]]
+id = "ka8"
+kind = "text"
+anchor = "center"
+offset = [-125.0, 184.0]
+size = [170.0, 32.0]
+text = "Esc"
+font = 26.0
+color = "#FFC27A"
+align = "left"
+
+[[elements]]
+id = "kb8"
+kind = "text"
+anchor = "center"
+offset = [275.0, 184.0]
+size = [610.0, 32.0]
+text = "This page"
+font = 26.0
+color = "#F4E9D0"
+align = "left"
+
+[[elements]]
+id = "tip"
+kind = "text"
+anchor = "center"
+offset = [180.0, 262.0]
+size = [720.0, 32.0]
+text = "Rest heals. Naps make the day go faster. At night, curl up to sleep."
+font = 25.0
+color = "#CDBFAE"
+
+[preview]
+m_music = "Music: on"
+m_days = "Day 3   Good days: 2"
+m_hunt = "Flies: 7   Mice: 2"
+m_gift = "Presents for him: 1"
+m_broke = "Fell all by itself: 4"
+m_spots = "Favourite spots: 5 of 18"

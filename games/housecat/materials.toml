@@ -1,0 +1,8788 @@
+# Project materials: ids are permanent, names and colours can change.
+format = 2
+
+[[material]]
+id = 256
+name = "oak_a"
+description = ""
+color = "#b98553"
+roughness = 0.55
+emission = 0.0
+variation = 0.08
+
+[[material]]
+id = 257
+name = "oak_b"
+description = ""
+color = "#ad7a4a"
+roughness = 0.55
+emission = 0.0
+variation = 0.08
+
+[[material]]
+id = 258
+name = "oak_c"
+description = ""
+color = "#c28f5d"
+roughness = 0.55
+emission = 0.0
+variation = 0.08
+
+[[material]]
+id = 259
+name = "oak_seam"
+description = ""
+color = "#8d613a"
+roughness = 0.7
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 260
+name = "trim_white"
+description = ""
+color = "#efe9dd"
+roughness = 0.6
+emission = 0.0
+variation = 0.02
+
+[[material]]
+id = 261
+name = "ceiling"
+description = ""
+color = "#f1ede4"
+roughness = 0.8
+emission = 0.0
+variation = 0.02
+
+[[material]]
+id = 262
+name = "house_wall"
+description = ""
+color = "#d8cbb6"
+roughness = 0.8
+emission = 0.0
+variation = 0.08
+
+[[material]]
+id = 263
+name = "wall_sage"
+description = ""
+color = "#b3bfa2"
+roughness = 0.8
+emission = 0.0
+variation = 0.03
+
+[[material]]
+id = 264
+name = "wall_butter"
+description = ""
+color = "#ecd9a8"
+roughness = 0.8
+emission = 0.0
+variation = 0.03
+
+[[material]]
+id = 265
+name = "wall_dusk"
+description = ""
+color = "#8fa3b8"
+roughness = 0.8
+emission = 0.0
+variation = 0.03
+
+[[material]]
+id = 266
+name = "wall_foam"
+description = ""
+color = "#cfe0db"
+roughness = 0.8
+emission = 0.0
+variation = 0.03
+
+[[material]]
+id = 267
+name = "wall_pine"
+description = ""
+color = "#5f7564"
+roughness = 0.8
+emission = 0.0
+variation = 0.03
+
+[[material]]
+id = 268
+name = "wall_cream"
+description = ""
+color = "#e9dcc3"
+roughness = 0.8
+emission = 0.0
+variation = 0.03
+
+[[material]]
+id = 269
+name = "tile_white"
+description = ""
+color = "#e8e6df"
+roughness = 0.25
+emission = 0.0
+variation = 0.03
+
+[[material]]
+id = 270
+name = "tile_teal"
+description = ""
+color = "#6fa3a0"
+roughness = 0.25
+emission = 0.0
+variation = 0.03
+
+[[material]]
+id = 271
+name = "grout"
+description = ""
+color = "#bdb8ac"
+roughness = 0.8
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 272
+name = "tile_terra"
+description = ""
+color = "#c98a63"
+roughness = 0.4
+emission = 0.0
+variation = 0.06
+
+[[material]]
+id = 273
+name = "tile_sand"
+description = ""
+color = "#ddb48a"
+roughness = 0.4
+emission = 0.0
+variation = 0.06
+
+[[material]]
+id = 274
+name = "walnut"
+description = ""
+color = "#6d4a30"
+roughness = 0.5
+emission = 0.0
+variation = 0.08
+
+[[material]]
+id = 275
+name = "walnut_dark"
+description = ""
+color = "#543722"
+roughness = 0.5
+emission = 0.0
+variation = 0.08
+
+[[material]]
+id = 276
+name = "pine"
+description = ""
+color = "#d9b27c"
+roughness = 0.6
+emission = 0.0
+variation = 0.08
+
+[[material]]
+id = 277
+name = "steel_soft"
+description = ""
+color = "#b9bec4"
+roughness = 0.3
+emission = 0.0
+metal = true
+variation = 0.2
+
+[[material]]
+id = 278
+name = "black_soft"
+description = ""
+color = "#25262b"
+roughness = 0.4
+emission = 0.0
+variation = 0.02
+
+[[material]]
+id = 279
+name = "sofa_rust"
+description = ""
+color = "#b5573a"
+roughness = 0.8
+emission = 0.0
+variation = 0.08
+
+[material.surface]
+texture = "cloth"
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 280
+name = "sofa_rust_light"
+description = ""
+color = "#c76a4b"
+roughness = 0.8
+emission = 0.0
+variation = 0.08
+
+[material.surface]
+texture = "cloth"
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 281
+name = "cloth_cream"
+description = ""
+color = "#eadfc8"
+roughness = 0.8
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "cloth"
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 282
+name = "cloth_mustard"
+description = ""
+color = "#d7a441"
+roughness = 0.8
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "cloth"
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 283
+name = "cloth_teal"
+description = ""
+color = "#3f7d84"
+roughness = 0.8
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "cloth"
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 284
+name = "cloth_navy"
+description = ""
+color = "#34466b"
+roughness = 0.8
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "cloth"
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 285
+name = "rug_red"
+description = ""
+color = "#9e4338"
+roughness = 0.8
+emission = 0.0
+variation = 0.1
+
+[material.surface]
+texture = "cloth"
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 286
+name = "rug_cream"
+description = ""
+color = "#e4d3b0"
+roughness = 0.8
+emission = 0.0
+variation = 0.1
+
+[material.surface]
+texture = "cloth"
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 287
+name = "rug_blue"
+description = ""
+color = "#3c5a78"
+roughness = 0.8
+emission = 0.0
+variation = 0.1
+
+[material.surface]
+texture = "cloth"
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 288
+name = "curtain"
+description = ""
+color = "#e8c98f"
+roughness = 0.8
+emission = 0.0
+variation = 0.05
+
+[material.surface]
+texture = "cloth"
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 289
+name = "sisal"
+description = ""
+color = "#cdb083"
+roughness = 0.8
+emission = 0.0
+variation = 0.2
+
+[material.surface]
+texture = "cloth"
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 290
+name = "plush"
+description = ""
+color = "#dcc9ac"
+roughness = 0.8
+emission = 0.0
+variation = 0.12
+
+[material.surface]
+texture = "cloth"
+relief = 1.0
+round = 0.0
+
+[[material]]
+id = 291
+name = "cardboard"
+description = ""
+color = "#b98d5b"
+roughness = 0.8
+emission = 0.0
+variation = 0.06
+
+[[material]]
+id = 292
+name = "cardboard_dark"
+description = ""
+color = "#96703f"
+roughness = 0.8
+emission = 0.0
+variation = 0.06
+
+[[material]]
+id = 293
+name = "tape"
+description = ""
+color = "#dcc58d"
+roughness = 0.4
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 294
+name = "houseplant"
+description = ""
+color = "#4f8a4a"
+roughness = 0.8
+emission = 0.0
+variation = 0.15
+
+[[material]]
+id = 295
+name = "houseplant_light"
+description = ""
+color = "#74ab58"
+roughness = 0.8
+emission = 0.0
+variation = 0.15
+
+[[material]]
+id = 296
+name = "terracotta"
+description = ""
+color = "#c06f49"
+roughness = 0.8
+emission = 0.0
+variation = 0.06
+
+[[material]]
+id = 297
+name = "paper"
+description = ""
+color = "#f3efe2"
+roughness = 0.8
+emission = 0.0
+variation = 0.02
+
+[[material]]
+id = 298
+name = "red_soft"
+description = ""
+color = "#c8433a"
+roughness = 0.8
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 299
+name = "bottle_green"
+description = ""
+color = "#3b6e4f"
+roughness = 0.3
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 300
+name = "blue_soft"
+description = ""
+color = "#4a78a8"
+roughness = 0.8
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 301
+name = "yellow_soft"
+description = ""
+color = "#e8bf4c"
+roughness = 0.8
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 302
+name = "violet_soft"
+description = ""
+color = "#7a5b91"
+roughness = 0.8
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 303
+name = "pink_soft"
+description = ""
+color = "#d98f95"
+roughness = 0.8
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 304
+name = "lamp_shade"
+description = ""
+color = "#ecd6a8"
+roughness = 0.8
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 305
+name = "lamp_glow"
+description = ""
+color = "#ffd89a"
+roughness = 0.8
+emission = 0.9
+variation = 0.2
+
+[[material]]
+id = 306
+name = "mouse_dark"
+description = ""
+color = "#17120f"
+roughness = 0.8
+emission = 0.0
+variation = 0.0
+
+[[material]]
+id = 307
+name = "screen_off"
+description = ""
+color = "#15181f"
+roughness = 0.15
+emission = 0.0
+variation = 0.0
+
+[[material]]
+id = 308
+name = "screen_on"
+description = ""
+color = "#7fb7e6"
+roughness = 0.8
+emission = 0.55
+variation = 0.1
+
+[[material]]
+id = 309
+name = "odd_glow"
+description = ""
+color = "#59f0c0"
+roughness = 0.8
+emission = 0.7
+variation = 0.2
+
+[[material]]
+id = 310
+name = "crate_metal"
+description = ""
+color = "#5a626c"
+roughness = 0.35
+emission = 0.0
+metal = true
+variation = 0.2
+
+[[material]]
+id = 311
+name = "crate_dark"
+description = ""
+color = "#3a4048"
+roughness = 0.4
+emission = 0.0
+metal = true
+variation = 0.2
+
+[[material]]
+id = 312
+name = "litter"
+description = ""
+color = "#c9c2b4"
+roughness = 0.8
+emission = 0.0
+variation = 0.3
+
+[[material]]
+id = 313
+name = "counter_top"
+description = ""
+color = "#4b4f55"
+roughness = 0.25
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 314
+name = "cabinet_blue"
+description = ""
+color = "#5b7f93"
+roughness = 0.5
+emission = 0.0
+variation = 0.03
+
+[[material]]
+id = 315
+name = "cabinet_line"
+description = ""
+color = "#46677a"
+roughness = 0.5
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 316
+name = "art_sky"
+description = ""
+color = "#87b7d6"
+roughness = 0.8
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 317
+name = "art_hill"
+description = ""
+color = "#7f9f5a"
+roughness = 0.8
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 318
+name = "art_sun"
+description = ""
+color = "#f2b84b"
+roughness = 0.8
+emission = 0.0
+variation = 0.2
+
+[[material]]
+id = 319
+name = "fence_wood"
+description = ""
+color = "#c9a77a"
+roughness = 0.8
+emission = 0.0
+variation = 0.1
+
+[[material]]
+id = 320
+name = "hedge"
+description = ""
+color = "#4d7a3f"
+roughness = 0.8
+emission = 0.0
+variation = 0.1
+
+[[material]]
+id = 321
+name = "path_stone"
+description = ""
+color = "#a9a397"
+roughness = 0.8
+emission = 0.0
+variation = 0.1
+
+[[material]]
+id = 322
+name = "road"
+description = ""
+color = "#4a4c52"
+roughness = 0.8
+emission = 0.0
+variation = 0.1
+
+[[material]]
+id = 323
+name = "kerb"
+description = ""
+color = "#b8b4aa"
+roughness = 0.8
+emission = 0.0
+variation = 0.1
+
+[[material]]
+id = 324
+name = "far_wall_a"
+description = ""
+color = "#c98d6e"
+roughness = 0.8
+emission = 0.0
+variation = 0.1
+
+[[material]]
+id = 325
+name = "far_wall_b"
+description = ""
+color = "#9fb0b8"
+roughness = 0.8
+emission = 0.0
+variation = 0.1
+
+[[material]]
+id = 326
+name = "far_roof"
+description = ""
+color = "#6b4438"
+roughness = 0.8
+emission = 0.0
+variation = 0.1
+
+[[material]]
+id = 327
+name = "far_window"
+description = ""
+color = "#dfe9ee"
+roughness = 0.8
+emission = 0.0
+variation = 0.1
+
+[[material]]
+id = 328
+name = "garden_tree_0"
+description = "a colour of the model garden_tree"
+color = "#2e3e18"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 329
+name = "garden_tree_1"
+description = "a colour of the model garden_tree"
+color = "#321e14"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 330
+name = "garden_tree_2"
+description = "a colour of the model garden_tree"
+color = "#344819"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 331
+name = "garden_tree_3"
+description = "a colour of the model garden_tree"
+color = "#3b2117"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 332
+name = "garden_tree_4"
+description = "a colour of the model garden_tree"
+color = "#3a521d"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 333
+name = "garden_tree_5"
+description = "a colour of the model garden_tree"
+color = "#44291a"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 334
+name = "garden_tree_6"
+description = "a colour of the model garden_tree"
+color = "#426020"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 335
+name = "garden_tree_7"
+description = "a colour of the model garden_tree"
+color = "#482d19"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 336
+name = "garden_tree_8"
+description = "a colour of the model garden_tree"
+color = "#4b6f25"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 337
+name = "garden_tree_9"
+description = "a colour of the model garden_tree"
+color = "#526e28"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 338
+name = "garden_tree_10"
+description = "a colour of the model garden_tree"
+color = "#517927"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 339
+name = "garden_tree_11"
+description = "a colour of the model garden_tree"
+color = "#563521"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 340
+name = "garden_tree_12"
+description = "a colour of the model garden_tree"
+color = "#56381f"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 341
+name = "garden_tree_13"
+description = "a colour of the model garden_tree"
+color = "#5b7a2d"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 342
+name = "garden_tree_14"
+description = "a colour of the model garden_tree"
+color = "#59852b"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 343
+name = "garden_tree_15"
+description = "a colour of the model garden_tree"
+color = "#5e3a21"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 344
+name = "garden_tree_16"
+description = "a colour of the model garden_tree"
+color = "#628e2f"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 345
+name = "garden_tree_17"
+description = "a colour of the model garden_tree"
+color = "#638431"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 346
+name = "garden_tree_18"
+description = "a colour of the model garden_tree"
+color = "#669631"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 347
+name = "garden_tree_19"
+description = "a colour of the model garden_tree"
+color = "#6d9035"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 348
+name = "garden_tree_20"
+description = "a colour of the model garden_tree"
+color = "#75a738"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 349
+name = "garden_tree_21"
+description = "a colour of the model garden_tree"
+color = "#719a38"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 350
+name = "garden_tree_22"
+description = "a colour of the model garden_tree"
+color = "#72a137"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 351
+name = "garden_tree_23"
+description = "a colour of the model garden_tree"
+color = "#80b13e"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 352
+name = "garden_tree_24"
+description = "a colour of the model garden_tree"
+color = "#7ca43b"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 353
+name = "garden_tree_25"
+description = "a colour of the model garden_tree"
+color = "#87b941"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 354
+name = "garden_tree_26"
+description = "a colour of the model garden_tree"
+color = "#7fac3e"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 355
+name = "garden_tree_27"
+description = "a colour of the model garden_tree"
+color = "#8dc644"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 356
+name = "garden_tree_28"
+description = "a colour of the model garden_tree"
+color = "#8fc245"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 357
+name = "garden_tree_29"
+description = "a colour of the model garden_tree"
+color = "#a3da4f"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 358
+name = "garden_tree_30"
+description = "a colour of the model garden_tree"
+color = "#9acd4a"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 359
+name = "garden_tree_31"
+description = "a colour of the model garden_tree"
+color = "#b0ec55"
+roughness = 0.75
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 360
+name = "him_0"
+description = "a colour of the model him"
+color = "#17a28c"
+roughness = 0.80501026
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 361
+name = "him_1"
+description = "a colour of the model him"
+color = "#414b64"
+roughness = 0.80501026
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 362
+name = "him_2"
+description = "a colour of the model him"
+color = "#532f1b"
+roughness = 0.80501026
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 363
+name = "him_3"
+description = "a colour of the model him"
+color = "#617954"
+roughness = 0.80470484
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 364
+name = "him_4"
+description = "a colour of the model him"
+color = "#e1d3c3"
+roughness = 0.80470484
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 365
+name = "him_5"
+description = "a colour of the model him"
+color = "#a8432d"
+roughness = 0.80501026
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 366
+name = "him_6"
+description = "a colour of the model him"
+color = "#cebb8b"
+roughness = 0.80501026
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 367
+name = "him_7"
+description = "a colour of the model him"
+color = "#fdf5de"
+roughness = 0.80470484
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 368
+name = "him_8"
+description = "a colour of the model him"
+color = "#6e8796"
+roughness = 0.81098086
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 369
+name = "him_9"
+description = "a colour of the model him"
+color = "#9d694b"
+roughness = 0.5650502
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "skin"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 370
+name = "him_10"
+description = "a colour of the model him"
+color = "#ac7754"
+roughness = 0.5650502
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "skin"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 371
+name = "him_11"
+description = "a colour of the model him"
+color = "#b57656"
+roughness = 0.5650502
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "skin"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 373
+name = "him_13"
+description = "a colour of the model him"
+color = "#c88360"
+roughness = 0.5650502
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "skin"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 375
+name = "him_15"
+description = "a colour of the model him"
+color = "#cf9468"
+roughness = 0.5650502
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "skin"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 377
+name = "him_17"
+description = "a colour of the model him"
+color = "#d38f67"
+roughness = 0.5650502
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "skin"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 378
+name = "him_18"
+description = "a colour of the model him"
+color = "#dd9068"
+roughness = 0.5650502
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "skin"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 380
+name = "him_20"
+description = "a colour of the model him"
+color = "#e29a6d"
+roughness = 0.5650502
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "skin"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 383
+name = "him_23"
+description = "a colour of the model him"
+color = "#efa876"
+roughness = 0.5650502
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "skin"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 385
+name = "mouse_0"
+description = "a colour of the model mouse"
+color = "#060106"
+roughness = 0.8856964
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 386
+name = "mouse_1"
+description = "a colour of the model mouse"
+color = "#1d1a1c"
+roughness = 0.8856964
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 387
+name = "mouse_2"
+description = "a colour of the model mouse"
+color = "#272324"
+roughness = 0.884997
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 388
+name = "mouse_3"
+description = "a colour of the model mouse"
+color = "#302d2d"
+roughness = 0.884997
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 389
+name = "mouse_4"
+description = "a colour of the model mouse"
+color = "#686160"
+roughness = 0.884056
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 390
+name = "mouse_5"
+description = "a colour of the model mouse"
+color = "#b6aca2"
+roughness = 0.884056
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 391
+name = "mouse_6"
+description = "a colour of the model mouse"
+color = "#726b69"
+roughness = 0.8856964
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 392
+name = "mouse_7"
+description = "a colour of the model mouse"
+color = "#c1b6ac"
+roughness = 0.884056
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 393
+name = "mouse_8"
+description = "a colour of the model mouse"
+color = "#7d7772"
+roughness = 0.8856964
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 394
+name = "mouse_9"
+description = "a colour of the model mouse"
+color = "#413c3c"
+roughness = 0.884997
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 395
+name = "mouse_10"
+description = "a colour of the model mouse"
+color = "#877f7a"
+roughness = 0.8856964
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 396
+name = "mouse_11"
+description = "a colour of the model mouse"
+color = "#928a85"
+roughness = 0.8856964
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 397
+name = "mouse_12"
+description = "a colour of the model mouse"
+color = "#9d938e"
+roughness = 0.8856964
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 398
+name = "mouse_13"
+description = "a colour of the model mouse"
+color = "#a29a90"
+roughness = 0.8856964
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 399
+name = "mouse_14"
+description = "a colour of the model mouse"
+color = "#a99f9a"
+roughness = 0.8856964
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 400
+name = "mouse_15"
+description = "a colour of the model mouse"
+color = "#4f4a48"
+roughness = 0.884997
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 401
+name = "mouse_16"
+description = "a colour of the model mouse"
+color = "#afa59c"
+roughness = 0.8856964
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 402
+name = "mouse_17"
+description = "a colour of the model mouse"
+color = "#726d68"
+roughness = 0.884997
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 403
+name = "mouse_18"
+description = "a colour of the model mouse"
+color = "#c87f7b"
+roughness = 0.8856964
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 404
+name = "mouse_19"
+description = "a colour of the model mouse"
+color = "#807676"
+roughness = 0.884997
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 405
+name = "mouse_20"
+description = "a colour of the model mouse"
+color = "#d7cbbf"
+roughness = 0.884056
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 406
+name = "mouse_21"
+description = "a colour of the model mouse"
+color = "#db8c87"
+roughness = 0.8856964
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 407
+name = "mouse_22"
+description = "a colour of the model mouse"
+color = "#e5d8cb"
+roughness = 0.8856964
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 408
+name = "mouse_23"
+description = "a colour of the model mouse"
+color = "#8b8181"
+roughness = 0.884997
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 409
+name = "mouse_24"
+description = "a colour of the model mouse"
+color = "#989389"
+roughness = 0.884997
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 410
+name = "mouse_25"
+description = "a colour of the model mouse"
+color = "#b08e89"
+roughness = 0.884997
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 411
+name = "mouse_26"
+description = "a colour of the model mouse"
+color = "#b3a7a2"
+roughness = 0.884997
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 412
+name = "mouse_27"
+description = "a colour of the model mouse"
+color = "#c3928b"
+roughness = 0.884997
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 413
+name = "fly_0"
+description = "a colour of the model fly"
+color = "#0f0f14"
+roughness = 0.28074512
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 414
+name = "fly_1"
+description = "a colour of the model fly"
+color = "#1e2332"
+roughness = 0.28074512
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 415
+name = "fly_2"
+description = "a colour of the model fly"
+color = "#23283c"
+roughness = 0.28074512
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 416
+name = "fly_3"
+description = "a colour of the model fly"
+color = "#1e2832"
+roughness = 0.28074512
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 417
+name = "fly_4"
+description = "a colour of the model fly"
+color = "#1e2837"
+roughness = 0.28074512
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 418
+name = "fly_5"
+description = "a colour of the model fly"
+color = "#232837"
+roughness = 0.28074512
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 419
+name = "fly_6"
+description = "a colour of the model fly"
+color = "#232d3c"
+roughness = 0.28074512
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 420
+name = "fly_7"
+description = "a colour of the model fly"
+color = "#272d41"
+roughness = 0.28074512
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 421
+name = "fly_8"
+description = "a colour of the model fly"
+color = "#283241"
+roughness = 0.28074512
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 422
+name = "fly_9"
+description = "a colour of the model fly"
+color = "#283246"
+roughness = 0.28074512
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 423
+name = "fly_10"
+description = "a colour of the model fly"
+color = "#2a6b61"
+roughness = 0.28074512
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 424
+name = "fly_11"
+description = "a colour of the model fly"
+color = "#2a6b66"
+roughness = 0.28074512
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 425
+name = "fly_12"
+description = "a colour of the model fly"
+color = "#2b7167"
+roughness = 0.28074512
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 426
+name = "fly_13"
+description = "a colour of the model fly"
+color = "#2e746f"
+roughness = 0.28074512
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 427
+name = "fly_14"
+description = "a colour of the model fly"
+color = "#2d786e"
+roughness = 0.28074512
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 428
+name = "fly_15"
+description = "a colour of the model fly"
+color = "#307b76"
+roughness = 0.28074512
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 429
+name = "fly_16"
+description = "a colour of the model fly"
+color = "#327d73"
+roughness = 0.28074512
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 430
+name = "fly_17"
+description = "a colour of the model fly"
+color = "#32847a"
+roughness = 0.28074512
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 431
+name = "fly_18"
+description = "a colour of the model fly"
+color = "#368c7d"
+roughness = 0.28074512
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 432
+name = "fly_19"
+description = "a colour of the model fly"
+color = "#378d83"
+roughness = 0.28074512
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 433
+name = "fly_20"
+description = "a colour of the model fly"
+color = "#ba2319"
+roughness = 0.28074512
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 434
+name = "fly_21"
+description = "a colour of the model fly"
+color = "#c62819"
+roughness = 0.28074512
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 435
+name = "fly_22"
+description = "a colour of the model fly"
+color = "#c5d9e3"
+roughness = 0.28074512
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 436
+name = "fly_23"
+description = "a colour of the model fly"
+color = "#c6dae9"
+roughness = 0.28074512
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 437
+name = "fly_24"
+description = "a colour of the model fly"
+color = "#c7e0ea"
+roughness = 0.28074512
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 438
+name = "fly_25"
+description = "a colour of the model fly"
+color = "#d02819"
+roughness = 0.28074512
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 439
+name = "fly_26"
+description = "a colour of the model fly"
+color = "#d7f0fb"
+roughness = 0.28074512
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 440
+name = "fly_27"
+description = "a colour of the model fly"
+color = "#db2c1d"
+roughness = 0.28074512
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 441
+name = "fly_28"
+description = "a colour of the model fly"
+color = "#dffaff"
+roughness = 0.28074512
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 442
+name = "fly_29"
+description = "a colour of the model fly"
+color = "#e92d1e"
+roughness = 0.28074512
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 443
+name = "fly_30"
+description = "a colour of the model fly"
+color = "#eeffff"
+roughness = 0.28074512
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 444
+name = "fly_31"
+description = "a colour of the model fly"
+color = "#f5ffff"
+roughness = 0.28074512
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 445
+name = "prop_mug_0"
+description = "a colour of the model prop_mug"
+color = "#19314e"
+roughness = 0.24892923
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 446
+name = "prop_mug_1"
+description = "a colour of the model prop_mug"
+color = "#1b3457"
+roughness = 0.24892923
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 447
+name = "prop_mug_2"
+description = "a colour of the model prop_mug"
+color = "#1d365e"
+roughness = 0.24892923
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 448
+name = "prop_mug_3"
+description = "a colour of the model prop_mug"
+color = "#1e3e60"
+roughness = 0.24892923
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 449
+name = "prop_mug_4"
+description = "a colour of the model prop_mug"
+color = "#203e66"
+roughness = 0.24892923
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 450
+name = "prop_mug_5"
+description = "a colour of the model prop_mug"
+color = "#213e6b"
+roughness = 0.24892923
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 451
+name = "prop_mug_6"
+description = "a colour of the model prop_mug"
+color = "#244a72"
+roughness = 0.24892923
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 452
+name = "prop_mug_7"
+description = "a colour of the model prop_mug"
+color = "#254876"
+roughness = 0.24892923
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 453
+name = "prop_mug_8"
+description = "a colour of the model prop_mug"
+color = "#28567d"
+roughness = 0.24892923
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 454
+name = "prop_mug_9"
+description = "a colour of the model prop_mug"
+color = "#294e85"
+roughness = 0.24892923
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 455
+name = "prop_mug_10"
+description = "a colour of the model prop_mug"
+color = "#295481"
+roughness = 0.24892923
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 456
+name = "prop_mug_11"
+description = "a colour of the model prop_mug"
+color = "#2b5486"
+roughness = 0.24892923
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 457
+name = "prop_mug_12"
+description = "a colour of the model prop_mug"
+color = "#2e5f90"
+roughness = 0.24892923
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 458
+name = "prop_mug_13"
+description = "a colour of the model prop_mug"
+color = "#326999"
+roughness = 0.24892923
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 459
+name = "prop_mug_14"
+description = "a colour of the model prop_mug"
+color = "#361a0a"
+roughness = 0.24892923
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 460
+name = "prop_mug_15"
+description = "a colour of the model prop_mug"
+color = "#3671a8"
+roughness = 0.24892923
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 461
+name = "prop_mug_16"
+description = "a colour of the model prop_mug"
+color = "#3e1e0f"
+roughness = 0.24892923
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 462
+name = "prop_mug_17"
+description = "a colour of the model prop_mug"
+color = "#3e80be"
+roughness = 0.24892923
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 463
+name = "prop_mug_18"
+description = "a colour of the model prop_mug"
+color = "#3e83bb"
+roughness = 0.24892923
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 464
+name = "prop_mug_19"
+description = "a colour of the model prop_mug"
+color = "#47230f"
+roughness = 0.24892923
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 465
+name = "prop_mug_20"
+description = "a colour of the model prop_mug"
+color = "#4592d5"
+roughness = 0.24892923
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 466
+name = "prop_mug_21"
+description = "a colour of the model prop_mug"
+color = "#4b280f"
+roughness = 0.24892923
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 467
+name = "prop_mug_22"
+description = "a colour of the model prop_mug"
+color = "#6f6065"
+roughness = 0.24892923
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 468
+name = "prop_mug_23"
+description = "a colour of the model prop_mug"
+color = "#89757e"
+roughness = 0.24892923
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 469
+name = "prop_mug_24"
+description = "a colour of the model prop_mug"
+color = "#a89c97"
+roughness = 0.24892923
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 470
+name = "prop_mug_25"
+description = "a colour of the model prop_mug"
+color = "#b8a8a5"
+roughness = 0.24892923
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 471
+name = "prop_mug_26"
+description = "a colour of the model prop_mug"
+color = "#c5baaf"
+roughness = 0.24892923
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 472
+name = "prop_mug_27"
+description = "a colour of the model prop_mug"
+color = "#d7cebe"
+roughness = 0.24892923
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 473
+name = "prop_mug_28"
+description = "a colour of the model prop_mug"
+color = "#e5dcca"
+roughness = 0.24892923
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 474
+name = "prop_mug_29"
+description = "a colour of the model prop_mug"
+color = "#faefdd"
+roughness = 0.24892923
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 475
+name = "prop_mug_30"
+description = "a colour of the model prop_mug"
+color = "#f8e7de"
+roughness = 0.24892923
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 476
+name = "prop_mug_31"
+description = "a colour of the model prop_mug"
+color = "#fffeeb"
+roughness = 0.24892923
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 477
+name = "prop_vase_0"
+description = "a colour of the model prop_vase"
+color = "#2b3e1c"
+roughness = 0.2725885
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 478
+name = "prop_vase_1"
+description = "a colour of the model prop_vase"
+color = "#304b1f"
+roughness = 0.2725885
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 479
+name = "prop_vase_2"
+description = "a colour of the model prop_vase"
+color = "#375723"
+roughness = 0.2725885
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 480
+name = "prop_vase_3"
+description = "a colour of the model prop_vase"
+color = "#3e6527"
+roughness = 0.2725885
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 481
+name = "prop_vase_4"
+description = "a colour of the model prop_vase"
+color = "#45732b"
+roughness = 0.2725885
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 482
+name = "prop_vase_5"
+description = "a colour of the model prop_vase"
+color = "#4d812f"
+roughness = 0.2725885
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 483
+name = "prop_vase_6"
+description = "a colour of the model prop_vase"
+color = "#538e33"
+roughness = 0.2725885
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 484
+name = "prop_vase_7"
+description = "a colour of the model prop_vase"
+color = "#5c9f38"
+roughness = 0.2725885
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 485
+name = "prop_vase_8"
+description = "a colour of the model prop_vase"
+color = "#6c615d"
+roughness = 0.2725885
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 486
+name = "prop_vase_9"
+description = "a colour of the model prop_vase"
+color = "#8b271a"
+roughness = 0.2725885
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 487
+name = "prop_vase_10"
+description = "a colour of the model prop_vase"
+color = "#7d706b"
+roughness = 0.2725885
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 488
+name = "prop_vase_11"
+description = "a colour of the model prop_vase"
+color = "#887e73"
+roughness = 0.2725885
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 489
+name = "prop_vase_12"
+description = "a colour of the model prop_vase"
+color = "#887a75"
+roughness = 0.2725885
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 490
+name = "prop_vase_13"
+description = "a colour of the model prop_vase"
+color = "#917b7f"
+roughness = 0.2725885
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 491
+name = "prop_vase_14"
+description = "a colour of the model prop_vase"
+color = "#968d80"
+roughness = 0.2725885
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 492
+name = "prop_vase_15"
+description = "a colour of the model prop_vase"
+color = "#978780"
+roughness = 0.2725885
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 493
+name = "prop_vase_16"
+description = "a colour of the model prop_vase"
+color = "#a02e1e"
+roughness = 0.2725885
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 494
+name = "prop_vase_17"
+description = "a colour of the model prop_vase"
+color = "#a4938c"
+roughness = 0.2725885
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 495
+name = "prop_vase_18"
+description = "a colour of the model prop_vase"
+color = "#aea292"
+roughness = 0.2725885
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 496
+name = "prop_vase_19"
+description = "a colour of the model prop_vase"
+color = "#b33422"
+roughness = 0.2725885
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 497
+name = "prop_vase_20"
+description = "a colour of the model prop_vase"
+color = "#af9e95"
+roughness = 0.2725885
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 498
+name = "prop_vase_21"
+description = "a colour of the model prop_vase"
+color = "#bcada0"
+roughness = 0.2725885
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 499
+name = "prop_vase_22"
+description = "a colour of the model prop_vase"
+color = "#c9bca8"
+roughness = 0.2725885
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 500
+name = "prop_vase_23"
+description = "a colour of the model prop_vase"
+color = "#c93b25"
+roughness = 0.2725885
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 501
+name = "prop_vase_24"
+description = "a colour of the model prop_vase"
+color = "#daccb6"
+roughness = 0.2725885
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 502
+name = "prop_vase_25"
+description = "a colour of the model prop_vase"
+color = "#e04329"
+roughness = 0.2725885
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 503
+name = "prop_vase_26"
+description = "a colour of the model prop_vase"
+color = "#eadcc3"
+roughness = 0.2725885
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 504
+name = "prop_vase_27"
+description = "a colour of the model prop_vase"
+color = "#fa4e2f"
+roughness = 0.2725885
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 505
+name = "prop_vase_28"
+description = "a colour of the model prop_vase"
+color = "#ff5b36"
+roughness = 0.2725885
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 506
+name = "prop_glass_0"
+description = "a colour of the model prop_glass"
+color = "#698ca5"
+roughness = 0.05
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 507
+name = "prop_glass_1"
+description = "a colour of the model prop_glass"
+color = "#6a91a5"
+roughness = 0.05
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 508
+name = "prop_glass_2"
+description = "a colour of the model prop_glass"
+color = "#6e91aa"
+roughness = 0.05
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 509
+name = "prop_glass_3"
+description = "a colour of the model prop_glass"
+color = "#6f97ab"
+roughness = 0.05
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 510
+name = "prop_glass_4"
+description = "a colour of the model prop_glass"
+color = "#7196af"
+roughness = 0.05
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 511
+name = "prop_glass_5"
+description = "a colour of the model prop_glass"
+color = "#739bb4"
+roughness = 0.05
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 512
+name = "prop_glass_6"
+description = "a colour of the model prop_glass"
+color = "#759bb9"
+roughness = 0.05
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 513
+name = "prop_glass_7"
+description = "a colour of the model prop_glass"
+color = "#78a0b9"
+roughness = 0.05
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 514
+name = "prop_glass_8"
+description = "a colour of the model prop_glass"
+color = "#7aa2c0"
+roughness = 0.05
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 515
+name = "prop_glass_9"
+description = "a colour of the model prop_glass"
+color = "#7ba6bf"
+roughness = 0.05
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 516
+name = "prop_glass_10"
+description = "a colour of the model prop_glass"
+color = "#82adcb"
+roughness = 0.05
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 517
+name = "prop_glass_11"
+description = "a colour of the model prop_glass"
+color = "#83b1ca"
+roughness = 0.05
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 518
+name = "prop_glass_12"
+description = "a colour of the model prop_glass"
+color = "#a5b4be"
+roughness = 0.05
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 519
+name = "prop_glass_13"
+description = "a colour of the model prop_glass"
+color = "#a3afbe"
+roughness = 0.05
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 520
+name = "prop_glass_14"
+description = "a colour of the model prop_glass"
+color = "#a6b4c3"
+roughness = 0.05
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 521
+name = "prop_glass_15"
+description = "a colour of the model prop_glass"
+color = "#aab9c3"
+roughness = 0.05
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 522
+name = "prop_glass_16"
+description = "a colour of the model prop_glass"
+color = "#abb9c8"
+roughness = 0.05
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 523
+name = "prop_glass_17"
+description = "a colour of the model prop_glass"
+color = "#b0c0ca"
+roughness = 0.05
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 524
+name = "prop_glass_18"
+description = "a colour of the model prop_glass"
+color = "#afbecd"
+roughness = 0.05
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 525
+name = "prop_glass_19"
+description = "a colour of the model prop_glass"
+color = "#b4c7d1"
+roughness = 0.05
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 526
+name = "prop_glass_20"
+description = "a colour of the model prop_glass"
+color = "#b4c3d2"
+roughness = 0.05
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 527
+name = "prop_glass_21"
+description = "a colour of the model prop_glass"
+color = "#bbcad9"
+roughness = 0.05
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 528
+name = "prop_glass_22"
+description = "a colour of the model prop_glass"
+color = "#bacdd7"
+roughness = 0.05
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 529
+name = "prop_glass_23"
+description = "a colour of the model prop_glass"
+color = "#c2d6db"
+roughness = 0.05
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 530
+name = "prop_glass_24"
+description = "a colour of the model prop_glass"
+color = "#bed2dc"
+roughness = 0.05
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 531
+name = "prop_glass_25"
+description = "a colour of the model prop_glass"
+color = "#c3d4e3"
+roughness = 0.05
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 532
+name = "prop_glass_26"
+description = "a colour of the model prop_glass"
+color = "#c3dbe0"
+roughness = 0.05
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 533
+name = "prop_glass_27"
+description = "a colour of the model prop_glass"
+color = "#c3d7e1"
+roughness = 0.05
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 534
+name = "prop_glass_28"
+description = "a colour of the model prop_glass"
+color = "#cbe0ea"
+roughness = 0.05
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 535
+name = "prop_glass_29"
+description = "a colour of the model prop_glass"
+color = "#cde6eb"
+roughness = 0.05
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 536
+name = "prop_glass_30"
+description = "a colour of the model prop_glass"
+color = "#d7ebfa"
+roughness = 0.05
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 537
+name = "prop_glass_31"
+description = "a colour of the model prop_glass"
+color = "#d6eef7"
+roughness = 0.05
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 538
+name = "prop_pot_0"
+description = "a colour of the model prop_pot"
+color = "#263f20"
+roughness = 0.7833413
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 539
+name = "prop_pot_1"
+description = "a colour of the model prop_pot"
+color = "#2c4a25"
+roughness = 0.7833413
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 540
+name = "prop_pot_2"
+description = "a colour of the model prop_pot"
+color = "#32562a"
+roughness = 0.7833413
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 541
+name = "prop_pot_3"
+description = "a colour of the model prop_pot"
+color = "#37602e"
+roughness = 0.7833413
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 542
+name = "prop_pot_4"
+description = "a colour of the model prop_pot"
+color = "#3b6831"
+roughness = 0.7833413
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 543
+name = "prop_pot_5"
+description = "a colour of the model prop_pot"
+color = "#3e7034"
+roughness = 0.7833413
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 544
+name = "prop_pot_6"
+description = "a colour of the model prop_pot"
+color = "#437a37"
+roughness = 0.7833413
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 545
+name = "prop_pot_7"
+description = "a colour of the model prop_pot"
+color = "#49853c"
+roughness = 0.7833413
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 546
+name = "prop_pot_8"
+description = "a colour of the model prop_pot"
+color = "#539a43"
+roughness = 0.7833413
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 547
+name = "prop_pot_9"
+description = "a colour of the model prop_pot"
+color = "#572819"
+roughness = 0.7833413
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 548
+name = "prop_pot_10"
+description = "a colour of the model prop_pot"
+color = "#542319"
+roughness = 0.7833413
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 549
+name = "prop_pot_11"
+description = "a colour of the model prop_pot"
+color = "#5cac49"
+roughness = 0.7833413
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 550
+name = "prop_pot_12"
+description = "a colour of the model prop_pot"
+color = "#5a2d19"
+roughness = 0.7833413
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 551
+name = "prop_pot_13"
+description = "a colour of the model prop_pot"
+color = "#652c1d"
+roughness = 0.7833413
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 552
+name = "prop_pot_14"
+description = "a colour of the model prop_pot"
+color = "#66301c"
+roughness = 0.7833413
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 553
+name = "prop_pot_15"
+description = "a colour of the model prop_pot"
+color = "#6e321e"
+roughness = 0.7833413
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 554
+name = "prop_pot_16"
+description = "a colour of the model prop_pot"
+color = "#74371e"
+roughness = 0.7833413
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 555
+name = "prop_pot_17"
+description = "a colour of the model prop_pot"
+color = "#7a3623"
+roughness = 0.7833413
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 556
+name = "prop_pot_18"
+description = "a colour of the model prop_pot"
+color = "#7f3b23"
+roughness = 0.7833413
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 557
+name = "prop_pot_19"
+description = "a colour of the model prop_pot"
+color = "#853f59"
+roughness = 0.7833413
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 558
+name = "prop_pot_20"
+description = "a colour of the model prop_pot"
+color = "#874224"
+roughness = 0.7833413
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 559
+name = "prop_pot_21"
+description = "a colour of the model prop_pot"
+color = "#8d4126"
+roughness = 0.7833413
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 560
+name = "prop_pot_22"
+description = "a colour of the model prop_pot"
+color = "#9a4b29"
+roughness = 0.7833413
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 561
+name = "prop_pot_23"
+description = "a colour of the model prop_pot"
+color = "#a6516f"
+roughness = 0.7833413
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 562
+name = "prop_pot_24"
+description = "a colour of the model prop_pot"
+color = "#a04a2c"
+roughness = 0.7833413
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 563
+name = "prop_pot_25"
+description = "a colour of the model prop_pot"
+color = "#a05028"
+roughness = 0.7833413
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 564
+name = "prop_pot_26"
+description = "a colour of the model prop_pot"
+color = "#aa532e"
+roughness = 0.7833413
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 565
+name = "prop_pot_27"
+description = "a colour of the model prop_pot"
+color = "#bc5c32"
+roughness = 0.7833413
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 566
+name = "prop_pot_28"
+description = "a colour of the model prop_pot"
+color = "#c05c7f"
+roughness = 0.7833413
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 567
+name = "prop_pot_29"
+description = "a colour of the model prop_pot"
+color = "#da6d90"
+roughness = 0.7833413
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 568
+name = "prop_pot_30"
+description = "a colour of the model prop_pot"
+color = "#fd83a5"
+roughness = 0.7833413
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 569
+name = "prop_pot_31"
+description = "a colour of the model prop_pot"
+color = "#ff8fb2"
+roughness = 0.7833413
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 570
+name = "prop_book_0"
+description = "a colour of the model prop_book"
+color = "#381428"
+roughness = 0.6933697
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 571
+name = "prop_book_1"
+description = "a colour of the model prop_book"
+color = "#3f1730"
+roughness = 0.6933697
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 572
+name = "prop_book_2"
+description = "a colour of the model prop_book"
+color = "#3c1928"
+roughness = 0.6933697
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 573
+name = "prop_book_3"
+description = "a colour of the model prop_book"
+color = "#461932"
+roughness = 0.6933697
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 574
+name = "prop_book_4"
+description = "a colour of the model prop_book"
+color = "#461937"
+roughness = 0.6933697
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 575
+name = "prop_book_5"
+description = "a colour of the model prop_book"
+color = "#501e3c"
+roughness = 0.6933697
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 576
+name = "prop_book_6"
+description = "a colour of the model prop_book"
+color = "#53213a"
+roughness = 0.6933697
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 577
+name = "prop_book_7"
+description = "a colour of the model prop_book"
+color = "#592240"
+roughness = 0.6933697
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 578
+name = "prop_book_8"
+description = "a colour of the model prop_book"
+color = "#5a5050"
+roughness = 0.6933697
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 579
+name = "prop_book_9"
+description = "a colour of the model prop_book"
+color = "#5b4d52"
+roughness = 0.6933697
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 580
+name = "prop_book_10"
+description = "a colour of the model prop_book"
+color = "#66274a"
+roughness = 0.6933697
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 581
+name = "prop_book_11"
+description = "a colour of the model prop_book"
+color = "#6e2850"
+roughness = 0.6933697
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 582
+name = "prop_book_12"
+description = "a colour of the model prop_book"
+color = "#712c4f"
+roughness = 0.6933697
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 583
+name = "prop_book_13"
+description = "a colour of the model prop_book"
+color = "#726267"
+roughness = 0.6933697
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 584
+name = "prop_book_14"
+description = "a colour of the model prop_book"
+color = "#78646c"
+roughness = 0.6933697
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 585
+name = "prop_book_15"
+description = "a colour of the model prop_book"
+color = "#806d73"
+roughness = 0.6933697
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 586
+name = "prop_book_16"
+description = "a colour of the model prop_book"
+color = "#897a7a"
+roughness = 0.6933697
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 587
+name = "prop_book_17"
+description = "a colour of the model prop_book"
+color = "#8f7a81"
+roughness = 0.6933697
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 588
+name = "prop_book_18"
+description = "a colour of the model prop_book"
+color = "#968782"
+roughness = 0.6933697
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 589
+name = "prop_book_19"
+description = "a colour of the model prop_book"
+color = "#948585"
+roughness = 0.6933697
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 590
+name = "prop_book_20"
+description = "a colour of the model prop_book"
+color = "#9a858a"
+roughness = 0.6933697
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 591
+name = "prop_book_21"
+description = "a colour of the model prop_book"
+color = "#a08791"
+roughness = 0.6933697
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 592
+name = "prop_book_22"
+description = "a colour of the model prop_book"
+color = "#9e8a8a"
+roughness = 0.6933697
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 593
+name = "prop_book_23"
+description = "a colour of the model prop_book"
+color = "#9e8f8a"
+roughness = 0.6933697
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 594
+name = "prop_book_24"
+description = "a colour of the model prop_book"
+color = "#a38a90"
+roughness = 0.6933697
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 595
+name = "prop_book_25"
+description = "a colour of the model prop_book"
+color = "#a79393"
+roughness = 0.6933697
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 596
+name = "prop_book_26"
+description = "a colour of the model prop_book"
+color = "#a79792"
+roughness = 0.6933697
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 597
+name = "prop_book_27"
+description = "a colour of the model prop_book"
+color = "#f0bd46"
+roughness = 0.6933697
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 598
+name = "prop_book_28"
+description = "a colour of the model prop_book"
+color = "#fece4b"
+roughness = 0.6933697
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 599
+name = "prop_book_29"
+description = "a colour of the model prop_book"
+color = "#ffdb4f"
+roughness = 0.6933697
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 600
+name = "prop_book_30"
+description = "a colour of the model prop_book"
+color = "#ffe551"
+roughness = 0.6933697
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 601
+name = "prop_book_31"
+description = "a colour of the model prop_book"
+color = "#fff055"
+roughness = 0.6933697
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 602
+name = "prop_remote_0"
+description = "a colour of the model prop_remote"
+color = "#0a0a0f"
+roughness = 0.40049437
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 603
+name = "prop_remote_1"
+description = "a colour of the model prop_remote"
+color = "#0a0a14"
+roughness = 0.40049437
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 604
+name = "prop_remote_2"
+description = "a colour of the model prop_remote"
+color = "#0a0f0f"
+roughness = 0.40049437
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 605
+name = "prop_remote_3"
+description = "a colour of the model prop_remote"
+color = "#0a0f14"
+roughness = 0.40049437
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 606
+name = "prop_remote_4"
+description = "a colour of the model prop_remote"
+color = "#0f0f14"
+roughness = 0.40049437
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 607
+name = "prop_remote_5"
+description = "a colour of the model prop_remote"
+color = "#0f0f19"
+roughness = 0.40049437
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 608
+name = "prop_remote_6"
+description = "a colour of the model prop_remote"
+color = "#0f1419"
+roughness = 0.40049437
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 609
+name = "prop_remote_7"
+description = "a colour of the model prop_remote"
+color = "#140f19"
+roughness = 0.40049437
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 610
+name = "prop_remote_8"
+description = "a colour of the model prop_remote"
+color = "#141419"
+roughness = 0.40049437
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 611
+name = "prop_remote_9"
+description = "a colour of the model prop_remote"
+color = "#14141e"
+roughness = 0.40049437
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 612
+name = "prop_remote_10"
+description = "a colour of the model prop_remote"
+color = "#14191e"
+roughness = 0.40049437
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 613
+name = "prop_remote_11"
+description = "a colour of the model prop_remote"
+color = "#19191e"
+roughness = 0.40049437
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 614
+name = "prop_remote_12"
+description = "a colour of the model prop_remote"
+color = "#191923"
+roughness = 0.40049437
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 615
+name = "prop_remote_13"
+description = "a colour of the model prop_remote"
+color = "#191e23"
+roughness = 0.40049437
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 616
+name = "prop_remote_14"
+description = "a colour of the model prop_remote"
+color = "#191e28"
+roughness = 0.40049437
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 617
+name = "prop_remote_15"
+description = "a colour of the model prop_remote"
+color = "#1e1e28"
+roughness = 0.40049437
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 618
+name = "prop_remote_16"
+description = "a colour of the model prop_remote"
+color = "#1e232d"
+roughness = 0.40049437
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 619
+name = "prop_remote_17"
+description = "a colour of the model prop_remote"
+color = "#23232d"
+roughness = 0.40049437
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 620
+name = "prop_remote_18"
+description = "a colour of the model prop_remote"
+color = "#ff3c28"
+roughness = 0.40049437
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 621
+name = "prop_yarn_0"
+description = "a colour of the model prop_yarn"
+color = "#5c182c"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 622
+name = "prop_yarn_1"
+description = "a colour of the model prop_yarn"
+color = "#591928"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 623
+name = "prop_yarn_2"
+description = "a colour of the model prop_yarn"
+color = "#681d31"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 624
+name = "prop_yarn_3"
+description = "a colour of the model prop_yarn"
+color = "#641b32"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 625
+name = "prop_yarn_4"
+description = "a colour of the model prop_yarn"
+color = "#6e1e32"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 626
+name = "prop_yarn_5"
+description = "a colour of the model prop_yarn"
+color = "#731f38"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 627
+name = "prop_yarn_6"
+description = "a colour of the model prop_yarn"
+color = "#7e223b"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 628
+name = "prop_yarn_7"
+description = "a colour of the model prop_yarn"
+color = "#782337"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 629
+name = "prop_yarn_8"
+description = "a colour of the model prop_yarn"
+color = "#87364b"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 630
+name = "prop_yarn_9"
+description = "a colour of the model prop_yarn"
+color = "#872441"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 631
+name = "prop_yarn_10"
+description = "a colour of the model prop_yarn"
+color = "#8c2841"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 632
+name = "prop_yarn_11"
+description = "a colour of the model prop_yarn"
+color = "#912846"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 633
+name = "prop_yarn_12"
+description = "a colour of the model prop_yarn"
+color = "#983f54"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 634
+name = "prop_yarn_13"
+description = "a colour of the model prop_yarn"
+color = "#9b2b49"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 635
+name = "prop_yarn_14"
+description = "a colour of the model prop_yarn"
+color = "#a62e4c"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 636
+name = "prop_yarn_15"
+description = "a colour of the model prop_yarn"
+color = "#a92e51"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 637
+name = "prop_yarn_16"
+description = "a colour of the model prop_yarn"
+color = "#aa465d"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 638
+name = "prop_yarn_17"
+description = "a colour of the model prop_yarn"
+color = "#b03250"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 639
+name = "prop_yarn_18"
+description = "a colour of the model prop_yarn"
+color = "#b83456"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 640
+name = "prop_yarn_19"
+description = "a colour of the model prop_yarn"
+color = "#bc4e69"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 641
+name = "prop_yarn_20"
+description = "a colour of the model prop_yarn"
+color = "#c4375b"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 642
+name = "prop_yarn_21"
+description = "a colour of the model prop_yarn"
+color = "#cb3a5d"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 643
+name = "prop_yarn_22"
+description = "a colour of the model prop_yarn"
+color = "#d05573"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 644
+name = "prop_yarn_23"
+description = "a colour of the model prop_yarn"
+color = "#d83f64"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 645
+name = "prop_yarn_24"
+description = "a colour of the model prop_yarn"
+color = "#e55e7e"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 646
+name = "prop_yarn_25"
+description = "a colour of the model prop_yarn"
+color = "#e9456b"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 647
+name = "prop_yarn_26"
+description = "a colour of the model prop_yarn"
+color = "#f66588"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 648
+name = "prop_yarn_27"
+description = "a colour of the model prop_yarn"
+color = "#fb4b73"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 649
+name = "prop_yarn_28"
+description = "a colour of the model prop_yarn"
+color = "#ff527e"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 650
+name = "prop_yarn_29"
+description = "a colour of the model prop_yarn"
+color = "#ff6f93"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 651
+name = "prop_yarn_30"
+description = "a colour of the model prop_yarn"
+color = "#ff789d"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 652
+name = "prop_yarn_31"
+description = "a colour of the model prop_yarn"
+color = "#ff7fa7"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 653
+name = "prop_kibble_0"
+description = "a colour of the model prop_kibble"
+color = "#37190a"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 654
+name = "prop_kibble_1"
+description = "a colour of the model prop_kibble"
+color = "#3c1e0a"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 655
+name = "prop_kibble_2"
+description = "a colour of the model prop_kibble"
+color = "#3c190a"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 656
+name = "prop_kibble_3"
+description = "a colour of the model prop_kibble"
+color = "#411e0a"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 657
+name = "prop_kibble_4"
+description = "a colour of the model prop_kibble"
+color = "#45230a"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 658
+name = "prop_kibble_5"
+description = "a colour of the model prop_kibble"
+color = "#461e0a"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 659
+name = "prop_kibble_6"
+description = "a colour of the model prop_kibble"
+color = "#4b230e"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 660
+name = "prop_kibble_7"
+description = "a colour of the model prop_kibble"
+color = "#4b280f"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 661
+name = "prop_kibble_8"
+description = "a colour of the model prop_kibble"
+color = "#50230f"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 662
+name = "prop_kibble_9"
+description = "a colour of the model prop_kibble"
+color = "#50280f"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 663
+name = "prop_kibble_10"
+description = "a colour of the model prop_kibble"
+color = "#55230f"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 664
+name = "prop_kibble_11"
+description = "a colour of the model prop_kibble"
+color = "#55280f"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 665
+name = "prop_kibble_12"
+description = "a colour of the model prop_kibble"
+color = "#552d11"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 666
+name = "prop_kibble_13"
+description = "a colour of the model prop_kibble"
+color = "#5a280f"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 667
+name = "prop_kibble_14"
+description = "a colour of the model prop_kibble"
+color = "#5b2e10"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 668
+name = "prop_kibble_15"
+description = "a colour of the model prop_kibble"
+color = "#5f2d10"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 669
+name = "prop_kibble_16"
+description = "a colour of the model prop_kibble"
+color = "#6a3a16"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 670
+name = "prop_kibble_17"
+description = "a colour of the model prop_kibble"
+color = "#673012"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 671
+name = "prop_kibble_18"
+description = "a colour of the model prop_kibble"
+color = "#643212"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 672
+name = "prop_kibble_19"
+description = "a colour of the model prop_kibble"
+color = "#663219"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 673
+name = "prop_kibble_20"
+description = "a colour of the model prop_kibble"
+color = "#6c3718"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 674
+name = "prop_kibble_21"
+description = "a colour of the model prop_kibble"
+color = "#763c19"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 675
+name = "prop_kibble_22"
+description = "a colour of the model prop_kibble"
+color = "#7a3c14"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 676
+name = "prop_kibble_23"
+description = "a colour of the model prop_kibble"
+color = "#7b4118"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 677
+name = "prop_kibble_24"
+description = "a colour of the model prop_kibble"
+color = "#874317"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 678
+name = "prop_kibble_25"
+description = "a colour of the model prop_kibble"
+color = "#84451e"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 679
+name = "prop_kibble_26"
+description = "a colour of the model prop_kibble"
+color = "#874b1e"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 680
+name = "prop_kibble_27"
+description = "a colour of the model prop_kibble"
+color = "#8f4c1f"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 681
+name = "prop_kibble_28"
+description = "a colour of the model prop_kibble"
+color = "#9c5422"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 682
+name = "prop_kibble_29"
+description = "a colour of the model prop_kibble"
+color = "#ac5e25"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 683
+name = "prop_kibble_30"
+description = "a colour of the model prop_kibble"
+color = "#bb6728"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 684
+name = "prop_kibble_31"
+description = "a colour of the model prop_kibble"
+color = "#c66f2a"
+roughness = 0.9
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 685
+name = "prop_ball_0"
+description = "a colour of the model prop_ball"
+color = "#288ca5"
+roughness = 0.3
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 686
+name = "prop_ball_1"
+description = "a colour of the model prop_ball"
+color = "#288caa"
+roughness = 0.3
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 687
+name = "prop_ball_2"
+description = "a colour of the model prop_ball"
+color = "#2891aa"
+roughness = 0.3
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 688
+name = "prop_ball_3"
+description = "a colour of the model prop_ball"
+color = "#2891af"
+roughness = 0.3
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 689
+name = "prop_ball_4"
+description = "a colour of the model prop_ball"
+color = "#2d91af"
+roughness = 0.3
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 690
+name = "prop_ball_5"
+description = "a colour of the model prop_ball"
+color = "#2d96af"
+roughness = 0.3
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 691
+name = "prop_ball_6"
+description = "a colour of the model prop_ball"
+color = "#e6a51e"
+roughness = 0.3
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 692
+name = "prop_ball_7"
+description = "a colour of the model prop_ball"
+color = "#e6aa1e"
+roughness = 0.3
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 693
+name = "prop_ball_8"
+description = "a colour of the model prop_ball"
+color = "#ebaa1e"
+roughness = 0.3
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 694
+name = "prop_ball_9"
+description = "a colour of the model prop_ball"
+color = "#f0aa1e"
+roughness = 0.3
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 695
+name = "prop_ball_10"
+description = "a colour of the model prop_ball"
+color = "#f0af1e"
+roughness = 0.3
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 696
+name = "prop_ball_11"
+description = "a colour of the model prop_ball"
+color = "#f5af1e"
+roughness = 0.3
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 697
+name = "prop_ball_12"
+description = "a colour of the model prop_ball"
+color = "#f5b41e"
+roughness = 0.3
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 698
+name = "mouse_28"
+description = "a colour of the model mouse"
+color = "#d4a39b"
+roughness = 0.884997
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 699
+name = "mouse_29"
+description = "a colour of the model mouse"
+color = "#e09d96"
+roughness = 0.884997
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 700
+name = "mouse_30"
+description = "a colour of the model mouse"
+color = "#ea968f"
+roughness = 0.884997
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 701
+name = "mouse_31"
+description = "a colour of the model mouse"
+color = "#faa19a"
+roughness = 0.884997
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 702
+name = "cat_0"
+description = "a colour of the model cat"
+color = "#000500"
+roughness = 0.89800805
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 703
+name = "cat_1"
+description = "a colour of the model cat"
+color = "#2d6584"
+roughness = 0.89800805
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 704
+name = "cat_2"
+description = "a colour of the model cat"
+color = "#5f3117"
+roughness = 0.89800805
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 705
+name = "cat_3"
+description = "a colour of the model cat"
+color = "#877631"
+roughness = 0.89800805
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 706
+name = "cat_4"
+description = "a colour of the model cat"
+color = "#9eb044"
+roughness = 0.89800805
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 707
+name = "cat_5"
+description = "a colour of the model cat"
+color = "#b7743a"
+roughness = 0.89800805
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 708
+name = "cat_6"
+description = "a colour of the model cat"
+color = "#c48649"
+roughness = 0.89800805
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 709
+name = "cat_7"
+description = "a colour of the model cat"
+color = "#bdd651"
+roughness = 0.89800805
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 710
+name = "cat_8"
+description = "a colour of the model cat"
+color = "#cc9c6b"
+roughness = 0.89800805
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 711
+name = "cat_9"
+description = "a colour of the model cat"
+color = "#ceaf91"
+roughness = 0.89800805
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 712
+name = "cat_10"
+description = "a colour of the model cat"
+color = "#ce8543"
+roughness = 0.89800805
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 713
+name = "cat_11"
+description = "a colour of the model cat"
+color = "#d6914c"
+roughness = 0.89800805
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 714
+name = "cat_12"
+description = "a colour of the model cat"
+color = "#df8d45"
+roughness = 0.89800805
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 715
+name = "cat_13"
+description = "a colour of the model cat"
+color = "#f1bcae"
+roughness = 0.89800805
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 716
+name = "cat_14"
+description = "a colour of the model cat"
+color = "#e5bd91"
+roughness = 0.89800805
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 717
+name = "cat_15"
+description = "a colour of the model cat"
+color = "#ef9c96"
+roughness = 0.89800805
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 718
+name = "cat_16"
+description = "a colour of the model cat"
+color = "#e99c51"
+roughness = 0.89800805
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 719
+name = "cat_17"
+description = "a colour of the model cat"
+color = "#f79e4d"
+roughness = 0.89800805
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 720
+name = "cat_18"
+description = "a colour of the model cat"
+color = "#fdf7ec"
+roughness = 0.89800805
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 721
+name = "cat_19"
+description = "a metal colour of the model cat"
+color = "#c49f47"
+roughness = 0.3
+emission = 0.0
+metal = true
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 722
+name = "cat_20"
+description = "a metal colour of the model cat"
+color = "#d4ab4d"
+roughness = 0.3
+emission = 0.0
+metal = true
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 723
+name = "cat_21"
+description = "a metal colour of the model cat"
+color = "#e1b651"
+roughness = 0.3
+emission = 0.0
+metal = true
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 724
+name = "cat_22"
+description = "a metal colour of the model cat"
+color = "#ebc055"
+roughness = 0.3
+emission = 0.0
+metal = true
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 725
+name = "cat_23"
+description = "a glowing colour of the model cat"
+color = "#ddd8e1"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 726
+name = "cat_24"
+description = "a glowing colour of the model cat"
+color = "#edeaf1"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 727
+name = "cat_25"
+description = "a glowing colour of the model cat"
+color = "#fdf9fe"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 728
+name = "cat_26"
+description = "a glowing colour of the model cat"
+color = "#ffffff"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 729
+name = "him_16"
+description = "a colour of the model him"
+color = "#596d4d"
+roughness = 0.8222462
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 730
+name = "him_25"
+description = "a colour of the model him"
+color = "#a56d4f"
+roughness = 0.5644235
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "skin"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 731
+name = "him_26"
+description = "a colour of the model him"
+color = "#d38763"
+roughness = 0.5644235
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "skin"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 732
+name = "him_27"
+description = "a colour of the model him"
+color = "#dd996d"
+roughness = 0.5644235
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "skin"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 733
+name = "him_28"
+description = "a colour of the model him"
+color = "#e89b6e"
+roughness = 0.5644235
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "skin"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 734
+name = "him_14"
+description = "a colour of the model him"
+color = "#b67e5a"
+roughness = 0.5642262
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "skin"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 735
+name = "him_21"
+description = "a colour of the model him"
+color = "#c38560"
+roughness = 0.5642262
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "skin"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 736
+name = "him_22"
+description = "a colour of the model him"
+color = "#d4996b"
+roughness = 0.5642262
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "skin"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 737
+name = "him_29"
+description = "a colour of the model him"
+color = "#f5a274"
+roughness = 0.5642262
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "skin"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 738
+name = "him_12"
+description = "a glowing colour of the model him"
+color = "#41ffcd"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 739
+name = "prop_treat_0"
+description = "a colour of the model prop_treat"
+color = "#46190f"
+roughness = 0.45152068
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 740
+name = "prop_treat_1"
+description = "a colour of the model prop_treat"
+color = "#4b190f"
+roughness = 0.45152068
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 741
+name = "prop_treat_2"
+description = "a colour of the model prop_treat"
+color = "#541d13"
+roughness = 0.45152068
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 742
+name = "prop_treat_3"
+description = "a colour of the model prop_treat"
+color = "#501e0f"
+roughness = 0.45152068
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 743
+name = "prop_treat_4"
+description = "a colour of the model prop_treat"
+color = "#5a1e14"
+roughness = 0.45152068
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 744
+name = "prop_treat_5"
+description = "a colour of the model prop_treat"
+color = "#5e2314"
+roughness = 0.45152068
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 745
+name = "prop_treat_6"
+description = "a colour of the model prop_treat"
+color = "#5f1e14"
+roughness = 0.45152068
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 746
+name = "prop_treat_7"
+description = "a colour of the model prop_treat"
+color = "#642314"
+roughness = 0.45152068
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 747
+name = "prop_treat_8"
+description = "a colour of the model prop_treat"
+color = "#6b2516"
+roughness = 0.45152068
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 748
+name = "prop_treat_9"
+description = "a colour of the model prop_treat"
+color = "#6c2319"
+roughness = 0.45152068
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 749
+name = "prop_treat_10"
+description = "a colour of the model prop_treat"
+color = "#732819"
+roughness = 0.45152068
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 750
+name = "prop_treat_11"
+description = "a colour of the model prop_treat"
+color = "#782919"
+roughness = 0.45152068
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 751
+name = "prop_treat_12"
+description = "a colour of the model prop_treat"
+color = "#7f2a1b"
+roughness = 0.45152068
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 752
+name = "prop_treat_13"
+description = "a colour of the model prop_treat"
+color = "#802d19"
+roughness = 0.45152068
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 753
+name = "prop_treat_14"
+description = "a colour of the model prop_treat"
+color = "#86331a"
+roughness = 0.45152068
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 754
+name = "prop_treat_15"
+description = "a colour of the model prop_treat"
+color = "#872d1e"
+roughness = 0.45152068
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 755
+name = "prop_treat_16"
+description = "a colour of the model prop_treat"
+color = "#8b321e"
+roughness = 0.45152068
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 756
+name = "prop_treat_17"
+description = "a colour of the model prop_treat"
+color = "#92321e"
+roughness = 0.45152068
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 757
+name = "prop_treat_18"
+description = "a colour of the model prop_treat"
+color = "#9c3720"
+roughness = 0.45152068
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 758
+name = "prop_treat_19"
+description = "a colour of the model prop_treat"
+color = "#9e5c4b"
+roughness = 0.45152068
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 759
+name = "prop_treat_20"
+description = "a colour of the model prop_treat"
+color = "#a63c23"
+roughness = 0.45152068
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 760
+name = "prop_treat_21"
+description = "a colour of the model prop_treat"
+color = "#ad3e23"
+roughness = 0.45152068
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 761
+name = "prop_treat_22"
+description = "a colour of the model prop_treat"
+color = "#ac6650"
+roughness = 0.45152068
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 762
+name = "prop_treat_23"
+description = "a colour of the model prop_treat"
+color = "#ba4527"
+roughness = 0.45152068
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 763
+name = "prop_treat_24"
+description = "a colour of the model prop_treat"
+color = "#c94b29"
+roughness = 0.45152068
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 764
+name = "prop_treat_25"
+description = "a colour of the model prop_treat"
+color = "#c87b5d"
+roughness = 0.45152068
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 765
+name = "prop_treat_26"
+description = "a colour of the model prop_treat"
+color = "#cd7a61"
+roughness = 0.45152068
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 766
+name = "prop_treat_27"
+description = "a colour of the model prop_treat"
+color = "#db512d"
+roughness = 0.45152068
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 767
+name = "prop_treat_28"
+description = "a colour of the model prop_treat"
+color = "#dc8567"
+roughness = 0.45152068
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 768
+name = "prop_treat_29"
+description = "a colour of the model prop_treat"
+color = "#ec5830"
+roughness = 0.45152068
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 769
+name = "prop_treat_30"
+description = "a colour of the model prop_treat"
+color = "#f99776"
+roughness = 0.45152068
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 770
+name = "prop_treat_31"
+description = "a colour of the model prop_treat"
+color = "#fd6033"
+roughness = 0.45152068
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 771
+name = "wasp_0"
+description = "a colour of the model wasp"
+color = "#1c1212"
+roughness = 0.34045365
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 772
+name = "wasp_1"
+description = "a colour of the model wasp"
+color = "#191410"
+roughness = 0.34045365
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 773
+name = "wasp_2"
+description = "a colour of the model wasp"
+color = "#2d1e0f"
+roughness = 0.34045365
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 774
+name = "wasp_3"
+description = "a colour of the model wasp"
+color = "#412d0a"
+roughness = 0.34045365
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 775
+name = "wasp_4"
+description = "a colour of the model wasp"
+color = "#50370a"
+roughness = 0.34045365
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 776
+name = "wasp_5"
+description = "a colour of the model wasp"
+color = "#64460a"
+roughness = 0.34045365
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 777
+name = "wasp_6"
+description = "a colour of the model wasp"
+color = "#780f05"
+roughness = 0.34045365
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 778
+name = "wasp_7"
+description = "a colour of the model wasp"
+color = "#7b5805"
+roughness = 0.34045365
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 779
+name = "wasp_8"
+description = "a colour of the model wasp"
+color = "#800f05"
+roughness = 0.34045365
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 780
+name = "wasp_9"
+description = "a colour of the model wasp"
+color = "#890f05"
+roughness = 0.34045365
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 781
+name = "wasp_10"
+description = "a colour of the model wasp"
+color = "#921305"
+roughness = 0.34045365
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 782
+name = "wasp_11"
+description = "a colour of the model wasp"
+color = "#a02805"
+roughness = 0.34045365
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 783
+name = "wasp_12"
+description = "a colour of the model wasp"
+color = "#a07300"
+roughness = 0.34045365
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 784
+name = "wasp_13"
+description = "a colour of the model wasp"
+color = "#af7d00"
+roughness = 0.34045365
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 785
+name = "wasp_14"
+description = "a colour of the model wasp"
+color = "#bc5300"
+roughness = 0.34045365
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 786
+name = "wasp_15"
+description = "a colour of the model wasp"
+color = "#c35f00"
+roughness = 0.34045365
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 787
+name = "wasp_16"
+description = "a colour of the model wasp"
+color = "#d28200"
+roughness = 0.34045365
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 788
+name = "wasp_17"
+description = "a colour of the model wasp"
+color = "#da9b00"
+roughness = 0.34045365
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 789
+name = "wasp_18"
+description = "a colour of the model wasp"
+color = "#d8c393"
+roughness = 0.34045365
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 790
+name = "wasp_19"
+description = "a colour of the model wasp"
+color = "#e0a000"
+roughness = 0.34045365
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 791
+name = "wasp_20"
+description = "a colour of the model wasp"
+color = "#e0cc99"
+roughness = 0.34045365
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 792
+name = "wasp_21"
+description = "a colour of the model wasp"
+color = "#eaa800"
+roughness = 0.34045365
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 793
+name = "wasp_22"
+description = "a colour of the model wasp"
+color = "#f6e1a7"
+roughness = 0.34045365
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 794
+name = "wasp_23"
+description = "a colour of the model wasp"
+color = "#f4af00"
+roughness = 0.34045365
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 795
+name = "wasp_24"
+description = "a colour of the model wasp"
+color = "#faa000"
+roughness = 0.34045365
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 796
+name = "wasp_25"
+description = "a colour of the model wasp"
+color = "#fcb400"
+roughness = 0.34045365
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 797
+name = "wasp_26"
+description = "a colour of the model wasp"
+color = "#ffb900"
+roughness = 0.34045365
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 798
+name = "wasp_27"
+description = "a colour of the model wasp"
+color = "#ffbe00"
+roughness = 0.34045365
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 799
+name = "wasp_28"
+description = "a colour of the model wasp"
+color = "#ffc300"
+roughness = 0.34045365
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 800
+name = "wasp_29"
+description = "a colour of the model wasp"
+color = "#ffc800"
+roughness = 0.34045365
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 801
+name = "wasp_30"
+description = "a colour of the model wasp"
+color = "#ffd000"
+roughness = 0.34045365
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 802
+name = "wasp_31"
+description = "a colour of the model wasp"
+color = "#fff5b9"
+roughness = 0.34045365
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 803
+name = "cat_27"
+description = "a colour of the model cat"
+color = "#795e27"
+roughness = 0.8986889
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 804
+name = "cat_28"
+description = "a colour of the model cat"
+color = "#99963b"
+roughness = 0.8986889
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 805
+name = "cat_29"
+description = "a colour of the model cat"
+color = "#ad6b32"
+roughness = 0.8986889
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 806
+name = "cat_30"
+description = "a colour of the model cat"
+color = "#b7cf4e"
+roughness = 0.8986889
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 807
+name = "cat_31"
+description = "a colour of the model cat"
+color = "#bb8959"
+roughness = 0.8986889
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 808
+name = "cat_32"
+description = "a colour of the model cat"
+color = "#c59564"
+roughness = 0.8986889
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 809
+name = "cat_33"
+description = "a colour of the model cat"
+color = "#dfb07e"
+roughness = 0.8986889
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 810
+name = "cat_34"
+description = "a colour of the model cat"
+color = "#ca7634"
+roughness = 0.8986889
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 811
+name = "cat_35"
+description = "a colour of the model cat"
+color = "#f8c2b2"
+roughness = 0.8986889
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 812
+name = "cat_36"
+description = "a colour of the model cat"
+color = "#d5a271"
+roughness = 0.8986889
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 813
+name = "cat_37"
+description = "a colour of the model cat"
+color = "#f3a354"
+roughness = 0.8986889
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 815
+name = "cat_39"
+description = "a colour of the model cat"
+color = "#f1c4af"
+roughness = 0.8986889
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 816
+name = "mouse_32"
+description = "a colour of the model mouse"
+color = "#56504e"
+roughness = 0.88010514
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 817
+name = "mouse_33"
+description = "a colour of the model mouse"
+color = "#77726d"
+roughness = 0.88010514
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 818
+name = "mouse_34"
+description = "a colour of the model mouse"
+color = "#937472"
+roughness = 0.88010514
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 819
+name = "mouse_35"
+description = "a colour of the model mouse"
+color = "#9a837f"
+roughness = 0.88010514
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 820
+name = "mouse_36"
+description = "a colour of the model mouse"
+color = "#9d948f"
+roughness = 0.88010514
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 821
+name = "mouse_37"
+description = "a colour of the model mouse"
+color = "#b0807d"
+roughness = 0.88010514
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 822
+name = "mouse_38"
+description = "a colour of the model mouse"
+color = "#a79e94"
+roughness = 0.88010514
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 823
+name = "mouse_39"
+description = "a colour of the model mouse"
+color = "#bcb1a7"
+roughness = 0.88010514
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 824
+name = "mouse_40"
+description = "a colour of the model mouse"
+color = "#ca9a92"
+roughness = 0.88010514
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 825
+name = "mouse_41"
+description = "a colour of the model mouse"
+color = "#d48783"
+roughness = 0.88010514
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 826
+name = "mouse_42"
+description = "a colour of the model mouse"
+color = "#d79691"
+roughness = 0.88010514
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 827
+name = "mouse_43"
+description = "a colour of the model mouse"
+color = "#e4938d"
+roughness = 0.88010514
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 828
+name = "him_19"
+description = "a colour of the model him"
+color = "#bb805d"
+roughness = 0.5650143
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "skin"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 829
+name = "him_24"
+description = "a colour of the model him"
+color = "#ed9c6f"
+roughness = 0.5650143
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "skin"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 830
+name = "him_30"
+description = "a colour of the model him"
+color = "#eca272"
+roughness = 0.5650143
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "skin"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 831
+name = "cat_40"
+description = "a colour of the model cat"
+color = "#a15422"
+roughness = 0.8986889
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 832
+name = "cat_41"
+description = "a colour of the model cat"
+color = "#ad6530"
+roughness = 0.8986889
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 833
+name = "cat_42"
+description = "a colour of the model cat"
+color = "#b87f52"
+roughness = 0.8986889
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 834
+name = "cat_43"
+description = "a colour of the model cat"
+color = "#be6229"
+roughness = 0.8986889
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 835
+name = "cat_44"
+description = "a colour of the model cat"
+color = "#cd9a71"
+roughness = 0.8986889
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 836
+name = "cat_45"
+description = "a colour of the model cat"
+color = "#0f0f0a"
+roughness = 0.999522
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 837
+name = "cat_46"
+description = "a colour of the model cat"
+color = "#3e8ab8"
+roughness = 0.999522
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 838
+name = "cat_47"
+description = "a colour of the model cat"
+color = "#d46e2d"
+roughness = 0.999522
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 839
+name = "cat_48"
+description = "a colour of the model cat"
+color = "#552d1e"
+roughness = 0.999522
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 840
+name = "cat_38"
+description = "a colour of the model cat"
+color = "#5b4929"
+roughness = 0.999522
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 841
+name = "cat_49"
+description = "a colour of the model cat"
+color = "#626c38"
+roughness = 0.999522
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 842
+name = "cat_50"
+description = "a colour of the model cat"
+color = "#6c964a"
+roughness = 0.999522
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 843
+name = "cat_51"
+description = "a colour of the model cat"
+color = "#74c05b"
+roughness = 0.999522
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 844
+name = "cat_52"
+description = "a colour of the model cat"
+color = "#cf692d"
+roughness = 0.999522
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 845
+name = "cat_53"
+description = "a colour of the model cat"
+color = "#e88438"
+roughness = 0.999522
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 846
+name = "cat_54"
+description = "a colour of the model cat"
+color = "#f99743"
+roughness = 0.999522
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 847
+name = "cat_55"
+description = "a colour of the model cat"
+color = "#ffa54b"
+roughness = 0.999522
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 848
+name = "cat_56"
+description = "a colour of the model cat"
+color = "#ffaa4e"
+roughness = 0.999522
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 849
+name = "cat_57"
+description = "a colour of the model cat"
+color = "#ffa89b"
+roughness = 0.999522
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 850
+name = "cat_58"
+description = "a colour of the model cat"
+color = "#ffb060"
+roughness = 0.999522
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 851
+name = "cat_59"
+description = "a colour of the model cat"
+color = "#ffaf50"
+roughness = 0.999522
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 852
+name = "cat_60"
+description = "a colour of the model cat"
+color = "#ffb76d"
+roughness = 0.999522
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 853
+name = "cat_61"
+description = "a colour of the model cat"
+color = "#ffc180"
+roughness = 0.999522
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 854
+name = "cat_62"
+description = "a colour of the model cat"
+color = "#ffcdb6"
+roughness = 0.999522
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 855
+name = "cat_63"
+description = "a colour of the model cat"
+color = "#ffd29c"
+roughness = 0.999522
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 856
+name = "cat_64"
+description = "a colour of the model cat"
+color = "#ffdfb3"
+roughness = 0.999522
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 857
+name = "cat_65"
+description = "a colour of the model cat"
+color = "#fff0d1"
+roughness = 0.999522
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 858
+name = "cat_66"
+description = "a colour of the model cat"
+color = "#fffeee"
+roughness = 0.999522
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 859
+name = "cat_67"
+description = "a colour of the model cat"
+color = "#fffffd"
+roughness = 0.999522
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 860
+name = "cat_68"
+description = "a metal colour of the model cat"
+color = "#ffcd41"
+roughness = 0.3
+emission = 0.0
+metal = true
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 861
+name = "cat_69"
+description = "a metal colour of the model cat"
+color = "#ffd241"
+roughness = 0.3
+emission = 0.0
+metal = true
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 862
+name = "cat_70"
+description = "a metal colour of the model cat"
+color = "#ffd246"
+roughness = 0.3
+emission = 0.0
+metal = true
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 863
+name = "cat_71"
+description = "a metal colour of the model cat"
+color = "#ffd746"
+roughness = 0.3
+emission = 0.0
+metal = true
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 864
+name = "him_31"
+description = "a colour of the model him"
+color = "#2cb19b"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 865
+name = "him_32"
+description = "a colour of the model him"
+color = "#54322a"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 866
+name = "him_33"
+description = "a colour of the model him"
+color = "#6e85ad"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 867
+name = "him_34"
+description = "a colour of the model him"
+color = "#6e82af"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 868
+name = "him_35"
+description = "a colour of the model him"
+color = "#7088a5"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 869
+name = "him_36"
+description = "a colour of the model him"
+color = "#779498"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 870
+name = "him_37"
+description = "a colour of the model him"
+color = "#77909c"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 871
+name = "him_38"
+description = "a colour of the model him"
+color = "#7c9a92"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 872
+name = "him_39"
+description = "a colour of the model him"
+color = "#739679"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 873
+name = "him_40"
+description = "a colour of the model him"
+color = "#784b32"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 874
+name = "him_41"
+description = "a colour of the model him"
+color = "#7c4b37"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 875
+name = "him_42"
+description = "a colour of the model him"
+color = "#7fa08d"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 876
+name = "him_43"
+description = "a colour of the model him"
+color = "#79a069"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 877
+name = "him_44"
+description = "a colour of the model him"
+color = "#789b71"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 878
+name = "him_45"
+description = "a colour of the model him"
+color = "#78a064"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 879
+name = "him_46"
+description = "a colour of the model him"
+color = "#7ea66a"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 880
+name = "him_47"
+description = "a colour of the model him"
+color = "#83a587"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 881
+name = "him_48"
+description = "a colour of the model him"
+color = "#89ae7c"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 882
+name = "him_49"
+description = "a colour of the model him"
+color = "#87aa7f"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 883
+name = "him_50"
+description = "a colour of the model him"
+color = "#8fb978"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 884
+name = "him_51"
+description = "a colour of the model him"
+color = "#8eb67a"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 885
+name = "him_52"
+description = "a colour of the model him"
+color = "#d2694b"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 886
+name = "him_53"
+description = "a colour of the model him"
+color = "#d76e4b"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 887
+name = "him_54"
+description = "a colour of the model him"
+color = "#ffb79b"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 888
+name = "him_55"
+description = "a colour of the model him"
+color = "#ffc8a5"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 889
+name = "him_56"
+description = "a colour of the model him"
+color = "#ffd9b1"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 890
+name = "him_57"
+description = "a colour of the model him"
+color = "#ffe1b4"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 891
+name = "him_58"
+description = "a colour of the model him"
+color = "#ffe1cd"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 892
+name = "him_59"
+description = "a colour of the model him"
+color = "#ffeddc"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 893
+name = "mouse_44"
+description = "a colour of the model mouse"
+color = "#0f0f0f"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 894
+name = "mouse_45"
+description = "a colour of the model mouse"
+color = "#2d282d"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 895
+name = "mouse_46"
+description = "a colour of the model mouse"
+color = "#373232"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 896
+name = "mouse_47"
+description = "a colour of the model mouse"
+color = "#615c5b"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 897
+name = "mouse_48"
+description = "a colour of the model mouse"
+color = "#b09b96"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 898
+name = "mouse_49"
+description = "a colour of the model mouse"
+color = "#b0aba1"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 899
+name = "mouse_50"
+description = "a colour of the model mouse"
+color = "#b99b95"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 900
+name = "mouse_51"
+description = "a colour of the model mouse"
+color = "#bda59f"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 901
+name = "mouse_52"
+description = "a colour of the model mouse"
+color = "#c1bbb1"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 902
+name = "mouse_53"
+description = "a colour of the model mouse"
+color = "#c6a099"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 903
+name = "mouse_54"
+description = "a colour of the model mouse"
+color = "#cbc1b7"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 904
+name = "mouse_55"
+description = "a colour of the model mouse"
+color = "#e4a5a0"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 905
+name = "mouse_56"
+description = "a colour of the model mouse"
+color = "#e9c3b9"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 906
+name = "mouse_57"
+description = "a colour of the model mouse"
+color = "#ece0d5"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 907
+name = "mouse_58"
+description = "a colour of the model mouse"
+color = "#f2a79e"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 908
+name = "mouse_59"
+description = "a colour of the model mouse"
+color = "#ebb4aa"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 909
+name = "mouse_60"
+description = "a colour of the model mouse"
+color = "#f8a8a3"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 910
+name = "mouse_61"
+description = "a colour of the model mouse"
+color = "#fdada3"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 911
+name = "fly_32"
+description = "a colour of the model fly"
+color = "#19191e"
+roughness = 0.9886163
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 912
+name = "fly_33"
+description = "a colour of the model fly"
+color = "#1e1e1e"
+roughness = 0.9886163
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 913
+name = "fly_34"
+description = "a colour of the model fly"
+color = "#1e1e23"
+roughness = 0.9886163
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 914
+name = "fly_35"
+description = "a colour of the model fly"
+color = "#2d3746"
+roughness = 0.9886163
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 915
+name = "fly_36"
+description = "a colour of the model fly"
+color = "#323746"
+roughness = 0.9886163
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 916
+name = "fly_37"
+description = "a colour of the model fly"
+color = "#32374b"
+roughness = 0.9886163
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 917
+name = "fly_38"
+description = "a colour of the model fly"
+color = "#3c8278"
+roughness = 0.9886163
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 918
+name = "fly_39"
+description = "a colour of the model fly"
+color = "#418278"
+roughness = 0.9886163
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 919
+name = "fly_40"
+description = "a colour of the model fly"
+color = "#41827d"
+roughness = 0.9886163
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 920
+name = "fly_41"
+description = "a colour of the model fly"
+color = "#41877d"
+roughness = 0.9886163
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 921
+name = "fly_42"
+description = "a colour of the model fly"
+color = "#418782"
+roughness = 0.9886163
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 922
+name = "fly_43"
+description = "a colour of the model fly"
+color = "#418c82"
+roughness = 0.9886163
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 923
+name = "fly_44"
+description = "a colour of the model fly"
+color = "#c83728"
+roughness = 0.9886163
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 924
+name = "fly_45"
+description = "a colour of the model fly"
+color = "#cd3728"
+roughness = 0.9886163
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 925
+name = "fly_46"
+description = "a colour of the model fly"
+color = "#cd372d"
+roughness = 0.9886163
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 926
+name = "fly_47"
+description = "a colour of the model fly"
+color = "#d2372d"
+roughness = 0.9886163
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 927
+name = "fly_48"
+description = "a colour of the model fly"
+color = "#dcf5fa"
+roughness = 0.9886163
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 928
+name = "fly_49"
+description = "a colour of the model fly"
+color = "#dcf5ff"
+roughness = 0.9886163
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 929
+name = "fly_50"
+description = "a colour of the model fly"
+color = "#e1f5ff"
+roughness = 0.9886163
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 930
+name = "fly_51"
+description = "a colour of the model fly"
+color = "#e6ffff"
+roughness = 0.9886163
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 931
+name = "wasp_32"
+description = "a colour of the model wasp"
+color = "#281e1e"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 932
+name = "wasp_33"
+description = "a colour of the model wasp"
+color = "#2d231e"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 933
+name = "wasp_34"
+description = "a colour of the model wasp"
+color = "#3c2d1e"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 934
+name = "wasp_35"
+description = "a colour of the model wasp"
+color = "#644b19"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 935
+name = "wasp_36"
+description = "a colour of the model wasp"
+color = "#785a19"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 936
+name = "wasp_37"
+description = "a colour of the model wasp"
+color = "#871e14"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 937
+name = "wasp_38"
+description = "a colour of the model wasp"
+color = "#8c1e14"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 938
+name = "wasp_39"
+description = "a colour of the model wasp"
+color = "#911e14"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 939
+name = "wasp_40"
+description = "a colour of the model wasp"
+color = "#916e19"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 940
+name = "wasp_41"
+description = "a colour of the model wasp"
+color = "#af4b14"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 941
+name = "wasp_42"
+description = "a colour of the model wasp"
+color = "#c36914"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 942
+name = "wasp_43"
+description = "a colour of the model wasp"
+color = "#c39614"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 943
+name = "wasp_44"
+description = "a colour of the model wasp"
+color = "#dca514"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 944
+name = "wasp_45"
+description = "a colour of the model wasp"
+color = "#f0aa0f"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 945
+name = "wasp_46"
+description = "a colour of the model wasp"
+color = "#f5e1af"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 946
+name = "wasp_47"
+description = "a colour of the model wasp"
+color = "#f5e6af"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 947
+name = "wasp_48"
+description = "a colour of the model wasp"
+color = "#fae6b4"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 948
+name = "wasp_49"
+description = "a colour of the model wasp"
+color = "#faebb4"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 949
+name = "wasp_50"
+description = "a colour of the model wasp"
+color = "#ffbe0f"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 950
+name = "wasp_51"
+description = "a colour of the model wasp"
+color = "#ffc30f"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 951
+name = "wasp_52"
+description = "a colour of the model wasp"
+color = "#ffc80f"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 952
+name = "wasp_53"
+description = "a colour of the model wasp"
+color = "#ffcd0f"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 953
+name = "wasp_54"
+description = "a colour of the model wasp"
+color = "#ffebb4"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 954
+name = "wasp_55"
+description = "a colour of the model wasp"
+color = "#ffebb9"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0

@@ -1,0 +1,3984 @@
+description = "an orange tabby house cat, white chest and socks"
+smooth = "clay/rest"
+
+[[parts]]
+name = "hips"
+model = "rest--hips"
+pivot = [-0.10000000149011612, 0.30781251192092896, 0.0]
+offset = [0.05312500149011612, 0.004687488079071045, -0.03515625]
+
+[[parts]]
+name = "neck"
+model = "rest--neck"
+parent = "hips"
+pivot = [0.4399999976158142, 0.1599999964237213, 0.0]
+offset = [0.023281246423721313, 0.05953124165534973, 0.00390625]
+
+[[parts]]
+name = "collar"
+model = "rest--collar"
+parent = "neck"
+pivot = [0.0949999988079071, 0.11499997973442078, 0.0]
+offset = [0.014218747615814209, -0.008593738079071045, 0.0]
+
+[[parts]]
+name = "head"
+model = "rest--head"
+parent = "neck"
+pivot = [0.15000000596046448, 0.16999998688697815, 0.0]
+offset = [0.11546874046325684, 0.18640625476837158, 0.0]
+
+[[parts]]
+name = "eyeball_r"
+model = "rest--eyeball_r"
+parent = "head"
+pivot = [0.3852499723434448, 0.27024996280670166, 0.1782499998807907]
+offset = [0.007562518119812012, 0.00014066696166992188, -0.0005156248807907104]
+
+[[parts]]
+name = "eyeball_l"
+model = "rest--eyeball_l"
+parent = "head"
+pivot = [0.3852499723434448, 0.27024996280670166, -0.1782499998807907]
+offset = [0.007562518119812012, 0.00014066696166992188, 0.0005156248807907104]
+
+[[parts]]
+name = "ear_r"
+model = "rest--ear_r"
+parent = "head"
+pivot = [0.05750000476837158, 0.46000003814697266, 0.23000000417232513]
+offset = [0.018906235694885254, 0.017421841621398926, -0.050312504172325134]
+
+[[parts]]
+name = "ear_l"
+model = "rest--ear_l"
+parent = "head"
+pivot = [0.05750000476837158, 0.46000003814697266, -0.23000000417232513]
+offset = [0.018906235694885254, 0.017421841621398926, 0.050312504172325134]
+
+[[parts]]
+name = "whiskers_r"
+model = "rest--whiskers_r"
+parent = "head"
+pivot = [0.39100003242492676, 0.10350000858306885, 0.10350000113248825]
+offset = [-0.009906291961669922, -0.040140628814697266, 0.16603124886751175]
+
+[[parts]]
+name = "whiskers_l"
+model = "rest--whiskers_l"
+parent = "head"
+pivot = [0.39100003242492676, 0.10350000858306885, -0.10350000113248825]
+offset = [-0.009906291961669922, -0.040140628814697266, -0.16603124886751175]
+
+[[parts]]
+name = "tail"
+model = "rest--tail"
+parent = "hips"
+pivot = [-0.6200000047683716, -0.14000000059604645, 0.20000000298023224]
+offset = [0.05593752861022949, -0.03890626132488251, 0.15546874701976776]
+
+[[parts]]
+name = "tail2"
+model = "rest--tail2"
+parent = "tail"
+pivot = [0.13999998569488525, -0.07000000029802322, 0.30000001192092896]
+offset = [0.18546879291534424, -0.00015626102685928345, 0.0546875]
+
+[[parts]]
+name = "tail3"
+model = "rest--tail3"
+parent = "tail2"
+pivot = [0.3799999952316284, 0.0, 0.12999999523162842]
+offset = [0.12968754768371582, -0.00015626102685928345, -0.05968749523162842]
+
+[clips.cuddle]
+length = 3.2
+looping = true
+
+[[clips.cuddle.tracks.head]]
+t = 0.0
+rot = [0.0, 18.0, 6.0]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 0.0333
+rot = [0.02, 18.0, 6.01]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 0.0667
+rot = [0.08, 18.0, 6.04]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 0.1
+rot = [0.17, 18.0, 6.09]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 0.1333
+rot = [0.3, 18.0, 6.15]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 0.1667
+rot = [0.45, 18.0, 6.22]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 0.2
+rot = [0.62, 18.0, 6.31]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 0.2333
+rot = [0.82, 18.0, 6.41]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 0.2667
+rot = [1.04, 18.0, 6.52]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 0.3
+rot = [1.27, 18.0, 6.63]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 0.3333
+rot = [1.5, 18.0, 6.75]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 0.3667
+rot = [1.75, 18.0, 6.88]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 0.4
+rot = [2.0, 18.0, 7.0]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 0.4333
+rot = [2.25, 18.0, 7.12]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 0.4667
+rot = [2.5, 18.0, 7.25]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 0.5
+rot = [2.73, 18.0, 7.37]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 0.5333
+rot = [2.96, 18.0, 7.48]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 0.5667
+rot = [3.18, 18.0, 7.59]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 0.6
+rot = [3.38, 18.0, 7.69]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 0.6333
+rot = [3.55, 18.0, 7.78]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 0.6667
+rot = [3.7, 18.0, 7.85]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 0.7
+rot = [3.83, 18.0, 7.91]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 0.7333
+rot = [3.92, 18.0, 7.96]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 0.7667
+rot = [3.98, 18.0, 7.99]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 0.8
+rot = [4.0, 18.0, 8.0]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 0.8333
+rot = [3.98, 18.0, 7.99]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 0.8667
+rot = [3.92, 18.0, 7.96]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 0.9
+rot = [3.83, 18.0, 7.91]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 0.9333
+rot = [3.7, 18.0, 7.85]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 0.9667
+rot = [3.55, 18.0, 7.78]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 1.0
+rot = [3.38, 18.0, 7.69]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 1.0333
+rot = [3.18, 18.0, 7.59]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 1.0667
+rot = [2.96, 18.0, 7.48]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 1.1
+rot = [2.73, 18.0, 7.37]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 1.1333
+rot = [2.5, 18.0, 7.25]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 1.1667
+rot = [2.25, 18.0, 7.12]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 1.2
+rot = [2.0, 18.0, 7.0]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 1.2333
+rot = [1.75, 18.0, 6.88]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 1.2667
+rot = [1.5, 18.0, 6.75]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 1.3
+rot = [1.27, 18.0, 6.63]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 1.3333
+rot = [1.04, 18.0, 6.52]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 1.3667
+rot = [0.82, 18.0, 6.41]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 1.4
+rot = [0.63, 18.0, 6.31]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 1.4333
+rot = [0.45, 18.0, 6.22]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 1.4667
+rot = [0.3, 18.0, 6.15]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 1.5
+rot = [0.17, 18.0, 6.09]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 1.5333
+rot = [0.08, 18.0, 6.04]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 1.5667
+rot = [0.02, 18.0, 6.01]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 1.6
+rot = [0.0, 18.0, 6.0]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 1.6333
+rot = [0.02, 18.0, 6.01]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 1.6667
+rot = [0.08, 18.0, 6.04]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 1.7
+rot = [0.17, 18.0, 6.09]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 1.7333
+rot = [0.3, 18.0, 6.15]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 1.7667
+rot = [0.45, 18.0, 6.22]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 1.8
+rot = [0.62, 18.0, 6.31]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 1.8333
+rot = [0.82, 18.0, 6.41]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 1.8667
+rot = [1.04, 18.0, 6.52]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 1.9
+rot = [1.27, 18.0, 6.63]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 1.9333
+rot = [1.5, 18.0, 6.75]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 1.9667
+rot = [1.75, 18.0, 6.88]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 2.0
+rot = [2.0, 18.0, 7.0]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 2.0333
+rot = [2.25, 18.0, 7.12]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 2.0667
+rot = [2.5, 18.0, 7.25]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 2.1
+rot = [2.73, 18.0, 7.37]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 2.1333
+rot = [2.96, 18.0, 7.48]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 2.1667
+rot = [3.18, 18.0, 7.59]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 2.2
+rot = [3.38, 18.0, 7.69]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 2.2333
+rot = [3.55, 18.0, 7.78]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 2.2667
+rot = [3.7, 18.0, 7.85]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 2.3
+rot = [3.83, 18.0, 7.91]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 2.3333
+rot = [3.92, 18.0, 7.96]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 2.3667
+rot = [3.98, 18.0, 7.99]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 2.4
+rot = [4.0, 18.0, 8.0]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 2.4333
+rot = [3.98, 18.0, 7.99]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 2.4667
+rot = [3.92, 18.0, 7.96]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 2.5
+rot = [3.83, 18.0, 7.91]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 2.5333
+rot = [3.7, 18.0, 7.85]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 2.5667
+rot = [3.55, 18.0, 7.78]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 2.6
+rot = [3.37, 18.0, 7.69]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 2.6333
+rot = [3.18, 18.0, 7.59]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 2.6667
+rot = [2.96, 18.0, 7.48]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 2.7
+rot = [2.73, 18.0, 7.37]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 2.7333
+rot = [2.5, 18.0, 7.25]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 2.7667
+rot = [2.25, 18.0, 7.12]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 2.8
+rot = [2.0, 18.0, 7.0]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 2.8333
+rot = [1.75, 18.0, 6.88]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 2.8667
+rot = [1.5, 18.0, 6.75]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 2.9
+rot = [1.27, 18.0, 6.63]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 2.9333
+rot = [1.04, 18.0, 6.52]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 2.9667
+rot = [0.82, 18.0, 6.41]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 3.0
+rot = [0.62, 18.0, 6.31]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 3.0333
+rot = [0.45, 18.0, 6.22]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 3.0667
+rot = [0.3, 18.0, 6.15]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 3.1
+rot = [0.17, 18.0, 6.09]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 3.1333
+rot = [0.08, 18.0, 6.04]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 3.1667
+rot = [0.02, 18.0, 6.01]
+ease = "linear"
+
+[[clips.cuddle.tracks.head]]
+t = 3.2
+rot = [0.0, 18.0, 6.0]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 0.0
+rot = [0.0, 22.0, -30.0]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 0.0333
+rot = [0.0, 22.0, -29.98]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 0.0667
+rot = [0.0, 22.0, -29.94]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 0.1
+rot = [0.0, 22.0, -29.87]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 0.1333
+rot = [0.0, 22.0, -29.78]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 0.1667
+rot = [0.0, 22.0, -29.66]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 0.2
+rot = [0.0, 22.0, -29.53]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 0.2333
+rot = [0.0, 22.0, -29.38]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 0.2667
+rot = [0.0, 22.0, -29.22]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 0.3
+rot = [0.0, 22.0, -29.05]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 0.3333
+rot = [0.0, 22.0, -28.87]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 0.3667
+rot = [0.0, 22.0, -28.69]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 0.4
+rot = [0.0, 22.0, -28.5]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 0.4333
+rot = [0.0, 22.0, -28.31]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 0.4667
+rot = [0.0, 22.0, -28.13]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 0.5
+rot = [0.0, 22.0, -27.95]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 0.5333
+rot = [0.0, 22.0, -27.78]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 0.5667
+rot = [0.0, 22.0, -27.62]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 0.6
+rot = [0.0, 22.0, -27.47]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 0.6333
+rot = [0.0, 22.0, -27.34]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 0.6667
+rot = [0.0, 22.0, -27.22]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 0.7
+rot = [0.0, 22.0, -27.13]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 0.7333
+rot = [0.0, 22.0, -27.06]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 0.7667
+rot = [0.0, 22.0, -27.02]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 0.8
+rot = [0.0, 22.0, -27.0]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 0.8333
+rot = [0.0, 22.0, -27.02]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 0.8667
+rot = [0.0, 22.0, -27.06]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 0.9
+rot = [0.0, 22.0, -27.13]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 0.9333
+rot = [0.0, 22.0, -27.22]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 0.9667
+rot = [0.0, 22.0, -27.34]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 1.0
+rot = [0.0, 22.0, -27.47]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 1.0333
+rot = [0.0, 22.0, -27.62]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 1.0667
+rot = [0.0, 22.0, -27.78]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 1.1
+rot = [0.0, 22.0, -27.95]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 1.1333
+rot = [0.0, 22.0, -28.13]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 1.1667
+rot = [0.0, 22.0, -28.31]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 1.2
+rot = [0.0, 22.0, -28.5]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 1.2333
+rot = [0.0, 22.0, -28.69]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 1.2667
+rot = [0.0, 22.0, -28.87]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 1.3
+rot = [0.0, 22.0, -29.05]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 1.3333
+rot = [0.0, 22.0, -29.22]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 1.3667
+rot = [0.0, 22.0, -29.38]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 1.4
+rot = [0.0, 22.0, -29.53]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 1.4333
+rot = [0.0, 22.0, -29.66]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 1.4667
+rot = [0.0, 22.0, -29.78]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 1.5
+rot = [0.0, 22.0, -29.87]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 1.5333
+rot = [0.0, 22.0, -29.94]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 1.5667
+rot = [0.0, 22.0, -29.98]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 1.6
+rot = [0.0, 22.0, -30.0]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 1.6333
+rot = [0.0, 22.0, -29.98]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 1.6667
+rot = [0.0, 22.0, -29.94]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 1.7
+rot = [0.0, 22.0, -29.87]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 1.7333
+rot = [0.0, 22.0, -29.78]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 1.7667
+rot = [0.0, 22.0, -29.66]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 1.8
+rot = [0.0, 22.0, -29.53]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 1.8333
+rot = [0.0, 22.0, -29.38]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 1.8667
+rot = [0.0, 22.0, -29.22]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 1.9
+rot = [0.0, 22.0, -29.05]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 1.9333
+rot = [0.0, 22.0, -28.87]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 1.9667
+rot = [0.0, 22.0, -28.69]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 2.0
+rot = [0.0, 22.0, -28.5]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 2.0333
+rot = [0.0, 22.0, -28.31]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 2.0667
+rot = [0.0, 22.0, -28.13]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 2.1
+rot = [0.0, 22.0, -27.95]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 2.1333
+rot = [0.0, 22.0, -27.78]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 2.1667
+rot = [0.0, 22.0, -27.62]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 2.2
+rot = [0.0, 22.0, -27.47]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 2.2333
+rot = [0.0, 22.0, -27.34]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 2.2667
+rot = [0.0, 22.0, -27.22]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 2.3
+rot = [0.0, 22.0, -27.13]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 2.3333
+rot = [0.0, 22.0, -27.06]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 2.3667
+rot = [0.0, 22.0, -27.02]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 2.4
+rot = [0.0, 22.0, -27.0]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 2.4333
+rot = [0.0, 22.0, -27.02]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 2.4667
+rot = [0.0, 22.0, -27.06]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 2.5
+rot = [0.0, 22.0, -27.13]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 2.5333
+rot = [0.0, 22.0, -27.22]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 2.5667
+rot = [0.0, 22.0, -27.34]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 2.6
+rot = [0.0, 22.0, -27.47]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 2.6333
+rot = [0.0, 22.0, -27.62]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 2.6667
+rot = [0.0, 22.0, -27.78]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 2.7
+rot = [0.0, 22.0, -27.95]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 2.7333
+rot = [0.0, 22.0, -28.13]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 2.7667
+rot = [0.0, 22.0, -28.31]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 2.8
+rot = [0.0, 22.0, -28.5]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 2.8333
+rot = [0.0, 22.0, -28.69]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 2.8667
+rot = [0.0, 22.0, -28.87]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 2.9
+rot = [0.0, 22.0, -29.05]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 2.9333
+rot = [0.0, 22.0, -29.22]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 2.9667
+rot = [0.0, 22.0, -29.38]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 3.0
+rot = [0.0, 22.0, -29.53]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 3.0333
+rot = [0.0, 22.0, -29.66]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 3.0667
+rot = [0.0, 22.0, -29.78]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 3.1
+rot = [0.0, 22.0, -29.87]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 3.1333
+rot = [0.0, 22.0, -29.94]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 3.1667
+rot = [0.0, 22.0, -29.98]
+ease = "linear"
+
+[[clips.cuddle.tracks.neck]]
+t = 3.2
+rot = [0.0, 22.0, -30.0]
+ease = "linear"
+
+[clips.nap]
+length = 3.2
+looping = true
+
+[[clips.nap.tracks.head]]
+t = 0.0
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 0.0333
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 0.0667
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 0.1
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 0.1333
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 0.1667
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 0.2
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 0.2333
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 0.2667
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 0.3
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 0.3333
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 0.3667
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 0.4
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 0.4333
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 0.4667
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 0.5
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 0.5333
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 0.5667
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 0.6
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 0.6333
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 0.6667
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 0.7
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 0.7333
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 0.7667
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 0.8
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 0.8333
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 0.8667
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 0.9
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 0.9333
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 0.9667
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 1.0
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 1.0333
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 1.0667
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 1.1
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 1.1333
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 1.1667
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 1.2
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 1.2333
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 1.2667
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 1.3
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 1.3333
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 1.3667
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 1.4
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 1.4333
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 1.4667
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 1.5
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 1.5333
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 1.5667
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 1.6
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 1.6333
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 1.6667
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 1.7
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 1.7333
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 1.7667
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 1.8
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 1.8333
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 1.8667
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 1.9
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 1.9333
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 1.9667
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 2.0
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 2.0333
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 2.0667
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 2.1
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 2.1333
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 2.1667
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 2.2
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 2.2333
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 2.2667
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 2.3
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 2.3333
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 2.3667
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 2.4
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 2.4333
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 2.4667
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 2.5
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 2.5333
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 2.5667
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 2.6
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 2.6333
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 2.6667
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 2.7
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 2.7333
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 2.7667
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 2.8
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 2.8333
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 2.8667
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 2.9
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 2.9333
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 2.9667
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 3.0
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 3.0333
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 3.0667
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 3.1
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 3.1333
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 3.1667
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.head]]
+t = 3.2
+rot = [0.0, -6.0, 6.0]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 0.0
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 0.0333
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 0.0667
+rot = [0.0, 0.0, 0.01]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 0.1
+rot = [0.0, 0.0, 0.01]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 0.1333
+rot = [0.0, 0.0, 0.02]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 0.1667
+rot = [0.0, 0.0, 0.04]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 0.2
+rot = [0.0, 0.0, 0.05]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 0.2333
+rot = [0.0, 0.0, 0.07]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 0.2667
+rot = [0.0, 0.0, 0.09]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 0.3
+rot = [0.0, 0.0, 0.11]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 0.3333
+rot = [0.0, 0.0, 0.13]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 0.3667
+rot = [0.0, 0.0, 0.16]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 0.4
+rot = [0.0, 0.0, 0.19]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 0.4333
+rot = [0.0, 0.0, 0.22]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 0.4667
+rot = [0.0, 0.0, 0.25]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 0.5
+rot = [0.0, 0.0, 0.28]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 0.5333
+rot = [0.0, 0.0, 0.31]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 0.5667
+rot = [0.0, 0.0, 0.34]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 0.6
+rot = [0.0, 0.0, 0.38]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 0.6333
+rot = [0.0, 0.0, 0.42]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 0.6667
+rot = [0.0, 0.0, 0.45]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 0.7
+rot = [0.0, 0.0, 0.49]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 0.7333
+rot = [0.0, 0.0, 0.53]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 0.7667
+rot = [0.0, 0.0, 0.56]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 0.8
+rot = [0.0, 0.0, 0.6]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 0.8333
+rot = [0.0, 0.0, 0.64]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 0.8667
+rot = [0.0, 0.0, 0.67]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 0.9
+rot = [0.0, 0.0, 0.71]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 0.9333
+rot = [0.0, 0.0, 0.75]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 0.9667
+rot = [0.0, 0.0, 0.78]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 1.0
+rot = [0.0, 0.0, 0.82]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 1.0333
+rot = [0.0, 0.0, 0.86]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 1.0667
+rot = [0.0, 0.0, 0.89]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 1.1
+rot = [0.0, 0.0, 0.92]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 1.1333
+rot = [0.0, 0.0, 0.95]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 1.1667
+rot = [0.0, 0.0, 0.98]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 1.2
+rot = [0.0, 0.0, 1.01]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 1.2333
+rot = [0.0, 0.0, 1.04]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 1.2667
+rot = [0.0, 0.0, 1.07]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 1.3
+rot = [0.0, 0.0, 1.09]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 1.3333
+rot = [0.0, 0.0, 1.11]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 1.3667
+rot = [0.0, 0.0, 1.13]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 1.4
+rot = [0.0, 0.0, 1.15]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 1.4333
+rot = [0.0, 0.0, 1.16]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 1.4667
+rot = [0.0, 0.0, 1.18]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 1.5
+rot = [0.0, 0.0, 1.19]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 1.5333
+rot = [0.0, 0.0, 1.19]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 1.5667
+rot = [0.0, 0.0, 1.2]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 1.6
+rot = [0.0, 0.0, 1.2]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 1.6333
+rot = [0.0, 0.0, 1.2]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 1.6667
+rot = [0.0, 0.0, 1.19]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 1.7
+rot = [0.0, 0.0, 1.19]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 1.7333
+rot = [0.0, 0.0, 1.18]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 1.7667
+rot = [0.0, 0.0, 1.16]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 1.8
+rot = [0.0, 0.0, 1.15]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 1.8333
+rot = [0.0, 0.0, 1.13]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 1.8667
+rot = [0.0, 0.0, 1.11]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 1.9
+rot = [0.0, 0.0, 1.09]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 1.9333
+rot = [0.0, 0.0, 1.07]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 1.9667
+rot = [0.0, 0.0, 1.04]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 2.0
+rot = [0.0, 0.0, 1.01]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 2.0333
+rot = [0.0, 0.0, 0.98]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 2.0667
+rot = [0.0, 0.0, 0.95]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 2.1
+rot = [0.0, 0.0, 0.92]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 2.1333
+rot = [0.0, 0.0, 0.89]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 2.1667
+rot = [0.0, 0.0, 0.86]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 2.2
+rot = [0.0, 0.0, 0.82]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 2.2333
+rot = [0.0, 0.0, 0.78]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 2.2667
+rot = [0.0, 0.0, 0.75]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 2.3
+rot = [0.0, 0.0, 0.71]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 2.3333
+rot = [0.0, 0.0, 0.67]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 2.3667
+rot = [0.0, 0.0, 0.64]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 2.4
+rot = [0.0, 0.0, 0.6]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 2.4333
+rot = [0.0, 0.0, 0.56]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 2.4667
+rot = [0.0, 0.0, 0.53]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 2.5
+rot = [0.0, 0.0, 0.49]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 2.5333
+rot = [0.0, 0.0, 0.45]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 2.5667
+rot = [0.0, 0.0, 0.42]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 2.6
+rot = [0.0, 0.0, 0.38]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 2.6333
+rot = [0.0, 0.0, 0.34]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 2.6667
+rot = [0.0, 0.0, 0.31]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 2.7
+rot = [0.0, 0.0, 0.28]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 2.7333
+rot = [0.0, 0.0, 0.25]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 2.7667
+rot = [0.0, 0.0, 0.22]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 2.8
+rot = [0.0, 0.0, 0.19]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 2.8333
+rot = [0.0, 0.0, 0.16]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 2.8667
+rot = [0.0, 0.0, 0.13]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 2.9
+rot = [0.0, 0.0, 0.11]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 2.9333
+rot = [0.0, 0.0, 0.09]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 2.9667
+rot = [0.0, 0.0, 0.07]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 3.0
+rot = [0.0, 0.0, 0.05]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 3.0333
+rot = [0.0, 0.0, 0.04]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 3.0667
+rot = [0.0, 0.0, 0.02]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 3.1
+rot = [0.0, 0.0, 0.01]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 3.1333
+rot = [0.0, 0.0, 0.01]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 3.1667
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.nap.tracks.hips]]
+t = 3.2
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 0.0
+rot = [0.0, -10.0, -34.0]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 0.0333
+rot = [0.0, -10.0, -34.0]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 0.0667
+rot = [0.0, -10.0, -34.01]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 0.1
+rot = [0.0, -10.0, -34.02]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 0.1333
+rot = [0.0, -10.0, -34.04]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 0.1667
+rot = [0.0, -10.0, -34.06]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 0.2
+rot = [0.0, -10.0, -34.09]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 0.2333
+rot = [0.0, -10.0, -34.12]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 0.2667
+rot = [0.0, -10.0, -34.15]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 0.3
+rot = [0.0, -10.0, -34.18]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 0.3333
+rot = [0.0, -10.0, -34.22]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 0.3667
+rot = [0.0, -10.0, -34.27]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 0.4
+rot = [0.0, -10.0, -34.31]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 0.4333
+rot = [0.0, -10.0, -34.36]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 0.4667
+rot = [0.0, -10.0, -34.41]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 0.5
+rot = [0.0, -10.0, -34.46]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 0.5333
+rot = [0.0, -10.0, -34.52]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 0.5667
+rot = [0.0, -10.0, -34.57]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 0.6
+rot = [0.0, -10.0, -34.63]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 0.6333
+rot = [0.0, -10.0, -34.69]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 0.6667
+rot = [0.0, -10.0, -34.75]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 0.7
+rot = [0.0, -10.0, -34.81]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 0.7333
+rot = [0.0, -10.0, -34.88]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 0.7667
+rot = [0.0, -10.0, -34.94]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 0.8
+rot = [0.0, -10.0, -35.0]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 0.8333
+rot = [0.0, -10.0, -35.06]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 0.8667
+rot = [0.0, -10.0, -35.12]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 0.9
+rot = [0.0, -10.0, -35.19]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 0.9333
+rot = [0.0, -10.0, -35.25]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 0.9667
+rot = [0.0, -10.0, -35.31]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 1.0
+rot = [0.0, -10.0, -35.37]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 1.0333
+rot = [0.0, -10.0, -35.43]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 1.0667
+rot = [0.0, -10.0, -35.48]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 1.1
+rot = [0.0, -10.0, -35.54]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 1.1333
+rot = [0.0, -10.0, -35.59]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 1.1667
+rot = [0.0, -10.0, -35.64]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 1.2
+rot = [0.0, -10.0, -35.69]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 1.2333
+rot = [0.0, -10.0, -35.73]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 1.2667
+rot = [0.0, -10.0, -35.78]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 1.3
+rot = [0.0, -10.0, -35.82]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 1.3333
+rot = [0.0, -10.0, -35.85]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 1.3667
+rot = [0.0, -10.0, -35.88]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 1.4
+rot = [0.0, -10.0, -35.91]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 1.4333
+rot = [0.0, -10.0, -35.94]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 1.4667
+rot = [0.0, -10.0, -35.96]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 1.5
+rot = [0.0, -10.0, -35.98]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 1.5333
+rot = [0.0, -10.0, -35.99]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 1.5667
+rot = [0.0, -10.0, -36.0]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 1.6
+rot = [0.0, -10.0, -36.0]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 1.6333
+rot = [0.0, -10.0, -36.0]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 1.6667
+rot = [0.0, -10.0, -35.99]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 1.7
+rot = [0.0, -10.0, -35.98]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 1.7333
+rot = [0.0, -10.0, -35.96]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 1.7667
+rot = [0.0, -10.0, -35.94]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 1.8
+rot = [0.0, -10.0, -35.91]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 1.8333
+rot = [0.0, -10.0, -35.88]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 1.8667
+rot = [0.0, -10.0, -35.85]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 1.9
+rot = [0.0, -10.0, -35.82]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 1.9333
+rot = [0.0, -10.0, -35.78]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 1.9667
+rot = [0.0, -10.0, -35.73]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 2.0
+rot = [0.0, -10.0, -35.69]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 2.0333
+rot = [0.0, -10.0, -35.64]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 2.0667
+rot = [0.0, -10.0, -35.59]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 2.1
+rot = [0.0, -10.0, -35.54]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 2.1333
+rot = [0.0, -10.0, -35.48]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 2.1667
+rot = [0.0, -10.0, -35.43]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 2.2
+rot = [0.0, -10.0, -35.37]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 2.2333
+rot = [0.0, -10.0, -35.31]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 2.2667
+rot = [0.0, -10.0, -35.25]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 2.3
+rot = [0.0, -10.0, -35.19]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 2.3333
+rot = [0.0, -10.0, -35.12]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 2.3667
+rot = [0.0, -10.0, -35.06]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 2.4
+rot = [0.0, -10.0, -35.0]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 2.4333
+rot = [0.0, -10.0, -34.94]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 2.4667
+rot = [0.0, -10.0, -34.88]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 2.5
+rot = [0.0, -10.0, -34.81]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 2.5333
+rot = [0.0, -10.0, -34.75]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 2.5667
+rot = [0.0, -10.0, -34.69]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 2.6
+rot = [0.0, -10.0, -34.63]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 2.6333
+rot = [0.0, -10.0, -34.57]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 2.6667
+rot = [0.0, -10.0, -34.52]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 2.7
+rot = [0.0, -10.0, -34.46]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 2.7333
+rot = [0.0, -10.0, -34.41]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 2.7667
+rot = [0.0, -10.0, -34.36]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 2.8
+rot = [0.0, -10.0, -34.31]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 2.8333
+rot = [0.0, -10.0, -34.27]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 2.8667
+rot = [0.0, -10.0, -34.22]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 2.9
+rot = [0.0, -10.0, -34.18]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 2.9333
+rot = [0.0, -10.0, -34.15]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 2.9667
+rot = [0.0, -10.0, -34.12]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 3.0
+rot = [0.0, -10.0, -34.09]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 3.0333
+rot = [0.0, -10.0, -34.06]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 3.0667
+rot = [0.0, -10.0, -34.04]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 3.1
+rot = [0.0, -10.0, -34.02]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 3.1333
+rot = [0.0, -10.0, -34.01]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 3.1667
+rot = [0.0, -10.0, -34.0]
+ease = "linear"
+
+[[clips.nap.tracks.neck]]
+t = 3.2
+rot = [0.0, -10.0, -34.0]
+ease = "linear"
+
+[clips.rest]
+length = 3.2
+looping = true
+
+[[clips.rest.tracks.ear_l]]
+t = 0.0
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 0.0333
+rot = [0.0, 0.0, -0.03]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 0.0667
+rot = [0.0, 0.0, -0.11]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 0.1
+rot = [0.0, 0.0, -0.25]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 0.1333
+rot = [0.0, 0.0, -0.43]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 0.1667
+rot = [0.0, 0.0, -0.67]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 0.2
+rot = [0.0, 0.0, -0.95]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 0.2333
+rot = [0.0, 0.0, -1.27]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 0.2667
+rot = [0.0, 0.0, -1.63]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 0.3
+rot = [0.0, 0.0, -2.03]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 0.3333
+rot = [0.0, 0.0, -2.47]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 0.3667
+rot = [0.0, 0.0, -2.94]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 0.4
+rot = [0.0, 0.0, -3.44]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 0.4333
+rot = [0.0, 0.0, -3.97]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 0.4667
+rot = [0.0, 0.0, -4.52]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 0.5
+rot = [0.0, 0.0, -5.1]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 0.5333
+rot = [0.0, 0.0, -5.7]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 0.5667
+rot = [0.0, 0.0, -6.32]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 0.6
+rot = [0.0, 0.0, -6.96]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 0.6333
+rot = [0.0, 0.0, -7.61]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 0.6667
+rot = [0.0, 0.0, -8.28]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 0.7
+rot = [0.0, 0.0, -8.95]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 0.7333
+rot = [0.0, 0.0, -9.63]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 0.7667
+rot = [0.0, 0.0, -10.31]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 0.8
+rot = [0.0, 0.0, -11.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 0.8333
+rot = [0.0, 0.0, -11.69]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 0.8667
+rot = [0.0, 0.0, -12.37]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 0.9
+rot = [0.0, 0.0, -13.05]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 0.9333
+rot = [0.0, 0.0, -13.72]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 0.9667
+rot = [0.0, 0.0, -14.39]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 1.0
+rot = [0.0, 0.0, -15.04]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 1.0333
+rot = [0.0, 0.0, -15.68]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 1.0667
+rot = [0.0, 0.0, -16.3]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 1.1
+rot = [0.0, 0.0, -16.9]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 1.1333
+rot = [0.0, 0.0, -17.48]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 1.1667
+rot = [0.0, 0.0, -18.03]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 1.2
+rot = [0.0, 0.0, -18.56]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 1.2333
+rot = [0.0, 0.0, -19.06]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 1.2667
+rot = [0.0, 0.0, -19.53]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 1.3
+rot = [0.0, 0.0, -19.97]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 1.3333
+rot = [0.0, 0.0, -20.37]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 1.3667
+rot = [0.0, 0.0, -20.73]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 1.4
+rot = [0.0, 0.0, -21.05]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 1.4333
+rot = [0.0, 0.0, -21.33]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 1.4667
+rot = [0.0, 0.0, -21.57]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 1.5
+rot = [0.0, 0.0, -21.75]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 1.5333
+rot = [0.0, 0.0, -21.89]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 1.5667
+rot = [0.0, 0.0, -21.97]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 1.6
+rot = [0.0, 0.0, -22.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 1.6333
+rot = [0.0, 0.0, -19.22]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 1.6667
+rot = [0.0, 0.0, -12.83]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 1.7
+rot = [0.0, 0.0, -5.7]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 1.7333
+rot = [0.0, 0.0, -0.75]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 1.7667
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 1.8
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 1.8333
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 1.8667
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 1.9
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 1.9333
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 1.9667
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 2.0
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 2.0333
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 2.0667
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 2.1
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 2.1333
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 2.1667
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 2.2
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 2.2333
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 2.2667
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 2.3
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 2.3333
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 2.3667
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 2.4
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 2.4333
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 2.4667
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 2.5
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 2.5333
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 2.5667
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 2.6
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 2.6333
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 2.6667
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 2.7
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 2.7333
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 2.7667
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 2.8
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 2.8333
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 2.8667
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 2.9
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 2.9333
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 2.9667
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 3.0
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 3.0333
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 3.0667
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 3.1
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 3.1333
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 3.1667
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.ear_l]]
+t = 3.2
+rot = [0.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 0.0
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 0.0333
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 0.0667
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 0.1
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 0.1333
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 0.1667
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 0.2
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 0.2333
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 0.2667
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 0.3
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 0.3333
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 0.3667
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 0.4
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 0.4333
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 0.4667
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 0.5
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 0.5333
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 0.5667
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 0.6
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 0.6333
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 0.6667
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 0.7
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 0.7333
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 0.7667
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 0.8
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 0.8333
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 0.8667
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 0.9
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 0.9333
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 0.9667
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 1.0
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 1.0333
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 1.0667
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 1.1
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 1.1333
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 1.1667
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 1.2
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 1.2333
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 1.2667
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 1.3
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 1.3333
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 1.3667
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 1.4
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 1.4333
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 1.4667
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 1.5
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 1.5333
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 1.5667
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 1.6
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 1.6333
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 1.6667
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 1.7
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 1.7333
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 1.7667
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 1.8
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 1.8333
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 1.8667
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 1.9
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 1.9333
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 1.9667
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 2.0
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 2.0333
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 2.0667
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 2.1
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 2.1333
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 2.1667
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 2.2
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 2.2333
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 2.2667
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 2.3
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 2.3333
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 2.3667
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 2.4
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 2.4333
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 2.4667
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 2.5
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 2.5333
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 2.5667
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 2.6
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 2.6333
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 2.6667
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 2.7
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 2.7333
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 2.7667
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 2.8
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 2.8333
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 2.8667
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 2.9
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 2.9333
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 2.9667
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 3.0
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 3.0333
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 3.0667
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 3.1
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 3.1333
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 3.1667
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.head]]
+t = 3.2
+rot = [0.0, -4.0, 2.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 0.0
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 0.0333
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 0.0667
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 0.1
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 0.1333
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 0.1667
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 0.2
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 0.2333
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 0.2667
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 0.3
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 0.3333
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 0.3667
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 0.4
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 0.4333
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 0.4667
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 0.5
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 0.5333
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 0.5667
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 0.6
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 0.6333
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 0.6667
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 0.7
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 0.7333
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 0.7667
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 0.8
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 0.8333
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 0.8667
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 0.9
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 0.9333
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 0.9667
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 1.0
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 1.0333
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 1.0667
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 1.1
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 1.1333
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 1.1667
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 1.2
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 1.2333
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 1.2667
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 1.3
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 1.3333
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 1.3667
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 1.4
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 1.4333
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 1.4667
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 1.5
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 1.5333
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 1.5667
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 1.6
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 1.6333
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 1.6667
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 1.7
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 1.7333
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 1.7667
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 1.8
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 1.8333
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 1.8667
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 1.9
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 1.9333
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 1.9667
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 2.0
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 2.0333
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 2.0667
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 2.1
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 2.1333
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 2.1667
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 2.2
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 2.2333
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 2.2667
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 2.3
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 2.3333
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 2.3667
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 2.4
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 2.4333
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 2.4667
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 2.5
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 2.5333
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 2.5667
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 2.6
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 2.6333
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 2.6667
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 2.7
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 2.7333
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 2.7667
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 2.8
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 2.8333
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 2.8667
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 2.9
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 2.9333
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 2.9667
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 3.0
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 3.0333
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 3.0667
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 3.1
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 3.1333
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 3.1667
+rot = [0.0, -6.0, -4.0]
+ease = "linear"
+
+[[clips.rest.tracks.neck]]
+t = 3.2
+rot = [0.0, -6.0, -4.0]
+ease = "linear"

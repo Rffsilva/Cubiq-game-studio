@@ -1,0 +1,8 @@
+model set_28 "a piece of the house"
+output smooth size=512 faces=4000
+style anime outline=1
+color pink_soft #e1acb0 rough=1
+part main at=0,0,0
+  box at=0.000,0.094,0.000 size=2.690,0.277,3.890 round=0.120 color=pink_soft
+part bit on main at=0,0.1,0
+  ball at=0,0,0 size=0.02 color=pink_soft

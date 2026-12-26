@@ -1,0 +1,42 @@
+format = 1
+model = "7bebd0d69f0da5a3506d746c695cc897"
+size = [
+    10,
+    9,
+    11,
+]
+solid = 260
+description = "a broken piece of floor"
+source = "written in Clay (assets/clay/rock.clay)"
+created = "2026-12-24T23:27:22Z"
+materials = [
+    [
+    307,
+    152,
+],
+    [
+    310,
+    62,
+],
+    [
+    308,
+    17,
+],
+    [
+    309,
+    16,
+],
+    [
+    306,
+    13,
+],
+]
+
+[fine]
+model = "d1ce1b2d95eb66c788633d37c04dd7a1"
+size = [
+    76,
+    70,
+    82,
+]
+detail = 8

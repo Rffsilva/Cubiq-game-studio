@@ -1,0 +1,116 @@
+{
+ "description": "Your human fills the bowl in the morning; go to the kitchen and eat from it",
+ "world": "house",
+ "bots": [
+  "tom"
+ ],
+ "steps": [
+  {
+   "ticks": 450,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 200,
+   "inputs": [
+    {
+     "bot": "tom",
+     "toward": [
+      24.8,
+      0,
+      28
+     ],
+     "run": true
+    }
+   ],
+   "until": {
+    "bot": "tom",
+    "arrived": true
+   }
+  },
+  {
+   "ticks": 200,
+   "inputs": [
+    {
+     "bot": "tom",
+     "toward": [
+      44,
+      0,
+      24
+     ],
+     "run": true
+    }
+   ],
+   "until": {
+    "bot": "tom",
+    "arrived": true
+   }
+  },
+  {
+   "ticks": 240,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 200,
+   "inputs": [
+    {
+     "bot": "tom",
+     "toward": [
+      45.2,
+      0,
+      21.6
+     ],
+     "run": true
+    }
+   ],
+   "until": {
+    "bot": "tom",
+    "arrived": true
+   }
+  },
+  {
+   "ticks": 2,
+   "inputs": [
+    {
+     "bot": "tom",
+     "act": "interact"
+    }
+   ]
+  },
+  {
+   "ticks": 200,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  }
+ ],
+ "expect": [
+  {
+   "expect": "no_errors"
+  },
+  {
+   "expect": "heard",
+   "sound": "pour",
+   "bot": "tom"
+  },
+  {
+   "expect": "heard",
+   "sound": "eat",
+   "bot": "tom"
+  },
+  {
+   "expect": "heard",
+   "sound": "done_chime",
+   "bot": "tom"
+  }
+ ]
+}

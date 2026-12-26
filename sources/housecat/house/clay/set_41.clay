@@ -1,0 +1,41 @@
+model set_41 "a piece of the house"
+output smooth size=512 faces=4000
+style anime outline=1
+color walnut #a87a55 rough=1
+color walnut_dark #8a6044 rough=1
+color black_soft #4a4a55 rough=1
+color screen_off #39414c rough=1
+color steel_soft #ccd2d3 rough=1
+color yellow_soft #ebce7f rough=1
+color paper #f3efe4 rough=1
+color lamp_shade #eedebc rough=1
+part main at=0,0,0
+  box at=0.000,2.850,0.000 size=8.590,0.390,3.690 round=0.100 color=walnut
+  box at=-3.100,1.350,0.000 size=1.990,2.790,3.290 round=0.070 color=walnut_dark
+  cyl 3.850,-0.045,-1.400 3.850,2.745,-1.400 r=0.205,0.245 round=0.050 color=walnut_dark
+  cyl 3.850,-0.045,1.400 3.850,2.745,1.400 r=0.205,0.245 round=0.050 color=walnut_dark
+  cyl 3.850,-0.045,-1.400 3.850,2.745,-1.400 r=0.205,0.245 round=0.050 color=walnut_dark
+  cyl 3.850,-0.045,1.400 3.850,2.745,1.400 r=0.205,0.245 round=0.050 color=walnut_dark
+  box at=-3.100,0.625,1.610 size=1.590,0.740,0.190 round=0.070 color=walnut
+  box at=-3.100,1.425,1.610 size=1.590,0.740,0.190 round=0.070 color=walnut
+  box at=-3.100,2.225,1.610 size=1.590,0.740,0.190 round=0.070 color=walnut
+  box at=0.150,3.050,-0.750 size=1.890,0.190,0.990 round=0.070 color=black_soft
+  box at=0.150,3.450,-0.800 size=0.290,0.790,0.290 round=0.070 color=black_soft
+  box at=0.150,4.700,-0.875 size=3.890,2.290,0.340 round=0.080 color=black_soft
+  box at=0.150,4.700,-0.745 size=3.650,2.050,0.160 round=0.070 color=screen_off
+  box at=0.150,3.050,0.650 size=2.690,0.190,0.790 round=0.070 color=black_soft
+  box at=0.150,3.120,0.650 size=2.490,0.130,0.590 round=0.064 color=steel_soft
+  box at=-3.200,3.030,0.050 size=1.590,0.150,1.990 round=0.070 color=yellow_soft
+  box at=-3.150,3.090,0.000 size=1.590,0.150,1.990 round=0.070 color=paper
+  box at=-3.100,3.150,-0.050 size=1.590,0.150,1.990 round=0.070 color=paper
+  box at=-3.050,3.210,-0.100 size=1.590,0.150,1.990 round=0.070 color=yellow_soft
+  box at=-3.000,3.270,-0.150 size=1.590,0.150,1.990 round=0.070 color=paper
+  box at=-2.950,3.330,-0.200 size=1.590,0.150,1.990 round=0.070 color=paper
+  box at=-2.900,3.390,-0.250 size=1.590,0.150,1.990 round=0.070 color=yellow_soft
+  box at=-2.850,3.450,-0.300 size=1.590,0.150,1.990 round=0.070 color=paper
+  box at=-2.800,3.510,-0.350 size=1.590,0.150,1.990 round=0.070 color=paper
+  cyl 3.250,2.955,-0.700 3.250,3.195,-0.700 r=0.355,0.355 round=0.050 color=walnut_dark
+  cyl 3.250,2.955,-0.700 3.250,4.245,-0.700 r=0.135,0.135 round=0.050 color=walnut_dark
+  cyl 3.250,4.155,-0.700 3.250,4.995,-0.700 r=0.545,0.395 round=0.050 color=lamp_shade
+part bit on main at=0,0.1,0
+  ball at=0,0,0 size=0.02 color=walnut

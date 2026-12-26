@@ -1,0 +1,38 @@
+format = 1
+model = "d6fe7a4a75eceadf76c0b6a25975cbb1"
+size = [
+    21,
+    15,
+    21,
+]
+solid = 146
+description = "part of the model wasp_fight"
+source = "part of assets/clay/wasp_fight.clay"
+created = "2026-12-24T23:27:18Z"
+materials = [
+    [
+    285,
+    108,
+],
+    [
+    286,
+    30,
+],
+    [
+    296,
+    6,
+],
+    [
+    284,
+    2,
+],
+]
+
+[fine]
+model = "1c4b9f2caeb6d81a3082ea123d5d701d"
+size = [
+    84,
+    59,
+    84,
+]
+detail = 4

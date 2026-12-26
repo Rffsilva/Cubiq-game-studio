@@ -1,0 +1,58 @@
+format = 1
+model = "3a74f3b4afac5dd1a2dabce0eca4ff53"
+size = [
+    5,
+    5,
+    5,
+]
+solid = 81
+description = "a jingly ball"
+source = "written in Clay (assets/clay/prop_ball.clay)"
+created = "2026-12-24T23:27:09Z"
+materials = [
+    [
+    440,
+    26,
+],
+    [
+    437,
+    22,
+],
+    [
+    430,
+    21,
+],
+    [
+    432,
+    3,
+],
+    [
+    435,
+    3,
+],
+    [
+    427,
+    2,
+],
+    [
+    429,
+    2,
+],
+    [
+    426,
+    1,
+],
+    [
+    431,
+    1,
+],
+]
+
+[fine]
+model = "fa37ab29655b698eacde3f53c1ec054c"
+size = [
+    20,
+    20,
+    20,
+]
+detail = 4

@@ -1,0 +1,33 @@
+model mouse "a small grey house mouse"
+output smooth size=512 faces=4000
+style anime outline=1
+color fur #8f8a86 to=#a39c95 along=up rough=1
+color belly #d8cfc4 rough=1
+color pink #e3a09a rough=1
+color eye #0d0c0e rough=1
+meant head=1 ear=2 leg=2 arm=2 tail=1
+part hips at=-0.1,0.13,0
+  ball at=0.0,0.02,0 size=0.3,0.24,0.24 color=fur
+  paint ball at=0,-0.1,0 size=0.3,0.08,0.16 blend=0.02 color=belly
+part chest on hips at=0.14,0.0,0 melt=0.05
+  ball at=0.02,0.0,0 size=0.24,0.2,0.19 color=fur
+  paint ball at=0.02,-0.09,0 size=0.3,0.08,0.14 blend=0.02 color=belly
+part head on chest at=0.12,0.05,0 melt=0.04
+  ball at=0.04,0.0,0 size=0.18,0.15,0.15 color=fur
+  tube 0.06,-0.01,0 0.16,-0.03,0 r=0.055,0.018 blend=0.02 color=fur
+  ball at=0.168,-0.028,0 size=0.028 color=pink
+  ball at=0.085,0.028,0.054 size=0.04 pair color=eye
+part whiskers on head at=0.13,-0.03,0.015 pair
+  tube 0,0,0 -0.02,0.012*i-0.004,0.07 r=0.0025 copies=2 color=belly
+part ear on head at=0.0,0.055,0.045 pair melt=0.015
+  ball at=0,0.035,0.02 size=0.03,0.11,0.1 color=fur
+  ball at=0.012,0.035,0.022 size=0.02,0.08,0.07 color=pink
+part arm on chest at=0.06,-0.05,0.06 pair melt=0.015
+  tube 0,0.01,0 0.01,-0.07,0 0.04,-0.075,0 r=0.022,0.013,0.013 color=pink
+part leg on hips at=-0.03,-0.03,0.085 pair melt=0.03
+  ball at=0,0,0 size=0.14,0.13,0.07 color=fur
+  tube -0.02,-0.06,0.01 0.05,-0.088,0.015 r=0.017,0.013 color=pink
+part tail on hips at=-0.14,0,0 melt=0.02
+  tube 0.02,0,0 -0.1,-0.06,0.01 -0.2,-0.08,-0.02 r=0.017,0.013,0.01 color=pink
+part tail2 on tail at=-0.2,-0.08,-0.02 melt=0.01
+  tube 0.01,0,0 -0.12,0.0,0.03 -0.24,0.03,0.0 r=0.01,0.008,0.004 color=pink

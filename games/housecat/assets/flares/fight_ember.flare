@@ -1,0 +1,16 @@
+flare fight_ember "the room is gone: a wall of fire behind the two of them, as long as it runs"
+loop 1.2
+drawn 12
+color main #2a060d
+color core #57101a
+color edge #120208
+color red #c81e12
+color orange #ec7a14
+color yellow #f6cf2c
+color pale #fff3b8
+at 0 backdrop of=burst life=1.2 rough=0.6 points=40 flow=1
+at 0-1.2 star rate=8 life=0.24 size=6.4..7.2 points=19 width=0.62 rough=1 core=red color=red edge=red behind=2.6
+at 0-1.2 star rate=8 life=0.24 size=4.6..5.3 points=17 width=0.6 rough=1 core=orange color=orange edge=orange behind=2.5
+at 0-1.2 star rate=8 life=0.24 size=3..3.6 points=15 width=0.5 rough=1 core=yellow color=yellow edge=yellow behind=2.4
+at 0-1.2 star rate=8 life=0.24 size=1.1..1.5 points=9 width=0.6 rough=1 core=pale color=pale edge=pale behind=2.3
+at 0-1.2 spark rate=16 within=body area=4 dir=up speed=1..4 life=0.5..0.9 size=0.03..0.06 stretch=5 core=yellow color=yellow edge=yellow

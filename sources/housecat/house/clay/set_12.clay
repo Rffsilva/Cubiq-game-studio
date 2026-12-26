@@ -1,0 +1,17 @@
+model set_12 "a piece of the house"
+output smooth size=512 faces=4000
+style anime outline=1
+color cloth_teal #6fa3a3 rough=1
+color walnut_dark #8a6044 rough=1
+part main at=0,0,0
+  box at=0.000,0.850,-0.000 size=4.090,0.990,3.590 round=0.220 color=cloth_teal
+  box at=0.000,2.150,1.275 size=4.090,3.190,1.140 round=0.420 color=cloth_teal
+  box at=-1.575,1.550,-0.000 size=0.940,1.990,3.590 round=0.400 color=cloth_teal
+  box at=1.575,1.550,-0.000 size=0.940,1.990,3.590 round=0.400 color=cloth_teal
+  box at=0.000,1.525,-0.475 size=2.390,0.740,2.740 round=0.270 color=cloth_teal
+  cyl -1.600,-0.045,-1.350 -1.600,0.545,-1.350 r=0.165,0.195 round=0.050 color=walnut_dark
+  cyl -1.600,-0.045,1.350 -1.600,0.545,1.350 r=0.165,0.195 round=0.050 color=walnut_dark
+  cyl 1.600,-0.045,-1.350 1.600,0.545,-1.350 r=0.165,0.195 round=0.050 color=walnut_dark
+  cyl 1.600,-0.045,1.350 1.600,0.545,1.350 r=0.165,0.195 round=0.050 color=walnut_dark
+part bit on main at=0,0.1,0
+  ball at=0,0,0 size=0.02 color=cloth_teal

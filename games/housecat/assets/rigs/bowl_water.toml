@@ -1,0 +1,10 @@
+description = "his water bowl"
+smooth = "clay/bowl_water"
+
+[[parts]]
+name = "main"
+model = "bowl_water--main"
+pivot = [0.0, 0.0, 0.0]
+offset = [0.0, 0.1875, 0.0]
+
+[clips]

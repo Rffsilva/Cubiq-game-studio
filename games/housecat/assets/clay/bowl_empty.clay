@@ -1,0 +1,9 @@
+model bowl_empty "his food bowl, full"
+output smooth size=512 faces=4000
+style anime outline=1
+color red #d9584f rough=1
+color deep #b8413c rough=1
+part main at=0,0,0
+  lathe 0,0 0.68,0.0 0.7,0.04 0.6,0.34 0.57,0.37 0.53,0.34 0.5,0.2 0,0.2 color=red
+part bit on main at=0,0.1,0
+  ball at=0,0,0 size=0.02 color=red

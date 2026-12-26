@@ -1,0 +1,30 @@
+format = 1
+model = "788942a875b7e246b093ae81c18678bc"
+size = [
+    6,
+    10,
+    5,
+]
+solid = 81
+description = "part of the model cat_fight"
+source = "part of assets/clay/cat_fight.clay"
+created = "2026-12-24T23:27:07Z"
+materials = [
+    [
+    274,
+    79,
+],
+    [
+    258,
+    2,
+],
+]
+
+[fine]
+model = "2be646b70fd9150795af320ffc69fda5"
+size = [
+    46,
+    80,
+    38,
+]
+detail = 8
