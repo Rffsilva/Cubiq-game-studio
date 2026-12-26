@@ -9,6 +9,7 @@
 -- zombies' way finding (zombies.luau) read and change the same buffer.
 
 local kit = require("kit/core")
+local saves = require("saves")
 local health = require("kit/health")
 
 local M = {}
@@ -23,27 +24,27 @@ M.CODE = { AIR = AIR, WALL = WALL, FRAME = FRAME, FLOOR = FLOOR, ROOF = ROOF, GL
 -- street: what lies underfoot; under: what the city stands on.
 M.LIST = {
     {
-        id = "harrowgate", name = "Harrowgate", biome = "plains", at = { 100, -280 }, about = "a market town of timber and plaster",
+        id = "harrowgate", name = "Harrowgate", biome = "plains", at = { 0, 0 }, about = "a market town of timber and plaster",
         mats = { "city_plaster", "city_beam", "city_planks", "city_redtile", "glass", "city_cobble", "city_beam", "lantern_light", "cloth_red", "city_plaster", "planks" },
         hp = { 34, 60, 40, 26, 5, 100, 50, 5, 6, 16, 45 }, ground = "grass", street = "city_cobble", under = "dirt", zombie = "zombie_farmer",
     },
     {
-        id = "rootholm", name = "Rootholm", biome = "forest", at = { 0, -422 }, about = "a town hung in giant trees",
+        id = "rootholm", name = "Rootholm", biome = "forest", at = { 0, 0 }, about = "a town hung in giant trees",
         mats = { "city_log", "city_trunk", "city_planks", "city_moss", "glass", "city_cobble", "city_rope", "glowshard", "lib_leaf", "city_log", "planks" },
         hp = { 42, 70, 36, 18, 5, 100, 30, 5, 4, 16, 45 }, ground = "grass", street = "dirt", under = "dirt", zombie = "zombie_moss",
     },
     {
-        id = "cinderforge", name = "Cinderforge", biome = "mountains", at = { -96, 222 }, about = "a foundry town of brick and iron",
+        id = "cinderforge", name = "Cinderforge", biome = "mountains", at = { 0, 0 }, about = "a foundry town of brick and iron",
         mats = { "city_brick", "city_steel", "city_concrete", "city_slate", "glass", "city_blocks", "city_rust", "lib_ember", "city_rust", "city_brick", "planks" },
         hp = { 62, 130, 80, 40, 5, 110, 90, 5, 40, 24, 45 }, ground = "city_gravel", street = "city_blocks", under = "rock", zombie = "zombie_smith",
     },
     {
-        id = "sunspire", name = "Sunspire", biome = "desert", at = { -360, -140 }, about = "a walled town of sun-dried clay",
+        id = "sunspire", name = "Sunspire", biome = "desert", at = { 0, 0 }, about = "a walled town of sun-dried clay",
         mats = { "city_adobe", "city_beam", "city_adobe_d", "city_teal", "glass", "city_sandstone", "city_gold", "lantern_light", "city_awning", "city_adobe", "planks" },
         hp = { 38, 60, 38, 45, 5, 85, 45, 5, 6, 16, 45 }, ground = "sand", street = "city_sandstone", under = "sand", zombie = "zombie_dust",
     },
     {
-        id = "frostport", name = "Frostport", biome = "tundra", at = { -190, 14 }, about = "a frozen city of concrete and glass",
+        id = "frostport", name = "Frostport", biome = "tundra", at = { 0, 0 }, about = "a frozen city of concrete and glass",
         mats = { "city_concrete", "city_steel", "city_concrete", "snow", "city_pane", "city_blocks", "city_rust", "city_lamp", "su_ice", "city_concrete", "planks" },
         hp = { 80, 140, 80, 14, 8, 120, 70, 5, 20, 26, 45 }, ground = "snow", street = "asphalt", under = "rock", zombie = "zombie_frost",
     },
@@ -232,7 +233,7 @@ local function weigh(c, b)
     end
 end
 
-local function build(c, ground, breathe)
+local function build(c, ground, breathe, found)
     local ys = {}
     for dx = -40, 40, 16 do
         for dz = -40, 40, 16 do
@@ -241,7 +242,8 @@ local function build(c, ground, breathe)
         end
     end
     table.sort(ys)
-    c.oy = math.max(3, ys[math.ceil(#ys / 2)])
+    c.oy = found[c.id] or math.max(3, ys[math.ceil(#ys / 2)])
+    found[c.id] = c.oy
     local x0, y, z0 = c.ox, c.oy, c.oz
     -- a level place, with terraces up or down to the land around
     for k = 9, 1, -1 do
@@ -270,20 +272,31 @@ local function build(c, ground, breathe)
     c.ready = true
 end
 
--- Build them all, a little each tick.
-function M.setup(ground)
+-- Build the cities of a world, a little each tick: at[id] = { x, z } (lands.luau).
+local turn = 0
+function M.place(at, ground)
+    turn += 1
+    local mine = turn
+    M.built = false
+    for _, c in M.LIST do
+        c.at, c.ready = at[c.id], false
+        c.ox, c.oz = c.at[1] - S / 2, c.at[2] - S / 2
+    end
     local job = coroutine.create(function()
         for _, c in M.LIST do
             build(c, ground, function()
                 if game.time_left() < 38 then
                     coroutine.yield()
                 end
-            end)
+            end, at.found)
             coroutine.yield()
         end
         M.built = true
     end)
     local function go()
+        if turn ~= mine then
+            return -- the world was closed meanwhile
+        end
         local ok, err = coroutine.resume(job)
         if not ok then
             error(err)
@@ -294,8 +307,14 @@ function M.setup(ground)
     game.after(0.1, go)
 end
 
-for _, c in M.LIST do
-    c.ox, c.oz = c.at[1] - S / 2, c.at[2] - S / 2
+-- The world is closed.
+function M.clear()
+    turn += 1
+    M.built = false
+    for _, c in M.LIST do
+        c.ready, c.cells = false, nil
+    end
+    pending, first = {}, 1
 end
 
 function M.waiting()
@@ -308,7 +327,7 @@ end
 function M.at(x, z, more)
     more = more or 0
     for _, c in M.LIST do
-        if x >= c.ox - more and z >= c.oz - more and x < c.ox + S + more and z < c.oz + S + more then
+        if c.ox and x >= c.ox - more and z >= c.oz - more and x < c.ox + S + more and z < c.oz + S + more then
             return c
         end
     end
@@ -652,7 +671,7 @@ end
 function M.next(p, pos)
     local best, far
     for _, c in M.LIST do
-        if c.ready and not game.data(p, "city_" .. c.id) then
+        if c.ready and not saves.data(p, "city_" .. c.id) then
             local d = math.sqrt((pos.x - c.at[1]) ^ 2 + (pos.z - c.at[2]) ^ 2)
             if not far or d < far then
                 best, far = c, d

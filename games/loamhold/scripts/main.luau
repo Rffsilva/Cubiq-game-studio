@@ -14,7 +14,6 @@ local health = require("kit/health")
 local items = require("items")
 local bag = require("bag")
 local land = require("land")
-local old = require("old")
 local classes = require("classes")
 local combat = require("combat")
 local spells = require("spells")
@@ -28,6 +27,12 @@ local gear = require("gear")
 local moves = require("moves")
 local city = require("city")
 local zombies = require("zombies")
+local saves = require("saves")
+local lands = require("lands")
+local worlds = require("worlds")
+local heroes = require("heroes")
+local title = require("title")
+local dev = require("dev")
 local I, B = items.I, items.B
 
 game.set_digging(false) -- the engine's fine-voxel digging is replaced by blocks
@@ -41,6 +46,7 @@ local REACH = 5
 local DAY_MINUTES = 14
 local BAG = 36 -- slots 1 to 9 are the hotbar
 local SLOTS = 40 -- 37 to 40: helmet, chestplate, leggings, boots
+local KEYS = { key0 = { "R", "0" }, own_menu = true, controls = { dev = "F3" } }
 
 ---------------------------------------------------------------- players
 
@@ -86,13 +92,13 @@ local function flag(p, key)
         s.did = s.did or {}
         if not s.did[key] then
             s.did[key] = true
-            game.set_data(p, key, nil)
+            saves.set_data(p, key, nil)
             game.track(key, p)
         end
         return
     end
-    if not game.data(p, key) then
-        game.set_data(p, key, true)
+    if not saves.data(p, key) then
+        saves.set_data(p, key, true)
         game.track(key, p)
     end
 end
@@ -132,7 +138,7 @@ local function show_hand(p)
     spells.wield(p, id)
     local shape = combat.shape(p)
     local paws = shape and shape.arm or nil
-    local arm = paws or combat.of(p).arm or "arm_wayfarer"
+    local arm = paws or combat.of(p).arm or game.prop(p, "arm") or "arm_wayfarer"
     if s.in_hand ~= id or s.arm ~= arm then
         s.in_hand, s.arm = id, arm
         if s.lamp then
@@ -157,7 +163,7 @@ local function show_hand(p)
     -- what everyone else sees: the item in the hand, the armour worn
     local animal = false
     for _, b in combat.of(p).buffs do
-        animal = animal or (b.rig ~= nil and b.rig ~= "person_dark")
+        animal = animal or (b.rig ~= nil and not heroes.is_person(b.rig))
     end
     local inv = s.inv
     local function id_at(i)
@@ -373,9 +379,9 @@ end)
 
 -- Experience: every 100 is a level, and each level adds 5 health (up to 200).
 local function xp(p, n)
-    local total = (game.data(p, "xp") or 0) + n
+    local total = (saves.data(p, "xp") or 0) + n
     local before = (total - n) // 100
-    game.set_data(p, "xp", total)
+    saves.set_data(p, "xp", total)
     game.ui_set(p, "xp", total % 100)
     game.ui_set(p, "level", total // 100)
     if total // 100 > before then
@@ -459,7 +465,7 @@ local LOOT = {
 
 -- What is in a chest, as slots. A ruin's chest starts with its treasure.
 local function chest_of(p, t)
-    if t.loot and not game.data(p, "loot" .. t.loot) then
+    if t.loot and not saves.data(p, "loot" .. t.loot) then
         flag(p, "loot" .. t.loot)
         local slots, k = {}, t.loot
         for id, n in LOOT[t.loot] do
@@ -468,12 +474,12 @@ local function chest_of(p, t)
             until not slots[k + 1]
             slots[k + 1] = bag.new(id, n)
         end
-        game.set_data(p, chest_key(t), bag.encode(slots, 27))
+        saves.set_data(p, chest_key(t), bag.encode(slots, 27))
         flag(p, "looted")
         xp(p, 40)
         kit.message(p, "Treasure!", 3)
     end
-    return bag.decode(game.data(p, chest_key(t)))
+    return bag.decode(saves.data(p, chest_key(t)))
 end
 
 -- Kilns go on working while nobody looks: one per cell, { in, fuel, out }.
@@ -483,7 +489,7 @@ local function kiln_of(p, t)
     local key = "k" .. land.key(t.x, t.y, t.z)
     local k = kilns[key]
     if not k then
-        k = bag.decode(game.data(p, key))
+        k = bag.decode(saves.data(p, key))
         k.burn, k.full, k.done, k.owner, k.key, k.at = 0, 1, 0, p, key, middle(t.x, t.y, t.z)
         kilns[key] = k
     end
@@ -492,7 +498,7 @@ end
 
 local function save_kiln(k)
     if state[k.owner] then
-        game.set_data(k.owner, k.key, bag.encode(k, 3))
+        saves.set_data(k.owner, k.key, bag.encode(k, 3))
     end
 end
 
@@ -609,7 +615,7 @@ local function break_block(p, x, y, z, how)
         for _, stack in chest_of(p, t) do
             spill(stack, at)
         end
-        game.set_data(p, chest_key(t), nil)
+        saves.set_data(p, chest_key(t), nil)
     elseif name == "kiln" then
         local k = kiln_of(p, t)
         for i = 1, 3 do
@@ -618,7 +624,7 @@ local function break_block(p, x, y, z, how)
             end
         end
         kilns[k.key] = nil
-        game.set_data(p, k.key, nil)
+        saves.set_data(p, k.key, nil)
     end
     -- a crop, a lantern or a door does not hang in the air
     if name == "tilled" then
@@ -832,7 +838,7 @@ local function close_menu(p)
     end
     if s.menu == "town" then
         overview.close(p)
-        game.set_keys({ key0 = { "R", "0" }, own_menu = true }, p)
+        game.set_keys(KEYS, p)
         game.block_cursor(p, 1, REACH)
         s.in_hand = nil
         s.last_y = nil
@@ -921,7 +927,7 @@ end
 -- Put a suit on (nil: take it off).
 local function wear_suit(p, id)
     local suit = suits.wear(p, id)
-    game.set_data(p, "suit", id)
+    saves.set_data(p, "suit", id)
     show_hand(p)
     if not suit then
         game.sound_to(p, "equip", 0.3)
@@ -1040,7 +1046,7 @@ local function click_slot(p, id, right, shift)
             flag(p, "smelted")
         end
         if s.chest then
-            game.set_data(p, s.chest_key, bag.encode(s.chest, 27))
+            saves.set_data(p, s.chest_key, bag.encode(s.chest, 27))
         elseif s.kiln then
             save_kiln(s.kiln)
         end
@@ -1050,14 +1056,10 @@ local function click_slot(p, id, right, shift)
 end
 
 local save
-game.on("ui_click", function(p, id, _, button, shift)
-    if id == "m_quit" and st(p).menu == "menu" then
-        close_menu(p)
-        save(p)
-        game.quit(p)
-        return
+game.on("ui_click", function(p, id, screen, button, shift)
+    if screen ~= "title" and screen ~= "pause" and screen ~= "dev" then
+        click_slot(p, id, button == "right", shift)
     end
-    click_slot(p, id, button == "right", shift)
 end)
 
 ---------------------------------------------------------------- day, night and weather
@@ -1110,6 +1112,9 @@ local function fade_night_things()
 end
 
 game.every(1, function()
+    if not worlds.current() then
+        return
+    end
     local part, night = clock()
     if was_night and not night then
         day += 1
@@ -1123,15 +1128,18 @@ game.every(1, function()
     was_night = night
     game.ui_set(nil, "clock", "Day " .. day .. "  " .. part .. (if raining > 0 then "  Rain" else ""))
     for _, q in kit.players() do
+        if not worlds.inside(q.id) then
+            continue
+        end
         local home = home_of(q.id)
         local where = home and heading(q.pos, home)
         local text = if where then "Home " .. where else "At home"
-        local oaths = hall and not game.data(q.id, "oath") and heading(q.pos, hall.pos)
+        local oaths = hall and not saves.data(q.id, "oath") and heading(q.pos, hall.pos)
         if oaths then
             text ..= "   Hall of Oaths " .. oaths
         end
         for _, r in ruins do
-            if not game.data(q.id, r.key) then
+            if not saves.data(q.id, r.key) then
                 local there = heading(q.pos, r.pos)
                 if there then
                     text ..= "   Ruin " .. there
@@ -1504,7 +1512,7 @@ game.every(7, function()
     for _, q in kit.players() do
         local deep = under_ground(q.pos)
         local s = st(q.id)
-        if not city.at(q.pos.x, q.pos.z, 12) and (night or deep) and not s.menu and not health.is_dead(q.id) and not s.restoring then
+        if not worlds.hard().calm and not city.at(q.pos.x, q.pos.z, 12) and (night or deep) and not s.menu and not health.is_dead(q.id) and not s.restoring then
             local close = 0
             for _, kind in FOES do
                 close += #game.near(q.pos, 35, kind)
@@ -1625,7 +1633,7 @@ end
 
 game.every(6, function()
     for _, q in kit.players() do
-        if not under_ground(q.pos) and not city.at(q.pos.x, q.pos.z, 30) and #game.near(q.pos, 60, "animal") < 8 and #game.entities("animal") < 24 then
+        if worlds.inside(q.id) and not under_ground(q.pos) and not city.at(q.pos.x, q.pos.z, 30) and #game.near(q.pos, 60, "animal") < 8 and #game.entities("animal") < 24 then
             local at = spot_near(q.pos, false, 18, 45)
             if at then
                 spawn_animal(HERD[game.random(#HERD)], at)
@@ -1636,7 +1644,7 @@ end)
 
 local function call_wolf(p)
     local e = game.entity(p)
-    if e and game.data(p, "wolf") and not (st(p).wolf and game.entity(st(p).wolf)) then
+    if e and saves.data(p, "wolf") and not (st(p).wolf and game.entity(st(p).wolf)) then
         local at = spot_near(e.pos, false, 2, 4) or e.pos
         st(p).wolf = game.spawn({ kind = "companion", name = "Your wolf", pos = at, rig = "wolf", script = "companion", props = { owner = p } })
     end
@@ -1701,7 +1709,7 @@ end
 
 ---------------------------------------------------------------- ruins
 
-local RUIN_SPOTS = { { 80, -40 }, { -70, 64 }, { 40, 130 }, { -90, -100 } }
+local RUIN_SPOTS = { { 44, -58 }, { -106, 46 }, { 4, 112 }, { -126, -118 } } -- from where players start
 
 -- The flattest dry place near a spot.
 local function flat_place(x, z)
@@ -1725,11 +1733,7 @@ local function flat_place(x, z)
     return at
 end
 
-local function build_ruin(i, spot)
-    local at = flat_place(spot[1], spot[2])
-    if not at then
-        return
-    end
+local function build_ruin(i, at)
     local x, y, z = at[1], at[2], at[3]
     local function wall(x0, y0, z0, x1, y1, z1, m)
         land.box({ x = x + x0, y = y + y0, z = z + z0 }, { x = x + x1, y = y + y1, z = z + z1 }, m)
@@ -1758,14 +1762,11 @@ local function build_ruin(i, spot)
     table.insert(ruins, { key = "loot" .. i, pos = { x = x + 5, y = y, z = z + 5 } })
 end
 
-for i, spot in RUIN_SPOTS do
-    build_ruin(i, spot)
-end
 
 game.every(3, function()
     for _, r in ruins do
         local p = kit.nearest_player(r.pos, 24)
-        if p and not r.woken and not game.data(p, r.key) then
+        if p and worlds.inside(p) and not r.woken and not saves.data(p, r.key) then
             r.woken = true
             for k = -1, 1, 2 do
                 spawn_foe("rattler", { x = r.pos.x + k * 2, y = r.pos.y + 0.1, z = r.pos.z }, true)
@@ -1776,8 +1777,7 @@ end)
 
 ---------------------------------------------------------------- the Hall of Oaths: thirteen weapons, and something to try them on
 
-local function build_hall()
-    local sx, sz = 36, 18 -- where players start
+local function build_hall(sx, sz, found) -- where players start
     local best, at
     for r = 22, 46, 8 do
         for a = 0, 11 do
@@ -1795,9 +1795,11 @@ local function build_hall()
             end
         end
     end
+    at = found.hall or at
     if not at then
         return
     end
+    found.hall = at
     local x, y, z = at[1], at[2], at[3]
     local function box(x0, y0, z0, x1, y1, z1, m)
         land.box({ x = x + x0, y = y + y0, z = z + z0 }, { x = x + x1, y = y + y1, z = z + z1 }, m)
@@ -1833,7 +1835,40 @@ local function build_hall()
     game.spawn({ kind = "bell", name = "Trial bell", pos = { x = x + 0.5, y = y, z = z + 0.5 }, model = "trial_bell", size = { x = 1.2, y = 1.8, z = 0.6 } })
     hall = { pos = { x = x + 0.5, y = y, z = z + 0.5 } }
 end
-build_hall()
+
+-- Everything a world has that the land itself has not, at its own places.
+function build_world(at)
+    local sx, sz = at.start[1], at.start[2]
+    for i, spot in RUIN_SPOTS do
+        local place = at.found["ruin" .. i]
+        for far = 1, 3, 0.25 do
+            local x, z = sx + spot[1] * far, sz + spot[2] * far
+            place = place or (not on_site(at, x, z) and flat_place(x, z) or nil)
+        end
+        if place then
+            at.found["ruin" .. i] = place
+            build_ruin(i, place)
+        end
+    end
+    build_hall(sx, sz, at.found)
+    bosses.place(at)
+    city.place(at, ground_at)
+    nodes.on = true
+end
+
+-- Would a ruin here stand in a lair or a dead city?
+function on_site(at, x, z)
+    for id, c in at do
+        if id == "found" then
+            continue
+        end
+        local r = if city.BY[id] then 62 else 24
+        if id ~= "start" and math.abs(x - c[1]) < r + 8 and math.abs(z - c[2]) < r + 8 then
+            return true
+        end
+    end
+    return false
+end
 
 -- Dummies are as good as new after a moment.
 game.every(2, function()
@@ -1852,7 +1887,7 @@ local trial
 local function next_wave(p)
     trial.wave += 1
     trial.foes, trial.ends = {}, game.time() + 90
-    local tough = 1.6 + 0.12 * ((game.data(p, "xp") or 0) // 100) + 0.4 * trial.wave
+    local tough = 1.6 + 0.12 * ((saves.data(p, "xp") or 0) // 100) + 0.4 * trial.wave
     local kinds = ({ { "gloomling", "gloomling", "gloomling" }, { "gloomling", "gloomling", "rattler", "puffcap" }, { "gloomling", "gloomling", "gloomling", "rattler", "rattler", "puffcap" } })[trial.wave]
     for i, kind in kinds do
         local a = i / #kinds * math.pi * 2
@@ -2081,7 +2116,7 @@ end
 local function sleep(p)
     local e = game.entity(p)
     game.set_prop(p, "checkpoint", { x = e.pos.x, y = e.pos.y + 0.1, z = e.pos.z })
-    game.set_data(p, "home", string.format("%.2f,%.2f,%.2f", e.pos.x, e.pos.y + 0.1, e.pos.z))
+    saves.set_data(p, "home", string.format("%.2f,%.2f,%.2f", e.pos.x, e.pos.y + 0.1, e.pos.z))
     flag(p, "slept")
     local _, night = clock()
     if not night then
@@ -2411,7 +2446,9 @@ end
 
 game.on("action", function(p, which, aim, eye)
     local s = st(p)
-    if which == "menu" then
+    if title.is_open(p) or s.menu == "title" then
+        return
+    elseif which == "menu" then
         -- Esc shuts what is open, or opens the menu. It also presses a "close" button, before
         -- or after this: once shut, it stays shut for a moment. A held Esc is one press.
         if overview.again(s.keys, "menu", 0.55) then
@@ -2421,9 +2458,7 @@ game.on("action", function(p, which, aim, eye)
         elseif game.time() - (s.shut or -9) <= 0.3 then
             s.shut = game.time()
         elseif not s.restoring then
-            open_menu(p, "menu")
-            game.ui_set(p, "m_note", if #game.players() == 1 then "Nothing can hurt you while this is open. The day goes on." else "The others play on.")
-            game.sound_to(p, "ui_click", 0.25)
+            pause(p)
         end
         return
     end
@@ -2523,8 +2558,10 @@ end)
 -- Armour turns away blows (not hunger or falls), and wears.
 health.filter(function(id, amount, by)
     -- a boss's warned blows go through armour: dodge them instead
-    if state[id] and state[id].menu == "menu" and #game.players() == 1 then
+    if state[id] and (state[id].restoring or dev.god(id) or (state[id].menu == "menu" and #game.players() == 1)) then
         return 0
+    elseif state[id] and by and by ~= id and not kit.is_player(by) then
+        amount *= worlds.hard().harm
     end
     local cut = if by and by ~= id and state[id] and not bosses.piercing then armour_cut(id) else 0
     if cut > 0 then
@@ -2567,7 +2604,10 @@ game.every(1, function()
         if not health.is_dead(p) and not s.restoring and s.menu ~= "town" then
             local moved = if s.walk_from then kit.dist(s.walk_from, q.pos) else 0
             s.walk_from = q.pos
-            s.food = math.max(0, s.food - 0.05 - (if moved > 5.5 then 0.12 elseif moved > 2 then 0.04 else 0))
+            local least = if worlds.hard().calm then 20 else 0
+            if not dev.god(p) then
+                s.food = math.max(math.min(s.food, least), s.food - (0.05 + (if moved > 5.5 then 0.12 elseif moved > 2 then 0.04 else 0)) * (worlds.hard().hunger or 1))
+            end
             local hp, max = health.get(p), health.max(p)
             if s.food <= 0 then
                 game.damage(p, 2)
@@ -2626,7 +2666,7 @@ kit.on("death", function(id)
         return
     end
     -- an older satchel's things are added, so nothing is lost
-    local all = bag.decode(game.data(id, "satchel"))
+    local all = bag.decode(saves.data(id, "satchel"))
     for i = 1, SLOTS do
         if s.inv[i] then
             bag.put(all, 1, 60, s.inv[i])
@@ -2634,8 +2674,8 @@ kit.on("death", function(id)
     end
     s.inv, s.dirty = {}, true
     local text = bag.encode(all, 60)
-    game.set_data(id, "satchel", text)
-    game.set_data(id, "satchel_at", string.format("%.2f,%.2f,%.2f", e.pos.x, e.pos.y, e.pos.z))
+    saves.set_data(id, "satchel", text)
+    saves.set_data(id, "satchel_at", string.format("%.2f,%.2f,%.2f", e.pos.x, e.pos.y, e.pos.z))
     drop_satchel(id, e.pos, text)
     refresh(id)
     game.after(3.5, function()
@@ -2662,8 +2702,8 @@ game.every(0.5, function()
                 end
             end
             s.dirty = true
-            game.set_data(p, "satchel", nil)
-            game.set_data(p, "satchel_at", nil)
+            saves.set_data(p, "satchel", nil)
+            saves.set_data(p, "satchel_at", nil)
             refresh(p)
             game.sound_to(p, "equip", 0.4)
             hint(p, "You have your things back.", 3)
@@ -2695,7 +2735,7 @@ town.setup({
         if bosses.near_lair(x, z, r) or city.at(x, z, 14 + r) then
             return true
         end
-        if math.abs(x - hall.pos.x) < 15 + r and math.abs(z - hall.pos.z) < 15 + r then
+        if hall and math.abs(x - hall.pos.x) < 15 + r and math.abs(z - hall.pos.z) < 15 + r then
             return true
         end
         for _, ruin in ruins do
@@ -2712,14 +2752,18 @@ town.setup({
         hint(p, "Go in and press E at the map table: run your town from above", 12)
     end,
 })
+function at_start(x, z)
+    local w = worlds.current()
+    return w ~= nil and math.abs(x - w.at.start[1]) + math.abs(z - w.at.start[2]) < 6
+end
 nodes.setup(function(x, z)
     if bosses.near_lair(x, z, 0) or city.at(x, z, 11) then
         return false
     end
-    if town.building_at(x, z) or math.abs(x - 36) + math.abs(z - 18) < 6 then
+    if town.building_at(x, z) or at_start(x, z) then
         return false
     end
-    if math.abs(x - hall.pos.x) < 14 and math.abs(z - hall.pos.z) < 14 then
+    if hall and math.abs(x - hall.pos.x) < 14 and math.abs(z - hall.pos.z) < 14 then
         return false
     end
     for _, ruin in ruins do
@@ -2759,7 +2803,7 @@ zombies.setup({
         game.sound_to(p, "jingle_win", 0.4)
         give(p, "gold", 20)
         give(p, "breach_charge", 4)
-        if not game.data(p, key) then
+        if not saves.data(p, key) then
             flag(p, key)
             xp(p, 200)
             give(p, "starstone", 5)
@@ -2768,7 +2812,6 @@ zombies.setup({
     end,
 })
 land.on_cell = city.changed_cell
-city.setup(ground_at)
 raid.setup({
     spawn_foe = spawn_foe,
     note = function(p, text, seconds)
@@ -2795,93 +2838,77 @@ local function vec_of(text)
     return x and { x = tonumber(x), y = tonumber(y), z = tonumber(z) }
 end
 
--- A save from 0.2 and older: that land is gone, but what was carried and
--- every chest come along.
-local RENAMED = { sod = "dirt", iron = "raw_iron" }
+-- Someone comes: the main menu first.
+game.on("join", function(p)
+    state[p] = nil
+    game.set_inventory(p, false)
+    game.set_keys(KEYS, p)
+    saves.bring_old(p)
+    to_title(p)
+end)
 
-local function bring_along(p)
+function to_title(p)
     local s = st(p)
-    for i = 1, 185 do
-        local text = game.data(p, "e" .. i)
-        if text then
-            for k = 1, #text // old.EACH do
-                local entry = string.sub(text, (k - 1) * old.EACH + 1, k * old.EACH)
-                if game.data(p, "c" .. entry) then
-                    game.set_data(p, "c" .. entry, nil)
-                end
-            end
-            game.set_data(p, "e" .. i, nil)
-        end
-    end
-    for tier, name in { "wood", "stone", "iron", "star" } do
-        for _, tool in { "pick", "axe", "shovel", "sword" } do
-            if game.data(p, tool) == tier then
-                bag.put(s.inv, 1, BAG, bag.new(name .. "_" .. tool, 1))
-            end
-        end
-    end
-    for id, n in game.items(p) do
-        local now = RENAMED[id] or id
-        game.take(p, id, n)
-        while I[now] and n > 0 do
-            local k = math.min(n, I[now].max)
-            bag.put(s.inv, 1, BAG, bag.new(now, k))
-            n -= k
-        end
-    end
-    for _, key in { "at", "home", "satchel", "satchel_at", "pick", "axe", "shovel", "sword", "armor", "pick_left", "axe_left", "shovel_left", "sword_left", "armor_left", "loot1", "loot2", "loot3", "loot4" } do
-        game.set_data(p, key, nil)
-    end
+    s.restoring, s.menu = true, "title" -- nothing in the world reaches them
+    game.block_cursor(p, nil)
+    game.hold(p, nil)
+    title.open(p)
 end
 
-game.on("join", function(p)
+-- Into the world that is open (worlds.luau), as this hero. first: nobody is
+-- in it yet, so it is their day that counts.
+function enter_world(p, hero, first)
     land.forget_player(p)
     state[p] = nil
     local s = st(p)
-    s.restoring = true
-    game.set_inventory(p, false)
-    game.set_keys({ key0 = { "R", "0" }, own_menu = true }, p)
-    game.block_cursor(p, 1, REACH)
-    s.food = game.data(p, "food") or 100
-    if game.data(p, "bag1") or game.data(p, "started") == 3 then
-        s.inv = bag.decode((game.data(p, "bag1") or string.rep("0", 100)) .. (game.data(p, "bag2") or ""))
+    s.restoring, s.menu = true, "title"
+    local who = heroes.BY_ID[hero] or heroes.LIST[1]
+    saves.show_log(p)
+    game.set_prop(p, "body", who.rig)
+    game.set_prop(p, "arm", who.arm)
+    game.rig(p, who.rig)
+    s.food = saves.data(p, "food") or 100
+    if saves.data(p, "started") == 3 then
+        s.inv = bag.decode((saves.data(p, "bag1") or string.rep("0", 100)) .. (saves.data(p, "bag2") or ""))
     else
-        if game.data(p, "started") then
-            bring_along(p)
-        else
-            bag.put(s.inv, 1, BAG, bag.new("berries", 3))
+        bag.put(s.inv, 1, BAG, bag.new("berries", 3))
+        for _, g in who.gift or {} do
+            bag.put(s.inv, 1, BAG, bag.new(g[1], g[2]))
         end
         s.dirty = true
-        game.set_data(p, "started", 3)
+        saves.set_data(p, "started", 3)
     end
-    if game.data(p, "day") and game.data(p, "hour") then
-        day = math.max(day, game.data(p, "day"))
-        game.set_time_of_day(game.data(p, "hour"), DAY_MINUTES)
-        first_clock = true
+    if first then
+        day = saves.data(p, "day") or 1
+        game.set_time_of_day(saves.data(p, "hour") or 7, DAY_MINUTES)
+        first_clock, was_night = true, false
     end
     xp(p, 0)
-    game.set_prop(p, "max_hp", math.min(200, 100 + 5 * ((game.data(p, "xp") or 0) // 100)))
+    game.set_prop(p, "max_hp", math.min(200, 100 + 5 * ((saves.data(p, "xp") or 0) // 100)))
     health.heal(p, 200)
-    local home = vec_of(game.data(p, "home"))
-    if home then
-        game.set_prop(p, "checkpoint", home)
-    end
+    local start = worlds.current().at.start
+    start = { x = start[1] + 0.5, y = (ground_at(start[1] + 0.5, start[2] + 0.5) or 20) + 0.1, z = start[2] + 0.5 }
+    game.set_prop(p, "checkpoint", vec_of(saves.data(p, "home")) or start)
+    game.move(p, vec_of(saves.data(p, "at")) or start)
     refresh(p)
     show_vitals(p)
-    if not game.data(p, "town_kit") then
+    if not saves.data(p, "town_kit") then
         if s.inv[9] then
             bag.put(s.inv, 1, BAG, bag.new("town_center", 1))
         else
             s.inv[9] = bag.new("town_center", 1) -- in sight, at the end of the hotbar
         end
         s.dirty = true
-        game.set_data(p, "town_kit", true)
+        saves.set_data(p, "town_kit", true)
         refresh(p)
     end
     town.forget(p)
     town.restore(p)
     local function finish()
-        local at = vec_of(game.data(p, "at"))
+        if state[p] ~= s then
+            return -- gone again meanwhile
+        end
+        local at = vec_of(saves.data(p, "at")) or start
         if at and game.entity(p) then
             -- (the hall may have been built where an older save left them)
             if not combat.room(at) then
@@ -2889,18 +2916,19 @@ game.on("join", function(p)
             end
             game.move(p, { x = at.x, y = at.y + 0.1, z = at.z })
         end
-        if not state[p] then
-            return
-        end
-        s.restoring = nil
-        s.last_y = nil
+        s.restoring, s.menu, s.last_y = nil, nil, nil
+        title.close(p)
+        game.ui(p, "hud")
+        game.block_cursor(p, 1, REACH)
+        s.in_hand = nil
+        refresh(p)
         town.wake(p)
-        local sat = vec_of(game.data(p, "satchel_at"))
-        if sat and game.data(p, "satchel") then
-            drop_satchel(p, sat, game.data(p, "satchel"))
+        local sat = vec_of(saves.data(p, "satchel_at"))
+        if sat and saves.data(p, "satchel") then
+            drop_satchel(p, sat, saves.data(p, "satchel"))
         end
         call_wolf(p)
-        local suit = game.data(p, "suit")
+        local suit = saves.data(p, "suit")
         if suit and suits.BY_ID[suit] then
             suits.wear(p, suit)
             show_hand(p)
@@ -2909,23 +2937,23 @@ game.on("join", function(p)
             game.quest_start(p, "journey")
         end
         hint(p, "Hold left click: mine     Right click: place or use     E: inventory     1-9 or wheel: pick     Q: drop", 14)
-        if not game.data(p, "wore_suit") then
+        if not saves.data(p, "wore_suit") then
             game.after(15, function()
-                if state[p] and not state[p].menu and not game.data(p, "wore_suit") then
+                if state[p] == s and not s.menu and not saves.data(p, "wore_suit") then
                     hint(p, "Press E and click one of the twelve suits at the top: fly, swing, leap, tunnel...", 10)
                 end
             end)
         end
-        if not game.data(p, "founded") then
+        if not saves.data(p, "founded") then
             game.after(27, function()
-                if state[p] and not town.towns[p] then
+                if state[p] == s and not town.towns[p] then
                     hint(p, "You carry a Town center (9): right click open ground with it to found your own town.", 10)
                 end
             end)
         end
-        if not game.data(p, "oath") then
+        if not saves.data(p, "oath") then
             game.after(40, function()
-                if state[p] and not state[p].menu and not game.data(p, "oath") then
+                if state[p] == s and not s.menu and not saves.data(p, "oath") then
                     hint(p, "The Hall of Oaths is close (see the top right): thirteen weapons, one for each class.", 10)
                 end
             end)
@@ -2936,15 +2964,15 @@ game.on("join", function(p)
         if state[p] ~= s then
             return
         elseif not city.built then
+            game.busy("Making the land ready", nil)
             game.after(0.1, begin)
             return
         end
-        if land.restore(p, finish) > 400 then
-            hint(p, "Building your world again...", 4)
-        end
+        game.not_busy("Making the land ready")
+        land.restore(p, finish)
     end
     begin()
-end)
+end
 
 function save(p)
     local s, e = state[p], game.entity(p)
@@ -2965,16 +2993,17 @@ function save(p)
             end
         end
         local text = bag.encode(all, SLOTS) or string.rep("0", 200)
-        game.set_data(p, "bag1", string.sub(text, 1, 100))
-        game.set_data(p, "bag2", string.sub(text, 101))
+        saves.set_data(p, "bag1", string.sub(text, 1, 100))
+        saves.set_data(p, "bag2", string.sub(text, 101))
     end
-    game.set_data(p, "food", math.floor(s.food))
-    game.set_data(p, "day", day)
-    game.set_data(p, "hour", math.floor((game.time_of_day() or 7) * 100) / 100)
+    saves.set_data(p, "food", math.floor(s.food))
+    saves.set_data(p, "day", day)
+    saves.set_data(p, "hour", math.floor((game.time_of_day() or 7) * 100) / 100)
     town.save(p)
+    saves.keep_log(p)
     if e and not health.is_dead(p) then
         local at = overview.from(p) or e.pos
-        game.set_data(p, "at", string.format("%.2f,%.2f,%.2f", at.x, at.y, at.z))
+        saves.set_data(p, "at", string.format("%.2f,%.2f,%.2f", at.x, at.y, at.z))
     end
 end
 
@@ -2993,11 +3022,27 @@ game.every(0.5, function()
     end
 end)
 
-game.on("leave", function(p)
+-- Out of the world: to the main menu, or out of the game.
+function leave_world(p)
+    local s = state[p]
+    if game.entity(p) then
+        if health.is_dead(p) then
+            health.respawn(p)
+        end
+        close_menu(p)
+        dev.close(p)
+        stop_mining(p)
+        spells.reset(p)
+        save(p)
+        suits.wear(p, nil)
+    end
+    gear.show(p, nil, {}, true, false)
     gear.forget(p)
     moves.forget(p)
-    local s = state[p]
     if s then
+        if s.lamp then
+            game.unmark(s.lamp)
+        end
         for _, id in { s.satchel or 0, s.wolf or 0 } do
             if id ~= 0 and game.entity(id) then
                 game.remove(id)
@@ -3015,4 +3060,95 @@ game.on("leave", function(p)
     suits.forget(p)
     spells.forget(p)
     land.forget_player(p)
+end
+
+game.on("leave", function(p)
+    worlds.leave(p)
+    state[p] = nil
+    title.close(p)
+end)
+
+-- The last one is out: the world is empty until the next is opened.
+function clear_world()
+    nodes.on = false
+    zombies.clear()
+    raid.clear()
+    bosses.clear()
+    city.clear()
+    land.clear()
+    for _, id in game.entities() do
+        local e = game.entity(id)
+        if e and not e.is_player then
+            game.remove(id)
+        end
+    end
+    table.clear(ruins)
+    table.clear(kilns)
+    table.clear(drops)
+    drop_count, hall, trial = 0, nil, nil
+    game.ui_set(nil, "boss", nil)
+    set_rain(0)
+end
+
+---------------------------------------------------------------- the menus
+
+function pause(p)
+    save(p)
+    open_menu(p, "menu")
+    title.pause(p)
+    game.ui_set(p, "m_note", if #game.players() == 1 then "Nothing can hurt you while this is open. The day goes on." else "The others play on.")
+    game.sound_to(p, "ui_click", 0.25)
+end
+
+worlds.setup({
+    build = build_world, clear = clear_world, enter = enter_world, leave = leave_world, ground = ground_at,
+    day = function()
+        return day
+    end,
+    note = function(p, text)
+        kit.message(p, text, 4)
+    end,
+})
+title.setup({
+    worlds = worlds.list, lands = lands.LIST, hards = lands.HARDS, heroes = heroes.LIST,
+    play = worlds.play, create = worlds.create, delete = worlds.delete, hero = worlds.hero, set_hero = worlds.set_hero,
+    changed = function(_p, _key, _value) end,
+    resume = close_menu,
+    leave = function(p)
+        worlds.leave(p)
+        to_title(p)
+    end,
+    quit = function(p)
+        if worlds.inside(p) then
+            close_menu(p)
+            save(p)
+        end
+        game.quit(p)
+    end,
+    dev = function(p)
+        close_menu(p)
+        dev.toggle(p)
+    end,
+})
+dev.setup({
+    give = give, hint = hint, refresh = refresh, st = st, spawn_foe = spawn_foe, spawn_animal = spawn_animal, ground = ground_at, xp = xp, rain = set_rain,
+    day = function()
+        return day
+    end,
+    set_day = function(n)
+        day = n
+    end,
+    save = save,
+    hall = function()
+        return hall
+    end,
+    ruins = function()
+        return ruins
+    end,
+    close = close_menu, raid = raid.nightfall,
+})
+game.on("control", function(p, name, down)
+    if name == "dev" and down and worlds.inside(p) and not st(p).restoring then
+        dev.toggle(p)
+    end
 end)

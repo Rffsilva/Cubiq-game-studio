@@ -3,6 +3,7 @@
 -- world: none
 
 local kit = require("kit/core")
+local saves = require("saves")
 local health = require("kit/health")
 
 local C = {}
@@ -72,7 +73,7 @@ end
 
 -- Skills grow with the player's level.
 function C.power(p)
-    return 1 + 0.05 * math.min(20, (game.data(p, "xp") or 0) // 100)
+    return 1 + 0.05 * math.min(20, (saves.data(p, "xp") or 0) // 100)
 end
 
 -- No harm from falling for a while (after a leap).
@@ -178,7 +179,7 @@ function C.unbuff(p, key)
         m.buffs[key] = nil
         if game.entity(p) then
             if b.rig then
-                game.rig(p, m.rig or "player")
+                game.rig(p, m.rig or game.prop(p, "body") or "player")
             end
             body(p)
             if b.on_end then

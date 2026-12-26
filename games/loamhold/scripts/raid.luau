@@ -180,4 +180,8 @@ function R.nightfall(day)
     end
 end
 
+function R.clear()
+    table.clear(all)
+end
+
 return R

@@ -16,6 +16,7 @@
 -- itself, and takes no other key after it until Esc: the hints say the dot.)
 
 local kit = require("kit/core")
+local saves = require("saves")
 local health = require("kit/health")
 local combat = require("combat")
 local nodes = require("nodes")
@@ -641,8 +642,8 @@ function O.open(p, t)
     game.hold(p, nil)
     jump(v, m)
     game.ui(p, "town")
-    help(v, not game.data(p, "town_keys"))
-    game.set_data(p, "town_keys", 1)
+    help(v, not saves.data(p, "town_keys"))
+    saves.set_data(p, "town_keys", 1)
     game.sound_to(p, "ui_click", 0.1)
     O.show(v)
     return true

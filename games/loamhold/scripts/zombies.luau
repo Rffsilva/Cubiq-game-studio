@@ -899,4 +899,12 @@ function M.crowd(c, n, kind)
 end
 M.all = all
 
+-- The world is closed: main.luau takes the bodies away.
+function M.clear()
+    for _, a in table.clone(active) do
+        close_city(a)
+    end
+    table.clear(all)
+end
+
 return M

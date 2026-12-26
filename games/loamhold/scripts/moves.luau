@@ -3,6 +3,7 @@
 -- game.swing. A clip moves the whole body, so each one has a second version
 -- (_go) on running legs, for acting on the move.
 -- world: none
+local heroes = require("heroes")
 local M = {}
 
 -- Seconds each clip lasts.
@@ -12,7 +13,6 @@ local LENGTH = {
 }
 local BOSS = { attack = 0.95, slam = 0.95, doom = 3, throw = 1, roar = 1.7 }
 local STILL = { slam = true, spin = true } -- no version on running legs
-local PERSON = { player = true, person_dark = true }
 -- What a suit does for a move it has no clip of its own for.
 local SUIT = { slash = "slash", use = "use", cast = "cast", smash = "smash", slam = "slam", thrust = "slash", twin = "slash", call = "cast" }
 
@@ -73,7 +73,7 @@ function M.act(p, name)
         return
     end
     local moving = last[p] ~= nil and last[p].speed > 1.2
-    if PERSON[e.rig or "player"] then
+    if heroes.is_person(e.rig or "player") then
         once(p, if moving and not STILL[name] then name .. "_go" else name, LENGTH[name])
     elseif string.sub(e.rig, 1, 5) == "suit_" then
         if SUIT[name] and not moving then
