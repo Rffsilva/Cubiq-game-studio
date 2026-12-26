@@ -711,3 +711,42 @@ font = 22.0
 color = "#B8F0FF"
 max = "100"
 show_if = "boss_tip"
+
+[[elements]]
+id = "dev_info_1"
+kind = "text"
+anchor = "left"
+offset = [14.0, -4.0]
+size = [620.0, 26.0]
+text = "{dev_info_1}"
+font = 19.0
+align = "left"
+color = "#E2B878"
+max = "100"
+show_if = "dev_info_1"
+
+[[elements]]
+id = "dev_info_2"
+kind = "text"
+anchor = "left"
+offset = [14.0, 22.0]
+size = [620.0, 26.0]
+text = "{dev_info_2}"
+font = 19.0
+align = "left"
+color = "#E2B878"
+max = "100"
+show_if = "dev_info_2"
+
+[[elements]]
+id = "dev_info_3"
+kind = "text"
+anchor = "left"
+offset = [14.0, 48.0]
+size = [620.0, 26.0]
+text = "{dev_info_3}"
+font = 19.0
+align = "left"
+color = "#E2B878"
+max = "100"
+show_if = "dev_info_3"

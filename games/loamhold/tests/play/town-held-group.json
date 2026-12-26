@@ -6,6 +6,21 @@
   ],
   "steps": [
     {
+      "ticks": 30
+    },
+    {
+      "ticks": 4,
+      "inputs": [
+        {
+          "bot": "ana",
+          "click": "t_play"
+        }
+      ]
+    },
+    {
+      "ticks": 56
+    },
+    {
       "ticks": 150,
       "inputs": [
         {
@@ -529,7 +544,7 @@
       "bot": "ana",
       "at": [
         58.71,
-        31.5,
+        33.36,
         59.74
       ],
       "within": 1.5

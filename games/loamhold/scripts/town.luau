@@ -6,6 +6,7 @@
 -- orders, is overview.luau; what lies on the ground to gather is nodes.luau.
 
 local kit = require("kit/core")
+local saves = require("saves")
 local health = require("kit/health")
 local land = require("land")
 local bag = require("bag")
@@ -1711,7 +1712,7 @@ local function save_list(p, key, list, per, most)
         for k = (i - 1) * per + 1, math.min(#list, i * per) do
             table.insert(part, list[k])
         end
-        game.set_data(p, key .. i, if #part > 0 then table.concat(part) else nil)
+        saves.set_data(p, key .. i, if #part > 0 then table.concat(part) else nil)
     end
 end
 
@@ -1722,7 +1723,7 @@ function T.save(p)
     end
     t.dirty, t.saved = false, game.time()
     local s = t.stock
-    game.set_data(p, "town", string.format("%d,%d,%d,%d,%d", s.food, s.wood, s.stone, s.gold, t.nights or 0))
+    saves.set_data(p, "town", string.format("%d,%d,%d,%d,%d", s.food, s.wood, s.stone, s.gold, t.nights or 0))
     local list = {}
     for _, b in t.builds do
         table.insert(list, num(NUMBER[b.kind], 1) .. num(b.x + 100000, 3) .. num(b.z + 100000, 3) .. num(b.y + 64, 2) .. num(b.turn, 1) .. num(b.len or 0, 1) .. num(math.ceil(60 * math.max(0, b.hp) / b.max), 1) .. num(math.floor(60 * b.prog), 1))
@@ -1754,7 +1755,7 @@ end
 local function read_list(p, key, per, most)
     local out = {}
     for i = 1, most do
-        local text = game.data(p, key .. i)
+        local text = saves.data(p, key .. i)
         for at = 1, #(text or "") - per + 1, per do
             table.insert(out, string.sub(text, at, at + per - 1))
         end
@@ -1765,7 +1766,7 @@ end
 -- Before land.restore: the buildings and felled trees are queued first, so
 -- that what the player changed afterwards goes on top.
 function T.restore(p)
-    local text = game.data(p, "town")
+    local text = saves.data(p, "town")
     if not text then
         return false
     end

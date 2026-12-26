@@ -1,0 +1,5 @@
+flare lh_wave "a ring runs out over the ground to 1 m times its scale: how far a spell reaches"
+color main #ffd45a
+color core #fffdf4
+at 0 ring on=ground pos=0,0.06,0 face=ground size=0.3>2:out width=0.08>0.02 life=0.45 eaten=0>0.1>1
+at 0.06 ring on=ground pos=0,0.05,0 face=ground size=0.2>1.5:out width=0.05>0.02 life=0.4 color=core eaten=0>0.2>1

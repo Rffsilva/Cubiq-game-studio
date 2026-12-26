@@ -1,6 +1,7 @@
 -- The world as whole 1 m blocks: reading, setting and remembering them.
 -- world: none
 local items = require("items")
+local saves = require("saves")
 local bag = require("bag")
 local M = {}
 local B = items.B
@@ -152,7 +153,7 @@ end
 -- changes is kept in their saved data, 4 characters a block: 16 x 16 m
 -- columns ("regions") in texts of 4 + 74 x 4 characters.
 local books = {}
-local MAX_TEXTS, PER_TEXT = 170, 74
+local MAX_TEXTS, PER_TEXT = 400, 74
 
 local function book(p)
     local b = books[p]
@@ -228,13 +229,13 @@ function M.save(p)
             local slot = used[i] or table.remove(b.free)
             if slot then
                 used[i] = slot
-                game.set_data(p, "w" .. slot, text)
+                saves.set_data(p, "w" .. slot, text)
             else
                 fits = false
             end
         end
         for i = #used, #texts + 1, -1 do
-            game.set_data(p, "w" .. used[i], nil)
+            saves.set_data(p, "w" .. used[i], nil)
             table.insert(b.free, used[i])
             used[i] = nil
         end
@@ -246,6 +247,13 @@ end
 
 function M.forget_player(p)
     books[p] = nil
+end
+
+-- The world is closed: nothing grows or shines there now. What was built
+-- stays standing (another world lies elsewhere).
+function M.clear()
+    table.clear(M.lanterns)
+    table.clear(M.crops)
 end
 
 ---------------------------------------------------------------- changing blocks
@@ -385,7 +393,7 @@ function M.restore(p, after)
     local later, total = {}, 0
     b.free = {}
     for i = MAX_TEXTS, 1, -1 do
-        local text = game.data(p, "w" .. i)
+        local text = saves.data(p, "w" .. i)
         if not text then
             table.insert(b.free, i)
         else

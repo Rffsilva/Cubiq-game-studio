@@ -14,7 +14,35 @@ down for ore, and get home before dark.
 | 1 to 9, wheel | Pick what to hold |
 | Q | Drop one |
 | R | The special move of the suit you wear |
-| Esc | The menu: the keys, save and quit |
+| Esc | The pause menu: the keys, settings, main menu, save and quit |
+| F3 | The developer menu |
+
+## Worlds and characters
+
+The game opens on its main menu. **Play** goes on with your last world, or
+makes the first one. **New world** lets you choose:
+
+- a name and, if you like, a seed (the same seed gives the same land)
+- the land: The Overland, Deepwood, High Crags, Sunreach (desert) or Frostmark (snow)
+- how hard it is: Peaceful, Normal or Hard
+- your character: Wayfarer, Smith, Ranger, Scholar, Sailor, Gardener, Tinker
+  or Minstrel. Each looks different and brings a small gift; after that they
+  can all do the same things.
+
+You can keep six worlds. Each has its own land, bag, day and quests. A game
+saved before 0.15 is there as "My first world". When friends play with you,
+everyone is in the same world.
+
+Settings has the view (your own eyes or from behind), field of view,
+brightness, colour, the sounds of nature and the tips.
+
+## Developer menu
+
+F3, or the button in the pause menu. It is for trying things quickly: switch
+on no damage, flying, free crafting or no waiting between skills; take any
+item; go to any lair, city, ruin or kind of land; set the time and weather;
+wake a boss or call creatures; put on any suit; and see the numbers. What you
+switch on goes off when you leave the world. What you take stays.
 
 ## Your own town
 
@@ -83,6 +111,9 @@ and heals. After five minutes (seven for the Loam Heart) it rages and hits
 three times as hard. Beating one gives everyone there its trophy the first
 time (a crown, mantle, greaves or treads that turn blows aside, Rimefang, and
 Loamsong from the Loam Heart), and gold, starstone and glowshards every time.
+
+In a world other than the first, the lairs and cities stand elsewhere: the
+top-right line shows the way.
 
 ## The dead cities
 
@@ -194,7 +225,7 @@ again). They have knees and elbows, and armour comes in pieces that bend with
 them (`a_*` models; `scripts/gear_fit.luau` says where each sits). How they move
 is written in Kata and kept as clips in `assets/rigs/`. `scripts/moves.luau`
 plays them: a clip ending in `_go` is the same move on running legs. Needs
-engine 0.7.
+engine 0.16 or newer.
 
 | Do this | Command |
 |---|---|

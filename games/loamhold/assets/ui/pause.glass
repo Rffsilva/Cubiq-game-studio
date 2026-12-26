@@ -1,0 +1,47 @@
+glass pause "The pause screen: go on, the keys, settings, leave."
+look loam
+menu
+preview m_note="Nothing can hurt you while this is open. The day goes on." t_dev_ok=true
+
+veil fill=deep/55
+panel at=center w=1250 enter=grow,0.15 gap=16
+  row along=apart w=full across=middle
+    heading "Paused"
+    small "{m_note}" color=ink
+  row gap=32 w=full across=start
+    col gap=10 w=440 across=fill
+      button close "Resume" icon=play .primary first key="Esc" text=left min_h=60
+      button t_settings "Settings" icon=gear-six text=left min_h=56
+      button t_friends "Play with friends" icon=users text=left min_h=56
+      button t_dev "Developer menu" icon=wrench text=left min_h=56 if=t_dev_ok
+      space h=8
+      button t_leave "Save and go to main menu" icon=house text=left min_h=56
+      button m_quit "Save and quit" icon=sign-out .danger text=left min_h=56
+    col gap=12 grow=1 across=fill
+      row gap=14 w=full across=start
+        text "W A S D" color=accent w=165
+        text "Walk, Shift runs, Space jumps" grow=1
+      row gap=14 w=full across=start
+        text "Left click" color=accent w=165
+        text "Mine (hold), or hit" grow=1
+      row gap=14 w=full across=start
+        text "Right click" color=accent w=165
+        text "Place, open, eat, draw the bow" grow=1
+      row gap=14 w=full across=start
+        text "E" color=accent w=165
+        text "Inventory and crafting" grow=1
+      row gap=14 w=full across=start
+        text "1 to 9, wheel" color=accent w=165
+        text "Pick what to hold" grow=1
+      row gap=14 w=full across=start
+        text "Q" color=accent w=165
+        text "Drop one" grow=1
+      row gap=14 w=full across=start
+        text "R" color=accent w=165
+        text "Special move of your suit" grow=1
+      row gap=14 w=full across=start
+        text "1 to 5" color=accent w=165
+        text "Skills, while you hold a class weapon" grow=1
+      row gap=14 w=full across=start
+        text "Shift+click" color=accent w=165
+        text "In a chest or the bag: move a whole stack" grow=1

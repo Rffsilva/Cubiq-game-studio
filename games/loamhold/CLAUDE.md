@@ -93,3 +93,18 @@ On a Linux machine without a screen (a cloud session), the MCP server
 works and renders in software (slower), but windows (`edit`, `play`) need
 the owner's Mac. Push the game to GitHub; the owner pulls it on the Mac
 and runs `../../tools/cubiq play .`.
+
+## Worlds, heroes and the menus
+
+- The engine has one map. A "world" is a far-off part of it that `scripts/lands.luau`
+  finds, with its own save in `scripts/saves.luau`; `scripts/worlds.luau` opens and
+  shuts them. Read and write saved values through `saves.data` / `saves.set_data`,
+  never `game.data`, or worlds will share them.
+- What builds things in the land has `place` / `clear`, called by `build_world`
+  and `clear_world` in `main.luau`.
+- A new character goes in `scripts/heroes.luau`, with a rig that has all the
+  clips of `player`. New clips in `assets/rigs/player.toml` go in all `hero_*` rigs too.
+- `scripts/title.luau` and `assets/ui/title*.glass`, `pause.glass`: the menus.
+  `scripts/dev.luau`: the developer menu (F3).
+- A play test starts on the main menu: wait 30 ticks, each bot clicks `t_play`,
+  wait 56 ticks.

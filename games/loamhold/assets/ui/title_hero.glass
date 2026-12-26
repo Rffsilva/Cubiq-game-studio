@@ -1,0 +1,33 @@
+glass title_hero "Choose who to be: the figure stands at the right, in the world itself."
+look loam
+menu
+margin 56
+preview h_name="Wayfarer" h_about="Has walked every road once." h_gift="A handful of berries and a town center" h_n="1 of 8"
+preview hero_1="Wayfarer" hero_2="Smith" hero_3="Forester" hero_4="Lantern keeper" hero_5="Diver" hero_6="Scout" hero_7="Baker" hero_8="Miner" hero_on_1=true hero_on_2=false hero_on_3=false hero_on_4=false hero_on_5=false hero_on_6=false hero_on_7=false hero_on_8=false
+
+page main
+  panel at=left w=600 gap=16 enter=left,0.2
+    label "Character {h_n}"
+    heading "{h_name}" size=56
+    text "{h_about}" h=66
+    card w=full pad=16
+      row gap=14 across=middle w=full
+        icon gift icon_size=34 .gold
+        col gap=0 grow=1 across=fill
+          label "Starts with"
+          text "{h_gift}" size=22
+    grid cols=2 gap=10 w=full
+      button h_pick_1 "{hero_1}" if=hero_1 on=hero_on_1 min_h=54
+      button h_pick_2 "{hero_2}" if=hero_2 on=hero_on_2 min_h=54
+      button h_pick_3 "{hero_3}" if=hero_3 on=hero_on_3 min_h=54
+      button h_pick_4 "{hero_4}" if=hero_4 on=hero_on_4 min_h=54
+      button h_pick_5 "{hero_5}" if=hero_5 on=hero_on_5 min_h=54
+      button h_pick_6 "{hero_6}" if=hero_6 on=hero_on_6 min_h=54
+      button h_pick_7 "{hero_7}" if=hero_7 on=hero_on_7 min_h=54
+      button h_pick_8 "{hero_8}" if=hero_8 on=hero_on_8 min_h=54
+    row gap=12 w=full
+      button t_back "Back" icon=arrow-left .quiet key="Esc" w=250 min_h=62
+      button h_take "Choose" icon=check .primary first grow=1 min_h=62
+  row at=bottom_right x=-235 y=-10 gap=16
+    button h_prev "Previous" icon=caret-left min_h=58 w=210
+    button h_next "Next" icon=caret-right min_h=58 w=210

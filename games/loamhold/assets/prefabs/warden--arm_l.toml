@@ -1,0 +1,42 @@
+format = 1
+model = "8ef5a553ffda007785190efc845ea1ea"
+size = [
+    5,
+    9,
+    4,
+]
+solid = 55
+description = "part of the model warden"
+source = "part of assets/clay/warden.clay"
+created = "2026-12-26T16:32:46Z"
+materials = [
+    [
+    4012,
+    26,
+],
+    [
+    4011,
+    15,
+],
+    [
+    2577,
+    12,
+],
+    [
+    4019,
+    1,
+],
+    [
+    4020,
+    1,
+],
+]
+
+[fine]
+model = "b31b7b3da1e2ad4f0be7bba76f18ba16"
+size = [
+    18,
+    35,
+    16,
+]
+detail = 4

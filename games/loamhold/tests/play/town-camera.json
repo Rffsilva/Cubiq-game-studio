@@ -6,6 +6,21 @@
   ],
   "steps": [
     {
+      "ticks": 30
+    },
+    {
+      "ticks": 4,
+      "inputs": [
+        {
+          "bot": "ana",
+          "click": "t_play"
+        }
+      ]
+    },
+    {
+      "ticks": 56
+    },
+    {
       "ticks": 150,
       "inputs": [
         {
@@ -507,8 +522,8 @@
       "expect": "near",
       "bot": "ana",
       "at": [
-        43.08,
-        43.4,
+        45.3,
+        45.36,
         50.3
       ],
       "within": 1.5

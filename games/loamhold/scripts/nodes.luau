@@ -16,6 +16,7 @@ M.EACH = EACH
 local CELL = 28
 local GROUNDS = { grass = true, dirt = true, sand = true, snow = true, stone = true }
 
+M.on = false -- true while a world is open
 M.list = {} -- every node laid, but not the trees
 local trees = {} -- "x,z" -> node
 local laid = {}
@@ -137,7 +138,7 @@ end
 
 -- One piece of land at a time, the nearest first.
 game.every(0.2, function()
-    if land.waiting() > 0 then
+    if not M.on or land.waiting() > 0 then
         return
     end
     for _, p in kit.players() do

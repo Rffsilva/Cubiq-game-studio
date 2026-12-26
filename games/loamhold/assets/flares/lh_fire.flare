@@ -1,0 +1,11 @@
+flare lh_fire "a fire spell lands: tongues every way, a ring, a little dark smoke"
+color main #ff8a14
+color core #fff2a0
+color edge #d8260a
+color dust #4a3f3c
+at 0 star behind=0.4 size=1.2>2.2:out width=0.3 life=0.1
+at 0 flame behind=0.4 count=12 dir=out face=stand area=0.25 within=shell size=0.4..0.7>0.3 stretch=1.6>2.6 rough=0.7 life=0.22..0.45 eaten=0>0.15>1 flow=2.5
+at 0 ring size=0.4>2.8:out width=0.35>0.04 life=0.26
+at 0.12 smoke count=3 area=0.4 dir=up spread=50 speed=1.5..3 size=0.4>0.9:out life=0.4..0.7 behind=0.6 color=dust core=#86604a edge=#1c1614
+at 0 spark count=14 speed=4..10 rise=-6 size=0.08>0.02 life=0.3..0.6 color=core>main>edge
+at 0 light size=8 amount=3>0 life=0.45

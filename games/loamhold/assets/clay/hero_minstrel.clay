@@ -1,0 +1,81 @@
+model hero_minstrel "a minstrel in plum and teal with long chestnut hair and a lute"
+style painted round=0.01
+color plum #6b3a78 rough=0.95
+color teal #2f8a86 rough=0.95
+color gold #ecc05a metal=0.4
+color cream #f2e6cc rough=0.95
+color hose #3a2a4a rough=0.95
+color boot #8a5630 rough=0.95
+color sole #2a1c14 rough=0.95
+color skin #e8b894 rough=0.95
+color blush #d89a7c rough=0.95
+color mouth #a05048 rough=0.95
+color hair #5c3420 rough=0.95
+color brow #4a2818 rough=0.95
+color eyes #2a3a2a rough=0.95
+color wood #c07a3a rough=0.95
+color dark #3a2218 rough=0.95
+color white_eye #f4efe6 rough=0.6
+part hips at=0,0.82,0
+  box at=0,0.07,0 size=0.22,0.2,0.36 round=0.05 color=hose
+  box at=0,0.03,0 size=0.27,0.17,0.42 top=0.82 round=0.03 color=plum
+  box at=0,-0.045,0 size=0.28,0.03,0.43 round=0 color=gold
+  box at=0,0.125,0 size=0.245,0.05,0.385 round=0.02 color=dark
+  ball at=0.125,0.125,0 size=0.04,0.06,0.06 color=gold
+part belly on hips at=0,0.16,0
+  box at=0,0.09,0 size=0.215,0.24,0.355 round=0.06 color=plum
+  paint box at=0.1,0.09,0 size=0.1,0.3,0.09 color=cream
+  box at=0.108,0.05,0 size=0.02,0.016,0.1 round=0 color=gold
+  box at=0.108,0.12,0 size=0.02,0.016,0.1 round=0 color=gold
+part torso on belly at=0,0.17,0
+  box at=0,0.12,0 size=0.245,0.3,0.42 round=0.08 color=plum
+  paint box at=0.12,0.1,0 size=0.1,0.32,0.09 color=cream
+  box at=0.123,0.04,0 size=0.02,0.016,0.1 round=0 color=gold
+  box at=0.123,0.11,0 size=0.02,0.016,0.1 round=0 color=gold
+  tube 0.09,0.24,-0.1 0.12,0.215,0 0.09,0.24,0.1 r=0.032 color=cream
+  box at=-0.13,0.05,0 size=0.03,0.42,0.38 top=1,0.8 round=0.01 color=teal
+  box at=-0.02,0.24,0 size=0.25,0.06,0.37 round=0.03 color=teal
+  ball at=-0.2,-0.01,-0.07 size=0.15,0.32,0.26 color=wood
+  cyl at=-0.268,0.0,-0.065 r=0.045 height=0.02 aim=back color=dark
+  tube -0.215,0.12,-0.02 -0.215,0.33,0.115 r=0.026 color=dark
+  box at=-0.225,0.36,0.135 size=0.05,0.09,0.07 round=0 color=wood
+  ball at=0.13,0.2,0.1 size=0.045 pair color=gold
+  cyl at=0.015,0.262,0 r=0.056 height=0.06 color=skin
+part head on torso at=0,0.258,0
+  box at=0,0.13,0 size=0.21,0.24,0.205 round=0.05 color=skin
+  box at=0.03,0.12,0 size=0.205,0.215,0.205 round=0.035 color=skin
+  ball at=0.0,0.12,0.1075 size=0.05,0.06,0.03 pair color=skin
+  box at=0.138,0.11,0 size=0.03,0.045,0.034 round=0.008 color=blush
+  box at=0.128,0.138,0.05125 size=0.03,0.034,0.05 round=0 pair color=white_eye
+  box at=0.131,0.138,0.04425 size=0.032,0.036,0.028 round=0 pair color=eyes
+  box at=0.128,0.176,0.05125 size=0.034,0.017,0.05 round=0 pair color=brow
+  box at=0.127,0.062,0 size=0.028,0.016,0.065 round=0 color=mouth
+  box at=-0.045,0.13,0 size=0.205,0.28,0.25 round=0.06 color=hair
+  box at=0.022,0.25,0 size=0.21,0.055,0.24 round=0.025 color=hair
+  box at=0.03,0.12,0.115 size=0.09,0.25,0.032 round=0.015 pair color=hair
+  box at=0.106,0.225,0.06 size=0.045,0.04,0.09 round=0.012 pair color=hair
+  box at=-0.08,-0.04,0 size=0.11,0.17,0.26 round=0.045 color=hair
+  ball at=0.03,-0.02,0.12 size=0.08,0.11,0.06 pair color=hair
+  box at=0.133,0.082,0.028 size=0.026,0.016,0.045 round=0 pair color=hair
+  box at=0.122,0.028,0 size=0.04,0.045,0.045 round=0.01 color=hair
+part arm on torso at=0,0.22,0.28 pair
+  tube 0,0.02,-0.03 0,-0.24,0 r=0.07,0.062 color=plum
+  ball at=0,-0.03,-0.02 size=0.2,0.22,0.19 color=teal
+  paint box at=0,-0.03,-0.02 size=0.05,0.5,0.5 color=cream only=teal
+  cyl at=0,-0.135,-0.01 r=0.076 height=0.028 color=gold
+part elbow on arm at=0,-0.25,0
+  tube 0,0.01,0 0,-0.18,0 r=0.06,0.052 color=plum
+  cyl at=0,-0.165,0 r=0.074 height=0.05 color=cream
+  cyl at=0,-0.13,0 r=0.068 height=0.02 color=gold
+part hand on elbow at=0,-0.202,0
+  ball at=0.005,-0.055,0 size=0.11,0.14,0.09 color=skin
+  tube 0.03,-0.02,-0.02 0.055,-0.07,-0.03 r=0.02 color=skin
+part leg on hips at=0,0,0.1 pair
+  tube 0,0.02,0 0,-0.4,0 r=0.09,0.068 color=hose
+part knee on leg at=0,-0.394,0
+  tube 0,0.01,0 0,-0.32,0 r=0.068,0.056 color=hose
+  tube 0,-0.04,0 0,-0.33,0 r=0.084,0.07 color=boot
+  cyl at=0,-0.05,0 r=0.098 height=0.055 color=dark
+part foot on knee at=0,-0.326,0
+  ball at=0.045,-0.03,0 size=0.29,0.15,0.17 color=boot
+  box at=0.04,-0.083,0 size=0.28,0.026,0.165 round=0 color=sole

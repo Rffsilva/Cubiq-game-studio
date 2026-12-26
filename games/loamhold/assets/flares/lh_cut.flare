@@ -1,0 +1,6 @@
+flare lh_cut "a blade cuts: one clean line of light and a few sparks"
+color main #e8eef6
+at 0 slash pos=-1.95,0.4,0 dir=1,-0.42,0 arc=46 size=2.1 tilt=80 width=0.11>0.09 life=0.2 reach=0.55>1@0.2 from=0>0@0.4>0.5 eaten=0>0@0.6>1
+at 0 star size=0.6>0.9:out life=0.09 points=6 width=0.24 turn=20 behind=0.2
+at 0 spark count=9 dir=1,0.6,0 spread=50 speed=4..9 rise=-12 life=0.2..0.4 size=0.07>0.02 stretch=5
+at 0 light size=4 amount=1.2>0 life=0.14

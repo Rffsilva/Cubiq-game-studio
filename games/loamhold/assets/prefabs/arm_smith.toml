@@ -1,0 +1,50 @@
+format = 1
+model = "e844e54a3ad90f6a4f5539ac22bc1117"
+size = [
+    4,
+    4,
+    12,
+]
+solid = 192
+description = "the smith's own arm, as its player sees it"
+source = "written in Clay (assets/clay/arm_smith.clay)"
+created = "2026-12-26T16:39:25Z"
+materials = [
+    [
+    2157,
+    63,
+],
+    [
+    3722,
+    60,
+],
+    [
+    3723,
+    32,
+],
+    [
+    3250,
+    16,
+],
+    [
+    3137,
+    11,
+],
+    [
+    3613,
+    8,
+],
+    [
+    3724,
+    2,
+],
+]
+
+[fine]
+model = "430e15109b77f3ed640459510bda8eec"
+size = [
+    16,
+    16,
+    48,
+]
+detail = 4

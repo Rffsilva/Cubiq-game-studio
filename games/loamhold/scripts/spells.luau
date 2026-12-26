@@ -9,6 +9,7 @@ local health = require("kit/health")
 local classes = require("classes")
 local C = require("combat")
 local moves = require("moves")
+local flair = require("flair")
 local city = require("city")
 
 local M = {}
@@ -129,7 +130,7 @@ S.paladin = {
             return no
         end
         play("sk_paladin_1", c.pos, 0.20)
-        game.effect("holy_burst", at(e))
+        flair.effect("holy_burst", at(e))
         C.hurt(c.p, id, 32)
         C.heal(c.p, 11, "holy_aura")
     end,
@@ -164,7 +165,7 @@ S.paladin = {
     end,
     function(c)
         play("sk_paladin_5", c.pos, 0.23)
-        game.effect("holy_aura", c.pos)
+        flair.effect("holy_aura", c.pos)
         C.buff(c.p, "dawn", 5, { label = "Dawnward", immune = true })
     end,
 }
@@ -256,17 +257,17 @@ S.rogue = {
         if not spot then
             return "There is no room behind it"
         end
-        game.effect("shadow_burst", at(c.e))
+        flair.effect("shadow_burst", at(c.e))
         play("sk_rogue_2", c.pos, 0.29)
         C.soften(c.p, 1)
         game.move(c.p, spot)
-        game.effect("shadow_burst", { x = spot.x, y = spot.y + 1, z = spot.z })
+        flair.effect("shadow_burst", { x = spot.x, y = spot.y + 1, z = spot.z })
         C.stun(id, 1)
         C.buff(c.p, "step", 3, { label = "From behind", dmg = 1.3 })
     end,
     function(c)
         game.effect("smoke", at(c.e, 0.5))
-        game.effect("shadow_burst", at(c.e))
+        flair.effect("shadow_burst", at(c.e))
         play("sk_rogue_3", c.pos, 0.23)
         C.buff(c.p, "vanish", 6, { label = "Unseen", hidden = true, dmg = 2.5, speed = 1.25 })
     end,
@@ -304,7 +305,7 @@ S.priest = {
         end
         play("sk_priest_1", c.pos, 0.20)
         beam("shadow_trail", hand(c), at(e))
-        game.effect("shadow_burst", at(e))
+        flair.effect("shadow_burst", at(e))
         C.dot(c.p, id, "pain", 40, 8, "shadow_hit", { leech = 0.5 })
     end,
     function(c)
@@ -404,7 +405,7 @@ S.shaman = {
                     health.heal(q.id, 5 * C.power(c.p))
                 end
             end
-            game.effect("jade_burst", { x = pos.x, y = pos.y + 1.3, z = pos.z })
+            flair.effect("jade_burst", { x = pos.x, y = pos.y + 1.3, z = pos.z })
         end, on_end = function()
             if game.entity(totem) then
                 game.effect("poof", pos)
@@ -424,7 +425,7 @@ S.shaman = {
     end,
     function(c)
         play("wolf_howl", c.pos, 0.12)
-        game.effect("storm_burst", at(c.e))
+        flair.effect("storm_burst", at(c.e))
         C.buff(c.p, "wolf", 8, { label = "Spirit Wolf", speed = 1.6, jump = 1.8, rig = "wolf" })
     end,
 }
@@ -436,7 +437,7 @@ S.mage = {
         play("fire_cast", c.pos, 0.22)
         bolt(c, { speed = 30, model = "p_fire", trail = "fire_trail", fx = "fire_burst" }, function(id, pos)
             play("fire_hit", pos, 0.28)
-            game.effect("explosion", pos)
+            flair.effect("explosion", pos)
             for _, other in C.around({ x = pos.x, y = pos.y - 0.8, z = pos.z }, 3) do
                 if other ~= id then
                     C.hurt(c.p, other, 20, "fire_hit")
@@ -461,11 +462,11 @@ S.mage = {
         if not spot then
             return "There is no room to blink to"
         end
-        game.effect("arcane_burst", at(c.e))
+        flair.effect("arcane_burst", at(c.e))
         play("sk_mage_3", c.pos, 0.21)
         C.soften(c.p, 2)
         game.move(c.p, spot)
-        game.effect("arcane_burst", { x = spot.x, y = spot.y + 1, z = spot.z })
+        flair.effect("arcane_burst", { x = spot.x, y = spot.y + 1, z = spot.z })
     end,
     function(c)
         play("sk_mage_4", c.pos, 0.23)
@@ -479,7 +480,7 @@ S.mage = {
         local from = { x = pos.x - 5, y = pos.y + 20, z = pos.z - 3 }
         C.shoot(c.p, { from = from, dir = { x = 5, y = -20, z = 3 }, speed = 24, model = "p_meteor", trail = "fire_burst", fx = "fire_burst", radius = 0.1 }, function() end)
         game.after(0.88, function()
-            game.effect("explosion", pos)
+            flair.effect("explosion", pos)
             ring("fire_burst", pos, 2.5, 10)
             play("boom", pos, 0.3)
             for _, id in C.around(pos, 4.5) do
@@ -495,7 +496,7 @@ S.mage = {
 local function blight(p, id)
     C.dot(p, id, "blight", 48, 8, "fel_hit", { on_death = function(e)
         for _, other in C.around(e.pos, 7) do
-            game.effect("fel_burst", at(game.entity(other)))
+            flair.effect("fel_burst", at(game.entity(other)))
             blight(p, other)
         end
     end })
@@ -540,7 +541,7 @@ S.warlock = {
     end,
     function(c)
         play("sk_warlock_4", c.pos, 0.23)
-        game.effect("fel_burst", c.pos)
+        flair.effect("fel_burst", c.pos)
         pet(c, { damage = 11, every = 1.1, range = 14, shot = "p_fire", fx = "fire_hit" }, "imp", "Imp", 25)
     end,
     function(c)
@@ -549,11 +550,11 @@ S.warlock = {
             if kit.dist(g.pos, c.pos) > 120 then
                 return "The gate is too far away"
             end
-            game.effect("shadow_burst", at(c.e))
+            flair.effect("shadow_burst", at(c.e))
             play("sk_warlock_5", c.pos, 0.29)
             C.soften(c.p, 2)
             game.move(c.p, { x = g.pos.x, y = g.pos.y + 0.1, z = g.pos.z })
-            game.effect("shadow_burst", g.pos)
+            flair.effect("shadow_burst", g.pos)
             g.over = true
             c.me.gate = nil
             return
@@ -614,11 +615,11 @@ S.monk = {
         C.throw(id, c.pos, 3, 13)
         game.after(1.2, function()
             if game.entity(id) then
-                game.effect("earth_burst", game.entity(id).pos)
+                flair.effect("earth_burst", game.entity(id).pos)
                 C.hurt(c.p, id, 14)
             end
         end)
-        game.effect("jade_burst", at(e))
+        flair.effect("jade_burst", at(e))
         C.hurt(c.p, id, 42)
     end,
 }
@@ -659,7 +660,7 @@ S.druid = {
         end
         C.unbuff(c.p, "cat")
         play("bear_roar", c.pos, 0.20)
-        game.effect("earth_burst", at(c.e))
+        flair.effect("earth_burst", at(c.e))
         C.heal(c.p, 15, "nature_burst")
         C.buff(c.p, "bear", 15, { label = "Bear Shape", cut = 0.5, arm = "arm_bear", rig = "bear",
             claws = { damage = 24, every = 0.65, reach = 3.6, fx = "blood_hit" } })
@@ -671,7 +672,7 @@ S.druid = {
         end
         C.unbuff(c.p, "bear")
         play("sk_druid_5", c.pos, 0.29)
-        game.effect("nature_burst", at(c.e))
+        flair.effect("nature_burst", at(c.e))
         local f = C.flat(c.aim)
         C.soften(c.p, 3)
         game.launch(c.p, { x = f.x * 15, y = 7, z = f.z * 15 })
@@ -719,7 +720,7 @@ S.demonhunter = {
         M.gain(c.p, 20)
         C.buff(c.p, "rush", 0.5, { label = "Ember Rush", cut = 0.8 })
         C.dash(c.p, c.aim, 26, 0.42, function(pos)
-            game.effect("fel_burst", { x = pos.x, y = pos.y + 0.4, z = pos.z })
+            flair.effect("fel_burst", { x = pos.x, y = pos.y + 0.4, z = pos.z })
             for _, id in C.around(pos, 2.4) do
                 if not done[id] then
                     done[id] = true
@@ -749,7 +750,7 @@ S.demonhunter = {
     end,
     function(c)
         play("sk_demonhunter_4", c.pos, 0.32)
-        game.effect("shadow_burst", at(c.e))
+        flair.effect("shadow_burst", at(c.e))
         local f = C.flat(c.aim)
         C.soften(c.p, 7)
         C.buff(c.p, "wings", 5, { label = "Torn Wings", gravity = 7, speed = 1.5 })
@@ -803,7 +804,7 @@ S.deathknight = {
     end,
     function(c)
         play("sk_deathknight_4", c.pos, 0.21)
-        game.effect("frost_burst", c.pos)
+        flair.effect("frost_burst", c.pos)
         pet(c, { damage = 14, every = 0.9 }, "skeleton", "Raised bones", 25)
     end,
     function(c)
@@ -862,7 +863,7 @@ S.evoker = {
                 if beat % 4 == 0 then
                     local down = game.raycast({ x = pos.x, y = pos.y + 0.5, z = pos.z }, { x = 0, y = -1, z = 0 }, 14)
                     if down then
-                        game.effect("fire_burst", down.point)
+                        flair.effect("fire_burst", down.point)
                         for _, id in C.around(down.point, 4) do
                             if not burnt[id] then
                                 burnt[id] = true
@@ -918,6 +919,8 @@ local function book(p)
     end
     return b
 end
+
+M.book = book -- for the developer menu: no cooldowns
 
 function M.class_of(p)
     return books[p] and books[p].class

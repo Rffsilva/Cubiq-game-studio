@@ -5,9 +5,11 @@
 -- world: none
 
 local kit = require("kit/core")
+local saves = require("saves")
 local health = require("kit/health")
 local combat = require("combat")
 local moves = require("moves")
+local flair = require("flair")
 local land = require("land")
 
 local M = {}
@@ -30,42 +32,42 @@ local FIGHT_RANGE = 38 -- players this close to the middle are in the fight
 -- makes every move come sooner.
 M.LIST = {
     {
-        id = "harrow", name = "The Harrow King", biome = "plains", at = { 185, -215 }, rig = "boss_harrow", scale = 2.6, hp = 20000,
+        id = "harrow", name = "The Harrow King", biome = "plains", rig = "boss_harrow", scale = 2.6, hp = 20000,
         hit = 40, every = 2.0, reach = 3.4, speed = 4.5, floor = "grass", edge = "ruin_stone", pillar = "lib_stone", trophy = "harrow_crown",
         moves = { { "furrow", 6, 13 }, { "crows", 11, 17 } },
         phase2 = { at = 0.5, say = "The Harrow King calls his scarecrows!", moves = { { "scarecrows", 0, 40 } } },
         about = "Burning furrows run from him in lines; step aside. Crows circle one of you: that one moves away from the others.",
     },
     {
-        id = "bramble", name = "Mother Bramblehart", biome = "forest", at = { -80, -100 }, rig = "boss_bramble", scale = 2.8, hp = 22000,
+        id = "bramble", name = "Mother Bramblehart", biome = "forest", rig = "boss_bramble", scale = 2.8, hp = 22000,
         hit = 44, every = 2.2, reach = 3.6, speed = 4.0, floor = "moss_rock", edge = "dirt", pillar = "lib_bark", trophy = "bramble_mantle",
         moves = { { "roots", 8, 19 }, { "saplings", 14, 26 } },
         phase2 = { at = 0.4, say = "Mother Bramblehart bristles with thorns!", moves = { { "thorns", 2, 13 } } },
         about = "Roots hold one of you fast: break them to set them free. Saplings grow into treants unless cut down.",
     },
     {
-        id = "crag", name = "Cragmaw", biome = "mountains", at = { 55, 172 }, rig = "boss_crag", scale = 3.0, hp = 24000,
+        id = "crag", name = "Cragmaw", biome = "mountains", rig = "boss_crag", scale = 3.0, hp = 24000,
         hit = 50, every = 2.4, reach = 3.8, speed = 3.6, floor = "rock", edge = "lib_stone_dark", pillar = "lib_stone_dark", trophy = "crag_greaves",
         moves = { { "boulder", 5, 11 }, { "quake", 22, 26 } },
         phase2 = { at = 0.35, say = "Cragmaw brings the mountain down!", moves = { { "avalanche", 3, 9 } } },
         about = "He throws boulders: out of the circle! When the ground shakes, hide behind a boulder where he cannot see you.",
     },
     {
-        id = "dune", name = "The Sand Tyrant", biome = "desert", at = { 182, 262 }, rig = "boss_dune", scale = 2.6, hp = 22000,
+        id = "dune", name = "The Sand Tyrant", biome = "desert", rig = "boss_dune", scale = 2.6, hp = 22000,
         hit = 34, every = 1.8, reach = 3.4, speed = 5.0, floor = "sand", edge = "su_dune", pillar = "su_carap_d", trophy = "dune_treads", venom = true,
         moves = { { "burrow", 10, 21 } },
         phase2 = { at = 0.5, say = "Scarabs pour out of the sand!", moves = { { "scarabs", 0, 30 } } },
         about = "Her sting leaves venom that grows: any heal washes it away. She dives into the sand and comes up under you: move out of the circle.",
     },
     {
-        id = "rime", name = "Rimewarden", biome = "tundra", at = { -160, 100 }, rig = "boss_rime", scale = 2.8, hp = 23000,
+        id = "rime", name = "Rimewarden", biome = "tundra", rig = "boss_rime", scale = 2.8, hp = 23000,
         hit = 42, every = 2.0, reach = 3.6, speed = 4.4, floor = "snow", edge = "su_ice", pillar = "su_ice", trophy = "rimefang", frost = true,
         moves = { { "spikes", 6, 10 }, { "blizzard", 18, 25 } },
         phase2 = { at = 0.3, say = "The cold bites deeper!", faster = 0.6, moves = {} },
         about = "Frost creeps into whoever stands still alone: keep moving, or huddle with two friends. In a blizzard, huddle together: alone, it hurts a lot more.",
     },
     {
-        id = "heart", name = "The Loam Heart", biome = "heart", at = { -4, -339 }, rig = "boss_heart", scale = 3.2, hp = 32000, final = true, enrage = 420, boulders = 3, dmg = 0.75,
+        id = "heart", name = "The Loam Heart", biome = "heart", rig = "boss_heart", scale = 3.2, hp = 32000, final = true, enrage = 420, boulders = 3, dmg = 0.75,
         hit = 50, every = 2.0, reach = 4.0, speed = 4.2, floor = "lib_stone_dark", edge = "su_loam", pillar = "su_loam_d", trophy = "loamsong", venom = true,
         moves = { { "furrow", 6, 15 }, { "boulder", 9, 16 }, { "quake", 26, 34 }, { "blizzard", 40, 32 } },
         phase2 = { at = 0.5, say = "The Loam Heart beats faster. Everything it ever took, it gives back!", moves = { { "crows", 3, 18 }, { "saplings", 6, 30 }, { "burrow", 12, 28 } } },
@@ -115,6 +117,7 @@ local function hurt(f, p, amount, pierce)
 end
 
 local function warn(at, radius, seconds, color)
+    flair.warn(at, radius, seconds, color or "#FF5A3A")
     return game.ring(at, radius, { color = color or "#FF5A3A", seconds = seconds, size = 5 })
 end
 
@@ -210,7 +213,7 @@ function MOVES.furrow(f)
         end
         for _, d in lines do
             for s = 2, 24, 4 do
-                game.effect("fire_burst", { x = from.x + d.x * s, y = from.y + 0.3, z = from.z + d.z * s })
+                flair.effect("fire_burst", { x = from.x + d.x * s, y = from.y + 0.3, z = from.z + d.z * s })
             end
             for _, p in fighters(f) do
                 local e = game.entity(p)
@@ -247,7 +250,7 @@ function MOVES.crows(f)
         if not e then
             return
         end
-        game.effect("blood_burst", { x = e.pos.x, y = e.pos.y + 1, z = e.pos.z })
+        flair.effect("blood_burst", { x = e.pos.x, y = e.pos.y + 1, z = e.pos.z })
         game.sound("crows", e.pos, 0.35)
         game.sound("sword_swing", e.pos, 0.35)
         for _, q in inside(f, e.pos, 3.5) do
@@ -295,7 +298,7 @@ function MOVES.saplings(f)
             if fights[f.id] == f and id and game.entity(id) then
                 game.remove(id)
                 f.adds[id] = nil
-                game.effect("nature_burst", at)
+                flair.effect("nature_burst", at)
                 game.sound("sk_druid_2", at, 0.3)
                 local t = enemy(f, "treant", at, "treant", nil, 14, 500, { run = false, reach = 2.2 })
                 if t then
@@ -321,7 +324,7 @@ function MOVES.thorns(f)
         if fights[f.id] ~= f then
             return
         end
-        game.effect("nature_burst", at)
+        flair.effect("nature_burst", at)
         game.sound("sk_druid_2", at, 0.4)
         for _, p in inside(f, at, 8) do
             hurt(f, p, 45, true)
@@ -347,7 +350,7 @@ local function put_boulder(f, at)
             table.remove(f.boulders, k)
             land.box(rock, { x = rock.x + 3, y = rock.y + 4, z = rock.z + 3 }, nil)
             local mid = { x = rock.x + 1.5, y = rock.y + 1, z = rock.z + 1.5 }
-            game.effect("earth_burst", mid)
+            flair.effect("earth_burst", mid)
             game.sound("rock_break", mid, 0.25)
         end
     end)
@@ -384,7 +387,7 @@ function MOVES.boulder(f)
         if fights[f.id] ~= f then
             return
         end
-        game.effect("earth_burst", at)
+        flair.effect("earth_burst", at)
         game.sound("boss_slam", at, 0.38)
         for _, q in inside(f, at, 3) do
             hurt(f, q, 45, true)
@@ -409,7 +412,7 @@ function MOVES.quake(f)
             local d = combat.flat({ x = spot.x - f.center.x, z = spot.z - f.center.z })
             spot = { x = f.center.x + d.x * (R - 3), y = f.center.y, z = f.center.z + d.z * (R - 3) }
         end
-        game.effect("earth_burst", spot)
+        flair.effect("earth_burst", spot)
         game.sound("rock_break", spot, 0.25)
         put_boulder(f, spot)
     end
@@ -422,7 +425,7 @@ function MOVES.quake(f)
             return
         end
         moves.foe(f.boss, "slam")
-        game.effect("earth_burst", b)
+        flair.effect("earth_burst", b)
         game.sound("boss_slam", b, 0.45)
         game.sound("quake", b, 0.35)
         local eye = { x = b.x, y = b.y + 2.2, z = b.z }
@@ -444,7 +447,7 @@ function MOVES.avalanche(f)
         warn(at, 2.5, 2, "#C8A060")
         game.after(2, function()
             if fights[f.id] == f then
-                game.effect("earth_burst", at)
+                flair.effect("earth_burst", at)
                 game.sound("rock_break", at, 0.3)
                 for _, q in inside(f, at, 2.5) do
                     hurt(f, q, 35, true)
@@ -464,7 +467,7 @@ function MOVES.burrow(f)
     end
     -- the same boss all along: out of sight, and blows pass through it
     local boss = f.boss
-    game.effect("earth_burst", b)
+    flair.effect("earth_burst", b)
     game.sound("burrow_down", b, 0.4)
     game.stop(boss)
     game.hide(boss, nil, { untouchable = true })
@@ -486,7 +489,7 @@ function MOVES.burrow(f)
             return
         end
         for _, at in spots do
-            game.effect("earth_burst", at)
+            flair.effect("earth_burst", at)
             for _, p in inside(f, at, 3.2) do
                 hurt(f, p, 50, true)
                 game.launch(p, { x = 0, y = 9, z = 0 })
@@ -505,7 +508,7 @@ end
 function MOVES.scarabs(f)
     for k = 1, 4 do
         local at = spot_in(f, 10)
-        game.effect("earth_burst", at)
+        flair.effect("earth_burst", at)
         enemy(f, "scarab", at, nil, "scarab", 8, 120, { run = true, reach = 1.4 })
     end
     game.sound("burrow_up", f.center, 0.25)
@@ -529,7 +532,7 @@ function MOVES.spikes(f)
             game.sound("spikes", spots[1], 0.35)
         end
         for _, at in spots do
-            game.effect("frost_burst", at)
+            flair.effect("frost_burst", at)
             for _, p in inside(f, at, 2.2) do
                 hurt(f, p, 28, true)
             end
@@ -556,7 +559,7 @@ function MOVES.blizzard(f)
         for _, p in who do
             local e = game.entity(p)
             local n = #inside(f, e.pos, 5) -- 5 m: room around a giant
-            game.effect("frost_burst", e.pos)
+            flair.effect("frost_burst", e.pos)
             hurt(f, p, 100 / math.max(1, n), true)
         end
     end)
@@ -646,8 +649,8 @@ local function finish(f, won)
     game.track("boss_down", nil, 1)
     for p in f.party do
         if game.entity(p) then
-            local first = not game.data(p, "won_" .. f.id)
-            game.set_data(p, "won_" .. f.id, true)
+            local first = not saves.data(p, "won_" .. f.id)
+            saves.set_data(p, "won_" .. f.id, true)
             if first then
                 host.give(p, f.def.trophy, 1)
             end
@@ -659,14 +662,14 @@ local function finish(f, won)
             host.note(p, if first then "A trophy, gold and starstone are yours." else "Gold and starstone are yours.", 6)
             local left = 0
             for _, id in NORMAL do
-                if not game.data(p, "won_" .. id) then
+                if not saves.data(p, "won_" .. id) then
                     left += 1
                 end
             end
             if not f.def.final then
                 game.after(6, function()
                     if game.entity(p) then
-                        host.note(p, if left == 0 then "All five are beaten: the Loam Heart waits in the north." else left .. " biome bosses left. Then the Loam Heart.", 6)
+                        host.note(p, if left == 0 then "All five are beaten: the Loam Heart waits." else left .. " biome bosses left. Then the Loam Heart.", 6)
                     end
                 end)
             end
@@ -714,6 +717,10 @@ local function step(f, now)
         return
     end
     f.empty = nil
+    if M.still then
+        game.stop(f.boss) -- the developer menu holds everything
+        return
+    end
     if not b then
         return -- under the ground
     end
@@ -830,7 +837,8 @@ function M.cleanse(p)
     end
 end
 
-function M.summon(p, id)
+-- force: for the developer menu, at once and without the five before the last.
+function M.summon(p, id, force)
     local d = M.BY[id]
     local lair = lairs[id]
     if not d or not lair then
@@ -840,14 +848,14 @@ function M.summon(p, id)
         host.note(p, d.name .. " is awake already!", 3)
         return
     end
-    if game.time() < (resting[id] or 0) then
+    if not force and game.time() < (resting[id] or 0) then
         host.note(p, d.name .. " still sleeps off the last fight (" .. math.ceil(resting[id] - game.time()) .. " s).", 3)
         return
     end
-    if d.final then
+    if d.final and not force then
         local left = {}
         for _, k in NORMAL do
-            if not game.data(p, "won_" .. k) then
+            if not saves.data(p, "won_" .. k) then
                 table.insert(left, M.BY[k].name)
             end
         end
@@ -865,7 +873,7 @@ function M.summon(p, id)
     end
     fights[id] = f
     local at = { x = lair.pos.x, y = lair.pos.y + 0.3, z = lair.pos.z + 3 }
-    game.effect("explosion", at)
+    flair.effect("explosion", at)
     game.sound("boom", at, 0.35)
     M.raise(f, at)
     roar(f)
@@ -902,7 +910,7 @@ kit.on("death", function(id)
             roar(f)
             game.after(1.5, function()
                 if game.entity(id) then
-                    game.effect("explosion", game.entity(id).pos)
+                    flair.effect("explosion", game.entity(id).pos)
                     game.remove(id)
                 end
             end)
@@ -982,12 +990,12 @@ function M.next_lair(p, pos)
     local best, d0
     for _, d in M.LIST do
         local lair = lairs[d.id]
-        if lair and not game.data(p, "won_" .. d.id) then
+        if lair and not saves.data(p, "won_" .. d.id) then
             local open = not d.final
             if d.final then
                 open = true
                 for _, k in NORMAL do
-                    open = open and game.data(p, "won_" .. k) == true
+                    open = open and saves.data(p, "won_" .. k) == true
                 end
             end
             local dist = flatd(pos, lair.pos)
@@ -1035,7 +1043,7 @@ game.on("tick", function()
     end
 end)
 
-local function build_lair(d)
+local function build_lair(d, found)
     local cx, cz = d.at[1], d.at[2]
     local ys = {}
     for dx = -12, 12, 6 do
@@ -1044,7 +1052,8 @@ local function build_lair(d)
         end
     end
     table.sort(ys)
-    local y = math.max(2, ys[math.ceil(#ys / 2)])
+    local y = found[d.id] or math.max(2, ys[math.ceil(#ys / 2)])
+    found[d.id] = y
     local function box(x0, y0, z0, x1, y1, z1, m)
         lay({ x = cx + x0, y = y + y0, z = cz + z0 }, { x = cx + x1, y = y + y1, z = cz + z1 }, m)
     end
@@ -1083,13 +1092,27 @@ end
 function M.setup(h)
     host = h
     combat.on_heal = M.cleanse
+end
+
+-- Build the lairs of a world: at[id] = { x, z } (lands.luau).
+function M.place(at)
     for _, d in M.LIST do
-        -- each lair stands in its own kind of land: say so if the world moved
-        local b = game.biome(d.at[1], d.at[2])
-        if d.biome ~= "heart" and b and b ~= d.biome then
-            print("lair " .. d.id .. " wants " .. d.biome .. " but stands in " .. b)
-        end
-        build_lair(d)
+        d.at = at[d.id]
+        build_lair(d, at.found)
+    end
+end
+
+-- The world is closed: no lairs, no fights.
+function M.clear()
+    table.clear(fights)
+    table.clear(lairs)
+    table.clear(resting)
+end
+
+-- Send one back to sleep (the developer menu).
+function M.stop(id)
+    if fights[id] then
+        finish(fights[id], false)
     end
 end
 

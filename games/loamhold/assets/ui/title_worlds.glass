@@ -1,0 +1,80 @@
+glass title_worlds "The saved worlds: play one, or delete it."
+look loam
+menu
+preview t_count="3 of 6" t_free=true w_last_2=false w_last_3=false w_last_4=false w_name_5="" w_land_5="" w_day_5="" w_hero_5="" w_last_5=false w_name_6="" w_land_6="" w_day_6="" w_hero_6="" w_last_6=false
+preview w_name_1="Willow Bank" w_land_1="Greenshore" w_day_1="Day 12, Normal" w_hero_1="Wayfarer" w_last_1=true
+preview w_name_2="The long cold winter" w_land_2="Frozen north" w_day_2="Day 3, Hard" w_hero_2="Lantern keeper"
+preview w_name_3="Sandy" w_land_3="Red desert" w_day_3="Not begun yet, Peaceful" w_hero_3="Smith"
+preview w_name_4="Four" w_land_4="Red desert" w_day_4="Day 1, Peaceful" w_hero_4="Smith"
+
+page main
+  veil fill=deep/70
+  panel at=center w=1320 enter=grow,0.15 gap=18
+    row along=apart w=full across=middle
+      heading "Worlds"
+      small "{t_count}" color=ink
+    grid cols=3 gap=16 w=full
+      card if=w_name_1 on=w_last_1 pad=18 h=256
+        col gap=6 w=full h=full across=fill
+          text "{w_name_1}" size=28 color=ink
+          small "{w_land_1}" color=accent
+          small "{w_day_1}" color=ink
+          small "{w_hero_1}" color=ink
+          space grow=1
+          row gap=10 w=full
+            button w_play_1 "Play" icon=play first grow=1 min_h=54
+            button w_delete_1 "Delete" icon=trash .quiet w=160 min_h=54
+      card if=w_name_2 on=w_last_2 pad=18 h=256
+        col gap=6 w=full h=full across=fill
+          text "{w_name_2}" size=28 color=ink
+          small "{w_land_2}" color=accent
+          small "{w_day_2}" color=ink
+          small "{w_hero_2}" color=ink
+          space grow=1
+          row gap=10 w=full
+            button w_play_2 "Play" icon=play grow=1 min_h=54
+            button w_delete_2 "Delete" icon=trash .quiet w=160 min_h=54
+      card if=w_name_3 on=w_last_3 pad=18 h=256
+        col gap=6 w=full h=full across=fill
+          text "{w_name_3}" size=28 color=ink
+          small "{w_land_3}" color=accent
+          small "{w_day_3}" color=ink
+          small "{w_hero_3}" color=ink
+          space grow=1
+          row gap=10 w=full
+            button w_play_3 "Play" icon=play grow=1 min_h=54
+            button w_delete_3 "Delete" icon=trash .quiet w=160 min_h=54
+      card if=w_name_4 on=w_last_4 pad=18 h=256
+        col gap=6 w=full h=full across=fill
+          text "{w_name_4}" size=28 color=ink
+          small "{w_land_4}" color=accent
+          small "{w_day_4}" color=ink
+          small "{w_hero_4}" color=ink
+          space grow=1
+          row gap=10 w=full
+            button w_play_4 "Play" icon=play grow=1 min_h=54
+            button w_delete_4 "Delete" icon=trash .quiet w=160 min_h=54
+      card if=w_name_5 on=w_last_5 pad=18 h=256
+        col gap=6 w=full h=full across=fill
+          text "{w_name_5}" size=28 color=ink
+          small "{w_land_5}" color=accent
+          small "{w_day_5}" color=ink
+          small "{w_hero_5}" color=ink
+          space grow=1
+          row gap=10 w=full
+            button w_play_5 "Play" icon=play grow=1 min_h=54
+            button w_delete_5 "Delete" icon=trash .quiet w=160 min_h=54
+      card if=w_name_6 on=w_last_6 pad=18 h=256
+        col gap=6 w=full h=full across=fill
+          text "{w_name_6}" size=28 color=ink
+          small "{w_land_6}" color=accent
+          small "{w_day_6}" color=ink
+          small "{w_hero_6}" color=ink
+          space grow=1
+          row gap=10 w=full
+            button w_play_6 "Play" icon=play grow=1 min_h=54
+            button w_delete_6 "Delete" icon=trash .quiet w=160 min_h=54
+    row gap=14 w=full
+      button t_back "Back" icon=arrow-left .quiet key="Esc" w=260 min_h=60
+      button t_new "New world" icon=plus grow=1 min_h=60 if=t_free
+      small "All six places are taken. Delete a world to make room." grow=1 color=ink if=!t_free

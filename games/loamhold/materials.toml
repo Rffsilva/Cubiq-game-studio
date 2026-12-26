@@ -35595,3 +35595,2349 @@ variation = 0.06
 texture = "leather"
 relief = 1.0
 round = 1.0
+
+[[material]]
+id = 4000
+name = "warden_0"
+description = "a colour of the model warden"
+color = "#2b0a08"
+roughness = 0.90633357
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 4001
+name = "warden_1"
+description = "a colour of the model warden"
+color = "#370d0a"
+roughness = 0.90633357
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 4002
+name = "warden_2"
+description = "a colour of the model warden"
+color = "#430f0e"
+roughness = 0.90633357
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 4003
+name = "warden_3"
+description = "a colour of the model warden"
+color = "#45485d"
+roughness = 0.90633357
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 4004
+name = "warden_4"
+description = "a colour of the model warden"
+color = "#51140f"
+roughness = 0.90633357
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 4005
+name = "warden_5"
+description = "a colour of the model warden"
+color = "#674e40"
+roughness = 0.90633357
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 4006
+name = "warden_6"
+description = "a colour of the model warden"
+color = "#671a13"
+roughness = 0.90633357
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 4007
+name = "warden_7"
+description = "a colour of the model warden"
+color = "#755738"
+roughness = 0.90633357
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 4008
+name = "warden_8"
+description = "a colour of the model warden"
+color = "#89653c"
+roughness = 0.90633357
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 4009
+name = "warden_9"
+description = "a colour of the model warden"
+color = "#8d704f"
+roughness = 0.90633357
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 4010
+name = "warden_10"
+description = "a colour of the model warden"
+color = "#a6845a"
+roughness = 0.90633357
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 4011
+name = "warden_11"
+description = "a metal colour of the model warden"
+color = "#292a39"
+roughness = 0.43058676
+emission = 0.0
+metal = true
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 4012
+name = "warden_12"
+description = "a metal colour of the model warden"
+color = "#595f73"
+roughness = 0.43058676
+emission = 0.0
+metal = true
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 4013
+name = "warden_13"
+description = "a metal colour of the model warden"
+color = "#6f4617"
+roughness = 0.43058676
+emission = 0.0
+metal = true
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 4014
+name = "warden_14"
+description = "a metal colour of the model warden"
+color = "#b98026"
+roughness = 0.43058676
+emission = 0.0
+metal = true
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 4015
+name = "warden_15"
+description = "a glowing colour of the model warden"
+color = "#994d07"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 4016
+name = "warden_16"
+description = "a glowing colour of the model warden"
+color = "#bc630a"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 4017
+name = "warden_17"
+description = "a glowing colour of the model warden"
+color = "#fb940d"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 4018
+name = "warden_18"
+description = "a glowing colour of the model warden"
+color = "#ffaf0f"
+roughness = 0.75
+emission = 0.8
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 4019
+name = "warden_19"
+description = "a colour of the model warden"
+color = "#35441b"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 4020
+name = "warden_20"
+description = "a colour of the model warden"
+color = "#5d802d"
+roughness = 1.0
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+texture = "fur"
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3600
+name = "hero_smith_0"
+description = "a colour of the model hero_smith"
+color = "#140b0b"
+roughness = 0.9465588
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3601
+name = "hero_smith_1"
+description = "a colour of the model hero_smith"
+color = "#211d25"
+roughness = 0.9465588
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3602
+name = "hero_smith_2"
+description = "a colour of the model hero_smith"
+color = "#322e36"
+roughness = 0.9465588
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3603
+name = "hero_smith_3"
+description = "a colour of the model hero_smith"
+color = "#4c150f"
+roughness = 0.9465588
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3604
+name = "hero_smith_4"
+description = "a colour of the model hero_smith"
+color = "#656a73"
+roughness = 0.9465588
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3605
+name = "hero_smith_5"
+description = "a colour of the model hero_smith"
+color = "#681c14"
+roughness = 0.9465588
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3606
+name = "hero_smith_6"
+description = "a colour of the model hero_smith"
+color = "#808991"
+roughness = 0.9465588
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3607
+name = "hero_smith_7"
+description = "a colour of the model hero_smith"
+color = "#912c1a"
+roughness = 0.9465588
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3608
+name = "hero_smith_8"
+description = "a colour of the model hero_smith"
+color = "#9e6042"
+roughness = 0.9465588
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3609
+name = "hero_smith_9"
+description = "a colour of the model hero_smith"
+color = "#a5321e"
+roughness = 0.9465588
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3610
+name = "hero_smith_10"
+description = "a colour of the model hero_smith"
+color = "#c47c50"
+roughness = 0.9465588
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3611
+name = "hero_smith_11"
+description = "a colour of the model hero_smith"
+color = "#ba3921"
+roughness = 0.9465588
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3612
+name = "hero_smith_12"
+description = "a colour of the model hero_smith"
+color = "#e7945f"
+roughness = 0.9465588
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3613
+name = "hero_smith_13"
+description = "a colour of the model hero_smith"
+color = "#fcad6f"
+roughness = 0.9465588
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3614
+name = "hero_smith_14"
+description = "a colour of the model hero_smith"
+color = "#fefdfc"
+roughness = 0.9465588
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3615
+name = "hero_ranger_0"
+description = "a colour of the model hero_ranger"
+color = "#211c15"
+roughness = 0.9498929
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3616
+name = "hero_ranger_1"
+description = "a colour of the model hero_ranger"
+color = "#142d37"
+roughness = 0.9498929
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3617
+name = "hero_ranger_2"
+description = "a colour of the model hero_ranger"
+color = "#1b464d"
+roughness = 0.9498929
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3618
+name = "hero_ranger_3"
+description = "a colour of the model hero_ranger"
+color = "#3a3926"
+roughness = 0.9498929
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3619
+name = "hero_ranger_4"
+description = "a colour of the model hero_ranger"
+color = "#235d61"
+roughness = 0.9498929
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3620
+name = "hero_ranger_5"
+description = "a colour of the model hero_ranger"
+color = "#2d1509"
+roughness = 0.9498929
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3621
+name = "hero_ranger_6"
+description = "a colour of the model hero_ranger"
+color = "#44210e"
+roughness = 0.9498929
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3622
+name = "hero_ranger_7"
+description = "a colour of the model hero_ranger"
+color = "#4f3d18"
+roughness = 0.9498929
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3623
+name = "hero_ranger_8"
+description = "a colour of the model hero_ranger"
+color = "#6c3213"
+roughness = 0.9498929
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3624
+name = "hero_ranger_9"
+description = "a colour of the model hero_ranger"
+color = "#6a561f"
+roughness = 0.9498929
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3625
+name = "hero_ranger_10"
+description = "a colour of the model hero_ranger"
+color = "#876053"
+roughness = 0.9498929
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3626
+name = "hero_ranger_11"
+description = "a colour of the model hero_ranger"
+color = "#897427"
+roughness = 0.9498929
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3627
+name = "hero_ranger_12"
+description = "a colour of the model hero_ranger"
+color = "#a63911"
+roughness = 0.9498929
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3628
+name = "hero_ranger_13"
+description = "a colour of the model hero_ranger"
+color = "#bda38a"
+roughness = 0.9498929
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3629
+name = "hero_ranger_14"
+description = "a colour of the model hero_ranger"
+color = "#dd9d73"
+roughness = 0.9498929
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3630
+name = "hero_ranger_15"
+description = "a colour of the model hero_ranger"
+color = "#d0626c"
+roughness = 0.9498929
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3631
+name = "hero_ranger_16"
+description = "a colour of the model hero_ranger"
+color = "#e15117"
+roughness = 0.9498929
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3632
+name = "hero_ranger_17"
+description = "a colour of the model hero_ranger"
+color = "#f2c670"
+roughness = 0.9498929
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3633
+name = "hero_ranger_18"
+description = "a colour of the model hero_ranger"
+color = "#f2daaf"
+roughness = 0.9498929
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3634
+name = "hero_ranger_19"
+description = "a colour of the model hero_ranger"
+color = "#fffdd7"
+roughness = 0.9498929
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3635
+name = "hero_scholar_0"
+description = "a colour of the model hero_scholar"
+color = "#1e110e"
+roughness = 0.9419206
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3636
+name = "hero_scholar_1"
+description = "a colour of the model hero_scholar"
+color = "#121b3c"
+roughness = 0.9419206
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3637
+name = "hero_scholar_2"
+description = "a colour of the model hero_scholar"
+color = "#1c2f5b"
+roughness = 0.9419206
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3638
+name = "hero_scholar_3"
+description = "a colour of the model hero_scholar"
+color = "#253f74"
+roughness = 0.9419206
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3639
+name = "hero_scholar_4"
+description = "a colour of the model hero_scholar"
+color = "#4f1615"
+roughness = 0.9419206
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3640
+name = "hero_scholar_5"
+description = "a colour of the model hero_scholar"
+color = "#7b5725"
+roughness = 0.9419206
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3641
+name = "hero_scholar_6"
+description = "a colour of the model hero_scholar"
+color = "#7a6c86"
+roughness = 0.9419206
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3642
+name = "hero_scholar_7"
+description = "a colour of the model hero_scholar"
+color = "#842923"
+roughness = 0.9419206
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3643
+name = "hero_scholar_8"
+description = "a colour of the model hero_scholar"
+color = "#9c8a95"
+roughness = 0.9419206
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3644
+name = "hero_scholar_9"
+description = "a colour of the model hero_scholar"
+color = "#b06e4d"
+roughness = 0.9419206
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3645
+name = "hero_scholar_10"
+description = "a colour of the model hero_scholar"
+color = "#b59d93"
+roughness = 0.9419206
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3646
+name = "hero_scholar_11"
+description = "a colour of the model hero_scholar"
+color = "#c09739"
+roughness = 0.9419206
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3647
+name = "hero_scholar_12"
+description = "a colour of the model hero_scholar"
+color = "#c5bfcf"
+roughness = 0.9419206
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3648
+name = "hero_scholar_13"
+description = "a colour of the model hero_scholar"
+color = "#da8d5e"
+roughness = 0.9419206
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3649
+name = "hero_scholar_14"
+description = "a colour of the model hero_scholar"
+color = "#e5cfb7"
+roughness = 0.9419206
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3650
+name = "hero_scholar_15"
+description = "a colour of the model hero_scholar"
+color = "#f0bf44"
+roughness = 0.9419206
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3651
+name = "hero_scholar_16"
+description = "a colour of the model hero_scholar"
+color = "#eeebf5"
+roughness = 0.9419206
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3652
+name = "hero_scholar_17"
+description = "a colour of the model hero_scholar"
+color = "#fdf3d4"
+roughness = 0.9419206
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3653
+name = "hero_sailor_0"
+description = "a colour of the model hero_sailor"
+color = "#0e2044"
+roughness = 0.94881505
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3654
+name = "hero_sailor_1"
+description = "a colour of the model hero_sailor"
+color = "#193f73"
+roughness = 0.94881505
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3655
+name = "hero_sailor_2"
+description = "a colour of the model hero_sailor"
+color = "#695651"
+roughness = 0.94881505
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3656
+name = "hero_sailor_3"
+description = "a colour of the model hero_sailor"
+color = "#693a17"
+roughness = 0.94881505
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3657
+name = "hero_sailor_4"
+description = "a colour of the model hero_sailor"
+color = "#6a140f"
+roughness = 0.94881505
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3658
+name = "hero_sailor_5"
+description = "a colour of the model hero_sailor"
+color = "#85747c"
+roughness = 0.94881505
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3659
+name = "hero_sailor_6"
+description = "a colour of the model hero_sailor"
+color = "#97590f"
+roughness = 0.94881505
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3660
+name = "hero_sailor_7"
+description = "a colour of the model hero_sailor"
+color = "#907b68"
+roughness = 0.94881505
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3661
+name = "hero_sailor_8"
+description = "a colour of the model hero_sailor"
+color = "#8d1a15"
+roughness = 0.94881505
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3662
+name = "hero_sailor_9"
+description = "a colour of the model hero_sailor"
+color = "#b1a0a2"
+roughness = 0.94881505
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3663
+name = "hero_sailor_10"
+description = "a colour of the model hero_sailor"
+color = "#b6a281"
+roughness = 0.94881505
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3664
+name = "hero_sailor_11"
+description = "a colour of the model hero_sailor"
+color = "#cf291d"
+roughness = 0.94881505
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3665
+name = "hero_sailor_12"
+description = "a colour of the model hero_sailor"
+color = "#e28a10"
+roughness = 0.94881505
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3666
+name = "hero_sailor_13"
+description = "a colour of the model hero_sailor"
+color = "#ceba91"
+roughness = 0.94881505
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3667
+name = "hero_sailor_14"
+description = "a colour of the model hero_sailor"
+color = "#f0e7d6"
+roughness = 0.94881505
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3668
+name = "hero_sailor_15"
+description = "a colour of the model hero_sailor"
+color = "#f1c335"
+roughness = 0.94881505
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3669
+name = "hero_sailor_16"
+description = "a colour of the model hero_sailor"
+color = "#f13122"
+roughness = 0.94881505
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3670
+name = "hero_sailor_17"
+description = "a colour of the model hero_sailor"
+color = "#ffea3f"
+roughness = 0.94881505
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3671
+name = "hero_gardener_0"
+description = "a colour of the model hero_gardener"
+color = "#131d1e"
+roughness = 0.9498999
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3672
+name = "hero_gardener_1"
+description = "a colour of the model hero_gardener"
+color = "#243338"
+roughness = 0.9498999
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3673
+name = "hero_gardener_2"
+description = "a colour of the model hero_gardener"
+color = "#252f14"
+roughness = 0.9498999
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3674
+name = "hero_gardener_3"
+description = "a colour of the model hero_gardener"
+color = "#365152"
+roughness = 0.9498999
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3675
+name = "hero_gardener_4"
+description = "a colour of the model hero_gardener"
+color = "#38471c"
+roughness = 0.9498999
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3676
+name = "hero_gardener_5"
+description = "a colour of the model hero_gardener"
+color = "#587b29"
+roughness = 0.9498999
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3677
+name = "hero_gardener_6"
+description = "a colour of the model hero_gardener"
+color = "#815b36"
+roughness = 0.9498999
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3678
+name = "hero_gardener_7"
+description = "a colour of the model hero_gardener"
+color = "#85675f"
+roughness = 0.9498999
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3679
+name = "hero_gardener_8"
+description = "a colour of the model hero_gardener"
+color = "#772423"
+roughness = 0.9498999
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3680
+name = "hero_gardener_9"
+description = "a colour of the model hero_gardener"
+color = "#80531a"
+roughness = 0.9498999
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3681
+name = "hero_gardener_10"
+description = "a colour of the model hero_gardener"
+color = "#9f332f"
+roughness = 0.9498999
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3682
+name = "hero_gardener_11"
+description = "a colour of the model hero_gardener"
+color = "#a87321"
+roughness = 0.9498999
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3683
+name = "hero_gardener_12"
+description = "a colour of the model hero_gardener"
+color = "#bd8f53"
+roughness = 0.9498999
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3684
+name = "hero_gardener_13"
+description = "a colour of the model hero_gardener"
+color = "#c29d83"
+roughness = 0.9498999
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3685
+name = "hero_gardener_14"
+description = "a colour of the model hero_gardener"
+color = "#d5982a"
+roughness = 0.9498999
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3686
+name = "hero_gardener_15"
+description = "a colour of the model hero_gardener"
+color = "#f68da1"
+roughness = 0.9498999
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3687
+name = "hero_gardener_16"
+description = "a colour of the model hero_gardener"
+color = "#e6c29b"
+roughness = 0.9498999
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3688
+name = "hero_gardener_17"
+description = "a colour of the model hero_gardener"
+color = "#f5c46a"
+roughness = 0.9498999
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3689
+name = "hero_gardener_18"
+description = "a colour of the model hero_gardener"
+color = "#fdf1cb"
+roughness = 0.9498999
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3690
+name = "hero_gardener_19"
+description = "a colour of the model hero_gardener"
+color = "#ffe984"
+roughness = 0.9498999
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3691
+name = "hero_tinker_0"
+description = "a colour of the model hero_tinker"
+color = "#190f12"
+roughness = 0.94660705
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3692
+name = "hero_tinker_1"
+description = "a colour of the model hero_tinker"
+color = "#23404a"
+roughness = 0.94660705
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3693
+name = "hero_tinker_2"
+description = "a colour of the model hero_tinker"
+color = "#317d7c"
+roughness = 0.94660705
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3694
+name = "hero_tinker_3"
+description = "a colour of the model hero_tinker"
+color = "#66290e"
+roughness = 0.94660705
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3695
+name = "hero_tinker_4"
+description = "a colour of the model hero_tinker"
+color = "#71f2ed"
+roughness = 0.94660705
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3696
+name = "hero_tinker_5"
+description = "a colour of the model hero_tinker"
+color = "#925e4a"
+roughness = 0.94660705
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3697
+name = "hero_tinker_6"
+description = "a colour of the model hero_tinker"
+color = "#855518"
+roughness = 0.94660705
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3698
+name = "hero_tinker_7"
+description = "a colour of the model hero_tinker"
+color = "#b24f45"
+roughness = 0.94660705
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3699
+name = "hero_tinker_8"
+description = "a colour of the model hero_tinker"
+color = "#cab8a2"
+roughness = 0.94660705
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3700
+name = "hero_tinker_9"
+description = "a colour of the model hero_tinker"
+color = "#b67c1f"
+roughness = 0.94660705
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3701
+name = "hero_tinker_10"
+description = "a colour of the model hero_tinker"
+color = "#d49568"
+roughness = 0.94660705
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3702
+name = "hero_tinker_11"
+description = "a colour of the model hero_tinker"
+color = "#c45819"
+roughness = 0.94660705
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3703
+name = "hero_tinker_12"
+description = "a colour of the model hero_tinker"
+color = "#efdebd"
+roughness = 0.94660705
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3704
+name = "hero_tinker_13"
+description = "a colour of the model hero_tinker"
+color = "#f7c12e"
+roughness = 0.94660705
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3705
+name = "hero_minstrel_0"
+description = "a colour of the model hero_minstrel"
+color = "#0f4651"
+roughness = 0.94185084
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3706
+name = "hero_minstrel_1"
+description = "a colour of the model hero_minstrel"
+color = "#177879"
+roughness = 0.94185084
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3707
+name = "hero_minstrel_2"
+description = "a colour of the model hero_minstrel"
+color = "#1c9894"
+roughness = 0.94185084
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3708
+name = "hero_minstrel_3"
+description = "a colour of the model hero_minstrel"
+color = "#233c23"
+roughness = 0.94185084
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3709
+name = "hero_minstrel_4"
+description = "a colour of the model hero_minstrel"
+color = "#41184e"
+roughness = 0.94185084
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3710
+name = "hero_minstrel_5"
+description = "a colour of the model hero_minstrel"
+color = "#562710"
+roughness = 0.94185084
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3711
+name = "hero_minstrel_6"
+description = "a colour of the model hero_minstrel"
+color = "#662a76"
+roughness = 0.94185084
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3712
+name = "hero_minstrel_7"
+description = "a colour of the model hero_minstrel"
+color = "#743c17"
+roughness = 0.94185084
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3713
+name = "hero_minstrel_8"
+description = "a colour of the model hero_minstrel"
+color = "#825e58"
+roughness = 0.94185084
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3714
+name = "hero_minstrel_9"
+description = "a colour of the model hero_minstrel"
+color = "#9a6b28"
+roughness = 0.94185084
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3715
+name = "hero_minstrel_10"
+description = "a colour of the model hero_minstrel"
+color = "#aa877e"
+roughness = 0.94185084
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3716
+name = "hero_minstrel_11"
+description = "a colour of the model hero_minstrel"
+color = "#c85244"
+roughness = 0.94185084
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3717
+name = "hero_minstrel_12"
+description = "a colour of the model hero_minstrel"
+color = "#c97122"
+roughness = 0.94185084
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3718
+name = "hero_minstrel_13"
+description = "a colour of the model hero_minstrel"
+color = "#e7af86"
+roughness = 0.94185084
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3719
+name = "hero_minstrel_14"
+description = "a colour of the model hero_minstrel"
+color = "#ebb83e"
+roughness = 0.94185084
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3720
+name = "hero_minstrel_15"
+description = "a colour of the model hero_minstrel"
+color = "#f6ead0"
+roughness = 0.94185084
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3721
+name = "hero_minstrel_16"
+description = "a colour of the model hero_minstrel"
+color = "#ffe14a"
+roughness = 0.94185084
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3722
+name = "arm_smith_0"
+description = "a colour of the model arm_smith"
+color = "#6b3d2d"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3723
+name = "arm_smith_1"
+description = "a colour of the model arm_smith"
+color = "#91583d"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3724
+name = "arm_smith_2"
+description = "a colour of the model arm_smith"
+color = "#c97f52"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3725
+name = "arm_smith_3"
+description = "a colour of the model arm_smith"
+color = "#fee89c"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3726
+name = "arm_ranger_0"
+description = "a colour of the model arm_ranger"
+color = "#815537"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3727
+name = "arm_ranger_1"
+description = "a colour of the model arm_ranger"
+color = "#ae917c"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3728
+name = "arm_ranger_2"
+description = "a colour of the model arm_ranger"
+color = "#fffef1"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3729
+name = "arm_scholar_0"
+description = "a colour of the model arm_scholar"
+color = "#152043"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3730
+name = "arm_scholar_1"
+description = "a colour of the model arm_scholar"
+color = "#22386c"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3731
+name = "arm_scholar_2"
+description = "a colour of the model arm_scholar"
+color = "#3459a1"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3732
+name = "arm_scholar_3"
+description = "a colour of the model arm_scholar"
+color = "#b7744f"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3733
+name = "arm_scholar_4"
+description = "a colour of the model arm_scholar"
+color = "#efac6d"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3734
+name = "arm_scholar_5"
+description = "a colour of the model arm_scholar"
+color = "#f8e157"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3735
+name = "arm_sailor_0"
+description = "a colour of the model arm_sailor"
+color = "#6d3b21"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3736
+name = "arm_sailor_1"
+description = "a colour of the model arm_sailor"
+color = "#ac643e"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3737
+name = "arm_sailor_2"
+description = "a colour of the model arm_sailor"
+color = "#ab7a22"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3738
+name = "arm_sailor_3"
+description = "a colour of the model arm_sailor"
+color = "#f3bc31"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3739
+name = "arm_sailor_4"
+description = "a colour of the model arm_sailor"
+color = "#fef94a"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3740
+name = "arm_gardener_0"
+description = "a colour of the model arm_gardener"
+color = "#2e3a17"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3741
+name = "arm_gardener_1"
+description = "a colour of the model arm_gardener"
+color = "#435b20"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3742
+name = "arm_gardener_2"
+description = "a colour of the model arm_gardener"
+color = "#658f2f"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3743
+name = "arm_gardener_3"
+description = "a colour of the model arm_gardener"
+color = "#9dd851"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3744
+name = "arm_gardener_4"
+description = "a colour of the model arm_gardener"
+color = "#af8170"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3745
+name = "arm_gardener_5"
+description = "a colour of the model arm_gardener"
+color = "#f1bd99"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3746
+name = "arm_tinker_0"
+description = "a colour of the model arm_tinker"
+color = "#221413"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3747
+name = "arm_tinker_1"
+description = "a colour of the model arm_tinker"
+color = "#71473a"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3748
+name = "arm_tinker_2"
+description = "a colour of the model arm_tinker"
+color = "#7d6867"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3749
+name = "arm_tinker_3"
+description = "a colour of the model arm_tinker"
+color = "#9d694e"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3750
+name = "arm_tinker_4"
+description = "a colour of the model arm_tinker"
+color = "#ac9a8a"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3751
+name = "arm_tinker_5"
+description = "a colour of the model arm_tinker"
+color = "#e2a06f"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3752
+name = "arm_tinker_6"
+description = "a colour of the model arm_tinker"
+color = "#efddb8"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3753
+name = "arm_minstrel_0"
+description = "a colour of the model arm_minstrel"
+color = "#3d1849"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3754
+name = "arm_minstrel_1"
+description = "a colour of the model arm_minstrel"
+color = "#835a23"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3755
+name = "arm_minstrel_2"
+description = "a colour of the model arm_minstrel"
+color = "#9440aa"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3756
+name = "arm_minstrel_3"
+description = "a colour of the model arm_minstrel"
+color = "#d8a381"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3757
+name = "arm_minstrel_4"
+description = "a colour of the model arm_minstrel"
+color = "#f7da4d"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
+
+[[material]]
+id = 3758
+name = "arm_minstrel_5"
+description = "a colour of the model arm_minstrel"
+color = "#f8efd1"
+roughness = 0.95
+emission = 0.0
+variation = 0.06
+
+[material.surface]
+relief = 1.0
+round = 1.0
