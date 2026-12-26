@@ -1,0 +1,42 @@
+format = 1
+model = "ed1dec2f102da2e78deac7ca8593e655"
+size = [
+    5,
+    6,
+    11,
+]
+solid = 195
+description = "part of the model hero_sailor"
+source = "part of assets/clay/hero_sailor.clay"
+created = "2026-12-26T16:39:11Z"
+materials = [
+    [
+    3654,
+    170,
+],
+    [
+    3667,
+    17,
+],
+    [
+    3653,
+    5,
+],
+    [
+    3656,
+    2,
+],
+    [
+    3662,
+    1,
+],
+]
+
+[fine]
+model = "9bd9265e6f200ad63076641fdfeb2424"
+size = [
+    20,
+    22,
+    44,
+]
+detail = 4

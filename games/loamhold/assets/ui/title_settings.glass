@@ -1,0 +1,18 @@
+glass title_settings "Settings: only what the game can really change."
+look loam
+menu
+preview me_view="Through my eyes" me_fov=75 me_bright=100 me_colour=100 me_nature=100 me_tips=true
+
+page main
+  veil fill=deep/55
+  panel at=center w=860 enter=grow,0.15 gap=12
+    heading "Settings"
+    choice me_view "View" value=me_view options="Through my eyes|Behind me" first
+    slider me_fov "Field of view: {me_fov}" value=me_fov min=60 max=110 step=5
+    slider me_bright "Brightness: {me_bright}%" value=me_bright min=60 max=180 step=10
+    slider me_colour "Colour strength: {me_colour}%" value=me_colour min=0 max=150 step=10
+    slider me_nature "Sounds of nature: {me_nature}%" value=me_nature min=0 max=100 step=10
+    toggle me_tips "Show tips while playing" value=me_tips
+    row gap=14 w=full
+      button me_reset "Reset" icon=arrow-counter-clockwise .quiet w=280 min_h=60
+      button t_back "Done" icon=check .primary key="Esc" grow=1 min_h=60

@@ -946,6 +946,10 @@ game.on("ui_click", function(p, id, _, button, shift)
     if not M.is_open(p) or not M.allowed(p) then
         return
     end
+    if id == "close" then
+        M.close(p)
+        return
+    end
     local d = of(p)
     local page = string.match(id, "^tab_(%a+)$")
     local key, n = string.match(id, "^(%a+)_(%d+)$")

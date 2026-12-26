@@ -1,0 +1,46 @@
+format = 1
+model = "b688216537706391f9fdeda018afdf98"
+size = [
+    3,
+    6,
+    3,
+]
+solid = 27
+description = "part of the model hero_smith"
+source = "part of assets/clay/hero_smith.clay"
+created = "2026-12-26T16:38:59Z"
+materials = [
+    [
+    3610,
+    11,
+],
+    [
+    3147,
+    6,
+],
+    [
+    3259,
+    5,
+],
+    [
+    2474,
+    2,
+],
+    [
+    3608,
+    2,
+],
+    [
+    2157,
+    1,
+],
+]
+
+[fine]
+model = "872884202f473aaa474548867851e0d8"
+size = [
+    11,
+    22,
+    11,
+]
+detail = 4

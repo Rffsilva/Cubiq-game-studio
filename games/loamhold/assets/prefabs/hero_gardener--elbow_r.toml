@@ -1,0 +1,38 @@
+format = 1
+model = "1ef9e07aea6ccfa781e3cf73a319fda0"
+size = [
+    2,
+    5,
+    2,
+]
+solid = 16
+description = "part of the model hero_gardener"
+source = "part of assets/clay/hero_gardener.clay"
+created = "2026-12-26T16:39:15Z"
+materials = [
+    [
+    3675,
+    6,
+],
+    [
+    3684,
+    4,
+],
+    [
+    3687,
+    4,
+],
+    [
+    3676,
+    2,
+],
+]
+
+[fine]
+model = "74f2067bad25d788498a25e1f915449f"
+size = [
+    8,
+    19,
+    8,
+]
+detail = 4

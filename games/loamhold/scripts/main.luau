@@ -847,6 +847,7 @@ local function close_menu(p)
     end
     if s.menu == "town" then
         overview.close(p)
+        title.view(p)
         game.set_keys(KEYS, p)
         game.block_cursor(p, 1, REACH)
         s.in_hand = nil
@@ -1069,7 +1070,7 @@ end
 
 local save
 game.on("ui_click", function(p, id, screen, button, shift)
-    if screen ~= "title" and screen ~= "pause" and screen ~= "dev" then
+    if not title.mine(screen) and screen ~= "dev" then
         click_slot(p, id, button == "right", shift)
     end
 end)
@@ -1307,6 +1308,7 @@ local hush = {} -- player -> when the next one may start
 local on = {} -- "player slot" -> the sound
 local function keep_on(p, slot, name, volume)
     local key = p .. slot
+    volume = (volume or 0) * title.settings(p).nature
     if name ~= on[key] then
         if name then
             on[key] = if pcall(game.loop_to, p, slot, name, { volume = volume, fade = 3 }) then name else nil
@@ -1370,7 +1372,7 @@ game.every(1.5, function()
                 name, volume, wait = "amb_birds", 0.1, 5 + 9 * game.random()
             end
             if name then
-                game.sound_to(q.id, name, volume)
+                game.sound_to(q.id, name, volume * title.settings(q.id).nature)
                 hush[q.id] = now + wait
             else
                 hush[q.id] = now + 4
@@ -2459,11 +2461,16 @@ end
 game.on("action", function(p, which, aim, eye)
     local s = st(p)
     if title.is_open(p) or s.menu == "title" then
+        if which == "menu" then
+            title.esc(p)
+        end
         return
     elseif which == "menu" then
         -- Esc shuts what is open, or opens the menu. It also presses a "close" button, before
         -- or after this: once shut, it stays shut for a moment. A held Esc is one press.
         if overview.again(s.keys, "menu", 0.55) then
+            return
+        elseif s.menu == "menu" and title.esc(p) then
             return
         elseif s.menu then
             close_menu(p)
@@ -2964,24 +2971,26 @@ function enter_world(p, hero, first)
         if game.quest_state(p, "journey") == "none" then
             game.quest_start(p, "journey")
         end
-        hint(p, "Hold left click: mine     Right click: place or use     E: inventory     1-9 or wheel: pick     Q: drop", 14)
+        if title.settings(p).tips then
+            hint(p, "Hold left click: mine     Right click: place or use     E: inventory     1-9 or wheel: pick     Q: drop", 14)
+        end
         if not saves.data(p, "wore_suit") then
             game.after(15, function()
-                if state[p] == s and not s.menu and not saves.data(p, "wore_suit") then
+                if state[p] == s and title.settings(p).tips and not s.menu and not saves.data(p, "wore_suit") then
                     hint(p, "Press E and click one of the twelve suits at the top: fly, swing, leap, tunnel...", 10)
                 end
             end)
         end
         if not saves.data(p, "founded") then
             game.after(27, function()
-                if state[p] == s and not town.towns[p] then
+                if state[p] == s and title.settings(p).tips and not town.towns[p] then
                     hint(p, "You carry a Town center (9): right click open ground with it to found your own town.", 10)
                 end
             end)
         end
         if not saves.data(p, "oath") then
             game.after(40, function()
-                if state[p] == s and not s.menu and not saves.data(p, "oath") then
+                if state[p] == s and title.settings(p).tips and not s.menu and not saves.data(p, "oath") then
                     hint(p, "The Hall of Oaths is close (see the top right): thirteen weapons, one for each class.", 10)
                 end
             end)
@@ -3122,14 +3131,16 @@ end
 
 function pause(p)
     save(p)
-    open_menu(p, "menu")
+    stop_mining(p)
+    st(p).menu = "menu"
+    game.ui_set(p, "hint", nil)
     title.pause(p)
     game.ui_set(p, "m_note", if #game.players() == 1 then "Nothing can hurt you while this is open. The day goes on." else "The others play on.")
     game.sound_to(p, "ui_click", 0.25)
 end
 
 worlds.setup({
-    build = build_world, clear = clear_world, enter = enter_world, leave = leave_world, ground = ground_at,
+    build = build_world, clear = clear_world, enter = enter_world, leave = leave_world, back = to_title, ground = ground_at,
     day = function()
         return day
     end,
@@ -3140,7 +3151,12 @@ worlds.setup({
 title.setup({
     worlds = worlds.list, lands = lands.LIST, hards = lands.HARDS, heroes = heroes.LIST,
     play = worlds.play, create = worlds.create, delete = worlds.delete, hero = worlds.hero, set_hero = worlds.set_hero,
-    changed = function(_p, _key, _value) end,
+    changed = function(_p, key)
+        if key == "me_nature" then
+            table.clear(on)
+        end
+    end,
+    dev_ok = dev.allowed,
     resume = close_menu,
     leave = function(p)
         worlds.leave(p)

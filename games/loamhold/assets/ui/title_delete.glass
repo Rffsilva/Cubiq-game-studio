@@ -1,0 +1,13 @@
+glass title_delete "Asks again before a world is deleted."
+look loam
+menu
+preview t_gone="Willow Bank" t_gone_day="day 12"
+
+page main
+  veil fill=deep/70
+  panel at=center w=700 enter=grow,0.15 gap=18
+    heading "Delete this world?"
+    text "{t_gone}, {t_gone_day}. All you built and carried there is lost for good."
+    row gap=14 w=full
+      button t_back "Keep it" icon=arrow-left first key="Esc" grow=1 min_h=60
+      button t_delete "Delete" icon=trash .danger grow=1 min_h=60

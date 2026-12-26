@@ -1,0 +1,78 @@
+model hero_gardener "a gardener with fair curls, a sunny dress, a green apron and a straw hat on the back"
+style painted round=0.01
+color dress #cf9f45 rough=0.95
+color apron #5e7a3a rough=0.95
+color cream #f0ddb8 rough=0.95
+color straw #d9b46a rough=0.95
+color ribbon #c4544a rough=0.95
+color petal #e88a9a rough=0.95
+color boot #4f6b6a rough=0.95
+color sole #23302f rough=0.95
+color skin #f0c4a4 rough=0.95
+color blush #eb9f8a rough=0.95
+color mouth #cf7a6c rough=0.95
+color hair #dcb878 rough=0.95
+color brow #a07c46 rough=0.95
+color eyes #34506a rough=0.95
+color white_eye #f4efe6 rough=0.6
+part hips at=0,0.82,0
+  box at=0,0.07,0 size=0.23,0.2,0.36 round=0.05 color=dress
+  box at=0,-0.045,0 size=0.36,0.27,0.48 top=0.66 round=0.04 color=dress
+  box at=0.115,-0.03,0 size=0.12,0.24,0.3 top=0.75,1 round=0.02 color=apron
+  box at=0,0.12,0 size=0.245,0.05,0.375 round=0.02 color=apron
+  box at=0.17,-0.05,0.07 size=0.04,0.08,0.08 round=0 color=cream
+  ball at=0.185,-0.0,0.055 size=0.04 color=petal
+  ball at=0.185,0.01,0.09 size=0.04 color=petal
+  box at=-0.14,0.1,0.05 size=0.05,0.07,0.09 round=0.02 pair color=apron
+part belly on hips at=0,0.16,0
+  box at=0,0.09,0 size=0.21,0.24,0.34 round=0.06 color=dress
+  box at=0.1,0.09,0 size=0.03,0.25,0.22 round=0 color=apron
+part torso on belly at=0,0.17,0
+  box at=0,0.12,0 size=0.24,0.3,0.4 round=0.08 color=dress
+  box at=0.115,0.06,0 size=0.03,0.18,0.2 round=0 color=apron
+  tube 0.12,0.13,0.085 0.08,0.265,0.1 -0.08,0.265,0.1 r=0.018 pair color=apron
+  box at=0.05,0.24,0 size=0.15,0.05,0.21 round=0.02 color=cream
+  cyl at=-0.165,0.1,0 r=0.215 height=0.03 aim=back color=straw
+  cyl at=-0.2,0.1,0 r=0.12,0.1 height=0.09 aim=back color=straw
+  cyl at=-0.187,0.1,0 r=0.126 height=0.035 aim=back color=ribbon
+  cyl at=0.015,0.262,0 r=0.052 height=0.07 color=skin
+part head on torso at=0,0.258,0
+  box at=0,0.13,0 size=0.21,0.24,0.2 round=0.05 color=skin
+  box at=0.03,0.12,0 size=0.205,0.215,0.2 round=0.035 color=skin
+  ball at=0.0,0.12,0.10500000000000001 size=0.05,0.06,0.03 pair color=skin
+  box at=0.138,0.11,0 size=0.03,0.045,0.034 round=0.008 color=blush
+  box at=0.128,0.138,0.05 size=0.03,0.034,0.05 round=0 pair color=white_eye
+  box at=0.131,0.138,0.043000000000000003 size=0.032,0.036,0.028 round=0 pair color=eyes
+  box at=0.128,0.176,0.05 size=0.034,0.017,0.05 round=0 pair color=brow
+  box at=0.127,0.062,0 size=0.028,0.016,0.065 round=0 color=mouth
+  box at=0.128,0.095,0.075 size=0.025,0.03,0.03 round=0 pair color=blush
+  box at=-0.045,0.15,0 size=0.2,0.24,0.23 round=0.07 color=hair
+  box at=0.03,0.25,0 size=0.2,0.055,0.225 round=0.025 color=hair
+  ball at=0.085,0.235,0.06 size=0.08,0.07,0.09 color=hair
+  ball at=0.088,0.24,-0.02 size=0.08,0.07,0.09 color=hair
+  ball at=0.08,0.23,-0.085 size=0.08,0.08,0.06 color=hair
+  ball at=0.03,0.17,0.115 size=0.09,0.11,0.06 pair color=hair
+  ball at=0.02,0.08,0.125 size=0.1,0.11,0.075 pair color=hair
+  ball at=0.01,0.0,0.12 size=0.1,0.1,0.08 pair color=hair
+  ball at=-0.1,0.02,0.055 size=0.12,0.12,0.12 pair color=hair
+  ball at=0.06,0.2,0.13 size=0.05,0.06,0.04 color=petal
+  ball at=0.075,0.2,0.14 size=0.026 color=dress
+part arm on torso at=0,0.22,0.28 pair
+  tube 0,0.02,-0.03 0,-0.24,0 r=0.068,0.056 color=skin
+  ball at=0,-0.01,-0.025 size=0.19,0.18,0.18 color=dress
+  cyl at=0,-0.09,-0.02 r=0.076 height=0.03 color=cream
+part elbow on arm at=0,-0.25,0
+  tube 0,0.01,0 0,-0.18,0 r=0.056,0.048 color=skin
+  cyl at=0,-0.17,0 r=0.064 height=0.05 color=apron
+part hand on elbow at=0,-0.202,0
+  ball at=0.005,-0.055,0 size=0.11,0.14,0.09 color=apron
+  tube 0.03,-0.02,-0.02 0.055,-0.07,-0.03 r=0.02 color=apron
+part leg on hips at=0,0,0.1 pair
+  tube 0,0.02,0 0,-0.4,0 r=0.088,0.066 color=cream
+part knee on leg at=0,-0.394,0
+  tube 0,0.01,0 0,-0.32,0 r=0.066,0.056 color=cream
+  tube 0,-0.1,0 0,-0.33,0 r=0.084,0.074 color=boot
+  cyl at=0,-0.1,0 r=0.092 height=0.035 color=cream
+part foot on knee at=0,-0.326,0
+  ball at=0.045,-0.03,0 size=0.29,0.15,0.17 color=boot
+  box at=0.04,-0.083,0 size=0.28,0.026,0.165 round=0 color=sole

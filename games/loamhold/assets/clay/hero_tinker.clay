@@ -1,0 +1,77 @@
+model hero_tinker "a tinker in burnt orange dungarees with goggles and a short black bob"
+style painted round=0.01
+color over #b4602f rough=0.95
+color shirt #e8dcc0 rough=0.95
+color dark #3c2c28 rough=0.95
+color brass #d0a040 metal=0.4
+color lens #6fc4c0 rough=0.95
+color steel #8f979c metal=0.4
+color boot #33282a rough=0.95
+color sole #171214 rough=0.95
+color skin #d8a47c rough=0.95
+color blush #c88a68 rough=0.95
+color mouth #96504a rough=0.95
+color hair #1f1b26 rough=0.95
+color brow #1f1b26 rough=0.95
+color eyes #1a1210 rough=0.95
+color patch #3f7a78 rough=0.95
+color white_eye #f4efe6 rough=0.6
+part hips at=0,0.82,0
+  box at=0,0.07,0 size=0.24,0.21,0.38 round=0.05 color=over
+  box at=0,0.11,0 size=0.26,0.055,0.4 round=0.02 color=dark
+  box at=0.02,0.05,0.215 size=0.15,0.13,0.07 round=0.02 color=dark
+  tube 0.05,0.1,0.225 0.05,0.18,0.23 r=0.014 color=steel
+  box at=0.05,0.19,0.23 size=0.06,0.03,0.03 round=0 color=steel
+  tube -0.02,0.1,0.225 -0.02,0.17,0.23 r=0.018 color=patch
+  box at=0.128,0.11,0 size=0.03,0.05,0.06 round=0 color=brass
+part belly on hips at=0,0.16,0
+  box at=0,0.09,0 size=0.225,0.24,0.365 round=0.06 color=over
+  box at=0.112,0.1,0 size=0.03,0.12,0.18 round=0 color=over
+  box at=0.12,0.15,0 size=0.025,0.02,0.19 round=0 color=dark
+part torso on belly at=0,0.17,0
+  box at=0,0.12,0 size=0.245,0.3,0.41 round=0.08 color=shirt
+  box at=0,0.02,0 size=0.255,0.12,0.42 round=0.03 color=over
+  box at=0.115,0.09,0 size=0.04,0.18,0.24 round=0.01 color=over
+  box at=0.135,0.06,-0.05 size=0.02,0.07,0.08 round=0 color=patch
+  tube 0.13,0.16,0.095 0.08,0.265,0.105 -0.08,0.265,0.1 -0.13,0.06,0.06 r=0.022 pair color=over
+  ball at=0.142,0.16,0.095 size=0.035 pair color=brass
+  tube 0.11,0.225,-0.09 0.13,0.2,0 0.11,0.225,0.09 r=0.028 color=patch
+  tube 0.1,0.24,0.09 -0.02,0.262,0.12 -0.12,0.24,0 -0.02,0.262,-0.12 0.1,0.24,-0.09 r=0.028 color=patch
+  cyl at=0.015,0.26,0 r=0.055 height=0.06 color=skin
+part head on torso at=0,0.258,0
+  box at=0,0.13,0 size=0.21,0.24,0.205 round=0.05 color=skin
+  box at=0.03,0.12,0 size=0.205,0.215,0.205 round=0.035 color=skin
+  ball at=0.0,0.12,0.1075 size=0.05,0.06,0.03 pair color=skin
+  box at=0.138,0.11,0 size=0.03,0.045,0.034 round=0.008 color=blush
+  box at=0.128,0.138,0.05125 size=0.03,0.034,0.05 round=0 pair color=white_eye
+  box at=0.131,0.138,0.04425 size=0.032,0.036,0.028 round=0 pair color=eyes
+  box at=0.128,0.176,0.05125 size=0.034,0.017,0.05 round=0 pair color=brow
+  box at=0.127,0.062,0 size=0.028,0.016,0.065 round=0 color=mouth
+  box at=-0.04,0.14,0 size=0.21,0.27,0.25 round=0.05 color=hair
+  box at=0.03,0.25,0 size=0.215,0.055,0.245 round=0.025 color=hair
+  box at=0.03,0.11,0.115 size=0.12,0.21,0.028 round=0.01 pair color=hair
+  box at=0.122,0.21,0 size=0.04,0.03,0.2 round=0 color=hair
+  ring r=0.134,0.13 thick=0.018,0.036 at=0.002,0.245,0 color=dark
+  cyl at=0.135,0.245,0.05 r=0.043 height=0.055 aim=front pair color=brass
+  cyl at=0.146,0.245,0.05 r=0.029 height=0.044 aim=front pair color=lens
+part arm on torso at=0,0.22,0.28 pair
+  tube 0,0.02,-0.03 0,-0.24,0 r=0.08,0.068 color=shirt
+part elbow on arm at=0,-0.25,0
+  tube 0,0.01,0 0,-0.18,0 r=0.06,0.052 color=skin
+  tube 0,0.02,0 0,-0.05,0 r=0.075,0.078 flat color=shirt
+  cyl at=0,-0.165,0 r=0.066 height=0.045 color=dark
+part hand on elbow at=0,-0.202,0
+  ball at=0.005,-0.055,0 size=0.115,0.145,0.095 color=dark
+  tube 0.03,-0.02,-0.02 0.055,-0.07,-0.03 r=0.021 color=dark
+  box at=0.01,-0.105,0 size=0.08,0.05,0.07 round=0.02 color=skin
+part leg on hips at=0,0,0.1 pair
+  tube 0,0.02,0 0,-0.4,0 r=0.104,0.09 color=over
+  box at=0.085,-0.25,0 size=0.03,0.1,0.1 round=0 color=patch
+part knee on leg at=0,-0.394,0
+  tube 0,0.01,0 0,-0.25,0 r=0.09,0.088 color=over
+  cyl at=0,-0.17,0 r=0.1 height=0.045 color=shirt
+  tube 0,-0.18,0 0,-0.33,0 r=0.08,0.08 color=boot
+part foot on knee at=0,-0.326,0
+  ball at=0.045,-0.03,0 size=0.29,0.15,0.17 color=boot
+  box at=0.04,-0.083,0 size=0.28,0.026,0.165 round=0 color=sole
+  ball at=0.13,-0.03,0 size=0.12,0.13,0.165 color=steel

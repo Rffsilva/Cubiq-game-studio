@@ -6,7 +6,7 @@ local saves = require("saves")
 local lands = require("lands")
 local M = {}
 
-local main = {} -- build(at), clear(), enter(p, first), leave(p), ground, note: set by main.luau
+local main = {} -- build(at), clear(), enter(p, first), leave(p), back(p), ground, note: set by main.luau
 local cur = nil -- { uid, slot, name, hard, at, owner }
 local inside = {} -- who is in it
 local known = {} -- uid -> where things are, with the heights found when it was first built
@@ -133,9 +133,11 @@ function M.create(p, spec)
             return -- left meanwhile: the world stays in the list, in the first land
         elseif not ok then
             saves.delete_world(p, w.slot)
+            main.back(p)
             error(err)
+        elseif not M.play(p, w.slot) then
+            main.back(p)
         end
-        M.play(p, w.slot)
     end
     go()
     return true

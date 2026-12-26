@@ -1,0 +1,42 @@
+format = 1
+model = "d395e9f4cfb07062be0535584e47cc79"
+size = [
+    4,
+    8,
+    4,
+]
+solid = 41
+description = "part of the model hero_minstrel"
+source = "part of assets/clay/hero_minstrel.clay"
+created = "2026-12-26T16:39:22Z"
+materials = [
+    [
+    3712,
+    24,
+],
+    [
+    3710,
+    7,
+],
+    [
+    2464,
+    4,
+],
+    [
+    3231,
+    4,
+],
+    [
+    3250,
+    2,
+],
+]
+
+[fine]
+model = "06c230d7b854acd96f9632056f767a2c"
+size = [
+    14,
+    32,
+    13,
+]
+detail = 4
