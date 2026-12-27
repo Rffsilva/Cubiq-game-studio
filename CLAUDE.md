@@ -4,6 +4,8 @@ This repository holds the studio's games, all made with
 [Cubiq](https://github.com/Rffsilva/Cubiq-Engine). It is also where players
 get them: the README is the catalogue, GitHub Releases hold the downloads.
 
+- Loamhold moved to [its own repository](https://github.com/Rffsilva/Loamhold) at 0.19.0.
+  Change and release it there; `games/loamhold` and `server/` here are the copies left behind.
 - One folder per game in `games/`. Each is a complete Cubiq project with its
   own `README.md` (how to play) and, if needed, `CLAUDE.md`.
 - `sources/<name>/` holds what a game is built from when that is more than the
