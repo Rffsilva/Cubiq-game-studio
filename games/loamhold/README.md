@@ -14,7 +14,67 @@ down for ore, and get home before dark.
 | 1 to 9, wheel | Pick what to hold |
 | Q | Drop one |
 | R | The special move of the suit you wear |
-| Esc | The menu: the keys, save and quit |
+| Esc | The pause menu: the keys, settings, main menu, save and quit |
+| F3 | The developer menu |
+
+## Worlds and characters
+
+The game opens on its main menu. **Play** goes on with your last world, or
+makes the first one. **New world** lets you choose:
+
+- a name and, if you like, a seed (the same seed gives the same land)
+- the land: The Overland, Deepwood, High Crags, Sunreach (desert) or Frostmark (snow)
+- how hard it is: Peaceful, Normal or Hard
+- your character: Wayfarer, Smith, Ranger, Scholar, Sailor, Gardener, Tinker
+  or Minstrel. Each looks different and brings a small gift; after that they
+  can all do the same things.
+
+You can keep six worlds. Each has its own land, bag, day and quests. A game
+saved before 0.15 is there as "My first world". When friends play with you,
+everyone is in the same world.
+
+Settings has the sound (master volume, music, effects, sounds of nature), the
+view (your own eyes or from behind), field of view, brightness, colour and the
+tips. From behind, everything you hit, mine, place or cast goes where the
+crosshair is, and each player's settings are their own.
+
+### Play with friends
+
+1. One of you opens **Play with friends** (main menu, or Esc), types a password
+   or leaves it empty, and clicks **Let friends join**. A short game number shows.
+2. The others open **Play with friends**, type that number (and the password, if
+   there is one) and click **Join**. The game remembers both for the next time.
+
+**Open every time I play** does step 1 by itself. Everyone needs the same version
+and the same network, such as the same Wi-Fi. Over the internet, the host's router
+must forward UDP port 7800, and friends type the host's public address in place of the number.
+
+## What to do first
+
+Three quests are open from the start: **The journey** (tools, from a first log
+to the Warden), **Your own town** and **The oath** (class weapons, the trial,
+bosses, dead cities). The line at the top left follows you: with a class
+weapon, a sword or a bow in the hand it is about fighting, near your town or
+with the Town center in the hand it is about the town, else about the journey.
+
+## Reading a fight
+
+Every blow is seen coming. Rattlers draw their bow, and its point lights up
+before they let go; gloomlings crouch before they jump; the Warden heaves his
+hammer over his head. Step away and it misses. When you are hit the edge of
+the screen on that side turns red. Your own hits show their number, knock
+small creatures back a step and show their health at the top.
+
+What lies on the ground has a thin light over it, says its name when you are
+near, and comes to you when you are close, unless your bag is full.
+
+## Developer menu
+
+F3, or the button in the pause menu. It is for trying things quickly: switch
+on no damage, flying, free crafting or no waiting between skills; take any
+item; go to any lair, city, ruin or kind of land; set the time and weather;
+wake a boss or call creatures; put on any suit; and see the numbers. What you
+switch on goes off when you leave the world. What you take stays.
 
 ## Your own town
 
@@ -47,7 +107,8 @@ it may stand, red where it may not (the panel says why). Shift puts down more
 than one. Pull a wall from where it starts to where it ends. A ring round
 someone chosen is green, yellow or red by their health.
 
-Villagers carry 10 at a time to the town center or the nearest storehouse.
+Villagers have a tool for each kind of work and carry their load on their
+back. They carry 10 at a time to the town center or the nearest storehouse.
 Food, wood, stone and gold pay for people and buildings. Build: house (room
 for 5 people), farm (food that never runs out, 2 farmers), storehouse,
 barracks (war villagers), archery range (archer villagers), stone walls, gates
@@ -83,6 +144,9 @@ and heals. After five minutes (seven for the Loam Heart) it rages and hits
 three times as hard. Beating one gives everyone there its trophy the first
 time (a crown, mantle, greaves or treads that turn blows aside, Rimefang, and
 Loamsong from the Loam Heart), and gold, starstone and glowshards every time.
+
+In a world other than the first, the lairs and cities stand elsewhere: the
+top-right line shows the way.
 
 ## The dead cities
 
@@ -184,7 +248,8 @@ Every sound is written in Hum, the engine's audio language: the source sits
 next to each sound as `assets/sounds/<name>.hum`, and `sound_write` renders it
 again after a change. Every class skill (`sk_<class>_<1-5>`), boss (`roar_*`),
 creature, movement suit, footstep and block has its own, and the land has a voice
-too (`amb_*`: birds, crickets, wind, waves, caves).
+too (`amb_*`: birds, crickets, wind, waves, caves). Four short pieces of music
+(`music_*`) play in the menu, now and then by day and by night, and in boss fights.
 
 ## Bodies and moves
 
@@ -194,7 +259,7 @@ again). They have knees and elbows, and armour comes in pieces that bend with
 them (`a_*` models; `scripts/gear_fit.luau` says where each sits). How they move
 is written in Kata and kept as clips in `assets/rigs/`. `scripts/moves.luau`
 plays them: a clip ending in `_go` is the same move on running legs. Needs
-engine 0.7.
+engine 0.16 or newer.
 
 | Do this | Command |
 |---|---|

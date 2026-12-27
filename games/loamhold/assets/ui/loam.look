@@ -1,0 +1,25 @@
+look loam from plain "Loamhold: dark earth, cream letters, amber light, moss for the way on."
+color ink #F0DDB8
+color faint #C9B28C
+color deep #1A110B
+color pane #33241A
+color edge #6B4C33
+color accent #E2B878
+color accent2 #5E7A3A
+color gold #E2B878
+color good #8FB25A
+color bad #C8604F
+style title font=lilita color=ink
+style heading font=lilita size=44
+style label color=accent
+style panel fill=pane/96>deep/96 corner=round,8 line=4,deep
+style card fill=deep/70 corner=round,6 line=2,edge/60
+style button fill=#4A3524 corner=round,6 line=2,#6B4C33 color=ink shadow=0,4,0,deep
+style button:focus fill=#614630 line=3,accent color=ink icon_color=ink
+style button.primary fill=#4F6A30 line=2,#86A657 color=white icon_color=white
+style button.primary:focus fill=#5A7737 line=3,accent color=white icon_color=white
+style button.danger fill=#A34A3C line=2,#C8705F color=white icon_color=white
+style button.danger:focus fill=#A84E40 line=3,accent color=white icon_color=white
+style button.quiet fill=deep/60 line=2,edge/60 color=ink icon_color=ink
+style button.quiet:focus fill=#4A3524 line=3,accent color=ink icon_color=ink
+style button:on fill=#6B4C2A line=3,accent color=ink icon_color=ink

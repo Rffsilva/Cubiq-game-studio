@@ -1,0 +1,53 @@
+title = "Your own town"
+description = "From one house of people to a town that holds."
+
+[[steps]]
+id = "found"
+text = "Hold the Town center (9) and right click open ground"
+goal = "flag"
+target = "founded"
+
+[[steps]]
+id = "table"
+text = "Go in and press E at the map table: run the town from above"
+goal = "flag"
+target = "ran_town"
+
+[[steps]]
+id = "wood"
+text = "Choose villagers and right click trees: bring in 20 wood"
+goal = "flag"
+target = "town_wood"
+
+[[steps]]
+id = "house"
+text = "Build a house: room for five more people"
+goal = "flag"
+target = "town_house"
+
+[[steps]]
+id = "people"
+text = "Click the town center and hire villagers until you are 8"
+goal = "flag"
+target = "town_people"
+
+[[steps]]
+id = "farm"
+text = "Build a farm and send a villager to work on it"
+goal = "flag"
+target = "town_farm"
+
+[[steps]]
+id = "guard"
+text = "Build a barracks or an archery range before raiders come"
+goal = "flag"
+target = "town_guard"
+
+[[steps]]
+id = "soldiers"
+text = "Train three soldiers there"
+goal = "flag"
+target = "town_soldiers"
+
+[rewards]
+score = 1.0

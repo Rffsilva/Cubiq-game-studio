@@ -1,0 +1,25 @@
+glass title "The main menu: go on, a new world, all worlds, the character, settings, friends."
+look loam
+menu
+margin 64
+preview t_go="Continue" t_where="Willow Bank, day 12" t_who="Wayfarer" t_worlds_n="3 of 6" t_have=true
+
+page main
+  veil fill=deep/90>deep/45@0.45>clear:right
+  col at=left w=560 gap=12 across=fill
+    title "Loamhold" size=124 enter=rise,0.4
+    text "Dig, build, and hold out the night." color=ink size=28
+    space h=22
+    button t_play .primary first w=full pad=22,12 enter=left,0.2
+      row gap=18 across=middle w=full
+        icon play icon_size=36 color=white
+        col gap=0 across=start grow=1
+          text "{t_go}" size=34 color=white
+          text "{t_where}" size=22 color=white
+    button t_new "New world" icon=plus text=left w=full min_h=58
+    button t_worlds "Worlds" icon=globe-hemisphere-west text=left w=full min_h=58 if=t_have
+    button t_hero "Character: {t_who}" icon=user text=left w=full min_h=58
+    button t_friends "Play with friends" icon=users text=left w=full min_h=58
+    row gap=12 w=full
+      button t_settings "Settings" icon=gear-six text=left grow=1 min_h=58
+      button t_quit "Quit" icon=sign-out text=left .quiet grow=1 min_h=58

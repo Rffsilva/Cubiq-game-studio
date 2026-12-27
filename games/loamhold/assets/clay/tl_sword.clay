@@ -1,0 +1,9 @@
+model tl_sword "a soldier's short sword"
+style painted round=0
+color steel #dfe6ee to=#aab6c4 along=up rough=0.3 metal=0.6
+color guard #c9973a rough=0.4 metal=0.5
+color grip #5a2f24
+cyl 0,-0.1,0 0,0.07,0 r=0.024 color=grip
+ball at=0,-0.12,0 size=0.07,0.06,0.07 color=guard
+box at=0,0.085,0 size=0.24,0.045,0.06 round=0.01 color=guard
+hull 0.045,0.1,0 -0.045,0.1,0 0,0.1,0.018 0,0.1,-0.018 0.045,0.62,0 -0.045,0.62,0 0,0.6,0.016 0,0.6,-0.016 0,0.78,0 color=steel

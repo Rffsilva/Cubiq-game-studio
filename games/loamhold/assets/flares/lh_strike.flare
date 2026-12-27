@@ -1,0 +1,6 @@
+flare lh_strike "a blow by hand lands"
+color main #ffd98a
+color core #ffffff
+at 0 star size=0.1>0.26:out life=0.1 points=6 width=0.22 turn=15
+at 0 spark count=9 dir=up spread=120 speed=3..7 rise=-12 life=0.15..0.32 size=0.05>0.015 stretch=4 color=core>main
+at 0 light size=3 amount=0.9>0 life=0.12

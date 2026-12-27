@@ -1,0 +1,11 @@
+body human height=1.75
+lag 0.02
+in_place
+at 0 : spine bend=0; foot_r at=0.2,0,0.16; foot_l at=-0.2,0,-0.16
+at 0.36 same : spine bend=-16; chest bend=-12; neck bend=10; hand_r at=0.05,1.95,0.12; hand_l at=0.05,1.95,-0.12; foot_r at=0.2,0,0.16; foot_l at=-0.2,0,-0.16
+at 0.42 same
+at 0.52 same linear: spine bend=34; chest bend=16; neck bend=-20; hand_r at=0.62,0.62,0.1; hand_l at=0.62,0.62,-0.1; hips bend=16 up=-0.12 fwd=0.06; foot_r at=0.2,0,0.16; foot_l at=-0.2,0,-0.16
+at 0.66 same
+at 1.0 stand stop: foot_r at=0.12,0,0.13; foot_l at=-0.16,0,-0.13
+length 1.0
+event 0.5 heavy_hit

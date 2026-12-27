@@ -1,0 +1,8 @@
+flare lh_burst "a spell lands: a small star, one ring and sparks in the colour of its school"
+color main #c070ff
+color core #fffdf4
+at 0 star size=1.1>1.8:out width=0.24 points=9 life=0.12 behind=0.3
+at 0.03 ring size=0.4>2.2:out width=0.3>0.04 life=0.28 behind=0.3
+at 0 spark count=14 speed=5..12 size=0.08>0.02 life=0.2..0.4 color=core>main
+at 0.02 disc count=5 area=0.4 dir=out speed=1..2.5 size=0.2..0.35>0 rough=0.5 life=0.25..0.45 behind=0.3
+at 0 light size=6 amount=2>0 life=0.3

@@ -1,0 +1,5 @@
+flare lh_down "a foe is beaten"
+color main #ffd45a
+color core #ffffff
+at 0 star size=0.2>0.5:out life=0.16 points=8 width=0.16 turn=20
+at 0 spark count=14 dir=up spread=80 speed=2..6 rise=-8 life=0.3..0.6 size=0.06>0.015 color=core>main

@@ -1,0 +1,338 @@
+glass dev "The developer menu: try anything at once"
+look plain
+menu
+color ink #F0DDB8
+color faint #B79F7C
+color deep #1A110B
+color pane #33241A
+color edge #5A4230
+color accent #E2B878
+color accent2 #E2B878
+color gold #E2B878
+color good #8FB35E
+color bad #D0705F
+style button size=22 min_h=46 pad=14,8 corner=round,8 fill=#46331F line=1,#5F4731
+style button:on fill=#5E7A3A color=#FFFFFF line=2,#A9CB7C
+style tab size=23 min_h=48
+style tab:on fill=#5E7A3A color=#FFFFFF line=2,#A9CB7C
+style tab:focus line=1,#5F4731
+style label size=20 color=#E2B878
+style small size=20
+preview dev_page="player" dev_note="Fly: on." dev_pages=2 dev_at=1 dev_numbers="36.5  8.1  18.2   plains"
+
+veil
+panel at=center w=1370 h=880 gap=14
+  row along=apart
+    row gap=14 across=end
+      heading "Developer menu"
+      small "Nothing here is kept between starts"
+    button close "Back to the game" icon=arrow-left .quiet key="Esc"
+  row gap=6
+    tab tab_player "Player" icon=user on=dev_page=player
+    tab tab_items "Items" icon=cube on=dev_page=items
+    tab tab_go "Go to" icon=map-pin on=dev_page=go
+    tab tab_world "World" icon=sun on=dev_page=world
+    tab tab_creatures "Creatures" icon=paw-print on=dev_page=creatures
+    tab tab_suits "Suits and classes" icon=t-shirt on=dev_page=suits
+    tab tab_info "Info" icon=gauge on=dev_page=info
+  rule
+  col gap=16 grow=1 if=dev_page=player
+    label "Switches"
+    grid cols=3 gap=12
+      button sw_1 if=dev_sw_1 on=dev_sw_1_on min_h=92
+        col gap=2 across=middle
+          text "{dev_sw_1}" size=24
+          small "{dev_sw_1_about}"
+      button sw_2 if=dev_sw_2 on=dev_sw_2_on min_h=92
+        col gap=2 across=middle
+          text "{dev_sw_2}" size=24
+          small "{dev_sw_2_about}"
+      button sw_3 if=dev_sw_3 on=dev_sw_3_on min_h=92
+        col gap=2 across=middle
+          text "{dev_sw_3}" size=24
+          small "{dev_sw_3_about}"
+      button sw_4 if=dev_sw_4 on=dev_sw_4_on min_h=92
+        col gap=2 across=middle
+          text "{dev_sw_4}" size=24
+          small "{dev_sw_4_about}"
+      button sw_5 if=dev_sw_5 on=dev_sw_5_on min_h=92
+        col gap=2 across=middle
+          text "{dev_sw_5}" size=24
+          small "{dev_sw_5_about}"
+      button sw_6 if=dev_sw_6 on=dev_sw_6_on min_h=92
+        col gap=2 across=middle
+          text "{dev_sw_6}" size=24
+          small "{dev_sw_6_about}"
+    label "Walking and flying"
+    row gap=12
+      button sp_1 "{dev_sp_1}" if=dev_sp_1 on=dev_sp_1_on w=200
+      button sp_2 "{dev_sp_2}" if=dev_sp_2 on=dev_sp_2_on w=200
+      button sp_3 "{dev_sp_3}" if=dev_sp_3 on=dev_sp_3_on w=200
+    label "At once"
+    row gap=12
+      button act_1 "{dev_act_1}" if=dev_act_1 w=200
+      button act_2 "{dev_act_2}" if=dev_act_2 w=200
+      button act_3 "{dev_act_3}" if=dev_act_3 w=200
+      button act_4 "{dev_act_4}" if=dev_act_4 w=200
+    row gap=12
+      button bag_1 "{dev_bag_1}" .danger if=dev_bag_1 w=260
+  col gap=12 grow=1 if=dev_page=items
+    row gap=8
+      button gr_1 "{dev_gr_1}" if=dev_gr_1 on=dev_gr_1_on
+      button gr_2 "{dev_gr_2}" if=dev_gr_2 on=dev_gr_2_on
+      button gr_3 "{dev_gr_3}" if=dev_gr_3 on=dev_gr_3_on
+      button gr_4 "{dev_gr_4}" if=dev_gr_4 on=dev_gr_4_on
+      button gr_5 "{dev_gr_5}" if=dev_gr_5 on=dev_gr_5_on
+      button gr_6 "{dev_gr_6}" if=dev_gr_6 on=dev_gr_6_on
+      button gr_7 "{dev_gr_7}" if=dev_gr_7 on=dev_gr_7_on
+      button gr_8 "{dev_gr_8}" if=dev_gr_8 on=dev_gr_8_on
+    small "Click: one. Shift or right click: a full stack."
+    grid cols=12 gap=10 w=1080
+      slot it_1 if=dev_it_1 value=dev_it_1 w=78 h=78 click
+      slot it_2 if=dev_it_2 value=dev_it_2 w=78 h=78 click
+      slot it_3 if=dev_it_3 value=dev_it_3 w=78 h=78 click
+      slot it_4 if=dev_it_4 value=dev_it_4 w=78 h=78 click
+      slot it_5 if=dev_it_5 value=dev_it_5 w=78 h=78 click
+      slot it_6 if=dev_it_6 value=dev_it_6 w=78 h=78 click
+      slot it_7 if=dev_it_7 value=dev_it_7 w=78 h=78 click
+      slot it_8 if=dev_it_8 value=dev_it_8 w=78 h=78 click
+      slot it_9 if=dev_it_9 value=dev_it_9 w=78 h=78 click
+      slot it_10 if=dev_it_10 value=dev_it_10 w=78 h=78 click
+      slot it_11 if=dev_it_11 value=dev_it_11 w=78 h=78 click
+      slot it_12 if=dev_it_12 value=dev_it_12 w=78 h=78 click
+      slot it_13 if=dev_it_13 value=dev_it_13 w=78 h=78 click
+      slot it_14 if=dev_it_14 value=dev_it_14 w=78 h=78 click
+      slot it_15 if=dev_it_15 value=dev_it_15 w=78 h=78 click
+      slot it_16 if=dev_it_16 value=dev_it_16 w=78 h=78 click
+      slot it_17 if=dev_it_17 value=dev_it_17 w=78 h=78 click
+      slot it_18 if=dev_it_18 value=dev_it_18 w=78 h=78 click
+      slot it_19 if=dev_it_19 value=dev_it_19 w=78 h=78 click
+      slot it_20 if=dev_it_20 value=dev_it_20 w=78 h=78 click
+      slot it_21 if=dev_it_21 value=dev_it_21 w=78 h=78 click
+      slot it_22 if=dev_it_22 value=dev_it_22 w=78 h=78 click
+      slot it_23 if=dev_it_23 value=dev_it_23 w=78 h=78 click
+      slot it_24 if=dev_it_24 value=dev_it_24 w=78 h=78 click
+      slot it_25 if=dev_it_25 value=dev_it_25 w=78 h=78 click
+      slot it_26 if=dev_it_26 value=dev_it_26 w=78 h=78 click
+      slot it_27 if=dev_it_27 value=dev_it_27 w=78 h=78 click
+      slot it_28 if=dev_it_28 value=dev_it_28 w=78 h=78 click
+      slot it_29 if=dev_it_29 value=dev_it_29 w=78 h=78 click
+      slot it_30 if=dev_it_30 value=dev_it_30 w=78 h=78 click
+      slot it_31 if=dev_it_31 value=dev_it_31 w=78 h=78 click
+      slot it_32 if=dev_it_32 value=dev_it_32 w=78 h=78 click
+      slot it_33 if=dev_it_33 value=dev_it_33 w=78 h=78 click
+      slot it_34 if=dev_it_34 value=dev_it_34 w=78 h=78 click
+      slot it_35 if=dev_it_35 value=dev_it_35 w=78 h=78 click
+      slot it_36 if=dev_it_36 value=dev_it_36 w=78 h=78 click
+      slot it_37 if=dev_it_37 value=dev_it_37 w=78 h=78 click
+      slot it_38 if=dev_it_38 value=dev_it_38 w=78 h=78 click
+      slot it_39 if=dev_it_39 value=dev_it_39 w=78 h=78 click
+      slot it_40 if=dev_it_40 value=dev_it_40 w=78 h=78 click
+      slot it_41 if=dev_it_41 value=dev_it_41 w=78 h=78 click
+      slot it_42 if=dev_it_42 value=dev_it_42 w=78 h=78 click
+      slot it_43 if=dev_it_43 value=dev_it_43 w=78 h=78 click
+      slot it_44 if=dev_it_44 value=dev_it_44 w=78 h=78 click
+      slot it_45 if=dev_it_45 value=dev_it_45 w=78 h=78 click
+      slot it_46 if=dev_it_46 value=dev_it_46 w=78 h=78 click
+      slot it_47 if=dev_it_47 value=dev_it_47 w=78 h=78 click
+      slot it_48 if=dev_it_48 value=dev_it_48 w=78 h=78 click
+    row gap=12 if=dev_pages>1
+      button it_prev "Before" icon=arrow-left off=dev_at<=1
+      text "{dev_at} of {dev_pages}"
+      button it_next "Next" icon=arrow-right off=dev_at>=dev_pages
+    space grow=1
+    label "Ready kits"
+    grid cols=4 gap=10
+      button kit_1 "{dev_kit_1}" if=dev_kit_1
+      button kit_2 "{dev_kit_2}" if=dev_kit_2
+      button kit_3 "{dev_kit_3}" if=dev_kit_3
+      button kit_4 "{dev_kit_4}" if=dev_kit_4
+      button kit_5 "{dev_kit_5}" if=dev_kit_5
+      button kit_6 "{dev_kit_6}" if=dev_kit_6
+      button kit_7 "{dev_kit_7}" if=dev_kit_7
+      button kit_8 "{dev_kit_8}" if=dev_kit_8
+  col gap=12 grow=1 if=dev_page=go
+    label "Places"
+    grid cols=5 gap=10
+      button pl_1 "{dev_pl_1}" if=dev_pl_1
+      button pl_2 "{dev_pl_2}" if=dev_pl_2
+      button pl_3 "{dev_pl_3}" if=dev_pl_3
+      button pl_4 "{dev_pl_4}" if=dev_pl_4
+    label "Ruins"
+    grid cols=5 gap=10
+      button ru_1 "{dev_ru_1}" if=dev_ru_1
+      button ru_2 "{dev_ru_2}" if=dev_ru_2
+      button ru_3 "{dev_ru_3}" if=dev_ru_3
+      button ru_4 "{dev_ru_4}" if=dev_ru_4
+      button ru_5 "{dev_ru_5}" if=dev_ru_5
+      button ru_6 "{dev_ru_6}" if=dev_ru_6
+      button ru_7 "{dev_ru_7}" if=dev_ru_7
+      button ru_8 "{dev_ru_8}" if=dev_ru_8
+      button ru_9 "{dev_ru_9}" if=dev_ru_9
+      button ru_10 "{dev_ru_10}" if=dev_ru_10
+    label "Boss lairs"
+    grid cols=5 gap=10
+      button la_1 "{dev_la_1}" if=dev_la_1
+      button la_2 "{dev_la_2}" if=dev_la_2
+      button la_3 "{dev_la_3}" if=dev_la_3
+      button la_4 "{dev_la_4}" if=dev_la_4
+      button la_5 "{dev_la_5}" if=dev_la_5
+      button la_6 "{dev_la_6}" if=dev_la_6
+      button la_7 "{dev_la_7}" if=dev_la_7
+      button la_8 "{dev_la_8}" if=dev_la_8
+    label "Dead cities (outside the walls)"
+    grid cols=5 gap=10
+      button ci_1 "{dev_ci_1}" if=dev_ci_1
+      button ci_2 "{dev_ci_2}" if=dev_ci_2
+      button ci_3 "{dev_ci_3}" if=dev_ci_3
+      button ci_4 "{dev_ci_4}" if=dev_ci_4
+      button ci_5 "{dev_ci_5}" if=dev_ci_5
+      button ci_6 "{dev_ci_6}" if=dev_ci_6
+      button ci_7 "{dev_ci_7}" if=dev_ci_7
+      button ci_8 "{dev_ci_8}" if=dev_ci_8
+    label "Nearest land of a kind"
+    grid cols=5 gap=10
+      button bi_1 "{dev_bi_1}" if=dev_bi_1
+      button bi_2 "{dev_bi_2}" if=dev_bi_2
+      button bi_3 "{dev_bi_3}" if=dev_bi_3
+      button bi_4 "{dev_bi_4}" if=dev_bi_4
+      button bi_5 "{dev_bi_5}" if=dev_bi_5
+      button bi_6 "{dev_bi_6}" if=dev_bi_6
+      button bi_7 "{dev_bi_7}" if=dev_bi_7
+      button bi_8 "{dev_bi_8}" if=dev_bi_8
+  col gap=11 grow=1 if=dev_page=world
+    label "Time"
+    row gap=10
+      button tm_1 "{dev_tm_1}" if=dev_tm_1 grow=1
+      button tm_2 "{dev_tm_2}" if=dev_tm_2 grow=1
+      button tm_3 "{dev_tm_3}" if=dev_tm_3 grow=1
+      button tm_4 "{dev_tm_4}" if=dev_tm_4 grow=1
+      button ck_1 "{dev_ck_1}" if=dev_ck_1 on=dev_ck_1_on grow=1
+      button ck_2 "{dev_ck_2}" if=dev_ck_2 on=dev_ck_2_on grow=1
+      button ck_3 "{dev_ck_3}" if=dev_ck_3 on=dev_ck_3_on grow=1
+    label "Weather, days and raids"
+    row gap=10
+      button we_1 "{dev_we_1}" if=dev_we_1 w=220
+      button we_2 "{dev_we_2}" if=dev_we_2 w=220
+      button we_3 "{dev_we_3}" if=dev_we_3 w=220
+      button we_4 "{dev_we_4}" if=dev_we_4 w=220
+    label "Ruins: green is beaten, click to change"
+    grid cols=6 gap=10
+      button mr_1 "{dev_mr_1}" if=dev_mr_1 on=dev_mr_1_on
+      button mr_2 "{dev_mr_2}" if=dev_mr_2 on=dev_mr_2_on
+      button mr_3 "{dev_mr_3}" if=dev_mr_3 on=dev_mr_3_on
+      button mr_4 "{dev_mr_4}" if=dev_mr_4 on=dev_mr_4_on
+      button mr_5 "{dev_mr_5}" if=dev_mr_5 on=dev_mr_5_on
+      button mr_6 "{dev_mr_6}" if=dev_mr_6 on=dev_mr_6_on
+      button mr_7 "{dev_mr_7}" if=dev_mr_7 on=dev_mr_7_on
+      button mr_8 "{dev_mr_8}" if=dev_mr_8 on=dev_mr_8_on
+      button mr_9 "{dev_mr_9}" if=dev_mr_9 on=dev_mr_9_on
+      button mr_10 "{dev_mr_10}" if=dev_mr_10 on=dev_mr_10_on
+      button mr_11 "{dev_mr_11}" if=dev_mr_11 on=dev_mr_11_on
+      button mr_12 "{dev_mr_12}" if=dev_mr_12 on=dev_mr_12_on
+    label "Bosses"
+    grid cols=4 gap=10
+      button mb_1 "{dev_mb_1}" if=dev_mb_1 on=dev_mb_1_on
+      button mb_2 "{dev_mb_2}" if=dev_mb_2 on=dev_mb_2_on
+      button mb_3 "{dev_mb_3}" if=dev_mb_3 on=dev_mb_3_on
+      button mb_4 "{dev_mb_4}" if=dev_mb_4 on=dev_mb_4_on
+      button mb_5 "{dev_mb_5}" if=dev_mb_5 on=dev_mb_5_on
+      button mb_6 "{dev_mb_6}" if=dev_mb_6 on=dev_mb_6_on
+      button mb_7 "{dev_mb_7}" if=dev_mb_7 on=dev_mb_7_on
+      button mb_8 "{dev_mb_8}" if=dev_mb_8 on=dev_mb_8_on
+    label "Dead cities"
+    grid cols=7 gap=10
+      button mc_1 "{dev_mc_1}" if=dev_mc_1 on=dev_mc_1_on
+      button mc_2 "{dev_mc_2}" if=dev_mc_2 on=dev_mc_2_on
+      button mc_3 "{dev_mc_3}" if=dev_mc_3 on=dev_mc_3_on
+      button mc_4 "{dev_mc_4}" if=dev_mc_4 on=dev_mc_4_on
+      button mc_5 "{dev_mc_5}" if=dev_mc_5 on=dev_mc_5_on
+      button mc_6 "{dev_mc_6}" if=dev_mc_6 on=dev_mc_6_on
+      button mc_7 "{dev_mc_7}" if=dev_mc_7 on=dev_mc_7_on
+      button mc_8 "{dev_mc_8}" if=dev_mc_8 on=dev_mc_8_on
+  col gap=12 grow=1 if=dev_page=creatures
+    row gap=10
+      label "In front of you:"
+      button many_1 "{dev_many_1}" if=dev_many_1 on=dev_many_1_on w=150
+      button many_2 "{dev_many_2}" if=dev_many_2 on=dev_many_2_on w=150
+    row gap=10
+      button fo_1 "{dev_fo_1}" if=dev_fo_1 grow=1
+      button fo_2 "{dev_fo_2}" if=dev_fo_2 grow=1
+      button fo_3 "{dev_fo_3}" if=dev_fo_3 grow=1
+      button fo_4 "{dev_fo_4}" if=dev_fo_4 grow=1
+      button fo_5 "{dev_fo_5}" if=dev_fo_5 grow=1
+    row gap=10
+      button zo_1 "{dev_zo_1}" if=dev_zo_1 grow=1
+      button zo_2 "{dev_zo_2}" if=dev_zo_2 grow=1
+      button zo_3 "{dev_zo_3}" if=dev_zo_3 grow=1
+      button zo_4 "{dev_zo_4}" if=dev_zo_4 grow=1
+      button zo_5 "{dev_zo_5}" if=dev_zo_5 grow=1
+      button zo_6 "{dev_zo_6}" if=dev_zo_6 grow=1
+    row gap=10
+      button an_1 "{dev_an_1}" if=dev_an_1 grow=1
+      button an_2 "{dev_an_2}" if=dev_an_2 grow=1
+      button an_3 "{dev_an_3}" if=dev_an_3 grow=1
+      button an_4 "{dev_an_4}" if=dev_an_4 grow=1
+      button an_5 "{dev_an_5}" if=dev_an_5 grow=1
+      button an_6 "{dev_an_6}" if=dev_an_6 grow=1
+    rule
+    row gap=10
+      label "Go and wake a boss, with"
+      button hp_1 "{dev_hp_1}" if=dev_hp_1 on=dev_hp_1_on w=170
+      button hp_2 "{dev_hp_2}" if=dev_hp_2 on=dev_hp_2_on w=170
+    grid cols=3 gap=10
+      button bo_1 "{dev_bo_1}" if=dev_bo_1
+      button bo_2 "{dev_bo_2}" if=dev_bo_2
+      button bo_3 "{dev_bo_3}" if=dev_bo_3
+      button bo_4 "{dev_bo_4}" if=dev_bo_4
+      button bo_5 "{dev_bo_5}" if=dev_bo_5
+      button bo_6 "{dev_bo_6}" if=dev_bo_6
+    rule
+    row gap=10
+      button cx_1 "{dev_cx_1}" if=dev_cx_1 on=dev_cx_1_on w=300
+      button cx_2 "{dev_cx_2}" if=dev_cx_2 on=dev_cx_2_on w=300
+  col gap=14 grow=1 if=dev_page=suits
+    label "Suits: click to wear, again to take off"
+    grid cols=12 gap=12
+      slot su_1 if=dev_su_1 value=dev_su_1 w=94 h=94 click
+      slot su_2 if=dev_su_2 value=dev_su_2 w=94 h=94 click
+      slot su_3 if=dev_su_3 value=dev_su_3 w=94 h=94 click
+      slot su_4 if=dev_su_4 value=dev_su_4 w=94 h=94 click
+      slot su_5 if=dev_su_5 value=dev_su_5 w=94 h=94 click
+      slot su_6 if=dev_su_6 value=dev_su_6 w=94 h=94 click
+      slot su_7 if=dev_su_7 value=dev_su_7 w=94 h=94 click
+      slot su_8 if=dev_su_8 value=dev_su_8 w=94 h=94 click
+      slot su_9 if=dev_su_9 value=dev_su_9 w=94 h=94 click
+      slot su_10 if=dev_su_10 value=dev_su_10 w=94 h=94 click
+      slot su_11 if=dev_su_11 value=dev_su_11 w=94 h=94 click
+      slot su_12 if=dev_su_12 value=dev_su_12 w=94 h=94 click
+      slot su_13 if=dev_su_13 value=dev_su_13 w=94 h=94 click
+      slot su_14 if=dev_su_14 value=dev_su_14 w=94 h=94 click
+      slot su_15 if=dev_su_15 value=dev_su_15 w=94 h=94 click
+      slot su_16 if=dev_su_16 value=dev_su_16 w=94 h=94 click
+    label "Class weapons: click to hold one"
+    grid cols=13 gap=9
+      slot cl_1 if=dev_cl_1 value=dev_cl_1 w=90 h=90 click
+      slot cl_2 if=dev_cl_2 value=dev_cl_2 w=90 h=90 click
+      slot cl_3 if=dev_cl_3 value=dev_cl_3 w=90 h=90 click
+      slot cl_4 if=dev_cl_4 value=dev_cl_4 w=90 h=90 click
+      slot cl_5 if=dev_cl_5 value=dev_cl_5 w=90 h=90 click
+      slot cl_6 if=dev_cl_6 value=dev_cl_6 w=90 h=90 click
+      slot cl_7 if=dev_cl_7 value=dev_cl_7 w=90 h=90 click
+      slot cl_8 if=dev_cl_8 value=dev_cl_8 w=90 h=90 click
+      slot cl_9 if=dev_cl_9 value=dev_cl_9 w=90 h=90 click
+      slot cl_10 if=dev_cl_10 value=dev_cl_10 w=90 h=90 click
+      slot cl_11 if=dev_cl_11 value=dev_cl_11 w=90 h=90 click
+      slot cl_12 if=dev_cl_12 value=dev_cl_12 w=90 h=90 click
+      slot cl_13 if=dev_cl_13 value=dev_cl_13 w=90 h=90 click
+      slot cl_14 if=dev_cl_14 value=dev_cl_14 w=90 h=90 click
+    row gap=10
+      button co_1 "{dev_co_1}" if=dev_co_1 on=dev_co_1_on w=300
+  col gap=16 grow=1 if=dev_page=info
+    row gap=10
+      button inf_1 "{dev_inf_1}" if=dev_inf_1 on=dev_inf_1_on w=340
+    card
+      text "{dev_numbers}" size=26
+    small "Position and land. Script time a tick: 50 ms is the most there is."
+  rule
+  text "{dev_note}" min_h=30 .accent

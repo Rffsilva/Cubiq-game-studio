@@ -1,0 +1,41 @@
+title = "The oath"
+description = "Thirteen weapons, thirteen ways to fight."
+
+[[steps]]
+id = "take"
+text = "Go to the Hall of Oaths (top right) and take a weapon"
+goal = "flag"
+target = "oath"
+
+[[steps]]
+id = "skills"
+text = "With the weapon in your hand press 1 to 5: use three skills"
+goal = "flag"
+target = "oath_skills"
+
+[[steps]]
+id = "foes"
+text = "Beat five creatures: they come at night, in caves and in ruins"
+goal = "flag"
+target = "oath_foes"
+
+[[steps]]
+id = "trial"
+text = "Ring the bell in the Hall of Oaths and win all three waves"
+goal = "flag"
+target = "trial_won"
+
+[[steps]]
+id = "boss"
+text = "Call a boss at its altar in the hall and bring it down"
+goal = "flag"
+target = "oath_boss"
+
+[[steps]]
+id = "city"
+text = "Free a dead city: destroy its nests"
+goal = "flag"
+target = "oath_city"
+
+[rewards]
+score = 1.0

@@ -1,0 +1,42 @@
+format = 1
+model = "b32f2e70204eaeead4d877c3b61260b3"
+size = [
+    4,
+    9,
+    4,
+]
+solid = 55
+description = "part of the model hero_tinker"
+source = "part of assets/clay/hero_tinker.clay"
+created = "2026-12-26T16:39:19Z"
+materials = [
+    [
+    2471,
+    26,
+],
+    [
+    2470,
+    12,
+],
+    [
+    3691,
+    10,
+],
+    [
+    3694,
+    4,
+],
+    [
+    3699,
+    3,
+],
+]
+
+[fine]
+model = "f6f1cdc39b13c74893b44f9c6ada5676"
+size = [
+    13,
+    33,
+    13,
+]
+detail = 4

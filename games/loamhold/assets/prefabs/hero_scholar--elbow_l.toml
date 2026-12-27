@@ -1,0 +1,34 @@
+format = 1
+model = "98bf4ff7f82ee73089a8136727bf76e6"
+size = [
+    4,
+    5,
+    4,
+]
+solid = 24
+description = "part of the model hero_scholar"
+source = "part of assets/clay/hero_scholar.clay"
+created = "2026-12-26T16:39:07Z"
+materials = [
+    [
+    3638,
+    12,
+],
+    [
+    3637,
+    6,
+],
+    [
+    3640,
+    6,
+],
+]
+
+[fine]
+model = "a28081dcf636ed8fe5581a7273b1b434"
+size = [
+    14,
+    18,
+    14,
+]
+detail = 4

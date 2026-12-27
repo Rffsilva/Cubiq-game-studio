@@ -1,0 +1,16 @@
+model ld_wood "three logs tied up"
+style painted round=0
+color bark #6f4a2a to=#8a5a30 along=up
+color cut #d9b07a
+color rope #c9b48a
+cyl 0,0,-0.34 0,0,0.34 r=0.09 color=bark
+cyl 0.02,0.17,-0.36 0.02,0.17,0.32 r=0.085 color=bark
+cyl -0.13,0.09,-0.3 -0.13,0.09,0.36 r=0.08 color=bark
+cyl 0,0,0.335 0,0,0.35 r=0.075 color=cut
+cyl 0,0,-0.35 0,0,-0.335 r=0.075 color=cut
+cyl 0.02,0.17,0.315 0.02,0.17,0.33 r=0.07 color=cut
+cyl 0.02,0.17,-0.37 0.02,0.17,-0.355 r=0.07 color=cut
+cyl -0.13,0.09,0.355 -0.13,0.09,0.37 r=0.065 color=cut
+cyl -0.13,0.09,-0.315 -0.13,0.09,-0.3 r=0.065 color=cut
+box at=-0.03,0.08,0.16 size=0.3,0.36,0.04 round=0.02 color=rope
+box at=-0.03,0.08,-0.16 size=0.3,0.36,0.04 round=0.02 color=rope

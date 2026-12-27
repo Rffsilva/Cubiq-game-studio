@@ -1,0 +1,8 @@
+model tl_bow "a hunting bow"
+style painted round=0
+color wood #7a4a26 to=#a9753f along=up
+color string #f4f0dc
+color wrap #3f6a3a
+tube -0.14,-0.6,0 0.0,-0.42,0 0.06,-0.18,0 0.02,0,0 0.06,0.18,0 0.0,0.42,0 -0.14,0.6,0 r=0.014,0.026,0.032,0.03,0.032,0.026,0.014 color=wood
+cyl 0.02,-0.08,0 0.02,0.08,0 r=0.038 color=wrap
+cyl -0.14,-0.59,0 -0.14,0.59,0 r=0.006 color=string

@@ -1,0 +1,10 @@
+body dog height=0.9
+in_place
+lag 0.02
+at 0 stand
+at 0.13 same : spine bend=-14 twist=14; chest bend=-10 twist=12; neck twist=-14; hand_r at=0.63,1.035,0.558; hand_l at=0.378,0.04,-0.18
+at 0.24 same linear: spine bend=4 twist=-14; chest bend=6 twist=-14; neck twist=16; hand_r at=0.945,0.558,-0.27; hand_l at=0.378,0.04,-0.18
+at 0.32 same : hand_r at=0.72,0.27,-0.315
+at 0.5 stand stop
+length 0.5
+event 0.22 hit hand_r

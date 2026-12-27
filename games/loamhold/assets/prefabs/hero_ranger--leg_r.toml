@@ -1,0 +1,38 @@
+format = 1
+model = "3a02405ba2940011a2c939026cc7577f"
+size = [
+    3,
+    10,
+    4,
+]
+solid = 54
+description = "part of the model hero_ranger"
+source = "part of assets/clay/hero_ranger.clay"
+created = "2026-12-26T16:39:03Z"
+materials = [
+    [
+    3618,
+    31,
+],
+    [
+    3626,
+    12,
+],
+    [
+    3615,
+    10,
+],
+    [
+    3621,
+    1,
+],
+]
+
+[fine]
+model = "1b1b62633d46fa3a4536ad5a982d915e"
+size = [
+    12,
+    38,
+    13,
+]
+detail = 4

@@ -1,0 +1,10 @@
+glass title_wait "Shown for the moment a world takes to be put in place."
+look loam
+menu
+preview t_going="Willow Bank"
+
+page main
+  veil fill=deep/60
+  col at=center gap=10 across=middle
+    heading "{t_going}" size=64
+    text "Putting your world in place..." loop=pulse

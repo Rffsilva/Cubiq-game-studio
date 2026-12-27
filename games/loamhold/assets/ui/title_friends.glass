@@ -1,0 +1,35 @@
+glass title_friends "Play with friends: let them in with a password or none, or join by a short number."
+look loam
+menu
+preview f_mine=true f_open=true f_number="276" f_pw="" f_locked=false f_auto=true f_to="276" f_to_pw="" f_note=""
+
+page main
+  veil fill=deep/55
+  panel at=center w=1240 enter=grow,0.15 gap=16
+    heading "Play with friends"
+    row gap=44 w=full across=start if=f_mine
+      col gap=12 grow=1 across=fill
+        text "Let friends in" size=30 color=accent
+        text "Password, if you want one"
+        input f_pw "{f_pw}" hint="No password" letters=20 w=full
+        toggle f_auto "Open every time I play" value=f_auto
+        button f_host "Let friends join" icon=users .primary min_h=60 if=!f_open
+        col gap=6 across=fill if=f_open
+          text "Your friends type this game number:"
+          text "{f_number}" size=64 color=accent
+          text "and your password." if=f_locked
+          text "No password needed." if=!f_locked
+          button f_stop "Stop letting friends in" icon=x .quiet min_h=56
+      col gap=12 grow=1 across=fill
+        text "Join a friend" size=30 color=accent
+        text "Their game number"
+        input f_to "{f_to}" hint="Such as 276" letters=40 w=full
+        text "Their password, if they have one"
+        input f_to_pw "{f_to_pw}" hint="No password" letters=20 w=full
+        button f_join "Join" icon=play .primary min_h=60
+    col gap=12 w=full across=fill if=!f_mine
+      text "You are in a friend's game."
+      button f_leave "Back to my own game" icon=house min_h=60
+    text "{f_note}" color=accent if=f_note
+    small "Both computers must be on the same network, such as the same Wi-Fi." color=ink if=f_mine
+    button t_back "Done" icon=check key="Esc" min_h=60 w=full

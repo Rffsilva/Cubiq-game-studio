@@ -1,0 +1,27 @@
+// music_compose: exact settings
+meant exact settings
+tempo 116
+key D harmonic_minor
+loop
+reverb 0.12
+gain -4.9
+
+voice melody = flute
+voice chords = strings
+voice low = bass
+voice kick = kick
+voice snare = snare
+voice hat = hat
+
+melody vol=-2: | D5! G5? - G5? G5 D5? G5 D5? | E5! G5? G5? G5? G5 E5? G5 E5? | D5! G5? - G5? G5 D5? G5 D5? | A5! C#6? - C#6? E6 A5? E6 A5? |
+  | D5! G5? - G5? G5 D5? G5 D5? | E5! G5? G5? G5? G5 E5? G5 E5? | D5! G5? - G5? G5 D5? G5 D5? | A5! C#6? - C#6? C#6 A5? E6 D5? |
+chords vol=-8: | [D3 F3 A3] | [E3 G3 Bb3] | [D3 F3 A3] | [A3 C#4 E4] |
+  | [D3 F3 A3] | [E3 G3 Bb3] | [D3 F3 A3] | [A3 C#4 E4] |
+low vol=-4: | D2! . D2? . D2 . D2? . | E2! . E2? . E2 . E2? . | D2! . D2? . D2 . D2? . | A2! . A2? . A2 . A2? . |
+  | D2! . D2? . D2 . D2? . | E2! . E2? . E2 . E2? . | D2! . D2? . D2 . D2? . | A2! . A2? . A2 . A2? . |
+kick: | x . . . x . . . | x . . . x . . . | x . . . x . . . | x . . . x . . . |
+  | x . . . x . . . | x . . . x . . . | x . . . x . . . | x . . . x . . . |
+snare vol=-2: | . . . . . . x . | . . . . . . x . | . . . . . . x . | . . . . . . x x? |
+  | . . . . . . x . | . . . . . . x . | . . . . . . x . | . . . . . . x x? |
+hat vol=-4: | x x x x x x x x | x x x x x x x x | x x x x x x x x | x x x x x x x x |
+  | x x? x x? x x? x x? x x? x x? x x? x x? | x x? x x? x x? x x? x x? x x? x x? x x? | x x? x x? x x? x x? x x? x x? x x? x x? | x x? x x? x x? x x? x x? x x? x x? x x? |
