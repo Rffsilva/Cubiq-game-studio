@@ -2,6 +2,7 @@
 -- inventory; Space, Shift and R do the rest. No fall hurts in a suit.
 -- world: none
 
+local sounds = require("sound")
 local kit = require("kit/core")
 local health = require("kit/health")
 local land = require("land")
@@ -72,7 +73,7 @@ local function cap(v, max)
 end
 
 local function sound(name, u, volume, what)
-    game.sound(name, u.at, volume, what)
+    sounds.at(name, u.at, volume, what)
 end
 
 -- The velocity from now on: set off at the end of the tick (`set_off`).
@@ -636,7 +637,7 @@ S.harebell = {
             u.fast = u.now
             go(u, { x = -w.normal.x * 3, y = 17, z = -w.normal.z * 3 })
             if u.n % 4 == 0 then
-                sound("step", u, 0.14, "stone")
+                sound("foot", u, 0.14, "stone")
             end
             return
         elseif u.mode == "wall" then
@@ -654,7 +655,7 @@ S.harebell = {
                 u.sent, u.steady = nil, true
                 if u.n % 8 == 0 then
                     game.effect("splash", { x = u.at.x, y = top, z = u.at.z })
-                    sound("step", u, 0.1, "water")
+                    sound("foot", u, 0.1, "water")
                 end
             end
         end
@@ -824,7 +825,7 @@ S.rimewalker = {
             end
             if u.n % 5 == 0 then
                 game.effect("frost_trail", u.at)
-                sound("step", u, 0.07, "glass")
+                sound("foot", u, 0.07, "glass")
             end
         elseif u.mode == "rise" then
             if u.now > u.ends then
@@ -1080,7 +1081,7 @@ S.jackspring = {
                 u.mode = "soar"
                 local f = flat(u.aim)
                 go(u, { x = w.normal.x * 9 + f.x * 4, y = 11.5, z = w.normal.z * 9 + f.z * 4 })
-                sound("jump", u, 0.2, "wood")
+                sound("leap", u, 0.2, "wood")
             elseif (u.jumps or 0) > 0 then
                 u.jumps -= 1
                 local f = flat(u.aim)
@@ -1136,7 +1137,7 @@ S.linesman = {
             if d < 1.1 or l.stuck > 12 then
                 l.hang = true
                 l.at = { x = u.at.x, y = u.at.y + 1.3, z = u.at.z }
-                sound("impact", u, 0.3, "metal")
+                sound("thump", u, 0.3, "metal")
                 return
             end
             go(u, { x = to.x / d * s, y = to.y / d * s + 24 * DT + (if l.stuck > 2 then 9 else 0), z = to.z / d * s })
@@ -1162,7 +1163,7 @@ S.linesman = {
         u.line = { at = add(h.point, h.normal, 0.6), speed = 12, since = u.now }
         u.mark = game.beam(u.p, h.point, { color = "#e8d2a6", size = 5, seconds = 0, height = 1.1 })
         sound("suit_rope", u, 0.24)
-        game.sound("arrow_hit", h.point, 0.4)
+        sounds.at("arrow_hit", h.point, 0.4)
         return 0.4
     end,
 }
@@ -1212,7 +1213,7 @@ function M.wear(p, id)
     local e = game.entity(p)
     if e then
         game.effect("magic_sparkle", { x = e.pos.x, y = e.pos.y + 1, z = e.pos.z })
-        game.sound("equip", e.pos, 0.4)
+        sounds.at("equip", e.pos, 0.4)
     end
     return suit
 end

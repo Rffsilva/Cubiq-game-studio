@@ -4,6 +4,7 @@
 -- trophy, gold and rare stones; beating all five opens the Loam Heart.
 -- world: none
 
+local sound = require("sound")
 local kit = require("kit/core")
 local saves = require("saves")
 local health = require("kit/health")
@@ -184,7 +185,7 @@ local function roar(f)
     moves.foe(f.boss, "roar")
     local e = game.entity(f.boss)
     if e then
-        game.sound("roar_" .. f.id, e.pos, 0.4)
+        sound.at("roar_" .. f.id, e.pos, 0.4)
     end
 end
 
@@ -225,7 +226,7 @@ function MOVES.furrow(f)
                 end
             end
         end
-        game.sound("furrow", from, 0.35)
+        sound.at("furrow", from, 0.35)
     end)
     return 2.6
 end
@@ -238,7 +239,7 @@ function MOVES.crows(f)
     end
     game.ring(p, 3.5, { color = "#3A2A4A", seconds = 4, size = 7 })
     game.follow_effect("bone_hit", p, { every = 0.3, seconds = 4, height = 2.6 })
-    game.sound("crows", game.entity(p).pos, 0.3)
+    sound.at("crows", game.entity(p).pos, 0.3)
     host.note(p, "Crows circle you: get away from the others!", 4)
     for _, q in fighters(f) do
         if q ~= p then
@@ -251,8 +252,8 @@ function MOVES.crows(f)
             return
         end
         flair.effect("blood_burst", { x = e.pos.x, y = e.pos.y + 1, z = e.pos.z })
-        game.sound("crows", e.pos, 0.35)
-        game.sound("sword_swing", e.pos, 0.35)
+        sound.at("crows", e.pos, 0.35)
+        sound.at("sword_swing", e.pos, 0.35)
         for _, q in inside(f, e.pos, 3.5) do
             hurt(f, q, if q == p then 15 else 45, true)
         end
@@ -264,7 +265,7 @@ function MOVES.scarecrows(f)
     for k = 1, 3 do
         local at = spot_in(f, 9)
         game.effect("poof", at)
-        game.sound("whoosh", at, 0.3)
+        sound.at("whoosh", at, 0.3)
         enemy(f, "scarecrow", at, "boss_harrow", nil, 10, 300, { run = true, reach = 0 }) -- (foes.luau strikes)
     end
     return 1
@@ -280,7 +281,7 @@ function MOVES.roots(f)
     local id = add(f, "bramble_root", e.pos, { kind = "bramble_root", name = "Roots", pos = e.pos, model = "bramble_root", size = { x = 1.6, y = 1.5, z = 1.6 }, props = { hp = 220, max_hp = 220 } })
     f.rooted[p] = { root = id, at = e.pos, till = game.time() + 20 }
     game.movement_effect(p, "roots", { speed = 0, jump = 0 }, 20)
-    game.sound("sk_druid_2", e.pos, 0.3)
+    sound.at("sk_druid_2", e.pos, 0.3)
     host.note(p, "Roots hold you! Your friends must break them.", 4)
     for _, q in fighters(f) do
         if q ~= p then
@@ -299,7 +300,7 @@ function MOVES.saplings(f)
                 game.remove(id)
                 f.adds[id] = nil
                 flair.effect("nature_burst", at)
-                game.sound("sk_druid_2", at, 0.3)
+                sound.at("sk_druid_2", at, 0.3)
                 local t = enemy(f, "treant", at, "treant", nil, 14, 500, { run = false, reach = 0 })
                 if t then
                     game.set_movement({ height = 1.8 * 1.35, width = 0.6 * 1.35, eye_height = 1.6 * 1.35, jump = 1.5 }, t)
@@ -307,7 +308,7 @@ function MOVES.saplings(f)
             end
         end)
     end
-    game.sound("build", f.center, 0.5, "leaves")
+    sound.at("build", f.center, 0.5, "leaves")
     tell_all(f, "Saplings! Cut them down before they grow.", 4)
     return 1
 end
@@ -325,7 +326,7 @@ function MOVES.thorns(f)
             return
         end
         flair.effect("nature_burst", at)
-        game.sound("sk_druid_2", at, 0.4)
+        sound.at("sk_druid_2", at, 0.4)
         for _, p in inside(f, at, 8) do
             hurt(f, p, 45, true)
         end
@@ -351,7 +352,7 @@ local function put_boulder(f, at)
             land.box(rock, { x = rock.x + 3, y = rock.y + 4, z = rock.z + 3 }, nil)
             local mid = { x = rock.x + 1.5, y = rock.y + 1, z = rock.z + 1.5 }
             flair.effect("earth_burst", mid)
-            game.sound("rock_break", mid, 0.25)
+            sound.at("rock_break", mid, 0.25)
         end
     end)
     -- nobody is left stuck inside it
@@ -380,7 +381,7 @@ function MOVES.boulder(f)
     game.after(1, function()
         if fights[f.id] == f then
             moves.foe(f.boss, "throw")
-            game.sound("throw", at, 0.3)
+            sound.at("throw", at, 0.3)
         end
     end)
     game.after(2.2, function()
@@ -388,7 +389,7 @@ function MOVES.boulder(f)
             return
         end
         flair.effect("earth_burst", at)
-        game.sound("boss_slam", at, 0.38)
+        sound.at("boss_slam", at, 0.38)
         for _, q in inside(f, at, 3) do
             hurt(f, q, 45, true)
         end
@@ -413,7 +414,7 @@ function MOVES.quake(f)
             spot = { x = f.center.x + d.x * (R - 3), y = f.center.y, z = f.center.z + d.z * (R - 3) }
         end
         flair.effect("earth_burst", spot)
-        game.sound("rock_break", spot, 0.25)
+        sound.at("rock_break", spot, 0.25)
         put_boulder(f, spot)
     end
     warn(at, R + 6, 5, "#FF9A3A")
@@ -426,8 +427,8 @@ function MOVES.quake(f)
         end
         moves.foe(f.boss, "slam")
         flair.effect("earth_burst", b)
-        game.sound("boss_slam", b, 0.45)
-        game.sound("quake", b, 0.35)
+        sound.at("boss_slam", b, 0.45)
+        sound.at("quake", b, 0.35)
         local eye = { x = b.x, y = b.y + 2.2, z = b.z }
         for _, p in fighters(f) do
             local e = game.entity(p)
@@ -448,7 +449,7 @@ function MOVES.avalanche(f)
         game.after(2, function()
             if fights[f.id] == f then
                 flair.effect("earth_burst", at)
-                game.sound("rock_break", at, 0.3)
+                sound.at("rock_break", at, 0.3)
                 for _, q in inside(f, at, 2.5) do
                     hurt(f, q, 35, true)
                 end
@@ -468,7 +469,7 @@ function MOVES.burrow(f)
     -- the same boss all along: out of sight, and blows pass through it
     local boss = f.boss
     flair.effect("earth_burst", b)
-    game.sound("burrow_down", b, 0.4)
+    sound.at("burrow_down", b, 0.4)
     game.stop(boss)
     game.hide(boss, nil, { untouchable = true })
     f.under = true
@@ -495,7 +496,7 @@ function MOVES.burrow(f)
                 game.launch(p, { x = 0, y = 9, z = 0 })
             end
         end
-        game.sound("burrow_up", spots[1], 0.42)
+        sound.at("burrow_up", spots[1], 0.42)
         if game.entity(boss) then
             game.move(boss, { x = spots[1].x, y = f.center.y + 0.5, z = spots[1].z })
             game.show(boss)
@@ -511,7 +512,7 @@ function MOVES.scarabs(f)
         flair.effect("earth_burst", at)
         enemy(f, "scarab", at, nil, "scarab", 8, 120, { run = true, reach = 1.4 })
     end
-    game.sound("burrow_up", f.center, 0.25)
+    sound.at("burrow_up", f.center, 0.25)
     return 1
 end
 
@@ -529,7 +530,7 @@ function MOVES.spikes(f)
             return
         end
         if spots[1] then
-            game.sound("spikes", spots[1], 0.35)
+            sound.at("spikes", spots[1], 0.35)
         end
         for _, at in spots do
             flair.effect("frost_burst", at)
@@ -547,7 +548,7 @@ function MOVES.blizzard(f)
         game.ring(p, 4, { color = "#DFF6FF", seconds = 4, size = 4 })
     end
     roar(f)
-    game.sound("blizzard", f.center, 0.5)
+    sound.at("blizzard", f.center, 0.5)
     -- it stands and gathers the storm: no blows while it does
     f.next_hit = math.max(f.next_hit, game.time() + 4.5)
     tell_all(f, "Blizzard! Huddle together: alone, it hurts much more.", 4)
@@ -659,7 +660,7 @@ local function finish(f, won)
             host.give(p, "starstone", if f.def.final then 8 else 3)
             host.give(p, "glowshard", 6)
             kit.message(p, f.def.name .. " is beaten!", 5)
-            game.sound_to(p, "jingle_win", 0.35)
+            sound.to(p, "jingle_win", 0.35)
             host.note(p, if first then "A trophy, gold and starstone are yours." else "Gold and starstone are yours.", 6)
             local left = 0
             for _, id in NORMAL do
@@ -778,9 +779,9 @@ local function step(f, now)
             local e, b2 = game.entity(t), boss_pos(f)
             if fights[f.id] == f and f.boss == boss and e and b2 and flatd(e.pos, b2) <= f.def.reach + 1.4 then
                 hurt(f, t, f.def.hit)
-                game.sound("boss_slam", e.pos, 0.2)
+                sound.at("boss_slam", e.pos, 0.2)
                 if f.def.venom then
-                    game.sound("venom_hiss", e.pos, 0.2)
+                    sound.at("venom_hiss", e.pos, 0.2)
                     f.venom[t] = math.min(6, (f.venom[t] or 0) + 1)
                 end
             end
@@ -820,7 +821,7 @@ local function each_second(f)
                     game.remove(r.root)
                 end
                 free(f, p)
-                game.sound("break", e.pos, 0.25, "bark")
+                sound.at("break", e.pos, 0.25, "bark")
                 host.note(p, "You are free.", 2)
             else
                 hurt(f, p, 6)
@@ -875,7 +876,7 @@ function M.summon(p, id, force)
     fights[id] = f
     local at = { x = lair.pos.x, y = lair.pos.y + 0.3, z = lair.pos.z + 3 }
     flair.effect("explosion", at)
-    game.sound("boom", at, 0.35)
+    sound.at("boom", at, 0.35)
     M.raise(f, at)
     roar(f)
     for _, q in fighters(f) do

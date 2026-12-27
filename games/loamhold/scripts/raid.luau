@@ -5,6 +5,7 @@
 -- (`busy_until`), so that the class skills work on it as on any other; here
 -- it is walked over whole blocks (walk.luau) and fights.
 
+local sound = require("sound")
 local kit = require("kit/core")
 local health = require("kit/health")
 local nodes = require("nodes")
@@ -97,7 +98,7 @@ local function think(w, now)
                     local o = foes.still(at, prey.id, 2.1)
                     if o then
                         game.damage(prey.id, 6, w.id)
-                        game.sound("tool_hit", o.pos, 0.3)
+                        sound.at("tool_hit", o.pos, 0.3)
                         game.effect("hit", { x = o.pos.x, y = o.pos.y + 1, z = o.pos.z })
                     end
                 end)
@@ -167,7 +168,7 @@ function R.raid(t, n)
     if made > 0 then
         t.alarmed = game.time() + 8
         host.note(t.p, "Raiders from the " .. COMPASS[side + 1] .. "! " .. made .. " of them")
-        game.sound_to(t.p, "horn", 0.35)
+        sound.to(t.p, "horn", 0.35)
     end
     return made
 end

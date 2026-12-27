@@ -5,6 +5,7 @@
 -- and buildings are in towns[p]. The view from above, where the player gives
 -- orders, is overview.luau; what lies on the ground to gather is nodes.luau.
 
+local sound = require("sound")
 local kit = require("kit/core")
 local saves = require("saves")
 local health = require("kit/health")
@@ -423,7 +424,7 @@ local function bars(b, shut)
         local lo = if b.turn == 0 then { x = b.x + k + 0.25, y = b.y, z = b.z + 0.25 } else { x = b.x + 0.25, y = b.y, z = b.z + k + 0.25 }
         land.box(lo, { x = lo.x + 0.5, y = b.y + 4, z = lo.z + 0.5 }, if shut then "lib_wood_dark" else nil)
     end
-    game.sound(if shut then "door_shut" else "door_creak", middle_of(b), 0.25)
+    sound.at(if shut then "door_shut" else "door_creak", middle_of(b), 0.25)
 end
 
 -- What stands for itself in a finished building.
@@ -616,7 +617,7 @@ function T.build(t, kind, pos, who)
     local turn = turn_to({ x = at.x + def.size / 2, z = at.z + def.size / 2 }, if home then middle_of(home) else pos)
     local b = new_build(t, kind, at.x, at.y, at.z, turn)
     site(b)
-    game.sound("build", middle_of(b), 0.3, "planks")
+    sound.at("build", middle_of(b), 0.3, "planks")
     send_builders(t, b, who)
     return b
 end
@@ -877,7 +878,7 @@ function T.raze(t, b)
             t.stock[k] += n
         end
     end
-    game.sound("rock_break", middle_of(b), 0.2)
+    sound.at("rock_break", middle_of(b), 0.2)
     game.effect("poof", middle_of(b))
     wreck(t, b)
     return nil
@@ -1305,7 +1306,7 @@ function work.build(t, u, e, now)
             raise(b)
             if b.prog >= 1 then
                 finish(t, b)
-                game.sound("build", middle_of(b), 0.4, "planks")
+                sound.at("build", middle_of(b), 0.4, "planks")
                 if b.kind ~= "wall" then
                     host.note(t.p, def.name .. " is ready")
                     game.track("built_" .. b.kind, t.p)
@@ -1385,7 +1386,7 @@ local function fight(t, u, e, now)
             if def.range > 4 then
                 local from = { x = e.pos.x, y = e.pos.y + 1.4, z = e.pos.z }
                 game.shoot({ from = from, dir = { x = target.pos.x - from.x, y = target.pos.y + 0.8 - from.y + d * 0.04, z = target.pos.z - from.z }, speed = 28, gravity = 5, owner = u.id, damage = 0, model = "p_arrow", sound = "" })
-                game.sound("bow_shot", e.pos, 0.18)
+                sound.at("bow_shot", e.pos, 0.18)
                 local id = target.id
                 game.after(d / 28, function()
                     if game.entity(id) then
@@ -1398,7 +1399,7 @@ local function fight(t, u, e, now)
                     local o = game.entity(id)
                     if o and game.entity(u.id) then
                         game.effect("hit", { x = o.pos.x, y = o.pos.y + 0.9, z = o.pos.z })
-                        game.sound("sword_hit", o.pos, 0.16)
+                        sound.at("sword_hit", o.pos, 0.16)
                         game.damage(id, def.damage, u.id)
                     end
                 end)
@@ -1491,7 +1492,7 @@ local function strike(t, u, now)
         t.struck = now
         -- (sent on its way now, so the last blow before walking off is heard too)
         game.after(SEEN_LATE, function()
-            game.sound(s[1], e.pos, s[3] * (0.75 + math.random() * 0.4), s[2])
+            sound.at(s[1], e.pos, s[3] * (0.75 + math.random() * 0.4), s[2])
         end)
     end
 end
@@ -1532,7 +1533,7 @@ game.on("tick", function(dt)
                     raise(b)
                     if b.prog >= 1 then
                         finish(t, b)
-                        game.sound("bell", middle_of(b), 0.3)
+                        sound.at("bell", middle_of(b), 0.3)
                         T.settled(t)
                     end
                 elseif b.queue[1] then
@@ -1543,7 +1544,7 @@ game.on("tick", function(dt)
                         if b.queue[1] then
                             b.left = U[b.queue[1]].time
                         end
-                        game.sound("door_creak", middle_of(b), 0.2)
+                        sound.at("door_creak", middle_of(b), 0.2)
                         game.track("hired_" .. kind, t.p)
                         local r = b.rally
                         if r then
@@ -1624,7 +1625,7 @@ game.every(0.4, function()
                 if target and game.entity(target.id) then
                     b.next = now + 1.2
                     game.shoot({ from = { x = from.x, y = from.y + 0.6, z = from.z }, dir = { x = target.pos.x - from.x, y = target.pos.y + 0.6 - from.y, z = target.pos.z - from.z }, speed = 32, gravity = 2, damage = 0, model = "p_arrow", sound = "" })
-                    game.sound("bow_shot", from, 0.25)
+                    sound.at("bow_shot", from, 0.25)
                     game.after(best / 32, function()
                         if game.entity(target.id) then
                             game.damage(target.id, 10)
@@ -1659,7 +1660,7 @@ end)
 function T.hurt(b, n, pos)
     local t = b.t
     b.hp -= n
-    game.sound("dig", pos, 0.25, "rock")
+    sound.at("dig", pos, 0.25, "rock")
     game.effect("earth_hit", { x = pos.x, y = pos.y + 1, z = pos.z })
     T.alarm(t, "Raiders are breaking your " .. string.lower(B[b.kind].name) .. "!")
     if b.hp <= 0 then
@@ -1667,7 +1668,7 @@ function T.hurt(b, n, pos)
             b.hp = 1 -- it holds, whatever happens
         else
             game.effect("explosion", middle_of(b))
-            game.sound("rock_break", middle_of(b), 0.35)
+            sound.at("rock_break", middle_of(b), 0.35)
             host.note(t.p, "Your " .. string.lower(B[b.kind].name) .. " fell")
             wreck(t, b)
         end
@@ -1679,7 +1680,7 @@ function T.alarm(t, text)
     if now > (t.alarmed or 0) then
         t.alarmed = now + 12
         host.note(t.p, text)
-        game.sound_to(t.p, "bell", 0.25)
+        sound.to(t.p, "bell", 0.25)
     end
 end
 

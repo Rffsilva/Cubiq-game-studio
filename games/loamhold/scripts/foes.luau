@@ -1,6 +1,7 @@
 -- How foes strike: every blow is seen coming. A clip winds up, and only when
 -- it lands does anything get hurt, if the one it was meant for is still there.
 -- world: none
+local sound = require("sound")
 local kit = require("kit/core")
 local health = require("kit/health")
 local npc = require("kit/npc")
@@ -56,7 +57,7 @@ M.DRAW, M.SHOT = 0.92, 1.35 -- the "shoot" clip of a skeleton: when the arrow le
 -- Draw, let everyone see and hear it, and let go at where the prey is then.
 function M.draw(id, prey, how)
     local e = game.entity(id)
-    game.sound("bow_draw", e.pos, 0.35)
+    sound.at("bow_draw", e.pos, 0.35)
     game.after(0.3, function()
         if game.entity(id) and not stunned(id) then
             M.arm(id, "bonebow_drawn") -- an arrow on the string, its point alight
@@ -86,7 +87,7 @@ function M.draw(id, prey, how)
             from = from, dir = { x = dx, y = o.pos.y + 1 - from.y + 0.5 * how.gravity * t * t, z = dz }, speed = how.speed, gravity = how.gravity,
             owner = id, damage = how.damage, model = "p_arrow", effect = "hit", sound = "", life = 4,
         })
-        game.sound(how.sound or "rattler_shot", from, 0.35)
+        sound.at(how.sound or "rattler_shot", from, 0.35)
     end)
 end
 
@@ -146,7 +147,7 @@ local function melee(id, now, k)
     next_blow[id] = now + k.every
     hold(id, k.stands)
     turn_to(e, prey.pos)
-    game.sound(k.sound, e.pos, 0.3)
+    sound.at(k.sound, e.pos, 0.3)
     M.blow(id, k.play or "attack", k.clip, k.lands, function(at)
         if M.still(at, prey.id, k.reach + 0.35) then
             game.damage(prey.id, game.prop(id, "damage") or 6, id)

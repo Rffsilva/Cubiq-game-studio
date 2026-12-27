@@ -1,5 +1,6 @@
 -- The world as whole 1 m blocks: reading, setting and remembering them.
 -- world: none
+local sound = require("sound")
 local items = require("items")
 local saves = require("saves")
 local bag = require("bag")
@@ -352,7 +353,7 @@ function M.settle(p, x, y, z)
         for i = 0, n - 1 do
             M.set(p, kind, x, floor + i, z)
         end
-        game.sound("dig", { x = x + 0.5, y = floor, z = z + 0.5 }, 0.2, "sand")
+        sound.at("dig", { x = x + 0.5, y = floor, z = z + 0.5 }, 0.2, "sand")
     end
     if y < 1 then
         pour(p, x, y, z, 0)

@@ -33,8 +33,10 @@ You can keep six worlds. Each has its own land, bag, day and quests. A game
 saved before 0.15 is there as "My first world". When friends play with you,
 everyone is in the same world.
 
-Settings has the view (your own eyes or from behind), field of view,
-brightness, colour, the sounds of nature and the tips.
+Settings has the sound (master volume, music, effects, sounds of nature), the
+view (your own eyes or from behind), field of view, brightness, colour and the
+tips. From behind, everything you hit, mine, place or cast goes where the
+crosshair is, and each player's settings are their own.
 
 ## What to do first
 
@@ -235,7 +237,8 @@ Every sound is written in Hum, the engine's audio language: the source sits
 next to each sound as `assets/sounds/<name>.hum`, and `sound_write` renders it
 again after a change. Every class skill (`sk_<class>_<1-5>`), boss (`roar_*`),
 creature, movement suit, footstep and block has its own, and the land has a voice
-too (`amb_*`: birds, crickets, wind, waves, caves).
+too (`amb_*`: birds, crickets, wind, waves, caves). Four short pieces of music
+(`music_*`) play in the menu, now and then by day and by night, and in boss fights.
 
 ## Bodies and moves
 

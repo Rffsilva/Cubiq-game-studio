@@ -3,6 +3,7 @@
 -- range (1.9; further than 3 it shoots `shot`, with effect `fx`), ends (the
 -- game time it leaves), summoned (it also works on the practice dummies).
 -- world: none
+local sound = require("sound")
 local kit = require("kit/core")
 local moves = require("moves")
 local Wolf = {}
@@ -40,7 +41,7 @@ local function think(self)
                 game.shoot({ from = from, dir = { x = dx, y = prey.pos.y + 0.8 - from.y, z = dz }, speed = 22, owner = self.id, damage = 0, radius = 0.35, model = self.shot, effect = self.fx, sound = "" })
             end
             if game.random() < 0.3 then
-                game.sound(if self.shot then "impish" elseif e.rig == "skeleton" then "rattler_voice" else "wolf_growl", e.pos, 0.2)
+                sound.at(if self.shot then "impish" elseif e.rig == "skeleton" then "rattler_voice" else "wolf_growl", e.pos, 0.2)
             end
             local id, harm = prey.id, self.damage
             game.after(0.25, function() -- when the bite or the bolt gets there

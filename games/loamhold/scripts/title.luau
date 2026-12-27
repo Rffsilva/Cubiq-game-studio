@@ -3,6 +3,8 @@
 -- them, the figure of the chosen character, and the settings of a person.
 -- Every page is a screen of its own (assets/ui/title*.glass, pause.glass), so this script always
 -- knows which one is up. Settings are kept with the person (game.data, keys me_...), not with a world.
+local sound = require("sound")
+local aiming = require("aim")
 local M = {}
 local host
 
@@ -19,8 +21,12 @@ local pauses = {} -- player -> the same for the pause screen
 ---------------------------------------------------------------- settings
 
 local VIEWS = { "Through my eyes", "Behind me" }
-local USUAL = { me_view = VIEWS[1], me_fov = 75, me_bright = 100, me_colour = 100, me_nature = 100, me_tips = true }
-local LIMITS = { me_fov = { 60, 110 }, me_bright = { 60, 180 }, me_colour = { 0, 150 }, me_nature = { 0, 100 } }
+local USUAL = { me_view = VIEWS[1], me_fov = 75, me_bright = 100, me_colour = 100, me_tips = true }
+for key, v in sound.USUAL do
+    USUAL[key] = v
+end
+local LIMITS = { me_fov = { 60, 110 }, me_bright = { 60, 180 }, me_colour = { 0, 150 }, me_nature = { 0, 100 },
+    me_master = { 0, 150 }, me_music = { 0, 100 }, me_effects = { 0, 100 } }
 
 local function setting(p, key)
     local v = game.data(p, key)
@@ -30,7 +36,7 @@ local function setting(p, key)
     return v
 end
 
--- What the person chose: view ("first" or "third"), fov (degrees), bright, colour and nature
+-- What the person chose: view ("first" or "third"), fov (degrees), bright and colour
 -- (1 is the usual), tips (true or false).
 function M.settings(p)
     return {
@@ -38,7 +44,6 @@ function M.settings(p)
         fov = setting(p, "me_fov"),
         bright = setting(p, "me_bright") / 100,
         colour = setting(p, "me_colour") / 100,
-        nature = setting(p, "me_nature") / 100,
         tips = setting(p, "me_tips"),
     }
 end
@@ -68,13 +73,12 @@ function M.view(p)
         return
     end
     local s = M.settings(p)
-    if s.view == "third" then
-        game.set_camera({ view = "third", distance = 4.2, height = 0.5, side = 0.6, fov = s.fov }, p)
-    elseif s.fov ~= USUAL.me_fov then
-        game.set_camera({ view = "first", fov = s.fov }, p)
-    else
-        game.set_camera(nil, p)
-    end
+    game.set_camera(aiming.camera(p, s.view == "third", s.fov, game.entity(p).rig), p)
+    aiming.cursor(p)
+end
+
+local function click(p, name)
+    sound.to(p, name or "ui_click", 0.25)
 end
 
 local function show_settings(p)
@@ -102,8 +106,13 @@ local function change(p, key, text)
     end
     game.set_data(p, key, v)
     game.ui_set(p, key, v)
-    light(p)
-    M.view(p)
+    if sound.USUAL[key] then
+        sound.changed(p)
+        click(p)
+    else
+        light(p)
+        M.view(p)
+    end
     if host.changed then
         host.changed(p, key, v)
     end
@@ -386,10 +395,6 @@ local function turn(p, page)
     game.ui(p, SCREEN[page])
 end
 
-local function click(p, sound)
-    game.sound_to(p, sound or "ui_click", 0.25)
-end
-
 local function new_form(p, t)
     t.form = { name = free_name(p), land = host.lands[1].id, hard = usual_hard(), seed_text = "", hero = host.hero(p) or host.heroes[1].id }
 end
@@ -620,6 +625,7 @@ end)
 -- The main menu. The host keeps the player still meanwhile (s.restoring, s.menu = "title").
 function M.open(p, page)
     pauses[p] = nil
+    aiming.off(p)
     local t = titles[p]
     if not t then
         t = { p = p, along = 0 }
@@ -631,6 +637,7 @@ function M.open(p, page)
     game.hold(p, nil)
     light(p)
     show_settings(p)
+    sound.music(p, "music_menu")
     if page == "new" or not SCREEN[page or ""] then
         new_form(p, t)
     end
@@ -655,6 +662,7 @@ function M.close(p)
     game.show(p)
     light(p)
     M.view(p)
+    sound.music(p, nil)
     game.ui(p, "hud")
 end
 

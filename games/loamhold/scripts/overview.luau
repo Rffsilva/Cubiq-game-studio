@@ -15,6 +15,7 @@
 -- (Tab finds idle villagers too, but the window of engine 0.7 keeps it to
 -- itself, and takes no other key after it until Esc: the hints say the dot.)
 
+local sound = require("sound")
 local kit = require("kit/core")
 local saves = require("saves")
 local health = require("kit/health")
@@ -102,7 +103,7 @@ end
 
 local function no(p, text)
     say(p, text, 3)
-    game.sound_to(p, "ui_error", 0.12)
+    sound.to(p, "ui_error", 0.12)
 end
 
 ---------------------------------------------------------------- the camera
@@ -639,12 +640,13 @@ function O.open(p, t)
     game.set_keys(KEYS, p)
     game.set_pointer({ free = true, events = true }, p)
     game.block_cursor(p, nil)
+    require("aim").off(p)
     game.hold(p, nil)
     jump(v, m)
     game.ui(p, "town")
     help(v, not saves.data(p, "town_keys"))
     saves.set_data(p, "town_keys", 1)
-    game.sound_to(p, "ui_click", 0.1)
+    sound.to(p, "ui_click", 0.1)
     O.show(v)
     return true
 end
@@ -922,7 +924,7 @@ local function put(v, at)
     end
     v.cell, v.why = nil, nil
     ping(v, pos, GREEN)
-    game.sound_to(v.p, "build", 0.2)
+    sound.to(v.p, "build", 0.2)
     O.show(v)
 end
 
@@ -956,12 +958,12 @@ local function left_click(v, at)
             select(v, who)
         end
         v.last, v.last_at = hit.unit, now
-        game.sound_to(v.p, "ui_click", 0.08)
+        sound.to(v.p, "ui_click", 0.08)
     elseif at.shift then
         return -- a miss does not lose the group
     elseif hit.build and hit.build.t == v.t then
         select(v, {}, hit.build)
-        game.sound_to(v.p, "ui_click", 0.08)
+        sound.to(v.p, "ui_click", 0.08)
     else
         select(v, {})
     end
@@ -990,7 +992,7 @@ local function box_select(v, a, at)
         select(v, who)
     end
     if #who > 0 then
-        game.sound_to(v.p, "ui_click", 0.08)
+        sound.to(v.p, "ui_click", 0.08)
     end
 end
 
@@ -1059,7 +1061,7 @@ local function right_click(v, ptr)
             ping(v, at.pos, AMBER)
         end
         mark(v)
-        game.sound_to(v.p, "ui_click", 0.08)
+        sound.to(v.p, "ui_click", 0.08)
         return
     end
     local who = v.units
@@ -1125,7 +1127,7 @@ local function right_click(v, ptr)
     if at.pos then
         ping(v, at.pos, color)
     end
-    game.sound_to(v.p, "ui_click", 0.08)
+    sound.to(v.p, "ui_click", 0.08)
     O.show(v)
 end
 
@@ -1179,7 +1181,7 @@ local function use(v, a, sure)
     if why then
         no(p, why)
     else
-        game.sound_to(p, "ui_click", 0.1)
+        sound.to(p, "ui_click", 0.1)
     end
     O.show(v)
 end

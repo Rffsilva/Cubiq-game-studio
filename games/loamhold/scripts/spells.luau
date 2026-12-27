@@ -4,11 +4,13 @@
 -- A spell is fn(c) with c = { p, e, pos, aim, eye, me }: it returns nothing
 -- when it worked, or a few words saying why not (then it costs nothing).
 
+local sound = require("sound")
 local kit = require("kit/core")
 local health = require("kit/health")
 local classes = require("classes")
 local C = require("combat")
 local moves = require("moves")
+local aiming = require("aim")
 local flair = require("flair")
 local city = require("city")
 
@@ -18,7 +20,7 @@ local S = {}
 local at, ring, beam = C.at, C.ring, C.beam
 
 local function play(name, pos, volume)
-    game.sound(name, pos, volume or 0.2)
+    sound.at(name, pos, volume or 0.2)
 end
 
 local function aimed(c, range)
@@ -91,7 +93,7 @@ S.warrior = {
         end, function(pos)
             local f = game.entity(id)
             if f and kit.dist(f.pos, pos) < 4 then
-                play("impact", pos, 0.3)
+                play("thump", pos, 0.3)
                 C.stun(id, 2)
                 C.hurt(c.p, id, 14, "steel_burst")
                 M.gain(c.p, 25)
@@ -575,7 +577,7 @@ S.warlock = {
 S.monk = {
     function(c)
         C.channel(c.p, 5, 0.14, function(e)
-            local aim = game.aim(c.p)
+            local aim = aiming.of(c.p)
             game.swing(c.p)
             play("sk_monk_1", e.pos, 0.20)
             for _, id in C.cone(e.pos, aim or c.aim, 4, 0.4) do
@@ -735,7 +737,7 @@ S.demonhunter = {
     function(c)
         play("sk_demonhunter_3", c.pos, 0.29)
         C.channel(c.p, 8, 0.25, function(e)
-            local aim, eye = game.aim(c.p)
+            local aim, eye = aiming.of(c.p)
             if not aim then
                 return false
             end
@@ -836,7 +838,7 @@ S.evoker = {
     function(c)
         play("sk_evoker_2", c.pos, 0.32)
         C.channel(c.p, 4, 0.2, function(e)
-            local aim, eye = game.aim(c.p)
+            local aim, eye = aiming.of(c.p)
             if not aim then
                 return false
             end
@@ -965,7 +967,7 @@ local function show_target(p)
     local id = m.target
     local e = id and game.entity(id)
     if not e or game.time() - m.seen > 6 then
-        local aim, eye = game.aim(p)
+        local aim, eye = aiming.of(p)
         id = aim and C.target(p, aim, eye, 24)
         e = id and game.entity(id)
         m.target = id

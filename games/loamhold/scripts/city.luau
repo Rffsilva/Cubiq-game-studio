@@ -8,6 +8,7 @@
 -- boxes and laid with the engine's batch edits. Damage, falling pieces and the
 -- zombies' way finding (zombies.luau) read and change the same buffer.
 
+local sound = require("sound")
 local kit = require("kit/core")
 local saves = require("saves")
 local health = require("kit/health")
@@ -447,7 +448,7 @@ local function drop(c, list, p)
     for _ = 1, math.min(8, 1 + #list // 40) do
         game.effect("earth_burst", { x = c.ox + x0 + game.random() * (x1 - x0), y = mid.y, z = c.oz + z0 + game.random() * (z1 - z0) })
     end
-    game.sound(if big then "quake" else "rock_break", mid, if big then 0.5 else 0.25)
+    sound.at(if big then "quake" else "rock_break", mid, if big then 0.5 else 0.25)
     M.on_noise(c, mid, if big then 70 else 24)
     if not big then
         return
@@ -478,7 +479,7 @@ local function drop(c, list, p)
                 end
             end
         end
-        game.sound("boss_slam", mid, 0.4)
+        sound.at("boss_slam", mid, 0.4)
         M.on_change(c)
     end)
 end
@@ -618,7 +619,7 @@ function M.hit(pos, radius, power, p)
     M.on_noise(c, pos, if #gone > 0 then 14 + math.min(40, #gone) else 10)
     game.effect("debris", pos, { x = 0, y = 1, z = 0 }, seen_mat)
     if #gone == 0 then
-        game.sound("dig", pos, 0.22, seen_mat)
+        sound.at("dig", pos, 0.22, seen_mat)
         return 0
     end
     for _, g in gone do
@@ -629,7 +630,7 @@ function M.hit(pos, radius, power, p)
         local g = gone[i]
         chunk(c, c.ox + g[1] + 0.5, c.oy + g[2] + 0.2, c.oz + g[3] + 0.5, g[4])
     end
-    game.sound("rock_break", pos, math.min(0.4, 0.16 + #gone * 0.008))
+    sound.at("rock_break", pos, math.min(0.4, 0.16 + #gone * 0.008))
     if p then
         game.track("city_broke", p, #gone)
     end

@@ -7,6 +7,7 @@
 -- places; what was taken stays gone (land.luau remembers the blocks). Trees
 -- are part of the land: they become nodes when someone goes to fell them.
 
+local sound = require("sound")
 local kit = require("kit/core")
 local land = require("land")
 local M = {}
@@ -234,7 +235,7 @@ function M.take(p, node, n)
             M.forget_tree(node)
             M.clear_tree(math.floor(node.x), node.y, math.floor(node.z), node.top, node.wide)
             game.effect("poof", { x = node.x, y = node.top, z = node.z })
-            game.sound("break", { x = node.x, y = node.y + 1, z = node.z }, 0.3, "bark")
+            sound.at("break", { x = node.x, y = node.y + 1, z = node.z }, 0.3, "bark")
             return k, true
         end
         return k, false

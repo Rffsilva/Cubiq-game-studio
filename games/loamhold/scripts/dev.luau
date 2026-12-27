@@ -5,6 +5,7 @@
 -- Every button of assets/ui/dev.glass is one entry of a list made here; its id
 -- is "list_number", so what a click does stands next to what the button says.
 
+local sound = require("sound")
 local kit = require("kit/core")
 local health = require("kit/health")
 local items = require("items")
@@ -920,7 +921,7 @@ function M.toggle(p)
     host.refresh(p)
     M.show(p)
     game.ui(p, "dev")
-    game.sound_to(p, "ui_click", 0.25)
+    sound.to(p, "ui_click", 0.25)
 end
 
 -- A new world, or gone: everything off again.
@@ -974,7 +975,7 @@ game.on("ui_click", function(p, id, _, button, shift)
     else
         return
     end
-    game.sound_to(p, "ui_click", 0.2)
+    sound.to(p, "ui_click", 0.2)
     M.show(p)
 end)
 

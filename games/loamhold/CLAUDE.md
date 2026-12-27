@@ -94,6 +94,17 @@ works and renders in software (slower), but windows (`edit`, `play`) need
 the owner's Mac. Push the game to GitHub; the owner pulls it on the Mac
 and runs `../../tools/cubiq play .`.
 
+## Sound and aim: two rules
+
+- Never call `game.sound` or `game.sound_to`: use `scripts/sound.luau` (`at`, `to`,
+  `music`), which applies each player's master, music, effects and nature levels.
+  What the engine plays by itself (`step`, `jump`, `land`, `hurt`, `impact`) is a silent
+  file on purpose; the script plays `foot`, `leap`, `touch`, `pain`, `thump` instead.
+- Never call `game.aim`: use `aim.of(p)` from `scripts/aim.luau`. In third person it
+  finds what is under the crosshair first. Cameras for bodies of another size are in its `FIT`.
+- A new move needs a clip on the body (seen by others and from behind), not only on the
+  first person arm. Look at it from behind and beside, standing and running.
+
 ## Worlds, heroes and the menus
 
 - The engine has one map. A "world" is a far-off part of it that `scripts/lands.luau`
