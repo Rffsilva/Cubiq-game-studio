@@ -77,6 +77,11 @@ port_of() {
   [ -f "$f" ] && cat "$f" || die "no port for $1"
 }
 
+# Some hosts deliver Ubuntu with its firewall on: let the game's port in.
+open_port() {
+  if command -v ufw >/dev/null && ufw status | grep -q '^Status: active'; then ufw allow "$1/udp"; fi
+}
+
 # How many play right now, from the server's own log (0 when it cannot be told).
 playing() {
   [ -n "${GAMES_NO_SYSTEMD:-}" ] && { echo 0; return; }
@@ -96,6 +101,7 @@ add)
   fetch "https://raw.githubusercontent.com/$REPO/$BRANCH/server/games/$g/port" "$ROOT/$g/port" || die "server/games/$g/port is missing: is $g set up for the server?"
   install_game "$g" "$v" "$url"
   write_password "$g" "${3:-}"
+  open_port "$(port_of "$g")"
   ctl enable "game@$g"
   ctl restart "game@$g"
   echo "$g $v is on, port $(port_of "$g")"
