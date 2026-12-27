@@ -105,6 +105,15 @@ and runs `../../tools/cubiq play .`.
 - A new move needs a clip on the body (seen by others and from behind), not only on the
   first person arm. Look at it from behind and beside, standing and running.
 
+## Friends and helpers
+
+- `scripts/friends.luau` is the page "Play with friends". The game number is the host's
+  address in digits; no password means the fixed key `loamhold`. Changing either breaks
+  joining between versions.
+- Summoned helpers (`scripts/companion.luau`) fight every kind in `combat.FOES`: add a new
+  kind of foe there and nowhere else. They walk with `walk.luau`; the engine's walkers do not
+  find a way over a step of a whole block.
+
 ## Worlds, heroes and the menus
 
 - The engine has one map. A "world" is a far-off part of it that `scripts/lands.luau`

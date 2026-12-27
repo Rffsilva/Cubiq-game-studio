@@ -38,6 +38,17 @@ view (your own eyes or from behind), field of view, brightness, colour and the
 tips. From behind, everything you hit, mine, place or cast goes where the
 crosshair is, and each player's settings are their own.
 
+### Play with friends
+
+1. One of you opens **Play with friends** (main menu, or Esc), types a password
+   or leaves it empty, and clicks **Let friends join**. A short game number shows.
+2. The others open **Play with friends**, type that number (and the password, if
+   there is one) and click **Join**. The game remembers both for the next time.
+
+**Open every time I play** does step 1 by itself. Everyone needs the same version
+and the same network, such as the same Wi-Fi. Over the internet, the host's router
+must forward UDP port 7800, and friends type the host's public address in place of the number.
+
 ## What to do first
 
 Three quests are open from the start: **The journey** (tools, from a first log

@@ -5,12 +5,13 @@
 -- knows which one is up. Settings are kept with the person (game.data, keys me_...), not with a world.
 local sound = require("sound")
 local aiming = require("aim")
+local friends = require("friends")
 local M = {}
 local host
 
 local SCREEN = {
     main = "title", new = "title_new", worlds = "title_worlds", delete = "title_delete",
-    hero = "title_hero", settings = "title_settings", wait = "title_wait", pause = "pause",
+    hero = "title_hero", settings = "title_settings", friends = "title_friends", wait = "title_wait", pause = "pause",
 }
 local HOUR = 15.6 -- behind the menu it is always this late in the day: warm light from the west
 local MAX_WORLDS = 6
@@ -377,6 +378,10 @@ function fill.settings(p)
     show_settings(p)
 end
 
+function fill.friends(p)
+    friends.show(p)
+end
+
 local function of(p)
     return titles[p] or pauses[p]
 end
@@ -405,7 +410,7 @@ local function back(p)
         turn(p, t.hero_for)
     elseif t.page == "delete" then
         turn(p, "worlds")
-    elseif t.page == "settings" and not titles[p] then
+    elseif (t.page == "settings" or t.page == "friends") and not titles[p] then
         turn(p, "pause")
     elseif t.page == "new" and t.from_worlds then
         turn(p, "worlds")
@@ -457,14 +462,14 @@ end
 
 ---------------------------------------------------------------- clicks and typing
 
-local press = {} -- what a button does; those on both the main menu and the pause screen come first
+local press = table.clone(friends.press) -- what a button does; those on both the main menu and the pause screen come first
 
 function press.t_settings(p)
     turn(p, "settings")
 end
 
 function press.t_friends(p)
-    game.play_together(p)
+    turn(p, "friends")
 end
 
 function press.t_back(p)
@@ -608,7 +613,9 @@ game.on("ui_input", function(p, id, text, screen)
     if not t or screen ~= SCREEN[t.page] then
         return
     end
-    if USUAL[id] ~= nil then
+    if t.page == "friends" and friends.input(p, id, text) then
+        return
+    elseif USUAL[id] ~= nil then
         change(p, id, text)
     elseif t.form and id == "t_name" then
         local name = string.match(text, "^%s*(.-)%s*$")
@@ -663,6 +670,7 @@ function M.close(p)
     light(p)
     M.view(p)
     sound.music(p, nil)
+    friends.entered(p)
     game.ui(p, "hud")
 end
 
