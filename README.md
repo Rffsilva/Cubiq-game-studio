@@ -22,8 +22,8 @@ bosses; and break five dead cities down to the ground. Alone or together.
 
 | Download | |
 |---|---|
-| **Mac** | [Loamhold 0.17.0 for Mac](https://github.com/Rffsilva/Cubiq-game-studio/releases/download/loamhold-v0.17.0/Loamhold-0.17.0-mac.zip): open the zip, then open Loamhold |
-| **Windows** | [Loamhold 0.17.0 for Windows](https://github.com/Rffsilva/Cubiq-game-studio/releases/download/loamhold-v0.17.0/Loamhold-0.17.0-windows.zip): unpack the zip, then run Loamhold |
+| **Mac** | [Loamhold 0.18.0 for Mac](https://github.com/Rffsilva/Cubiq-game-studio/releases/download/loamhold-v0.18.0/Loamhold-0.18.0-mac.zip): open the zip, then open Loamhold |
+| **Windows** | [Loamhold 0.18.0 for Windows](https://github.com/Rffsilva/Cubiq-game-studio/releases/download/loamhold-v0.18.0/Loamhold-0.18.0-windows.zip): unpack the zip, then run Loamhold |
 
 [How to play](games/loamhold/README.md)
 
