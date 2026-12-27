@@ -1,0 +1,149 @@
+{
+  "description": "In Cat Shape the claws strike the practice dummy (its health shows at the top) with no script error",
+  "world": "main",
+  "bots": [
+    "ana"
+  ],
+  "steps": [
+    {
+      "ticks": 30
+    },
+    {
+      "ticks": 4,
+      "inputs": [
+        {
+          "bot": "ana",
+          "click": "t_play"
+        }
+      ]
+    },
+    {
+      "ticks": 206
+    },
+    {
+      "ticks": 2,
+      "inputs": [
+        {
+          "bot": "ana",
+          "controls": {
+            "dev": true
+          }
+        }
+      ]
+    },
+    {
+      "ticks": 2,
+      "inputs": [
+        {
+          "bot": "ana",
+          "controls": {
+            "dev": false
+          }
+        }
+      ]
+    },
+    {
+      "ticks": 4,
+      "inputs": [
+        {
+          "bot": "ana",
+          "click": "tab_suits"
+        }
+      ]
+    },
+    {
+      "ticks": 4,
+      "inputs": [
+        {
+          "bot": "ana",
+          "click": "cl_10"
+        }
+      ]
+    },
+    {
+      "ticks": 4,
+      "inputs": [
+        {
+          "bot": "ana",
+          "click": "close"
+        }
+      ]
+    },
+    {
+      "ticks": 20
+    },
+    {
+      "ticks": 10,
+      "inputs": [
+        {
+          "bot": "ana",
+          "cheat": {
+            "teleport": [
+              14.5,
+              8.1,
+              21.9
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "ticks": 25,
+      "inputs": [
+        {
+          "bot": "ana",
+          "act": "key5",
+          "aim_at": [
+            14.5,
+            9.0,
+            23.5
+          ]
+        }
+      ]
+    },
+    {
+      "ticks": 10,
+      "inputs": [
+        {
+          "bot": "ana",
+          "cheat": {
+            "teleport": [
+              14.5,
+              8.1,
+              21.9
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "ticks": 40,
+      "inputs": [
+        {
+          "bot": "ana",
+          "hold_primary": true,
+          "aim_at": [
+            14.5,
+            9.0,
+            23.5
+          ]
+        }
+      ]
+    }
+  ],
+  "expect": [
+    {
+      "expect": "no_errors"
+    },
+    {
+      "expect": "hud",
+      "bot": "ana",
+      "contains": "Cat Shape"
+    },
+    {
+      "expect": "heard",
+      "sound": "sword_hit",
+      "bot": "ana"
+    }
+  ]
+}

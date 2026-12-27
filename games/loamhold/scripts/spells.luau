@@ -666,7 +666,7 @@ S.druid = {
         flair.effect("earth_burst", at(c.e))
         C.heal(c.p, 15, "nature_burst")
         C.buff(c.p, "bear", 15, { label = "Bear Shape", cut = 0.5, arm = "arm_bear", rig = "bear",
-            claws = { damage = 24, every = 0.65, reach = 3.6, fx = "blood_hit" } })
+            claws = { damage = 24, every = 0.65, reach = 3.6, fx = "blood" } })
     end,
     function(c)
         if c.me.buffs.cat then
@@ -680,7 +680,7 @@ S.druid = {
         C.soften(c.p, 3)
         game.launch(c.p, { x = f.x * 15, y = 7, z = f.z * 15 })
         C.buff(c.p, "cat", 12, { label = "Cat Shape", speed = 1.45, jump = 2.1, arm = "arm_cat", rig = "cat",
-            claws = { damage = 13, every = 0.32, reach = 3.5, fx = "blood_hit", bleed = 9 } })
+            claws = { damage = 13, every = 0.32, reach = 3.5, fx = "blood", bleed = 9 } })
     end,
 }
 
