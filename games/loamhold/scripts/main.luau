@@ -36,6 +36,7 @@ local title = require("title")
 local aiming = require("aim")
 local dev = require("dev")
 local feel = require("feel")
+local on_server = require("on_server")
 local guide = require("guide")
 local foes = require("foes")
 local I, B = items.I, items.B
@@ -1144,10 +1145,11 @@ end)
 ---------------------------------------------------------------- day, night and weather
 
 local day = 1
+local server_hour = nil -- the hour the always-on server stopped at when the last one left
 local was_night = false
 local raining = 0
 local first_clock = true
-game.set_time_of_day(7, DAY_MINUTES)
+game.set_time_of_day(7, if on_server then 0 else DAY_MINUTES)
 
 local function clock()
     local h = game.time_of_day() or 12
@@ -3080,8 +3082,11 @@ function enter_world(p, hero, first)
         saves.set_data(p, "started", 3)
     end
     if first then
-        day = saves.data(p, "day") or 1
-        game.set_time_of_day(saves.data(p, "hour") or 7, DAY_MINUTES)
+        -- (the server goes on where the last one left it, whoever comes back first)
+        if not server_hour then
+            day = saves.data(p, "day") or 1
+        end
+        game.set_time_of_day(server_hour or saves.data(p, "hour") or 7, DAY_MINUTES)
         first_clock, was_night = true, false
     end
     xp(p, 0)
@@ -3271,6 +3276,10 @@ end)
 
 -- The last one is out: the world is empty until the next is opened.
 function clear_world()
+    if on_server then -- no days go by while nobody is there
+        server_hour = game.time_of_day() or 7
+        game.set_time_of_day(server_hour, 0)
+    end
     nodes.on = false
     zombies.clear()
     raid.clear()

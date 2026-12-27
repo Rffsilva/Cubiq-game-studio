@@ -4,7 +4,11 @@
 -- world: none
 local saves = require("saves")
 local lands = require("lands")
+local on_server = require("on_server")
 local M = {}
+
+-- The one world of the always-on server: the same for whoever comes first.
+local SHARED = { slot = 0, uid = "shared", name = "The shared world", land = "overland", hard = "normal", seed = "" }
 
 local main = {} -- build(at), clear(), enter(p, first), leave(p), back(p), ground, note: set by main.luau
 local cur = nil -- { uid, slot, name, hard, at, owner }
@@ -35,6 +39,11 @@ function M.list(p)
     if cur and next(inside) then
         return { { slot = cur.slot, uid = cur.uid, name = cur.name, land = cur.land, hard = cur.hard.id, hero = M.hero(p), seed = cur.seed, day = main.day(), new = false, joined = true } }
     end
+    if on_server then
+        local w = table.clone(SHARED)
+        w.hero, w.day, w.new, w.joined = M.hero(p), main.day(), false, true
+        return { w }
+    end
     return saves.worlds(p)
 end
 
@@ -64,7 +73,7 @@ function M.play(p, slot)
         go_in(p, M.hero(p), false)
         return true
     end
-    local w = saves.world(p, slot)
+    local w = if on_server then M.list(p)[1] else saves.world(p, slot)
     if not w then
         return false
     end
@@ -90,7 +99,7 @@ end
 function M.create(p, spec)
     if inside[p] or busy[p] then
         return false
-    elseif cur and next(inside) then
+    elseif on_server or cur and next(inside) then
         return M.play(p, 0)
     end
     local land = if lands.BY[spec.land] then spec.land else "overland"

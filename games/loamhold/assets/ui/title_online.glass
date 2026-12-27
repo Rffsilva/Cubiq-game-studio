@@ -1,0 +1,15 @@
+glass title_online "Play online: into the shared world on our server, with its password if it has one."
+look loam
+menu
+preview o_pw="" f_note=""
+
+page main
+  veil fill=deep/55
+  panel at=center w=760 enter=grow,0.15 gap=16 across=fill
+    heading "Play online"
+    text "One shared world that is always open. Join from anywhere."
+    text "Password, if the server has one"
+    input o_pw "{o_pw}" hint="No password" letters=20 w=full
+    button o_join "Play online" icon=play .primary first min_h=60
+    text "{f_note}" color=accent if=f_note
+    button t_back "Back" icon=arrow-left key="Esc" min_h=56 w=full

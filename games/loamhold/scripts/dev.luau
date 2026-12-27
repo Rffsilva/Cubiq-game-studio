@@ -5,6 +5,7 @@
 -- Every button of assets/ui/dev.glass is one entry of a list made here; its id
 -- is "list_number", so what a click does stands next to what the button says.
 
+local on_server = require("on_server")
 local sound = require("sound")
 local kit = require("kit/core")
 local health = require("kit/health")
@@ -46,7 +47,7 @@ end
 
 -- Only whoever started the game; friends who came in may not.
 function M.allowed(p)
-    if not M.ON then
+    if not M.ON or on_server then
         return false
     end
     local first = p

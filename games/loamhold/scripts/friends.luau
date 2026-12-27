@@ -1,13 +1,18 @@
 -- Playing together: opening the game to others, with a password of one's own
 -- or none, and joining by a short game number in place of an address and a key.
 -- world: none
+local on_server = require("on_server")
 local M = {}
 
 local PORT = 7800
 local OPEN = "loamhold" -- the key when there is no password: every Loamhold knows it
+local ONLINE = "play.cubiqengine.com:7800" -- the server that is always on (server/README.md)
 
--- Whoever's computer runs the game: the first one in it.
+-- Whoever's computer runs the game: the first one in it. On the server: nobody.
 function M.is_host(p)
+    if on_server then
+        return false
+    end
     for _, q in game.players() do
         if q < p then
             return false
@@ -134,6 +139,27 @@ function press.f_join(p)
     M.show(p, "Looking for your friend's game. This can take a few seconds.")
     local pw = game.data(p, "me_join_pw") or ""
     game.join(p, to, if pw == "" then OPEN else pw)
+end
+
+function M.show_online(p, note)
+    game.ui_set(p, "o_pw", game.data(p, "me_online_pw") or "")
+    game.ui_set(p, "f_note", note or "")
+end
+
+function press.o_join(p)
+    if not M.is_host(p) then
+        return
+    end
+    M.show_online(p, "Looking for the server. This can take a few seconds.")
+    local pw = game.data(p, "me_online_pw") or ""
+    game.join(p, ONLINE, if pw == "" then OPEN else pw)
+end
+
+function M.input_online(p, id, text)
+    if id == "o_pw" then
+        game.set_data(p, "me_online_pw", clean(text))
+        M.show_online(p)
+    end
 end
 
 -- Something was typed or switched on the page. True when it was ours.

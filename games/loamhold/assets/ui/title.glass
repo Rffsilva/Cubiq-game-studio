@@ -2,7 +2,7 @@ glass title "The main menu: go on, a new world, all worlds, the character, setti
 look loam
 menu
 margin 64
-preview t_go="Continue" t_where="Willow Bank, day 12" t_who="Wayfarer" t_worlds_n="3 of 6" t_have=true
+preview t_go="Continue" t_where="Willow Bank, day 12" t_who="Wayfarer" t_worlds_n="3 of 6" t_have=true t_own=true t_home=false
 
 page main
   veil fill=deep/90>deep/45@0.45>clear:right
@@ -16,10 +16,12 @@ page main
         col gap=0 across=start grow=1
           text "{t_go}" size=34 color=white
           text "{t_where}" size=22 color=white
-    button t_new "New world" icon=plus text=left w=full min_h=58
+    button t_new "New world" icon=plus text=left w=full min_h=58 if=t_own
     button t_worlds "Worlds" icon=globe-hemisphere-west text=left w=full min_h=58 if=t_have
     button t_hero "Character: {t_who}" icon=user text=left w=full min_h=58
-    button t_friends "Play with friends" icon=users text=left w=full min_h=58
+    button t_online "Play online" icon=globe-simple text=left w=full min_h=58 if=t_own
+    button t_friends "Play with friends" icon=users text=left w=full min_h=58 if=t_own
+    button f_leave "Back to my own game" icon=house text=left w=full min_h=58 if=t_home
     row gap=12 w=full
       button t_settings "Settings" icon=gear-six text=left grow=1 min_h=58
       button t_quit "Quit" icon=sign-out text=left .quiet grow=1 min_h=58
