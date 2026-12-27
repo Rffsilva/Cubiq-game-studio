@@ -31,7 +31,6 @@ Wants=network-online.target
 [Service]
 User=gameserver
 Group=gameserver
-Environment=HOME=/srv/games/%i
 ExecStart=/usr/local/bin/games run %i
 Restart=always
 RestartSec=5

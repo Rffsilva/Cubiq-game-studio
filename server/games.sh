@@ -57,11 +57,14 @@ install_game() {
   ev=$(sed -n 's/^engine = "\(.*\)"/\1/p' "$made/voxel.project.toml" | head -1)
   [ -n "$ev" ] || { rm -rf "$tmp"; die "the game does not say which engine it needs"; }
   engine "$ev"
-  mkdir -p "$at/saves"
-  rm -rf "$at/$v"
+  # The engine plays a copy of its own (in HOME, where the saves stay too) and makes it anew
+  # when this stamp changes: so it must change with the server's part as well.
+  if [ -f "$made/.voxel-package.toml" ]; then
+    echo "# server $(cd "$made/scripts" && find . -type f -print0 | sort -z | xargs -0 sha256sum | sha256sum | cut -c1-16)" >> "$made/.voxel-package.toml"
+  fi
+  mkdir -p "$at/home"
+  rm -rf "${at:?}/$v"
   mv "$made" "$at/$v"
-  mkdir -p "$at/$v/.voxel"
-  ln -s "$at/saves" "$at/$v/.voxel/serve" # saves stay when the version changes
   chmod -R u+rwX "$at/$v"
   echo "$ev" > "$at/$v/.engine"
   ln -sfn "$v" "$at/current"
@@ -119,9 +122,9 @@ backup)
   mkdir -p "$ROOT/backups"
   for g in ${2:-$(games_here)}; do
     name_ok "$g"
-    p="$ROOT/$g/saves/server/saves"
-    [ -d "$p" ] || continue
-    tar czf "$ROOT/backups/$g-$(date +%Y%m%d-%H%M%S).tgz" -C "$ROOT/$g/saves/server" saves
+    p=$(find "$ROOT/$g/home" -type d -path '*/.voxel/serve/server/saves' -prune | head -1)
+    if [ -z "$p" ]; then echo "$g: nobody has saved anything yet"; continue; fi
+    tar czf "$ROOT/backups/$g-$(date +%Y%m%d-%H%M%S).tgz" -C "$(dirname "$p")" saves
     ls -1t "$ROOT/backups/$g-"[0-9]*.tgz | tail -n +15 | xargs -r rm --
   done
   ;;
@@ -135,6 +138,8 @@ run)
   at=$(readlink -f "$ROOT/$g/current")
   # without a password the key is the name of the game, as its Play online button sends
   key=$(cat "$ROOT/$g/password" 2>/dev/null || true)
+  export HOME="$ROOT/$g/home"
+  export XDG_DATA_HOME="$HOME/data"
   exec "$ROOT/engine/$(cat "$at/.engine")/bin/cubiq" serve "$at" --port "$(port_of "$g")" --key "${key:-$g}" --no-telemetry
   ;;
 *) sed -n '2,9s/^# \{0,1\}//p' "$0"; exit 1 ;;

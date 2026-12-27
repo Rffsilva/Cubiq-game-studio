@@ -128,7 +128,17 @@ function press.f_leave(p)
     game.leave(p)
 end
 
-function press.f_join(p)
+-- A click on a button reaches the game before the text that was just typed
+-- into a field (the field lets go of it a moment later): wait for it.
+local function when_typed(p, fn)
+    game.after(0.3, function()
+        if game.entity(p) then
+            fn(p)
+        end
+    end)
+end
+
+local function join_friend(p)
     local to = M.address(game.data(p, "me_join_to"))
     if not M.is_host(p) then
         return
@@ -146,7 +156,7 @@ function M.show_online(p, note)
     game.ui_set(p, "f_note", note or "")
 end
 
-function press.o_join(p)
+local function join_online(p)
     if not M.is_host(p) then
         return
     end
@@ -155,11 +165,19 @@ function press.o_join(p)
     game.join(p, ONLINE, if pw == "" then OPEN else pw)
 end
 
+function press.o_join(p)
+    when_typed(p, join_online)
+end
+
 function M.input_online(p, id, text)
     if id == "o_pw" then
         game.set_data(p, "me_online_pw", clean(text))
         M.show_online(p)
     end
+end
+
+function press.f_join(p)
+    when_typed(p, join_friend)
 end
 
 -- Something was typed or switched on the page. True when it was ours.
