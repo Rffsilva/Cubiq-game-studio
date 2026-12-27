@@ -615,6 +615,7 @@ game.on("ui_click", function(p, id, screen)
     local name, n = string.match(id, "^(.-)_?(%d*)$")
     if name and press[name] then
         click(p)
+        friends.stayed(p)
         press[name](p, t, tonumber(n) or 1)
     end
 end)
