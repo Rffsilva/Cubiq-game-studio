@@ -38,6 +38,12 @@ view (your own eyes or from behind), field of view, brightness, colour and the
 tips. From behind, everything you hit, mine, place or cast goes where the
 crosshair is, and each player's settings are their own.
 
+### Play online
+
+**Play online** on the main menu goes into one shared world on our server,
+open all the time and from anywhere (from the day the server is running).
+Type the password if it has one. The world is apart from your own worlds.
+
 ### Play with friends
 
 1. One of you opens **Play with friends** (main menu, or Esc), types a password

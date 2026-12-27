@@ -6,12 +6,13 @@
 local sound = require("sound")
 local aiming = require("aim")
 local friends = require("friends")
+local on_server = require("on_server")
 local M = {}
 local host
 
 local SCREEN = {
     main = "title", new = "title_new", worlds = "title_worlds", delete = "title_delete",
-    hero = "title_hero", settings = "title_settings", friends = "title_friends", wait = "title_wait", pause = "pause",
+    hero = "title_hero", settings = "title_settings", friends = "title_friends", online = "title_online", wait = "title_wait", pause = "pause",
 }
 local HOUR = 15.6 -- behind the menu it is always this late in the day: warm light from the west
 local MAX_WORLDS = 6
@@ -325,7 +326,9 @@ function fill.main(p)
     local w, list = last_world(p)
     game.ui_set(p, "t_go", if not w then "Play" elseif w.joined then "Join" else "Continue")
     game.ui_set(p, "t_where", if w then w.name .. ", " .. day_text(w) else "A new world, right away")
-    game.ui_set(p, "t_have", #list > 0)
+    game.ui_set(p, "t_have", #list > 0 and not on_server)
+    game.ui_set(p, "t_own", friends.is_host(p))
+    game.ui_set(p, "t_home", not friends.is_host(p))
     game.ui_set(p, "t_who", (hero_by_id(host.hero(p))).name)
 end
 
@@ -380,6 +383,10 @@ end
 
 function fill.friends(p)
     friends.show(p)
+end
+
+function fill.online(p)
+    friends.show_online(p)
 end
 
 local function of(p)
@@ -470,6 +477,10 @@ end
 
 function press.t_friends(p)
     turn(p, "friends")
+end
+
+function press.t_online(p)
+    turn(p, "online")
 end
 
 function press.t_back(p)
@@ -604,6 +615,7 @@ game.on("ui_click", function(p, id, screen)
     local name, n = string.match(id, "^(.-)_?(%d*)$")
     if name and press[name] then
         click(p)
+        friends.stayed(p)
         press[name](p, t, tonumber(n) or 1)
     end
 end)
@@ -615,6 +627,8 @@ game.on("ui_input", function(p, id, text, screen)
     end
     if t.page == "friends" and friends.input(p, id, text) then
         return
+    elseif t.page == "online" then
+        friends.input_online(p, id, text)
     elseif USUAL[id] ~= nil then
         change(p, id, text)
     elseif t.form and id == "t_name" then
