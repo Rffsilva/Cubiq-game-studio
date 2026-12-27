@@ -11,7 +11,7 @@ local nodes = require("nodes")
 local combat = require("combat")
 local town = require("town")
 local walk = require("walk")
-local moves = require("moves")
+local foes = require("foes")
 local R = {}
 
 local FAR = 120 -- a town further away than this from its player gets no raids
@@ -62,7 +62,7 @@ local function think(w, now)
         game.stop(w.id)
     end
     local t = w.t
-    if not t.builds[1] then
+    if not t.builds[1] or now < (w.stay or 0) then -- in the middle of a blow
         return
     end
     local far = e.kind == "rattler"
@@ -88,15 +88,19 @@ local function think(w, now)
             w.next = now + (if far then 2.6 else 1.3)
             walk.face(w, prey.pos)
             w.clip = nil
-            moves.foe(w.id, "attack")
             if far then
-                local from = { x = e.pos.x, y = e.pos.y + 1.3, z = e.pos.z }
-                game.shoot({ from = from, dir = { x = prey.pos.x - from.x, y = prey.pos.y + 0.9 - from.y + best * 0.03, z = prey.pos.z - from.z }, speed = 22, gravity = 4, owner = w.id, damage = 6, model = "p_arrow", sound = "" })
-                game.sound("bow_shot", e.pos, 0.2)
+                w.stay = now + foes.SHOT
+                foes.draw(w.id, prey.id, { speed = 22, gravity = 4, damage = 6, sound = "bow_shot" })
             else
-                game.damage(prey.id, 6, w.id)
-                game.sound("tool_hit", prey.pos, 0.3)
-                game.effect("hit", { x = prey.pos.x, y = prey.pos.y + 1, z = prey.pos.z })
+                w.stay = now + 0.6
+                foes.blow(w.id, "attack", 0.6, 0.35, function(at)
+                    local o = foes.still(at, prey.id, 2.1)
+                    if o then
+                        game.damage(prey.id, 6, w.id)
+                        game.sound("tool_hit", o.pos, 0.3)
+                        game.effect("hit", { x = o.pos.x, y = o.pos.y + 1, z = o.pos.z })
+                    end
+                end)
             end
         end
         return
@@ -113,8 +117,10 @@ local function think(w, now)
                 w.next = now + 1.2
                 walk.face(w, town.middle_of(b))
                 w.clip = nil
-                moves.foe(w.id, "attack")
-                town.hurt(b, 9, e.pos)
+                w.stay = now + 0.6
+                foes.blow(w.id, "attack", 0.6, 0.35, function(at)
+                    town.hurt(b, 9, at.pos)
+                end)
             end
         end
     end

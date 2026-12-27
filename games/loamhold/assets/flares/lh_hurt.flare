@@ -1,0 +1,4 @@
+flare lh_hurt "you are hit: the picture reddens for a moment"
+color main #d01818
+at 0 flash amount=0.2>0 life=0.24 color=main
+at 0 split amount=0.006>0 life=0.16

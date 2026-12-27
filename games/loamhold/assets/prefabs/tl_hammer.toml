@@ -1,0 +1,42 @@
+format = 1
+model = "02fd5e3a2a1fa4531997c7740d9206b3"
+size = [
+    5,
+    8,
+    3,
+]
+solid = 13
+description = "a builder's hammer"
+source = "written in Clay (assets/clay/tl_hammer.clay)"
+created = "2026-12-26T23:50:14Z"
+materials = [
+    [
+    2296,
+    8,
+],
+    [
+    4039,
+    2,
+],
+    [
+    2195,
+    1,
+],
+    [
+    4041,
+    1,
+],
+    [
+    4081,
+    1,
+],
+]
+
+[fine]
+model = "1216b86ba80e159534897fcba0a10141"
+size = [
+    17,
+    31,
+    9,
+]
+detail = 4

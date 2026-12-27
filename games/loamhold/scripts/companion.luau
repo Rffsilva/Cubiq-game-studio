@@ -34,7 +34,7 @@ local function think(self)
             local dx, dz = prey.pos.x - e.pos.x, prey.pos.z - e.pos.z
             game.stop(self.id)
             game.move(self.id, e.pos, math.deg(math.atan2(dz, dx)))
-            moves.foe(self.id, "attack")
+            moves.foe(self.id, if self.shot and e.rig == "skeleton" then "shoot" else "attack")
             if self.shot then
                 local from = { x = e.pos.x, y = e.pos.y + 0.9, z = e.pos.z }
                 game.shoot({ from = from, dir = { x = dx, y = prey.pos.y + 0.8 - from.y, z = dz }, speed = 22, owner = self.id, damage = 0, radius = 0.35, model = self.shot, effect = self.fx, sound = "" })
@@ -42,7 +42,12 @@ local function think(self)
             if game.random() < 0.3 then
                 game.sound(if self.shot then "impish" elseif e.rig == "skeleton" then "rattler_voice" else "wolf_growl", e.pos, 0.2)
             end
-            game.damage(prey.id, self.damage, owner)
+            local id, harm = prey.id, self.damage
+            game.after(0.25, function() -- when the bite or the bolt gets there
+                if game.entity(id) then
+                    game.damage(id, harm, owner)
+                end
+            end)
         else
             pcall(game.follow, self.id, prey.id, 1, { run = true })
         end

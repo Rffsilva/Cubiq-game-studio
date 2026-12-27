@@ -12,6 +12,7 @@ local land = require("land")
 local bag = require("bag")
 local nodes = require("nodes")
 local combat = require("combat")
+local foes_of = require("foes")
 local walk = require("walk")
 local T = {}
 
@@ -908,6 +909,9 @@ local function add_unit(t, kind, pos, hp)
     local u = { id = id, n = t.count, kind = kind, def = def, t = t, job = { type = "idle" }, carry = nil, wait = 0, next_hit = 0, lost = 0 }
     table.insert(t.units, u)
     t.by_id[id] = u
+    if def.soldier then
+        foes_of.arm(id, if kind == "archer" then "bow" else "sword")
+    end
     return u
 end
 
@@ -928,9 +932,53 @@ function T.order(t, u, job)
     t.dirty = true
 end
 
--- The "work" clip of assets/rigs/town_villager.toml: how long one swing lasts,
--- and when the tool lands in it. Change these when the clip changes.
-local SWING, BLOW = 1.3, 1.1
+-- Each kind of work has its own clip in assets/rigs/town_villager.toml (from
+-- assets/motions/town_villager/*.kata) and its own tool: how long one swing
+-- lasts, when it lands, and how the tool sits in the hand. Change these when
+-- a clip changes.
+local TURN = { 180, -75, -180 }
+local WORK = {
+    chop = { swing = 1.2, blow = 0.66, tool = "tl_axe", offset = { x = 0.079, y = -0.038, z = -0.004 } },
+    mine = { swing = 1.3, blow = 0.7, tool = "tl_pick", offset = { x = 0.069, y = -0.036, z = -0.004 } },
+    hoe = { swing = 1.6, blow = 0.7, tool = "tl_hoe", offset = { x = 0.084, y = -0.039, z = -0.004 } },
+    hammer = { swing = 0.8, blow = 0.42, tool = "tl_hammer", offset = { x = 0.089, y = -0.041, z = -0.004 } },
+    gather = { swing = 1.5, blow = 0.55, tool = "tl_basket", part = "hand_l" },
+}
+local DUST = { chop = "bark", mine = "stone", hoe = "dirt", hammer = "planks" }
+local DOES = { wood = "chop", stone = "mine", gold = "mine", food = "gather" }
+
+-- The clip for what a villager is set to do.
+local function doing(u)
+    local job = u.job
+    return if job.type == "gather" then DOES[job.res] elseif job.type == "farm" then "hoe" elseif job.type == "build" then "hammer" else nil
+end
+
+-- The tool in the hand and the load on the back: put on only when they change.
+local function carry_gear(u)
+    if u.def.soldier or not game.entity(u.id) then
+        return
+    end
+    local w = WORK[doing(u) or ""]
+    local tool = w and w.tool
+    if u.tool ~= tool then
+        if u.tool then
+            game.detach(u.id, u.tool_part)
+        end
+        u.tool, u.tool_part = tool, w and (w.part or "hand_r")
+        if tool then
+            game.attach(u.id, u.tool_part, tool, { offset = w.offset, turn = if w.offset then TURN else nil })
+        end
+    end
+    local load = u.carry and u.carry.n >= 3 and u.carry.res or nil
+    if u.load ~= load then
+        u.load = load
+        if load then
+            game.attach(u.id, "chest", "ld_" .. load, { offset = { x = -0.27, y = 0.14, z = 0 } })
+        else
+            game.detach(u.id, "chest")
+        end
+    end
+end
 -- Players see others move this much late (the engine smooths them), but hear a
 -- sound at once: the sound of a blow waits as long.
 local SEEN_LATE = 0.1
@@ -938,7 +986,7 @@ local SEEN_LATE = 0.1
 local function clip(u, name)
     if u.clip ~= name then
         u.clip = name
-        u.beat = if name == "work" then game.time() + BLOW else nil
+        u.beat = if WORK[name] then game.time() + WORK[name].blow else nil
         pcall(game.play, u.id, name)
     end
 end
@@ -1162,9 +1210,9 @@ function work.gather(t, u, e, now)
     end
     job.at = { x = node.x, y = node.y, z = node.z }
     if go(u, e, beside(u, node), 1) then
-        if u.clip ~= "work" then
+        if u.clip ~= doing(u) then
             face(u, e, node)
-            clip(u, "work")
+            clip(u, doing(u))
             u.wait = now + BETWEEN[job.res]
         elseif now >= u.wait then
             u.wait = now + BETWEEN[job.res]
@@ -1197,9 +1245,9 @@ function work.farm(t, u, e, now)
     local k = u.n % 4
     local at = { x = b.x + (if k % 2 == 0 then 2.5 else 4.5), y = b.y, z = b.z + (if k < 2 then 2 else 5) }
     if go(u, e, at, 0.9) then
-        if u.clip ~= "work" then
+        if u.clip ~= doing(u) then
             face(u, e, middle_of(b))
-            clip(u, "work")
+            clip(u, doing(u))
             u.wait = now + 1
         elseif now >= u.wait then
             u.wait = now + 1
@@ -1244,9 +1292,9 @@ function work.build(t, u, e, now)
         u.job.at, u.job.of = edge_of(b, e.pos, u.n), b
     end
     if go(u, e, u.job.at, 1.6) then
-        if u.clip ~= "work" then
+        if u.clip ~= doing(u) then
             face(u, e, middle_of(b))
-            clip(u, "work")
+            clip(u, doing(u))
             u.wait = now
         end
         local dt = math.min(0.5, now - (u.worked or now))
@@ -1333,7 +1381,7 @@ local function fight(t, u, e, now)
             u.next_hit = now + def.every
             face(u, e, target.pos)
             u.clip = "fight"
-            pcall(game.play, u.id, if def.range > 4 then "shoot" else "attack")
+            pcall(game.play, u.id, if def.range > 4 then "shoot" else "attack", { once = true, fade = 0.08 })
             if def.range > 4 then
                 local from = { x = e.pos.x, y = e.pos.y + 1.4, z = e.pos.z }
                 game.shoot({ from = from, dir = { x = target.pos.x - from.x, y = target.pos.y + 0.8 - from.y + d * 0.04, z = target.pos.z - from.z }, speed = 28, gravity = 5, owner = u.id, damage = 0, model = "p_arrow", sound = "" })
@@ -1345,9 +1393,15 @@ local function fight(t, u, e, now)
                     end
                 end)
             else
-                game.effect("hit", { x = target.pos.x, y = target.pos.y + 0.9, z = target.pos.z })
-                game.sound("sword_hit", e.pos, 0.16)
-                game.damage(target.id, def.damage, u.id)
+                local id = target.id
+                game.after(0.2, function() -- when the blade gets there
+                    local o = game.entity(id)
+                    if o and game.entity(u.id) then
+                        game.effect("hit", { x = o.pos.x, y = o.pos.y + 0.9, z = o.pos.z })
+                        game.sound("sword_hit", o.pos, 0.16)
+                        game.damage(id, def.damage, u.id)
+                    end
+                end)
             end
         end
     else
@@ -1400,6 +1454,7 @@ local function think(t, u, now)
         clip(u, nil)
     end
     work[u.job.type](t, u, e, now)
+    carry_gear(u)
 end
 
 -- Can the player hear this (a town works on when they are far off)?
@@ -1411,11 +1466,18 @@ end
 -- The tool of `u` lands: its sound. With many at work each is heard only every
 -- few swings, and never two at the same moment: a murmur, not a machine.
 local function strike(t, u, now)
-    if u.clip ~= "work" then
+    local w = WORK[u.clip]
+    if not w then
         u.beat = nil
         return
     end
-    u.beat += SWING
+    u.beat += w.swing
+    if u.clip ~= "gather" and game.entity(u.id) and T.heard(t, game.entity(u.id).pos) then
+        -- chips fly where the tool lands
+        local at, way = game.entity(u.id).pos, math.rad(game.entity(u.id).yaw)
+        local low = u.clip == "hoe"
+        game.effect("dust", { x = at.x + math.cos(way) * 0.95, y = at.y + (if low then 0.1 else 0.9), z = at.z + math.sin(way) * 0.95 }, { x = -math.cos(way), y = 0.6, z = -math.sin(way) }, DUST[u.clip])
+    end
     u.swings = (u.swings or u.n) + 1
     local s = SOUND[if u.job.type == "gather" then u.job.res else u.job.type]
     if not s or u.swings % math.ceil((t.busy or 1) / 4) ~= 0 then

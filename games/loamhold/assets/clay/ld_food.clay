@@ -1,0 +1,9 @@
+model ld_food "a back basket of wheat and berries"
+style painted round=0
+color willow #b98648 to=#96652f along=up
+color wheat #f0c84a
+color berry #7c3fc0
+cyl -0.01,-0.2,0 -0.01,0.12,0 r=0.12,0.17 color=willow
+cyl -0.01,0.11,0 -0.01,0.15,0 r=0.18 color=willow
+ball at=0,0.16,0.06 size=0.18,0.12,0.16 color=berry
+hull -0.06,0.12,-0.02 0.02,0.12,-0.02 -0.02,0.12,-0.1 -0.1,0.42,-0.02 0.06,0.42,-0.02 -0.02,0.42,-0.13 color=wheat

@@ -36,6 +36,25 @@ everyone is in the same world.
 Settings has the view (your own eyes or from behind), field of view,
 brightness, colour, the sounds of nature and the tips.
 
+## What to do first
+
+Three quests are open from the start: **The journey** (tools, from a first log
+to the Warden), **Your own town** and **The oath** (class weapons, the trial,
+bosses, dead cities). The line at the top left follows you: with a class
+weapon, a sword or a bow in the hand it is about fighting, near your town or
+with the Town center in the hand it is about the town, else about the journey.
+
+## Reading a fight
+
+Every blow is seen coming. Rattlers draw their bow, and its point lights up
+before they let go; gloomlings crouch before they jump; the Warden heaves his
+hammer over his head. Step away and it misses. When you are hit the edge of
+the screen on that side turns red. Your own hits show their number, knock
+small creatures back a step and show their health at the top.
+
+What lies on the ground has a thin light over it, says its name when you are
+near, and comes to you when you are close, unless your bag is full.
+
 ## Developer menu
 
 F3, or the button in the pause menu. It is for trying things quickly: switch
@@ -75,7 +94,8 @@ it may stand, red where it may not (the panel says why). Shift puts down more
 than one. Pull a wall from where it starts to where it ends. A ring round
 someone chosen is green, yellow or red by their health.
 
-Villagers carry 10 at a time to the town center or the nearest storehouse.
+Villagers have a tool for each kind of work and carry their load on their
+back. They carry 10 at a time to the town center or the nearest storehouse.
 Food, wood, stone and gold pay for people and buildings. Build: house (room
 for 5 people), farm (food that never runs out, 2 farmers), storehouse,
 barracks (war villagers), archery range (archer villagers), stone walls, gates

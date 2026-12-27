@@ -108,3 +108,11 @@ and runs `../../tools/cubiq play .`.
   `scripts/dev.luau`: the developer menu (F3).
 - A play test starts on the main menu: wait 30 ticks, each bot clicks `t_play`,
   wait 56 ticks.
+- `scripts/foes.luau`: how foes strike. A blow is wound up (`foes.blow`, `foes.draw`) and
+  only hurts when it lands. The kit's own touch damage is off (`reach = 0`, `attack = "none"`),
+  except for the puffcap.
+- `scripts/feel.luau`: all feedback to one player: being hit, hitting, digging, drops.
+  `scripts/guide.luau`: the three quests and the line at the top left (screen value `goal`).
+  Town and oath steps are kept in one saved value (`saves.add_step`).
+- Villagers' work: table `WORK` in `scripts/town.luau` (clip, tool `tl_*`, when it lands).
+  Clips from `assets/motions/<rig>/*.kata`; loads on the back are `ld_*`.

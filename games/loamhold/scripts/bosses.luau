@@ -265,7 +265,7 @@ function MOVES.scarecrows(f)
         local at = spot_in(f, 9)
         game.effect("poof", at)
         game.sound("whoosh", at, 0.3)
-        enemy(f, "scarecrow", at, "boss_harrow", nil, 10, 300, { run = true, reach = 1.8 })
+        enemy(f, "scarecrow", at, "boss_harrow", nil, 10, 300, { run = true, reach = 0 }) -- (foes.luau strikes)
     end
     return 1
 end
@@ -300,7 +300,7 @@ function MOVES.saplings(f)
                 f.adds[id] = nil
                 flair.effect("nature_burst", at)
                 game.sound("sk_druid_2", at, 0.3)
-                local t = enemy(f, "treant", at, "treant", nil, 14, 500, { run = false, reach = 2.2 })
+                local t = enemy(f, "treant", at, "treant", nil, 14, 500, { run = false, reach = 0 })
                 if t then
                     game.set_movement({ height = 1.8 * 1.35, width = 0.6 * 1.35, eye_height = 1.6 * 1.35, jump = 1.5 }, t)
                 end
@@ -651,6 +651,7 @@ local function finish(f, won)
         if game.entity(p) then
             local first = not saves.data(p, "won_" .. f.id)
             saves.set_data(p, "won_" .. f.id, true)
+            host.beaten(p)
             if first then
                 host.give(p, f.def.trophy, 1)
             end

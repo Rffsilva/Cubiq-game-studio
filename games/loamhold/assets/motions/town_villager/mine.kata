@@ -1,0 +1,14 @@
+body human height=1.75
+meant strike
+hold tl_pick hand_r length=0.48 butt=0.32
+grip hand_l tl_pick at=-0.24
+lag 0.02
+in_place
+at 0 : spine bend=16; chest bend=6; neck bend=-12; hand_r at=0.44,0.95,0.06; tl_pick to=1,0.4,0 edge=down; hips bend=8 up=-0.05; foot_r at=0.22,0,0.16; foot_l at=-0.2,0,-0.16
+at 0.42 same : spine bend=-8; chest bend=-8; neck bend=10; hand_r at=0.1,1.8,0.08; tl_pick to=-0.7,0.9,0 edge=back; hips bend=0 up=0; foot_r at=0.22,0,0.16; foot_l at=-0.2,0,-0.16
+at 0.52 same
+at 0.7 same linear: spine bend=26; chest bend=12; neck bend=-16; hand_r at=0.56,0.82,0.04; tl_pick to=1,-0.3,0 edge=down; hips bend=16 up=-0.1 fwd=0.05; foot_r at=0.22,0,0.16; foot_l at=-0.2,0,-0.16
+at 0.86 same : spine bend=25
+loop
+length 1.3
+event 0.7 hit

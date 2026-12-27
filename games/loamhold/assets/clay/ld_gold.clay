@@ -1,0 +1,8 @@
+model ld_gold "an open pack of gold ore"
+style painted round=0
+color pack #7a5a3a
+color gold #ffcf3a glow=0.25
+color gold2 #e8a020
+box at=0,0,0 size=0.24,0.3,0.4 round=0.03 color=pack
+ball at=0,0.18,0.08 size=0.22,0.18,0.22 color=gold
+ball at=0.01,0.17,-0.1 size=0.2,0.18,0.2 color=gold2

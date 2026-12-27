@@ -1,0 +1,12 @@
+model tl_basket "a gathering basket of woven willow with berries"
+style painted round=0
+color willow #b98648 to=#96652f along=up
+color rim #7a4d24
+color berry #7c3fc0
+color berry2 #c0386a
+cyl 0,-0.3,0 0,-0.12,0 r=0.13,0.17 color=willow
+cyl 0,-0.13,0 0,-0.1,0 r=0.185 color=rim
+ball at=0.05,-0.09,0.04 size=0.13,0.09,0.13 color=berry
+ball at=-0.05,-0.09,-0.05 size=0.13,0.09,0.13 color=berry2
+ball at=0.05,-0.09,-0.07 size=0.1,0.08,0.1 color=berry
+tube 0,-0.11,0.17 0,0.0,0.1 0,0.02,0 0,0.0,-0.1 0,-0.11,-0.17 r=0.018 color=rim

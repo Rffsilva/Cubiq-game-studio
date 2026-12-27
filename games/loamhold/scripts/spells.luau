@@ -59,6 +59,9 @@ local function pet(c, props, rig, name, seconds)
     props.damage *= C.power(c.p)
     game.effect("poof", spot)
     m.pet = game.spawn({ kind = "companion", name = name, pos = spot, rig = rig, script = "companion", props = props })
+    if rig == "skeleton" then
+        require("foes").arm(m.pet, "sword")
+    end
 end
 
 ---------------------------------------------------------------- warrior

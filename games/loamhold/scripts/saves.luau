@@ -11,7 +11,7 @@ local uid = nil -- the number of the world being played, nil: none
 -- are written there too, and put in place when a world is opened.
 local QUEST = {
     "got_log", "made_planks", "placed_workbench", "made_pick", "got_stone", "placed_kiln", "placed_lantern", "slept", "harvested", "smelted",
-    "iron_pick", "looted", "got_starstone", "champion",
+    "iron_pick", "looted", "got_starstone", "champion", "founded", "ran_town", "oath", "trial_won",
 }
 local MIRROR = {}
 for _, k in QUEST do
@@ -20,6 +20,30 @@ end
 local LOG = { "quest_journey", "quest_journey_done", "quest_journey_step", "quest_journey_count" }
 for _, id in { "logs", "planks", "bench", "pick", "stone", "kiln", "light", "bed", "crop", "smelt", "ironpick", "ruin", "star", "warden" } do
     table.insert(LOG, "quest_journey_" .. id)
+end
+
+-- What the town and the oath quest wait for: kept together in one value for
+-- each world ("steps"), since a player can only have so many.
+local STEPS = {
+    "town_wood", "town_house", "town_people", "town_farm", "town_guard", "town_soldiers", "oath_skills", "oath_foes", "oath_boss", "oath_city",
+}
+local NEW_LOG = {
+    town = { "found", "table", "wood", "house", "people", "farm", "guard", "soldiers" },
+    oath = { "take", "skills", "foes", "trial", "boss", "city" },
+}
+
+function M.has_step(p, key)
+    return uid ~= nil and string.find("," .. (game.data(p, uid .. "/steps") or "") .. ",", "," .. key .. ",", 1, true) ~= nil
+end
+
+function M.add_step(p, key)
+    if not uid or M.has_step(p, key) then
+        return false
+    end
+    local before = game.data(p, uid .. "/steps")
+    game.set_data(p, uid .. "/steps", if before then before .. "," .. key else key)
+    game.set_data(p, key, true)
+    return true
 end
 
 function M.data(p, key)
@@ -66,6 +90,18 @@ function M.show_log(p)
                 game.set_data(p, k, v)
             end
         end
+    end
+    -- The town and the oath start over in the log and pass what is done already.
+    for name, ids in NEW_LOG do
+        for _, k in { "", "_done", "_step", "_count" } do
+            game.set_data(p, "quest_" .. name .. k, nil)
+        end
+        for _, id in ids do
+            game.set_data(p, "quest_" .. name .. "_" .. id, nil)
+        end
+    end
+    for _, k in STEPS do
+        game.set_data(p, k, if M.has_step(p, k) then true else nil)
     end
 end
 

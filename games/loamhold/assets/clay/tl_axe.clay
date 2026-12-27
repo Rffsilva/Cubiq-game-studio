@@ -1,0 +1,10 @@
+model tl_axe "a wood axe on a long shaft"
+style painted round=0
+color shaft #8a5a30 to=#a9753f along=up
+color steel #8f98a3 rough=0.5 metal=0.4
+color edge #e6edf4 rough=0.3
+cyl 0,-0.3,0 0,0.42,0 r=0.026,0.024 color=shaft
+ball at=0,-0.31,0 size=0.07,0.06,0.07 color=shaft
+box at=0.01,0.36,0 size=0.12,0.13,0.075 round=0.01 color=steel
+hull 0.05,0.31,0.03 0.05,0.31,-0.03 0.05,0.41,0.03 0.05,0.41,-0.03 0.2,0.24,0.008 0.2,0.24,-0.008 0.2,0.48,0.008 0.2,0.48,-0.008 color=steel
+hull 0.19,0.24,0.008 0.19,0.24,-0.008 0.19,0.48,0.008 0.19,0.48,-0.008 0.245,0.25,0 0.245,0.47,0 color=edge

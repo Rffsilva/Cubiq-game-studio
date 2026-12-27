@@ -484,11 +484,11 @@ kind = "text"
 anchor = "top_left"
 offset = [24.0, 18.0]
 size = [900.0, 34.0]
-text = "{quest}"
+text = "{goal}"
 font = 24.0
 color = "#FFE9A8"
 max = "100"
-show_if = "quest"
+show_if = "goal"
 
 [[elements]]
 id = "sub"
@@ -586,6 +586,106 @@ font = 40.0
 color = "#FFFFFF"
 max = "100"
 show_if = "message"
+
+[[elements]]
+id = "got1"
+kind = "text"
+anchor = "right"
+offset = [-28.0, 150.0]
+size = [300.0, 32.0]
+text = "{got_1}"
+background = "#14141A90"
+font = 26.0
+color = "#FFFFFF"
+max = "100"
+show_if = "got_1"
+
+[[elements]]
+id = "got2"
+kind = "text"
+anchor = "right"
+offset = [-28.0, 116.0]
+size = [300.0, 32.0]
+text = "{got_2}"
+background = "#14141A90"
+font = 23.0
+color = "#FFFFFFB0"
+max = "100"
+show_if = "got_2"
+
+[[elements]]
+id = "got3"
+kind = "text"
+anchor = "right"
+offset = [-28.0, 82.0]
+size = [300.0, 32.0]
+text = "{got_3}"
+background = "#14141A90"
+font = 23.0
+color = "#FFFFFFB0"
+max = "100"
+show_if = "got_3"
+
+[[elements]]
+id = "got4"
+kind = "text"
+anchor = "right"
+offset = [-28.0, 48.0]
+size = [300.0, 32.0]
+text = "{got_4}"
+background = "#14141A90"
+font = 23.0
+color = "#FFFFFFB0"
+max = "100"
+show_if = "got_4"
+
+[[elements]]
+id = "hurtt"
+kind = "panel"
+anchor = "top"
+offset = [0.0, 0.0]
+size = [1920.0, 26.0]
+font = 32.0
+color = "#FFFFFF"
+background = "#E02020C0"
+max = "100"
+show_if = "hurt_t"
+
+[[elements]]
+id = "hurtb"
+kind = "panel"
+anchor = "bottom"
+offset = [0.0, 0.0]
+size = [1920.0, 26.0]
+font = 32.0
+color = "#FFFFFF"
+background = "#E02020C0"
+max = "100"
+show_if = "hurt_b"
+
+[[elements]]
+id = "hurtl"
+kind = "panel"
+anchor = "left"
+offset = [0.0, 0.0]
+size = [26.0, 1080.0]
+font = 32.0
+color = "#FFFFFF"
+background = "#E02020C0"
+max = "100"
+show_if = "hurt_l"
+
+[[elements]]
+id = "hurtr"
+kind = "panel"
+anchor = "right"
+offset = [0.0, 0.0]
+size = [26.0, 1080.0]
+font = 32.0
+color = "#FFFFFF"
+background = "#E02020C0"
+max = "100"
+show_if = "hurt_r"
 
 [preview]
 air = 70

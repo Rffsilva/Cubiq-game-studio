@@ -9,7 +9,7 @@ local M = {}
 -- Seconds each clip lasts.
 local LENGTH = {
     slash = 0.55, slash_back = 0.55, thrust = 0.5, twin = 0.55, smash = 0.75, staff = 0.5, spin = 1, cast = 0.6, call = 0.95,
-    slam = 0.85, shoot = 0.6, palms = 0.8, use = 0.4, eat = 0.3, attack = 0.6,
+    slam = 0.85, shoot = 0.6, palms = 0.8, use = 0.4, eat = 0.3, attack = 0.6, dig = 0.42,
 }
 local BOSS = { attack = 0.95, slam = 0.95, doom = 3, throw = 1, roar = 1.7 }
 local STILL = { slam = true, spin = true } -- no version on running legs
@@ -91,16 +91,53 @@ function M.swing(p, name)
 end
 
 -- Anyone else: a foe, a friend, a boss.
-function M.foe(id, name)
+function M.foe(id, name, seconds)
     local e = game.entity(id)
     if e then
         local boss = e.kind == "boss" or e.rig == "treant"
-        once(id, name, (if boss then BOSS else LENGTH)[name] or 0.6)
+        once(id, name, seconds or (if boss then BOSS else LENGTH)[name] or 0.6)
     end
 end
 
+-- One stroke of a tool, in time with the arm the player sees (0.28 s); the
+-- legs go on walking.
+function M.dig(p)
+    local e = game.entity(p)
+    if not e or turn[p] then
+        return
+    elseif heroes.is_person(e.rig or "player") then
+        pcall(game.play, p, "dig", { over = "torso", once = true, speed = 1.5, fade = 0.05 })
+    elseif game.time() >= (M.next_use or 0) then
+        M.next_use = game.time() + 0.45
+        M.act(p, "use")
+    end
+end
+
+-- Struck: the upper body jerks back, unless it is in the middle of a move.
+local flinched, clips = {}, {}
+function M.flinch(id)
+    local e = game.entity(id)
+    if not e or not e.rig or turn[id] or game.time() < (flinched[id] or 0) then
+        return
+    end
+    if clips[e.rig] == nil then
+        clips[e.rig] = game.clips(e.rig).hurt ~= nil
+    end
+    if clips[e.rig] then
+        flinched[id] = game.time() + 0.5
+        pcall(game.play, id, "hurt", { over = if e.rig == "gloomling" then true else "torso", once = true, fade = 0.05 })
+    end
+end
+game.every(30, function()
+    for id in flinched do
+        if not game.entity(id) then
+            flinched[id] = nil
+        end
+    end
+end)
+
 function M.forget(p)
-    turn[p], last[p] = nil, nil
+    turn[p], last[p], flinched[p] = nil, nil, nil
 end
 
 return M
