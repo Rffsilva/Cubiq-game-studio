@@ -1,0 +1,6 @@
+body dog height=1.0
+once
+at 0 stand: hips up=-0.04
+at 0.1 stand: hips up=-0.05 bend=-6 lean=-4; arm_r swing=60 spread=20; elbow_r bend=80; neck bend=4; tail bend=16
+at 0.2 stand snap: hips up=-0.05 bend=-4 lean=3; arm_r swing=84 spread=-14; elbow_r bend=4; hand_r swing=-30; neck bend=16; head bend=-8; tail bend=20
+at 0.42 stand: hips up=-0.03

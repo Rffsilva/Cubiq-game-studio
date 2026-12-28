@@ -1,0 +1,17 @@
+description = "four claws through the air"
+smooth = "clay/slash"
+
+[[parts]]
+name = "arc"
+model = "slash--arc"
+pivot = [0.0, 1.4296875, 0.0]
+offset = [0.03125, -0.02734375, 0.078125]
+
+[[parts]]
+name = "tip"
+model = "slash--tip"
+parent = "arc"
+pivot = [0.0, 0.30000001192092896, 0.0]
+offset = [0.546875, -0.003125011920928955, 0.1015625]
+
+[clips]

@@ -1,0 +1,11 @@
+model set_20 "a piece of the house"
+output smooth size=512 faces=4000
+style anime outline=1
+color walnut_dark #8a6044 rough=1
+color lamp_shade #eedebc rough=1
+part main at=0,0,0
+  cyl 0.000,-0.045,0.000 0.000,0.195,0.000 r=0.665,0.665 round=0.050 color=walnut_dark
+  cyl 0.000,-0.045,0.000 0.000,6.045,0.000 r=0.135,0.135 round=0.050 color=walnut_dark
+  cyl 0.000,5.955,0.000 0.000,7.545,0.000 r=1.045,0.745 round=0.050 color=lamp_shade
+part bit on main at=0,0.1,0
+  ball at=0,0,0 size=0.02 color=walnut_dark

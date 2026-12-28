@@ -1,0 +1,96 @@
+model cat "an orange tabby house cat, white chest and socks"
+style toon outline=2 shade=0.6
+let h = 1
+color fur #ef8424 rough=1
+color stripe #7a2f14 rough=1
+color white #fff3dc rough=1
+color pink #d9736a rough=1
+color inner #c9564a rough=1
+color eye #a9c23f rough=0.12
+color pupil #0c0d0b rough=0.1
+color eyew #ffffff rough=1 glow=0.2
+color iris #ffd23a rough=1
+color glint #ffffff glow=0.5
+color line #200f0c rough=1
+color whisker #fff8ea rough=1
+color collar #c22b2f rough=1
+color tag #f0c24a rough=0.3 metal=0.6
+meant head=1 leg=2 arm=2 ear=2 tail=1
+
+part hips at=-0.5,0.92,0
+  ball at=-0.02,0.0,0 size=0.62,0.56,0.46 color=fur
+  ball at=0.2,-0.01,0 size=0.6,0.5,0.42 blend=0.1 color=fur
+  ball at=0.0,-0.1,0.12 size=0.48,0.52,0.24 pair blend=0.08 color=fur
+  paint ball at=0.2,-0.24,0 size=0.6,0.2,0.26 blend=0.05 color=white
+  paint tube -0.27,0.24,0 0.4,0.3,0 r=0.045 color=stripe
+  paint tube -0.12+0.15*i,0.32,0 -0.17+0.15*i,0.14,0.22 -0.14+0.15*i,-0.08,0.27 r=0.034,0.03,0.008 copies=3 pair color=stripe
+part spine on hips at=0.34,0.02,0 melt=0.1
+  ball at=0.16,-0.02,0 size=0.66,0.5,0.43 color=fur
+  paint ball at=0.16,-0.25,0 size=0.8,0.2,0.26 blend=0.05 color=white
+  paint tube -0.12,0.25,0 0.4,0.27,0 r=0.045 color=stripe
+  paint tube 0.02+0.15*i,0.32,0 -0.02+0.15*i,0.12,0.22 0.0+0.15*i,-0.1,0.26 r=0.034,0.03,0.008 copies=3 pair color=stripe
+part chest on spine at=0.34,0.0,0 melt=0.1
+  ball at=0.1,-0.01,0 size=0.56,0.56,0.46 color=fur
+  ball at=0.2,0.06,0 size=0.4,0.46,0.38 blend=0.1 color=fur
+  ball at=0.1,-0.02,0.12 size=0.36,0.44,0.24 pair blend=0.08 color=fur
+  paint ball at=0.34,-0.1,0 size=0.36,0.62,0.27 blend=0.04 color=white
+  paint tube -0.14,0.25,0 0.24,0.3,0 r=0.045 color=stripe
+  paint tube 0.1+0.15*i,0.32,0 0.06+0.15*i,0.14,0.22 0.08+0.15*i,-0.04,0.27 r=0.034,0.03,0.008 copies=2 pair color=stripe
+part neck on chest at=0.28,0.12,0 melt=0.08
+  tube -0.06,-0.04,0 0.08,0.1,0 0.17,0.22,0 r=0.22,0.185,0.17 color=fur
+  paint ball at=0.2,-0.06,0 size=0.26,0.5,0.24 blend=0.04 color=white
+part collar on neck at=0.095,0.115,0
+  ring r=0.185 thick=0.035,0.05 at=0,0,0 aim=0.62,0.78,0 color=collar
+  ball at=0.17,-0.17,0 size=0.075 color=tag
+part head on neck at=0.15,0.17,0 melt=0.05 scale=1.1
+  ball at=0.08,0.2,0 size=0.6,0.53,0.66 color=fur
+  ball at=0.12,0.1,0.13 size=0.42,0.3,0.36 pair blend=0.08 color=fur
+  ball at=0.33,0.095,0.035 size=0.16,0.13,0.14 pair blend=0.04 color=white
+  paint ball at=0.34,0.06,0 size=0.26,0.2,0.36 blend=0.01 color=white
+  hull 0.418,0.142,0.026 0.418,0.142,-0.026 0.418,0.118,0 0.38,0.14,0.02 0.38,0.14,-0.02 round=0.006 color=pink
+  paint tube 0.42,0.115,0 0.42,0.085,0 r=0.006 color=line
+  paint tube 0.42,0.085,0 0.4,0.062,0.035 0.37,0.072,0.075 r=0.006 pair color=line
+  paint tube 0.33,0.4,0 0.16,0.49,0 r=0.024,0.03 color=stripe
+  paint tube 0.31,0.39,0.075 0.14,0.48,0.1 r=0.022,0.028 pair color=stripe
+  paint tube 0.2,0.16,0.3 0.02,0.12,0.36 r=0.022,0.012 pair color=stripe
+part eyeball on head at=0.335,0.235,0.155 pair turn=0,-24,0
+  hull 0.0,0.07,0.1 0.0,0.05,0.0 0.0,-0.01,-0.09 0.0,-0.075,-0.03 0.0,-0.075,0.045 0.0,0.0,0.105 -0.04,0,0 round=0.022 color=line
+  hull 0.014,0.045,0.085 0.014,0.025,0.0 0.014,-0.015,-0.072 0.014,-0.062,-0.025 0.014,-0.06,0.04 0.014,0.0,0.088 -0.03,0,0 round=0.012 color=iris
+  paint ball at=0.04,-0.01,0.0 size=0.08,0.12,0.036 color=pupil
+part ear on head at=0.05,0.4,0.2 turn=-10,14,8 pair melt=0.05
+  hull 0.03,-0.1,-0.12 0.03,-0.13,0.1 -0.055,-0.1,-0.1 -0.055,-0.13,0.085 0.03,0.0,-0.12 0.03,-0.02,0.105 -0.03,0.0,-0.1 -0.03,-0.02,0.09 -0.01,0.27,0.03 0.005,0.265,0.042 round=0.014 color=fur
+  cut hull 0.09,0.0,-0.075 0.09,-0.02,0.07 0.022,0.0,-0.065 0.022,-0.02,0.062 0.022,0.19,0.03 round=0.008 color=inner
+part whiskers on head at=0.34,0.09,0.09 pair
+  tube 0,0.03*i-0.03,0 0.0,0.045*i-0.05,0.17 -0.04,0.06*i-0.09,0.31 r=0.007,0.006,0.003 copies=2 color=whisker
+
+part arm on chest at=0.14,-0.14,0.13 pair melt=0.07
+  tube 0,0.06,0 -0.02,-0.12,0.01 -0.05,-0.3,0 r=0.14,0.115,0.085 color=fur
+  paint tube -0.02,-0.1-0.1*i,-0.12 0.1,-0.1-0.1*i,0.02 -0.02,-0.12-0.1*i,0.13 r=0.017 copies=2 color=stripe
+part elbow on arm at=-0.05,-0.31,0 melt=0.04
+  tube 0,0.03,0 0.02,-0.16,0 0.03,-0.35,0 r=0.085,0.066,0.06 color=fur
+  paint tube -0.09,-0.09-0.09*i,0 0.02,-0.09-0.09*i,0.09 0.1,-0.09-0.09*i,0 r=0.014 pair copies=2 color=stripe
+  paint ball at=0.03,-0.34,0 size=0.24,0.22,0.24 color=white
+part hand on elbow at=0.03,-0.36,0 melt=0.03
+  tube 0,0.04,0 0.02,-0.04,0 r=0.062,0.07 color=white
+  ball at=0.055,-0.06,0 size=0.2,0.1,0.155 blend=0.03 color=white
+  ball at=0.12,-0.066,0.048*(i-1) size=0.075,0.075,0.052 copies=3 blend=0.012 color=white
+part leg on hips at=-0.04,-0.1,0.13 pair melt=0.07
+  tube -0.02,0.08,0 0.04,-0.1,0.02 0.09,-0.27,0 r=0.2,0.175,0.1 color=fur
+  paint tube -0.18,0.0-0.13*i,0.1 0.0,0.03-0.13*i,0.2 0.2,-0.02-0.13*i,0.1 r=0.022 copies=2 color=stripe
+part knee on leg at=0.09,-0.29,0 melt=0.04
+  tube 0.01,0.03,0 -0.07,-0.13,0 -0.17,-0.26,0 r=0.1,0.072,0.052 color=fur
+  paint tube -0.16,-0.1,0 -0.05,-0.12,0.09 0.05,-0.14,0 r=0.016 pair color=stripe
+part foot on knee at=-0.17,-0.27,0 melt=0.03
+  tube -0.01,0.03,0 0.03,-0.1,0 0.06,-0.2,0 r=0.054,0.05,0.056 color=fur
+  paint ball at=0.06,-0.2,0 size=0.3,0.24,0.24 color=white
+  ball at=0.1,-0.21,0 size=0.22,0.095,0.15 blend=0.03 color=white
+  ball at=0.175,-0.216,0.046*(i-1) size=0.075,0.075,0.05 copies=3 blend=0.012 color=white
+part tail on hips at=-0.28,0.14,0 melt=0.05
+  tube 0.05,-0.02,0 -0.1,0.05,0 -0.26,0.1,0 r=0.085,0.07,0.064 color=fur
+  paint cyl r=0.11 height=0.05 at=-0.12,0.055,0 aim=-0.9,0.35,0 color=stripe
+part tail2 on tail at=-0.26,0.1,0 melt=0.04
+  tube 0.02,0,0 -0.14,0.06,0 -0.3,0.14,0 r=0.064,0.061,0.058 color=fur
+  paint cyl r=0.1 height=0.05 at=-0.06-0.15*i,0.02+0.07*i,0 aim=-0.9,0.4,0 copies=2 color=stripe
+part tail3 on tail2 at=-0.3,0.14,0 melt=0.04
+  tube 0.02,-0.01,0 -0.12,0.08,0 -0.22,0.2,0 r=0.058,0.058,0.05 color=fur
+  ball at=-0.23,0.21,0 size=0.12,0.15,0.115 blend=0.03 color=stripe

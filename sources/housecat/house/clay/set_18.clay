@@ -1,0 +1,16 @@
+model set_18 "a piece of the house"
+output smooth size=512 faces=4000
+style anime outline=1
+color pine #e6c795 rough=1
+color trim_white #f8f1e2 rough=1
+color steel_soft #ccd2d3 rough=1
+color cardboard #caac8a rough=1
+part main at=0,0,0
+  box at=0.135,4.100,0.000 size=2.690,8.290,6.490 round=0.070 color=pine
+  box at=-1.195,4.200,-1.575 size=0.190,7.690,3.040 round=0.070 color=trim_white
+  box at=-1.195,4.200,1.525 size=0.190,7.690,3.040 round=0.070 color=trim_white
+  ball at=-1.315,4.000,-0.400 size=0.330,0.330,0.330 color=steel_soft
+  ball at=-1.315,4.000,0.500 size=0.330,0.330,0.330 color=steel_soft
+  box at=0.235,8.750,-0.700 size=2.090,1.190,3.090 round=0.080 color=cardboard
+part bit on main at=0,0.1,0
+  ball at=0,0,0 size=0.02 color=pine

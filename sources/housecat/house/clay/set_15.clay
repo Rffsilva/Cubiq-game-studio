@@ -1,0 +1,41 @@
+model set_15 "a piece of the house"
+output smooth size=512 faces=4000
+style anime outline=1
+color walnut_dark #8a6044 rough=1
+color sofa_rust #d9805f rough=1
+color sofa_rust_light #e6957a rough=1
+color cloth_mustard #e9c26a rough=1
+color cloth_teal #6fa3a3 rough=1
+color cloth_cream #f5ead2 rough=1
+color cloth_navy #6b7fa8 rough=1
+part main at=0,0,0
+  cyl -1.670,-0.045,-4.600 -1.670,0.545,-4.600 r=0.165,0.195 round=0.050 color=walnut_dark
+  cyl -1.670,-0.045,4.600 -1.670,0.545,4.600 r=0.165,0.195 round=0.050 color=walnut_dark
+  cyl 1.530,-0.045,-4.600 1.530,0.545,-4.600 r=0.165,0.195 round=0.050 color=walnut_dark
+  cyl 1.530,-0.045,4.600 1.530,0.545,4.600 r=0.165,0.195 round=0.050 color=walnut_dark
+  box at=-0.070,0.825,0.000 size=4.090,0.940,10.090 round=0.170 color=sofa_rust
+  box at=1.355,1.950,0.000 size=1.240,2.990,10.090 round=0.440 color=sofa_rust
+  box at=-0.120,1.475,-4.575 size=3.990,2.040,0.940 round=0.420 color=sofa_rust
+  box at=-0.120,1.475,4.575 size=3.990,2.040,0.940 round=0.420 color=sofa_rust
+  box at=-0.560,1.485,-2.767 size=3.070,0.760,2.797 round=0.280 color=sofa_rust_light
+  box at=0.605,2.550,-2.767 size=0.940,1.690,2.737 round=0.360 color=sofa_rust_light
+  box at=-0.560,1.485,0.000 size=3.070,0.760,2.797 round=0.280 color=sofa_rust_light
+  box at=0.605,2.550,0.000 size=0.940,1.690,2.737 round=0.360 color=sofa_rust_light
+  box at=-0.560,1.485,2.767 size=3.070,0.760,2.797 round=0.280 color=sofa_rust_light
+  box at=0.605,2.550,2.767 size=0.940,1.690,2.737 round=0.360 color=sofa_rust_light
+  box at=-0.120,2.450,-3.200 size=1.190,1.390,1.690 round=0.420 color=cloth_mustard
+  box at=-0.170,2.400,3.400 size=1.090,1.290,1.490 round=0.420 color=cloth_teal
+  box at=1.390,3.430,0.900 size=1.410,0.230,2.490 round=0.070 color=cloth_cream
+  box at=1.995,2.425,0.900 size=0.220,2.140,2.490 round=0.070 color=cloth_cream
+  box at=2.000,2.450,-0.025 size=0.230,2.190,0.240 round=0.070 color=cloth_navy
+  box at=1.380,3.480,-0.025 size=1.390,0.170,0.240 round=0.070 color=cloth_navy
+  box at=2.000,2.450,0.425 size=0.230,2.190,0.240 round=0.070 color=cloth_navy
+  box at=1.380,3.480,0.425 size=1.390,0.170,0.240 round=0.070 color=cloth_navy
+  box at=2.000,2.450,0.875 size=0.230,2.190,0.240 round=0.070 color=cloth_navy
+  box at=1.380,3.480,0.875 size=1.390,0.170,0.240 round=0.070 color=cloth_navy
+  box at=2.000,2.450,1.325 size=0.230,2.190,0.240 round=0.070 color=cloth_navy
+  box at=1.380,3.480,1.325 size=1.390,0.170,0.240 round=0.070 color=cloth_navy
+  box at=2.000,2.450,1.775 size=0.230,2.190,0.240 round=0.070 color=cloth_navy
+  box at=1.380,3.480,1.775 size=1.390,0.170,0.240 round=0.070 color=cloth_navy
+part bit on main at=0,0.1,0
+  ball at=0,0,0 size=0.02 color=walnut_dark

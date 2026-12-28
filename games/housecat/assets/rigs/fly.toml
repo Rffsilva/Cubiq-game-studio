@@ -1,0 +1,90 @@
+description = "a fat house fly"
+smooth = "clay/fly"
+
+[[parts]]
+name = "body"
+model = "fly--body"
+pivot = [0.0, 0.09000000357627869, 0.0]
+offset = [-0.0078125, -0.015781253576278687, 0.0]
+
+[[parts]]
+name = "wing_r"
+model = "fly--wing_r"
+parent = "body"
+pivot = [0.019999999552965164, 0.04999999701976776, 0.02500000037252903]
+offset = [-0.07859374955296516, 0.0006249994039535522, 0.07265624962747097]
+
+[[parts]]
+name = "wing_l"
+model = "fly--wing_l"
+parent = "body"
+pivot = [0.019999999552965164, 0.04999999701976776, -0.02500000037252903]
+offset = [-0.07859374955296516, 0.0006249994039535522, -0.07265624962747097]
+
+[clips.fly]
+length = 0.12
+looping = true
+
+[[clips.fly.tracks.wing_l]]
+t = 0.0
+rot = [40.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.fly.tracks.wing_l]]
+t = 0.06
+rot = [-28.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.fly.tracks.wing_l]]
+t = 0.12
+rot = [40.0, 0.0, 0.0]
+ease = "smooth"
+
+[[clips.fly.tracks.wing_r]]
+t = 0.0
+rot = [-40.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.fly.tracks.wing_r]]
+t = 0.06
+rot = [28.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.fly.tracks.wing_r]]
+t = 0.12
+rot = [-40.0, 0.0, 0.0]
+ease = "smooth"
+
+[clips.fly_slow]
+length = 0.48
+looping = true
+
+[[clips.fly_slow.tracks.wing_l]]
+t = 0.0
+rot = [40.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.fly_slow.tracks.wing_l]]
+t = 0.24
+rot = [-28.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.fly_slow.tracks.wing_l]]
+t = 0.48
+rot = [40.0, 0.0, 0.0]
+ease = "smooth"
+
+[[clips.fly_slow.tracks.wing_r]]
+t = 0.0
+rot = [-40.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.fly_slow.tracks.wing_r]]
+t = 0.24
+rot = [28.0, 0.0, 0.0]
+ease = "linear"
+
+[[clips.fly_slow.tracks.wing_r]]
+t = 0.48
+rot = [-40.0, 0.0, 0.0]
+ease = "smooth"

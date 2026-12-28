@@ -1,0 +1,7 @@
+model prop_yarn "a ball of yarn"
+output smooth size=512 faces=4000
+style anime outline=1
+color wool #c9506b rough=1
+color wool2 #dd7088 rough=1
+ball at=0,0.25,0 size=0.48 color=wool
+ring at=0,0.25,0 r=0.225 thick=0.045 turn=i*37,i*61,i*23 copies=7 color=wool2

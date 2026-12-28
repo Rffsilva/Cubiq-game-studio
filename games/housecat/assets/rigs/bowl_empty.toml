@@ -1,0 +1,10 @@
+description = "his food bowl, full"
+smooth = "clay/bowl_empty"
+
+[[parts]]
+name = "main"
+model = "bowl_empty--main"
+pivot = [0.0, 0.0, 0.0]
+offset = [0.0, 0.1875, 0.0]
+
+[clips]

@@ -1,0 +1,6 @@
+loop
+pose p: arm_r swing=42 spread=12 twist=20; elbow_r bend=138; arm_l swing=10; elbow_l bend=20; head bend=8 lean=5
+at 0 p
+at 1.2 p: hips twist=8; head bend=12 lean=5
+at 2.4 p: elbow_l bend=70; arm_l swing=20; head twist=-14
+at 3.6 p

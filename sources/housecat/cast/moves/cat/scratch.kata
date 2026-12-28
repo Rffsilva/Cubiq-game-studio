@@ -1,0 +1,6 @@
+body dog height=1.0
+loop
+pose up: hips up=-0.2 bend=-56 fwd=0; neck bend=30; head bend=8; foot_l at=0.12,0,-0.13; foot_r at=0.12,0,0.13; tail bend=20
+at 0 up: arm_l swing=104; elbow_l bend=6; arm_r swing=62; elbow_r bend=60
+at 0.22 up: arm_l swing=62; elbow_l bend=60; arm_r swing=104; elbow_r bend=6
+at 0.44 up: arm_l swing=104; elbow_l bend=6; arm_r swing=62; elbow_r bend=60

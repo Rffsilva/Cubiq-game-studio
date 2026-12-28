@@ -1,0 +1,49 @@
+{
+ "description": "Curl up in your own bed at once: a first favourite spot, and purring",
+ "world": "house",
+ "bots": [
+  "tom"
+ ],
+ "steps": [
+  {
+   "ticks": 20,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 2,
+   "inputs": [
+    {
+     "bot": "tom",
+     "act": "interact"
+    }
+   ]
+  },
+  {
+   "ticks": 260,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  }
+ ],
+ "expect": [
+  {
+   "expect": "no_errors"
+  },
+  {
+   "expect": "heard",
+   "sound": "purr",
+   "bot": "tom"
+  },
+  {
+   "expect": "heard",
+   "sound": "done_chime",
+   "bot": "tom"
+  }
+ ]
+}

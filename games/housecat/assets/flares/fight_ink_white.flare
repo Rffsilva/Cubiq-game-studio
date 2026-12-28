@@ -1,0 +1,6 @@
+flare fight_ink_white "ink turned over: white strokes over black"
+loop 2
+color main #0a0a10
+color core #0a0a10
+color edge #ffffff
+at 0 backdrop of=burst life=2 rough=1 points=60

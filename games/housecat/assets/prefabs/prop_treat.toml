@@ -1,0 +1,38 @@
+format = 1
+model = "8bbb49f3d15ca9588b460dfad0c00ec6"
+size = [
+    9,
+    3,
+    4,
+]
+solid = 49
+description = "a piece of sausage somebody dropped"
+source = "written in Clay (assets/clay/prop_treat.clay)"
+created = "2026-12-24T23:27:29Z"
+materials = [
+    [
+    483,
+    22,
+],
+    [
+    481,
+    15,
+],
+    [
+    486,
+    7,
+],
+    [
+    485,
+    5,
+],
+]
+
+[fine]
+model = "1cbb5b72bbe1c4b27978bff8bab8f2b9"
+size = [
+    34,
+    12,
+    15,
+]
+detail = 4

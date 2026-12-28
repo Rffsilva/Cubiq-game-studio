@@ -1,0 +1,17 @@
+description = "a piece of the house"
+smooth = "clay/set_38"
+
+[[parts]]
+name = "main"
+model = "set_38--main"
+pivot = [0.0, 0.046875, 0.0]
+offset = [0.0, 1.953125, 0.0078125]
+
+[[parts]]
+name = "bit"
+model = "set_38--bit"
+parent = "main"
+pivot = [0.0, 0.10000000149011612, 0.0]
+offset = [0.0, 0.0015624985098838806, 0.0]
+
+[clips]

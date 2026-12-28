@@ -1,0 +1,79 @@
+model him "your human: a tired, kind man in a big green sweater, with a lanyard from work"
+output smooth size=1024 faces=24000
+style anime outline=1
+let s = 0.33
+color skin #f3cba6 rough=1
+color hair #6b4632 rough=1
+color line #4a2f28 rough=1
+color blush #f0a893 rough=1
+color sweater #86a874 rough=1
+color sweater2 #739463 rough=1
+color shirt #fbf4e6 rough=1
+color jeans #6a7ca0 rough=1
+color shoe #c4694c rough=1
+color strap #2f9f8c rough=1
+color cardw #f7f4ea rough=1
+color cardg #59f0c0 glow=0.4
+part hips at=0,0.893,0
+  ball at=-0.01,-0.02,0 size=0.27,0.3,0.33 color=jeans
+  tube 0,0.13,0 0,0.02,0 r=0.17,0.185 color=sweater
+  ring r=0.165 thick=0.045,0.075 at=0,-0.02,0 aim=up color=sweater2
+part spine on hips at=0,0.106,0 melt=0.04
+  tube 0,-0.05,0 0,0.14,0 r=0.168,0.17 color=sweater
+part chest on spine at=0,0.148,0 melt=0.05
+  tube 0,-0.03,0 0,0.1,0 r=0.17,0.165 color=sweater
+  ball at=0,0.13,0 size=0.29,0.27,0.41 blend=0.05 color=sweater
+  tube 0,0.2,0 0,0.265,0 r=0.085,0.07 blend=0.03 color=sweater
+  ring r=0.066 thick=0.028,0.05 at=0.005,0.268,0 aim=0.18,1,0 color=sweater2
+part lanyard on chest
+  tube 0.176,-0.05,0 0.18,0.03,0.02 0.166,0.13,0.045 r=0.013 pair color=strap
+  tube 0.166,0.13,0.045 0.135,0.2,0.062 0.06,0.262,0.066 r=0.013 pair color=strap
+  box size=0.014,0.1,0.075 at=0.178,-0.1,0 round=0.006 color=cardw
+  box size=0.016,0.034,0.052 at=0.18,-0.086,0 color=cardg
+part neck on chest at=0,0.265,0
+  tube 0,-0.05,0 0.01,0.12,0 r=0.052,0.05 color=skin
+part head on neck at=0,0.092,0
+  ball at=s*0.04,s*0.52,0 size=s*0.84,s*0.96,s*0.84 color=skin
+  ball at=s*0.12,s*0.25,0 size=s*0.6,s*0.48,s*0.58 blend=s*0.12 color=skin
+  ball at=s*0.475,s*0.38,0 size=s*0.09,s*0.09,s*0.08 blend=s*0.03 color=skin
+  ball at=s*0.0,s*0.42,s*0.42 size=s*0.13,s*0.19,s*0.08 pair blend=s*0.01 color=skin
+  paint ball at=s*0.45,s*0.49,s*0.17 size=s*0.3,s*0.13,s*0.075 pair color=line
+  paint tube s*0.45,s*0.665,s*0.1 s*0.43,s*0.685,s*0.18 s*0.37,s*0.655,s*0.27 r=s*0.018 pair color=hair
+  paint tube s*0.44,s*0.23,s*-0.07 s*0.45,s*0.212,0 s*0.44,s*0.23,s*0.07 r=s*0.013 color=line
+  paint ball at=s*0.41,s*0.34,s*0.25 size=s*0.16,s*0.07,s*0.11 pair blend=s*0.02 color=blush
+part hairdo on head
+  ball at=s*-0.06,s*0.7,0 size=s*0.98,s*0.78,s*0.96 color=hair
+  cut ball at=s*0.47,s*0.38,0 size=s*0.8,s*0.86,s*0.9 color=hair
+  cut ball at=s*0.05,s*0.32,s*0.42 size=s*0.32,s*0.42,s*0.3 pair color=hair
+  tube s*0.05,s*1.0,0 s*0.38,s*1.0,s*0.1 s*0.52,s*0.76,s*0.22 r=s*0.14,s*0.12,s*0.008 color=hair
+  tube s*0.05,s*1.0,s*-0.08 s*0.37,s*0.99,s*-0.1 s*0.51,s*0.78,s*-0.04 r=s*0.14,s*0.12,s*0.008 color=hair
+  tube s*0.0,s*0.96,s*-0.2 s*0.28,s*0.92,s*-0.28 s*0.4,s*0.67,s*-0.33 r=s*0.13,s*0.1,s*0.008 color=hair
+  tube s*0.0,s*0.96,s*0.2 s*0.24,s*0.92,s*0.32 s*0.32,s*0.68,s*0.38 r=s*0.13,s*0.1,s*0.008 color=hair
+  tube s*-0.1,s*1.0,0 s*-0.2,s*1.14,s*0.05 s*-0.36,s*1.14,s*0.1 r=s*0.13,s*0.08,s*0.008 color=hair
+  tube s*-0.2,s*0.85,s*0.15 s*-0.42,s*0.78,s*0.2 s*-0.6,s*0.6,s*0.24 r=s*0.16,s*0.12,s*0.008 pair color=hair
+  tube s*-0.2,s*0.6,s*0.1 s*-0.4,s*0.42,s*0.12 s*-0.48,s*0.2,s*0.12 r=s*0.16,s*0.12,s*0.008 pair color=hair
+part glasses on head at=s*0.5,s*0.49,0
+  ring at=0,0,s*0.175 r=s*0.15 thick=s*0.022 aim=front pair color=line
+  tube 0,s*0.02,s*-0.03 0,s*0.02,s*0.03 r=s*0.014 color=line
+  tube 0,s*0.02,s*0.32 s*-0.45,s*0.02,s*0.43 r=s*0.013 pair color=line
+part arm on chest at=0,0.212,0.179 pair melt=0.05
+  tube 0,0.01,-0.03 0,-0.03,0.005 0,-0.285,0.01 r=0.075,0.08,0.066 color=sweater
+part elbow on arm at=0,-0.285,0.01 melt=0.05
+  tube 0,0.0,0 0.003,-0.2,0 r=0.067,0.06 color=sweater
+  ring r=0.044 thick=0.028,0.05 at=0.006,-0.215,0 aim=up color=sweater2
+part hand on elbow at=0.007,-0.241,0
+  tube 0,0.03,0 0,-0.03,0 r=0.03,0.034 color=skin
+  ball at=0.0,-0.06,0 size=0.085,0.1,0.052 blend=0.02 color=skin
+  tube 0.026-0.018*i,-0.09,0 0.028-0.019*i,-0.15+0.006*(i-1)*(i-2),0 r=0.0135,0.011 copies=4 blend=0.008 color=skin
+  tube 0.03,-0.035,0 0.062,-0.085,-0.006 r=0.016,0.011 blend=0.012 color=skin
+part leg on hips at=0,-0.011,0.085 pair melt=0.05
+  tube 0,0,0 0.005,-0.405,0 r=0.096,0.075 color=jeans
+part knee on leg at=0.005,-0.405,0 melt=0.05
+  tube 0,0,0 -0.007,-0.34,0 r=0.076,0.07 color=jeans
+  ring r=0.056 thick=0.026,0.04 at=-0.007,-0.345,0 aim=up color=jeans
+part foot on knee at=-0.007,-0.388,0
+  tube 0,0.05,0 0,0,0 r=0.045,0.048 color=shirt
+  ball at=0.05,-0.045,0 size=0.2,0.1,0.105 color=shoe
+part toe on foot at=0.115,-0.057,0.002 melt=0.03
+  ball at=0.0,-0.004,0 size=0.14,0.09,0.11 color=shoe
+  cut box at=0,-0.09,0 size=0.6,0.1,0.4 color=shoe

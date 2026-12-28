@@ -1,0 +1,6 @@
+flare fight_ink "ink: black strokes from the blow over white paper"
+loop 2
+color main #ffffff
+color core #ffffff
+color edge #0a0a10
+at 0 backdrop of=burst life=2 rough=1 points=60

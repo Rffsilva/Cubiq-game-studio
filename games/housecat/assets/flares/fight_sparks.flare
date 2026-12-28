@@ -1,0 +1,7 @@
+flare fight_sparks "splinters and sparks off a claw that lands"
+color main #ffd34a
+color core #ffffff
+color edge #b32a12
+at 0 gleam size=0.4>2.2 life=0.12 color=core
+at 0 shard count=14 dir=ahead spread=70 speed=5..11 life=0.25..0.5 size=0.08..0.2 color=main edge=edge
+at 0 spark count=14 dir=ahead spread=60 speed=10..20 life=0.12..0.28 size=0.09>0.02 stretch=12

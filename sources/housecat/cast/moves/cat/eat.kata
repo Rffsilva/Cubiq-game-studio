@@ -1,0 +1,9 @@
+body dog height=1.0
+loop
+pose down: hips up=-0.06 bend=4; spine bend=4; chest bend=8; neck bend=62; head bend=-2; hand_l at=0.62,0.1,-0.13; hand_r at=0.62,0.1,0.13; foot_l at=-0.1,0,-0.12; foot_r at=-0.1,0,0.12; tail bend=16
+at 0 down
+at 0.18 down: neck bend=57; head bend=5
+at 0.36 down
+at 0.54 down: neck bend=58; head bend=3 lean=5
+at 0.72 down
+wave tail2 twist=10 every=0.72

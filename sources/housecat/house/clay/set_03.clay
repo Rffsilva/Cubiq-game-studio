@@ -1,0 +1,18 @@
+model set_03 "a piece of the house"
+output smooth size=512 faces=4000
+style anime outline=1
+color plush #ead9bd rough=1
+color sisal #d8c4a4 rough=1
+part main at=0,0,0
+  cyl 0.250,-0.045,-0.150 0.250,0.445,-0.150 r=2.045,2.045 round=0.050 color=plush
+  box at=0.050,0.150,0.100 size=4.090,0.390,4.190 round=0.070 color=plush
+  cyl -1.250,0.255,-1.150 -1.250,6.245,-1.150 r=0.345,0.345 round=0.050 color=sisal
+  cyl 1.250,0.255,1.150 1.250,4.245,1.150 r=0.345,0.345 round=0.050 color=sisal
+  cyl 1.250,0.255,-1.150 1.250,2.445,-1.150 r=0.345,0.345 round=0.050 color=sisal
+  box at=1.200,2.450,-0.950 size=2.390,0.390,2.290 round=0.140 color=plush
+  box at=1.150,4.250,1.050 size=2.690,0.390,2.490 round=0.140 color=plush
+  box at=-1.150,6.250,-0.950 size=2.690,0.390,2.690 round=0.140 color=plush
+  box at=-1.050,1.400,1.150 size=2.290,2.290,2.090 round=0.220 color=plush
+  cut box at=-1.050,1.350,0.950 size=1.510,1.610,1.710 round=0.600
+part bit on main at=0,0.1,0
+  ball at=0,0,0 size=0.02 color=plush

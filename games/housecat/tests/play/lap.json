@@ -1,0 +1,185 @@
+{
+ "description": "Wait for the evening and climb on his lap in front of the television, then sleep until morning",
+ "world": "house",
+ "bots": [
+  "tom"
+ ],
+ "steps": [
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 200,
+   "inputs": [
+    {
+     "bot": "tom",
+     "toward": [
+      19.4,
+      0,
+      26
+     ],
+     "run": true
+    }
+   ],
+   "until": {
+    "bot": "tom",
+    "arrived": true
+   }
+  },
+  {
+   "ticks": 200,
+   "inputs": [
+    {
+     "bot": "tom",
+     "toward": [
+      19.4,
+      0,
+      21.6
+     ],
+     "run": true
+    }
+   ],
+   "until": {
+    "bot": "tom",
+    "arrived": true
+   }
+  },
+  {
+   "ticks": 200,
+   "inputs": [
+    {
+     "bot": "tom",
+     "toward": [
+      12,
+      0,
+      21.4
+     ],
+     "run": true
+    }
+   ],
+   "until": {
+    "bot": "tom",
+    "arrived": true
+   }
+  },
+  {
+   "ticks": 200,
+   "inputs": [
+    {
+     "bot": "tom",
+     "toward": [
+      11.6,
+      0,
+      27
+     ],
+     "run": false
+    }
+   ],
+   "until": {
+    "bot": "tom",
+    "arrived": true
+   }
+  },
+  {
+   "ticks": 6500,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 6700,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 60,
+   "inputs": [
+    {
+     "bot": "tom",
+     "toward": [
+      11.4,
+      0,
+      27.3
+     ],
+     "run": false
+    }
+   ],
+   "until": {
+    "bot": "tom",
+    "arrived": true
+   }
+  },
+  {
+   "ticks": 2,
+   "inputs": [
+    {
+     "bot": "tom",
+     "act": "interact"
+    }
+   ]
+  },
+  {
+   "ticks": 300,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 1500,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 2,
+   "inputs": [
+    {
+     "bot": "tom",
+     "act": "interact"
+    }
+   ]
+  },
+  {
+   "ticks": 240,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  }
+ ],
+ "expect": [
+  {
+   "expect": "no_errors"
+  },
+  {
+   "expect": "heard",
+   "sound": "purr",
+   "bot": "tom"
+  },
+  {
+   "expect": "heard",
+   "sound": "him_talk",
+   "bot": "tom"
+  },
+  {
+   "expect": "heard",
+   "sound": "pour",
+   "bot": "tom"
+  }
+ ]
+}

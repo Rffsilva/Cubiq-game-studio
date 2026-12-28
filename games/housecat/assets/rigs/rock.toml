@@ -1,0 +1,17 @@
+description = "a broken piece of floor"
+smooth = "clay/rock"
+
+[[parts]]
+name = "stone"
+model = "rock--stone"
+pivot = [0.0, 0.25, 0.0]
+offset = [0.0, 0.0234375, 0.0234375]
+
+[[parts]]
+name = "bit"
+model = "rock--bit"
+parent = "stone"
+pivot = [0.20000000298023224, 0.10000000149011612, 0.0]
+offset = [-0.0007812529802322388, -0.0023437514901161194, 0.0]
+
+[clips]

@@ -1,0 +1,19 @@
+model set_48 "a piece of the house"
+output smooth size=512 faces=4000
+style anime outline=1
+color curtain #ebd5ac rough=1
+color walnut #a87a55 rough=1
+part main at=0,0,0
+  box at=-3.890,4.485,-0.050 size=0.487,9.060,0.570 round=0.239 color=curtain
+  box at=-3.570,4.485,0.050 size=0.487,9.060,0.570 round=0.239 color=curtain
+  box at=-3.250,4.485,-0.050 size=0.487,9.060,0.570 round=0.239 color=curtain
+  box at=-2.930,4.485,0.050 size=0.487,9.060,0.570 round=0.239 color=curtain
+  box at=-2.610,4.485,-0.050 size=0.487,9.060,0.570 round=0.239 color=curtain
+  box at=2.610,4.485,-0.050 size=0.487,9.060,0.570 round=0.239 color=curtain
+  box at=2.930,4.485,0.050 size=0.487,9.060,0.570 round=0.239 color=curtain
+  box at=3.250,4.485,-0.050 size=0.487,9.060,0.570 round=0.239 color=curtain
+  box at=3.570,4.485,0.050 size=0.487,9.060,0.570 round=0.239 color=curtain
+  box at=3.890,4.485,-0.050 size=0.487,9.060,0.570 round=0.239 color=curtain
+  tube -4.350,9.020,0.000 4.350,9.020,0.000 r=0.136 color=walnut
+part bit on main at=0,0.1,0
+  ball at=0,0,0 size=0.02 color=curtain

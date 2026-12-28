@@ -1,0 +1,41 @@
+// Written by hand (the fights): this text is the source.
+meant anime battle music, fast and fierce
+tempo 176
+key D minor
+loop
+voice kick = kick: drive 0.35
+voice snare = snare: drive 0.3; reverb 0.12 0.4
+voice hat = hat
+voice crash = crash
+voice taiko = tom: note D2; drive 0.3; reverb 0.2 0.6
+voice gtr
+  osc saw unison=3 detune=14
+  osc square oct=-1 level=0.5
+  filter lp cut=2600 res=0.15 env=1 d=0.12
+  amp 0.003 0.18 0.75 0.05
+  drive 0.7
+  eq low=-4 mid=+3 high=+4
+voice bass
+  osc saw
+  osc sine oct=-1 level=0.6
+  filter lp cut=900 env=1.5 d=0.1
+  amp 0.003 0.15 0.8 0.04
+  drive 0.5
+voice lead
+  osc saw unison=3 detune=18
+  osc square oct=1 level=0.25
+  filter lp cut=4800 res=0.1 env=0.5 d=0.2
+  amp 0.01 0.2 0.8 0.12
+  pitch vib=6/0.2 glide=0.03
+  drive 0.45
+  delay 3/16 0.25 0.18
+voice brass = brass
+crash vol=-9:  | X . . . | . . . . | . . . . | . . . . | X . . . | . . . . | . . . . | . . . . |
+kick vol=-1:   | x . x . . x x . | x . x . . x x . | x . x . . x x . | x . x . x x x x |
+snare vol=-3:  | . . X . . . X . | . . X . . . X . | . . X . . . X . | . . X . X . X (x x) |
+hat vol=-12:   | x*8 |
+taiko vol=-6:  | x . . x . . x . | x . . x . x x . |
+gtr vol=-5:    | [D3 A3]' [D3 A3]' . [D3 A3] - [F3 C4]' . [D3 A3]' | [D3 A3]' [D3 A3]' . [G3 D4] - [F3 C4]' . [C3 G3]' | [Bb2 F3]' [Bb2 F3]' . [Bb2 F3] - [C3 G3]' . [Bb2 F3]' | [A2 E3]' [A2 E3]' . [A2 E3] - [A2 E3]' . [C#3 A3]' |
+bass vol=-3:   | D2 D2 D2 D2 D2 F2 F2 D2 | D2 D2 D2 G2 G2 F2 F2 C2 | Bb1 Bb1 Bb1 Bb1 Bb1 C2 C2 Bb1 | A1 A1 A1 A1 A1 A1 C#2 C#2 |
+lead vol=-6:   | D5 - - A4 D5 - E5 - | F5 - E5 - D5 - C5 - | D5 - - Bb4 F5 - G5 - | A5 - - G5 E5 - C#5 - | D5 - - A5 - - G5 F5 | G5 - F5 - E5 - C5 - | F5 - - D5 Bb5 - A5 G5 | A5 - - - (A5 G5) (F5 E5) (C#5 E5) A5 |
+brass vol=-9:  | . . . . . . . . | . . . . . . [F3 C4]' [E3 C4]' | . . . . . . . . | [A3 C#4 E4] - - - - - - - |

@@ -1,0 +1,14 @@
+model set_33 "a piece of the house"
+output smooth size=512 faces=4000
+style anime outline=1
+color pine #e6c795 rough=1
+color trim_white #f8f1e2 rough=1
+color steel_soft #ccd2d3 rough=1
+part main at=0,0,0
+  box at=0.100,1.600,0.000 size=2.190,3.290,3.490 round=0.100 color=pine
+  box at=0.000,3.325,0.000 size=2.390,0.340,3.890 round=0.070 color=trim_white
+  cut cyl 0.050,3.145,0.000 0.050,3.455,0.000 r=0.805,0.805
+  tube 0.750,3.400,0.000 0.750,4.100,0.000 r=0.116 color=steel_soft
+  tube 0.750,4.100,0.000 0.250,4.050,0.000 r=0.116 color=steel_soft
+part bit on main at=0,0.1,0
+  ball at=0,0,0 size=0.02 color=pine

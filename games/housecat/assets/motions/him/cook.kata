@@ -1,0 +1,7 @@
+loop
+pose c: hips up=-0.02 bend=6; spine bend=6; neck bend=12; head bend=10; hand_r at=0.42,1.05,0.12; hand_l at=0.4,1.0,-0.16
+at 0 c
+at 0.4 c: hand_r at=0.48,1.05,0.02
+at 0.8 c: hand_r at=0.42,1.05,-0.05
+at 1.2 c: hand_r at=0.36,1.05,0.04
+at 1.6 c

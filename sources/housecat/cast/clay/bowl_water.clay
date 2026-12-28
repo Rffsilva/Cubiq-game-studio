@@ -1,0 +1,10 @@
+model bowl_water "his water bowl"
+output smooth size=512 faces=4000
+style anime outline=1
+color red #5f93b8 rough=1
+color deep #8cc7dc rough=1
+part main at=0,0,0
+  lathe 0,0 0.68,0.0 0.7,0.04 0.6,0.34 0.57,0.37 0.53,0.34 0.5,0.2 0,0.2 color=red
+  cyl at=0,0.27,0 r=0.53 height=0.04 color=deep
+part bit on main at=0,0.1,0
+  ball at=0,0,0 size=0.02 color=red

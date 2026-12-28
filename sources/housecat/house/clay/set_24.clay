@@ -1,0 +1,11 @@
+model set_24 "a piece of the house"
+output smooth size=512 faces=4000
+style anime outline=1
+color blue_soft #7b9ec2 rough=1
+color litter #d5d0c6 rough=1
+part main at=0,0,0
+  box at=0.000,0.550,0.000 size=3.690,1.190,2.990 round=0.270 color=blue_soft
+  cut box at=0.000,0.775,0.000 size=3.010,0.960,2.310 round=0.200
+  box at=0.000,0.350,0.000 size=3.090,0.390,2.390 round=0.070 color=litter
+part bit on main at=0,0.1,0
+  ball at=0,0,0 size=0.02 color=blue_soft

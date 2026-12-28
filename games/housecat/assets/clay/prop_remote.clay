@@ -1,0 +1,10 @@
+model prop_remote "the television remote"
+output smooth size=512 faces=4000
+style anime outline=1
+color case #24262c rough=1
+color key #8d929c
+color red #cf4436
+box size=0.62,0.09,0.2 at=0,0.045,0 round=0.03 color=case
+box size=0.05,0.02,0.04 at=-0.2+0.08*i,0.09,-0.05 copies=5 color=key
+box size=0.05,0.02,0.04 at=-0.2+0.08*i,0.09,0.03 copies=5 color=key
+ball at=0.25,0.09,0 size=0.05,0.03,0.05 color=red

@@ -1,0 +1,5 @@
+body dog height=0.16
+loop
+at 0 stand: hips bend=20 twist=8; arms swing=30; legs swing=-30; tail bend=-30 twist=20
+at 0.5 stand: hips bend=20 twist=-8; arms swing=24; legs swing=-24; tail bend=-30 twist=-20
+at 1 stand: hips bend=20 twist=8; arms swing=30; legs swing=-30; tail bend=-30 twist=20

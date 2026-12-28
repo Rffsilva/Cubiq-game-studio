@@ -1,0 +1,46 @@
+format = 1
+model = "64bdc32822b08720d101aeb1c3f173d9"
+size = [
+    23,
+    6,
+    23,
+]
+solid = 1715
+description = "part of the model bowl"
+source = "part of assets/clay/bowl.clay"
+created = "2026-12-24T23:26:42Z"
+materials = [
+    [
+    322,
+    767,
+],
+    [
+    323,
+    609,
+],
+    [
+    312,
+    203,
+],
+    [
+    313,
+    82,
+],
+    [
+    324,
+    35,
+],
+    [
+    316,
+    19,
+],
+]
+
+[fine]
+model = "85000d5406f2db9ddd735f5f3641fa95"
+size = [
+    180,
+    48,
+    180,
+]
+detail = 8

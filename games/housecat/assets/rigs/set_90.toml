@@ -1,0 +1,10 @@
+description = "a round cushion bed for a cat"
+smooth = "clay/set_90"
+
+[[parts]]
+name = "main"
+model = "set_90--main"
+pivot = [0.0, 0.015625, 0.0]
+offset = [0.0, 0.4375, 0.0]
+
+[clips]

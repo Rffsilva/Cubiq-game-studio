@@ -1,0 +1,10 @@
+body dog height=1.0
+loop
+pose low: hips up=-0.33 bend=5; spine bend=-3; neck bend=36; head bend=-36; tail bend=-34; tail2 bend=10; hand_l at=0.66,0.1,-0.12; hand_r at=0.72,0.1,0.12; foot_l at=-0.1,0,-0.12; foot_r at=-0.06,0,0.12
+at 0 low: hips lean=0 right=0
+at 0.16 low: hips right=0.035 lean=3; tail twist=-22; tail2 twist=-14
+at 0.32 low: hips right=0 lean=0
+at 0.48 low: hips right=-0.035 lean=-3; tail twist=22; tail2 twist=14
+at 0.64 low: hips right=0
+at 1.5 low: hips right=0; tail2 twist=10
+at 2.2 low: hips right=0

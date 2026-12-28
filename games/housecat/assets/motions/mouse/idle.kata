@@ -1,0 +1,9 @@
+body dog height=0.16
+loop
+at 0 stand: neck bend=0; head bend=4
+at 0.1 stand: head bend=-6
+at 0.2 stand: head bend=4
+at 0.3 stand: head bend=-6
+at 0.6 stand: head bend=2 twist=14
+at 1.4 stand: head bend=2 twist=-14
+at 1.8 stand: head bend=4

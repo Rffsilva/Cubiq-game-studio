@@ -1,0 +1,361 @@
+model set_04 "a piece of the house"
+output smooth size=512 faces=9000
+style anime outline=1
+color terracotta #cf977d rough=1
+color dirt #7a5a44 rough=1
+color houseplant_light #9cc77c rough=1
+color houseplant #74a862 rough=1
+color curtain #ebd5ac rough=1
+color walnut #a87a55 rough=1
+part main at=0,0,0
+  cyl 10.958,-0.045,-0.016 10.958,1.320,-0.016 r=0.682,0.895 round=0.050 color=terracotta
+  cyl 10.958,1.145,-0.016 10.958,1.490,-0.016 r=0.963,0.963 round=0.050 color=terracotta
+  cyl 10.958,1.230,-0.016 10.958,1.490,-0.016 r=0.853,0.853 round=0.050 color=dirt
+  tube 10.958,1.360,-0.016 10.902,3.125,0.767 r=0.086 color=houseplant_light
+  tube 10.902,3.125,0.767 10.845,3.642,1.551 r=0.086 color=houseplant_light
+  ball at=10.860,3.747,1.341 size=0.356,0.210,0.356 color=houseplant_light
+  ball at=10.852,3.688,1.458 size=0.533,0.289,0.533 color=houseplant_light
+  ball at=10.843,3.630,1.575 size=0.629,0.333,0.629 color=houseplant_light
+  ball at=10.835,3.572,1.691 size=0.618,0.328,0.618 color=houseplant_light
+  ball at=10.826,3.513,1.808 size=0.503,0.276,0.503 color=houseplant_light
+  ball at=10.818,3.455,1.924 size=0.315,0.191,0.315 color=houseplant_light
+  ball at=10.810,3.396,2.041 size=0.230,0.153,0.230 color=houseplant_light
+  tube 10.958,1.360,-0.016 11.294,2.695,-0.808 r=0.086 color=houseplant
+  tube 11.294,2.695,-0.808 11.629,2.782,-1.599 r=0.086 color=houseplant
+  ball at=11.547,2.888,-1.406 size=0.356,0.210,0.356 color=houseplant
+  ball at=11.593,2.829,-1.513 size=0.533,0.289,0.533 color=houseplant
+  ball at=11.638,2.771,-1.621 size=0.629,0.333,0.629 color=houseplant
+  ball at=11.684,2.712,-1.729 size=0.618,0.328,0.618 color=houseplant
+  ball at=11.730,2.654,-1.836 size=0.503,0.276,0.503 color=houseplant
+  ball at=11.775,2.595,-1.944 size=0.315,0.191,0.315 color=houseplant
+  ball at=11.821,2.537,-2.051 size=0.230,0.153,0.230 color=houseplant
+  tube 10.958,1.360,-0.016 10.446,4.019,-0.388 r=0.086 color=houseplant
+  tube 10.446,4.019,-0.388 9.934,5.431,-0.759 r=0.086 color=houseplant
+  ball at=10.104,5.536,-0.635 size=0.356,0.210,0.356 color=houseplant
+  ball at=10.010,5.478,-0.704 size=0.533,0.289,0.533 color=houseplant
+  ball at=9.915,5.419,-0.772 size=0.629,0.333,0.629 color=houseplant
+  ball at=9.820,5.361,-0.841 size=0.618,0.328,0.618 color=houseplant
+  ball at=9.726,5.302,-0.909 size=0.503,0.276,0.503 color=houseplant
+  ball at=9.631,5.244,-0.978 size=0.315,0.191,0.315 color=houseplant
+  ball at=9.537,5.185,-1.047 size=0.230,0.153,0.230 color=houseplant
+  tube 10.958,1.360,-0.016 11.291,2.619,0.791 r=0.086 color=houseplant_light
+  tube 11.291,2.619,0.791 11.623,2.629,1.598 r=0.086 color=houseplant_light
+  ball at=11.543,2.735,1.403 size=0.356,0.210,0.356 color=houseplant_light
+  ball at=11.588,2.676,1.511 size=0.533,0.289,0.533 color=houseplant_light
+  ball at=11.632,2.618,1.619 size=0.629,0.333,0.629 color=houseplant_light
+  ball at=11.677,2.559,1.727 size=0.618,0.328,0.618 color=houseplant_light
+  ball at=11.721,2.501,1.835 size=0.503,0.276,0.503 color=houseplant_light
+  ball at=11.766,2.442,1.943 size=0.315,0.191,0.315 color=houseplant_light
+  ball at=11.810,2.384,2.051 size=0.230,0.153,0.230 color=houseplant_light
+  tube 10.958,1.360,-0.016 10.856,3.871,0.633 r=0.086 color=houseplant
+  tube 10.856,3.871,0.633 10.754,5.135,1.283 r=0.086 color=houseplant
+  ball at=10.787,5.240,1.075 size=0.356,0.210,0.356 color=houseplant
+  ball at=10.768,5.182,1.191 size=0.533,0.289,0.533 color=houseplant
+  ball at=10.750,5.123,1.306 size=0.629,0.333,0.629 color=houseplant
+  ball at=10.732,5.065,1.422 size=0.618,0.328,0.618 color=houseplant
+  ball at=10.714,5.006,1.537 size=0.503,0.276,0.503 color=houseplant
+  ball at=10.696,4.948,1.653 size=0.315,0.191,0.315 color=houseplant
+  ball at=10.678,4.889,1.768 size=0.230,0.153,0.230 color=houseplant
+  tube 10.958,1.360,-0.016 10.182,2.816,-0.335 r=0.086 color=houseplant
+  tube 10.182,2.816,-0.335 9.406,3.024,-0.653 r=0.086 color=houseplant
+  ball at=9.601,3.129,-0.574 size=0.356,0.210,0.356 color=houseplant
+  ball at=9.493,3.071,-0.618 size=0.533,0.289,0.533 color=houseplant
+  ball at=9.384,3.013,-0.662 size=0.629,0.333,0.629 color=houseplant
+  ball at=9.276,2.954,-0.707 size=0.618,0.328,0.618 color=houseplant
+  ball at=9.168,2.896,-0.751 size=0.503,0.276,0.503 color=houseplant
+  ball at=9.060,2.837,-0.795 size=0.315,0.191,0.315 color=houseplant
+  ball at=8.952,2.779,-0.840 size=0.230,0.153,0.230 color=houseplant
+  tube 10.958,1.360,-0.016 10.363,3.896,0.253 r=0.086 color=houseplant_light
+  tube 10.363,3.896,0.253 9.767,5.184,0.522 r=0.086 color=houseplant_light
+  ball at=9.959,5.289,0.435 size=0.356,0.210,0.356 color=houseplant_light
+  ball at=9.852,5.231,0.484 size=0.533,0.289,0.533 color=houseplant_light
+  ball at=9.746,5.173,0.532 size=0.629,0.333,0.629 color=houseplant_light
+  ball at=9.639,5.114,0.580 size=0.618,0.328,0.618 color=houseplant_light
+  ball at=9.533,5.056,0.628 size=0.503,0.276,0.503 color=houseplant_light
+  ball at=9.426,4.997,0.676 size=0.315,0.191,0.315 color=houseplant_light
+  ball at=9.320,4.939,0.724 size=0.230,0.153,0.230 color=houseplant_light
+  tube 10.958,1.360,-0.016 10.369,3.821,0.295 r=0.086 color=houseplant
+  tube 10.369,3.821,0.295 9.780,5.034,0.607 r=0.086 color=houseplant
+  ball at=9.966,5.139,0.508 size=0.356,0.210,0.356 color=houseplant
+  ball at=9.863,5.081,0.563 size=0.533,0.289,0.533 color=houseplant
+  ball at=9.759,5.022,0.618 size=0.629,0.333,0.629 color=houseplant
+  ball at=9.656,4.964,0.672 size=0.618,0.328,0.618 color=houseplant
+  ball at=9.553,4.905,0.727 size=0.503,0.276,0.503 color=houseplant
+  ball at=9.449,4.847,0.782 size=0.315,0.191,0.315 color=houseplant
+  ball at=9.346,4.789,0.836 size=0.230,0.153,0.230 color=houseplant
+  tube 10.958,1.360,-0.016 11.593,3.925,-0.150 r=0.086 color=houseplant
+  tube 11.593,3.925,-0.150 12.228,5.242,-0.284 r=0.086 color=houseplant
+  ball at=12.022,5.347,-0.241 size=0.356,0.210,0.356 color=houseplant
+  ball at=12.136,5.288,-0.265 size=0.533,0.289,0.533 color=houseplant
+  ball at=12.251,5.230,-0.289 size=0.629,0.333,0.629 color=houseplant
+  ball at=12.365,5.171,-0.313 size=0.618,0.328,0.618 color=houseplant
+  ball at=12.479,5.113,-0.337 size=0.503,0.276,0.503 color=houseplant
+  ball at=12.594,5.055,-0.361 size=0.315,0.191,0.315 color=houseplant
+  ball at=12.708,4.996,-0.385 size=0.230,0.153,0.230 color=houseplant
+  tube 10.958,1.360,-0.016 10.317,2.893,0.504 r=0.086 color=houseplant_light
+  tube 10.317,2.893,0.504 9.677,3.179,1.025 r=0.086 color=houseplant_light
+  ball at=9.840,3.284,0.892 size=0.356,0.210,0.356 color=houseplant_light
+  ball at=9.749,3.226,0.966 size=0.533,0.289,0.533 color=houseplant_light
+  ball at=9.658,3.167,1.039 size=0.629,0.333,0.629 color=houseplant_light
+  ball at=9.568,3.109,1.113 size=0.618,0.328,0.618 color=houseplant_light
+  ball at=9.477,3.050,1.187 size=0.503,0.276,0.503 color=houseplant_light
+  ball at=9.386,2.992,1.260 size=0.315,0.191,0.315 color=houseplant_light
+  ball at=9.296,2.934,1.334 size=0.230,0.153,0.230 color=houseplant_light
+  tube 10.958,1.360,-0.016 10.556,3.567,0.569 r=0.086 color=houseplant
+  tube 10.556,3.567,0.569 10.154,4.526,1.154 r=0.086 color=houseplant
+  ball at=10.273,4.631,0.981 size=0.356,0.210,0.356 color=houseplant
+  ball at=10.207,4.573,1.077 size=0.533,0.289,0.533 color=houseplant
+  ball at=10.141,4.514,1.173 size=0.629,0.333,0.629 color=houseplant
+  ball at=10.075,4.456,1.270 size=0.618,0.328,0.618 color=houseplant
+  ball at=10.009,4.397,1.366 size=0.503,0.276,0.503 color=houseplant
+  ball at=9.943,4.339,1.462 size=0.315,0.191,0.315 color=houseplant
+  ball at=9.876,4.281,1.559 size=0.230,0.153,0.230 color=houseplant
+  tube 10.958,1.360,-0.016 11.434,4.117,-0.407 r=0.086 color=houseplant
+  tube 11.434,4.117,-0.407 11.911,5.626,-0.797 r=0.086 color=houseplant
+  ball at=11.748,5.732,-0.663 size=0.356,0.210,0.356 color=houseplant
+  ball at=11.838,5.673,-0.738 size=0.533,0.289,0.533 color=houseplant
+  ball at=11.929,5.615,-0.812 size=0.629,0.333,0.629 color=houseplant
+  ball at=12.019,5.556,-0.886 size=0.618,0.328,0.618 color=houseplant
+  ball at=12.110,5.498,-0.960 size=0.503,0.276,0.503 color=houseplant
+  ball at=12.200,5.439,-1.034 size=0.315,0.191,0.315 color=houseplant
+  ball at=12.290,5.381,-1.108 size=0.230,0.153,0.230 color=houseplant
+  tube 10.958,1.360,-0.016 10.725,4.426,0.496 r=0.086 color=houseplant_light
+  tube 10.725,4.426,0.496 10.492,6.245,1.008 r=0.086 color=houseplant_light
+  ball at=10.579,6.350,0.816 size=0.356,0.210,0.356 color=houseplant_light
+  ball at=10.531,6.291,0.922 size=0.533,0.289,0.533 color=houseplant_light
+  ball at=10.482,6.233,1.029 size=0.629,0.333,0.629 color=houseplant_light
+  ball at=10.434,6.175,1.135 size=0.618,0.328,0.618 color=houseplant_light
+  ball at=10.386,6.116,1.242 size=0.503,0.276,0.503 color=houseplant_light
+  ball at=10.337,6.058,1.348 size=0.315,0.191,0.315 color=houseplant_light
+  ball at=10.289,5.999,1.454 size=0.230,0.153,0.230 color=houseplant_light
+  tube 10.958,1.360,-0.016 10.324,3.947,0.102 r=0.086 color=houseplant
+  tube 10.324,3.947,0.102 9.690,5.286,0.220 r=0.086 color=houseplant
+  ball at=9.897,5.391,0.181 size=0.356,0.210,0.356 color=houseplant
+  ball at=9.782,5.333,0.203 size=0.533,0.289,0.533 color=houseplant
+  ball at=9.667,5.274,0.224 size=0.629,0.333,0.629 color=houseplant
+  ball at=9.553,5.216,0.246 size=0.618,0.328,0.618 color=houseplant
+  ball at=9.438,5.157,0.267 size=0.503,0.276,0.503 color=houseplant
+  ball at=9.323,5.099,0.288 size=0.315,0.191,0.315 color=houseplant
+  ball at=9.208,5.041,0.310 size=0.230,0.153,0.230 color=houseplant
+  tube 10.958,1.360,-0.016 11.627,2.721,0.517 r=0.086 color=houseplant
+  tube 11.627,2.721,0.517 12.295,2.835,1.050 r=0.086 color=houseplant
+  ball at=12.131,2.940,0.919 size=0.356,0.210,0.356 color=houseplant
+  ball at=12.222,2.882,0.992 size=0.533,0.289,0.533 color=houseplant
+  ball at=12.314,2.823,1.065 size=0.629,0.333,0.629 color=houseplant
+  ball at=12.405,2.765,1.137 size=0.618,0.328,0.618 color=houseplant
+  ball at=12.496,2.706,1.210 size=0.503,0.276,0.503 color=houseplant
+  ball at=12.588,2.648,1.283 size=0.315,0.191,0.315 color=houseplant
+  ball at=12.679,2.589,1.356 size=0.230,0.153,0.230 color=houseplant
+  tube 10.958,1.360,-0.016 11.130,4.344,0.534 r=0.086 color=houseplant_light
+  tube 11.130,4.344,0.534 11.302,6.079,1.085 r=0.086 color=houseplant_light
+  ball at=11.240,6.184,0.884 size=0.356,0.210,0.356 color=houseplant_light
+  ball at=11.274,6.126,0.995 size=0.533,0.289,0.533 color=houseplant_light
+  ball at=11.309,6.068,1.107 size=0.629,0.333,0.629 color=houseplant_light
+  ball at=11.344,6.009,1.218 size=0.618,0.328,0.618 color=houseplant_light
+  ball at=11.379,5.951,1.330 size=0.503,0.276,0.503 color=houseplant_light
+  ball at=11.414,5.892,1.442 size=0.315,0.191,0.315 color=houseplant_light
+  ball at=11.449,5.834,1.553 size=0.230,0.153,0.230 color=houseplant_light
+  tube 10.958,1.360,-0.016 10.706,4.270,-0.549 r=0.086 color=houseplant
+  tube 10.706,4.270,-0.549 10.453,5.933,-1.081 r=0.086 color=houseplant
+  ball at=10.543,6.038,-0.891 size=0.356,0.210,0.356 color=houseplant
+  ball at=10.493,5.980,-0.997 size=0.533,0.289,0.533 color=houseplant
+  ball at=10.443,5.921,-1.102 size=0.629,0.333,0.629 color=houseplant
+  ball at=10.393,5.863,-1.208 size=0.618,0.328,0.618 color=houseplant
+  ball at=10.343,5.804,-1.314 size=0.503,0.276,0.503 color=houseplant
+  ball at=10.292,5.746,-1.419 size=0.315,0.191,0.315 color=houseplant
+  ball at=10.242,5.687,-1.525 size=0.230,0.153,0.230 color=houseplant
+  tube 10.958,1.360,-0.016 10.497,3.350,-0.604 r=0.086 color=houseplant
+  tube 10.497,3.350,-0.604 10.036,4.091,-1.192 r=0.086 color=houseplant
+  ball at=10.165,4.196,-1.027 size=0.356,0.210,0.356 color=houseplant
+  ball at=10.093,4.138,-1.119 size=0.533,0.289,0.533 color=houseplant
+  ball at=10.021,4.080,-1.211 size=0.629,0.333,0.629 color=houseplant
+  ball at=9.949,4.021,-1.303 size=0.618,0.328,0.618 color=houseplant
+  ball at=9.877,3.963,-1.395 size=0.503,0.276,0.503 color=houseplant
+  ball at=9.805,3.904,-1.487 size=0.315,0.191,0.315 color=houseplant
+  ball at=9.733,3.846,-1.579 size=0.230,0.153,0.230 color=houseplant
+  tube 10.958,1.360,-0.016 10.281,3.738,-0.086 r=0.086 color=houseplant_light
+  tube 10.281,3.738,-0.086 9.604,4.869,-0.156 r=0.086 color=houseplant_light
+  ball at=9.813,4.974,-0.134 size=0.356,0.210,0.356 color=houseplant_light
+  ball at=9.697,4.915,-0.146 size=0.533,0.289,0.533 color=houseplant_light
+  ball at=9.581,4.857,-0.158 size=0.629,0.333,0.629 color=houseplant_light
+  ball at=9.465,4.799,-0.170 size=0.618,0.328,0.618 color=houseplant_light
+  ball at=9.348,4.740,-0.182 size=0.503,0.276,0.503 color=houseplant_light
+  ball at=9.232,4.682,-0.194 size=0.315,0.191,0.315 color=houseplant_light
+  ball at=9.116,4.623,-0.206 size=0.230,0.153,0.230 color=houseplant_light
+  tube 10.958,1.360,-0.016 11.433,3.415,-0.579 r=0.086 color=houseplant
+  tube 11.433,3.415,-0.579 11.909,4.223,-1.141 r=0.086 color=houseplant
+  ball at=11.773,4.328,-0.980 size=0.356,0.210,0.356 color=houseplant
+  ball at=11.848,4.270,-1.069 size=0.533,0.289,0.533 color=houseplant
+  ball at=11.924,4.211,-1.159 size=0.629,0.333,0.629 color=houseplant
+  ball at=11.999,4.153,-1.248 size=0.618,0.328,0.618 color=houseplant
+  ball at=12.075,4.094,-1.337 size=0.503,0.276,0.503 color=houseplant
+  ball at=12.150,4.036,-1.426 size=0.315,0.191,0.315 color=houseplant
+  ball at=12.225,3.977,-1.516 size=0.230,0.153,0.230 color=houseplant
+  tube 10.958,1.360,-0.016 11.482,3.781,-0.440 r=0.086 color=houseplant
+  tube 11.482,3.781,-0.440 12.006,4.953,-0.863 r=0.086 color=houseplant
+  ball at=11.842,5.058,-0.731 size=0.356,0.210,0.356 color=houseplant
+  ball at=11.933,5.000,-0.804 size=0.533,0.289,0.533 color=houseplant
+  ball at=12.024,4.941,-0.878 size=0.629,0.333,0.629 color=houseplant
+  ball at=12.115,4.883,-0.951 size=0.618,0.328,0.618 color=houseplant
+  ball at=12.206,4.824,-1.025 size=0.503,0.276,0.503 color=houseplant
+  ball at=12.296,4.766,-1.098 size=0.315,0.191,0.315 color=houseplant
+  ball at=12.387,4.708,-1.172 size=0.230,0.153,0.230 color=houseplant
+  tube 10.958,1.360,-0.016 11.298,3.540,-0.645 r=0.086 color=houseplant_light
+  tube 11.298,3.540,-0.645 11.638,4.472,-1.274 r=0.086 color=houseplant_light
+  ball at=11.538,4.577,-1.089 size=0.356,0.210,0.356 color=houseplant_light
+  ball at=11.594,4.519,-1.191 size=0.533,0.289,0.533 color=houseplant_light
+  ball at=11.650,4.460,-1.294 size=0.629,0.333,0.629 color=houseplant_light
+  ball at=11.705,4.402,-1.397 size=0.618,0.328,0.618 color=houseplant_light
+  ball at=11.761,4.343,-1.500 size=0.503,0.276,0.503 color=houseplant_light
+  ball at=11.816,4.285,-1.603 size=0.315,0.191,0.315 color=houseplant_light
+  ball at=11.872,4.226,-1.705 size=0.230,0.153,0.230 color=houseplant_light
+  tube 10.958,1.360,-0.016 10.684,3.209,-0.738 r=0.086 color=houseplant
+  tube 10.684,3.209,-0.738 10.410,3.810,-1.459 r=0.086 color=houseplant
+  ball at=10.485,3.916,-1.262 size=0.356,0.210,0.356 color=houseplant
+  ball at=10.443,3.857,-1.371 size=0.533,0.289,0.533 color=houseplant
+  ball at=10.402,3.799,-1.481 size=0.629,0.333,0.629 color=houseplant
+  ball at=10.360,3.740,-1.590 size=0.618,0.328,0.618 color=houseplant
+  ball at=10.318,3.682,-1.699 size=0.503,0.276,0.503 color=houseplant
+  ball at=10.277,3.623,-1.808 size=0.315,0.191,0.315 color=houseplant
+  ball at=10.235,3.565,-1.917 size=0.230,0.153,0.230 color=houseplant
+  tube 10.958,1.360,-0.016 10.151,2.954,-0.132 r=0.086 color=houseplant
+  tube 10.151,2.954,-0.132 9.344,3.299,-0.247 r=0.086 color=houseplant
+  ball at=9.552,3.405,-0.217 size=0.356,0.210,0.356 color=houseplant
+  ball at=9.437,3.346,-0.234 size=0.533,0.289,0.533 color=houseplant
+  ball at=9.321,3.288,-0.250 size=0.629,0.333,0.629 color=houseplant
+  ball at=9.205,3.229,-0.267 size=0.618,0.328,0.618 color=houseplant
+  ball at=9.089,3.171,-0.283 size=0.503,0.276,0.503 color=houseplant
+  ball at=8.974,3.112,-0.300 size=0.315,0.191,0.315 color=houseplant
+  ball at=8.858,3.054,-0.316 size=0.230,0.153,0.230 color=houseplant
+  tube 10.958,1.360,-0.016 11.667,2.584,0.503 r=0.086 color=houseplant_light
+  tube 11.667,2.584,0.503 12.376,2.561,1.022 r=0.086 color=houseplant_light
+  ball at=12.206,2.666,0.898 size=0.356,0.210,0.356 color=houseplant_light
+  ball at=12.300,2.607,0.967 size=0.533,0.289,0.533 color=houseplant_light
+  ball at=12.395,2.549,1.036 size=0.629,0.333,0.629 color=houseplant_light
+  ball at=12.489,2.490,1.105 size=0.618,0.328,0.618 color=houseplant_light
+  ball at=12.583,2.432,1.174 size=0.503,0.276,0.503 color=houseplant_light
+  ball at=12.677,2.374,1.243 size=0.315,0.191,0.315 color=houseplant_light
+  ball at=12.772,2.315,1.312 size=0.230,0.153,0.230 color=houseplant_light
+  tube 10.958,1.360,-0.016 10.740,3.453,-0.713 r=0.086 color=houseplant
+  tube 10.740,3.453,-0.713 10.521,4.299,-1.409 r=0.086 color=houseplant
+  ball at=10.584,4.404,-1.208 size=0.356,0.210,0.356 color=houseplant
+  ball at=10.549,4.346,-1.319 size=0.533,0.289,0.533 color=houseplant
+  ball at=10.514,4.287,-1.431 size=0.629,0.333,0.629 color=houseplant
+  ball at=10.479,4.229,-1.542 size=0.618,0.328,0.618 color=houseplant
+  ball at=10.444,4.170,-1.654 size=0.503,0.276,0.503 color=houseplant
+  ball at=10.409,4.112,-1.765 size=0.315,0.191,0.315 color=houseplant
+  ball at=10.374,4.053,-1.877 size=0.230,0.153,0.230 color=houseplant
+  tube 10.958,1.360,-0.016 11.433,4.241,-0.374 r=0.086 color=houseplant
+  tube 11.433,4.241,-0.374 11.908,5.874,-0.731 r=0.086 color=houseplant
+  ball at=11.740,5.980,-0.605 size=0.356,0.210,0.356 color=houseplant
+  ball at=11.833,5.921,-0.675 size=0.533,0.289,0.533 color=houseplant
+  ball at=11.927,5.863,-0.746 size=0.629,0.333,0.629 color=houseplant
+  ball at=12.020,5.804,-0.816 size=0.618,0.328,0.618 color=houseplant
+  ball at=12.113,5.746,-0.886 size=0.503,0.276,0.503 color=houseplant
+  ball at=12.207,5.687,-0.956 size=0.315,0.191,0.315 color=houseplant
+  ball at=12.300,5.629,-1.027 size=0.230,0.153,0.230 color=houseplant
+  tube 10.958,1.360,-0.016 10.550,4.529,0.344 r=0.086 color=houseplant_light
+  tube 10.550,4.529,0.344 10.141,6.451,0.705 r=0.086 color=houseplant_light
+  ball at=10.299,6.556,0.566 size=0.356,0.210,0.356 color=houseplant_light
+  ball at=10.211,6.497,0.643 size=0.533,0.289,0.533 color=houseplant_light
+  ball at=10.124,6.439,0.720 size=0.629,0.333,0.629 color=houseplant_light
+  ball at=10.036,6.380,0.798 size=0.618,0.328,0.618 color=houseplant_light
+  ball at=9.948,6.322,0.875 size=0.503,0.276,0.503 color=houseplant_light
+  ball at=9.861,6.264,0.952 size=0.315,0.191,0.315 color=houseplant_light
+  ball at=9.773,6.205,1.030 size=0.230,0.153,0.230 color=houseplant_light
+  tube 10.958,1.360,-0.016 10.439,4.097,-0.354 r=0.086 color=houseplant
+  tube 10.439,4.097,-0.354 9.920,5.586,-0.691 r=0.086 color=houseplant
+  ball at=10.097,5.691,-0.577 size=0.356,0.210,0.356 color=houseplant
+  ball at=9.999,5.633,-0.640 size=0.533,0.289,0.533 color=houseplant
+  ball at=9.901,5.574,-0.704 size=0.629,0.333,0.629 color=houseplant
+  ball at=9.803,5.516,-0.768 size=0.618,0.328,0.618 color=houseplant
+  ball at=9.705,5.458,-0.832 size=0.503,0.276,0.503 color=houseplant
+  ball at=9.607,5.399,-0.895 size=0.315,0.191,0.315 color=houseplant
+  ball at=9.509,5.341,-0.959 size=0.230,0.153,0.230 color=houseplant
+  tube 10.958,1.360,-0.016 10.272,2.912,0.437 r=0.086 color=houseplant
+  tube 10.272,2.912,0.437 9.586,3.216,0.891 r=0.086 color=houseplant
+  ball at=9.762,3.321,0.775 size=0.356,0.210,0.356 color=houseplant
+  ball at=9.664,3.263,0.839 size=0.533,0.289,0.533 color=houseplant
+  ball at=9.567,3.204,0.904 size=0.629,0.333,0.629 color=houseplant
+  ball at=9.469,3.146,0.968 size=0.618,0.328,0.618 color=houseplant
+  ball at=9.372,3.088,1.033 size=0.503,0.276,0.503 color=houseplant
+  ball at=9.274,3.029,1.097 size=0.315,0.191,0.315 color=houseplant
+  ball at=9.177,2.971,1.162 size=0.230,0.153,0.230 color=houseplant
+  tube 10.958,1.360,-0.016 11.349,2.881,0.713 r=0.086 color=houseplant_light
+  tube 11.349,2.881,0.713 11.740,3.154,1.443 r=0.086 color=houseplant_light
+  ball at=11.641,3.259,1.257 size=0.356,0.210,0.356 color=houseplant_light
+  ball at=11.696,3.201,1.360 size=0.533,0.289,0.533 color=houseplant_light
+  ball at=11.751,3.142,1.463 size=0.629,0.333,0.629 color=houseplant_light
+  ball at=11.807,3.084,1.566 size=0.618,0.328,0.618 color=houseplant_light
+  ball at=11.862,3.025,1.669 size=0.503,0.276,0.503 color=houseplant_light
+  ball at=11.917,2.967,1.772 size=0.315,0.191,0.315 color=houseplant_light
+  ball at=11.972,2.908,1.875 size=0.230,0.153,0.230 color=houseplant_light
+  tube 10.958,1.360,-0.016 10.280,2.738,-0.532 r=0.086 color=houseplant
+  tube 10.280,2.738,-0.532 9.602,2.869,-1.048 r=0.086 color=houseplant
+  ball at=9.769,2.974,-0.921 size=0.356,0.210,0.356 color=houseplant
+  ball at=9.676,2.915,-0.992 size=0.533,0.289,0.533 color=houseplant
+  ball at=9.583,2.857,-1.063 size=0.629,0.333,0.629 color=houseplant
+  ball at=9.490,2.798,-1.133 size=0.618,0.328,0.618 color=houseplant
+  ball at=9.397,2.740,-1.204 size=0.503,0.276,0.503 color=houseplant
+  ball at=9.304,2.682,-1.275 size=0.315,0.191,0.315 color=houseplant
+  ball at=9.211,2.623,-1.346 size=0.230,0.153,0.230 color=houseplant
+  tube 10.958,1.360,-0.016 11.549,4.237,0.058 r=0.086 color=houseplant
+  tube 11.549,4.237,0.058 12.139,5.865,0.132 r=0.086 color=houseplant
+  ball at=11.930,5.970,0.106 size=0.356,0.210,0.356 color=houseplant
+  ball at=12.046,5.912,0.120 size=0.533,0.289,0.533 color=houseplant
+  ball at=12.162,5.854,0.135 size=0.629,0.333,0.629 color=houseplant
+  ball at=12.278,5.795,0.149 size=0.618,0.328,0.618 color=houseplant
+  ball at=12.394,5.737,0.164 size=0.503,0.276,0.503 color=houseplant
+  ball at=12.510,5.678,0.179 size=0.315,0.191,0.315 color=houseplant
+  ball at=12.626,5.620,0.193 size=0.230,0.153,0.230 color=houseplant
+  tube 10.958,1.360,-0.016 11.552,3.441,0.411 r=0.086 color=houseplant_light
+  tube 11.552,3.441,0.411 12.146,4.274,0.839 r=0.086 color=houseplant_light
+  ball at=11.975,4.380,0.716 size=0.356,0.210,0.356 color=houseplant_light
+  ball at=12.070,4.321,0.784 size=0.533,0.289,0.533 color=houseplant_light
+  ball at=12.164,4.263,0.853 size=0.629,0.333,0.629 color=houseplant_light
+  ball at=12.259,4.204,0.921 size=0.618,0.328,0.618 color=houseplant_light
+  ball at=12.354,4.146,0.989 size=0.503,0.276,0.503 color=houseplant_light
+  ball at=12.449,4.087,1.057 size=0.315,0.191,0.315 color=houseplant_light
+  ball at=12.544,4.029,1.126 size=0.230,0.153,0.230 color=houseplant_light
+  tube 10.958,1.360,-0.016 10.289,3.794,0.033 r=0.086 color=houseplant
+  tube 10.289,3.794,0.033 9.620,4.980,0.083 r=0.086 color=houseplant
+  ball at=9.830,5.086,0.067 size=0.356,0.210,0.356 color=houseplant
+  ball at=9.713,5.027,0.076 size=0.533,0.289,0.533 color=houseplant
+  ball at=9.596,4.969,0.084 size=0.629,0.333,0.629 color=houseplant
+  ball at=9.480,4.910,0.093 size=0.618,0.328,0.618 color=houseplant
+  ball at=9.363,4.852,0.101 size=0.503,0.276,0.503 color=houseplant
+  ball at=9.247,4.793,0.110 size=0.315,0.191,0.315 color=houseplant
+  ball at=9.130,4.735,0.119 size=0.230,0.153,0.230 color=houseplant
+  tube 10.958,1.360,-0.016 10.401,4.454,-0.030 r=0.086 color=houseplant
+  tube 10.401,4.454,-0.030 9.843,6.299,-0.043 r=0.086 color=houseplant
+  ball at=10.053,6.405,-0.038 size=0.356,0.210,0.356 color=houseplant
+  ball at=9.936,6.346,-0.041 size=0.533,0.289,0.533 color=houseplant
+  ball at=9.819,6.288,-0.043 size=0.629,0.333,0.629 color=houseplant
+  ball at=9.703,6.229,-0.046 size=0.618,0.328,0.618 color=houseplant
+  ball at=9.586,6.171,-0.049 size=0.503,0.276,0.503 color=houseplant
+  ball at=9.469,6.112,-0.052 size=0.315,0.191,0.315 color=houseplant
+  ball at=9.352,6.054,-0.054 size=0.230,0.153,0.230 color=houseplant
+  box at=-12.282,4.815,1.314 size=0.487,9.060,0.570 round=0.239 color=curtain
+  box at=-11.962,4.815,1.414 size=0.487,9.060,0.570 round=0.239 color=curtain
+  box at=-11.642,4.815,1.314 size=0.487,9.060,0.570 round=0.239 color=curtain
+  box at=-11.322,4.815,1.414 size=0.487,9.060,0.570 round=0.239 color=curtain
+  box at=-11.002,4.815,1.314 size=0.487,9.060,0.570 round=0.239 color=curtain
+  box at=-4.282,4.815,1.314 size=0.487,9.060,0.570 round=0.239 color=curtain
+  box at=-3.962,4.815,1.414 size=0.487,9.060,0.570 round=0.239 color=curtain
+  box at=-3.642,4.815,1.314 size=0.487,9.060,0.570 round=0.239 color=curtain
+  box at=-3.322,4.815,1.414 size=0.487,9.060,0.570 round=0.239 color=curtain
+  box at=-3.002,4.815,1.314 size=0.487,9.060,0.570 round=0.239 color=curtain
+  box at=-2.282,4.915,1.314 size=0.487,9.260,0.570 round=0.239 color=curtain
+  box at=-1.962,4.915,1.414 size=0.487,9.260,0.570 round=0.239 color=curtain
+  box at=-1.642,4.915,1.314 size=0.487,9.260,0.570 round=0.239 color=curtain
+  box at=-1.322,4.915,1.414 size=0.487,9.260,0.570 round=0.239 color=curtain
+  box at=-1.002,4.915,1.314 size=0.487,9.260,0.570 round=0.239 color=curtain
+  box at=9.718,4.915,1.314 size=0.487,9.260,0.570 round=0.239 color=curtain
+  box at=10.038,4.915,1.414 size=0.487,9.260,0.570 round=0.239 color=curtain
+  box at=10.358,4.915,1.314 size=0.487,9.260,0.570 round=0.239 color=curtain
+  box at=10.678,4.915,1.414 size=0.487,9.260,0.570 round=0.239 color=curtain
+  box at=10.998,4.915,1.314 size=0.487,9.260,0.570 round=0.239 color=curtain
+  tube -12.742,9.350,1.364 -2.542,9.350,1.364 r=0.136 color=walnut
+  tube -2.742,9.550,1.364 11.458,9.550,1.364 r=0.136 color=walnut
+part bit on main at=0,0.1,0
+  ball at=0,0,0 size=0.02 color=terracotta

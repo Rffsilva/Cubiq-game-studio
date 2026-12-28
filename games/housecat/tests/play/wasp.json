@@ -1,0 +1,474 @@
+{
+ "description": "A wasp finds the cat: the room is gone and the two of them fight",
+ "world": "house",
+ "bots": [
+  "tom"
+ ],
+ "steps": [
+  {
+   "ticks": 5,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 200,
+   "inputs": [
+    {
+     "bot": "tom",
+     "toward": [
+      24.8,
+      0,
+      31
+     ],
+     "run": true
+    }
+   ],
+   "until": {
+    "bot": "tom",
+    "arrived": true
+   }
+  },
+  {
+   "ticks": 2560,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 2,
+   "inputs": [
+    {
+     "bot": "tom",
+     "act": "primary"
+    }
+   ]
+  },
+  {
+   "ticks": 20,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 2,
+   "inputs": [
+    {
+     "bot": "tom",
+     "jump": true
+    }
+   ]
+  },
+  {
+   "ticks": 16,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 2,
+   "inputs": [
+    {
+     "bot": "tom",
+     "act": "primary"
+    }
+   ]
+  },
+  {
+   "ticks": 20,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 2,
+   "inputs": [
+    {
+     "bot": "tom",
+     "jump": true
+    }
+   ]
+  },
+  {
+   "ticks": 16,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 2,
+   "inputs": [
+    {
+     "bot": "tom",
+     "act": "primary"
+    }
+   ]
+  },
+  {
+   "ticks": 20,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 2,
+   "inputs": [
+    {
+     "bot": "tom",
+     "jump": true
+    }
+   ]
+  },
+  {
+   "ticks": 16,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 2,
+   "inputs": [
+    {
+     "bot": "tom",
+     "act": "primary"
+    }
+   ]
+  },
+  {
+   "ticks": 20,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 2,
+   "inputs": [
+    {
+     "bot": "tom",
+     "jump": true
+    }
+   ]
+  },
+  {
+   "ticks": 16,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 2,
+   "inputs": [
+    {
+     "bot": "tom",
+     "act": "primary"
+    }
+   ]
+  },
+  {
+   "ticks": 20,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 2,
+   "inputs": [
+    {
+     "bot": "tom",
+     "jump": true
+    }
+   ]
+  },
+  {
+   "ticks": 16,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 2,
+   "inputs": [
+    {
+     "bot": "tom",
+     "act": "primary"
+    }
+   ]
+  },
+  {
+   "ticks": 20,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 2,
+   "inputs": [
+    {
+     "bot": "tom",
+     "jump": true
+    }
+   ]
+  },
+  {
+   "ticks": 16,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 2,
+   "inputs": [
+    {
+     "bot": "tom",
+     "act": "primary"
+    }
+   ]
+  },
+  {
+   "ticks": 20,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 2,
+   "inputs": [
+    {
+     "bot": "tom",
+     "jump": true
+    }
+   ]
+  },
+  {
+   "ticks": 16,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 2,
+   "inputs": [
+    {
+     "bot": "tom",
+     "act": "primary"
+    }
+   ]
+  },
+  {
+   "ticks": 20,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 2,
+   "inputs": [
+    {
+     "bot": "tom",
+     "jump": true
+    }
+   ]
+  },
+  {
+   "ticks": 16,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 2,
+   "inputs": [
+    {
+     "bot": "tom",
+     "act": "primary"
+    }
+   ]
+  },
+  {
+   "ticks": 20,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 2,
+   "inputs": [
+    {
+     "bot": "tom",
+     "jump": true
+    }
+   ]
+  },
+  {
+   "ticks": 16,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 2,
+   "inputs": [
+    {
+     "bot": "tom",
+     "act": "primary"
+    }
+   ]
+  },
+  {
+   "ticks": 20,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 2,
+   "inputs": [
+    {
+     "bot": "tom",
+     "jump": true
+    }
+   ]
+  },
+  {
+   "ticks": 16,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 2,
+   "inputs": [
+    {
+     "bot": "tom",
+     "act": "primary"
+    }
+   ]
+  },
+  {
+   "ticks": 20,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 2,
+   "inputs": [
+    {
+     "bot": "tom",
+     "jump": true
+    }
+   ]
+  },
+  {
+   "ticks": 16,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 2,
+   "inputs": [
+    {
+     "bot": "tom",
+     "act": "primary"
+    }
+   ]
+  },
+  {
+   "ticks": 20,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 2,
+   "inputs": [
+    {
+     "bot": "tom",
+     "jump": true
+    }
+   ]
+  },
+  {
+   "ticks": 16,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  },
+  {
+   "ticks": 900,
+   "inputs": [
+    {
+     "bot": "tom"
+    }
+   ]
+  }
+ ],
+ "expect": [
+  {
+   "expect": "no_errors"
+  },
+  {
+   "expect": "heard",
+   "sound": "roar",
+   "bot": "tom"
+  },
+  {
+   "expect": "heard",
+   "sound": "wasp_roar",
+   "bot": "tom"
+  }
+ ]
+}

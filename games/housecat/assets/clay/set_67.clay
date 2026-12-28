@@ -1,0 +1,16 @@
+model set_67 "a piece of the house"
+output smooth size=512 faces=4000
+style anime outline=1
+color cabinet_blue #8fb3bd rough=1
+color cabinet_line #769ca8 rough=1
+color steel_soft #ccd2d3 rough=1
+part main at=0,0,0
+  box at=0.100,1.450,0.000 size=1.590,2.990,3.690 round=0.070 color=cabinet_blue
+  box at=-0.670,1.450,-0.950 size=0.170,2.690,1.490 round=0.070 color=cabinet_line
+  box at=-0.710,1.450,-0.950 size=0.170,2.390,1.250 round=0.070 color=cabinet_blue
+  ball at=-0.770,0.700,-0.550 size=0.250,0.250,0.250 color=steel_soft
+  box at=-0.670,1.450,0.750 size=0.170,2.690,1.490 round=0.070 color=cabinet_line
+  box at=-0.710,1.450,0.750 size=0.170,2.390,1.250 round=0.070 color=cabinet_blue
+  ball at=-0.770,0.700,1.150 size=0.250,0.250,0.250 color=steel_soft
+part bit on main at=0,0.1,0
+  ball at=0,0,0 size=0.02 color=cabinet_blue

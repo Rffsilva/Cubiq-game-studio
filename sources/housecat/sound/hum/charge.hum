@@ -1,0 +1,12 @@
+// Written by hand (the fights): this text is the source.
+meant power gathers before the blow
+gain 3.4
+length 1.0
+voice up
+  osc saw unison=5 detune=25
+  noise 0.4 color=white hp=1500
+  filter bp cut=700 res=0.3 env=2.4 a=0.85 d=0.1
+  amp 0.75 0.05 1 0.02
+  pitch slide=19
+  drive 0.35
+at 0 up D3 0.86 1
