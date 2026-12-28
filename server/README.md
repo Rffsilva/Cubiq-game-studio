@@ -18,11 +18,17 @@ game runs by itself: its own version, port, password, saves and memory limit.
    #!/bin/bash
    curl -fsSL https://raw.githubusercontent.com/Rffsilva/Cubiq-game-studio/main/server/setup.sh | bash -s -- loamhold 'the password'
    ```
+   No such field (OVHcloud, for one)? Log in to the new server and run there:
+
+   ```sh
+   curl -fsSL https://raw.githubusercontent.com/Rffsilva/Cubiq-game-studio/main/server/setup.sh | sudo bash -s -- loamhold 'the password'
+   ```
 3. Point `play.cubiqengine.com` at its IPv4 address: a DNS record of type A, in
    Cloudflare set to **DNS only** (the grey cloud: the orange one cannot carry the games).
 
-The games are on a few minutes later. If the server has a firewall, let the
-UDP ports of the table in.
+The games are on a few minutes later. Ubuntu's own firewall is taken care of;
+if the host has one of its own in front (a "security group" or "network
+firewall"), let the UDP ports of the table in there.
 
 ## What it does by itself
 

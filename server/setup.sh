@@ -7,8 +7,13 @@ BRANCH=${GAMES_BRANCH:-main}
 [ "$(id -u)" = 0 ] || { echo "run it as root" >&2; exit 1; }
 [ "$(uname -m)" = x86_64 ] || { echo "the engine needs an Intel or AMD computer (x86_64), this is $(uname -m)" >&2; exit 1; }
 export DEBIAN_FRONTEND=noninteractive
-apt-get update -q
-apt-get install -yq curl jq unzip ca-certificates unattended-upgrades libstdc++6
+# (a new computer may still be busy updating itself)
+for try in $(seq 30); do
+  apt-get update -q && break
+  [ "$try" -lt 30 ] || exit 1
+  sleep 10
+done
+apt-get -o DPkg::Lock::Timeout=600 install -yq curl jq unzip ca-certificates unattended-upgrades libstdc++6
 
 getent group gameserver >/dev/null || groupadd --system gameserver
 id gameserver >/dev/null 2>&1 || useradd --system --gid gameserver --home-dir /srv/games --shell /usr/sbin/nologin gameserver
