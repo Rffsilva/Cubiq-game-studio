@@ -20,13 +20,8 @@ craft, build and farm; run a town of villagers from above; wear twelve suits
 that fly, swing, burrow and leap; fight with thirteen class weapons; wake six
 bosses; and break five dead cities down to the ground. Alone or together.
 
-| Download | |
-|---|---|
-| **Mac** | [Loamhold 0.19.0 for Mac](https://github.com/Rffsilva/Loamhold/releases/download/loamhold-v0.19.0/Loamhold-0.19.0-mac.zip): open the zip, then open Loamhold |
-| **Windows** | [Loamhold 0.19.0 for Windows](https://github.com/Rffsilva/Loamhold/releases/download/loamhold-v0.19.0/Loamhold-0.19.0-windows.zip): unpack the zip, then run Loamhold |
-
-**[Loamhold has its own website](https://rffsilva.github.io/Loamhold/)** and its own
-[repository](https://github.com/Rffsilva/Loamhold), where it is made from now on.
+**[Download Loamhold for Mac or Windows](https://cubiqengine.com/loamhold/)** from its own
+website. It is made in its own [repository](https://github.com/Rffsilva/Loamhold) from now on.
 [How to play](https://github.com/Rffsilva/Loamhold/blob/main/game/README.md)
 
 ![Harrowgate, one of the dead cities](media/loamhold-harrowgate.jpg)
