@@ -1,0 +1,54 @@
+format = 1
+model = "2d79fefec6cdd7a4e6e30331a4c7b46a"
+size = [
+    13,
+    21,
+    2,
+]
+solid = 20
+description = "a bone bow at full draw"
+source = "written in Clay (assets/clay/tl_bonebow_drawn.clay)"
+created = "2026-12-26T23:56:38Z"
+materials = [
+    [
+    3383,
+    6,
+],
+    [
+    3384,
+    4,
+],
+    [
+    3370,
+    3,
+],
+    [
+    3372,
+    2,
+],
+    [
+    3381,
+    2,
+],
+    [
+    3371,
+    1,
+],
+    [
+    3387,
+    1,
+],
+    [
+    3534,
+    1,
+],
+]
+
+[fine]
+model = "7894f6b06e729b222886964cf46bddad"
+size = [
+    51,
+    84,
+    6,
+]
+detail = 4

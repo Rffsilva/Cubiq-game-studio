@@ -1,0 +1,38 @@
+format = 1
+model = "907108fa7c5708602f47b2e24fe35811"
+size = [
+    5,
+    14,
+    2,
+]
+solid = 6
+description = "a wood axe on a long shaft"
+source = "written in Clay (assets/clay/tl_axe.clay)"
+created = "2026-12-26T23:50:13Z"
+materials = [
+    [
+    4034,
+    2,
+],
+    [
+    4038,
+    2,
+],
+    [
+    4023,
+    1,
+],
+    [
+    4030,
+    1,
+],
+]
+
+[fine]
+model = "a2a7cef8194c1017a8bf692b2406e02d"
+size = [
+    19,
+    53,
+    5,
+]
+detail = 4

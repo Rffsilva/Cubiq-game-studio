@@ -1,0 +1,145 @@
+{
+  "description": "The Death Knight's skeleton goes to a city zombie by itself and fells it",
+  "world": "main",
+  "bots": [
+    "ana"
+  ],
+  "steps": [
+    {
+      "ticks": 30
+    },
+    {
+      "ticks": 4,
+      "inputs": [
+        {
+          "bot": "ana",
+          "click": "t_play"
+        }
+      ]
+    },
+    {
+      "ticks": 206
+    },
+    {
+      "ticks": 3,
+      "inputs": [
+        {
+          "bot": "ana",
+          "cheat": {
+            "teleport": [
+              36,
+              5.2,
+              18.5
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "ticks": 2,
+      "inputs": [
+        {
+          "bot": "ana",
+          "controls": {
+            "dev": true
+          }
+        }
+      ]
+    },
+    {
+      "ticks": 2,
+      "inputs": [
+        {
+          "bot": "ana",
+          "controls": {
+            "dev": false
+          }
+        }
+      ]
+    },
+    {
+      "ticks": 4,
+      "inputs": [
+        {
+          "bot": "ana",
+          "click": "tab_suits"
+        }
+      ]
+    },
+    {
+      "ticks": 4,
+      "inputs": [
+        {
+          "bot": "ana",
+          "click": "cl_12"
+        }
+      ]
+    },
+    {
+      "ticks": 4,
+      "inputs": [
+        {
+          "bot": "ana",
+          "click": "tab_creatures"
+        }
+      ]
+    },
+    {
+      "ticks": 4,
+      "inputs": [
+        {
+          "bot": "ana",
+          "click": "many_1"
+        }
+      ]
+    },
+    {
+      "ticks": 4,
+      "inputs": [
+        {
+          "bot": "ana",
+          "click": "zo_1"
+        }
+      ]
+    },
+    {
+      "ticks": 4,
+      "inputs": [
+        {
+          "bot": "ana",
+          "click": "close"
+        }
+      ]
+    },
+    {
+      "ticks": 10
+    },
+    {
+      "ticks": 3,
+      "inputs": [
+        {
+          "bot": "ana",
+          "act": "key4",
+          "aim": [
+            1,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "ticks": 300
+    }
+  ],
+  "expect": [
+    {
+      "expect": "no_errors"
+    },
+    {
+      "expect": "entity_count",
+      "kind": "zombie",
+      "count": 0
+    }
+  ]
+}

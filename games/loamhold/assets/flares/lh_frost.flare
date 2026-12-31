@@ -1,0 +1,9 @@
+flare lh_frost "a frost spell lands: a crown of ice stands a moment and breaks"
+color main #8fdcff
+color core #ffffff
+color edge #2f7fd6
+at 0 shard count=9 on=ground within=rim area=0.4..0.7 dir=up spread=55 face=stand turn=0 spin=0 speed=0 rise=0 follow=no size=0.14..0.26 stretch=0.5>4@0.08>4 width=0.8 life=0.55 color=main outline=0.02 eaten=0
+at 0 ring on=ground pos=0,0.05,0 face=ground size=0.4>2.6:out width=0.35>0.04 life=0.35
+at 0.55 shard count=14 on=ground within=floor area=0.8 pos=0,0.4,0 speed=2..5 size=0.04..0.12 lands life=0.4..0.7 color=main
+at 0-0.5 gleam rate=8 pos=0,0.2,0 area=0.8 follow=no size=0>0.3>0 life=0.2..0.3 color=core
+at 0 light size=6 amount=1.8>0 life=0.6

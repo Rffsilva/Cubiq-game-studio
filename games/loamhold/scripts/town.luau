@@ -5,12 +5,15 @@
 -- and buildings are in towns[p]. The view from above, where the player gives
 -- orders, is overview.luau; what lies on the ground to gather is nodes.luau.
 
+local sound = require("sound")
 local kit = require("kit/core")
+local saves = require("saves")
 local health = require("kit/health")
 local land = require("land")
 local bag = require("bag")
 local nodes = require("nodes")
 local combat = require("combat")
+local foes_of = require("foes")
 local walk = require("walk")
 local T = {}
 
@@ -421,7 +424,7 @@ local function bars(b, shut)
         local lo = if b.turn == 0 then { x = b.x + k + 0.25, y = b.y, z = b.z + 0.25 } else { x = b.x + 0.25, y = b.y, z = b.z + k + 0.25 }
         land.box(lo, { x = lo.x + 0.5, y = b.y + 4, z = lo.z + 0.5 }, if shut then "lib_wood_dark" else nil)
     end
-    game.sound(if shut then "door_shut" else "door_creak", middle_of(b), 0.25)
+    sound.at(if shut then "door_shut" else "door_creak", middle_of(b), 0.25)
 end
 
 -- What stands for itself in a finished building.
@@ -614,7 +617,7 @@ function T.build(t, kind, pos, who)
     local turn = turn_to({ x = at.x + def.size / 2, z = at.z + def.size / 2 }, if home then middle_of(home) else pos)
     local b = new_build(t, kind, at.x, at.y, at.z, turn)
     site(b)
-    game.sound("build", middle_of(b), 0.3, "planks")
+    sound.at("build", middle_of(b), 0.3, "planks")
     send_builders(t, b, who)
     return b
 end
@@ -875,7 +878,7 @@ function T.raze(t, b)
             t.stock[k] += n
         end
     end
-    game.sound("rock_break", middle_of(b), 0.2)
+    sound.at("rock_break", middle_of(b), 0.2)
     game.effect("poof", middle_of(b))
     wreck(t, b)
     return nil
@@ -907,6 +910,9 @@ local function add_unit(t, kind, pos, hp)
     local u = { id = id, n = t.count, kind = kind, def = def, t = t, job = { type = "idle" }, carry = nil, wait = 0, next_hit = 0, lost = 0 }
     table.insert(t.units, u)
     t.by_id[id] = u
+    if def.soldier then
+        foes_of.arm(id, if kind == "archer" then "bow" else "sword")
+    end
     return u
 end
 
@@ -927,9 +933,53 @@ function T.order(t, u, job)
     t.dirty = true
 end
 
--- The "work" clip of assets/rigs/town_villager.toml: how long one swing lasts,
--- and when the tool lands in it. Change these when the clip changes.
-local SWING, BLOW = 1.3, 1.1
+-- Each kind of work has its own clip in assets/rigs/town_villager.toml (from
+-- assets/motions/town_villager/*.kata) and its own tool: how long one swing
+-- lasts, when it lands, and how the tool sits in the hand. Change these when
+-- a clip changes.
+local TURN = { 180, -75, -180 }
+local WORK = {
+    chop = { swing = 1.2, blow = 0.66, tool = "tl_axe", offset = { x = 0.079, y = -0.038, z = -0.004 } },
+    mine = { swing = 1.3, blow = 0.7, tool = "tl_pick", offset = { x = 0.069, y = -0.036, z = -0.004 } },
+    hoe = { swing = 1.6, blow = 0.7, tool = "tl_hoe", offset = { x = 0.084, y = -0.039, z = -0.004 } },
+    hammer = { swing = 0.8, blow = 0.42, tool = "tl_hammer", offset = { x = 0.089, y = -0.041, z = -0.004 } },
+    gather = { swing = 1.5, blow = 0.55, tool = "tl_basket", part = "hand_l" },
+}
+local DUST = { chop = "bark", mine = "stone", hoe = "dirt", hammer = "planks" }
+local DOES = { wood = "chop", stone = "mine", gold = "mine", food = "gather" }
+
+-- The clip for what a villager is set to do.
+local function doing(u)
+    local job = u.job
+    return if job.type == "gather" then DOES[job.res] elseif job.type == "farm" then "hoe" elseif job.type == "build" then "hammer" else nil
+end
+
+-- The tool in the hand and the load on the back: put on only when they change.
+local function carry_gear(u)
+    if u.def.soldier or not game.entity(u.id) then
+        return
+    end
+    local w = WORK[doing(u) or ""]
+    local tool = w and w.tool
+    if u.tool ~= tool then
+        if u.tool then
+            game.detach(u.id, u.tool_part)
+        end
+        u.tool, u.tool_part = tool, w and (w.part or "hand_r")
+        if tool then
+            game.attach(u.id, u.tool_part, tool, { offset = w.offset, turn = if w.offset then TURN else nil })
+        end
+    end
+    local load = u.carry and u.carry.n >= 3 and u.carry.res or nil
+    if u.load ~= load then
+        u.load = load
+        if load then
+            game.attach(u.id, "chest", "ld_" .. load, { offset = { x = -0.27, y = 0.14, z = 0 } })
+        else
+            game.detach(u.id, "chest")
+        end
+    end
+end
 -- Players see others move this much late (the engine smooths them), but hear a
 -- sound at once: the sound of a blow waits as long.
 local SEEN_LATE = 0.1
@@ -937,7 +987,7 @@ local SEEN_LATE = 0.1
 local function clip(u, name)
     if u.clip ~= name then
         u.clip = name
-        u.beat = if name == "work" then game.time() + BLOW else nil
+        u.beat = if WORK[name] then game.time() + WORK[name].blow else nil
         pcall(game.play, u.id, name)
     end
 end
@@ -1161,9 +1211,9 @@ function work.gather(t, u, e, now)
     end
     job.at = { x = node.x, y = node.y, z = node.z }
     if go(u, e, beside(u, node), 1) then
-        if u.clip ~= "work" then
+        if u.clip ~= doing(u) then
             face(u, e, node)
-            clip(u, "work")
+            clip(u, doing(u))
             u.wait = now + BETWEEN[job.res]
         elseif now >= u.wait then
             u.wait = now + BETWEEN[job.res]
@@ -1196,9 +1246,9 @@ function work.farm(t, u, e, now)
     local k = u.n % 4
     local at = { x = b.x + (if k % 2 == 0 then 2.5 else 4.5), y = b.y, z = b.z + (if k < 2 then 2 else 5) }
     if go(u, e, at, 0.9) then
-        if u.clip ~= "work" then
+        if u.clip ~= doing(u) then
             face(u, e, middle_of(b))
-            clip(u, "work")
+            clip(u, doing(u))
             u.wait = now + 1
         elseif now >= u.wait then
             u.wait = now + 1
@@ -1243,9 +1293,9 @@ function work.build(t, u, e, now)
         u.job.at, u.job.of = edge_of(b, e.pos, u.n), b
     end
     if go(u, e, u.job.at, 1.6) then
-        if u.clip ~= "work" then
+        if u.clip ~= doing(u) then
             face(u, e, middle_of(b))
-            clip(u, "work")
+            clip(u, doing(u))
             u.wait = now
         end
         local dt = math.min(0.5, now - (u.worked or now))
@@ -1256,7 +1306,7 @@ function work.build(t, u, e, now)
             raise(b)
             if b.prog >= 1 then
                 finish(t, b)
-                game.sound("build", middle_of(b), 0.4, "planks")
+                sound.at("build", middle_of(b), 0.4, "planks")
                 if b.kind ~= "wall" then
                     host.note(t.p, def.name .. " is ready")
                     game.track("built_" .. b.kind, t.p)
@@ -1332,11 +1382,11 @@ local function fight(t, u, e, now)
             u.next_hit = now + def.every
             face(u, e, target.pos)
             u.clip = "fight"
-            pcall(game.play, u.id, if def.range > 4 then "shoot" else "attack")
+            pcall(game.play, u.id, if def.range > 4 then "shoot" else "attack", { once = true, fade = 0.08 })
             if def.range > 4 then
                 local from = { x = e.pos.x, y = e.pos.y + 1.4, z = e.pos.z }
                 game.shoot({ from = from, dir = { x = target.pos.x - from.x, y = target.pos.y + 0.8 - from.y + d * 0.04, z = target.pos.z - from.z }, speed = 28, gravity = 5, owner = u.id, damage = 0, model = "p_arrow", sound = "" })
-                game.sound("bow_shot", e.pos, 0.18)
+                sound.at("bow_shot", e.pos, 0.18)
                 local id = target.id
                 game.after(d / 28, function()
                     if game.entity(id) then
@@ -1344,9 +1394,15 @@ local function fight(t, u, e, now)
                     end
                 end)
             else
-                game.effect("hit", { x = target.pos.x, y = target.pos.y + 0.9, z = target.pos.z })
-                game.sound("sword_hit", e.pos, 0.16)
-                game.damage(target.id, def.damage, u.id)
+                local id = target.id
+                game.after(0.2, function() -- when the blade gets there
+                    local o = game.entity(id)
+                    if o and game.entity(u.id) then
+                        game.effect("hit", { x = o.pos.x, y = o.pos.y + 0.9, z = o.pos.z })
+                        sound.at("sword_hit", o.pos, 0.16)
+                        game.damage(id, def.damage, u.id)
+                    end
+                end)
             end
         end
     else
@@ -1399,6 +1455,7 @@ local function think(t, u, now)
         clip(u, nil)
     end
     work[u.job.type](t, u, e, now)
+    carry_gear(u)
 end
 
 -- Can the player hear this (a town works on when they are far off)?
@@ -1410,11 +1467,18 @@ end
 -- The tool of `u` lands: its sound. With many at work each is heard only every
 -- few swings, and never two at the same moment: a murmur, not a machine.
 local function strike(t, u, now)
-    if u.clip ~= "work" then
+    local w = WORK[u.clip]
+    if not w then
         u.beat = nil
         return
     end
-    u.beat += SWING
+    u.beat += w.swing
+    if u.clip ~= "gather" and game.entity(u.id) and T.heard(t, game.entity(u.id).pos) then
+        -- chips fly where the tool lands
+        local at, way = game.entity(u.id).pos, math.rad(game.entity(u.id).yaw)
+        local low = u.clip == "hoe"
+        game.effect("dust", { x = at.x + math.cos(way) * 0.95, y = at.y + (if low then 0.1 else 0.9), z = at.z + math.sin(way) * 0.95 }, { x = -math.cos(way), y = 0.6, z = -math.sin(way) }, DUST[u.clip])
+    end
     u.swings = (u.swings or u.n) + 1
     local s = SOUND[if u.job.type == "gather" then u.job.res else u.job.type]
     if not s or u.swings % math.ceil((t.busy or 1) / 4) ~= 0 then
@@ -1428,7 +1492,7 @@ local function strike(t, u, now)
         t.struck = now
         -- (sent on its way now, so the last blow before walking off is heard too)
         game.after(SEEN_LATE, function()
-            game.sound(s[1], e.pos, s[3] * (0.75 + math.random() * 0.4), s[2])
+            sound.at(s[1], e.pos, s[3] * (0.75 + math.random() * 0.4), s[2])
         end)
     end
 end
@@ -1469,7 +1533,7 @@ game.on("tick", function(dt)
                     raise(b)
                     if b.prog >= 1 then
                         finish(t, b)
-                        game.sound("bell", middle_of(b), 0.3)
+                        sound.at("bell", middle_of(b), 0.3)
                         T.settled(t)
                     end
                 elseif b.queue[1] then
@@ -1480,7 +1544,7 @@ game.on("tick", function(dt)
                         if b.queue[1] then
                             b.left = U[b.queue[1]].time
                         end
-                        game.sound("door_creak", middle_of(b), 0.2)
+                        sound.at("door_creak", middle_of(b), 0.2)
                         game.track("hired_" .. kind, t.p)
                         local r = b.rally
                         if r then
@@ -1561,7 +1625,7 @@ game.every(0.4, function()
                 if target and game.entity(target.id) then
                     b.next = now + 1.2
                     game.shoot({ from = { x = from.x, y = from.y + 0.6, z = from.z }, dir = { x = target.pos.x - from.x, y = target.pos.y + 0.6 - from.y, z = target.pos.z - from.z }, speed = 32, gravity = 2, damage = 0, model = "p_arrow", sound = "" })
-                    game.sound("bow_shot", from, 0.25)
+                    sound.at("bow_shot", from, 0.25)
                     game.after(best / 32, function()
                         if game.entity(target.id) then
                             game.damage(target.id, 10)
@@ -1596,7 +1660,7 @@ end)
 function T.hurt(b, n, pos)
     local t = b.t
     b.hp -= n
-    game.sound("dig", pos, 0.25, "rock")
+    sound.at("dig", pos, 0.25, "rock")
     game.effect("earth_hit", { x = pos.x, y = pos.y + 1, z = pos.z })
     T.alarm(t, "Raiders are breaking your " .. string.lower(B[b.kind].name) .. "!")
     if b.hp <= 0 then
@@ -1604,7 +1668,7 @@ function T.hurt(b, n, pos)
             b.hp = 1 -- it holds, whatever happens
         else
             game.effect("explosion", middle_of(b))
-            game.sound("rock_break", middle_of(b), 0.35)
+            sound.at("rock_break", middle_of(b), 0.35)
             host.note(t.p, "Your " .. string.lower(B[b.kind].name) .. " fell")
             wreck(t, b)
         end
@@ -1616,7 +1680,7 @@ function T.alarm(t, text)
     if now > (t.alarmed or 0) then
         t.alarmed = now + 12
         host.note(t.p, text)
-        game.sound_to(t.p, "bell", 0.25)
+        sound.to(t.p, "bell", 0.25)
     end
 end
 
@@ -1711,7 +1775,7 @@ local function save_list(p, key, list, per, most)
         for k = (i - 1) * per + 1, math.min(#list, i * per) do
             table.insert(part, list[k])
         end
-        game.set_data(p, key .. i, if #part > 0 then table.concat(part) else nil)
+        saves.set_data(p, key .. i, if #part > 0 then table.concat(part) else nil)
     end
 end
 
@@ -1722,7 +1786,7 @@ function T.save(p)
     end
     t.dirty, t.saved = false, game.time()
     local s = t.stock
-    game.set_data(p, "town", string.format("%d,%d,%d,%d,%d", s.food, s.wood, s.stone, s.gold, t.nights or 0))
+    saves.set_data(p, "town", string.format("%d,%d,%d,%d,%d", s.food, s.wood, s.stone, s.gold, t.nights or 0))
     local list = {}
     for _, b in t.builds do
         table.insert(list, num(NUMBER[b.kind], 1) .. num(b.x + 100000, 3) .. num(b.z + 100000, 3) .. num(b.y + 64, 2) .. num(b.turn, 1) .. num(b.len or 0, 1) .. num(math.ceil(60 * math.max(0, b.hp) / b.max), 1) .. num(math.floor(60 * b.prog), 1))
@@ -1754,7 +1818,7 @@ end
 local function read_list(p, key, per, most)
     local out = {}
     for i = 1, most do
-        local text = game.data(p, key .. i)
+        local text = saves.data(p, key .. i)
         for at = 1, #(text or "") - per + 1, per do
             table.insert(out, string.sub(text, at, at + per - 1))
         end
@@ -1765,7 +1829,7 @@ end
 -- Before land.restore: the buildings and felled trees are queued first, so
 -- that what the player changed afterwards goes on top.
 function T.restore(p)
-    local text = game.data(p, "town")
+    local text = saves.data(p, "town")
     if not text then
         return false
     end

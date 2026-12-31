@@ -1,0 +1,18 @@
+// music_compose: calm, slow, soft, smooth, no drums, in C
+meant calm, slow, soft, smooth, no drums, in C
+tempo 60
+key C major
+loop
+reverb 0.12
+gain -6.0
+
+voice melody = bell
+voice chords = pad
+voice low = bass
+voice arp = harp
+  delay 3/16 0.25 0.2
+
+melody vol=-2: | A5! E5? E5 D5? D5 - D5 E5? | E6! D6? C6 A5? A5 A5? A5 D6? | D6! A5? A5 G5? G5 - G5 A5? | A5! E5? E5 D5? E5 - E5 C5? |
+chords vol=-8: | [C3 E3 G3] | [A3 C4 E4] | [F3 A3 C4] | [C3 E3 G3] |
+arp vol=-7: | C4! E4? G4 G4? G4 E4? G4 E4? | A4! C5? E5 A5? E5 C5? E5 C5? | F4! A4? C5 C5? C5 A4? C5 A4? | C4! E4? G4 G4? G4 E4? G4 E4? |
+low vol=-4: | C2! - - - - - - . | A2! - - - - - - . | F2! - - - - - - . | C2! - - - - - - . |

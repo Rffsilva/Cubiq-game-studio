@@ -1,0 +1,93 @@
+model warden "the Warden: keeper of the hold, old dark plate grown over with moss, a horned helm and a heartstone burning in the chest"
+style painted round=0.01
+color iron #4a4f5c to=#2e323c along=down rough=0.45 metal=0.7
+color plate #6d7484 rough=0.4 metal=0.7
+color trim #b0843c rough=0.4 metal=0.8
+color dark #17181d rough=0.9
+color cloth #6b2a24 to=#3a1614 along=down rough=0.95
+color moss #5e7a3a rough=1 surface=fur size=0.05 depth=0.003
+color horn #d8c8a4 to=#6b5338 along=tip rough=0.6
+color ember #ffa030 glow=1
+part hips at=0,0.82,0
+  box at=0,0.06,0 size=0.26,0.18,0.36 round=0.03 color=dark
+  box at=0,0.14,0 size=0.3,0.06,0.4 round=0.02 color=trim
+  hull 0.13,0.12,-0.1 0.13,0.12,0.1 0.19,-0.14,-0.08 0.19,-0.14,0.08 0.16,-0.2,0 0.1,0.1,0 color=plate
+  hull 0.1,0.12,0.13 -0.1,0.12,0.13 0.11,-0.1,0.23 -0.11,-0.1,0.23 0.09,0.1,0.21 -0.09,0.1,0.21 pair color=iron
+  tube -0.13,0.12,0 -0.18,-0.25,0 -0.2,-0.6,0 r=0.17x0.02,0.2x0.02,0.21x0.012 color=cloth
+part belly on hips at=0,0.16,0
+  box at=0,0.08,0 size=0.26,0.2,0.36 round=0.05 color=dark
+  box at=0.02,0.04+0.07*i,0 size=0.29,0.055,0.38-0.01*i round=0.02 copies=3 color=iron
+part torso on belly at=0,0.17,0
+  box at=0,0.13,0 size=0.32,0.3,0.46 round=0.07 color=iron
+  box at=0.12,0.15,0.11 size=0.16,0.2,0.2 round=0.05 pair color=plate
+  ring r=0.075 thick=0.035,0.04 at=0.205,0.14,0 turn=90,0,0 color=trim
+  ball at=0.195,0.14,0 size=0.07,0.12,0.12 color=ember
+  tube 0.2,0.07,0.03 0.18,0.0,0.08 0.17,-0.03,0.13 r=0.012,0.01,0.006 pair color=ember
+  ring r=0.13,0.15 thick=0.05,0.07 at=0,0.27,0 color=trim
+  ball at=-0.05,0.27,0.17 size=0.2,0.1,0.18 pair color=moss
+  tube -0.16,0.24,0 -0.22,-0.1,0 -0.27,-0.42,0 r=0.22x0.025,0.25x0.025,0.26x0.012 color=cloth
+part head on torso at=0,0.258,0
+  box at=0,0.15,0 size=0.29,0.3,0.28 round=0.06 color=iron
+  box at=0.03,0.05,0 size=0.29,0.12,0.24 round=0.04 color=plate
+  box at=0.135,0.17,0 size=0.06,0.05,0.24 round=0.01 color=dark
+  box at=0.15,0.17,0.06 size=0.05,0.03,0.07 pair color=ember
+  box at=0.155,0.13,0 size=0.035,0.24,0.03 round=0.01 color=trim
+  box at=0.165,0.03,0.03+0.035*i size=0.03,0.07,0.012 copies=2 pair color=dark
+part hat on head at=0,0,0
+  ring r=0.155,0.15 thick=0.03,0.05 at=0,0.24,0 color=trim
+  tube 0.02,0.24,0.14 0,0.27,0.27 0.04,0.38,0.33 0.1,0.5,0.3 r=0.045,0.042,0.03,0.006 pair color=horn
+  hull 0.13,0.24,-0.03 0.13,0.24,0.03 0.17,0.24,0 0.15,0.4,0 color=trim
+  ball at=-0.03,0.3,0 size=0.22,0.07,0.2 color=moss
+part arm_l on torso at=0,0.22,-0.28
+  tube 0,0,0 0,-0.24,0 r=0.075,0.065 color=dark
+  ball at=0,0.03,-0.02 size=0.27,0.2,0.24 color=plate
+  ball at=0,-0.04,-0.03 size=0.25,0.14,0.21 color=iron
+  ring r=0.115,0.1 thick=0.02,0.03 at=0,-0.08,-0.03 color=trim
+  hull 0.04,0.08,-0.05 -0.04,0.08,-0.05 0,0.08,-0.1 0,0.22,-0.11 color=horn
+  ball at=-0.04,0.11,0.01 size=0.16,0.06,0.13 color=moss
+part elbow_l on arm_l at=0,-0.25,0
+  tube 0,0,0 0,-0.18,0 r=0.06,0.055 color=dark
+  tube 0,-0.03,0 0,-0.19,0 r=0.085,0.068 color=iron flat
+  ball at=-0.03,0,0 size=0.15,0.13,0.15 color=plate
+  ring r=0.072 thick=0.02,0.025 at=0,-0.18,0 color=trim
+part hand_l on elbow_l at=0,-0.202,0
+  box at=0.005,-0.06,0 size=0.12,0.13,0.11 round=0.03 color=plate
+  box at=0.05,-0.09,0.036-0.036*i size=0.05,0.07,0.028 round=0.01 copies=3 color=iron
+part arm_r on torso at=0,0.22,0.28
+  tube 0,0,0 0,-0.24,0 r=0.075,0.065 color=dark
+  ball at=0,0.03,0.02 size=0.27,0.2,0.24 color=plate
+  ball at=0,-0.04,0.03 size=0.25,0.14,0.21 color=iron
+  ring r=0.115,0.1 thick=0.02,0.03 at=0,-0.08,0.03 color=trim
+  hull 0.04,0.08,0.05 -0.04,0.08,0.05 0,0.08,0.1 0,0.22,0.11 color=horn
+part elbow_r on arm_r at=0,-0.25,0
+  tube 0,0,0 0,-0.18,0 r=0.06,0.055 color=dark
+  tube 0,-0.03,0 0,-0.19,0 r=0.085,0.068 color=iron flat
+  ball at=-0.03,0,0 size=0.15,0.13,0.15 color=plate
+  ring r=0.072 thick=0.02,0.025 at=0,-0.18,0 color=trim
+part hand_r on elbow_r at=0,-0.202,0
+  box at=0.005,-0.06,0 size=0.12,0.13,0.11 round=0.03 color=plate
+  tube -0.2,-0.07,0 0.62,-0.07,0 r=0.022,0.022 color=dark flat
+  ball at=-0.2,-0.07,0 size=0.07,0.07,0.07 color=trim
+  ball at=0.62,-0.07,0 size=0.17,0.15,0.15 color=ember
+  box at=0.62,-0.07+0.075*sin(i*60),0.075*cos(i*60) size=0.2,0.05,0.05 round=0.01 copies=6 color=plate
+  hull 0.7,-0.1,0 0.7,-0.04,0 0.7,-0.07,0.03 0.7,-0.07,-0.03 0.82,-0.07,0 color=trim
+part leg_l on hips at=0,0,-0.1
+  tube 0,0,0 0,-0.38,0 r=0.085,0.07 color=dark
+  tube 0.015,-0.06,-0.01 0.015,-0.32,-0.005 r=0.1,0.083 color=iron flat
+part knee_l on leg_l at=0,-0.394,0
+  tube 0,0,0 0,-0.3,0 r=0.068,0.06 color=dark
+  tube 0.01,-0.05,0 0.005,-0.29,0 r=0.09,0.075 color=plate flat
+  ball at=0.035,0.01,0 size=0.15,0.15,0.16 color=trim
+part foot_l on knee_l at=0,-0.326,0
+  box at=0.04,-0.05,0 size=0.26,0.09,0.15 round=0.03 color=iron
+  box at=0.14,-0.06,0 size=0.09,0.07,0.13 round=0.02 color=plate
+part leg_r on hips at=0,0,0.1
+  tube 0,0,0 0,-0.38,0 r=0.085,0.07 color=dark
+  tube 0.015,-0.06,0.01 0.015,-0.32,0.005 r=0.1,0.083 color=iron flat
+part knee_r on leg_r at=0,-0.394,0
+  tube 0,0,0 0,-0.3,0 r=0.068,0.06 color=dark
+  tube 0.01,-0.05,0 0.005,-0.29,0 r=0.09,0.075 color=plate flat
+  ball at=0.035,0.01,0 size=0.15,0.15,0.16 color=trim
+part foot_r on knee_r at=0,-0.326,0
+  box at=0.04,-0.05,0 size=0.26,0.09,0.15 round=0.03 color=iron
+  box at=0.14,-0.06,0 size=0.09,0.07,0.13 round=0.02 color=plate

@@ -1,0 +1,8 @@
+body human height=1.75
+length 1.2
+pose s: spine bend=12; chest bend=8; arms swing=40; elbows bend=30
+at 0 s
+at 0.2 s out: spine bend=-14; chest bend=-10; head bend=-20; arms swing=20 spread=40; knees bend=25; legs swing=12
+at 0.55 s: hips bend=-40 fwd=-0.35 up=-0.42; spine bend=-6; arms swing=60 spread=50; legs swing=45; knees bend=70
+at 0.85 s: hips bend=-88 fwd=-0.7 up=-0.74; spine bend=0; chest bend=0; arms swing=10 spread=70; legs swing=6 spread=10; knees bend=14; head lean=20
+at 1.2 same stop

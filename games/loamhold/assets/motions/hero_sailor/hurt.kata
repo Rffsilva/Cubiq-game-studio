@@ -1,0 +1,8 @@
+body human height=1.75
+lag 0.02
+in_place
+at 0 : spine bend=0; foot_r at=0.12,0,0.13; foot_l at=-0.16,0,-0.13
+at 0.07 same linear: spine bend=-16 twist=-14; chest bend=-12 twist=-10; neck bend=-18; arms swing=26 spread=30; elbows bend=60; hips fwd=-0.05 up=-0.03; foot_r at=0.12,0,0.13; foot_l at=-0.2,0,-0.13
+at 0.14 same
+at 0.36 stand stop: foot_r at=0.12,0,0.13; foot_l at=-0.16,0,-0.13
+length 0.36

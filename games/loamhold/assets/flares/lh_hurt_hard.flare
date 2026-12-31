@@ -1,0 +1,5 @@
+flare lh_hurt_hard "you are hit hard"
+color main #d01010
+at 0 flash amount=0.34>0 life=0.34 color=main
+at 0 split amount=0.014>0 life=0.24
+at 0 blur amount=0.05>0 life=0.2

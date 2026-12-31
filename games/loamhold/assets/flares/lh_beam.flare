@@ -1,0 +1,6 @@
+flare lh_beam "a short beam from the hand to the foe, nothing big near the hand"
+color main #ffd45a
+color core #fffdf4
+at 0 beam to=target size=0.04>0.17@0.1>0.12@0.5>0 reach=0>1@0.12>1 from=0>0@0.7>1 rough=0.3 flow=4 life=0.5
+at 0.05 spark on=target count=12 speed=3..8 size=0.06>0.02 life=0.2..0.35 color=core>main
+at 0.05 light on=target size=6 amount=2>0 life=0.4

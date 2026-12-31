@@ -1,0 +1,72 @@
+model hero_scholar "a silver haired scholar in a long blue robe with round glasses"
+style painted round=0.01
+color robe #31466f rough=0.95
+color dark #1f2c4a rough=0.95
+color gold #d9b45a metal=0.4
+color cream #efe2c6 rough=0.95
+color hair #c9c8cf rough=0.95
+color book #8a3a34 rough=0.95
+color boot #3a2a24 rough=0.95
+color sole #1c1512 rough=0.95
+color skin #c98f6a rough=0.95
+color blush #b87a5a rough=0.95
+color mouth #a3604e rough=0.95
+color brow #9a99a3 rough=0.95
+color eyes #241812 rough=0.95
+color glass #c79a3c rough=0.95
+color white_eye #f4efe6 rough=0.6
+part hips at=0,0.82,0
+  box at=0,0.07,0 size=0.23,0.2,0.36 round=0.05 color=robe
+  box at=0,-0.03,0 size=0.29,0.24,0.42 top=0.8 round=0.03 color=robe
+  box at=0.128,-0.03,0 size=0.045,0.25,0.07 round=0 color=gold
+  box at=0,0.125,0 size=0.25,0.05,0.385 round=0.02 color=dark
+  box at=0.02,0.0,0.225 size=0.17,0.2,0.06 round=0.01 color=book
+  box at=0.02,0.0,0.228 size=0.15,0.17,0.07 round=0 color=cream
+  box at=0.02,0.0,0.258 size=0.17,0.2,0.016 round=0 color=book
+  box at=0.02,0.0,0.266 size=0.05,0.06,0.012 round=0 color=gold
+part belly on hips at=0,0.16,0
+  box at=0,0.09,0 size=0.22,0.24,0.35 round=0.06 color=robe
+  box at=0.108,0.09,0 size=0.025,0.24,0.07 round=0 color=gold
+part torso on belly at=0,0.17,0
+  box at=0,0.12,0 size=0.24,0.3,0.4 round=0.08 color=robe
+  box at=0.12,0.08,0 size=0.025,0.22,0.07 round=0 color=gold
+  box at=0,0.225,0 size=0.27,0.09,0.42 round=0.045 color=cream
+  hull 0.1,0.24,0.14 0.1,0.24,0.02 0.14,0.1,0.075 0.15,0.12,0.06 0.13,0.23,0.09 pair color=cream
+  cyl at=0.01,0.265,0 r=0.062 height=0.06 color=dark
+part head on torso at=0,0.258,0
+  box at=0,0.13,0 size=0.21,0.24,0.2 round=0.05 color=skin
+  box at=0.03,0.12,0 size=0.205,0.215,0.2 round=0.035 color=skin
+  ball at=0.0,0.12,0.10500000000000001 size=0.05,0.06,0.03 pair color=skin
+  box at=0.138,0.11,0 size=0.03,0.045,0.034 round=0.008 color=blush
+  box at=0.128,0.138,0.05 size=0.03,0.034,0.05 round=0 pair color=white_eye
+  box at=0.131,0.138,0.043000000000000003 size=0.032,0.036,0.028 round=0 pair color=eyes
+  box at=0.128,0.176,0.05 size=0.034,0.017,0.05 round=0 pair color=brow
+  box at=0.127,0.062,0 size=0.028,0.016,0.065 round=0 color=mouth
+  box at=-0.045,0.155,0 size=0.2,0.24,0.235 round=0.075 color=hair
+  box at=0.03,0.25,0 size=0.2,0.055,0.225 round=0.025 color=hair
+  box at=0.103,0.235,0.06 size=0.05,0.04,0.09 round=0.015 pair color=hair
+  box at=0.03,0.18,0.11 size=0.07,0.11,0.024 round=0.01 pair color=hair
+  ball at=-0.17,0.09,0 size=0.13,0.14,0.15 color=hair
+  tube -0.18,0.15,-0.1 -0.17,0.06,0.1 r=0.01 color=gold
+  ring r=0.04 thick=0.014 at=0.147,0.138,0.05 turn=90,0,0 pair color=glass
+  box at=0.147,0.145,0 size=0.016,0.016,0.036 round=0 color=glass
+  box at=0.07,0.145,0.107 size=0.15,0.016,0.016 round=0 pair color=glass
+part arm on torso at=0,0.22,0.28 pair
+  tube 0,0.02,-0.03 0,-0.24,0 r=0.08,0.075 color=robe
+  ball at=0,0.02,-0.03 size=0.17,0.12,0.16 color=robe
+part elbow on arm at=0,-0.25,0
+  tube 0,0.01,0 0,-0.17,0 r=0.075,0.1 flat color=robe
+  cyl at=0,-0.165,0 r=0.106 height=0.035 color=gold
+  cyl at=0,-0.185,0 r=0.06 height=0.03 color=cream
+part hand on elbow at=0,-0.202,0
+  ball at=0.005,-0.055,0 size=0.11,0.14,0.09 color=skin
+  tube 0.03,-0.02,-0.02 0.055,-0.07,-0.03 r=0.02 color=skin
+part leg on hips at=0,0,0.1 pair
+  tube 0,0.02,0 0,-0.4,0 r=0.1,0.11 color=robe
+part knee on leg at=0,-0.394,0
+  tube 0,0.02,0 0,-0.22,0 r=0.108,0.104 flat color=robe
+  cyl at=0,-0.215,0 r=0.11 height=0.035 color=gold
+  tube 0,-0.2,0 0,-0.33,0 r=0.066,0.066 color=boot
+part foot on knee at=0,-0.326,0
+  ball at=0.045,-0.03,0 size=0.29,0.15,0.17 color=boot
+  box at=0.04,-0.083,0 size=0.28,0.026,0.165 round=0 color=sole

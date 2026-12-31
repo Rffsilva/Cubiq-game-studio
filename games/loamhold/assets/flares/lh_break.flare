@@ -1,0 +1,5 @@
+flare lh_break "a block comes loose"
+color main #cbbfae
+color core #ffffff
+at 0 star size=0.3>0.7:out width=0.14 points=7 life=0.1
+at 0 spark count=14 dir=up spread=120 speed=2..5 rise=-13 size=0.07>0.02 life=0.25..0.5 color=main core=main

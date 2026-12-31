@@ -1,0 +1,76 @@
+model hero_sailor "a sailor in a striped shirt with a red head scarf and an ear ring"
+style painted round=0.01
+color white #ece6d6 rough=0.95
+color navy #27466e rough=0.95
+color red #b8382e rough=0.95
+color sash #d8912f rough=0.95
+color trouser #d8c8a4 rough=0.95
+color boot #5a3a24 rough=0.95
+color sole #241a14 rough=0.95
+color skin #5f3d2b rough=0.95
+color blush #543424 rough=0.95
+color mouth #6e3f30 rough=0.95
+color brow #17110f rough=0.95
+color eyes #0e0a09 rough=0.95
+color gold #f0c050 metal=0.4
+color white_eye #f4efe6 rough=0.6
+part hips at=0,0.82,0
+  box at=0,0.07,0 size=0.23,0.2,0.38 round=0.05 color=trouser
+  box at=0,0.115,0 size=0.26,0.1,0.42 round=0.035 color=sash
+  tube 0.03,0.1,0.21 0.04,-0.02,0.24 0.03,-0.11,0.235 r=0.05x0.02 color=sash
+  tube -0.02,0.1,0.21 -0.03,-0.02,0.235 -0.05,-0.07,0.23 r=0.04x0.02 color=sash
+part belly on hips at=0,0.16,0
+  box at=0,0.09,0 size=0.225,0.24,0.38 round=0.06 color=white
+  paint box at=0,0.02,0 size=0.4,0.034,0.6 color=navy
+  paint box at=0,0.09,0 size=0.4,0.034,0.6 color=navy
+  paint box at=0,0.16,0 size=0.4,0.034,0.6 color=navy
+part torso on belly at=0,0.17,0
+  box at=0,0.12,0 size=0.26,0.3,0.44 round=0.08 color=white
+  paint box at=0,0.06,0 size=0.4,0.034,0.6 color=navy
+  paint box at=0,0.13,0 size=0.4,0.034,0.6 color=navy
+  paint box at=0,0.2,0 size=0.4,0.034,0.6 color=navy
+  box at=0,0.12,0.18 size=0.285,0.31,0.12 round=0.05 pair color=navy
+  box at=-0.09,0.12,0 size=0.11,0.31,0.44 round=0.05 color=navy
+  box at=0.142,0.16,0.14 size=0.02,0.03,0.03 round=0 pair color=gold
+  box at=0.142,0.06,0.14 size=0.02,0.03,0.03 round=0 pair color=gold
+  cyl at=0.02,0.255,0 r=0.068 height=0.07 color=skin
+part head on torso at=0,0.258,0
+  box at=0,0.13,0 size=0.21,0.24,0.21 round=0.05 color=skin
+  box at=0.03,0.12,0 size=0.205,0.215,0.21 round=0.035 color=skin
+  ball at=0.0,0.12,0.11 size=0.05,0.06,0.03 pair color=skin
+  box at=0.138,0.11,0 size=0.03,0.045,0.034 round=0.008 color=blush
+  box at=0.128,0.138,0.0525 size=0.03,0.034,0.05 round=0 pair color=white_eye
+  box at=0.131,0.138,0.0455 size=0.032,0.036,0.028 round=0 pair color=eyes
+  box at=0.128,0.176,0.0525 size=0.034,0.017,0.05 round=0 pair color=brow
+  box at=0.127,0.062,0 size=0.028,0.016,0.065 round=0 color=mouth
+  box at=-0.015,0.225,0 size=0.255,0.11,0.25 round=0.05 color=red
+  box at=-0.06,0.17,0 size=0.16,0.12,0.24 round=0.04 color=red
+  ball at=-0.15,0.14,0.02 size=0.08,0.07,0.09 color=red
+  hull -0.15,0.14,0 -0.15,0.13,0.05 -0.22,0.0,0.07 -0.2,0.0,0.02 -0.19,0.01,0.06 color=red
+  hull -0.15,0.14,0.02 -0.15,0.12,0.0 -0.24,0.05,-0.05 -0.21,0.03,-0.03 -0.2,0.05,-0.07 color=red
+  box at=0.112,0.22,0.055 size=0.03,0.03,0.03 round=0 pair color=white
+  box at=0.105,0.255,0 size=0.03,0.03,0.03 round=0 color=white
+  ball at=0.0,0.075,0.12 size=0.03,0.045,0.03 color=gold
+part arm on torso at=0,0.22,0.28 pair
+  tube 0,0.02,-0.02 0,-0.24,0 r=0.082,0.066 color=skin
+  tube 0,0.03,-0.02 0,-0.17,0 r=0.09,0.08 flat color=white
+  paint box at=0,-0.02,0 size=0.4,0.034,0.6 color=navy only=white
+  paint box at=0,-0.09,0 size=0.4,0.034,0.6 color=navy only=white
+  paint box at=0,-0.16,0 size=0.4,0.034,0.6 color=navy only=white
+part elbow on arm at=0,-0.25,0
+  tube 0,0.01,0 0,-0.18,0 r=0.066,0.056 color=skin
+  cyl at=0,-0.165,0 r=0.064 height=0.03 color=gold
+  box at=0,-0.07,0.055 size=0.05,0.06,0.02 round=0 color=navy
+part hand on elbow at=0,-0.202,0
+  ball at=0.005,-0.055,0 size=0.11,0.14,0.09 color=skin
+  tube 0.03,-0.02,-0.02 0.055,-0.07,-0.03 r=0.02 color=skin
+part leg on hips at=0,0,0.1 pair
+  tube 0,0.02,0 0,-0.4,0 r=0.1,0.09 color=trouser
+part knee on leg at=0,-0.394,0
+  tube 0,0.01,0 0,-0.32,0 r=0.068,0.05 color=skin
+  tube 0,0.02,0 0,-0.12,0 r=0.09,0.1 flat color=trouser
+  cyl at=0,-0.12,0 r=0.106 height=0.04 color=white
+part foot on knee at=0,-0.326,0
+  ball at=0.045,-0.03,0 size=0.27,0.13,0.15 color=skin
+  box at=0.04,-0.083,0 size=0.28,0.026,0.165 round=0 color=boot
+  tube 0.06,-0.07,-0.07 0.06,0.035,0 0.06,-0.07,0.07 r=0.016 color=boot

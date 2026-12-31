@@ -1,0 +1,56 @@
+{
+  "description": "A thing thrown down is picked up again and named",
+  "world": "main",
+  "bots": [
+    "ana"
+  ],
+  "steps": [
+    {
+      "ticks": 30
+    },
+    {
+      "ticks": 4,
+      "inputs": [
+        {
+          "bot": "ana",
+          "click": "t_play"
+        }
+      ]
+    },
+    {
+      "ticks": 56
+    },
+    {
+      "ticks": 4,
+      "inputs": [
+        {
+          "bot": "ana",
+          "act": "drop",
+          "aim": [
+            1,
+            0.1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "ticks": 80
+    }
+  ],
+  "expect": [
+    {
+      "expect": "no_errors"
+    },
+    {
+      "expect": "heard",
+      "sound": "pickup",
+      "bot": "ana"
+    },
+    {
+      "expect": "hud",
+      "bot": "ana",
+      "contains": "+1 Berries"
+    }
+  ]
+}

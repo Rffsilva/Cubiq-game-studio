@@ -1,0 +1,14 @@
+body human height=1.75
+meant chop
+hold tl_axe hand_r length=0.48 butt=0.3
+grip hand_l tl_axe at=-0.22
+lag 0.02
+in_place
+at 0 : spine bend=8 twist=8; chest twist=6; neck twist=-8; hand_r at=0.42,1.1,0.12; tl_axe to=0.9,0.3,0.5 edge=left; hips turn=8; foot_r at=0.02,0,0.24; foot_l at=0.02,0,-0.24
+at 0.42 same : spine bend=2 twist=36; chest twist=24; neck twist=-48; hand_r at=0.04,1.38,0.48; tl_axe to=-0.5,0.7,0.7 edge=front; hips turn=24; foot_r at=0.02,0,0.24; foot_l at=0.02,0,-0.24
+at 0.5 same
+at 0.66 same linear: spine bend=14 twist=-14; chest twist=-12; neck twist=20; hand_r at=0.56,1.02,-0.02; tl_axe to=0.9,-0.05,-0.5 edge=left; hips turn=-10 fwd=0.06; foot_r at=0.02,0,0.24; foot_l at=0.02,0,-0.24
+at 0.82 same : spine bend=13 twist=-12
+loop
+length 1.2
+event 0.66 hit

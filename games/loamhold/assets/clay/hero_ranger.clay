@@ -1,0 +1,78 @@
+model hero_ranger "a ranger with a long copper braid, a headband and a quiver"
+style painted round=0.01
+color coat #8a7a3c rough=0.95
+color cape #2f5a5c rough=0.95
+color leather #6a4226 rough=0.95
+color trim #e2b878 rough=0.95
+color trouser #4a4a38 rough=0.95
+color boot #54331f rough=0.95
+color sole #241a14 rough=0.95
+color skin #e0ab86 rough=0.95
+color blush #d08f72 rough=0.95
+color mouth #b0626a rough=0.95
+color hair #b5522a rough=0.95
+color brow #8a3c1e rough=0.95
+color eyes #1f3a2c rough=0.95
+color feather #f0ddb8 rough=0.95
+color white_eye #f4efe6 rough=0.6
+part hips at=0,0.82,0
+  box at=0,0.07,0 size=0.22,0.2,0.36 round=0.05 color=trouser
+  box at=0,0.03,0 size=0.255,0.17,0.4 top=0.88 round=0.03 color=coat
+  box at=0,0.12,0 size=0.245,0.055,0.38 round=0.02 color=leather
+  ball at=0.125,0.12,0 size=0.04,0.06,0.07 color=trim
+  box at=0.01,0.03,-0.21 size=0.13,0.15,0.08 round=0.02 color=leather
+  box at=0.01,0.075,-0.215 size=0.14,0.06,0.085 round=0.01 color=trim
+part belly on hips at=0,0.16,0
+  box at=0,0.09,0 size=0.21,0.24,0.35 round=0.06 color=coat
+  tube 0.115,0.2,-0.07 0.115,0.0,0.07 r=0.02 color=leather
+part torso on belly at=0,0.17,0
+  box at=0,0.12,0 size=0.24,0.3,0.41 round=0.08 color=coat
+  tube 0.12,0.02,-0.05 0.135,0.13,0.05 0.07,0.26,0.13 -0.1,0.24,0.14 r=0.022 color=leather
+  box at=-0.02,0.23,0 size=0.25,0.09,0.37 round=0.045 color=cape
+  hull 0.11,0.21,0.11 0.11,0.21,-0.11 0.13,0.1,0 0.14,0.12,0 0.09,0.23,0 color=cape
+  box at=-0.14,0.06,0 size=0.05,0.36,0.34 top=1,0.8 round=0.02 color=cape
+  tube -0.2,-0.06,-0.1 -0.2,0.26,0.1 r=0.055 flat color=leather
+  tube -0.2,0.18,0.05 -0.2,0.205,0.066 r=0.062 flat color=trim
+  tube -0.2,0.26,0.1 -0.2,0.37,0.165 r=0.012 color=trim
+  tube -0.225,0.26,0.08 -0.225,0.36,0.14 r=0.012 color=trim
+  ball at=-0.2,0.38,0.17 size=0.05,0.09,0.05 color=feather
+  ball at=-0.23,0.36,0.135 size=0.05,0.09,0.05 color=feather
+  cyl at=0.02,0.26,0 r=0.055 height=0.07 color=skin
+part head on torso at=0,0.258,0
+  box at=0,0.13,0 size=0.21,0.24,0.2 round=0.05 color=skin
+  box at=0.03,0.12,0 size=0.205,0.215,0.2 round=0.035 color=skin
+  ball at=0.0,0.12,0.10500000000000001 size=0.05,0.06,0.03 pair color=skin
+  box at=0.138,0.11,0 size=0.03,0.045,0.034 round=0.008 color=blush
+  box at=0.128,0.138,0.05 size=0.03,0.034,0.05 round=0 pair color=white_eye
+  box at=0.131,0.138,0.043000000000000003 size=0.032,0.036,0.028 round=0 pair color=eyes
+  box at=0.128,0.176,0.05 size=0.034,0.017,0.05 round=0 pair color=brow
+  box at=0.127,0.062,0 size=0.028,0.016,0.065 round=0 color=mouth
+  box at=-0.045,0.16,0 size=0.205,0.24,0.24 round=0.07 color=hair
+  box at=0.02,0.245,0 size=0.21,0.06,0.235 round=0.025 color=hair
+  box at=0.03,0.15,0.112 size=0.08,0.2,0.026 round=0.01 pair color=hair
+  box at=0.108,0.225,-0.045 size=0.045,0.04,0.11 round=0.01 color=hair
+  ring r=0.127,0.122 thick=0.018,0.028 at=0,0.205,0 color=cape
+  ball at=0.128,0.207,0 size=0.03,0.045,0.045 color=trim
+  tube -0.13,0.12,0 -0.18,0.03,0.02 -0.17,-0.06,0.09 -0.08,-0.12,0.155 r=0.055,0.05,0.045 color=hair
+  ball at=-0.05,-0.15,0.165 size=0.07,0.1,0.07 color=hair
+  ball at=-0.075,-0.115,0.158 size=0.09,0.035,0.09 color=trim
+part arm on torso at=0,0.22,0.28 pair
+  tube 0,0.02,-0.03 0,-0.24,0 r=0.076,0.06 color=feather
+  ball at=0,0.01,-0.03 size=0.18,0.14,0.17 color=cape
+part elbow on arm at=0,-0.25,0
+  tube 0,0.01,0 0,-0.18,0 r=0.06,0.05 color=feather
+  cyl at=0,-0.11,0 r=0.065 height=0.14 color=leather
+  cyl at=0,-0.05,0 r=0.069 height=0.02 color=trim
+part hand on elbow at=0,-0.202,0
+  ball at=0.005,-0.055,0 size=0.11,0.14,0.09 color=skin
+  tube 0.03,-0.02,-0.02 0.055,-0.07,-0.03 r=0.02 color=skin
+part leg on hips at=0,0,0.1 pair
+  tube 0,0.02,0 0,-0.4,0 r=0.092,0.07 color=trouser
+part knee on leg at=0,-0.394,0
+  tube 0,0.01,0 0,-0.32,0 r=0.072,0.058 color=trouser
+  tube 0,-0.06,0 0,-0.33,0 r=0.082,0.072 color=boot
+  cyl at=0,-0.06,0 r=0.092 height=0.04 color=leather
+  cyl at=0,-0.2,0 r=0.085 height=0.02 color=trim
+part foot on knee at=0,-0.326,0
+  ball at=0.045,-0.03,0 size=0.29,0.15,0.17 color=boot
+  box at=0.04,-0.083,0 size=0.28,0.026,0.165 round=0 color=sole

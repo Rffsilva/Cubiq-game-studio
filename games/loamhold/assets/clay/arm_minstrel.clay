@@ -1,0 +1,10 @@
+model arm_minstrel "the minstrel's own arm, as its player sees it"
+style painted round=0
+color sleeve #6b3a78 rough=0.95
+color cuff #f2e6cc rough=0.95
+color trim #ecc05a rough=0.95
+color hand #e8b894 rough=0.95
+box at=0,0.125,-0.1875 size=0.25,0.25,0.375 round=0 color=sleeve
+box at=0,0.125,0.0625 size=0.25,0.25,0.125 round=0 color=cuff
+box at=0,0.125,0.15625 size=0.25,0.25,0.0625 round=0 color=trim
+box at=0,0.125,0.28125 size=0.25,0.25,0.1875 round=0 color=hand

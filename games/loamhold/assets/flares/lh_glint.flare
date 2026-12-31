@@ -1,0 +1,5 @@
+flare lh_glint "a bow is drawn: a glint warns"
+color main #7fe0c4
+color core #ffffff
+at 0 star size=0.1>0.5@0.3>0.05 life=0.4 points=4 width=0.12 turn=45 on=body
+at 0 light size=2.5 amount=0.8>0 life=0.4 on=body

@@ -1,0 +1,44 @@
+glass title_new "Make a world: its name, its land, how hard, who you are."
+look loam
+menu
+preview t_name="Willow Bank" t_seed="" t_hero_name="Wayfarer" t_hero_line="A bit of everything" t_land_about="Woods, lakes and beaches. A gentle start." t_hard_about="Nights bite, but you will manage."
+preview land_1="Greenshore" land_2="Red desert" land_3="High peaks" land_4="Frozen north" land_5="Islands" land_6="Deep woods" land_on_1=true land_on_2=false land_on_3=false land_on_4=false land_on_5=false land_on_6=false
+preview hard_1="Peaceful" hard_2="Normal" hard_3="Hard" hard_4="Brutal" hard_on_1=false hard_on_2=true hard_on_3=false hard_on_4=false
+
+page main
+  veil fill=deep/70
+  panel at=center w=1080 enter=grow,0.15 gap=16
+    heading "New world"
+    row gap=20 w=full across=end
+      col gap=4 grow=3 across=fill
+        label "Name"
+        input t_name "{t_name}" hint="My world" letters=24 w=full
+      col gap=4 grow=2 across=fill
+        label "Seed (you may leave it empty)"
+        input t_seed "{t_seed}" hint="Any word or number" letters=20 w=full
+    col gap=8 w=full across=fill
+      label "Land"
+      grid cols=3 gap=10 w=full
+        button t_land_1 "{land_1}" if=land_1 on=land_on_1 min_h=56
+        button t_land_2 "{land_2}" if=land_2 on=land_on_2 min_h=56
+        button t_land_3 "{land_3}" if=land_3 on=land_on_3 min_h=56
+        button t_land_4 "{land_4}" if=land_4 on=land_on_4 min_h=56
+        button t_land_5 "{land_5}" if=land_5 on=land_on_5 min_h=56
+        button t_land_6 "{land_6}" if=land_6 on=land_on_6 min_h=56
+      small "{t_land_about}" color=ink
+    col gap=8 w=full across=fill
+      label "Difficulty"
+      row gap=10 w=full
+        button t_hard_1 "{hard_1}" if=hard_1 on=hard_on_1 grow=1 min_h=56
+        button t_hard_2 "{hard_2}" if=hard_2 on=hard_on_2 grow=1 min_h=56
+        button t_hard_3 "{hard_3}" if=hard_3 on=hard_on_3 grow=1 min_h=56
+        button t_hard_4 "{hard_4}" if=hard_4 on=hard_on_4 grow=1 min_h=56
+      small "{t_hard_about}" color=ink
+    row gap=16 w=full across=middle
+      col gap=0 grow=1
+        label "Character"
+        text "{t_hero_name}: {t_hero_line}"
+      button t_pick "Change" icon=user min_h=56 w=220
+    row gap=14 w=full
+      button t_back "Back" icon=arrow-left .quiet key="Esc" w=260 min_h=64
+      button t_create "Create world" icon=check .primary first grow=1 min_h=64

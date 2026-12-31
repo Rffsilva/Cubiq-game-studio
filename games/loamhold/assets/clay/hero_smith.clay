@@ -1,0 +1,67 @@
+model hero_smith "a broad smith with a black beard, bare arms and a leather apron"
+style painted round=0.01
+color shirt #8f3b2c rough=0.95
+color apron #55382a rough=0.95
+color strap #33211a rough=0.95
+color metal #7c8288 metal=0.4
+color trouser #3d3a40 rough=0.95
+color boot #2f2420 rough=0.95
+color sole #1a1412 rough=0.95
+color skin #c48a64 rough=0.95
+color blush #b87450 rough=0.95
+color mouth #8a4a3a rough=0.95
+color beard #1d1716 rough=0.95
+color brow #1d1716 rough=0.95
+color eyes #120d0b rough=0.95
+color white_eye #f4efe6 rough=0.6
+part hips at=0,0.82,0
+  box at=0,0.07,0 size=0.27,0.2,0.42 round=0.06 color=trouser
+  box at=0,0.13,0 size=0.29,0.07,0.445 round=0.03 color=strap
+  box at=0.13,0.03,0 size=0.05,0.27,0.34 round=0.02 color=apron
+  box at=0.15,0.135,0 size=0.03,0.06,0.07 round=0 color=metal
+  box at=-0.02,0.08,0.225 size=0.13,0.12,0.06 round=0.02 color=strap
+part belly on hips at=0,0.16,0
+  box at=0,0.09,0 size=0.25,0.24,0.43 round=0.08 color=shirt
+  box at=0.107,0.09,0 size=0.05,0.26,0.32 round=0.02 color=apron
+  box at=0.13,0.06,0 size=0.02,0.1,0.18 round=0 color=strap
+part torso on belly at=0,0.17,0
+  box at=0,0.12,0 size=0.29,0.3,0.48 round=0.09 color=shirt
+  box at=0.13,0.07,0 size=0.05,0.24,0.27 round=0.02 color=apron
+  tube 0.14,0.17,0.12 0.1,0.27,0.13 -0.1,0.27,0.1 -0.145,0.1,-0.1 r=0.022 color=strap
+  tube 0.14,0.17,-0.12 0.1,0.27,-0.13 -0.1,0.27,-0.1 -0.145,0.1,0.1 r=0.022 color=strap
+  ball at=0.146,0.17,0.12 size=0.03 pair color=metal
+  cyl at=0.01,0.25,0 r=0.085 height=0.08 color=skin
+part head on torso at=0,0.258,0
+  box at=0,0.13,0 size=0.21,0.24,0.225 round=0.05 color=skin
+  box at=0.03,0.12,0 size=0.205,0.215,0.225 round=0.035 color=skin
+  ball at=0.0,0.12,0.11750000000000001 size=0.05,0.06,0.03 pair color=skin
+  box at=0.138,0.11,0 size=0.03,0.045,0.034 round=0.008 color=blush
+  box at=0.128,0.138,0.05625 size=0.03,0.034,0.05 round=0 pair color=white_eye
+  box at=0.131,0.138,0.04925 size=0.032,0.036,0.028 round=0 pair color=eyes
+  box at=0.128,0.176,0.05625 size=0.034,0.017,0.05 round=0 pair color=brow
+  box at=0.127,0.062,0 size=0.028,0.016,0.065 round=0 color=mouth
+  box at=0.055,0.035,0 size=0.19,0.13,0.235 round=0.04 color=beard
+  box at=0.13,0.0,0 size=0.07,0.13,0.15 round=0.03 color=beard
+  box at=0.12,0.082,0 size=0.055,0.026,0.13 round=0 color=beard
+  box at=0.142,0.056,0 size=0.02,0.016,0.05 round=0 color=mouth
+  box at=0.02,0.1,0.108 size=0.05,0.1,0.02 round=0 pair color=beard
+part arm on torso at=0,0.22,0.28 pair
+  tube 0,0.02,-0.02 0,-0.24,0 r=0.092,0.078 color=skin
+  tube 0,0.03,-0.02 0,-0.07,-0.01 r=0.102,0.1 color=shirt
+  cyl at=0,-0.11,-0.008 r=0.098 height=0.03 color=strap
+part elbow on arm at=0,-0.25,0
+  tube 0,0.01,0 0,-0.18,0 r=0.078,0.066 color=skin
+  cyl at=0,-0.13,0 r=0.08 height=0.11 color=apron
+  cyl at=0,-0.08,0 r=0.084 height=0.02 color=strap
+part hand on elbow at=0,-0.202,0
+  ball at=0.005,-0.055,0 size=0.13,0.155,0.105 color=apron
+  tube 0.03,-0.02,-0.02 0.06,-0.07,-0.035 r=0.024 color=apron
+part leg on hips at=0,0,0.1 pair
+  tube 0,0.02,0 0,-0.4,0 r=0.105,0.085 color=trouser
+part knee on leg at=0,-0.394,0
+  tube 0,0.01,0 0,-0.32,0 r=0.086,0.07 color=trouser
+  tube 0,-0.17,0 0,-0.33,0 r=0.092,0.085 color=boot
+  cyl at=0,-0.165,0 r=0.1 height=0.035 color=metal
+part foot on knee at=0,-0.326,0
+  ball at=0.045,-0.03,0 size=0.29,0.15,0.17 color=boot
+  box at=0.04,-0.083,0 size=0.28,0.026,0.165 round=0 color=sole

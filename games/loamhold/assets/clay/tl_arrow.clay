@@ -1,0 +1,9 @@
+model tl_arrow "an arrow on the string"
+style painted round=0
+color shaft #a47a48
+color head #dfe7ef
+color feather #e8553a
+cyl -0.36,0,0 0.36,0,0 r=0.013 color=shaft
+hull 0.34,0,0.035 0.34,0,-0.035 0.34,0.035,0 0.34,-0.035,0 0.46,0,0 color=head
+box at=-0.31,0,0 size=0.1,0.07,0.012 color=feather
+box at=-0.31,0,0 size=0.1,0.012,0.07 color=feather

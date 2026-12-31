@@ -1,0 +1,18 @@
+// music_compose: mystery, slow, soft, no drums, in A
+meant mystery, slow, soft, no drums, in A
+tempo 67
+key C dorian
+loop
+reverb 0.12
+gain -6.0
+
+voice melody = flute
+voice chords = choir
+voice low = bass
+voice arp = bell
+  delay 3/16 0.25 0.2
+
+melody vol=-2: | C5! C5? - . C5 - . . | G5! G5? G5? . G5 - . . | C5! C5? - . C5 - . . | G5! G5? - - C5 - - - |
+chords vol=-8: | [C3 Eb3 G3] | [F3 A3 C4] | [C3 Eb3 G3] | [F3 A3 C4] |
+arp vol=-7: | C4! Eb4? G4 C5? G4 Eb4? G4 Eb4? | F4! A4? C5 F5? C5 A4? C5 A4? | C4! Eb4? G4 C5? G4 Eb4? G4 Eb4? | F4! A4? C5 C5? C5 A4? C5 A4? |
+low vol=-4: | C2! - - . C2 - - . | F2! - - . F2 - - . | C2! - - . C2 - - . | F2! - - . F2 - - . |

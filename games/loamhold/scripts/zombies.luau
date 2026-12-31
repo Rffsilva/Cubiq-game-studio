@@ -9,6 +9,7 @@
 -- Every zombie just goes to the best cell beside it: two hundred cost little
 -- more than ten.
 
+local sound = require("sound")
 local kit = require("kit/core")
 local health = require("kit/health")
 local city = require("city")
@@ -362,7 +363,7 @@ local function bite(z, p)
             return
         end
         if (e.pos.x - z.x) ^ 2 + (e.pos.z - z.z) ^ 2 < ((z.k.reach or 1.7) + 0.5) ^ 2 and math.abs(e.pos.y - z.y) < 2.2 then
-            game.sound(if z.kind == "brute" then "impact" else "zombie_bite", e.pos, 0.35)
+            sound.at(if z.kind == "brute" then "thump" else "zombie_bite", e.pos, 0.35)
             game.damage(p, z.k.damage, z.id)
         end
     end)
@@ -388,7 +389,7 @@ local function bash(z, x, y, zz)
                 -- something a player built
                 local at = ((y + up) * S + zz) * S + x
                 local harm = (c.hurt[at] or 0) + z.k.wreck
-                game.sound("dig", pos, 0.35, "bark")
+                sound.at("dig", pos, 0.35, "bark")
                 if harm >= c.hp[OTHER] then
                     c.hurt[at] = nil
                     host.break_other(c.ox + x, c.oy + y + up, c.oz + zz)
@@ -422,7 +423,7 @@ local function spit(z, e)
     })
     if id then
         spat[id] = z.k.damage
-        game.sound("zombie_spit", from, 0.25)
+        sound.at("zombie_spit", from, 0.25)
     end
 end
 game.on("projectile_hit", function(hit)
@@ -430,7 +431,7 @@ game.on("projectile_hit", function(hit)
     if harm then
         spat[hit.id] = nil
         local e = hit.target and game.entity(hit.target)
-        game.sound("slime_squish", hit.pos, 0.25)
+        sound.at("slime_squish", hit.pos, 0.25)
         if e and e.is_player then
             game.damage(hit.target, harm, hit.owner)
         end
@@ -514,7 +515,7 @@ local function think(z, now, players)
     if z.call and now >= z.call then
         z.call = nil
         if game.random() < 0.35 then
-            game.sound("zombie_groan", { x = z.x, y = z.y + 1.5, z = z.z }, 0.2)
+            sound.at("zombie_groan", { x = z.x, y = z.y + 1.5, z = z.z }, 0.2)
         end
         for id in z.a.z do
             local o = all[id]
@@ -778,7 +779,7 @@ kit.on("death", function(id, by)
     if z then
         gone(id)
         local pos = { x = z.x, y = z.y, z = z.z }
-        game.sound("zombie_die", pos, 0.2)
+        sound.at("zombie_die", pos, 0.2)
         if corpses < 24 then
             corpses += 1
             local e = game.entity(id)
@@ -811,7 +812,7 @@ kit.on("death", function(id, by)
                 game.unmark(n.light)
             end
             game.effect("nature_burst", { x = e.pos.x, y = e.pos.y + 1, z = e.pos.z })
-            game.sound("nest_burst", e.pos, 0.4)
+            sound.at("nest_burst", e.pos, 0.4)
             local left = 0
             for _ in a.nests do
                 left += 1
@@ -877,6 +878,15 @@ function M.count()
     return count
 end
 
+-- One of the dead at a place in a city (the developer menu); nil if there is no room.
+function M.put(c, kind, pos)
+    local x, y, z = math.floor(pos.x) - c.ox, math.floor(pos.y + 0.5) - c.oy, math.floor(pos.z) - c.oz
+    if y < 0 or c:get(x, y, z) ~= AIR or c:get(x, y + 1, z) ~= AIR then
+        return nil
+    end
+    return spawn(active[c.id] or open_city(c), kind, x, y, z, "hunt")
+end
+
 -- For load tests: this many awake in the streets at once.
 function M.crowd(c, n, kind)
     local a = active[c.id] or open_city(c)
@@ -898,5 +908,13 @@ function M.crowd(c, n, kind)
     more()
 end
 M.all = all
+
+-- The world is closed: main.luau takes the bodies away.
+function M.clear()
+    for _, a in table.clone(active) do
+        close_city(a)
+    end
+    table.clear(all)
+end
 
 return M

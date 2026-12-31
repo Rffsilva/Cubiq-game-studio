@@ -93,3 +93,46 @@ On a Linux machine without a screen (a cloud session), the MCP server
 works and renders in software (slower), but windows (`edit`, `play`) need
 the owner's Mac. Push the game to GitHub; the owner pulls it on the Mac
 and runs `../../tools/cubiq play .`.
+
+## Sound and aim: two rules
+
+- Never call `game.sound` or `game.sound_to`: use `scripts/sound.luau` (`at`, `to`,
+  `music`), which applies each player's master, music, effects and nature levels.
+  What the engine plays by itself (`step`, `jump`, `land`, `hurt`, `impact`) is a silent
+  file on purpose; the script plays `foot`, `leap`, `touch`, `pain`, `thump` instead.
+- Never call `game.aim`: use `aim.of(p)` from `scripts/aim.luau`. In third person it
+  finds what is under the crosshair first. Cameras for bodies of another size are in its `FIT`.
+- A new move needs a clip on the body (seen by others and from behind), not only on the
+  first person arm. Look at it from behind and beside, standing and running.
+
+## Friends and helpers
+
+- `scripts/friends.luau` is the page "Play with friends". The game number is the host's
+  address in digits; no password means the fixed key `loamhold`. Changing either breaks
+  joining between versions.
+- Summoned helpers (`scripts/companion.luau`) fight every kind in `combat.FOES`: add a new
+  kind of foe there and nowhere else. They walk with `walk.luau`; the engine's walkers do not
+  find a way over a step of a whole block.
+
+## Worlds, heroes and the menus
+
+- The engine has one map. A "world" is a far-off part of it that `scripts/lands.luau`
+  finds, with its own save in `scripts/saves.luau`; `scripts/worlds.luau` opens and
+  shuts them. Read and write saved values through `saves.data` / `saves.set_data`,
+  never `game.data`, or worlds will share them.
+- What builds things in the land has `place` / `clear`, called by `build_world`
+  and `clear_world` in `main.luau`.
+- A new character goes in `scripts/heroes.luau`, with a rig that has all the
+  clips of `player`. New clips in `assets/rigs/player.toml` go in all `hero_*` rigs too.
+- `scripts/title.luau` and `assets/ui/title*.glass`, `pause.glass`: the menus.
+  `scripts/dev.luau`: the developer menu (F3).
+- A play test starts on the main menu: wait 30 ticks, each bot clicks `t_play`,
+  wait 56 ticks.
+- `scripts/foes.luau`: how foes strike. A blow is wound up (`foes.blow`, `foes.draw`) and
+  only hurts when it lands. The kit's own touch damage is off (`reach = 0`, `attack = "none"`),
+  except for the puffcap.
+- `scripts/feel.luau`: all feedback to one player: being hit, hitting, digging, drops.
+  `scripts/guide.luau`: the three quests and the line at the top left (screen value `goal`).
+  Town and oath steps are kept in one saved value (`saves.add_step`).
+- Villagers' work: table `WORK` in `scripts/town.luau` (clip, tool `tl_*`, when it lands).
+  Clips from `assets/motions/<rig>/*.kata`; loads on the back are `ld_*`.

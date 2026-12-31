@@ -1,0 +1,38 @@
+format = 1
+model = "204e647e10977d1a0c4df1eefc1f58d9"
+size = [
+    4,
+    4,
+    12,
+]
+solid = 192
+description = "the sailor's own arm, as its player sees it"
+source = "written in Clay (assets/clay/arm_sailor.clay)"
+created = "2026-12-26T16:39:27Z"
+materials = [
+    [
+    2566,
+    116,
+],
+    [
+    2497,
+    36,
+],
+    [
+    3735,
+    24,
+],
+    [
+    3697,
+    16,
+],
+]
+
+[fine]
+model = "6e4822c7a85cb0d5ac7c40ddcc07b045"
+size = [
+    16,
+    16,
+    48,
+]
+detail = 4
