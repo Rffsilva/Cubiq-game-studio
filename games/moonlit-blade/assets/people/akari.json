@@ -1,0 +1,210 @@
+{
+ "body": "woman young athletic height=1.7 muscle=0.55 weight=0.4 asian=0.5 european=0.5 african=0 nose_scale_depth=-0.9 nose_volume=-0.8 head_scale_horiz=-0.7 head_scale_vert=-0.5 head_scale_depth=-0.7 ear_scale=-1 neck_scale_horiz=-0.3 neck_scale_depth=-0.3 upperlegs_height=0.5 lowerlegs_height=0.5 hand_scale=0.15",
+ "skin": "#f3c6a4",
+ "eyes": "#d8481c",
+ "hair_colour": "#2a1c14",
+ "lips": "#c9685c",
+ "brows": 0.0,
+ "liner": 0.0,
+ "blush": 0.0,
+ "stubble": 0.0,
+ "freckles": 0.0,
+ "hair": "none",
+ "hair_length": null,
+ "parting": 0.0,
+ "fringe": 0.0,
+ "wave": 0.0,
+ "beard": "none",
+ "beard_length": null,
+ "beard_colour": null,
+ "wear": [
+  {
+   "kind": "socks",
+   "colour": "#43303f",
+   "loose": 0.002,
+   "arms": 1.0,
+   "legs": 0.9,
+   "low": null,
+   "neck": null,
+   "cut": null,
+   "front": null,
+   "gap": null,
+   "pockets": 0,
+   "cuffs": null,
+   "buttons": null,
+   "creases": 0.5,
+   "trim": null,
+   "hang": null
+  },
+  {
+   "kind": "trousers",
+   "colour": "#43303f",
+   "loose": 0.03,
+   "arms": 1.0,
+   "legs": 0.62,
+   "low": null,
+   "neck": null,
+   "cut": null,
+   "front": null,
+   "gap": null,
+   "pockets": 0,
+   "cuffs": null,
+   "buttons": null,
+   "creases": 0.5,
+   "trim": null,
+   "hang": null
+  },
+  {
+   "kind": "shoes",
+   "colour": "#b3172b",
+   "loose": 0.006,
+   "arms": 1.0,
+   "legs": 0.45,
+   "low": null,
+   "neck": null,
+   "cut": null,
+   "front": null,
+   "gap": null,
+   "pockets": 0,
+   "cuffs": null,
+   "buttons": null,
+   "creases": 0.1,
+   "trim": "#2a1c26",
+   "hang": null
+  },
+  {
+   "kind": "top",
+   "colour": "#43303f",
+   "loose": 0.004,
+   "arms": 0.0,
+   "legs": null,
+   "low": null,
+   "neck": "high",
+   "cut": null,
+   "front": null,
+   "gap": null,
+   "pockets": 0,
+   "cuffs": null,
+   "buttons": null,
+   "creases": 0.1,
+   "trim": null,
+   "hang": null
+  },
+  {
+   "kind": "top",
+   "colour": "#f4eee4",
+   "loose": 0.014,
+   "arms": 0.0,
+   "legs": null,
+   "low": 0.02,
+   "neck": "crossed",
+   "cut": null,
+   "front": null,
+   "gap": null,
+   "pockets": 0,
+   "cuffs": null,
+   "buttons": null,
+   "creases": 0.35,
+   "trim": "#b3172b",
+   "hang": null
+  },
+  {
+   "kind": "skirt",
+   "colour": "#f4eee4",
+   "loose": null,
+   "arms": 1.0,
+   "legs": null,
+   "low": null,
+   "neck": null,
+   "cut": null,
+   "front": null,
+   "gap": null,
+   "pockets": 0,
+   "cuffs": null,
+   "buttons": null,
+   "creases": 0.5,
+   "trim": null,
+   "hang": {
+    "up": 0.1,
+    "length": 0.5,
+    "top": [
+     0.14,
+     0.165
+    ],
+    "hem": [
+     0.29,
+     0.32
+    ],
+    "arc": [
+     62.0,
+     298.0
+    ],
+    "pleats": 5,
+    "pleat_depth": 0.01,
+    "joints": []
+   }
+  },
+  {
+   "kind": "skirt",
+   "colour": "#b3172b",
+   "loose": null,
+   "arms": 1.0,
+   "legs": null,
+   "low": null,
+   "neck": null,
+   "cut": null,
+   "front": null,
+   "gap": null,
+   "pockets": 0,
+   "cuffs": null,
+   "buttons": null,
+   "creases": 0.5,
+   "trim": null,
+   "hang": {
+    "up": 0.085,
+    "length": 0.52,
+    "top": [
+     0.118,
+     0.138
+    ],
+    "hem": [
+     0.225,
+     0.255
+    ],
+    "arc": [
+     66.0,
+     294.0
+    ],
+    "pleats": 5,
+    "pleat_depth": 0.01,
+    "joints": []
+   }
+  },
+  {
+   "kind": "belt",
+   "colour": "#b3172b",
+   "loose": 0.036,
+   "arms": 1.0,
+   "legs": null,
+   "low": 0.1,
+   "neck": null,
+   "cut": null,
+   "front": null,
+   "gap": null,
+   "pockets": 0,
+   "cuffs": null,
+   "buttons": null,
+   "creases": 0.4,
+   "trim": null,
+   "hang": null
+  }
+ ],
+ "things": [
+  {
+   "on": "sword",
+   "clay": "model sword \"a long sword: the grip at the origin, blade up, edge forward; tilted as Kata holds it (75 degrees to the fingers)\"\noutput smooth\ncolor steel #dfe6ee rough=0.18 metal=0.9\ncolor edge #ffffff rough=0.12 metal=0.6\ncolor gold #e0a63c rough=0.35 metal=0.8\ncolor wrap #a3142a rough=0.8\ncolor wrap_dark #2a1420 rough=0.8\npart sword turn=105,0,0\n  // grip from the fist: 0.25 below, guard 0.056 above\n  tube -0.004,-0.24,0 0,-0.1,0 0,0.05,0 r=0.017x0.013 wide=front flat color=wrap_dark\n  ball at=0.012,-0.22+0.034*i,0 size=0.014,0.022,0.030 copies=8 color=wrap\n  ball at=-0.014,-0.22+0.034*i,0 size=0.014,0.022,0.030 copies=8 color=wrap\n  cyl base at=0,-0.262,0 r=0.019 height=0.03 color=gold\n  cyl at=0,0.060,0 r=0.042 height=0.009 color=gold\n  cyl at=0,0.076,0 r=0.018 height=0.03 color=gold\n  // blade: gently curved, a bright edge\n  tube 0.002,0.075,0 -0.002,0.32,0 -0.012,0.56,0 -0.030,0.78,0 -0.052,0.935,0 r=0.0165x0.0045,0.0155x0.0042,0.0148x0.004,0.0135x0.0036,0.002x0.001 wide=front color=steel\n  tube 0.015,0.085,0 0.011,0.32,0 0.0,0.56,0 -0.019,0.78,0 -0.050,0.93,0 r=0.0045x0.0024,0.0045x0.0024,0.0045x0.0024,0.004x0.0022,0.001x0.001 wide=front color=edge\n",
+   "cells": 220
+  }
+ ],
+ "clay": "akari"
+}

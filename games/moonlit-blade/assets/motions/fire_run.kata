@@ -1,0 +1,6 @@
+// Runs far forward, the sword trailing behind her.
+body human height=1.75
+style anime
+hold sword hand_r length=0.95 butt=0.25 blade
+base speed_run
+at 0: hand_r at=-0.18,1.02,0.34; sword to=-1,0.12,0.12 edge=down

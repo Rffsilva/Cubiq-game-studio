@@ -1,0 +1,8 @@
+// The moment before he strikes: the fist far back; a loop.
+body human height=1.75
+style anime
+pose p2_coil: hips turn=60 bend=12; spine bend=6 twist=18; chest twist=22; neck twist=-26; head twist=-60 bend=-12; arm_r swing=-48 spread=42; elbow_r bend=75; arm_l swing=80; elbow_l bend=30; foot_l at=0.40,0,-0.26; foot_r at=-0.46,0,0.22
+loop
+at 0 p2_coil: hips up=-0.33
+at 0.8 p2_coil: hips up=-0.35
+at 1.6 p2_coil: hips up=-0.33

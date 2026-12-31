@@ -1,0 +1,4 @@
+model fist "a roll of bandage held in the hand: the fingers close round it, so the hand is a fist"
+output smooth
+color wrap #ece4d2 rough=0.9
+cyl at=0,0,0 r=0.011 height=0.07 color=wrap

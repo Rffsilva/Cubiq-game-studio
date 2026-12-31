@@ -1,0 +1,30 @@
+format = 1
+model = "4c3527adce88228def40e786831bfc08"
+size = [
+    4,
+    3,
+    5,
+]
+solid = 2
+description = "part of the model toru"
+source = "part of assets/clay/toru.clay"
+created = "2026-12-25T22:52:47Z"
+materials = [
+    [
+    664,
+    1,
+],
+    [
+    679,
+    1,
+],
+]
+
+[fine]
+model = "7a6d459a63bfa573151c929dcdddefd8"
+size = [
+    13,
+    11,
+    19,
+]
+detail = 4

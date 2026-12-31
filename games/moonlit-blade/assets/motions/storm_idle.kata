@@ -1,0 +1,9 @@
+// Fists up, rocking; a loop.
+body human height=1.75
+style anime
+pose ready: hips turn=35 bend=6; spine bend=10 twist=-8; chest bend=6 twist=-8; neck bend=2; head twist=-16 bend=-10; arms spread=14; hand_l at=0.48,1.26,-0.26; hand_r at=0.16,1.05,0.16; foot_l at=0.40,0,-0.24; foot_r at=-0.42,0,0.20
+loop
+at 0 ready: hips up=-0.20
+at 0.55 ready: hips up=-0.225
+at 1.1 ready: hips up=-0.20
+wave chest bend=2 every=1.1
